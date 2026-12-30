@@ -1,0 +1,130 @@
+﻿
+
+
+
+
+3D Modeling of a Primary Health Care Clinic in Ho, Ghana: Its Contribution to Student Engagement, Fundraising, and Program Planning
+:
+Potential Applications for Global Health
+Lalith Polepeddi1 and Elizabeth Barden2
+
+
+
+
+
+Departments of Biology, Electrical Engineering and Computer Science1, and the Global Health Studies Program2, Northwestern University, Evanston, IL USA
+
+
+
+
+
+Corresponding author
+Elizabeth Barden, PhD, Global Health Studies Program, Department of Anthropology, Northwestern University, 1810 Hinman Avenue, Evanston, IL, 60208, USA.
+
+
+Funding
+Funding was provided in part by the Brad Radulovacki Research Award in Global Health and the Summer Internship Grant Program, Northwestern University (LP). 
+
+Competing interests
+The authors declare that no competing interests exist. 
+
+
+
+Abstract  
+Improvements in computer-based technologies can be leveraged to enhance engagement of remote stakeholders with the health needs of a geographically distant community. Three-dimensional (3D) modeling offers a platform to create detailed spatial representations through which stakeholders can experience improvements in shared understanding as well as increased involvement in community health projects occurring anywhere in the world. This case study describes the development of a 3D model of a community health clinic in rural Ghana used to encourage fundraising and sustain global engagement in among students at Northwestern University. The resulting "virtual clinic" was achieved quickly and at no directlittle cost, suggesting a broader utility of 3D modeling for global health practitioners forin sharing best practices, increasing donor engagement, and resource mapping.
+
+
+Acknowledgements
+We gratefully acknowledge the contributions and assistance in Ghana of Margaret Asante and the staff of the H.O.P.E. Centre, and Joseph Achana. In the U.S., we appreciate support and feedback from the staff of the Northwestern University Office of International Program Development, Jon Shaffer of GlobeMed, and Victor Roy. 
+Introduction
+This paper describes the development of a 3D representation of the Health Outreach and Peer Education (H.O.P.E.) Centre, a community health clinic in Ho, Ghana, and its current uses at Northwestern University (NU). This “virtual clinic” was created to develop the potential for NU students to participate in international service learning as remote visitors by virtually negotiating the Centre as it appears in actuality. Advances in computer-based information technology offer tremendous potential to global health practitioners. Current applications of computing resources in the health arena primarily have focused on direct patient care, such as electronic medical record systems (1), decision support, and disease surveillance systems (2-3). However, leveraging this technology to enhance global engagement in promoting health at the community level has not been fully explored, despite significant potential benefits.
+Computer technology can effectively collapse physical distance by enabling asynchronous communication and decentralized participation (4). Virtual environments can facilitate better perception and shared understanding among local decision makers and remote stakeholders of the spatial relationships, salient environmental features including geographic barriers, and facilities layout of the focal health center. Although commercially available modeling products and support can be purchased, the availability of free, sophisticated three-dimensional (3D) modeling software (5-6) allows for the rapid creation of virtual environments at no direct cost, which tremendously increases its appeal to global health practitioners working in resource poor settings.
+Virtual environments are currently utilized for diverse purposes, notably . For instance, 3D modeling is utilized to enhance productivity during the design and construction of buildings. Spatial visualization prevents errors and loss of information throughout workflow and across multiple collaborators (7). A prominent application of 3D modeling is for urban planning and emergency response. Virtual reconstruction of entire cities are useful to engage the community in public planning, attract businesses by enabling employers to visualize strategic advantages of a site, and digitally preserve historic areas (8-9). This technology also is useful for effective and timely decision support for communities in the face of emergencies, such as wars, epidemics, and natural disasters (10-12). 
+Presently, the majority of 3D modeling applications depict only exterior views. However, internal spaces can be modeled as well.Furthermore, 3D modeling of internal spaces can be achieved. Being able to visualize not only the building’s exterior but also the intricacies of the building’s interior, including such basic factors as the availability of seating and storage, the presence or absence of refrigeration, and the placement of ramps, restrooms, and waiting areas, removes geographic barriers and prevents erroneous assumptions about facility capacity for remote users, such as external donors or program planners. 
+It is our view that 3D modeling has applications in international health that have not fully been realized, and that current applications of modeling can be easily expanded to realize this potential. We believe spatial visualization can enable partners across the globe to initiate and maintain involvement with community health projects and enhance the likelihood of their participation in future program development.
+ Furthermore, 3D modeling can be achieved quickly and at no direct cost.
+Here we describe the 3D representation of the Health Outreach and Peer Education (H.O.P.E.) Centre, a community health clinic in Ho, Ghana. This “virtual clinic” was created to develop the potential for Northwestern University (NU) students to participate in international service learning as remote visitors by virtually entering and negotiating the Centre as it appears in actuality. The initial purpose of this project was to explore the capacity of 3D visualization in encouraging and sustaining global engagement among NU college students. Upon completion of the project, it became clear that there were many applications for this type of modeling that could positively impact the efforts of global health practitioners worldwide. This paper will describe the lead author’s experience in developing a virtual representation of a brick-and-mortar clinic in Ghana and, its current uses at NU., and its broader potential for use by global health practitioners around the world.
+Case Study: Development of an Interactive 3D Model of a Community Health Centre
+
+The virtual clinic developed in this project was initially intended to be a symbol of achievement and an impetus for fundraising and sustaining global engagement among GlobeMed students at NU. GlobeMed is a national organization of student-led chapters national network of university students working together to advance a movement for global health equity and social justice (14).  GlobeMed empowers provides a co-curricular experience for students to work in partnership with grassroots health organizations to improve the health of the impoverished around the world; each university’s chapter develops a relationship and agenda with a unique community.. The modeling project described was undertaken by the sitting president of the NU chapter (LP).
+Since 2006, GlobeMed-affiliated students at NU have helped to fund the construction and expansion of services and facilities at the H.O.P.E. Centre. In collaboration with the Ghana Health Service  (GHS), GlobeMed at NU students have maintained involvement with the Centre in fulfilling its mission to deliver essential health services to eight rural communities in the Volta region. The Centre places an emphasis on preventive medicine by holding child welfare clinics and sexual health seminars in its catchment areas. These types of community health programs have increased the Centre’s visibility, and the number of clients served since the Centre’s opening has increased four-fold, from 85 clients in 2007 to 403 in 2009. To expand the Centre’s resources, in 2008 GlobeMed at NU supported the development of a diagnostic laboratory at the Centre. 
+While the fundraising efforts of GlobeMed at NU students have directly expanded facilities and services offered at the H.O.P.E. Centre, the inherently limited accessibility of this international collaboration has led to a visual disconnect among students. In the past three years, out of nearly 100 GlobeMed students at NU, only nine have had the opportunity to physically travel to the site in Ghana. For the remainder, project updates received via electronic maile-mail have been useful to document the rationale for fundraising campaigns, but they do not offer context or convey immediacy since most students cannot physically observe where and how projects are implemented. 
+In constructing a virtual representation of the H.O.P.E. Centre, the lead author (LP) intended to extend accessibility by supplementing project reports with 3D visualizations. The virtual clinic allows any number of students at any time to “visit” the clinic and negotiate its space for program planning purposes or for site familiarization without incurring economic and temporal costs of travel, imposing a burden on clinic staff, or intruding on patient privacy.
+
+The lead author (LP)Polepeddi worked at the H.O.P.E. Centre from August 12, 2009 to September 10, 2009. During the first two weeks of this periodIn ten days, he generated a 3D model of the Centre according to the following process (depicted as a pipeline by the pipeline illustrated in in Figure 1). The software used to construct the virtual clinic was freely available from Google, Inc. and these results were achieved without incurring any direct cost. The virtual clinic can be explored at http://virtualclinicsite.org. 
+First, dimensions of the exterior elevations and interior rooms of the H.O.P.E. Centre were recorded to the nearest inch using a ruler and a digital tape measure. Measurements and locations of furniture and appliances also were also recorded. Video recordings and photographs of the space during routine use were captured using a digital camcorder (Flip Video, Cisco Systems). 
+Next, physical dimensions were translated into Google SketchUp, a 3D modeling software freely available online from Google, Inc. (5). Google SketchUp allows simple two-dimensional shapes to be extruded into 3D buildings. Alternately, users can download completed 3D models from a searchable online repository (13). In this case, a 3D representation of the H.O.P.E. Centre was created from actual measurements. Figure 2 depicts an exterior view of the virtual clinic created using Google SketchUp in comparison to a photograph of the actual brick-and-mortar clinic. 
+Third, the completed 3D model was uploaded to Google Earth, a freely available geographic navigation application from Google, Inc. (6),. Google Earththat enables users to view satellite imagery of Earth. The 3D model was placed on the H.O.P.E. Centre’s actual geographic coordinates, integrating the model into its virtual environment. Therefore, surrounding natural features, such as fields and topography, as well as man-made infrastructure, such as roads and surrounding houses, are clearly visible in the virtual representation. 
+Finally, an interactive web page of the virtual clinic was developed (see http://virtualclinicsite.org). The website allows visitors to view and explore the H.O.P.E. Centre through animations, videos, and an interactive 3D graphics application. Visitors may take a virtual flight to Ho, Ghana, specificallydirectly to the H.O.P.E. Centre, through the Google Earth interface. Visitors may also view narrated Narrated video tours that integrate video footage from the actual Centre with animations of the virtual clinic to so visitors may  understand how the space is organized and utilized by staff and their clientele on a routine basis (http://virtualclinicsite.org/guidedTours.html). Visitors also may also explore the virtual clinic independently through the Google Sketchup iInterface (http://virtualclinicsite.org/freePlay.html). 
+The investment of time to measure physical dimensions is the primary cost in producing the model, as the software is available at no direct cost from Google, Inc. Using the on-line repository for shapes can save time creating interior objects, albeit with some loss of validity. Maintenance cost and upkeep of the website once created is negligible beyond the initial cost of obtaining the domain name.
+
+ DiscussionConclusion
+Since completion of the project, the virtual clinic has been utilized by GlobeMed students at NU to enhance project planning and fundraising.
+Upon completion of the project, it became clear there were broader applications for 3D modeling in international health. For most of the applications we propose below, the technology required already exists and can be easily extended to achieve the benefits described. We see major benefits of this technology in the spheres of sharing best practices, increasing donor engagement, and resource mapping.
+Since completion of the project, the virtual clinic has been widely utilized by GlobeMed at NU students to enhance project planning and fundraising. The virtual clinic has enhanced strategic planning for the placement and orientation of future facility development. GlobeMed students can virtually incorporate the space needs and likely behavior of the Centre’s community into facility designs, such as larger rooms with additional seating to accommodate family members of patientsclients, or space for food preparation and storage, where contextually relevant. In this way, all future infrastructure design optimizations can be made remotely and prior to construction.
+
+An additional utility of the virtual clinic has been to facilitate transparency and emphasize the tangible impact of fundraising efforts. Using the virtual clinic depicted in the case study above, GlobeMed at NU students are able to virtually situate themselves at the H.O.P.E. Centre and observe how their fundraising efforts have directly expanded its infrastructure and services, most recently in the form of a diagnostic laboratory. This form of virtual accountability is useful for students to see how the funds were utilized and encourage future engagementparticipation.
+
+3D visualization of community health resources offers significant financial, temporal, and conceptual incentives for public health practitioners. The benefits of 3D modeling for global health are far-reaching, especially for project planning and fundraising purposes. Furthermore, these benefits can be achieved quickly and at minimal cost, with nothing more than a ruler, graph paper, and a laptop computer.
+ 
+Sharing best practices
+Virtual environments enhance workflow across multiple collaborators. If partners are unable to directly visit a site during design or construction, they can still contribute their expertise to both processes. Similar to how manuscripts are edited collaboratively utilizing the ‘track changes’ feature available in word processers, virtual projects can be edited in similar way by extending ‘track changes’ functionality to 3D modeling software. This enables developers around the world to contribute their ideas, identify design flaws, and preempt expensive errors in construction.  
+The virtual clinic acts as an open source blueprint for other primary care providers interested in replicating the infrastructure to meet the health needs in similar environments elsewhere. For example, an NGO could virtually share the design for their clinic as well as their methods of operating their clinic’s departments; other NGOs could then adapt these designs and protocols to their work and specific geographical setting. This can be especially useful at the global level, where multilateral institutions can utilize this type of resource sharing to set standards for best practices that governments can use as they build or renovate facilities. Sharing successful designs can save substantial time during the design and construction phase and optimize infrastructure utilization.
+Increasing Donor Engagement
+An additional utility of virtual projects is to facilitate transparency and emphasize the impact of a donation since donors can virtually observe how their contribution will be utilized. For instance, several organizations sponsor charities that invite donors to support the construction of a house or a school around the world (15). This concept can be expanded through virtual projects. Donors could virtually view a community health center, for example, and digitally select the equipment they would like to purchase for a proposed addition or modification to the center. For instance, a donor could enter the dollar value of his donation and identify a computer from a list of items to sponsor. The computer’s image (or partial image, divided proportionately based on the donation-to-cost ratio) immediately could be added in its proposed location in the virtual representation of the center, tangibly depicting the impact of the donation. This form of virtual accountability is advantageous to both the donor, who is satisfied to see how is money was used, as well as the organization, whose transparency will encourage future support from the donor. Using the virtual clinic depicted in the case study above, GlobeMed at NU students are able to virtually situate themselves at the H.O.P.E. Centre and observe how their fundraising efforts have directly expanded its infrastructure and services, most recently in the form of a diagnostic laboratory. 
+Additionally, the scope of global health challenges may intimidate many potential donors from making small donations. Virtual projects can visually demonstrate the significance of small contributions. Donors could identify and sponsor items in their giving range, similar to how online shopping websites offer price ranges. Donors could also track when and where their sponsored item was incorporated into the project, similar to the digital donation concept above.
+Resource mapping
+Virtual projects can be used to customize a space in order to facilitate services for multiple populations. For example, to ensure that a facility will be able to accommodate the diverse needs of anticipated clients,  developers and public or primary health care personnel can collaborate to identify and incorporate certain requirements, such as ramps, handrailings, child safety considerations, or braille signage,  through virtual design and construction. This not only improves client satisfaction, safety, and program participation, but also can prevent costly changes to retrofit a space for clients with special needs. Architects who may not be experts in space modification requirements of a certain population can easily have specialists "proof" the virtual space and anticipate potential problems inherent in the design.
+In a related scenario, the design of health facilities could be enhanced through the involvement of multiple local participants who could evaluate a proposed design for its cultural acceptability and likely use. Local reviewers could virtually incorporate likely behavior or space needs of their community into facility designs, such as larger rooms with additional seating to accommodate family members of patients, or space for food preparation and storage, where contextually relevant. One of the video tours on the virtual clinic webpage demonstrates that female clients of maternal and child health programs usually are accompanied by young children; accommodation of their needs, including space for diaper changing and for the children to play, clearly will improve the satisfaction of mothers with programs conducted at the site. Often, these types of amenities that are integral to the satisfaction of program participants are inadvertently overlooked by site developers, particularly when working to provide services to participants from cultural backgrounds different from the developer. Virtual models could be easily viewed and interpreted by potential users during focus groups or informal meetings, and changes that optimize infrastructure design could be made prior to construction.
+Additionally, virtual projects are an excellent way to map the distribution of physical resources geographically. For example, if 3D models of all health facilities in Ghana were developed, the distribution of health resources could be mapped and the capacities of different facilities could be easily understood. This would enhance strategic planning for the placement and orientation of future facility development. For instance, if a majority of maternity wards were concentrated in southern Ghana, this fact would be readily observable by policy makers and remote stakeholders, who could then work together to avoid redundancy and increase access to maternity wards in northern Ghana.
+Conclusion
+3D visualization of community health resources offers significant financial, temporal, and conceptual incentives for public health practitioners. Here we describe the utility of 3D modeling in promoting development in a community health clinic in Ghana and sustaining global engagement among university students at Northwestern University. The benefits of 3D modeling for global health are far-reaching, especially for project planning and fundraising purposes. sharing best practices, increasing donor engagement, and resource mapping. Furthermore, these benefits can be achieved quickly and at no direct cost, with nothing more than a ruler, graph paper, and a laptop computer.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+References
+Figures
+
+Figure 1. 3D modeling pipeline. Physical measurements of the H.O.P.E. Centre were used to digitally construct a 3D representation. The completed 3D model was virtually placed in the H.O.P.E. Centre’s actual environment.
+
+
+
+
+
+Figure 2. Screenshot of the virtual clinic. A photograph of the H.O.P.E. Centre (left) next to the 3D representation of the Centre.
+ 
+

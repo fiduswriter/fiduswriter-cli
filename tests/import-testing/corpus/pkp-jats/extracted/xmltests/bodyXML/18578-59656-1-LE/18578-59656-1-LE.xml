@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">18578-59656-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Isolation of bifidobacteria for blood group secretor status targeted personalised nutrition</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>M&#x00E4;kivuokko</surname>
+<given-names initials="H.">Harri</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wacklin</surname>
+<given-names initials="P.">Pirjo</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Koenen</surname>
+<given-names initials="M.E.">Marjorie E.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Laamanen</surname>
+<given-names initials="K.">Karoliina</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Alakulppi</surname>
+<given-names initials="N.">Noora</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Venema</surname>
+<given-names initials="K.">Koen</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>M&#x00E4;tt&#x00F6;</surname>
+<given-names initials="J.">Jaana</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">Finnish Red Cross Blood Service, Helsinki, Finland</aff>
+<aff id="aff0002">TNO, Zeist, The Netherlands</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><label>&#x002A;</label>Corresponding author: Harri M&#x00E4;kivuokko, Finnish Red Cross Blood Service, Kivihaantie 7, 00310 Helsinki, Finland; <email>harri.makivuokko@bts.redcross.fi</email>; tel: &#x002B;358-50-396 9380</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Background</p>
+<p>Currently there is a constant need to find microbial products for maintaining or even improving host microbiota balance that could be targeted to a selected consumer group. Blood group secretor status, determining the ABO status, could be used to stratify the consumer group.</p>
+<p>Objective</p>
+<p>We have applied a validated upper intestinal tract model (TIM-1) and culturing methods to screen potential probiotic bacteria from faeces of blood secretor and non-secretor individuals.</p>
+<p>Design</p>
+<p>Faecal samples from healthy volunteers were pooled to age- and sex-matched secretor and non-secretor pools. Faecal pools were run through separate TIM-1 simulations and bacteria were cultivated from samples taken at different stages of simulations for characterisation.</p>
+<p>Results</p>
+<p>Microbes in secretor pool survived the transit through TIM-1 system better than microbes of non-secretor pool, especially bifidobacteria and anaerobes were highly affected. The differences in numbers of bifidobacteria and lactobacilli isolates after plate cultivations and further the number of distinct RAPD-genotypes was clearly lower in non-secretor pool than in secretor pool.</p>
+<p>Conclusions</p>
+<p>In the present study, we showed that microbiota of secretor and non-secretor individuals tolerate gastrointestinal conditions differently, and that a combination of gastrointestinal simulations and cultivation methods proved to be a promising tool for isolating potentially probiotic bacteria.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords</title>
+<kwd>Gastrointestinal simulation</kwd>
+<kwd>probiotic screening</kwd>
+<kwd><italic>Bifidobacterium</italic></kwd>
+<kwd>intestinal</kwd>
+<kwd>ABO blood group</kwd>
+<kwd>secretor</kwd>
+<kwd>non-secretor</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="4"/>
+<ref-count count="22"/>
+<page-count count="7"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The human intestinal tract is colonised with several hundred bacterial species, whose total number can exceed trillions of microbial cells in the colon. The microbiota has an important role in human health. It contributes to the maturation of the gut tissue, host nutrition, pathogen resistance, epithelial cell proliferation, host energy metabolism and immune response (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>). That host genes might play a role in determining the composition of the gut microbiota has been supported by twin studies (<xref ref-type="bibr" rid="cit0003">3</xref>) and a few pioneer studies on specific genes e.g. <italic>fucosyltransferase</italic>-2 (<italic>FUT2</italic>) (<xref ref-type="bibr" rid="cit0004">4</xref>). Some pathogenic intestinal microbes e.g. <italic>Helicobacter pylori</italic> and several other species of bacteria and viruses have shown to use ABO blood group antigens as adhesion receptors (<xref ref-type="bibr" rid="cit0005">5</xref>). Some microbes e.g. bifidobacteria and <italic>Bacteroides thetaiotaomicron</italic> are also able to utilise blood group antigens or glycans found in ABO and Lewis antigens (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>The ABO blood group antigens are not present in the mucus of all individuals. These individuals, said to have the &#x0027;non-secretor&#x0027; blood group, do not have the functional <italic>FUT2</italic> gene needed in the synthesis of secreted blood group antigens (<xref ref-type="bibr" rid="cit0008">8</xref>). Hence, they do not have ABO antigens in their secretions and mucosa, while those with blood group &#x0027;secretor&#x0027; have the antigens. In most populations, the frequency of non-secretor individuals is substantially lower than that of secretor status; about 15-26&#x0025; of Scandinavians are non-secretors (<xref ref-type="bibr" rid="cit0009">9</xref>). The secretor/non-secretor status can be regarded as a normal blood group system and the phenotype can be determined using standard blood banking protocols (<xref ref-type="bibr" rid="cit0008">8</xref>). The genotype that is causing the non-secretor (NSS) phenotype in European populations has been identified as a major mutation in the <italic>FUT2</italic> gene (<xref ref-type="bibr" rid="cit0010">10</xref>). The non-secretor phenotype has been demonstrated to be genetically associated with Crohn&#x0027;s disease (<xref ref-type="bibr" rid="cit0011">11</xref>), resistance to Norovirus infection (<xref ref-type="bibr" rid="cit0012">12</xref>), experimental vaginal candidiasis (<xref ref-type="bibr" rid="cit0013">13</xref>), increased risk for asthma (<xref ref-type="bibr" rid="cit0014">14</xref>), urinary tract infections (<xref ref-type="bibr" rid="cit0015">15</xref>) and animal haemorrhagic disease virus (<xref ref-type="bibr" rid="cit0016">16</xref>).</p>
+<p>The beneficial effects of certain microbial species/strains on maintaining or even improving of gut balance and the growing evidence of their health effects on intestinal inflammatory diseases have caused a great interest in modulation of gut microbiota; and recently also on modulation of oral, vaginal or skin microbiota. Gut microbiota can be modulated by taking probiotics belonging mainly to <italic>Bifidobacterium</italic> and <italic>Lactobacillus</italic> genera. Many probiotic supplements and products currently on the market are ineffective in promoting the desired health effects among most individuals. Thus, there is a continuous need for microbial and/or probiotic products that are able to mediate the health effects of the microbes more efficiently. An important criterion for the selection of probiotic bacteria to be used in food products or formulations in relation to health promotion is the survival and activity of these microorganisms in the gastrointestinal tract of the consumer. In order to investigate the survival of probiotic bacteria in the stomach and small intestine in humans, intubation methods are available. However, these <italic>in vivo</italic> methods are laborious, expensive, and meet ethical constraints. Therefore, validated <italic>in vitro</italic> methods should be performed, at least for the first selection of strains. In our study, we investigated the difference in the gastrointestinal survival of intestinal microbiota obtained from blood group secretor and non-secretor individuals by applying the TIM-1 system (TNO Intestinal Model-1) (<xref ref-type="bibr" rid="cit0017">17</xref>) followed by selective culturing as an approach for microbiota characterisation. This approach enables the isolation of secretor/non-secretor-specific potentially probiotic bacteria.</p>
+</sec>
+<sec id="s0002">
+<title>Present investigation</title>
+<sec id="s0002-001">
+<title>Sample collection</title>
+<p>Faecal and blood samples were collected from a group of healthy volunteers; blood samples were processed directly and faecal samples were processed under anaerobic atmosphere. Of the blood samples, the presence or absence of the mutation responsible for non-secretor genotype was determined by using sequencing or a qPCR method as described in (<xref ref-type="bibr" rid="cit0010">10</xref>, <xref ref-type="bibr" rid="cit0018">18</xref>) at Haartman Institute Sequencing core facility and at the Technology Centre, Institute for Molecular Medicine Finland (FIMM), University of Helsinki, Helsinki. Based on this SNP-data, a secretor- and a non-secretor-pool were formed amongst the volunteers by selecting age- and sex-matched pairs from the respective groups, resulting in a total of 11 in both groups. Frozen faecal samples were pooled based on the grouping to form a secretor (S) and a non-secretor (N) faecal pool.</p>
+</sec>
+<sec id="s0002-002">
+<title>Isolation of new strains by TIM-1 model</title>
+<p>The TIM-1 (TNO <italic>in vitro</italic> gastrointestinal model-1) of the stomach and small intestine (<xref ref-type="bibr" rid="cit0017">17</xref>) simulates to a high degree the successive dynamic processes in the stomach and the small intestine allowing sampling from several sites of the simulated GI tract in time. The model offers the possibility to simulate very closely the pH curves and the concentrations of enzymes in the stomach and small intestine, the concentrations of bile salts in the different parts of the gut, and the kinetics of passage of food through the stomach and intestine. It has been validated for the survival of probiotic microorganisms (<xref ref-type="bibr" rid="cit0017">17</xref>) and shows such a high in vitro in vivo correlation that the system can be used for predicting survival of bacteria during transit through the GI tract.</p>
+<p>In this study, the TIM-1 model was used with faecal samples to facilitate the isolation of microbes with good survival under gastrointestinal tract conditions. The screening of the target bacteria was performed by adding the faecal slurries to TIM-1 and plate culturing the ileum effluent to grow the surviving bacteria. We collected isolates from bifidobacteria, lactobacilli, bacteroides and general anaerobes and focused on characterising isolated bifidobacteria strains to deeper detail.</p>
+<p>The frozen faecal samples were taken from the freezer and directly transferred into the anaerobic cabinet, where they were mixed together with artificial saliva and water. The non-secretor pool had in total 12.1 g and the secretor pool in total 9.8 g faecal material. A mixture of 95 ml artificial saliva and 200 ml water was prepared and in this mixture the total amount of the faecal samples of one pool was mixed. A 1 ml sample was taken from each mixture for plating. The bacterial slurries were then introduced into the gastric compartment containing 5 ml gastric residue.</p>
+<p>The experiments in the TIM-1 model were performed under the average physiological conditions as found in the healthy human gastrointestinal tract (<xref ref-type="bibr" rid="cit0019">19</xref>). The gastric emptying, intestinal residence time and gastric and duodenal pH-curve mimicked the situation as found in humans in a fasted state. The concentrations of electrolytes, enzymes, bile, bile salts, and pancreatic juice were adjusted at the average concentrations as described for healthy humans.</p>
+<p>During the TIM-1 run ileum effluent was sampled. The simulated &#x0027;ileo-caecal valve&#x0027; delivered the intestinal contents into a sampling bottle with 250 ml of diluent (Cystein Tryptone salt solution, containing 1.0 gram tryptone, 8.50 gram NaCl and 0.30 gram L-cystein hydrochloride per liter) at 10 (&#x00B1;2)&#x00BA;C. In this way the sample was diluted to minimise the effect of bile and pH after the passage through the TIM-1 system on the remaining surviving bacteria. Every 60 minutes the collected volume was measured and sampled. A 15 ml aliquot of the ileal effluents (Ie) of time points Ie-1 (60-120 min), Ie-2 (120-240) and Ie-3 (240-300 min) was collected for direct plating. Thus, in each TIM-1 experiments 4 samples (intake, Ie-1, Ie-2 and Ie-3) were plated. The growth media and conditions used for cultivation of each species are presented in <xref ref-type="table" rid="t0001">Table 1</xref>. Representative colonies were collected from culture plates for further analysis.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Growth media and conditions for bacteria cultivation; RB (raffinose-bif&#x00EC;dobacterium agar), LAMVAB (Lactobacillus anaerobic MRS with vancomycin and bromocresol), RCBA (Reinforced Clostridial agar with china blue and horse blood) and BBE (bacteroides bile esculin agar).</title></caption>
+<table>
+<thead>
+<tr>
+<td align="center">Agar medium</td>
+<td align="center">For which bacteria</td>
+<td align="center">Incubation temp.</td>
+<td align="center">Incubation aerobic/anaerobic</td>
+<td align="center">Incubation time</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Beerens</td>
+<td align="center">Bifidobacteria</td>
+<td align="center">37&#x00B0;C</td>
+<td align="center">Anaerobic</td>
+<td align="center">72h</td>
+</tr>
+<tr>
+<td align="center">RB</td>
+<td align="center">Bifidobacteria</td>
+<td align="center">37&#x00B0;C</td>
+<td align="center">Anaerobic</td>
+<td align="center">72h</td>
+</tr>
+<tr>
+<td align="center">Rogosa</td>
+<td align="center">Lactobacilli</td>
+<td align="center">37&#x00B0;C</td>
+<td align="center">48h aerobic/24h anaerobic</td>
+<td align="center">72h</td>
+</tr>
+<tr>
+<td align="center">LAMVAB</td>
+<td align="center">Lactobacilli</td>
+<td align="center">37&#x00B0;C</td>
+<td align="center">Anaerobic</td>
+<td align="center">72h</td>
+</tr>
+<tr>
+<td align="center">RCBA</td>
+<td align="center">Anaerobes</td>
+<td align="center">37&#x00B0;C</td>
+<td align="center">Anaerobic</td>
+<td align="center">72h</td>
+</tr>
+<tr>
+<td align="center">BBE</td>
+<td align="center">Bacteroides</td>
+<td align="center">37&#x00B0;C</td>
+<td align="center">Anaerobic</td>
+<td align="center">72h</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0002-003">
+<title>Characterisation of isolates and strain properties</title>
+<p>Isolates were collected from each of the targeted culture plate types and stored in skimmed milk for further characterisation. Bacteroides and anaerobes were not analysed further in this study (<xref ref-type="table" rid="t0003">Table 3</xref>). The bifidobacteria and lactobacilli isolates were first analysed using RAPD to rapidly and roughly screen the different strains amongst the isolates. DGGE-analysis was performed with the RAPD-identified bifidobacteria and lactobacilli strains as the primary species identification method (<xref ref-type="table" rid="t0003">Table 3</xref>). At this point we focused solely on bifidobacteria and continued their identification by 16S sequencing of bacterial DNA. Not All 16S sequence measurements were successful and ID based on DGGE-phenotyping was used in these cases (<xref ref-type="table" rid="t0003">Table 3</xref> and Figure 2).</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Bifidobacteria and lactobacilli isolates collected from the TIM-1 model experimentation sample plates</title></caption>
+<table>
+<thead>
+<tr>
+<td align="center">Group</td>
+<td align="center" colspan="2">No of RAPD types (no of isolates)</td>
+<td align="center" colspan="2">Species</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"></td>
+<td align="center">secretor</td>
+<td align="center">non-secretor</td>
+<td align="center">secretor</td>
+<td align="center">non-secretor</td>
+</tr>
+<tr>
+<td align="center">Bifidobacteria</td>
+<td align="center">31 (276)</td>
+<td align="center">11 (196)</td>
+<td align="center">6</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="center">Lactobacilli</td>
+<td align="center">21 (126)</td>
+<td align="center">8 (65)</td>
+<td align="center">9</td>
+<td align="center">6</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The DGGE-analysis was performed as described previously in (<xref ref-type="bibr" rid="cit0004">4</xref>). Briefly, the DNA from bacterial cultures was collected in log-phase and DNA was extracted by using the FASTDNA&#x00AE; SPIN KIT FOR SOIL (Qbiogene, USA). The partial 16S rRNA gene was PCR amplified with <italic>Bifidobacterium</italic> specific primers, run in DGGE gel with denaturing gradient from, stained with SYBRSafe and documented with an UV-table and AlphaImager HP (Kodak, USA) imaging system.</p>
+<p>RAPD (random amplification of polymorphic DNA) was performed as described in (<xref ref-type="bibr" rid="cit0020">20</xref>). The isolates were lysed followed by PCR amplification with a random primer set OPA-2 (bifidobacteria) or OPA-3 (lactobacilli). The PCR products were separated by gel electrophoresis and the fingerprints of the isolates from the same individual were compared visually.</p>
+<p>Substrate utilisation and/or enzyme activation were determined with two techniques: OD-measurement with Bioscreen (Growth Curves Ltd., Finland) and colour reaction with Rosco Diatabs (Rosco Diagnostica A/S, Denmark). Prior to both measurements, the bifidobacteria strains were grown for 48 hours under anaerobic conditions in &#x002B;37&#x00BA;C first on RCM-agar-plates, and subsequently in RCM-broth. In Bioscreen measurements after precultivation, a 5&#x0025; inoculum of each strain was cultivated in duplicate in 0.5&#x0025; fucose-, lacto-n-biose- or glucose-solutions mixed in low carbohydrate general edible medium (<xref ref-type="bibr" rid="cit0021">21</xref>) under anaerobic conditions at &#x002B;37&#x00BA;C with slow shaking for 48h. Starting- and end-point OD-measurements were performed with Bioscreen. The average growth of 0.5&#x0025; glucose was deducted from 0.5&#x0025; fucose and lacto-n-biose results. In Rosco Diatabs the manufacturer&#x2019;s instructions were followed for both substrate utilisation and enzyme activation disks. The precultivated bacteria were washed with PBS and diluted to OD 1.0 in PBS, 100 &#x00B5;l of each dilution was pipetted to 96-well plate and respective Rosco Diatabs disks were placed to the wells. The plate was cultivated in &#x002B;37&#x00BA;C under anaerobic condition for 24 hours and the results were determined by visual inspection of the colour reaction. Rosco Diatabs Oxgall disks were used to test the bile acid tolerance of the screened bifidobacteria strains. Tolerance for bile acid was tested using Rosco Diatabs Oxgall as instructed by the manufacturer by plating PBS-diluted bifidobacteria colonies on RCM-agar together with Oxgall disks. The tolerance was determined by measuring the inhibition zones surrounding the disks. Zones with maximum diameter of 9 mm were determined as resistant (R) and rest as sensitive (S).</p>
+</sec>
+<sec id="s0002-004">
+<title>Results</title>
+<p>A difference in the survival of faecal bacteria (especially bifidobacteria and total anaerobes) in the TIM-1 model was observed between the non-secretor and secretor sample pools (<xref ref-type="table" rid="t0002">Table 2</xref>), although the numbers of bacteria in the intakes were nearly identical. From the non-secretor pool fewer bacteria survived the transit through the TIM-1 system than from the secretor pool, although the lactobacilli count (using Rogosa-agar) was the only count higher in the non-secretor pool. The highest differences in survival, up to more than 10 times higher cfu&#x2019;s, were detected in secretor pool bifidobacteria and anaerobes. Also the visual inspection of the culture plates suggested a difference in the diversity and microbiota composition between the two sample pools. The difference in the number of obtainable bifidobacteria and lactobacillus isolates and the number of distinct genotypes (determined by RAPD) was clearly lower in the non-secretor pool than in secretor pool (<xref ref-type="table" rid="t0003">Table 3</xref>) further supporting the difference in the intestinal survival properties of the microbiota of secretor and non-secretor individuals.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Survival of intestinal bacteria (number of cfu&#x2019;s) in the TIM-1 samples in non-secretor pool and secretor pool</title></caption>
+<table>
+<thead>
+<tr>
+<td align="center">Non-secretor</td>
+<td align="left" colspan="6">total number of cfu in the samples</td>
+<td align="center">Secretor</td>
+<td align="left" colspan="6">total number of cfu in the samples</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">sample</td>
+<td align="center">beerens</td>
+<td align="center">RB</td>
+<td align="center">rogosa</td>
+<td align="center">lamvab</td>
+<td align="center">RCBA</td>
+<td align="center">BBE</td>
+<td align="center">sample</td>
+<td align="center">beerens</td>
+<td align="center">RB</td>
+<td align="center">rogosa</td>
+<td align="center">lamvab</td>
+<td align="center">RCBA</td>
+<td align="center">BBE</td>
+</tr>
+<tr>
+<td align="center">intake</td>
+<td align="center">4,1E+08</td>
+<td align="center">3,2E+09</td>
+<td align="center">3,0E+09</td>
+<td align="center">4,1E+07</td>
+<td align="center">2,9E+10</td>
+<td align="center">2,2E+09</td>
+<td align="center">intake</td>
+<td align="center">6,5E+08</td>
+<td align="center">3,4E+09</td>
+<td align="center">8,4E+09</td>
+<td align="center">1,3E+07</td>
+<td align="center">2,3E+10</td>
+<td align="center">3,4E+08</td>
+</tr>
+<tr>
+<td align="center">Ie-1</td>
+<td align="center">1,7E+05</td>
+<td align="center">1,9E+07</td>
+<td align="center">1,9E+07</td>
+<td align="center">3,4E+03</td>
+<td align="center">4,8E+07</td>
+<td align="center">0,0E+00</td>
+<td align="center">Ie-1</td>
+<td align="center">1,0E+07</td>
+<td align="center">4,8E+07</td>
+<td align="center">4,1E+07</td>
+<td align="center">3,5E+04</td>
+<td align="center">4,1E+08</td>
+<td align="center">0,0E+00</td>
+</tr>
+<tr>
+<td align="center">Ie-2</td>
+<td align="center">2,4E+05</td>
+<td align="center">2,1E+07</td>
+<td align="center">1,3E+07</td>
+<td align="center">6,8E+03</td>
+<td align="center">1,6E+08</td>
+<td align="center">0,0E+00</td>
+<td align="center">Ie-2</td>
+<td align="center">5,1E+06</td>
+<td align="center">5,1E+07</td>
+<td align="center">3,3E+07</td>
+<td align="center">1,7E+04</td>
+<td align="center">1,3E+09</td>
+<td align="center">3,4E+06</td>
+</tr>
+<tr>
+<td align="center">Ie-3</td>
+<td align="center">1,4E+05</td>
+<td align="center">2,4E+07</td>
+<td align="center">1,6E+07</td>
+<td align="center">3,5E+03</td>
+<td align="center">5,2E+08</td>
+<td align="center">0,0E+00</td>
+<td align="center">Ie-3</td>
+<td align="center">5,4E+06</td>
+<td align="center">6,5E+07</td>
+<td align="center">3,0E+07</td>
+<td align="center">2,4E+04</td>
+<td align="center">4,1E+09</td>
+<td align="center">0,0E+00</td>
+</tr>
+<tr>
+<td align="center">total survival</td>
+<td align="center">5,5E+05</td>
+<td align="center">6,5E+07</td>
+<td align="center">4,8E+07</td>
+<td align="center">1,4E+04</td>
+<td align="center">7,3E+08</td>
+<td align="center">0,0E+00</td>
+<td align="center">total survival</td>
+<td align="center">2,1E+07</td>
+<td align="center">1,6E+08</td>
+<td align="center">1,0E+08</td>
+<td align="center">7,5E+04</td>
+<td align="center">5,8E+09</td>
+<td align="center">3,4E+06</td>
+</tr>
+<tr>
+<td align="center">% survival</td>
+<td align="center">0,1</td>
+<td align="center">2,0</td>
+<td align="center">1,6</td>
+<td align="center">0,0</td>
+<td align="center">2,5</td>
+<td align="center">0,0</td>
+<td align="center">% survival</td>
+<td align="center">3,2</td>
+<td align="center">4,8</td>
+<td align="center">1,2</td>
+<td align="center">0,6</td>
+<td align="center">25,0</td>
+<td align="center">1,0</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>In growth experiments with specific substrates (lacto-n-biose and fucose) eight of the 36 bifidobacterial strains utilised fucose and six strains used lacto-n-biose slightly better than glucose (<xref ref-type="table" rid="t0004">Table 4</xref>). The S-pool utilisers belong to both <italic>B. adolescentis</italic> and <italic>B. catenulatum</italic> species and the N-pool to <italic>B. adolescentis</italic> species. In the Rosco enzyme activity and substrate utilisation tests <italic>B. animalis</italic> species were detected to be the best utilisers of the studied mono/disaccharides, and along with <italic>B. adolescentis</italic> and <italic>B. catenulatum</italic> species having the broadest enzyme arsenal at their disposal. <italic>B. longum</italic> species, followed by the <italic>B. adolescentis</italic> species had the lowest utilisation capabilities of the studied mono/disaccharides, and several <italic>B. longum</italic> species lacked the &#x03B2;-galactosidase activity. All in all, N-pool strains were detected to be more enzymatically active compared to S-pool strains. &#x03B1;-fucosidase activity was not found in any of tested strains.</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4.</label>
+<caption><title>Substrate utilization, enzyme activity and bile tolerance of bifidobacteria isolated from secretor and non-secretor individuals.</title></caption>
+<table>
+<thead>
+<tr>
+<td align="left">Pool</td>
+<td align="left" colspan="12">No of positive isolates / total no of isolates (%)</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Species</td>
+<td align="left" colspan="2">Growth&#x002A;</td>
+<td align="left">Rosco Diatabs</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">Fucose</td>
+<td align="center">n-biose</td>
+<td align="center">glucose</td>
+<td align="center">lactose</td>
+<td align="center">sucrose</td>
+<td align="center">mannose</td>
+<td align="center">a-glucosidase</td>
+<td align="center">&#x03B2;-glucosidase</td>
+<td align="center">a-galactosidase</td>
+<td align="center">&#x03B2;-glucosidase</td>
+<td align="center">a-fucosidase&#x002A;&#x002A;</td>
+<td align="center">Bile resistance</td>
+</tr>
+<tr>
+<td align="left">Secretor</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left">Bifidobacterium sp.</td>
+<td align="center">0/1</td>
+<td align="center">0/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">-</td>
+<td align="center">0/1</td>
+</tr>
+<tr>
+<td align="left">B. adolescentis</td>
+<td align="center">4/8</td>
+<td align="center">2/8</td>
+<td align="center">6/8</td>
+<td align="center">8/8</td>
+<td align="center">7/8</td>
+<td align="center">3/8</td>
+<td align="center">8/8</td>
+<td align="center">8/8</td>
+<td align="center">8/8</td>
+<td align="center">8/8</td>
+<td align="center">0/3</td>
+<td align="center">2/8</td>
+</tr>
+<tr>
+<td align="left">B. catenulatum</td>
+<td align="center">2/4</td>
+<td align="center">2/4</td>
+<td align="center">4/4</td>
+<td align="center">4/4</td>
+<td align="center">4/4</td>
+<td align="center">3/4</td>
+<td align="center">4/4</td>
+<td align="center">3/4</td>
+<td align="center">4/4</td>
+<td align="center">4/4</td>
+<td align="center">0/1</td>
+<td align="center">2/4</td>
+</tr>
+<tr>
+<td align="left">B. longum</td>
+<td align="center">0/8</td>
+<td align="center">0/8</td>
+<td align="center">6/8</td>
+<td align="center">8/8</td>
+<td align="center">4/8</td>
+<td align="center">5/8</td>
+<td align="center">8/8</td>
+<td align="center">3/8</td>
+<td align="center">8/8</td>
+<td align="center">6/8</td>
+<td align="center">0/3</td>
+<td align="center">0/8</td>
+</tr>
+<tr>
+<td align="left">B. animalis</td>
+<td align="center">0/4</td>
+<td align="center">0/4</td>
+<td align="center">4/4</td>
+<td align="center">4/4</td>
+<td align="center">4/4</td>
+<td align="center">4/4</td>
+<td align="center">4/4</td>
+<td align="center">3/4</td>
+<td align="center">4/4</td>
+<td align="center">4/4</td>
+<td align="center">0/1</td>
+<td align="center">4/4</td>
+</tr>
+<tr>
+<td align="left">All</td>
+<td align="center">6/25 (24%)</td>
+<td align="center">4/25 (16%)</td>
+<td align="center">21/25 (84%)</td>
+<td align="center">25/25 (100%)</td>
+<td align="center">20/25 (80%)</td>
+<td align="center">16/25 (64%)</td>
+<td align="center">25/25 (100%)</td>
+<td align="center">18/25 (72%)</td>
+<td align="center">25/25 (100%)</td>
+<td align="center">23/25 (92%)</td>
+<td align="center">0/8 (0%)</td>
+<td align="center">8/25 (32%)</td>
+</tr>
+<tr>
+<td align="left">Non-secretor</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left">Bifidobacterium sp.</td>
+<td align="center">0/1</td>
+<td align="center">0/1</td>
+<td align="center">0/1</td>
+<td align="center">1/1</td>
+<td align="center">0/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">-</td>
+<td align="center">1/1</td>
+</tr>
+<tr>
+<td align="left">B. adolescentis</td>
+<td align="center">2/3</td>
+<td align="center">2/3</td>
+<td align="center">2/3</td>
+<td align="center">3/3</td>
+<td align="center">3/3</td>
+<td align="center">3/3</td>
+<td align="center">3/3</td>
+<td align="center">3/3</td>
+<td align="center">3/3</td>
+<td align="center">3/3</td>
+<td align="center">0/3</td>
+<td align="center">1/3</td>
+</tr>
+<tr>
+<td align="left">B. catenulatum</td>
+<td align="center">0/2</td>
+<td align="center">0/2</td>
+<td align="center">2/2</td>
+<td align="center">2/2</td>
+<td align="center">2/2</td>
+<td align="center">1/2</td>
+<td align="center">2/2</td>
+<td align="center">2/2</td>
+<td align="center">2/2</td>
+<td align="center">2/2</td>
+<td align="center">-</td>
+<td align="center">2/2</td>
+</tr>
+<tr>
+<td align="left">B. longum</td>
+<td align="center">0/4</td>
+<td align="center">0/4</td>
+<td align="center">3/4</td>
+<td align="center">4/4</td>
+<td align="center">2/4</td>
+<td align="center">2/4</td>
+<td align="center">4/4</td>
+<td align="center">4/4</td>
+<td align="center">4/4</td>
+<td align="center">4/4</td>
+<td align="center">0/3</td>
+<td align="center">1/4</td>
+</tr>
+<tr>
+<td align="left">B. animalis</td>
+<td align="center">0/1</td>
+<td align="center">0/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">1/1</td>
+<td align="center">0/1</td>
+<td align="center">1/1</td>
+</tr>
+<tr>
+<td align="center">All</td>
+<td align="center">2/11 (18%)</td>
+<td align="center">2/11 (18%)</td>
+<td align="center">8/11 (73%)</td>
+<td align="center">11/11 (100%)</td>
+<td align="center">8/11 (73%)</td>
+<td align="center">8/11 (73%)</td>
+<td align="center">11/11 (100%)</td>
+<td align="center">11/11 (100%)</td>
+<td align="center">11/11 (100%)</td>
+<td align="center">11/11 (100%)</td>
+<td align="center">0/7 (0%)</td>
+<td align="center">6/11 (55%)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>&#x002A;</label><p>Bioscreen growth marked positive if (OD after growth with 0.5% substrate-OD after growth with 0.5% glucose)&#x003E; 0</p></fn>
+<fn id="tfn0002"><label>&#x002A;&#x002A;</label><p>&#x002A;&#x002A; Due product shortage, a- fucosidase production was measured only from total of 15 strains</p></fn>
+<fn id="tfn0003"><label>-</label><p>states for not measurement</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Five <italic>B. animalis</italic>, 3 <italic>B. adolescentis</italic>, 2 <italic>B. catenulatum</italic> and 1 <italic>B. longum</italic> strains were found to tolerate bile and 55&#x0025; of the N-pool strains tolerated bile well compared to 32&#x0025; of the S-pool.</p>
+</sec>
+<sec id="s0002-005">
+<title>Conclusions</title>
+<p>In the present study, we show the difference in the gastrointestinal survival properties of the faecal microbiota of blood group secretor and non-secretor individuals. In addition, we present a rapid approach for screening potential personalised probiotic strains from human faecal samples. We combined the traditional plate cultivation, still the most efficient way to collect live bacterial isolates, with an accurately upper gastrointestinal tract conditions simulating model.</p>
+<p>The faecal samples used in this study were collected from healthy individuals and pooled according to donor&#x2019;s blood group secretor or non-secretor status. The secretor individuals express by definition ABO blood group antigens in e.g. their gastrointestinal secretions, whereas non-secretors express only Lewis a-antigen. Our group recently published a novel finding stating non-secretors and secretors have marked differences in their faecal bifidobacteria populations, non-secretors having both clearly lower overall counts and fewer bifidobacteria species present (<xref ref-type="bibr" rid="cit0004">4</xref>). In the current study, we were able to show that the secretor status associated difference in the microbial species composition reflects also the phenotypic properties of the intestinal bacteria especially those influencing the tolerance to upper gastrointestinal conditions (<xref ref-type="bibr" rid="cit0022">22</xref>).</p>
+<p>We utilised our previous findings as a basis to screen secretor status-specific probiotic strains with a novel approach. The TIM-1 system has been widely applied to study the upper gastrointestinal survival properties of single bacterial strains (<xref ref-type="bibr" rid="cit0017">17</xref>, <xref ref-type="bibr" rid="cit0019">19</xref>). In our approach we utilised the TIM-1 for the pre-selection of potentially acid and bile tolerant intestinal bacteria. The model offers the possibility to study the survival and behaviour of probiotic and pathogenic microorganisms in the stomach and small intestine and the results can be used to predict the survival of probiotic bacteria in the human intestinal tract. The isolate cultivation results supported our hypothesis well, as the bacteria in the non-secretor faecal pool had significantly lower survival rate in the TIM-1 simulation compared to the secretor pool bacteria. Especially non-secretor bifidobacteria and anaerobes survived very poorly compared to respective species in secretor pool. However, only <italic>B. animalis</italic> species were isolated in the ileal effluents in both simulations, thus being only strains able to withstand the harsh conditions of the upper gastrointestinal tract. Due to the excellent acid and bile tolerance, <italic>B. animalis</italic> is widely used in probiotic products in Europe.</p>
+<p>Interestingly, the utilisers of lacto-n-biose were found only amongst <italic>B. adolescentis</italic> (2 in both S- and N-pools) and <italic>B. catenulatum</italic> (2 in S). As lacto-n-biose is the basic backbone of all ABO blood group glycan structures, these strains, and especially two strains tolerating bile (N-pool <italic>B. adolescentis</italic> and S-pool <italic>B. catenulatum</italic>), might be potential probiotic <italic>Bifidobacterium</italic> candidates aimed to utilise ABO blood group structures, and warranting further studies.</p>
+<p>In conclusion, we showed that the tolerance of the intestinal microbiota to upper gastrointestinal conditions differs between secretor and non-secretor individuals, secretor bifidobacteria surviving in larger number, whereas non-secretor bifidobacteria had broader glycolytic activity and better bile tolerance. In addition, we compiled a selective pre-treatment and culturing approach, which appears to be a promising tool for isolation of potentially probiotic bacteria.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Acknowledgements</title>
+<p>Dr. Motomitsu Kitaoka from Enzyme Laboratory, National Food Research Institute National Agriculture and Food Research Organization (NARO) is cordially thanked for providing the Lacto-n-biose-substrate. Paula Salmelainen is thanked for skillful technical assistance.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dethlefsen</surname> <given-names>L</given-names></string-name>, <string-name><surname>Eckburg</surname> <given-names>PB</given-names></string-name>, <string-name><surname>Bik</surname> <given-names>EM</given-names></string-name>, <string-name><surname>Relman</surname> <given-names>DA</given-names></string-name></person-group>. <article-title>Assembly of the human intestinal microbiota</article-title>. <source>Trends Ecol Evol</source> <year>2006</year>, <volume>21</volume>(<issue>9</issue>):<fpage>517</fpage>-<lpage>523</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Round</surname> <given-names>JL</given-names></string-name>, <string-name><surname>Mazmanian</surname> <given-names>SK</given-names></string-name></person-group>. <article-title>The gut microbiota shapes intestinal immune responses during health and disease</article-title>. <source>Nat Rev Immunol</source> <year>2009</year>, <volume>9</volume>(<issue>5</issue>):<fpage>313</fpage>-<lpage>323</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zoetendal</surname> <given-names>EG</given-names></string-name>, <string-name><surname>Ben-Amor</surname> <given-names>K</given-names></string-name>, <string-name><surname>Akkermans</surname> <given-names>AD</given-names></string-name>, <string-name><surname>Abee</surname> <given-names>T</given-names></string-name>, <string-name><surname>de Vos</surname> <given-names>WM</given-names></string-name></person-group>. <article-title>DNA isolation protocols affect the detection limit of PCR approaches of bacteria in samples from the human gastrointestinal tract</article-title>. <source>Syst Appl Microbiol</source> <year>2001</year>, <volume>24</volume>(<issue>3</issue>):<fpage>405</fpage>-<lpage>410</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wacklin</surname> <given-names>P</given-names></string-name>, <string-name><surname>Makivuokko</surname> <given-names>H</given-names></string-name>, <string-name><surname>Alakulppi</surname> <given-names>N</given-names></string-name>, <string-name><surname>Nikkila</surname> <given-names>J</given-names></string-name>, <string-name><surname>Tenkanen</surname> <given-names>H</given-names></string-name>, <string-name><surname>Rabina</surname> <given-names>J</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Secretor genotype (FUT2 gene) is strongly associated with the composition of Bifidobacteria in the human intestine</article-title>. <source>PLoS One</source> <year>2011</year>, <volume>6</volume>(<issue>5</issue>):<fpage>e20113</fpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Boren</surname> <given-names>T</given-names></string-name>, <string-name><surname>Falk</surname> <given-names>P</given-names></string-name>, <string-name><surname>Roth</surname> <given-names>KA</given-names></string-name>, <string-name><surname>Larson</surname> <given-names>G</given-names></string-name>, <string-name><surname>Normark</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Attachment of Helicobacter pylori to human gastric epithelium mediated by blood group antigens</article-title>. <source>Science</source> <year>1993</year>, <volume>262</volume>(<issue>5141</issue>):<fpage>1892</fpage>-<lpage>1895</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hoskins</surname> <given-names>LC</given-names></string-name>, <string-name><surname>Agustines</surname> <given-names>M</given-names></string-name>, <string-name><surname>McKee</surname> <given-names>WB</given-names></string-name>, <string-name><surname>Boulding</surname> <given-names>ET</given-names></string-name>, <string-name><surname>Kriaris</surname> <given-names>M</given-names></string-name>, <string-name><surname>Niedermeyer</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Mucin degradation in human colon ecosystems. Isolation and properties of fecal strains that degrade ABH blood group antigens and oligosaccharides from mucin glycoproteins</article-title>. <source>J Clin Invest</source> <year>1985</year>, <volume>75</volume>(<issue>3</issue>):<fpage>944</fpage>-<lpage>953</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Moulds</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Nowicki</surname> <given-names>S</given-names></string-name>, <string-name><surname>Moulds</surname> <given-names>JJ</given-names></string-name>, <string-name><surname>Nowicki</surname> <given-names>BJ</given-names></string-name></person-group>. <article-title>Human blood groups: incidental receptors for viruses and bacteria</article-title>. <source>Transfusion</source> <year>1996</year>, <volume>36</volume>(<issue>4</issue>):<fpage>362</fpage>-<lpage>374</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Henry</surname> <given-names>SM</given-names></string-name></person-group>. <article-title>Review: phenotyping for Lewis and secretor histo-blood group antigens</article-title>. <source>Immunohematology</source> <year>1996</year>, <volume>12</volume>(<issue>2</issue>):<fpage>51</fpage>-<lpage>61</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eriksson</surname> <given-names>AW</given-names></string-name>, <string-name><surname>Partanen</surname> <given-names>K</given-names></string-name>, <string-name><surname>Frants</surname> <given-names>RR</given-names></string-name>, <string-name><surname>Pronk</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Kostense</surname> <given-names>PJ</given-names></string-name></person-group>. <article-title>ABH secretion polymorphism in Icelanders, Aland Islanders, Finns, Finnish Lapps, Komi and Greenland Eskimos: a review and new data</article-title>. <source>Ann Hum Biol</source> <year>1986</year>, <volume>13</volume>(<issue>3</issue>):<fpage>273</fpage>-<lpage>285</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Silva</surname> <given-names>LM</given-names></string-name>, <string-name><surname>Carvalho</surname> <given-names>AS</given-names></string-name>, <string-name><surname>Guillon</surname> <given-names>P</given-names></string-name>, <string-name><surname>Seixas</surname> <given-names>S</given-names></string-name>, <string-name><surname>Azevedo</surname> <given-names>M</given-names></string-name>, <string-name><surname>Almeida</surname> <given-names>R</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Infection-associated FUT2 (Fucosyltransferase 2) genetic variation and impact on functionality assessed by in vivo studies</article-title>. <source>Glycoconj J</source> <year>2010</year>, <volume>27</volume>(<issue>1</issue>):<fpage>61</fpage>-<lpage>68</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McGovern</surname> <given-names>DP</given-names></string-name>, <string-name><surname>Jones</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Taylor</surname> <given-names>KD</given-names></string-name>, <string-name><surname>Marciante</surname> <given-names>K</given-names></string-name>, <string-name><surname>Yan</surname> <given-names>X</given-names></string-name>, <string-name><surname>Dubinsky</surname> <given-names>M</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Fucosyltransferase 2 (FUT2) non-secretor status is associated with Crohn&#x0027;s disease</article-title>. <source>Hum Mol Genet</source> <year>2010</year>, <volume>19</volume>(<issue>17</issue>):<fpage>3468</fpage>-<lpage>3476</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Thorven</surname> <given-names>M</given-names></string-name>, <string-name><surname>Grahn</surname> <given-names>A</given-names></string-name>, <string-name><surname>Hedlund</surname> <given-names>KO</given-names></string-name>, <string-name><surname>Johansson</surname> <given-names>H</given-names></string-name>, <string-name><surname>Wahlfrid</surname> <given-names>C</given-names></string-name>, <string-name><surname>Larson</surname> <given-names>G</given-names></string-name> <etal>et al</etal></person-group>. <article-title>A homozygous nonsense mutation (428G--&#x003E;A) in the human secretor (FUT2) gene provides resistance to symptomatic norovirus (GGII) infections</article-title>. <source>J Virol</source> <year>2005</year>, <volume>79</volume>(<issue>24</issue>):<fpage>15351</fpage>-<lpage>15355</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hurd</surname> <given-names>EA</given-names></string-name>, <string-name><surname>Domino</surname> <given-names>SE</given-names></string-name></person-group>. <article-title>Increased susceptibility of secretor factor gene Fut2-null mice to experimental vaginal candidiasis</article-title>. <source>Infect Immun</source> <year>2004</year>, <volume>72</volume>(<issue>7</issue>):<fpage>4279</fpage>-<lpage>4281</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ronchetti</surname> <given-names>F</given-names></string-name>, <string-name><surname>Villa</surname> <given-names>MP</given-names></string-name>, <string-name><surname>Ronchetti</surname> <given-names>R</given-names></string-name>, <string-name><surname>Bonci</surname> <given-names>E</given-names></string-name>, <string-name><surname>Latini</surname> <given-names>L</given-names></string-name>, <string-name><surname>Pascone</surname> <given-names>R</given-names></string-name> <etal>et al</etal></person-group>. <article-title>ABO/Secretor genetic complex and susceptibility to asthma in childhood</article-title>. <source>Eur Respir J</source> <year>2001</year>, <volume>17</volume>(<issue>6</issue>):<fpage>1236</fpage>-<lpage>1238</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sheinfeld</surname> <given-names>J</given-names></string-name>, <string-name><surname>Schaeffer</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Cordon-Cardo</surname> <given-names>C</given-names></string-name>, <string-name><surname>Rogatko</surname> <given-names>A</given-names></string-name>, <string-name><surname>Fair</surname> <given-names>WR</given-names></string-name></person-group>. <article-title>Association of the Lewis blood-group phenotype with recurrent urinary tract infections in women</article-title>. <source>N Engl J Med</source> <year>1989</year>, <volume>320</volume>(<issue>12</issue>):<fpage>773</fpage>-<lpage>777</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Guillon</surname> <given-names>P</given-names></string-name>, <string-name><surname>Ruvoen-Clouet</surname> <given-names>N</given-names></string-name>, <string-name><surname>Le Moullac-Vaidye</surname> <given-names>B</given-names></string-name>, <string-name><surname>Marchandeau</surname> <given-names>S</given-names></string-name>, <string-name><surname>Le Pendu</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Association between expression of the H histo-blood group antigen, alpha1,2fucosyltransferases polymorphism of wild rabbits, and sensitivity to rabbit hemorrhagic disease virus</article-title>. <source>Glycobiology</source> <year>2009</year>, <volume>19</volume>(<issue>1</issue>):<fpage>21</fpage>-<lpage>28</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Minekus</surname> <given-names>M</given-names></string-name>, <string-name><surname>Marteau</surname> <given-names>P</given-names></string-name>, <string-name><surname>Havenaar</surname> <given-names>R</given-names></string-name>, <string-name><surname>Huis in&#x0027;t Veld</surname> <given-names>JHJ</given-names></string-name></person-group>. <article-title>A multi-compartmental dynamic computer-controlled model simulating the stomach and small intestine</article-title>. <source>Alternatives to Laboratory Animals, ATLA</source> <year>1995</year>, <volume>23</volume>:<fpage>197</fpage>-<lpage>209</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ferrer-Admetlla</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sikora</surname> <given-names>M</given-names></string-name>, <string-name><surname>Laayouni</surname> <given-names>H</given-names></string-name>, <string-name><surname>Esteve</surname> <given-names>A</given-names></string-name>, <string-name><surname>Roubinet</surname> <given-names>F</given-names></string-name>, <string-name><surname>Blancher</surname> <given-names>A</given-names></string-name> <etal>et al</etal></person-group>. <article-title>A natural history of FUT2 polymorphism in humans</article-title>. <source>Mol Biol Evol</source> <year>2009</year>, <volume>26</volume>(<issue>9</issue>):<fpage>1993</fpage>-<lpage>2003</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Marteau</surname> <given-names>P</given-names></string-name>, <string-name><surname>Minekus</surname> <given-names>M</given-names></string-name>, <string-name><surname>Havenaar</surname> <given-names>R</given-names></string-name>, <string-name><surname>Huis in&#x0027;t Veld</surname> <given-names>JH</given-names></string-name></person-group>. <article-title>Survival of lactic acid bacteria in a dynamic model of the stomach and small intestine: validation and the effects of bile</article-title>. <source>J Dairy Sci</source> <year>1997</year>, <volume>80</volume>(<issue>6</issue>):<fpage>1031</fpage>-<lpage>1037</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Matto</surname> <given-names>J</given-names></string-name>, <string-name><surname>Malinen</surname> <given-names>E</given-names></string-name>, <string-name><surname>Suihko</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Alander</surname> <given-names>M</given-names></string-name>, <string-name><surname>Palva</surname> <given-names>A</given-names></string-name>, <string-name><surname>Saarela</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Genetic heterogeneity and functional properties of intestinal bifidobacteria</article-title>. <source>J Appl Microbiol</source> <year>2004</year>, <volume>97</volume>(<issue>3</issue>):<fpage>459</fpage>-<lpage>470</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Saarela</surname> <given-names>M</given-names></string-name>, <string-name><surname>Rantala</surname> <given-names>M</given-names></string-name>, <string-name><surname>Hallamaa</surname> <given-names>K</given-names></string-name>, <string-name><surname>Nohynek</surname> <given-names>L</given-names></string-name>, <string-name><surname>Virkajarvi</surname> <given-names>I</given-names></string-name>, <string-name><surname>Matto</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Stationary-phase acid and heat treatments for improvement of the viability of probiotic lactobacilli and bifidobacteria</article-title>. <source>J Appl Microbiol</source> <year>2004</year>, <volume>96</volume>(<issue>6</issue>):<fpage>1205</fpage>-<lpage>1214</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rausch</surname> <given-names>P</given-names></string-name>, <string-name><surname>Rehman</surname> <given-names>A</given-names></string-name>, <string-name><surname>Kunzel</surname> <given-names>S</given-names></string-name>, <string-name><surname>Hasler</surname> <given-names>R</given-names></string-name>, <string-name><surname>Ott</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Schreiber</surname> <given-names>S</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Colonic mucosa-associated microbiota is influenced by an interaction of Crohn disease and FUT2 (Secretor) genotype</article-title>. <source>Proc Natl Acad Sci U S A</source> <year>2011</year>, <volume>108</volume>(<issue>47</issue>):<fpage>19030</fpage>-<lpage>19035</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

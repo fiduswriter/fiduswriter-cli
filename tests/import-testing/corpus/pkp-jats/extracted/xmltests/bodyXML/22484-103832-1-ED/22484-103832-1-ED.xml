@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">22484-103832-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Toxoplasma gondii infection of fibroblasts causes production of exosomes containing a unique array of mRNA and miRNA transcripts compared to serum starvation.</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Pope</surname>
+<given-names initials="S.M.">Samuel M.</given-names>
+</name>
+<degrees>Ph.D., J.D.</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>L&#x00E4;sser</surname>
+<given-names initials="C.">Cecilia</given-names>
+</name>
+<degrees>Ph.D.</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Department of Biomedical Sciences Marian University College of Osteopathic Medicine 3200 Cold Spring Road Indianapolis, Indiana 46222 USA</aff>
+<aff id="aff0002"><sup>2</sup>Department of Internal Medicine Krefting Research Institute Gothenburg Sweden</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Samuel M. Pope, Ph.D., J.D. E-mail: <email>spope@marian.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Until recently thought to be of little significance unless occurring during pregnancy, <italic>Toxoplasma gondii</italic> infection of human hosts is now known to have a larger role in mental health and is a growing concern in the health care community. We sought to elucidate a possible mechanism by which Toxoplasma infection may cause some of the behavioral pathology now associated with infection. We hypothesized that exosomes may be playing a role. Indeed utilizing Electron microscopy we identified exosomes in the supernatants of Toxoplasma infected Human Foreskin Fibroblasts (HFF). We then utilized microarray analysis to discern mRNA and miRNA content of exosomes isolated from supernatants of Toxoplasma-infected (Toxo) and serum starved (SS) HFF. The mRNA and miRNA content of the exosomes is highly regulated creating specific and unique expression profiles comparing Toxo exosomes, SS exosomes, and RNA isolated from whole cell homogenates. Interestingly, among the most enriched mRNA isolated from exosomes of Toxo cells are four specific mRNA species that have been described in the literature as having neurologic activity: Rab-13, Eukaryotic Translation Elongation Factor 1 alpha 1, Thymosin beta 4, and LLP homolog. Additionally, miRNA species uniquely expressed in Toxo exosomes include miR-23b, a well-known regulator of IL-17. While the production of exosomes containing mRNAs that modify behavior are consistent with reported Toxoplasma pathology the mechanism of enrichment and ultimate <italic>in vivo</italic> effect of these mRNA and miRNA containing exosomes remains to be investigated.</p>
+</abstract>
+<counts>
+<fig-count count="3"/>
+<table-count count="2"/>
+<ref-count count="56"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p><italic>Toxoplasma gondii</italic> (Toxoplasma) is a ubiquitous protozoan coccidian parasite of global public health concern. Members of the Felidae (cat) family are the primary host, where the parasite undergoes sexual reproduction. All other mammals -including the infection of nearly 2 billion humans worldwide- serve as secondary host, where the parasite is tropic for the brain. In the brain the Toxoplasma tachyzoite multiplies via binary fission before entering a metabolically inactive state, bradyzoite, in a cyst like lesion. This tropism for neurologic tissue is considered by some to be the cause of well described Toxoplasma-induced behavioral effects in secondary hosts. The cause remains debated, however, recent studies have shown cyst location is random and behavioral effects are not [<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>]. In rodents, Toxoplasma infection causes a reduced fear response to feline odors [<xref ref-type="bibr" rid="cit0003">3</xref>-<xref ref-type="bibr" rid="cit0007">7</xref>]. While Toxoplasma infection in humans used to be considered transitory, it is now clear there are long lasting effects of infection. In humans Toxoplasma infection is positively correlated with the development schizophrenia and Alzheimer&#x2019;s disease [<xref ref-type="bibr" rid="cit0008">8</xref>-<xref ref-type="bibr" rid="cit0011">11</xref>]. It is known that other protozoans make functional exosomes as reported in the literature for Plasmodium falciparum, Trichamonas sp. and Leshmainia [<xref ref-type="bibr" rid="cit0012">12</xref>] [<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>]. It has also been reported that Toxoplasma infected cells make proinflammatory exosomes that increase TNF&#xF061; production. However, there was no further characterization of those exosomes [<xref ref-type="bibr" rid="cit0015">15</xref>] It is also known that viral infection causes a cell to change the protein content of the exosomes it secretes [<xref ref-type="bibr" rid="cit0016">16</xref>]. So we hypothesize that Toxoplasma and/or toxoplasma infected cells produce exosomes that could be a contributing factor to pathology and perhaps behavioral changes in secondary hosts. Exosomes are small vesicles formed in the endosomal pathway and loaded with various RNAs and proteins. Exosomes are released from the parent cells constitutively, with increases in times of cellular stress. They are then internalized by or bind to neighboring cells where they release their contents. The contents of the exosomes then exert effects on the recipient cell based on the species of RNA and protein contained in the exosome.</p>
+<p>Since the mechanism of Toxoplasma infection associated behavioral pathology is yet to be elucidated, and other protozoa produce exosomes, we hypothesized exosomes from Toxoplasma or host cells produce exosomes that play a role in pathogenesis. To investigate our hypothesis we examined supernatants of infected HFF and found exosomes by electron microscopy. However when we explored the RNA contents using microarrays we found human mRNA content to be unique when compared to exosomes from uninfected cells.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p><bold>Cell Culture and Toxoplasma Infection:</bold> HFF were grown to confluence in tissue culture DMEM 10%fetal bovine serum (FBS) and infected with approximately 2.0 MOI of fresh Prugniaud strain of <italic>Toxoplasma gondii</italic> or deprived of FBS. Serum Starvation was used as a way to induce exosome production from the HFF at the time points analyzed, as normal levels of exosome production in unstressed HFF did not yield enough RNA for our study. Serum starvation ultimately induces apoptosis, but is known to increase production of exosomes as well [<xref ref-type="bibr" rid="cit0017">17</xref>]. After an incubation period of 24 or 72 hours, the supernatant was collected from the cultures. Each experiment consisted of 20 biologic replicates (T-75 flasks) per condition that were pooled for exosomes isolation. We conducted 3 experiments at the 72 hour time period and one at the 24 hour time period.</p>
+<p><bold>Exosome Content Isolation:</bold> Exosomes were isolated by a method outline in L&#x04D3;sser et al (2012) [<xref ref-type="bibr" rid="cit0018">18</xref>]. In brief, supernatants were harvested from SS and Toxo groups and centrifuged at 300 x g for 10 min at 4&#x00B0;C. The supernatant was transferred to new centrifuge tubes where it was centrifuged at 16500 x g for 20 minutes at 4&#x00B0;C. The supernatant was then transferred to ultra-centrifuge tubes and centrifuged at 140,000 x g for 45 minutes at 4&#x00B0;C. The pellet containing exosomes was resuspended in 200&#x03BC;l PBS. A sample was sent for electron microscopy to examine exosome content.</p>
+<p><bold>RNA Isolation</bold>: The exosome samples were treated with 1000 U RNAse and DNAse for 20 minutes at 37 degrees Celsius. After nuclease treatment RNA was purified from the exosomes utilizing the Trizol &#x00A9; RNA purification method as per manufacturer&#x2019;s recommendations. RNA was quantified utilizing UV spectrophotometry.</p>
+<p><bold>RT-PCR:</bold> Purified RNA was used to create Template DNA with Invitrogen&#x2019;s First-Strand cDNA Synthesis Kit with Superscript III Reverse Transcriptase &#x00A9; and oligo(dt) as per manufacture&#x2019;s protocol.</p>
+<p><bold>Microarray Procedure</bold>: Purified RNA from whole cell lysates, exosomes from Toxoplasma-infected HFF, and exosomes from serum starved HFF uninfected with Toxoplasma were submitted for microarray analysis to the University of Pennsylvania Microarray core facility as per their protocols [<xref ref-type="bibr" rid="cit0019">19</xref>]. We used the Affymetrix human gene 1.0st mRNA chip, covering a RefSeq (Entrez) gene count of 21,014 genes, to identify mRNA species in the RNA isolated from our exosome preparations. For microRNA analysis the Affymetrix microRNA Genechip with Genisphere FlashTag &#x00A9; was used. For Toxoplasma gene product analysis a proprietary University of Pennsylvania microarray core Toxoplasma expression chip was used. Data analysis providing differential expression values was performed by the University of Pennsylvania Microarray facility utilizing Genespring &#x00A9; software. Expression data for mRNA was confirmed by use of RT-PCR amplification of specific mRNA of interest.</p>
+<p><bold>Electron microscopy:</bold> Exosome samples were re-suspended in PBS and placed as a drop onto Parafilm and Formvar/carbon-coated nickel grids (Ted Pella Inc, Redding, USA) were pre-UV-treated for 5 minutes before placed on top of the drop. The exosomes were fixed in 2% paraformaldehyde and washed with PBS. Next, the exosomes were immunostained with anti-CD63 antibody (BD Bioscience, Erembodegem, Belgium) or isotype control (Sigma-Aldrich, St Louis, MO, USA), followed by staining with a 10 nm gold-labelled secondary antibody (Sigma-Aldrich). The exosomes were then fixed in 2.5% glutaraldehyde, washed in ddH<sub>2</sub>O and contrasted in 2% uranyl acetate. The preparations were examined in a LEO 912AB Omega electron microscope (Carl Zeiss NTS, Jena, Germany).</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>Electron Microscopy revealed exosomes in preparations from Toxoplasma-infected HFF (Toxo) and serum starved HFF (SS), being both the correct size and CD63 positive (<xref ref-type="fig" rid="f0001">Figure 1</xref>). As our methodology was novel in utilizing microarray analysis of exosome contents to examine effects of Toxoplasma infection on cell culture, it is important to note observations made from initial analysis of the microarray data included acceptable microarray RNA quality control data. (Supplemental Data) Furthermore, we observed unique expression profiles for mRNA and miRNA data for exosomes from Toxoplasma-infected HFF (Toxo) compared to exosomes from serum starved HFF (SS), which differed greatly from exosome samples not treated with nuclease and those from whole cell lysates, indicating our methodology of exosome purification, RNA isolation, and utilization of microarray analysis was successful (Supplemental Data). While our methodology was successful and merited further analysis of the mRNA and miRNA data, not all of our data was easily interpreted. We did not see evidence of Toxoplasma RNA in exosomes, but we do not know if that is due to low levels of Toxo gene expression relative to human or whether they are included at all (Supplemental Data). Upon further analysis of the raw comparative human mRNA expression data (Supplemental Data) a strategy was developed for picking salient genes from the multitude of those uniquely represented in the exosomes from Toxo compared to SS. First we ranked the expression Toxo/SS in descending order revealing, for example, 222 mRNA at the 24 hour time point, that were more than 5-fold greater in Toxo exosomes compared to SS exosomes. We then screened out RNA with descriptions indicating they were of ribosomal, mitochondrial, and microRNA origin, leaving a manageable list of genes that are highly represented in Toxo exosomes compared to SS exosomes. We chose the eleven highest represented mRNA at the 72 hour time point to further analyze (<xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>TABLE 1</label>
+<caption><title>Exosomal mRNA expression comparing exosomal mRNA at 24 and 72 hours vs whole cell lysate expression. Values are reported as fold-expression Toxo/SS.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center" rowspan="2">mRNA</th>
+<th align="center" colspan="2">ExosomesFold-ExpressionToxo/SS</th>
+<th align="center">Whole cellFold-ExpressionToxo/SS</th>
+<th align="center">Identified Function</th>
+</tr>
+<tr>
+<th align="center">72 Hours</th>
+<th align="center">24 Hours</th>
+<th align="center">24 Hours</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Metallothionein 2A (MT2A)</td>
+<td align="char" char=".">130.5</td>
+<td align="char" char=".">47.5</td>
+<td align="char" char=".">2.4</td>
+<td align="center">Frequently observed in invasive human breast cancer.[<xref ref-type="bibr" rid="cit0020">20</xref>]</td>
+</tr>
+<tr>
+<td align="center">Ferritin, heavy polypeptide 1 (FTH1)</td>
+<td align="char" char=".">87.0</td>
+<td align="char" char=".">38.1</td>
+<td align="char" char=".">-1.2</td>
+<td align="center">Iron binding.[<xref ref-type="bibr" rid="cit0021">21</xref>]</td>
+</tr>
+<tr>
+<td align="center">Eukaryotic translation elongation factor 1 alpha 1 (EEF1A1)</td>
+<td align="char" char=".">67.6</td>
+<td align="char" char=".">18.5</td>
+<td align="char" char=".">-1.2</td>
+<td align="center">Multiple functions: role in apoptosis inhibition and linked to autism.[<xref ref-type="bibr" rid="cit0022">22</xref>, <xref ref-type="bibr" rid="cit0023">23</xref>]</td>
+</tr>
+<tr>
+<td align="center">Protein transport protein Sec61 subunit gamma(Sec61G)</td>
+<td align="char" char=".">53.2</td>
+<td align="char" char=".">21.2</td>
+<td align="char" char=".">1.1</td>
+<td align="center">A subunit of the protein translocation channel at the endoplasmic reticulum.[<xref ref-type="bibr" rid="cit0024">24</xref>]</td>
+</tr>
+<tr>
+<td align="center">Rab13 (RAS member)</td>
+<td align="char" char=".">88.6</td>
+<td align="char" char=".">28.5</td>
+<td align="char" char=".">1.3</td>
+<td align="center">Multiple functions: neuronal regeneration and actin cytoskeletal rearrangements.[<xref ref-type="bibr" rid="cit0025">25</xref>, <xref ref-type="bibr" rid="cit0026">26</xref>]</td>
+</tr>
+<tr>
+<td align="center">SET nuclear oncogene (SET)</td>
+<td align="char" char=".">34.7</td>
+<td align="char" char=".">9.0</td>
+<td align="char" char=".">-1.1</td>
+<td align="center">Proto-oncogene.[<xref ref-type="bibr" rid="cit0027">27</xref>, <xref ref-type="bibr" rid="cit0028">28</xref>]</td>
+</tr>
+<tr>
+<td align="center">Zinc finger protein 253 ( ZNF253)</td>
+<td align="char" char=".">40.3</td>
+<td align="char" char=".">29.8</td>
+<td align="char" char=".">-2.3</td>
+<td align="center">Unknown: Assumed DNA binding</td>
+</tr>
+<tr>
+<td align="center">RNA, U1 small nuclear 1</td>
+<td align="char" char=".">33.1</td>
+<td align="char" char=".">-2.7</td>
+<td align="char" char=".">1.1</td>
+<td align="center">Multiple functionality</td>
+</tr>
+<tr>
+<td align="center">Thymosin beta 4, X-linked(TMSB4X)</td>
+<td align="char" char=".">24.7</td>
+<td align="char" char=".">4.4</td>
+<td align="char" char=".">-1.4</td>
+<td align="center">Multiple functions: actin sequestration and neuroprotection following traumatic brain injury protection.[<xref ref-type="bibr" rid="cit0029">29</xref>-<xref ref-type="bibr" rid="cit0031">31</xref>]</td>
+</tr>
+<tr>
+<td align="center">H2A histone family, member Z (H2AFZ)</td>
+<td align="char" char=".">26.3</td>
+<td align="char" char=".">11.0</td>
+<td align="char" char=".">1.4</td>
+<td align="center">Histone Protein Subunit</td>
+</tr>
+<tr>
+<td align="center">LLP homolog (LLPH)</td>
+<td align="char" char=".">5.1</td>
+<td align="char" char=".">17.8</td>
+<td align="char" char=".">1.3</td>
+<td align="center">Long-term synaptic facilitation (Aplysia)[<xref ref-type="bibr" rid="cit0032">32</xref>, <xref ref-type="bibr" rid="cit0033">33</xref>]</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<fig id="f0001">
+<label>Figure 1</label>
+<caption><title>Electron microscopy of exosome preparations. SS and Toxo enriched exosome samples were processed and stained with anti-CD63 to revealCD63 positive extracellular vesicles of approximately 80-90nm, the correct dimensions for exosomes</title></caption>
+<graphic xlink:href="22484-103832-1-ED_F0001.jpg"/>
+</fig>
+<p>Interestingly, our microarray analysis also highlighted the potential presence of ribosomes in our exosome preparation. It is known that the centrifugal method of exosome isolation has these issues. We do not feel that this negatively impacts the findings we report today. However the ribosomes presence will need to be addressed before investigating function and mechanism of the exosomes. Also of note, it appears the exosome contents are not just a representation of the transcriptome of the cell, as the mRNA species representation ratios, comparing Toxo to SS cells, in exosomes are different from the same comparison using the transcriptome of the whole cell. For example for exosomes harvested 24 hours post infection Metallothionein 2A is represented at 47.49-fold greater concentration in Toxo exosomes than SS exosomes, while whole cell expression of the same gene is only 0.89-fold (<xref ref-type="table" rid="t0001">Table 1</xref>). This suggests that Toxoplasma infection and Serum Starvation results in production of unique exosomes and is not just mirroring cell transcription. It is known that Toxoplasma infection has great influence on cellular transcription [<xref ref-type="bibr" rid="cit0034">34</xref>-<xref ref-type="bibr" rid="cit0036">36</xref>], but this is the first description of production of specific exosome contents. It is interesting to note several of the selected highly represented mRNA in exosomes from Toxoplasma-infected cells have been described in the literature as having neurologic roles, Eukaryotic translation elongation factor 1 alpha 1-autism association, Thymosin beta 4 &#x2013; provides neuroprotection following traumatic brain injury, LPP-homolog &#x2013; reported to promote synapse development, and Rab-13 &#x2013;promotes neurite growth and development [<xref ref-type="bibr" rid="cit0023">23</xref>, <xref ref-type="bibr" rid="cit0026">26</xref>, <xref ref-type="bibr" rid="cit0030">30</xref>-<xref ref-type="bibr" rid="cit0033">33</xref>, <xref ref-type="bibr" rid="cit0037">37</xref>]. Of the mRNA Chosen for closer analysis several had notable differences between the 24 and 72 hour time point. For example SET nuclear oncogene, RNA, U1 small nuclear 1, and Thymosin beta 4, X-linked were all highly represented in the 72 hour time point and less at the 24 hour time point. And LLP homolog was more highly represented at the 24 hour time point than at the 72 hour time point.</p>
+<p>PCR was used to confirm several representative mRNA (<xref ref-type="fig" rid="f0002">Figure-2</xref>). A strong signal was detected within the Toxo exosomes and little to no signal in SS exosomes for all mRNA primer pairs that produced any signal, including: MTH2A, SEC61G, SET Oncogene, TMSB4X, and Rab-13. This data strongly confirmed the microarray findings.</p>
+<fig id="f0002">
+<label>Figure 2</label>
+<caption><title>To confirm microarray dataPCR analysis was performed representative highly represented genes in Toxo compared to SS exosomes. cDNA from two experimental replicates of SS and Toxo exosome RNA preparations was used to confirm the presence of mRNA transcript for Metallothionein 2A(MTH2A), Protein transport protein Sec61 subunit gamma (Sec61G), SET nuclear oncogene (SET), Thymosin beta 4, X-linked (TMSB4X), and Rab 13. (Please see Supplemental Data for primer sets.) The ethidium bromide treated PCR products were run on a 2% agarose gel and visualized with UV light. Bands of the expected base-pair size are present for these representative mRNA in the Toxoplasma infected exosomes and are absent from the exosomes of the SS cells except for MTH2A, which shows limited expression in one of the SS samples</title></caption>
+<graphic xlink:href="22484-103832-1-ED_F0002.jpg"/>
+</fig>
+<p>To ensure full length mRNA transcript was present in the exosomes and not just fragmented RNA, we performed PCR for the full length Rab13 mRNA. Primers for full length Rab13 mRNA were chosen from NCBI Reference Sequence: NM_002870.2 spanning the mRNA sequence from base pair 111 to 1086, giving an expected PCR product size of 975bp. While the PCR reaction was not perfectly clean, showing a smear of smaller products, a distinct band of the expected size is clearly visible just below the 1000bp marker (<xref ref-type="fig" rid="f0003">Figure 3</xref>). Indicating that full length mRNA is present in Toxo exosomes.</p>
+<fig id="f0003">
+<label>Figure 3</label>
+<caption><title>PCR analysis of Rab13 mRNA in Toxo compared to SS exosomes confirmed the presence of full length transcript in exosomes from Toxoplasma infected exosomes (TOXO) and not in serum starved exosomes (SS). PCR was performed on cDNA made from SS and Toxo exosome RNA preparations with primers that were close to full length mRNA and still maintain specificity giving an expected product size of 976 bp. Red arrows indicates location of the 100, 500, and 1000bp markers. A band of the expected 976 bp size for Rab13 can clearly be seen in the exosomes from Toxoplasma infected cells and not serum starved. Also present as a positive control is the 200bp Rab13 PCR product that was used to confirm the micro RNA data</title></caption>
+<graphic xlink:href="5252-11228-1-ED_F0003.jpg"/>
+</fig>
+<p>For miRNA detection, we used the Affymetrix microRNA Genechip &#x00A9; with Genisphere FlashTag &#x00A9;. Because of the high homology of miRNA, the chip returned positive expression data in multiple species. We restricted our analysis to human miRNAs on the chip (Raw data available in Supplemental data File 4). The high interspecies homology raises the possibility of bovine serum exosome contamination which was not an issue with the human mRNA data.</p>
+<p>Generally, the enrichment of specific species of miRNA in exosomes was less than seen in the mRNA data with the greatest difference being 10.8-fold for miRNA compared to 130.5-fold for mRNA. Furthermore, compared to whole cell lysates (Toxo/SS) the exosome contents (Toxo/SS) are enriched and not a reflection of cytoplasmic miRNA levels (<xref ref-type="table" rid="t0002">Table 2</xref>). A general trend is difficult to ascertain from the miRNA data, because the individual miRNA have been associated with seemingly opposing functions. Forexample miR-125b has been reported to cause apoptosis of cancer cells on one hand and confer a chemoresistant profile on the other [<xref ref-type="bibr" rid="cit0038">38</xref>-<xref ref-type="bibr" rid="cit0040">40</xref>]. However, many of the miRNA species detected regulate cell proliferation and are associated with a variety cancers including: miR-92a, miR-125b, miR-125a-5p, miR-503, and miR-99a-star. Interestingly, one of the most enriched species of miRNA, miR-23b, which is enriched 10.8-fold at the 24 hour time point in Toxo exosomes, plays an anti-inflammatory role causing the down regulation of IL-17 production and response [<xref ref-type="bibr" rid="cit0041">41</xref>].</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Exosomal miRNA expression comparing exosomal miRNA at 24 and 72 hours vs whole cell lysate expression. Values are reported as fold-expression Toxo/SS.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center" rowspan="2">miRNA</th>
+<th align="center" colspan="2">Exosomes Fold-Expression Toxo/SS</th>
+<th align="center">Whole cell Fold-Expression Toxo/SS</th>
+<th align="center">Identified Function</th>
+</tr>
+<tr>
+<th align="center">72 Hours</th>
+<th align="center">24 hours</th>
+<th align="center">24 hours</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">miR-23b</td>
+<td align="char" char=".">4.6</td>
+<td align="char" char=".">10.8</td>
+<td align="char" char=".">-1.1</td>
+<td align="center">Cytoskeletal rearrangements and IL-17 regulation [<xref ref-type="bibr" rid="cit0041">41</xref>, <xref ref-type="bibr" rid="cit0042">42</xref>]</td>
+</tr>
+<tr>
+<td align="center">miR-92a</td>
+<td align="char" char=".">7.5</td>
+<td align="char" char=".">8.7</td>
+<td align="char" char=".">1.5</td>
+<td align="center">Regulator of apoptosis. Associated with many cancers. [<xref ref-type="bibr" rid="cit0043">43</xref>-<xref ref-type="bibr" rid="cit0047">47</xref>]</td>
+</tr>
+<tr>
+<td align="center">miR-595</td>
+<td align="char" char=".">1.3</td>
+<td align="char" char=".">7.3</td>
+<td align="char" char=".">-2.2</td>
+<td align="center">Upregulated in quiescence and mandibular prognathism [<xref ref-type="bibr" rid="cit0048">48</xref>, <xref ref-type="bibr" rid="cit0049">49</xref>]</td>
+</tr>
+<tr>
+<td align="center">miR-125b</td>
+<td align="char" char=".">6.5</td>
+<td align="char" char=".">7.0</td>
+<td align="char" char=".">-1.4</td>
+<td align="center">Regulates cell survival. Associated with many cancers. [<xref ref-type="bibr" rid="cit0038">38</xref>-<xref ref-type="bibr" rid="cit0040">40</xref>, <xref ref-type="bibr" rid="cit0050">50</xref>]</td>
+</tr>
+<tr>
+<td align="center">miR-199a-3p</td>
+<td align="char" char=".">3.3</td>
+<td align="char" char=".">7.0</td>
+<td align="char" char=".">-1.3</td>
+<td align="center">Cytoskeletal remodeling, motility and metastasis.[<xref ref-type="bibr" rid="cit0042">42</xref>]</td>
+</tr>
+<tr>
+<td align="center">miR-125a-5p</td>
+<td align="char" char=".">2.3</td>
+<td align="char" char=".">6.5</td>
+<td align="char" char=".">-1.4</td>
+<td align="center">Activates apoptosis via p53 and other oncogenes (ERBB2).[<xref ref-type="bibr" rid="cit0051">51</xref>, <xref ref-type="bibr" rid="cit0052">52</xref>]</td>
+</tr>
+<tr>
+<td align="center">miR-503</td>
+<td align="char" char=".">1.3</td>
+<td align="char" char=".">5.8</td>
+<td align="char" char=".">-1.2</td>
+<td align="center">Inhibits tumor angiogenesis and growth.[<xref ref-type="bibr" rid="cit0053">53</xref>]</td>
+</tr>
+<tr>
+<td align="center">miR-320d</td>
+<td align="char" char=".">4.5</td>
+<td align="char" char=".">5.7</td>
+<td align="char" char=".">-1.3</td>
+<td align="center">Inhibits HSV induced Kaposi sarcoma Herpes Virus (HHV-8) mediated proliferation by inhibiting Replication and Transcription Activator (RTA).[<xref ref-type="bibr" rid="cit0054">54</xref>]</td>
+</tr>
+<tr>
+<td align="center">miR-1183</td>
+<td align="char" char=".">1.9</td>
+<td align="char" char=".">5.6</td>
+<td align="char" char=".">1.1</td>
+<td align="center">unknown</td>
+</tr>
+<tr>
+<td align="center">miR-99a-star</td>
+<td align="char" char=".">3.2</td>
+<td align="char" char=".">5.4</td>
+<td align="char" char=".">1.5</td>
+<td align="center">Inhibits cell proliferation. [<xref ref-type="bibr" rid="cit0055">55</xref>, <xref ref-type="bibr" rid="cit0056">56</xref>]</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion:</title>
+<p>The data we present is important because it shows a new mechanism for Toxoplasma pathogenesis is possible. Exosomes from infected cells could attach and deliver their contents to uninfected cells, therefore causing the function of uninfected cells to be altered by the addition of the exosome contents. It is clear from RT-PCR that full length transcripts of mRNA are present, protected inside of exosomes even after strong nuclease treatment. Full length mRNA transcripts of neurologically active proteins we report here could alter brain chemistry to the point of behavioral changes. This proposed mechanism would make the exact location of the infected cells less important, as the effect would be spread by the secretion of exosomes from infected cells throughout the brain. If this mechanism is experimentally proven, Toxoplasma could join the ranks of protozoan pathogens that manipulate the host using exosomes, such as:<italic>Trichomonas vaginalis</italic> that produces exosomes that deliver their contents to host cells and modulate host cell immune responses and the parasite&#x2019;s adherence to host cells [<xref ref-type="bibr" rid="cit0013">13</xref>]; Leishmania sp. producing its own exosomes that influence macrophages to secrete of Interleukin-8, necessary to promote infection [<xref ref-type="bibr" rid="cit0014">14</xref>]; and <italic>Plasmodium falciparum</italic> which has recently been shown to produce exosomes to exchange genetic material such as drug resistance genes [<xref ref-type="bibr" rid="cit0012">12</xref>]. However, unlike the above listed Protozoans, Toxoplasma does not appear to be releasing exosomes containing its own genetic material.</p>
+<p>Here we have shown exosomes are produced by Toxoplasma infected HFF, full length mRNA transcript is present, and that exosome RNA contents are not just reflecting a sample of cytoplasmic RNA. Furthermore, RNA from Toxoplasma-infected cell exosomes are distinct from RNA from exosomes produced by serum starved cells. Indeed, the mRNA microarray data from 24 and 72 hour post infection time points produced similar results, but not identical, providing further support for the validity of the method and experimental findings. Among the most highly represented mRNA in exosomes from Toxoplasma-infected cells were four mRNA for proteins that have been previously reported to have neurologic activity; Eukaryotic translation elongation factor 1 alpha 1, Thymosin beta 4, LPP-homolog, and Rab-13. Perhaps adding to the importance of the data is the fact that these exosomes were created by fibroblasts and not neurons, which might be expected to more readily produce significant amounts of neurologically relevant mRNA.</p>
+<p>Expression data for miRNA is more difficult to interpret without direct physical experimentation to determine the specific effects, due to many miRNA species having seemingly opposite expression profiles in similar pathologic states: miR-125b reported to cause apoptosis of cancer cells on one hand and conferring a chemoresitant profile to cancer cells on the other [<xref ref-type="bibr" rid="cit0038">38</xref>-<xref ref-type="bibr" rid="cit0040">40</xref>]. However, the role of one miRNA seems resolute. miR-23b is an anti-inflammatory mediator that suppresses IL-17 production and response. While it may be intended to ameliorate immune mediated pathology, suppression of the inflammatory IL-17 response is also likely to aid in the infection process, which would be a similar function reported for Leishmainia sp. [<xref ref-type="bibr" rid="cit0014">14</xref>].</p>
+<p>The exact impact exosomes from Toxoplasma-infected cells may have on the pathogenesis of Toxoplasma cannot be certain without direct experimentation. However, these data certainly raise the possibility that neurologic effects of Toxoplasma may be, in part, impacted by production of RNA-laden exosomes we described here. It becomes attractive to conjecture that the Toxoplasma parasite could be exerting influence over the exact content of exosomes to promote its own survival. However, much more study needs to be done before such a conclusion could be made. Indeed, little is known about many of the fundamental mechanisms of exosome production. Among the fundamental questions that beckon for further study are: How is the production of exosomes regulated? How is RNA loaded into exosomes? and How does the cell specify which RNA are loaded? Our future studies will focus on these fundamental aspects of exosome production.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgments</title>
+<p>Special Thanks to Jan L&#x04E7;tval, MD, PhD for gracious collaboration and to Daniel Beiting, PhD, for invaluable technical support and supplying the HFF and Prugniaud strain of <italic>Toxoplasma gondii</italic> stocks. Kentucky College of Osteopathic Medicine was the sole provider of funding for these studies. And Garred R. Cline OMSIV for assistance in the laboratory.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Berenreiterova</surname>, <given-names>M.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>The distribution of Toxoplasma gondii cysts in the brain of a mouse with latent toxoplasmosis: implications for the behavioral manipulation hypothesis</article-title>. <source>PLoS One</source>, <year>2011</year>. <volume>6</volume>(<issue>12</issue>): p. <fpage>e28925</fpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Di Cristina</surname>, <given-names>M.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Temporal and spatial distribution of Toxoplasma gondii differentiation into Bradyzoites and tissue cyst formation in vivo</article-title>. <source>Infect Immun</source>, <year>2008</year>. <volume>76</volume>(<issue>8</issue>): p. <fpage>3491</fpage>-<lpage>501</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kannan</surname>, <given-names>G.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Toxoplasma gondii strain-dependent effects on mouse behaviour</article-title>. <source>Folia parasitologica</source>, <year>2010</year>. <volume>57</volume>(<issue>2</issue>): p. <fpage>151</fpage>-<lpage>155</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>da Silva</surname>, <given-names>R.C.</given-names></string-name> and <string-name><given-names>H.</given-names> <surname>Langoni</surname></string-name></person-group>, <article-title>Toxoplasma gondii: host-parasite interaction and behavior manipulation</article-title>. <source>Parasitology research</source>, <year>2009</year>. <volume>105</volume>(<issue>4</issue>): p. <fpage>893</fpage>-<lpage>898</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Webster</surname>, <given-names>J.P.</given-names></string-name></person-group>, <article-title>The effect of Toxoplasma gondii on animal behavior: playing cat and mouse</article-title>. <source>Schizophrenia bulletin</source>, <year>2007</year>. <volume>33</volume>(<issue>3</issue>): p. <fpage>752</fpage>-<lpage>756</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vyas</surname>, <given-names>A.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Behavioral changes induced by Toxoplasma infection of rodents are highly specific to aversion of cat odors</article-title>. <source>Proceedings of the National Academy of Sciences of the United States of America</source>, <year>2007</year>. <volume>104</volume>(<issue>15</issue>): p. <fpage>6442</fpage>-<lpage>6447</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vyas</surname>, <given-names>A.</given-names></string-name>, <string-name><given-names>S.K.</given-names> <surname>Kim</surname></string-name>, and <string-name><given-names>R.M.</given-names> <surname>Sapolsky</surname></string-name></person-group>, <article-title>The effects of toxoplasma infection on rodent behavior are dependent on dose of the stimulus</article-title>. <source>Neuroscience</source>, <year>2007</year>. <volume>148</volume>(<issue>2</issue>): p. <fpage>342</fpage>-<lpage>348</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Flegr</surname>, <given-names>J.</given-names></string-name></person-group>, <article-title>Influence of latent Toxoplasma infection on human personality, physiology and morphology: pros and cons of the Toxoplasma-human model in studying the manipulation hypothesis</article-title>. <source>The Journal of experimental biology</source>, <year>2013</year>. <volume>216</volume>(<issue>Pt 1</issue>): p. <fpage>127</fpage>-<lpage>133</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Arias</surname>, <given-names>I.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Infectious agents associated with schizophrenia: a meta-analysis</article-title>. <source>Schizophr Res</source>, <year>2012</year>. <volume>136</volume>(<issue>1-3</issue>): p. <fpage>128</fpage>-<lpage>36</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Torrey</surname>, <given-names>E.F.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Antibodies to Toxoplasma gondii in patients with schizophrenia: a meta-analysis</article-title>. <source>Schizophr Bull</source>, <year>2007</year>. <volume>33</volume>(<issue>3</issue>): p. <fpage>729</fpage>-<lpage>36</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>El-Sahn</surname>, <given-names>A.A.</given-names></string-name>, <string-name><given-names>H.Z.</given-names> <surname>Shatat</surname></string-name>, and <string-name><given-names>E.M.</given-names> <surname>Ghitany</surname></string-name></person-group>, <article-title>Seropositivity of toxoplasmosis in patients with schizophrenia</article-title>. <source>J Egypt Public Health Assoc</source>, <year>2005</year>. <volume>80</volume>(<issue>5-6</issue>): p. <fpage>509</fpage>-<lpage>24</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Regev-Rudzki</surname>, <given-names>N.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Cell-Cell Communication between Malaria-Infected Red Blood Cells via Exosome-like Vesicles</article-title>. <source>Cell</source>, <year>2013</year>. <volume>153</volume>(<issue>5</issue>): p. <fpage>1120</fpage>-<lpage>1133</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Twu</surname>, <given-names>O.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Trichomonas vaginalis Exosomes Deliver Cargo to Host Cells and Mediate HostratioParasite Interactions</article-title>. <source>PLoS Pathog</source>, <year>2013</year>. <volume>9</volume>(<issue>7</issue>): p. <fpage>e1003482</fpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Silverman</surname>, <given-names>J.M.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>An exosome-based secretion pathway is responsible for protein export from Leishmania and communication with macrophages</article-title>. <source>J Cell Sci</source>, <year>2010</year>. <volume>123</volume>(<issue>Pt 6</issue>): p. <fpage>842</fpage>-<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bhatnagar</surname>, <given-names>S.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Exosomes released from macrophages infected with intracellular pathogens stimulate a proinflammatory response in vitro and in vivo</article-title>. <source>Blood</source>, <year>2007</year>. <volume>110</volume>(<issue>9</issue>): p. <fpage>3234</fpage>-<lpage>44</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Meckes</surname>, <given-names>D.G.</given-names>,<suffix>Jr.</suffix></string-name>, <etal>et al</etal></person-group>., <article-title>Modulation of B-cell exosome proteins by gamma herpesvirus infection</article-title>. <source>Proc Natl Acad Sci U S A</source>, <year>2013</year>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sirois</surname>, <given-names>I.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Caspase-3-dependent export of TCTP: a novel pathway for antiapoptotic intercellular communication</article-title>. <source>Cell Death Differ</source>, <year>2011</year>. <volume>18</volume>(<issue>3</issue>): p. <fpage>549</fpage>-<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lasser</surname>, <given-names>C.</given-names></string-name>, <string-name><given-names>M.</given-names> <surname>Eldh</surname></string-name>, and <string-name><given-names>J.</given-names> <surname>Lotvall</surname></string-name></person-group>, <article-title>Isolation and characterization of RNA-containing exosomes</article-title>. <source>J Vis Exp</source>, <volume>2012</volume>(<issue>59</issue>): p. <fpage>e3037</fpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Scearce</surname>, <given-names>L.M.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Functional genomics of the endocrine pancreas: the pancreas clone set and PancChip, new resources for diabetes research</article-title>. <source>Diabetes</source>, <year>2002</year>. <volume>51</volume>(<issue>7</issue>): p. <fpage>1997</fpage>-<lpage>2004</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jin</surname>, <given-names>R.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Metallothionein 2A expression is associated with cell proliferation in breast cancer</article-title>. <source>Carcinogenesis</source>, <year>2002</year>. <volume>23</volume>(<issue>1</issue>): p. <fpage>81</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Laghaei</surname>, <given-names>R.</given-names></string-name>, <string-name><given-names>D.G.</given-names> <surname>Evans</surname></string-name>, and <string-name><given-names>R.D.</given-names> <surname>Coalson</surname></string-name></person-group>, <article-title>Metal binding sites of human H-chain ferritin and iron transport mechanism to the ferroxidase sites: A molecular dynamics simulation study</article-title>. <source>Proteins</source>, <year>2013</year>. <volume>81</volume>(<issue>6</issue>): p. <fpage>1042</fpage>-<lpage>50</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Blanch</surname>, <given-names>A.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Eukaryotic Translation Elongation Factor 1-Alpha 1 Inhibits p53 and p73 Dependent Apoptosis and Chemotherapy Sensitivity</article-title>. <source>PLoS One</source>, <year>2013</year>. <volume>8</volume>(<issue>6</issue>): p. <fpage>e66436</fpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tsai</surname>, <given-names>N.P.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Multiple autism-linked genes mediate synapse elimination via proteasomal degradation of a synaptic scaffold PSD-95</article-title>. <source>Cell</source>, <year>2012</year>. <volume>151</volume>(<issue>7</issue>): p. <fpage>1581</fpage>-<lpage>94</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kelkar</surname>, <given-names>A.</given-names></string-name> and <string-name><given-names>B.</given-names> <surname>Dobberstein</surname></string-name></person-group>, <article-title>Sec61beta, a subunit of the Sec61 protein translocation channel at the endoplasmic reticulum, is involved in the transport of Gurken to the plasma membrane</article-title>. <source>BMC Cell Biol</source>, <year>2009</year>. <volume>10</volume>: p. <fpage>11</fpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sakane</surname>, <given-names>A.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Rab13 small G protein and junctional Rab13-binding protein (JRAB) orchestrate actin cytoskeletal organization during epithelial junctional development</article-title>. <source>J Biol Chem</source>, <year>2012</year>. <volume>287</volume>(<issue>51</issue>): p. <fpage>42455</fpage>-<lpage>68</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sakane</surname>, <given-names>A.</given-names></string-name>, <string-name><given-names>K.</given-names> <surname>Honda</surname></string-name>, and <string-name><given-names>T.</given-names> <surname>Sasaki</surname></string-name></person-group>, <article-title>Rab13 regulates neurite outgrowth in PC12 cells through its effector protein, JRAB/MICAL-L2</article-title>. <source>Mol Cell Biol</source>, <year>2010</year>. <volume>30</volume>(<issue>4</issue>): p. <fpage>1077</fpage>-<lpage>87</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><label>27.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Adachi</surname>, <given-names>Y.</given-names></string-name>, <string-name><given-names>G.N.</given-names> <surname>Pavlakis</surname></string-name>, and <string-name><given-names>T.D.</given-names> <surname>Copeland</surname></string-name></person-group>, <article-title>Identification and characterization of SET, a nuclear phosphoprotein encoded by the translocation break point in acute undifferentiated leukemia</article-title>. <source>J Biol Chem</source>, <year>1994</year>. <volume>269</volume>(<issue>3</issue>): p. <fpage>2258</fpage>-<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><label>28.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lam</surname>, <given-names>B.D.</given-names></string-name>, <string-name><given-names>E.C.</given-names> <surname>Anthony</surname></string-name>, and <string-name><given-names>P.L.</given-names> <surname>Hordijk</surname></string-name></person-group>, <article-title>Cytoplasmic targeting of the proto-oncogene SET promotes cell spreading and migration</article-title>. <source>FEBS Lett</source>, <year>2013</year>. <volume>587</volume>(<issue>2</issue>): p. <fpage>111</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0029"><label>29.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Jeon</surname>, <given-names>B.J.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Thymosin beta-4 promotes mesenchymal stem cell proliferation via an interleukin-8-dependent mechanism</article-title>. <source>Exp Cell Res</source>, <year>2013</year>.</mixed-citation></ref>
+<ref id="cit0030"><label>30.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Xiong</surname>, <given-names>Y.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Neuroprotective and neurorestorative effects of thymosin beta4 treatment initiated 6 hours after traumatic brain injury in rats</article-title>. <source>J Neurosurg</source>, <year>2012</year>. <volume>116</volume>(<issue>5</issue>): p. <fpage>1081</fpage>-<lpage>92</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><label>31.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Xiong</surname>, <given-names>Y.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Neuroprotective and neurorestorative effects of thymosin beta4 treatment following experimental traumatic brain injury</article-title>. <source>Ann N Y Acad Sci</source>, <year>2012</year>. <volume>1270</volume>: p. <fpage>51</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0032"><label>32.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eckel-Mahan</surname>, <given-names>K.L.</given-names></string-name> and <string-name><given-names>D.R.</given-names> <surname>Storm</surname></string-name></person-group>, <article-title>Rookie snail protein LAPS veteran C/EBP: net transcriptional proceeds for long-term facilitation</article-title>. <source>Neuron</source>, <year>2006</year>. <volume>49</volume>(<issue>5</issue>): p. <fpage>645</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0033"><label>33.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kim</surname>, <given-names>H.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Identification of nuclear/nucleolar localization signal in Aplysia learning associated protein of slug with a molecular mass of 18 kDa homologous protein</article-title>. <source>Neurosci Lett</source>, <year>2003</year>. <volume>343</volume>(<issue>2</issue>): p. <fpage>134</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0034"><label>34.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ong</surname>, <given-names>Y.C.</given-names></string-name>, <string-name><given-names>J.P.</given-names> <surname>Boyle</surname></string-name>, and <string-name><given-names>J.C.</given-names> <surname>Boothroyd</surname></string-name></person-group>, <article-title>Strain-dependent host transcriptional responses to Toxoplasma infection are largely conserved in mammalian and avian hosts</article-title>. <source>PLoS One</source>, <year>2011</year>. <volume>6</volume>(<issue>10</issue>): p. <fpage>e26369</fpage>.</mixed-citation></ref>
+<ref id="cit0035"><label>35.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zeiner</surname>, <given-names>G.M.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Toxoplasma gondii infection specifically increases the levels of key host microRNAs</article-title>. <source>PLoS One</source>, <year>2010</year>. <volume>5</volume>(<issue>1</issue>): p. <fpage>e8742</fpage>.</mixed-citation></ref>
+<ref id="cit0036"><label>36.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chaussabel</surname>, <given-names>D.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Unique gene expression profiles of human macrophages and dendritic cells to phylogenetically distinct parasites</article-title>. <source>Blood</source>, <year>2003</year>. <volume>102</volume>(<issue>2</issue>): p. <fpage>672</fpage>-<lpage>81</lpage>.</mixed-citation></ref>
+<ref id="cit0037"><label>37.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ma</surname>, <given-names>X.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Dysbindin-1, a schizophrenia-related protein, facilitates neurite outgrowth by promoting the transcriptional activity of p53</article-title>. <source>Mol Psychiatry</source>, <year>2011</year>. <volume>16</volume>(<issue>11</issue>): p. <fpage>1105</fpage>-<lpage>16</lpage>.</mixed-citation></ref>
+<ref id="cit0038"><label>38.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Wang</surname>, <given-names>H.J.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>MiR-125b regulates side population in breast cancer and confers a chemoresistant phenotype</article-title>. <source>J Cell Biochem</source>, <year>2013</year>.</mixed-citation></ref>
+<ref id="cit0039"><label>39.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cui</surname>, <given-names>F.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>MiR-125b inhibits tumor growth and promotes apoptosis of cervical cancer cells by targeting phosphoinositide 3-kinase catalytic subunit delta</article-title>. <source>Cell Physiol Biochem</source>, <year>2012</year>. <volume>30</volume>(<issue>5</issue>): p. <fpage>1310</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0040"><label>40.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Glud</surname>, <given-names>M.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>MicroRNA miR-125b induces senescence in human melanoma cells</article-title>. <source>Melanoma Res</source>, <year>2011</year>. <volume>21</volume>(<issue>3</issue>): p. <fpage>253</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0041"><label>41.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zhu</surname>, <given-names>S.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>The microRNA miR-23b suppresses IL-17-associated autoimmune inflammation by targeting TAB2, TAB3 and IKK-alpha</article-title>. <source>Nat Med</source>, <year>2012</year>. <volume>18</volume>(<issue>7</issue>): p. <fpage>1077</fpage>-<lpage>86</lpage>.</mixed-citation></ref>
+<ref id="cit0042"><label>42.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pellegrino</surname>, <given-names>L.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>miR-23b regulates cytoskeletal remodeling, motility and metastasis by directly targeting multiple transcripts</article-title>. <source>Nucleic Acids Res</source>, <year>2013</year>. <volume>41</volume>(<issue>10</issue>): p. <fpage>5400</fpage>-<lpage>5412</lpage>.</mixed-citation></ref>
+<ref id="cit0043"><label>43.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Torres</surname>, <given-names>A.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Diagnostic and prognostic significance of miRNA signatures in tissues and plasma of endometrioid endometrial carcinoma patients</article-title>. <source>Int J Cancer</source>, <year>2013</year>. <volume>132</volume>(<issue>7</issue>): p. <fpage>1633</fpage>-<lpage>45</lpage>.</mixed-citation></ref>
+<ref id="cit0044"><label>44.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ohyagi-Hara</surname>, <given-names>C.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>miR-92a inhibits peritoneal dissemination of ovarian cancer cells by inhibiting integrin alpha5 expression</article-title>. <source>Am J Pathol</source>, <year>2013</year>. <volume>182</volume>(<issue>5</issue>): p. <fpage>1876</fpage>-<lpage>89</lpage>.</mixed-citation></ref>
+<ref id="cit0045"><label>45.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lai</surname>, <given-names>L.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>MicroRNA-92a negatively regulates Toll-like receptor (TLR)-triggered inflammatory response in macrophages by targeting MKK4 kinase</article-title>. <source>J Biol Chem</source>, <year>2013</year>. <volume>288</volume>(<issue>11</issue>): p. <fpage>7956</fpage>-<lpage>67</lpage>.</mixed-citation></ref>
+<ref id="cit0046"><label>46.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yoshizawa</surname>, <given-names>S.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Downregulated plasma miR-92a levels have clinical impact on multiple myeloma and related disorders</article-title>. <source>Blood Cancer J</source>, <year>2012</year>. <volume>2</volume>(<issue>1</issue>): p. <fpage>e53</fpage>.</mixed-citation></ref>
+<ref id="cit0047"><label>47.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Niu</surname>, <given-names>H.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>miR-92a is a critical regulator of the apoptosis pathway in glioblastoma with inverse expression of BCL2L11</article-title>. <source>Oncol Rep</source>, <year>2012</year>. <volume>28</volume>(<issue>5</issue>): p. <fpage>1771</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0048"><label>48.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Gu</surname>, <given-names>Y.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Serum microRNAs as potential biomarkers of mandibular prognathism</article-title>. <source>Oral Dis</source>, <year>2013</year>.</mixed-citation></ref>
+<ref id="cit0049"><label>49.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Maes</surname>, <given-names>O.C.</given-names></string-name>, <string-name><given-names>H.</given-names> <surname>Sarojini</surname></string-name>, and <string-name><given-names>E.</given-names> <surname>Wang</surname></string-name></person-group>, <article-title>Stepwise up-regulation of microRNA expression levels from replicating to reversible and irreversible growth arrest states in WI-38 human fibroblasts</article-title>. <source>J Cell Physiol</source>, <year>2009</year>. <volume>221</volume>(<issue>1</issue>): p. <fpage>109</fpage>-<lpage>19</lpage>.</mixed-citation></ref>
+<ref id="cit0050"><label>50.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kappelmann</surname>, <given-names>M.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>MicroRNA miR-125b controls melanoma progression by direct regulation of c-Jun protein expression</article-title>. <source>Oncogene</source>, <year>2013</year>. <volume>32</volume>(<issue>24</issue>): p. <fpage>2984</fpage>-<lpage>91</lpage>.</mixed-citation></ref>
+<ref id="cit0051"><label>51.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nishida</surname>, <given-names>N.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>MicroRNA-125a-5p is an independent prognostic factor in gastric cancer and inhibits the proliferation of human gastric cancer cells in combination with trastuzumab</article-title>. <source>Clin Cancer Res</source>, <year>2011</year>. <volume>17</volume>(<issue>9</issue>): p. <fpage>2725</fpage>-<lpage>33</lpage>.</mixed-citation></ref>
+<ref id="cit0052"><label>52.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jiang</surname>, <given-names>L.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>MicroRNA HSA-miR-125a-5p induces apoptosis by activating p53 in lung cancer cells</article-title>. <source>Exp Lung Res</source>, <year>2011</year>. <volume>37</volume>(<issue>7</issue>): p. <fpage>387</fpage>-<lpage>98</lpage>.</mixed-citation></ref>
+<ref id="cit0053"><label>53.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zhou</surname>, <given-names>B.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>MicroRNA-503 targets FGF2 and VEGFA and inhibits tumor angiogenesis and growth</article-title>. <source>Cancer Lett</source>, <year>2013</year>. <volume>333</volume>(<issue>2</issue>): p. <fpage>159</fpage>-<lpage>69</lpage>.</mixed-citation></ref>
+<ref id="cit0054"><label>54.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yan</surname>, <given-names>Q.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Cellular microRNAs 498 and 320d regulate herpes simplex virus 1 induction of Kaposi&#x2019;s sarcoma-associated herpesvirus lytic replication by targeting RTA</article-title>. <source>PLoS One</source>, <year>2013</year>. <volume>8</volume>(<issue>2</issue>): p. <fpage>e55832</fpage>.</mixed-citation></ref>
+<ref id="cit0055"><label>55.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sun</surname>, <given-names>D.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>miR-99 family of MicroRNAs suppresses the expression of prostate-specific antigen and prostate cancer cell proliferation</article-title>. <source>Cancer Res</source>, <year>2011</year>. <volume>71</volume>(<issue>4</issue>): p. <fpage>1313</fpage>-<lpage>24</lpage>.</mixed-citation></ref>
+<ref id="cit0056"><label>56.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Li</surname>, <given-names>D.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>MicroRNA-99a inhibits hepatocellular carcinoma growth and correlates with prognosis of patients with hepatocellular carcinoma</article-title>. <source>J Biol Chem</source>, <year>2011</year>. <volume>286</volume>(<issue>42</issue>): p. <fpage>36677</fpage>-<lpage>85</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

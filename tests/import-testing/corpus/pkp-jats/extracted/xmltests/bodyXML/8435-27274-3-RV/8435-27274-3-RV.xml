@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">8435-27274-3-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Chlamydophila psittaci in birds of prey, Sweden</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Blomqvist</surname>
+<given-names initials="M.">Maria</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Christerson</surname>
+<given-names initials="L.">Linus</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Waldenstr&#x00F6;m</surname>
+<given-names initials="J.">Jonas</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Lindberg</surname>
+<given-names initials="P.">Peter</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Helander</surname>
+<given-names initials="B.">Bj&#x00F6;rn</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Gunnarsson</surname>
+<given-names initials="G.">Gunnar</given-names>
+</name>
+<xref ref-type="aff" rid="aff0005"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Herrman</surname>
+<given-names initials="B.">Bj&#x00F6;rn</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Olsen</surname>
+<given-names initials="B.">Bj&#x00F6;rn</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Clinical Bacteriology, Department of Medical Sciences, Uppsala University, Uppsala, Sweden,</aff>
+<aff id="aff0002"><sup>2</sup>Section for Zoonotic Ecology and Epidemiology, Linnaeus University, Kalmar, Sweden,</aff>
+<aff id="aff0003"><sup>3</sup>Department of Contaminant Research, Swedish Museum of Natural History, Stockholm, Sweden,</aff>
+<aff id="aff0004"><sup>4</sup>Department of Zoology, Gothenburg University, Gothenburg, Sweden,</aff>
+<aff id="aff0005"><sup>5</sup>Aquatic Biology and Chemistry, Kristianstad University, Kristianstad, Sweden</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">&#x002A;Corresponding author. Address: Department of Clinical Microbiology, Uppsala University Hospital, S-751 85 Uppsala, Sweden. Phone: &#x002B;46186119069 Fax: &#x002B;4618559157 Email: <email>bjorn.herrmann@medsci.uu.se</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><italic>Chlamydophila psittaci</italic> is an intracellular bacterium primarily causing respiratory diseases in birds but may also be transmitted to other animals, including humans. The prevalence of the pathogen in wild birds in Sweden is largely unknown. This study shows a <italic>C. psittaci</italic> prevalence of 1.3&#x0025; in 319 Peregrine Falcons and White-tailed Sea Eagles, vulnerable top-predators in Sweden. 16S rRNA and <italic>ompA</italic> gene analysis showed that novel <italic>Chlamydophila</italic> species, as well as novel <italic>C. psittaci</italic> strains, are to be found among wild birds.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>Chlamydophila psittaci</kwd>
+<kwd>Sweden</kwd>
+<kwd>eagle</kwd>
+<kwd>falcon</kwd>
+<kwd>zoonosis</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="0"/>
+<ref-count count="15"/>
+<page-count count="7"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Free-living birds, including birds of prey, can be a vehicle to spread infections across countries pressing the importance to keep track of the spread of infectious diseases in avian hosts, both emerging and established pathogens. <italic>Chlamydophila psittaci</italic> mainly infects birds but can also be transmitted to humans via contaminated aerosols and cause psittacosis, a respiratory tract infection occasionally with fatal outcome. The bacteria have been studied in free-living birds to some degree but data are still limited and findings in investigated species can not be extrapolated to other species (<xref ref-type="bibr" rid="cit0001">1</xref>). Birds of prey might be especially exposed to pathogenic bacteria as they are selective hunters, often feeding on sick or crippled individuals (<xref ref-type="bibr" rid="cit0002">2</xref>). Reports of chlamydial infections in free-living raptors are rare, especially PCR-based investigations (<xref ref-type="bibr" rid="cit0003">3</xref>). The White-tailed Sea Eagle (<italic>Haliaeetus albicilla)</italic> and the Peregrine Falcon (<italic>Falco peregrinus)</italic> are rare top-predators feeding on other birds e.g. waterfowl and gulls. The two species have small, vulnerable populations on the Scandinavian peninsula and in the Baltic Sea region after facing near extinction in the 20<sup>th</sup> century (<xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0005">5</xref>). Here we present an investigation of the occurrence of <italic>C. psittaci</italic> in Swedish Peregrine Falcons and White-tailed Sea Eagles using 23S rRNA real-time PCR screening and characterization of <italic>C. psittaci</italic> cases by DNA sequencing of the 16S rRNA and outer membrane protein A (<italic>ompA</italic>) genes.</p>
+</sec>
+<sec id="s0002">
+<title>Material and Methods</title>
+<p>Cloacal swab samples were taken from 108 Peregrine Falcon- and 191 White-tailed Sea Eagle nestlings as part of national monitoring programs in the breeding seasons of 2006 and 2007 (<xref ref-type="bibr" rid="cit0002">2</xref>). Using a sterile cotton swab, a cloacal sample was taken from each nestling and immediately put in bacterial transport medium consisting of bacterial freeze medium (Luria broth with phosphate buffered saline containing 4.4&#x0025; glycerol). Samples were also collected in 2003-2006 from 20 fresh corpses of fully-grown White-tailed Sea Eagles submitted to the Swedish Museum of Natural History, Stockholm, for necropsy.</p>
+<p>DNA was purified from the specimens using MagAttract DNA Mini M48 kit on a BioRobot M48 workstation (QIAGEN, Hilden, Germany). The DNA extraction process was repeated on positive samples at a separate laboratory to confirm obtained <italic>ompA</italic> gene sequences.</p>
+<p>Screening was performed using a <italic>Chlamydophila</italic> spp. specific real-time PCR targeting the 23S rRNA gene (<xref ref-type="bibr" rid="cit0006">6</xref>) and was carried out on a LightCycler 2.0 (Roche Diagnostics, Basel, Switzerland). <italic>C. psittaci</italic> strains 6BC (ATCC nr VR-125), and the clinical isolate DC5 were used to evaluate performance of the real-time PCR detection.</p>
+<p>The 16S rRNA gene signature sequence (298 bp) was amplified in a semi-nested PCR (<xref ref-type="bibr" rid="cit0007">7</xref>). Amplification of the 1,101bp <italic>C.&#x00A0;psittaci ompA</italic> gene fragment was performed with a previously described PCR procedure (<xref ref-type="bibr" rid="cit0008">8</xref>). To characterize the <italic>ompA</italic> gene sequence in the eagle nestling a semi-nested PCR amplifying a 488-bp segment was used according to Kaltenboeck <italic>et al</italic>. (<xref ref-type="bibr" rid="cit0009">9</xref>), except that the primers in the first step were 191CHOMP, and CHOMP371 and in the second step the reverse primer was replaced by CHOMP336(.</p>
+<p>After sequencing using BigDye Terminator v3.1 Cycle Sequencing Kit and an ABI PRISM 3130 Genetic Analyzer (Applied Biosystems, Foster City, CA) the data were analyzed using DNA Baser 2.80.0 (HeracleSoftware, Lilienthal, Germany) and BioEdit 7.0.9 (Ibis Therapeutics, Carlsbad, CA). All gene sequences determined in this study were aligned with sequences published in GenBank using ClustalW (August 2010). The <italic>ompA</italic> based phylogenetic tree (<xref ref-type="fig" rid="f0001">Fig. 1</xref>) was constructed in MEGA version 4 with the neighbour-joining method using the TrN&#x002B;G substitution model.</p>
+<fig id="f0001">
+<label>Fig. 1.</label>
+<caption><title>Neighbour-joining phylogenetic analysis of <italic>ompA</italic> gene sequences from <italic>Chlamydiaceae</italic> strains (436-460 bp). GenBank accession numbers are provided for each strain. Specimens found in this study are in boldface. Specimen 63504 represents two Peregrine Falcons specimens that had identical <italic>ompA</italic> gene sequences. Specimen 60194 and N1091 are from two White-tailed Sea Eagles. T &#x003D; type strain. Bootstrap was conducted with 1000 repetitions and all clades with bootstrap values over 50 are marked in boldface.</title></caption>
+<graphic xlink:href="8435-27274-3-RV_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0003">
+<title>Results and Discission</title>
+<p>Four of the 319 raptors (1.3&#x0025;) were found positive for <italic>C. psittaci</italic> with 23S rRNA real-time PCR screening: 2 falcons (1.9&#x0025;) and 2 eagles (1&#x0025;), of which one was from a dead adult and one from a nestling. The two falcon specimens, collected from well separated locations, had identical <italic>C. psittaci</italic> gene sequences. When compared to sequences published in GenBank, the partial 16S rRNA gene sequences (HQ616172) were identical to the type strain 6BC, except at one position in the variable region III. The <italic>ompA</italic> sequences (HQ616169) were novel (represented by specimen 63504, <xref ref-type="fig" rid="f0001">Fig. 1</xref>) and differed at seven of 1024 positions compared to 6BC. The most similar strain, differing at two positions in <italic>ompA</italic>, was <italic>C. psittaci</italic> strain 2806/48 (EU682089), previously found in a feral pigeon in Italy (<xref ref-type="bibr" rid="cit0010">10</xref>).</p>
+<p>The adult White-tailed Sea Eagle (specimen 60194, <xref ref-type="fig" rid="f0001">Fig. 1</xref>) had a 16S rRNA gene sequence (HQ616171) identical to three <italic>C. psittaci</italic> GenBank records, one of them being strain NJ1 (U68419). In contrast the <italic>ompA</italic> sequence (HQ616168) was novel and differed at 191 positions out of 1023 bp from strain NJ1 (AF269266) but only at four positions from <italic>C. psittaci</italic> strain 3A-CL395 (EU682087), previously isolated from a budgerigar in Germany (<xref ref-type="bibr" rid="cit0010">10</xref>). The White-tailed Sea Eagle sampled as a nestling (specimen N1091, figure) had a novel 16S rRNA gene sequence (HQ616173) differing at twelve positions from a recently discovered <italic>Chlamydophila sp</italic>. (GQ398031) isolated from domestic poultry in France (<xref ref-type="bibr" rid="cit0011">11</xref>). The <italic>ompA</italic> gene sequence (HQ616170) was most similar (71 &#x0025; sequence similarity) to <italic>C. psittaci</italic> strain VS225 (AF269259), previously found in an Orange-fronted Parakeet (<italic>Aratinga canicularis</italic>).</p>
+<p>Three of four infected birds had previously unidentified strains of <italic>C. psittaci</italic> (<xref ref-type="fig" rid="f0001">Fig. 1</xref>), illustrating the lack of knowledge concerning the diversity of <italic>C. psittaci</italic> in free-living birds. The potential range of variation within the <italic>Chlamydiales</italic> is constantly being re-evaluated and several new chlamydial species have recently been identified (<xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0012">12</xref>). This is demonstrated by the 16S rRNA and <italic>ompA</italic> gene sequences obtained from the White-tailed Sea Eagle nestling. The 16S rRNA gene signature sequence shared 95 &#x0025; sequence similarity with the <italic>Chlamydophila</italic> species discovered by Larocau <italic>et al</italic>. (<xref ref-type="bibr" rid="cit0011">11</xref>) and the partial <italic>ompA</italic> gene sequence amplified from the same specimen differed significantly from other chlamydial strains. Both the 16S rRNA and the <italic>ompA</italic> gene sequences indicate that this is a novel species.</p>
+<p><italic>C. psittaci</italic> prevalence in free-living birds in Sweden has only been reported in passerines where positivity rate also was low (2.9 &#x0025;) (<xref ref-type="bibr" rid="cit0013">13</xref>). No previous studies to identify <italic>C. psittaci</italic> in birds of prey have been reported from Sweden and the discovery of novel strains illustrates the shortage of data. The present study focused on top predators in the avian food chain since <italic>C. psittaci</italic> prevalence among the raptors should somewhat reflect the prevalence among the bird species they prey upon. Only two species of birds of prey was included in this study and it is difficult to generalize these findings to other top predators in Sweden and elsewhere. The most comprehensive review of avian host range indicates that around 15&#x0025; of species in the orders <italic>Falconiformes</italic> and <italic>Accipitriformes</italic> have been found to be infected with <italic>C. psittaci</italic> (<xref ref-type="bibr" rid="cit0001">1</xref>). However, sampling and transport conditions, age and health state of the birds, sensitivity and specificity of detections methods are factors that may influence the test outcome and current knowledge is far from complete. In our study the DNA extraction and PCR method used had a detection capacity of approximately 100 genome copies per swab sample, which is an adequate performance. The critical steps for detection of <italic>C. psittaci</italic> are the handling of specimens and the health status of the birds.</p>
+</sec>
+<sec id="s0004">
+<title>Conclusions</title>
+<p>Our results strengthen the view that the prevalence of <italic>C. psittaci</italic> among wild birds is low, but may vary depending on species, age and social behaviour. Three nestlings were infected illustrating that infection can effectively spread within the nest, either from parent to young or via prey. It would be interesting to trace the bacteria found in birds of prey from lower stages of the food chain to get a more detailed picture of transmission routes, especially concerning the potential new species found in this study. In contrast to previous studies (<xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>) the present investigation support the notion that the risk for <italic>C. psittaci</italic> infections from wild birds to humans is low and is almost limited to specimens with high load of <italic>C. psittaci</italic> as in overtly diseased birds.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgments</title>
+<p>We thank all personnel involved in the fieldwork, Shaman Muradrasoli (Swedish University of Agricultural Sciences, Uppsala, Sweden) for laboratory work and Konrad Sachse (Friedrich-Loeffler-Institut, Jena, Germany) for kindly donating <italic>C. psittaci</italic> control strains. This study was financially supported by the Swedish Research Council.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kaleta</surname>, <given-names>E.F.E.M. Taday</given-names></string-name></person-group>. <article-title>Avian host range of Chlamydophila spp. based on isolation, antigen detection and serology</article-title>. <source>Avian Pathol</source>, <year>2003</year>; <volume>32</volume>.<issue>5</issue>: p. <fpage>435</fpage>-<lpage>61</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gunnarsson</surname>, <given-names>G.</given-names></string-name>, <string-name><given-names>E.</given-names> <surname>Jourdain</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Waldenstrom</surname></string-name>, <string-name><given-names>B.</given-names> <surname>Helander</surname></string-name>, <string-name><given-names>P.</given-names> <surname>Lindberg</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Elmberg</surname></string-name>, <string-name><given-names>N.</given-names> <surname>Latorre-Margalef</surname></string-name> <string-name><given-names>B.</given-names> <surname>Olsen</surname></string-name></person-group>. <article-title>Zero prevalence of influenza A virus in two raptor species by standard screening</article-title>. <source>Vector Borne Zoonotic Dis</source>; <volume>10</volume>.<issue>4</issue>: p. <fpage>387</fpage>-<lpage>90</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schettler</surname>, <given-names>E.</given-names></string-name>, <string-name><given-names>J.</given-names> <surname>Fickel</surname></string-name>, <string-name><given-names>H.</given-names> <surname>Hotzel</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Sachse</surname></string-name>, <string-name><given-names>W.J.</given-names> <surname>Streich</surname></string-name>, <string-name><given-names>U.</given-names> <surname>WittstattK</surname></string-name></person-group>. Frolich. <article-title>Newcastle disease virus and Chlamydia psittaci in free-living raptors from eastern Germany</article-title>. <source>J Wildl Dis</source>, <year>2003</year>; <volume>39</volume>.<issue>1</issue>: p. <fpage>57</fpage>-<lpage>63</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Elmgren</surname>, <given-names>R</given-names></string-name></person-group>. <article-title>Understanding human impact on the Baltic ecosystem: changing views in recent decades</article-title>. <source>Ambio</source>, <year>2001</year>; <volume>30</volume>.<issue>4-5</issue>: p. <fpage>222</fpage>-<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Helander</surname>, <given-names>B.</given-names></string-name>, <string-name><given-names>A.</given-names> <surname>Bignert</surname></string-name> <string-name><given-names>L.</given-names> <surname>Asplund</surname></string-name></person-group>. <article-title>Using raptors as environmental sentinels: monitoring the white-tailed sea eagle Haliaeetus albicilla in Sweden</article-title>. <source>Ambio</source>, <year>2008</year>; <volume>37</volume>.<issue>6</issue>: p. <fpage>425</fpage>-<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>DeGraves</surname>, <given-names>F.J.</given-names></string-name>, <string-name><given-names>D. GaoB.</given-names> <surname>Kaltenboeck</surname></string-name></person-group>. <article-title>High-sensitivity quantitative PCR platform</article-title>. <source>Biotechniques</source>, <year>2003</year>; <volume>34</volume>.<issue>1</issue>: p. <fpage>106</fpage>-<lpage>10</lpage>, <fpage>112</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Christerson</surname>, <given-names>L.</given-names></string-name>, <string-name><given-names>M.</given-names> <surname>Blomqvist</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Grannas</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Thollesson</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Laroucau</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Waldenstr&#x00F6;m</surname></string-name>, <string-name><given-names>I.</given-names> <surname>Eliasson</surname></string-name>, <string-name><given-names>B.</given-names> <surname>Olsen</surname></string-name> <string-name><given-names>B.</given-names> <surname>Herrmann</surname></string-name></person-group>. <article-title>A novel Chlamydiaceae-like bacterium found in faecal specimens from sea birds from the Bering Sea</article-title>. <source>Environmental microbiology reports</source>, <year>2010</year>; <volume>2</volume>.<issue>4</issue>: p. <fpage>605</fpage>-<lpage>610</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Herrmann</surname>, <given-names>B.</given-names></string-name>, <string-name><given-names>H.</given-names> <surname>Persson</surname></string-name>, <string-name><given-names>J.K.</given-names> <surname>Jensen</surname></string-name>, <string-name><given-names>H.D.</given-names> <surname>Joensen</surname></string-name>, <string-name><given-names>M. KlintB.</given-names> <surname>Olsen</surname></string-name></person-group>. <article-title>Chlamydophila psittaci in Fulmars, the Faroe Islands</article-title>. <source>Emerg Infect Dis</source>, <year>2006</year>; <volume>12</volume>.<issue>2</issue>: p. <fpage>330</fpage>-<lpage>2</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kaltenbock</surname>, <given-names>B.</given-names></string-name>, <string-name><given-names>N.</given-names> <surname>Schmeer</surname></string-name> <string-name><given-names>R.</given-names> <surname>Schneider</surname></string-name></person-group>. <article-title>Evidence for numerous omp1 alleles of porcine Chlamydia trachomatis and novel chlamydial species obtained by PCR</article-title>. <source>J Clin Microbiol</source>, <year>1997</year>; <volume>35</volume>.<issue>7</issue>: p. <fpage>1835</fpage>-<lpage>41</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sachse</surname>, <given-names>K.</given-names></string-name>, <string-name><given-names>K.</given-names> <surname>Laroucau</surname></string-name>, <string-name><given-names>F.</given-names> <surname>Vorimore</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Magnino</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Feige</surname></string-name>, <string-name><given-names>W.</given-names> <surname>Muller</surname></string-name>, <etal>et al</etal></person-group>. <article-title>DNA microarray-based genotyping of Chlamydophila psittaci strains from culture and clinical samples</article-title>. <source>Vet Microbiol</source>, <year>2009</year>; <volume>135</volume>.<issue>1-2</issue>: p. <fpage>22</fpage>-<lpage>30</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Laroucau</surname>, <given-names>K.</given-names></string-name>, <string-name><given-names>F.</given-names> <surname>Vorimore</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Aaziz</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Berndt</surname></string-name>, <string-name><given-names>E.</given-names> <surname>Schubert</surname></string-name> <string-name><given-names>K.</given-names> <surname>Sachse</surname></string-name></person-group>. <article-title>Isolation of a new chlamydial agent from infected domestic poultry coincided with cases of atypical pneumonia among slaughterhouse workers in France</article-title>. <source>Infect Genet Evol</source>, <year>2009</year>; <volume>9</volume>.<issue>6</issue>: p. <fpage>1240</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Corsaro</surname>, <given-names>D.</given-names></string-name>, <string-name><given-names>M.</given-names> <surname>Valassina</surname></string-name> <string-name><given-names>D.</given-names> <surname>Venditti</surname></string-name></person-group>. <article-title>Increasing diversity within Chlamydiae</article-title>. <source>Crit Rev Microbiol</source>, <year>2003</year>; <volume>29</volume>.<issue>1</issue>: p. <fpage>37</fpage>-<lpage>78</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Olsen</surname>, <given-names>B.</given-names></string-name>, <string-name><given-names>K.</given-names> <surname>Persson</surname></string-name> <string-name><given-names>K.A.</given-names> <surname>Broholm</surname></string-name></person-group>. <article-title>PCR detection of Chlamydia psittaci in faecal samples from passerine birds in Sweden</article-title>. <source>Epidemiol Infect</source>, <year>1998</year>; <volume>121</volume>.<issue>2</issue>: p. <fpage>481</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Telfer</surname>, <given-names>B.L.</given-names></string-name>, <string-name><given-names>S.A.</given-names> <surname>Moberley</surname></string-name>, <string-name><given-names>K.P.</given-names> <surname>Hort</surname></string-name>, <string-name><given-names>J.M.</given-names> <surname>Branley</surname></string-name>, <string-name><given-names>D.E.</given-names> <surname>Dwyer</surname></string-name>, <string-name><given-names>D.J.</given-names> <surname>Muscatello</surname></string-name>, <string-name><given-names>P.K.</given-names> <surname>Correll</surname></string-name>, <string-name><given-names>J.</given-names> <surname>England</surname></string-name> <string-name><given-names>J.M.</given-names> <surname>McAnulty</surname></string-name></person-group>. <article-title>Probable psittacosis outbreak linked to wild birds</article-title>. <source>Emerg Infect Dis</source>, <year>2005</year>; <volume>11</volume>.<issue>3</issue>: p. <fpage>391</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Williams</surname>, <given-names>J.</given-names></string-name>, <string-name><given-names>G.</given-names> <surname>Tallis</surname></string-name>, <string-name><given-names>C.</given-names> <surname>Dalton</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Ng</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Beaton</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Catton</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Elliott</surname></string-name> <string-name><given-names>J.</given-names> <surname>Carnie</surname></string-name></person-group>. <article-title>Community outbreak of psittacosis in a rural Australian town</article-title>. <source>Lancet</source>, <year>1998</year>; <volume>351</volume>.<issue>9117</issue>: p. <fpage>1697</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

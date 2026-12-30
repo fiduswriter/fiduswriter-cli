@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">8312-26343-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>UV-B absorbing pigments in spores: biochemical responses to shade in a high-latitude birch forest and implications for sporopollenin-based proxies of past environmental change</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Fraser</surname>
+<given-names initials="W.T.">Wesley T.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Sephton</surname>
+<given-names initials="M.A.">Mark A.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Watson</surname>
+<given-names initials="J.S.">Jonathan S.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Self</surname>
+<given-names initials="S.">Stephen</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Lomax</surname>
+<given-names initials="B.H.">Barry H.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>James</surname>
+<given-names initials="D.I.">David I.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0005"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wellman</surname>
+<given-names initials="C.H.">Charles H.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0006"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Callaghan</surname>
+<given-names initials="T.V.">Terry V.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0006"/>
+<xref ref-type="aff" rid="aff0007"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Beerling</surname>
+<given-names initials="D.J.">David J.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0007"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Department of Earth and Environmental Sciences, Open University, Milton Keynes MK7 6AA, UK</aff>
+<aff id="aff0002"><label>2</label>Department of Earth Science and Engineering, South Kensington Campus, Imperial College London, London SW7 2AZ, UK</aff>
+<aff id="aff0003"><label>3</label>Planetary and Space Sciences Research Institute, Open University, Milton Keynes MK7 6AA, UK</aff>
+<aff id="aff0004"><label>4</label>School of Biosciences, Division of Agriculture and Environmental Sciences, University of Nottingham, Nottingham NG7 2RD, UK</aff>
+<aff id="aff0005"><label>5</label>Thermo Fisher Scientific, Stafford House, Boundary Way, Hemel Hempstead HP2 7GE, UK</aff>
+<aff id="aff0006"><label>6</label>Department of Animal and Plant Sciences, University of Sheffield, Sheffield S10 2TN, UK</aff>
+<aff id="aff0007"><label>7</label>Abisko Scientific Research Station, SE-981 07 Abisko, Sweden</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Correspondence:</bold> Wesley T. Fraser, School of Geosciences, University of Edinburgh, West Mains Road, Edinburgh EH9 3JN, UK. E-mail: <email>wesleytfraser@gmail.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-09"><day>09</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<p>Current attempts to develop a proxy for Earth&#x0027;s surface ultraviolet-B (UV-B) flux focus on the organic chemistry of pollen and spores because their constituent biopolymer, sporopollenin, contains UV-B absorbing pigments whose relative abundance may respond to the ambient UV-B flux. Fourier transform infrared (FTIR) microspectroscopy provides a useful tool for rapidly determining the pigment content of spores. In this paper, we use FTIR to detect a chemical response of spore wall UV-B absorbing pigments that corresponds with levels of shade beneath the canopy of a high-latitude Swedish birch forest. A 27% reduction in UV-B flux beneath the canopy leads to a significant (p&#x003C;0.05) 7.3% reduction in concentration of UV-B absorbing compounds in sporopollenin. The field data from this natural flux gradient in UV-B further support our earlier work on sporopollenin-based proxies derived from sedimentary records and herbaria collections.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>KEYWORDS</title>
+<kwd>FTIR</kwd>
+<kwd>spores</kwd>
+<kwd>ferulic acid</kwd>
+<kwd><italic>p</italic>-coumaric acid</kwd>
+<kwd>shade</kwd>
+<kwd>sporopollenin.</kwd></kwd-group>
+<counts>
+<fig-count count="6"/>
+<table-count count="0"/>
+<ref-count count="12"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title/><p>Concern over the effects of anthropogenic emissions on the chemistry of Earth's atmosphere has been increasing for the past three decades. The role of ozone-depleting compounds operating in the stratosphere has been recognized since 1974 (Molina &#x0026; Rowland <xref ref-type="bibr" rid="cit0007">1974</xref>). The most common anthropogenic ozone depleting substances are chlorofluorocarbons (CFCs), the photodissociation of which is driven by energy from incoming solar ultraviolet (UV) radiation. The resultant free radical species in the upper atmosphere, Cl&#x00B7; and ClO&#x00B7;, catalyse ozone destruction reactions.</p>
+<p>The effect of anthropogenic CFC emissions on stratospheric ozone destruction was demonstrated in the 1980s when observations revealed large decreases in springtime ozone column depth above Antarctica (Farman et al. <xref ref-type="bibr" rid="cit0005">1985</xref>). Subsequent attempts to reduce CFC production and the associated ozone loss were encapsulated in the Montreal Protocol that came into force in 1989 (UNEP <xref ref-type="bibr" rid="cit0010">2000</xref>). Yet despite these efforts of mitigation, stratospheric ozone depletion events continue to occur in polar regions owing to the long residence times of CFCs in the atmosphere. Stratospheric ozone attenuates harmful incoming UV-B radiation (&#x03BB; = 280-315 nm), but due to atmospheric absorption, wavelengths below 288 nm are not detected at Earths&#x2019; surface. Negative changes in ozone abundance, termed ozone depletion events, pose an increased threat to terrestrial life because more UV-B is allowed to reach Earths&#x2019; surface. As a result, ozone depletion raises the likelihood of deleterious effects on plants, animals, ecosystems and particularly human health (Diffey <xref ref-type="bibr" rid="cit0004">2004</xref>).</p>
+<p>As with all environmental effects of anthropic activity, providing historical context is difficult owing to the lack of long-term instrumental records. Instrumental records of total atmospheric ozone date back to 1926 and since this time the only continuously measuring station has been that at Arosa, Switzerland. The ozone layer over the Antarctic has been monitored less extensively and records began in the mid-1950s (Farman et al. <xref ref-type="bibr" rid="cit0005">1985</xref>). To extrapolate these instrumental records back in time geochemists must identify proxies that host a record of environmental change.</p>
+<p>A promising proxy for stratospheric ozone levels and corresponding UV-B flux is the pigment contents of pollen and spore wall materials (Rozema et al. <xref ref-type="bibr" rid="cit0009">2001</xref>; Watson et al. <xref ref-type="bibr" rid="cit0011">2007</xref>; Lomax et al. <xref ref-type="bibr" rid="cit0006">2008</xref>). The outer walls (exine) of pollen and spores are constructed from the biopolymer sporopollenin. This material is made up of two main building blocks: aliphatic acids and phenolic (aromatic) acids. <xref ref-type="fig" rid="f0001">Figure 1</xref> reveals how aliphatic acids have little capacity to absorb UV-B, but aromatic compounds are highly effective UV-B screening entities. Current theories suggest that plants can adapt their biochemistry to increase pollen and spore phenolic pigment concentrations during high levels of ambient UV-B, thereby protecting the cytoplasm and organelles from damage (Rozema et al. <xref ref-type="bibr" rid="cit0009">2001</xref>) during this crucial period of the plant&#x0027;s life cycle. Characterizing the biochemical response in pollen and spores from herbaria collections and relatively recent sedimentary records would provide a potential proxy for ozone levels and UV-B flux through time.</p>
+<fig id="f0001"><label>Fig. 1.</label>
+<caption>
+<title>Representative monomer components of sporopollenin, after Watson et al. (<xref ref-type="bibr" rid="cit0011">2007</xref>), showing the ultraviolet (UV) absorbance of each compound. Analysis was conducted at the University of Sheffield using a PU8720 UV/Vis scanning spectrophotometer (Philips, Eindhoven, The Netherlands). A wavelength range of 200-400 nm, corresponding to the mid-UV-C through to far-UV-A range, was selected for investigation. Samples were dissolved in either a 50:50 mix of methanol:MilliQ (&#x003E;18.2 M&#x03A9;) water or dichloromethane (DCM), depending on their solubilities. Palmitic acid was dissolved in both methanol:MilliQ and DCM to confirm comparable results using different solvents.</title></caption>
+<graphic xlink:href="8312-26343-1-CE_F0001.jpg"/>
+</fig>
+<p>The potential of using sporopollenin composition as a proxy for UV-B radiation has been explored in some recent publications (Rozema et al. <xref ref-type="bibr" rid="cit0009">2001</xref>; Blokker et al. <xref ref-type="bibr" rid="cit0001">2005</xref>; Watson et al. <xref ref-type="bibr" rid="cit0011">2007</xref>; Lomax et al. <xref ref-type="bibr" rid="cit0006">2008</xref>). Examination of spore wall chemistry utilizing thermally assisted hydrolysis and methylation (thermochemolysis) gas chromatography-mass spectrometry reveals the individual UV-absorbing phenolic acids. The UV absorbing pigments appear to be the only components in the sporopollenin that contain aromatic rings (Watson et al. <xref ref-type="bibr" rid="cit0011">2007</xref>; <xref ref-type="fig" rid="f0001">Fig. 1</xref>) and these aromatic rings are readily identified by spectroscopic methods. Based on this reasoning we have utilized Fourier transform infrared (FTIR) microspectroscopy to measure the relative abundance of aromatic units and, thereby, determine pigment contents (Watson et al. <xref ref-type="bibr" rid="cit0011">2007</xref>; Lomax et al. <xref ref-type="bibr" rid="cit0006">2008</xref>). Our method was previously tested using spores obtained from five populations of the tropical lycopsid (a clubmoss) <italic>Lycopodium cernua</italic> growing across an altitudinal gradient (650-1981 m a.s.l.) in south-east Asia with the assumption that plants would experience an increase in the UV-B radiation flux with altitude. The data support this assumption and suggest that observed increases in phenolic pigment content with altitude reflect a biochemical response to higher UV-B flux (Watson et al. <xref ref-type="bibr" rid="cit0011">2007</xref>). A second test exploited the relationship between changes in stratospheric ozone over Greenland and UV-B flux, whereby spore chemistry acted as a proxy of UV-B through historical time (Lomax et al. <xref ref-type="bibr" rid="cit0006">2008</xref>). Although promising, these field-based observations require further investigation. In particular, examples are needed of present-day correlations of spore chemistry and UV-B flux to build confidence in sporopollenin-based proxies of past environmental change.</p>
+<p>In this paper we extend our previous work and apply FTIR microspectroscopy to study the correlation of <italic>Lycopodium</italic> <italic>annotinum</italic> sporopollenin constitution with the degree of shading provided by birch forest canopy cover in northern Sweden. Work by Brown et al. (<xref ref-type="bibr" rid="cit0002">1994</xref>) demonstrates a reduction of UV-B to 1-2 % of incident flux beneath tree canopy cover compared with UV-B flux at the top of the canopy in undisturbed forest. We therefore hypothesize that in naturally forested areas greater canopy cover would attenuate the UV-B flux (as well as radiation at other wavelengths) reaching the ground surface and reduce the concentration of phenolic UV-screening pigments in spore walls. Our findings provide further support for theories suggesting that spore biochemistry is responsive to ambient UV-B flux.</p></sec>
+<sec id="s0002">
+<title>Materials and methods</title>
+<sec id="s0002-0001">
+<title>Sample locations and collection</title>
+<p>To test our hypothesis, we investigated three sets of naturally occurring <italic>Lycopodium annotinum</italic> spores collected during mid-September 2006 from well established plants located at varying distance from the tree canopy and, therefore, experiencing different UV-B conditions at ground level. These samples constitute a natural UV-B manipulation experiment, equivalent to those conducted under artificially manipulated conditions in other studies (Phoenix et al. <xref ref-type="bibr" rid="cit0008">2001</xref>). All samples were collected from northern Sweden in the local vicinity of the high-latitude Abisko Scientific Research Station (68&#x00BA;21&#x2019;N, 18&#x00BA;49&#x2019;E; <xref ref-type="fig" rid="f0002">Fig. 2</xref>). At each location spores were collected from three individual plants, resulting in three samples per location, totalling nine samples overall. Prior to analysis, all samples underwent sequential extraction with acetone in order to remove the majority of material that is not bound to the spore wall.</p>
+<fig id="f0002"><label>Fig. 2.</label>
+<caption>
+<title>Location map of collection sites in northern Sweden. Area is located approximately 200 km north of the Arctic Circle, with collection sites adjacent to the shore of Lake Tornetr&#x00E4;sk. Marker 118 marks the location of the open sky site (68&#x00BA; 25.902 N, 18&#x00BA; 40.278 E, 341 m a.s.l.); marker 117 is the fully shaded forest site (68&#x00BA; 25.833 N, 18&#x00BA; 40.370 E, 351 m a.s.l.); marker 116 is the partially shaded forest margin site (68&#x00BA; 24.578 N, 18&#x00BA; 40.805 E, 474 m a.s.l.).</title></caption>
+<graphic xlink:href="8312-26343-1-CE_F0002.jpg"/>
+</fig></sec>
+<sec id="s0002-0002">
+<title>FTIR microspectroscopy</title>
+<p>FTIR microspectroscopy is used to determine functionality of sample material via vibrational excitation of bonds (within functional groups) that absorb characteristic wavelengths of infrared radiation. The position of the absorbance band identifies the type of bond/functional group present, whilst variations in band height and area represent changes in the relative abundance of such bonds/groups (Williams &#x0026; Fleming <xref ref-type="bibr" rid="cit0012">1980</xref>; Coates <xref ref-type="bibr" rid="cit0003">2000</xref>).</p>
+<p>FTIR spectra can be used semi-quantitatively by normalizing all spectral bands within each individual spectrum to an internal stable absorption band, thus enabling inter-comparison of spectra by investigating relative changes in abundance of bonds/functional groups. The absorbance band due to hydroxyl (OH) groups is chosen for normalization because of its stability and absolute infrared (IR) absorption is proportional to quantity of sample analysed for each spectrum. A result of this normalization procedure is that the aromatic signal is quoted as a unit-less ratio. FTIR analysis was conducted using a Nicolet Nexus FTIR bench unit (Thermo Scientific, Waltham, MA, USA), with integrated continuum IR microscope in transmission mode using a Reflachromat 15x objective lens (Thermo Scientific). Nicolet Omnic software (Thermo Scientific) automatically converts spectra to absorbance once analysis is completed. Each analysis was replicated five times per sample, with 500 scans collected for each replicate at a resolution of four data points per reciprocal centimetre. Absorption band height (peak height) was measured relative to a linear baseline as defined using Omnic software and automated using TQ Analyst (Thermo Scientific); no other processing or correction steps were applied to these spectra. Peak height is favoured for semi-quantitative analysis here because a strong correlation is found between peak height and peak area (r<sup>2</sup> = &#x003E;0.99) and peak height measurements can be made more efficiently than peak area. All band positions are quoted in wavenumbers (cm<sup>-1</sup>).</p></sec>
+<sec id="s0002-0003">
+<title>UV-B field measurements</title>
+<p>UV-B flux was measured using a UV sensor (SKU 430 SiC detector, Skye Instruments Ltd., Powys, Wales, UK) in the research grounds of the Abisko Scientific Research Station, parts of which remain naturally forested and are identical to those found in the surrounding area. Measurements were taken within the birch forest and in adjacent non-forested areas in order to compare the shading effects of birch canopy on UV-B flux as experienced at ground level. Irradiance was measured in &#x03BC; mol m<sup>-2</sup> s<sup>-1</sup> and subsequently converted to W m<sup>-2</sup>. Therefore, unweighted UV-B values are reported in this study rather than biologically effective UV-B. However, the sign and magnitude of biologically effective UV-B will correspond to the measurements of the ambient unweighted UV-B, allowing relationships to be identified. UV-B flux is given as percentage of ambient UV-B flux as measured at an adjacent, open-sky area, i.e., completely beyond the shading influence of the birch canopy, and is given as %<sub>amb</sub>. Two days of measurements were recorded; one with clear sky (15/06/2009), the other with full cloud cover (17/06/2009). Readings were taken at hourly intervals during the period 09:00-17:00 on each day.</p></sec></sec>
+<sec id="s0003">
+<title>Results and discussion</title>
+<sec id="s0003-0001">
+<title>Typical spore response</title>
+<p>A typical IR spectrum for <italic>L. annotinum</italic> is shown in <xref ref-type="fig" rid="f0003">Fig. 3</xref>. The prominent peak centred at ca. 3300 cm<sup>-1</sup> is due to absorption by hydroxyl groups (OH). Aliphatic CH<sub>2</sub> groups give rise to twin peaks at 2925 and 2850 cm<sup>-1</sup>, corresponding to asymmetric and symmetric stretching of CH<sub>2</sub> bonds, respectively. Carbonyl groups (most probably present as ester linkages) produce a strong absorbance at ca. 1740 cm<sup>-1</sup>, and phenolic (aromatic) ring structures absorb at 1520 cm<sup>-1</sup>. Based on previous work (Watson et al. <xref ref-type="bibr" rid="cit0011">2007</xref>), any changes in absorption peak height due to aromatic rings (at 1520 cm<sup>-1</sup>) measured using FTIR can be regarded as a change in abundance of these sporopollenin UV-B absorbing pigments. Nitrogen-containing compounds are widely documented to have the potential to contribute towards the absorption band at ca. 1520 cm<sup>-1</sup> (Williams &#x0026; Fleming <xref ref-type="bibr" rid="cit0012">1980</xref>; Coates <xref ref-type="bibr" rid="cit0003">2000</xref>); however, previous work using pyrolysis gas chromatography&#x2013;mass spectrometry shows no evidence of such compounds in spore walls (Blokker et al. <xref ref-type="bibr" rid="cit0001">2005</xref>; Watson et al. <xref ref-type="bibr" rid="cit0011">2007</xref>), which is supported by elemental analysis of <italic>Lycopodium</italic> spores (unpublished results).</p>
+<fig id="f0003"><label>Fig. 3.</label>
+<caption>
+<title>Fourier transform infrared (FTIR) microspectroscopy spectrum of <italic>Lycopodium annotinum</italic> spores wall with interpretation of spectral absorbance peaks. Absorption peaks are labelled as follows: <italic>v</italic>(OH) denotes hydroxyl; <italic>vas</italic>(CH<sub>2</sub>) denotes asymmetrical stretching of CH<sub>2</sub>; <italic>vs</italic>(CH<sub>2</sub>) denotes symmetrical stretching of CH<sub>2</sub>; <italic>v</italic>(CO) denotes carbonyl (in ester linkages); and aromatic (UV-B pigment) ring structure. Values below the labels are the wavenumbers of the target peak.</title></caption>
+<graphic xlink:href="8312-26343-1-CE_F0003.jpg"/>
+</fig></sec>
+<sec id="s0003-0002">
+<title>UV-B regime at the sample site</title>
+<p>The vegetation around Abisko is well-established birch forest experiencing a predominantly continental climate, shielded from maritime influence by mountains to the west. Because the ambient UV-B flux is not constant, we first constrained the ambient UV-B flux and its dependence on factors such as time of day, cloud cover and degree of shade using a hand-held UV sensor.</p>
+<p>UV-B profiles were measured for two days characterized by substantial differences in cloud cover (<xref ref-type="fig" rid="f0004">Fig. 4</xref>). As expected, UV-B flux is greatest at midday. The data reveal that the differential between UV-B flux on a cloudy day and that on a day free from cloud cover is consistent throughout the measured period. The absolute content of UV-B absorbing and non-UV-B absorbing pigments may be subject to change due to variations in cloud cover altering UV flux over the course of a growing season. However, we believe that within our study area the difference in relative abundance of these compounds between shaded and non-shaded positions will be dominated by the longer term effects of shade rather than any shorter term variations in cloud cover.</p>
+<fig id="f0004"><label>Fig. 4.</label>
+<caption>
+<title>Daily ultraviolet-B (UV-B) profile as measured at the Abisko Scientific Research Station. The graph shows a typical profile for a cloudless sky in an open position (on 15/09/2006) and a profile for a cloudy day in an open position (on 17/09/2006). Trend lines are polynomial fit (order = 4).</title></caption>
+<graphic xlink:href="8312-26343-1-CE_F0004.jpg"/>
+</fig>
+<p>Three different UV-B settings are reported here: open sky, partially shaded birch forest margin and fully shaded birch forest (<xref ref-type="fig" rid="f0005">Fig. 5</xref>). Comparison of the open-sky (100 %<sub>amb</sub>) and fully shaded forest (73.6%<sub>amb</sub>) sites reveal that there is a clear shading effect at ground level owing to the mature birch canopy. Incident UV-B at ground level (i.e., growth level for <italic>Lycopodium</italic> species) beneath the birch canopy is reduced to 73.6%<sub>amb</sub>. These data suggest that UV-B flux reduction at this location is not as pronounced as that reported by Brown et al. (<xref ref-type="bibr" rid="cit0002">1994</xref>). The partially shaded margin data is represented by the effect of an individual mature birch tree.</p>
+<fig id="f0005"><label>Fig. 5.</label>
+<caption>
+<title>Degree of shading with respect to different canopy type, where &#x201C;open sky&#x201D; denotes no canopy (n = 10), &#x201C;forest margin&#x201D; is the shade under a single mature birch tree on the margin of the forest (n = 10) and &#x201C;full forest shading&#x201D; is the mature birch forest canopy (n = 10). The percentage of ambient ultraviolet-B (UV-B) experienced at ground level in the respective position is given as %<sub>amb</sub>; error bars are one standard error. Asterisks indicates significant difference between means (p = &#x003C;0.05).</title></caption>
+<graphic xlink:href="8312-26343-1-CE_F0005.jpg"/>
+</fig></sec>
+<sec id="s0003-0003">
+<title>Biochemical response to changes in UV-B flux</title>
+<p>A negative relationship exists between spore wall aromaticity (UV-B absorbing compounds) and degree of shading due to the presence of a birch canopy (<xref ref-type="fig" rid="f0006">Fig. 6</xref>). <italic>L. annotinum</italic> growing in the shade of birch forest experiences the lowest UV-B flux (<xref ref-type="fig" rid="f0005">Fig. 5</xref>) and shows the smallest aromatic-signal ratio (0.882 &#x00B1; 0.012, standard error [SE]). By contrast, <italic>L. annotinum</italic> collected from a nearby position that is beyond the shading influence of any birch canopy, and which received 100 %<sub>amb</sub> UV-B (<xref ref-type="fig" rid="f0005">Fig. 5</xref>) exhibits the largest aromatic-signal (0.950 &#x00B1; 0.043, SE). The fully shaded forest and open-sky data form distinct groups with errors that do not overlap. A third set of <italic>L. annotinum</italic> samples collected from a partially shaded, forest margin position with limited cover provided by the birch canopy show an aromatic-signal (0.915 &#x00B1; 0.015, SE) that is intermediate compared to the fully shaded and open-sky samples. This value is within the error range of the open-sky <italic>L. annotinum</italic> samples. This graphical interpretation of the results is confirmed by statistical analysis of the data using single factor ANOVA. Statistical analysis reveals that samples collected from the open-sky and forested positions are statistically discernable from one another (<italic>p</italic> &#x003C;0.05), as would be expected if the pigment-based UV-B response mechanism within plants is active. The intermediate shading regime at the forest margin does show spore chemistries that are transitional between those in the open-sky (open vs. margin, <italic>p</italic> = 0.348) or forest positions (margin vs. forest, <italic>p</italic> = 0.101).</p>
+<fig id="f0006"><label>Fig. 6.</label>
+<caption>
+<title>Comparison of hydroxyl-normalized aromatic response from open (n = 5), partially shaded (n = 15) and fully shaded sites (n = 15). The decreasing trend in ultraviolet-B (UV-B), with increasing shading, is indicated as measured at the Abisko Scientific Research Station (Fig. 5). Aromatic UV-B pigment compounds appear to be responding to the relative UV-B flux experienced at each site. Error bars are standard error. Asterisks indicates significant difference between means (p = &#x003C;0.05).</title></caption>
+<graphic xlink:href="8312-26343-1-CE_F0006.jpg"/>
+</fig>
+<p>Our data suggest that <italic>L. annotinum</italic> responds to increased incident UV-B flux by incorporating a greater abundance of UV-B screening compounds into its spore wall structure, which is evident by the relationship of FTIR aromatic-signal observed in the spore samples with the UV-B regime pertaining to the growth habitat of the plants. Such an interpretation is consistent with previous studies of biochemical responses to UV-B flux (Rozema et al. <xref ref-type="bibr" rid="cit0009">2001</xref>; Blokker et al. <xref ref-type="bibr" rid="cit0001">2005</xref>; Watson et al. <xref ref-type="bibr" rid="cit0011">2007</xref>; Lomax et al. <xref ref-type="bibr" rid="cit0006">2008</xref>). An important point to note is that UV-A and photosynthetically active radiation (PAR) has the potential to also play a role in the stimulation of aromatic-based pigmentation within plants, however, these radiation wavelengths were not measured during this study. Brown et al. (<xref ref-type="bibr" rid="cit0002">1994</xref>) show that UV-B:PAR ratios vary greatly due to changes in shading by tree canopy, thus this could be a potentially important addition to the UV-B signal reported here. Future work should address this matter further by investigating UV-A, UV-B and PAR simultaneously in order to more completely understand the UV-B response of spore wall chemistry. That being said, we believe that the data presented above demonstrates a clear relationship between UV-B flux and spore wall chemistry.</p></sec></sec>
+<sec id="s0004">
+<title>CONCLUSIONS</title>
+<p>Data presented here strengthen the use of a biochemical proxy as a monitor for UV-B flux by application to a natural UV-B manipulation experiment. This study expands on previous work by applying the proposed proxy to naturally occurring samples from known UV-B conditions that were measured during the same growing season. UV-B absorbing pigment concentration is monitored by measuring the relative absorption intensity of a single, characteristic absorbance band in FTIR spectra that can be exclusively assigned to aromatic-based UV-screening pigments. The positive relationship between the UV-B regime and aromatic pigment content suggests that these plants biochemically adapt to their local UV-environment. These findings add weight to the proposition that spores and pollen hold the potential to act as palaeo-monitors of UV-B flux.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Aknowledgements</title>
+<p>This work was supported by the Natural and Environmental Research Council (NER/A/S/2002/00865) and Thermo Fisher Scientific. Fieldwork by WTF was supported by an Enhanced Transnational Access To Abisko Scientific Research Station grant from the European Union (FP6 506004). BHL was supported via a Leverhulme Trust Early Career fellowship (ECF/2006/0492). WTF was at the Department of Earth and Environmental Sciences, Open University, in Milton Keynes, UK, at the time the research reported here was carried out.</p>
+</ack>
+<ref-list id="references">
+<title>REFERENCES</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Blokker</surname> <given-names>P.</given-names></string-name>, <string-name><surname>Yeloff</surname> <given-names>D.</given-names></string-name>, <string-name><surname>Boelen</surname> <given-names>P.</given-names></string-name>, <string-name><surname>Broekman</surname> <given-names>R.A.</given-names></string-name> &#x0026; <string-name><surname>Rozema</surname> <given-names>J.</given-names></string-name></person-group> <year>2005</year>. <article-title>Development of a proxy for past surface UV-B irradiation: a thermally assisted hydrolysis and methylation py-GC/MS method for the analysis of pollen and spores.</article-title> <source><italic>Analytical Chemistry</italic></source> <volume>77</volume>, <fpage>6026</fpage>&#x2013;<lpage>6031</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brown</surname> <given-names>M.J.</given-names></string-name>, <string-name><surname>Parker</surname> <given-names>G.G.</given-names></string-name> &#x0026; <string-name><surname>Posner</surname> <given-names>N.E.</given-names></string-name></person-group> <year>1994</year>. <article-title>A survey of ultraviolet-B radiation in forests.</article-title> <source><italic>Journal of Ecology</italic></source> <volume>82</volume>, <fpage>843</fpage>&#x2013;<lpage>854</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Coates</surname> <given-names>J.</given-names></string-name></person-group> <year>2000</year>. <chapter-title>Interpretation of infrared spectra: a practical approach.</chapter-title> In <person-group person-group-type="editor"><string-name><given-names>R.A.</given-names> <surname>Meyers</surname></string-name></person-group> (ed.): <source><italic>Encyclopaedia of analytical chemistry.</italic></source> Pp. <fpage>10815</fpage>&#x2013;<lpage>10837.</lpage> <publisher-loc>Chichester, UK</publisher-loc>: <publisher-name>John Wiley &#x0026; Sons</publisher-name>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Diffey</surname> <given-names>B.</given-names></string-name></person-group> <year>2004</year>. <article-title>Climate change, ozone depletion and the impact on ultraviolet exposure of human skin.</article-title> <source><italic>Physics in Medicine and Biology</italic></source> <volume>49</volume>, doi:<pub-id pub-id-type="doi">10.1088/0031-9155/49/1/R01</pub-id> .</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Farman</surname> <given-names>J.C.</given-names></string-name>, <string-name><surname>Gardiner</surname> <given-names>B.G.</given-names></string-name> &#x0026; <string-name><surname>Shanklin</surname> <given-names>J.D.</given-names></string-name></person-group> <year>1985</year>. <article-title>Large losses of total ozone in Antarctica reveal seasonal ClOx/NOx interaction.</article-title> <source><italic>Nature</italic></source> <volume>315</volume>, <fpage>207&#x2212;210</fpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lomax</surname> <given-names>B.H.</given-names></string-name>, <string-name><surname>Fraser</surname> <given-names>W.T.</given-names></string-name>, <string-name><surname>Sephton</surname> <given-names>M.A.</given-names></string-name>, <string-name><surname>Callaghan</surname> <given-names>T.V.</given-names></string-name>, <string-name><surname>Self</surname> <given-names>S.</given-names></string-name>, <string-name><surname>Harfoot</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Pyle</surname> <given-names>J.A.</given-names></string-name>, <string-name><surname>Wellman</surname> <given-names>C.H.</given-names></string-name> &#x0026; <string-name><surname>Beerling</surname> <given-names>D.J.</given-names></string-name></person-group> <year>2008</year>. <article-title>Plant spore walls as a record of long-term changes in ultraviolet-B radiation.</article-title> <source><italic>Nature Geoscience</italic></source> <volume>1</volume>, <fpage>592</fpage>&#x2013;<lpage>596</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Molina</surname> <given-names>J.</given-names></string-name> &#x0026; <string-name><surname>Rowland</surname> <given-names>F.S.</given-names></string-name></person-group> <year>1974</year>. <article-title>Stratospheric sink for chlorofluoromethanes: chlorine atom-catalyzed destruction of ozone.</article-title> <source><italic>Nature</italic></source> <volume>249</volume>, <fpage>810&#x2212;815</fpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Phoenix</surname> <given-names>G.K.</given-names></string-name>, <string-name><surname>Gwynn-Jones</surname> <given-names>D.</given-names></string-name>, <string-name><surname>Callaghan</surname> <given-names>T.V.</given-names></string-name>, <string-name><surname>Sleep</surname> <given-names>D.</given-names></string-name> &#x0026; <string-name><surname>Lee</surname> <given-names>J.A.</given-names></string-name></person-group> <year>2001</year>. <article-title>Effects of global change on a sub-Arctic heath: effects of enhanced UV-B radiation and increased summer precipitation.</article-title> <source><italic>Journal of Ecology</italic></source> <volume>89</volume>, <fpage>256</fpage>&#x2013;<lpage>267</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rozema</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Broekman</surname> <given-names>R.A.</given-names></string-name>, <string-name><surname>Bokker</surname> <given-names>P.</given-names></string-name>, <string-name><surname>Meijkamp</surname> <given-names>B.B.</given-names></string-name>, <string-name><surname>de Bakker</surname> <given-names>N.</given-names></string-name>, <string-name><surname>van de Staaij</surname> <given-names>J.</given-names></string-name>, <string-name><surname>van Beem</surname> <given-names>A.</given-names></string-name>, <string-name><surname>Ariese</surname> <given-names>F.</given-names></string-name> &#x0026; <string-name><surname>Kars</surname> <given-names>S.M.</given-names></string-name></person-group> <year>2001</year>. <article-title>UV-B absorbance and UV-B absorbing compounds (<italic>para</italic>-coumaric acid) in pollen and sporopollenin: the perspective to track historic UV-B levels.</article-title> <source><italic>Journal of Photochemistry and Photobiology</italic></source><italic> B</italic> <volume>62</volume>, <fpage>108</fpage>&#x2013;<lpage>117</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><person-group person-group-type="author"><collab>UNEP (United Nations Environment Programme)</collab></person-group> <year>2000</year>. <source><italic>Montreal protocol on susbtances that deplete the ozone layer as either adjusted and/or amended in London 1990, Copenhagen 1992, Vienna 1995, Monteal 1997, Beijing 1999.</italic></source> <comment>Accessed on the internet at</comment> <ext-link ext-link-type="uri" xlink:href="http://ozone.unep.org/pdfs/Montreal-Protocol2000.pdf">http://ozone.unep.org/pdfs/Montreal-Protocol2000.pdf</ext-link> <comment>on 28 June 2011</comment>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Watson</surname> <given-names>J.S.</given-names></string-name>, <string-name><surname>Sephton</surname> <given-names>M.A.</given-names></string-name>, <string-name><surname>Sephton</surname> <given-names>S.V.</given-names></string-name>, <string-name><surname>Self</surname> <given-names>S.</given-names></string-name>, <string-name><surname>Fraser</surname> <given-names>W.T.</given-names></string-name>, <string-name><surname>Lomax</surname> <given-names>B.H.</given-names></string-name>, <string-name><surname>Gilmour</surname> <given-names>I.</given-names></string-name>, <string-name><surname>Wellman</surname> <given-names>C.H.</given-names></string-name> &#x0026; <string-name><surname>Beerling</surname> <given-names>D.J.</given-names></string-name></person-group> <year>2007</year>. <article-title>Rapid determination of spore chemistry using thermochemolysis gas chromatography-mass spectrometry and micro-Fourier transform infrared spectroscopy.</article-title> <source><italic>Photochemical and Photobiological Sciences</italic></source> <volume>6</volume>, <fpage>689</fpage>&#x2013;<lpage>694</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Williams</surname> <given-names>D.H.</given-names></string-name> &#x0026; <string-name><surname>Fleming</surname> <given-names>I.</given-names></string-name></person-group> <year>1980</year>. <source><italic>Spectroscopic methods in organic chemistry.</italic></source> <publisher-loc>London</publisher-loc>: <publisher-name>McGraw-Hill</publisher-name>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

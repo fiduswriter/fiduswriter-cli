@@ -1,31 +1,23 @@
 # Maintainer: Johannes Wilm <johannes@wilm.one>
 pkgname=fidusconvert
-pkgver=0.1.0
+pkgver=0.1.31
 pkgrel=1
-pkgdesc="Command-line tool for Fidus Writer document conversion"
-arch=('any')
+pkgdesc="Standalone command-line tool for Fidus Writer document conversion (no Node.js runtime required)"
+arch=('x86_64' 'aarch64')
 url="https://fiduswriter.org"
-license=('AGPL3')
-depends=('nodejs>=18' 'npm')
-makedepends=('typescript')
-source=("$pkgname-$pkgver.tar.gz::https://git.fiduswriter.org/fiduswriter/fiduswriter-cli-ts/archive/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+license=('AGPL-3.0-or-later')
+depends=('glibc' 'gcc-libs')
+makedepends=('rust' 'nodejs' 'pnpm' 'clang')
 
 build() {
-    cd "$srcdir/fiduswriter-cli-ts"
-    npm install
-    npm run build
+    cd "$startdir/../.."
+    # Sibling checkouts of fiduswriter-document-ts, fiduswriter-books-ts and
+    # fwtoolkit must be present (or FIDUSWRITER_*_DIR env vars set).
+    pnpm install --frozen-lockfile
+    cargo build --release
 }
 
 package() {
-    cd "$srcdir/fiduswriter-cli-ts"
-
-    install -d "$pkgdir/usr/lib/node_modules/@fiduswriter/cli"
-    cp -r dist templates package.json "$pkgdir/usr/lib/node_modules/@fiduswriter/cli/"
-
-    cd "$pkgdir/usr/lib/node_modules/@fiduswriter/cli"
-    npm install --production --ignore-scripts
-
-    install -d "$pkgdir/usr/bin"
-    ln -sf "/usr/lib/node_modules/@fiduswriter/cli/dist/bin/fidusconvert.js" "$pkgdir/usr/bin/fidusconvert"
+    cd "$startdir/../.."
+    install -Dm755 target/release/fidusconvert "$pkgdir/usr/bin/fidusconvert"
 }

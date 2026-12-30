@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21221-87793-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>ICCH15 Proceedings &#x2013; full length</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The Ethnic Differences of Stroke in Yakutia</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Chugunova</surname>
+<given-names initials="S.A.">S.A.</given-names>
+</name>
+<degrees>PhD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Nikolaeva</surname>
+<given-names initials="T.J.">T.Ja.</given-names>
+</name>
+<degrees>MD</degrees>
+</contrib>
+<aff id="aff0001"><sup>1</sup><italic>Yakutsk Science Center of Complex Medical Problems of the Siberian Branch of the Russian Academy of Medical Sciences</italic></aff>
+<aff id="aff0002"><sup>2</sup><italic>North-Eastern Federal University named after M.K. Ammosov</italic></aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract.</title>
+<p><italic>Background</italic>. In Yakutia, the morbidity and mortality from stroke increased in the last two decades. Stroke share in the total mortality structure increased significantly. According to the autopsy hemorrhagic stroke was more common in indigenous patients.</p>
+<p>Objective. The aim of the study was to examine ethnic features of stroke patients of the indigenous and non-indigenous ethnicity admitted to Regional Vascular Center (RVC), Yakutsk.</p>
+<p><italic>Design</italic>. The study used data from a hospital stroke registry which took into account the cases of of acute stroke in 2011. Stroke type and etiology were determined by clinical examination, CT and MRI studies, cerebral angiography and ultrasound of cerebral vessels.</p>
+<p><italic>Results</italic>. 1,108 patients in total were hospitalized (51.4&#x0025; male, n &#x003D; 569). The mean age was 60.5 &#x00B1; 12.9 years, men &#x2013; 59.1 &#x00B1; 12.8, female &#x2013; 61.9 &#x00B1; 13.05. 592 ischemic strokes (IS) (53.4&#x0025;), 236 hemorrhagic strokes (HS) (21.3&#x0025;), 280 transient ischemic attacks (TIA) (25.3&#x0025;) were diagnosed. Patients with stroke are divided into three groups according to the ethnicity: native ethnicity (n &#x003D; 411; 49.6&#x0025;), Russians (n &#x003D; 347; 41.9&#x0025;) and other nationalities (n &#x003D; 70; 8.5&#x0025;). When comparing the incidence of HS in different ethnic groups it was founded that indigenous patients had more cases of HS than Russians (38&#x0025; vs 20.2&#x0025;, <italic>p</italic> &#x003C;0.05) (Adjusted odds ratio &#x003D; 2.42; 95&#x0025; confidence interval: 1.72 &#x2013; 3.41). Mean age of IS and HS indigenous patients had no significant differences compared with the average age of Russian ethnicity patients (<italic>p</italic> &#x003D; 0.69; <italic>p</italic> &#x003D; 0.201, respectively).</p>
+<p><italic>Conclusions</italic>. The data of the study suggest that among the patients with stroke in the indigenous population the share of a hemorrhagic form is higher than in those of non-indigenous Caucasians. At the same time, the average age of patients, both at the ischemic stroke and at the hemorrhagic stroke had no significant differences by ethnicity. Further studies are needed to establish the causes of ethnic differences of stroke in Yakutia.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>epidemiology</kwd>
+<kwd>ischemic stroke</kwd>
+<kwd>hemorrhagic stroke</kwd>
+<kwd>incidence</kwd>
+<kwd>racial differences</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="17"/>
+<page-count count="9"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background.</title>
+<p>Cerebral stroke is the second leading cause of death in Russia [<xref ref-type="bibr" rid="cit0001">1</xref>]. In Yakutia, the morbidity and mortality from stroke increased in the last two decades. For example, the stroke rate increased from 244.1 per 100,000 of population in 2006 to 295.9 in 2010 [<xref ref-type="bibr" rid="cit0002">2</xref>]. Stroke share in the total mortality structure increased significantly (at autopsy in about 2 times in the last 20 years). The increase was mainly due to the hemorrhagic form of stroke. According to the autopsy hemorrhagic stroke was more common in indigenous patients [<xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0004">4</xref>].</p>
+<p>Yakutia occupies one fifth part of Russia&#x0027;s territory and 40&#x0025; of Yakutia&#x0027;s territory is located beyond the Arctic Circle. Overall population of the region is more than 950,000 people with the adult&#x0027;s population comprising more than 730,000 people [<xref ref-type="bibr" rid="cit0005">5</xref>]. Yakutia is home to two major ethnic groups that make up 94.1&#x0025; of the population:</p>
+<p>1) the indigenous, relating to the Mongoloid (Asian) race (Yakuts (49.9&#x0025;), Evenks (2.2&#x0025;), Evens (1.6&#x0025;), Dolgans (0.2&#x0025;), Yukagirs (0.1 &#x0025;), Chukchi (0.1&#x0025;);</p>
+<p>2) the non-indigenous, relating to the Caucasians (Russians (37.8&#x0025;), Ukrainians (2.2&#x0025;) [<xref ref-type="bibr" rid="cit0005">5</xref>].</p>
+<p><bold>Objective</bold>. The aim of our study was to examine ethnic features of stroke patients of the indigenous and non-indigenous ethnicity admitted to Regional Vascular Center (RVC), Yakutsk.</p>
+</sec>
+<sec id="s0002">
+<title>Design.</title>
+<p>The study used data from a hospital stroke registry which took into account the cases of of acute stroke in 2011. The patients admitted to the stroke unit at the Department of Neurology of the Regional Vascular Centre (RVS, Yakutsk) in 2011 were consecutively included to our study. We used data from the Hospital register of stroke. All patients with acute cerebrovascular accident, without exception, are admitted to the RVS from Yakutsk city, with a population of 269,601 inhabitants [<xref ref-type="bibr" rid="cit0005">5</xref>]. These were patients with acute symptoms of cerebral circulation impairment in the last 24 hours and / or fluctuation or progression for a long time [<xref ref-type="bibr" rid="cit0006">6</xref>]. Patients from other parts of the region with indications, which include the need for high-tech stroke treatment methods, are hospitalized into the RVS.</p>
+<p>Signs of acute cerebral circulation impairment were diagnosed by a trained neurologist. Type and etiology of stroke were determined by clinical examination, computed tomography (64-slice) and/or magnetic resonance imaging (the magnetic field strength 1.5 Tesla) of the brain, doppler and duplex sonography of cerebral and brachiocephalic vessels, and cerebral angiography. Neuroimaging data were studied and described CT doctor.</p>
+<p>Patients with diseases classified by codes I 60 &#x2013; I 64, G 45 &#x2013; G 46 to International Statistical Classification of Diseases and Related Health (10<sup>th</sup> revision) were included in the study [<xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0008">8</xref>]. Separation by stroke type was conducted as follows: cerebral infarction was considered as the type of &#x0022;ischemic stroke&#x0022; (IS), intracerebral hemorrhages, subarachnoid hemorrhages, subarachnoid- parenchymal hemorrhages, isolated intraventricular hemorrhages of non-traumatic etiology were typed as &#x0022;hemorrhagic stroke&#x0022; (HS).</p>
+<p>To achieve the research objective the following characteristics were analyzed: age, gender, type of stroke in indigenous and non-indigenous patients.</p>
+<p>The patients were separated on ethnicity: Mongoloid (Asian) race representatives (Yakuts, Evens, Evenki, Dolgans, Yukagirs, Chukchi) were considered as &#x0022;the indigenous&#x0022;, Caucasians (Russians, Ukrainians) &#x2013; &#x0022;the non-indigenous&#x0022;. The latter group subsequently is called &#x0022;the Russians&#x0022;. Members of other non-indigenous ethnicities (Buryats, Tatars, Kyrgyz, etc.) made the group of &#x0022;the other&#x0022;.</p>
+<p>1,108 patients in total were screened with a diagnosis of &#x0022;acute cerebrovascular accident&#x0022;, including randomized group of 828 patients with a diagnosis of &#x0022;acute stroke&#x0022;.</p>
+</sec>
+<sec id="s0003">
+<title>Statistical analysis</title>
+<p>The analysis was performed using the software package STATISTICA version 6.0.</p>
+<p>Checking of the normal distribution of quantitative signs was performed using the Kolmogorov-Smirnov test. For all quantitative signs in the compared groups arithmetical mean and standard deviation were evaluated. These descriptive statistics in the text are presented as M &#x00B1; &#x03C3;, where M &#x2013; mean, and &#x03C3; &#x2013; standard deviation. Quantitative signs that did not have a normal distribution were described by medians (Me) and quartiles [Q1; Q3].</p>
+<p>For quantitative traits with normal distribution T-test was used. For comparison of the parameters of the two groups that did not have a normal distribution, non-parametric method U-Mann-Whitney test was used.</p>
+<p>Studying of the relationship between pairs of discrete qualitative traits was performed using analysis of paired contingency tables. Besides the evaluations Fisher&#x0027;s exact test and the achieved level of statistical significance, strength of associations in the values of the relative risk (OR) with 95&#x0025; confidence interval (CI) was assessed.</p>
+</sec>
+<sec id="s0004">
+<title>Results.</title>
+<p>1,108 patients with acute cerebral circulation impairment in total were examined (males n &#x003D; 569; 51.4&#x0025;). The average age was 60.5 &#x00B1; 12.9 (range, 16 to 101 years) in the general group, including in men &#x2013; 59.1 &#x00B1; 12.8 (range, 16 to 88 years), in women &#x2013; 61.9 &#x00B1; 13.05 (range, 21 to 101 years). Thus, the average age of male patients was lower than that of female patients (<italic>p</italic> &#x003D; 0.0003 (T-test)).</p>
+<p>In the general group there were indigenous patients (n &#x003D; 570; 51.4&#x0025;), Russians (n &#x003D; 440; 39.7&#x0025;) and those of other ethnic groups (n &#x003D; 98; 8.8&#x0025;).</p>
+<p>592 ischemic strokes (IS) (53.4&#x0025;), 236 hemorrhagic strokes (HS) (21.3&#x0025;), 280 (25.3&#x0025;) transient ischemic attacks (TIA) were diagnosed.</p>
+<p>In the group of indigenous patients there were 255 IS (44.7&#x0025;), 156 HS (27.4&#x0025;), 159 TIA (27.9&#x0025;). In the group of Russians there were 277 IS (62.9&#x0025;), 70 HS (15.9&#x0025;), 93 TIA (21.1&#x0025;). In the group of patients of other ethnicities there were 60 IS (61.2&#x0025;), 10 HS (10.2&#x0025;), 28 TIA (28.6&#x0025;). Thus, the number of patients with stroke (IS and HS) amounted 828 cases, including Indigenous (n &#x003D; 411; 49.6&#x0025;), Russians (n &#x003D; 347; 41.9&#x0025;), another ethnic patients (n &#x003D; 70; 8.5&#x0025;).</p>
+<p>A comparative analysis was made between the two most numerous ethnic groups of patients with stroke.</p>
+<p>In the indigenous patients 255 IS cases (62&#x0025;), 156 HS cases (38&#x0025;) are diagnosed. Among patients of Russian ethnicity 277 IS (79.8&#x0025;) and 70 HS cases (20.2&#x0025;) are diagnosed. When comparing the incidence of HS in different ethnic groups we found that indigenous patients had more cases of HS than Russians (38&#x0025; vs 20.2&#x0025;, <italic>p</italic> &#x003C;0.05) (Adjusted odds ratio &#x003D; 2.42; 95&#x0025; confidence interval: 1.72 &#x2013; 3.41).</p>
+<p>The average age of Indigenous patients with IS was 63.3 &#x00B1; 12.01 (range, 28 to 94 years), while in the IS Russians it was 63.7 &#x00B1; 11.8 (range, 24 to 88 years).</p>
+<p>The average age of HS Indigenous patients was 55.05 &#x00B1; 13.4 (range, 16 to 83 years), while in the Russians 57.6 &#x00B1; 14.9 (range, 22 to 101 years).</p>
+<p>Thus, the average age of patients with IS and HS had no significant differences by ethnicity (<italic>p</italic> &#x003D; 0.69; <italic>p</italic> &#x003D; 0.201, respectively, T-test).</p>
+<p>In the next stage of the study we randomized a group of patients with stroke of indigenous and Russian ethnicity living in the city of Yakutsk. In this group there were 653 patients, including Indigenous (n &#x003D; 320; 49.1&#x0025;) and Russians (n &#x003D; 333; 50.9&#x0025;). There were 346 (52.9&#x0025;) men and 307 women (47.1&#x0025;). 490 cases of IS (75.04&#x0025;) and 163 cases of HS (24.9&#x0025;) were diagnosed in the group.</p>
+<p>A demographic characteristic of the patients according to ethnicity and type of stroke is shown in <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>The demographic characteristics of patients with stroke, depending on ethnicity and type of stroke</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">General group (n=653)</td>
+<td align="center">IS (n=490)</td>
+<td align="center">HS (n=163)</td>
+</tr>
+<tr>
+<td align="left">Indigenous (n, % of the number of patients in this ethnic group)</td>
+<td align="center">320 (100 %)</td>
+<td align="center">217 (67.8 %)</td>
+<td align="center">103 (32.2 %)</td>
+</tr>
+<tr>
+<td align="left">Male (n, % of the number of patients of this type of stroke)</td>
+<td align="center">186 (58.1 %)</td>
+<td align="center">136 (62.7%)</td>
+<td align="center">50 (48.5 %)</td>
+</tr>
+<tr>
+<td align="left">Mean age (years)</td>
+<td align="center">62 &#x005B;53; 72&#x005D;</td>
+<td align="center">63 &#x005B;55; 73&#x005D;</td>
+<td align="center">58 &#x005B;50; 66&#x005D;</td>
+</tr>
+<tr>
+<td align="left">Russians (n, % of the number of patients in this ethnic group)</td>
+<td align="center">333</td>
+<td align="center">273 (82 %)</td>
+<td align="center">60 (18 %)</td>
+</tr>
+<tr>
+<td align="left">Male (n, % of the number of patients of this type of stroke)</td>
+<td align="center">160 (48 %)</td>
+<td align="center">133 (48.7 %)</td>
+<td align="center">27 (45 %)</td>
+</tr>
+<tr>
+<td align="left">Mean age (years)</td>
+<td align="center">63 &#x005B;54; 72&#x005D;</td>
+<td align="center">64 &#x005B;55; 73&#x005D;</td>
+<td align="center">59 &#x005B;53; 70&#x005D;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>There was no statistically significant difference in age between the two ethnic groups in the general group of patients with stroke (<italic>p</italic> &#x003D; 0.188, Mann-Whitney U test).</p>
+<p>When comparing the average age of IS indigenous patients (n &#x003D; 217) (63 [55; 73]; range, 28 to 94 years) and Russians (n &#x003D; 273) (64 [55; 73]; range, 24 to 88 years) no significant differences were found (<italic>p</italic> &#x003D; 0.957, Mann-Whitney U test).</p>
+<p>Among patients with HS also no statistically significant differences in age by ethnicity (<italic>p</italic> &#x003D; 0.323, Mann-Whitney U test) were revealed. Thus, the average age of HS indigenous (n &#x003D; 103) was 58 [50; 66] (range, 16 to 83 years), while the average age of Russian HS patients (n &#x003D; 60) was 59 [53; 70] (range, 22 to 101 years).</p>
+<p>Comparative analysis of the frequency of different types of stroke among ethnic groups revealed a significant difference. 103 HS cases among indigenous patients (32.2&#x0025;) and 60 HS cases among the Russians (18.02&#x0025;) were registered. The number of IS cases was 217 (67. 8&#x0025;) among the indigenous and 273 (82&#x0025;) among the Russians. The ratio of HS: IS was 1: 4.5 in the Russians and 1: 2.6 in the Indigenous. Thus, in the group of Yakutsk residents patients of native ethnicity had a greater number of HS compared with those of Russian ethnicity (Fisher test <italic>p</italic> &#x003D; 0.000001 (Adjusted odds ratio &#x003D; 2.16; 95&#x0025; confidence interval: 1.48 &#x2013; 3.12) (32.2&#x0025; vs 18.02&#x0025;, respectively).</p>
+</sec>
+<sec id="s0005">
+<title>Discussion.</title>
+<p>Our study for the first time described the ethnic characteristics of stroke in Yakutia, based on data from Hospital register and data neuroimaging, which was made to all the examined patients. When comparing the HS morbidity in different ethnic groups we found that indigenous patients had more cases of HS than the Russian ones. Mean age of IS and HS indigenous patients had no significant differences in comparison with the average patient age of Russian nationality.</p>
+<p>In the previous surveys the structural features of a stroke in Yakutia were elucidated. Thus, according to the territorial and population Stroke register, held in Yakutsk in 2006, the trend to a high frequency of HS among the indigenous population was specified, but the difference did not reach statistical significance [<xref ref-type="bibr" rid="cit0009">9</xref>]. Perhaps it was due to the fact that in their study, neuroimaging was performed only to 73.2&#x0025; of patients with stroke, which could affect the diagnosis of the type of stroke. It was also shown that the proportion of HS in the general structure of stroke in Yakutia is higher in comparison with the indexes along Russia: the ratio of ischemic and hemorrhagic stroke was 2.2: 1 [<xref ref-type="bibr" rid="cit0010">10</xref>]. According to Skvortsova VI et al. data, intracerebral hemorrhage and subarachnoid hemorrhage comprise 14.1&#x0025; and 3&#x0025; of all strokes in Russia, respectively [<xref ref-type="bibr" rid="cit0011">11</xref>]. Thus, the ratio of ishemic and hemorrhagic stroke is 4.8 : 1.</p>
+<p>Our data are also corresponds to the information about the existence of ethnic differences in the incidence of intracerebral hemorrhage [<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>, <xref ref-type="bibr" rid="cit0016">16</xref>]. Compared to the U.S. white population, Alaska Natives have a greater mortality from stroke (as a whole from stroke and from hemorrhagic stroke) at a young age (under 45 years) [<xref ref-type="bibr" rid="cit0017">17</xref>].</p>
+<p>In our study the ethnic differences in the frequency of types of stroke, derived from data on the general base of the patients admitted from all parts of Yakutia, were confirmed with the data base of patients hospitalized from Yakutsk city.</p>
+<p>A limitation of our study is that the number of patients is relatively small, as the data of one year period are used. In the future it is necessary to accumulate data on the base of Hospital stroke. Besides, it is necessary to create a database of patients with acute stroke admitted to other hospitals in Yakutia, particularly in other parts of the region.</p>
+<p>Established ethnic differences in the HS frequency are associated with factors that still remain unclear. It is necessary to investigate the risk factors for stroke in different ethnic groups in Yakutia, including the prevalence and severity of arterial hypertension. It is also necessary to examine the frequency of other causes of cerebral vessels ruptures, such as aneurysms and brain vascular malformations in different ethnic groups. Perhaps, there are structural features of the walls of cerebral blood vessels, such as the weakness of the connective tissue of cerebral vessels in the certain ethnic group. It is also necessary to investigate the features of social, climatic factors, and changes in the way of life of different ethnic groups, which have occurred during the last decades in Yakutia.</p>
+</sec>
+<sec id="s0006">
+<title>Conclusions.</title>
+<p>The data of our study suggest that among the patients with stroke in the indigenous population the share of a hemorrhagic form is higher than in those of non-indigenous Caucasians. At the same time, the average age of patients, both at the ischemic stroke and at the hemorrhagic stroke had no significant differences by ethnicity. Further studies are needed to establish the causes of ethnic differences of stroke in Yakutia.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Skvortsova</surname> <given-names>VI</given-names></string-name></person-group>. <source>Reducing of morbidity, mortality and disability from stroke in the Russian Federation. J Neurol and Psychiatry named after S.S. Korsakov (Rus.). Materials of the II Russian International Congress &#x0022;Cerebrovascular pathology and stroke&#x0022;</source>. <year>2007</year>; P. <fpage>25</fpage>-<lpage>27</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Nikolayeva</surname> <given-names>TY</given-names></string-name>, <string-name><surname>Chugunova</surname> <given-names>SA</given-names></string-name>, <string-name><surname>Kuzmina</surname> <given-names>ZM</given-names></string-name>, <string-name><surname>Egorova</surname> <given-names>NE</given-names></string-name></person-group>. <article-title>Clinical and epidemiological study of stroke in the Republic Sakha (Yakutia)</article-title>. <source>Proceedings of the Republican Scientific-Practical Conference &#x0022;Improving the care of patients with vascular disease in the Republic Sakha (Yakutia)&#x0022;</source>. <publisher-loc>Yakutsk</publisher-loc>, <year>2012</year>; P. <fpage>72</fpage>-<lpage>75</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Vinnichuk</surname> <given-names>SA</given-names></string-name>, <string-name><surname>Argunov</surname> <given-names>VA</given-names></string-name>, <string-name><surname>Trufanov</surname> <given-names>AS</given-names></string-name></person-group>. <article-title>Evolution of cerebrovascular pathology in Yakutia for 20 years</article-title>. <source>J Neurol and Psychiatry named after S.S. Korsakov. Suppl. &#x0022;Proceedings of the II Russian International Congress &#x201C;Cerebrovascular pathology and stroke&#x201D;</source>. <year>2007</year>; P. <fpage>201</fpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Argunov</surname> <given-names>VA</given-names></string-name>, <string-name><surname>Vinnichuk</surname> <given-names>SA</given-names></string-name>, <string-name><surname>Trufanov</surname> <given-names>AS</given-names></string-name>, <string-name><surname>Basharin</surname> <given-names>KG</given-names></string-name></person-group>. <article-title>The structure of cerebrovascular disease in the population of Yakutsk and its dynamics over the 20-year period</article-title>. <source>Abstracts of the X International Symposium of the Japan- Russia Medical Exchange</source>. <year>2003</year>; P. <fpage>277</fpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="web"><source>Reports &#x0022;The results of the population census of 2010. Volumes of the official publication of the All Russia national census of 2010&#x00BB;</source>. Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://www.gks.ru/free&#x005F;doc/new&#x005F;site/perepis2010/croc/perepis&#x005F;itogi1612.htm/">http://www.gks.ru/free&#x005F;doc/new&#x005F;site/perepis2010/croc/perepis&#x005F;itogi1612.htm/</ext-link></comment></mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="book"><source>Principles of diagnosis and treatment of patients with acute cerebral circulation impairment. Guidelines</source>. <publisher-loc>Moscow</publisher-loc>: <publisher-name>Russian Ministry of Health</publisher-name>. <year>2000</year>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="book"><source>Annex to the order of the Ministry of Health and Social Development of the Russian Federation dated July 6, 2009 &#x2116; 389n</source>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="book"><source>International Statistical Classification of Diseases and Related Health, 10th Revision (ICD-10)</source>. <publisher-loc>Moscow</publisher-loc>: <publisher-name>Meditsina</publisher-name>; <year>2003</year>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="thesis"><person-group person-group-type="author"><string-name><surname>Tretyakova</surname> <given-names>NN</given-names></string-name></person-group>. <source>Epidemiology and ethnic characteristics of stroke in Yakutsk (register data)</source>: <comment>thesis Ph.D. dissertation</comment>. <publisher-loc>Moscow</publisher-loc>. <year>2006</year>. <fpage>25</fpage> p.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="thesis"><person-group person-group-type="author"><string-name><surname>Nikolaeva</surname> <given-names>TJ</given-names></string-name></person-group>. <source>Ischemic stroke in the East Siberian region: epidemiology, risk factors, clinical, genetic and neuroimmune mechanisms</source>: <comment>thesis of MD dissertation</comment>. <publisher-loc>Moscow</publisher-loc>. <year>2006</year>. <fpage>40</fpage> p.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="book"><source>Hemorrhagic Stroke. A practical guide / edited by Skvortsova VI, Krylov VV</source>. <publisher-loc>Moscow</publisher-loc>: <publisher-name>GEOTAR &#x2013; Media</publisher-name>; <year>2005</year>: P. <fpage>9</fpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Broderick</surname> <given-names>JP</given-names></string-name>, <string-name><surname>Miller</surname> <given-names>R</given-names></string-name>, <string-name><surname>Khoury</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Alwell</surname> <given-names>K</given-names></string-name>, <string-name><surname>Kissela</surname> <given-names>BM</given-names></string-name>, <string-name><surname>Woo</surname> <given-names>D</given-names></string-name>, <string-name><surname>Shukla</surname> <given-names>R</given-names></string-name>, <string-name><surname>Moomaw</surname> <given-names>C</given-names></string-name>, <string-name><surname>Gebel</surname> <given-names>J</given-names></string-name>, <string-name><surname>Pancioli</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Brott</surname> <given-names>TG</given-names></string-name>, <string-name><surname>Kothari</surname> <given-names>RU</given-names></string-name></person-group>. <article-title>Incidence rates of stroke for blacks and whites: preliminary results from the Greater Cincinnati/Northern Kentucky Stroke Study</article-title>. <source>Stroke</source>. <year>2001</year>; <volume>32</volume>: <fpage>320</fpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Qureshi</surname> <given-names>AI</given-names></string-name>, <string-name><surname>Tuhrim</surname> <given-names>S</given-names></string-name>, <string-name><surname>Broderick</surname> <given-names>JP</given-names></string-name>, <string-name><surname>Batjer</surname> <given-names>HH</given-names></string-name>, <string-name><surname>Hondo</surname> <given-names>H</given-names></string-name>, <string-name><surname>Hanley</surname> <given-names>DF</given-names></string-name></person-group>. <article-title>Spontaneous Intracerebral Hemorrhage</article-title>. <source>N Engl J Med</source>. <year>2001</year>; <volume>344</volume>:<fpage>1450</fpage>-<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kissela</surname> <given-names>B</given-names></string-name>, <string-name><surname>Schneider</surname> <given-names>A</given-names></string-name>, <string-name><surname>Kleindorfer</surname> <given-names>D</given-names></string-name>, <string-name><surname>Khoury</surname> <given-names>J</given-names></string-name>, <string-name><surname>Miller</surname> <given-names>R</given-names></string-name>, <string-name><surname>Alwell</surname> <given-names>K</given-names></string-name>, <string-name><surname>Woo</surname> <given-names>D</given-names></string-name>, <string-name><surname>Szaflarski</surname> <given-names>J</given-names></string-name>, <string-name><surname>Gebel</surname> <given-names>J</given-names></string-name>, <string-name><surname>Moomaw</surname> <given-names>C</given-names></string-name>, <string-name><surname>Pancioli</surname> <given-names>A</given-names></string-name>, <string-name><surname>Jauch</surname> <given-names>E</given-names></string-name>, <string-name><surname>Shukla</surname> <given-names>R</given-names></string-name>, <string-name><surname>Broderick</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Stroke in a biracial population: the excess burden of stroke among blacks</article-title>. <source>Stroke</source>. <year>2004</year>; <volume>35</volume>(<issue>2</issue>): <fpage>426</fpage>-<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zahuranec</surname> <given-names>DB</given-names></string-name>, <string-name><surname>Brown</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Lisabeth</surname> <given-names>LD</given-names></string-name>, <string-name><surname>Gonzales</surname> <given-names>NR</given-names></string-name>, <string-name><surname>Longwell</surname> <given-names>PJ</given-names></string-name>, <string-name><surname>Eden</surname> <given-names>SV</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Garcia</surname> <given-names>NM</given-names></string-name>, <string-name><surname>Morgenstern</surname> <given-names>LB</given-names></string-name></person-group>. <article-title>Differences in intracerebral hemorrhage between Mexican Americans and non-Hispanic whites</article-title>. <source>Neurology</source>. <year>2006</year>; <volume>66</volume>(<issue>1</issue>): <fpage>30</fpage>-<lpage>34</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jacobs</surname> <given-names>BS</given-names></string-name>, <string-name><surname>Boden-Albala</surname> <given-names>B</given-names></string-name>, <string-name><surname>Lin</surname> <given-names>IF</given-names></string-name>, <string-name><surname>Sacco</surname> <given-names>RL</given-names></string-name></person-group>. <article-title>Stroke in the young in the northern Manhattan stroke study</article-title>. <source>Stroke</source> <year>2002</year>; <volume>33</volume>: <fpage>2789</fpage>-<lpage>93</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>R. D.</given-names> <surname>Horner</surname></string-name>, <string-name><given-names>G.M.</given-names> <surname>Day</surname></string-name>, <string-name><given-names>A.P.</given-names> <surname>Lanier</surname></string-name>, <string-name><given-names>E.M.</given-names> <surname>Provost</surname></string-name>, <string-name><given-names>R.D.</given-names> <surname>Hamel</surname></string-name>, <string-name><given-names>B.A.</given-names> <surname>Trimble</surname></string-name></person-group>. <article-title>Stroke Mortality Among Alaska Native People</article-title>. <source>Am J Public Health</source>. <year>2009</year>; <volume>99</volume>(<issue>11</issue>): <fpage>1996</fpage>-<lpage>2000</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

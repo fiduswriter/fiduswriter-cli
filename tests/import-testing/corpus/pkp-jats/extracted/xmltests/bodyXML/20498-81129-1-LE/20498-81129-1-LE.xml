@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20498-81129-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Limitations of poster presentations reporting educational innovations at a major international medical education conference</article-title>
+</title-group>
+<contrib-group><contrib contrib-type="author">
+<name>
+<surname>Gordon</surname>
+<given-names initials="M.">Morris</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Darbyshire</surname>
+<given-names initials="D.">Daniel</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Saifuddin</surname>
+<given-names initials="A.">Aamir</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Vimalesvaran</surname>
+<given-names initials="K.">Kavitha</given-names>
+</name>
+<xref ref-type="aff" rid="aff0005"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Faculty of Health and Social Care, University of Salford, Salford, UK</aff>
+<aff id="aff0002"><label>2</label>Department of Paediatrics, Blackpool Victoria Hospital, Blackpool, UK</aff>
+<aff id="aff0003"><label>3</label>Department of Urology, Salford Royal Hospital, Salford, UK</aff>
+<aff id="aff0004"><label>4</label>Department of General Medicine, King&#x2019;s College Hospital, London, UK</aff>
+<aff id="aff0005"><label>5</label>Department of General Surgery, King&#x2019;s College Hospital, London, UK</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Contact information</bold>: Dr Morris Gordon, Mary Seacole Building, MS 3.46, Frederick Road Campus, University of Salford, Greater Manchester, M6 6PU, Email: <email>morris@betterprescribing.com</email>, Phone ++44 7816 687 791</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-24"><day>24</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2013-01-24"><day>24</day><month>01</month><year>2013</year></date>
+<date date-type="accepted" iso-8601-date="2013-01-31"><day>31</day><month>01</month><year>2013</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><italic>Background:</italic> In most areas of medical research, the label of &#x2018;quality&#x2019; is associated with well-accepted standards. Whilst its interpretation in the field of medical education is contentious, there is agreement on the key elements required when reporting novel teaching strategies. We set out to assess if these features had been fulfilled by poster presentations at a major international medical education conference. <italic>Methods:</italic> Such posters were analysed in four key areas: reporting of theoretical underpinning, explanation of instructional design methods, descriptions of the resources needed for introduction, the offering of materials to support dissemination. <italic>Results:</italic> Three hundred and twelve posters were reviewed with 170 suitable for analysis. Forty-one percent described their methods of instructional or innovation design. Thirty-three percent gave details of equipment and 29% of studies described resources that may be required for delivering such an intervention. Further resources to support dissemination of their innovation were offered by 36%. Twenty-three percent described the theoretical underpinning or conceptual frameworks upon which their work was based. <italic>Conclusions:</italic> These findings suggest that posters presenting educational innovation are currently limited in what they offer for educators. Presenters should seek to enhance their reporting of these crucial aspects by employing existing published guidance and organising committees may wish to consider explicitly requesting such information at the time of initial submission</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords</title>
+<kwd>Patient safety</kwd>
+<kwd>non-technical skills</kwd>
+<kwd>human factors</kwd>
+<kwd>adverse events</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="6"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title>Background</title>
+<p>Quality is a key concern in all fields of medical research. Within clinical medicine, there is a very clear hierarchy of research methods, with higher level methods likely to contribute more to the wider &#x2018;clinical truth&#x2019;. Through work by international organisations that promote systematic review methods, such as the Cochrane Collaboration, evidence can be consistently synthesised to support evidence-based medicine and enhance patient care.</p>
+<p>In the world of medical education, the situation is far more complex and challenging. An article in the British Medical Journal several years ago sparked an active debate regarding the nature of quality within medical research (<xref ref-type="bibr" rid="cit0001">1</xref>). The authors concluded that research lacks methodological rigor. This led to responses from scholars in the field within the pages of this journal (<xref ref-type="bibr" rid="cit0002">2</xref>) who were concerned that medical education research &#x2018;cannot be viewed in such a uni-dimensional way&#x2019; and that evidence should not be viewed in hierarchies of quality, but should be selected like colours in a rich tapestry. Eva (<xref ref-type="bibr" rid="cit0003">3</xref>) describes this as &#x2018;an endless oscillation between promoting the evolving empirically grounded approach and the associated criticisms of the accumulated findings&#x2019;, concluding that quality in medical education research should be based on our understanding of the problems, rather than on whether or not a particular research methodology has been adopted. Questions such as &#x2018;how&#x2019;, &#x2018;why&#x2019; and &#x2018;when&#x2019; education is effective are increasingly being sought from researchers.</p>
+<p>The &#x2018;Best Evidence Medical Education&#x2019; (BEME) collaboration has endevoured to address such issues and has produced materials for data extraction that seek to view quality in a multidimensional manner. As well as supporting evidence synthesis, such materials support the view that quality should not be based on a single arbiter and offer insights into gold standard elements of reporting educational innovations.</p>
+<p>Whilst such ideas surrounding the reporting of medical education research are clearly widespread in the literature, it is unclear how much this debate is influencing those who are reporting research. We set out to assess the quality of poster presentations describing educational innovations at a major international medical education conference from a multi-dimensional perspective.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>At the 2012 Association of Medical Education in Europe (AMEE) International Conference 2012 in Lyon conference, there were 636 poster presentations in the English language (9). A random sample of 50% of these was selected for inclusion in the assessment process. Presentations reporting a new innovation or method were included and data extracted using a pro forma (Appendix 1). The studies included were analysed in four key areas: reporting of theoretical underpinning, reporting of instructional design methods, descriptions of resources needed for introduction and finally the offering of materials to support dissemination.</p>
+<p>The first fifteen posters were assessed each by two authors to assess concordance, which was 75%. The discrepancies were analysed and assessment of a further ten posters gave 88% concordance in the major assessment items. The remaining posters were evaluated by one author each. Any concerns regarding decisions were discussed between the authors and a consensus was reached.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>A total of 312 posters (49%) were assessed. 142 were excluded as they did not report a new educational innovation. This included 7 audits, 72 cross-sectional surveys, 14 narratives, 5 opinion pieces and 44 service evaluations.</p>
+<p>There were 170 poster presentations included within the analysis. Seventy of these (41%) described their methods of design. Fifty-six (33%) gave details of equipment and 49 (29%) studies described resources required. Sixty-one (36%) offered further resources to support dissemination of their innovation. Thirty-nine studies discussed theory or conceptual frameworks underpinning their work. The remaining 141 (77%) made little, if any, allusion to any such elements; they did often mention relevant literature, which may have implied an orientation to an appropriate framework, but this was not explicitly stated.</p>
+</sec>
+<sec id="s0004">
+<title>Discussions</title>
+<p>Poster presentations at international medical educational conferences enable the dissemination of descriptions of exciting innovations, even if the work has not become the focus of a full-scale research project. In this small study, it has been found that such reports are often lacking in key areas that may be associated with &#x2018;quality&#x2019; in the context of educational research.</p>
+<p>Before discussing these findings further, it is important to make clear that the authors recognise that the very element we have sought to assess is, by its very nature, not as simple as three or four criteria, as discussed above. Additionally, such judgments are also subjective, with the perspectives of the reader often influencing the perceived quality of the research. Nevertheless, it is difficult to overlook that over half of posters describing innovations offered no details regarding the resources or methods of design. Many focused on whether their intervention was effective, offering data regarding acceptability, changes in attitudes or changes in knowledge or skills. However, given the relatively small scale or early stage of most of the reported developments, the authors believe that details facilitating dissemination of these, often impressive, innovations should be prioritised over the description of low powered quantitative outcomes.</p>
+<p>The lack of details regarding the theoretical orientation or the consideration of appropriate conceptual frameworks was the starkest finding. These play an essential role in identifying the nature of educational problems and in formulating solutions or designing studies [8]. They help clarify and magnify the issues at hand. The use of frameworks allows authors to be mindful of the assumptions and foundations of their work and makes the process transparent for the reader. For those without an educational background, this may be a new concept, but it is key for informing those reviewing such work and to support future research. It many cases it is likely that the details are available but simply not presented.</p>
+<p>Whilst considering these findings, it is must be noted that this is a small study based on a single conference and only a sample of posters were reviewed. Also, whilst checks were made for concordance, not all presentations were reviewed by two authors. Additionally, the authors have focussed on studies reporting educational interventions, but clearly there are many other worthwhile forms of research and innovation that have not been considered within this definition. Finally, our definitions and judgements are ultimately subjective though, given the magnitude of our respective findings, they most likely provide an appropriate approximation.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusions</title>
+<p>These findings suggest that posters presenting educational innovation are currently limited in what they offer for educators. Presenters should seek to enhance their reporting to include these important elements. Additionally, conference organising committees may wish to consider explicitly requesting such information at the time of initial submission to support the useful dissemination of these works to their attendees.</p>
+</sec>
+</body><back>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Todres</surname> <given-names>M</given-names></string-name>, <string-name><surname>Stephenson</surname> <given-names>A</given-names></string-name>, <string-name><surname>Jones</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Medical education research remains the poor relation</article-title>. <source>BMJ</source> <year>2007</year>;<volume>335</volume>:<fpage>335</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dornan</surname> <given-names>T</given-names></string-name>, <string-name><surname>Peile</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Spencer</surname> <given-names>J</given-names></string-name></person-group>. <article-title>On &#x2018;evidence&#x2019;</article-title>. <source>Med Educ</source> <year>2008</year>;<volume>42</volume>:<fpage>232</fpage>&#x2013;<lpage>3</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eva</surname>, <given-names>K. W</given-names></string-name></person-group>. (<year>2009</year>), <article-title>Broadening the debate about quality in medical education research</article-title>. <source>Medical Education</source>, <volume>43</volume>: <fpage>294</fpage>&#x2013;<lpage>296</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Gordon</surname> <given-names>M</given-names></string-name>, <string-name><surname>Darbyshire</surname> <given-names>D</given-names></string-name>, <string-name><surname>Baker</surname> <given-names>P</given-names></string-name></person-group>. <chapter-title>Separating the wheat from the chaff&#x2026;the role of systematic review in medical education</chapter-title>. <publisher-name>IN PRESS</publisher-name>. <publisher-loc>Med Educ</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="other"><collab>AMEE International conference 2012 (Lyon) abstract book. Dundee</collab> <year>2012</year>. <comment>Retrieved on 28th November 2012.</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.amee.org/documents/AMEE%202012%20ABSTRACT%20BOOK.pdf">http://www.amee.org/documents/AMEE%202012%20ABSTRACT%20BOOK.pdf</ext-link></mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Hess</surname> <given-names>G</given-names></string-name>, <string-name><surname>Tosney</surname> <given-names>K</given-names></string-name>, <string-name><surname>Liegel</surname> <given-names>L.</given-names></string-name></person-group> <chapter-title>AMEE Guide 40: Creating effective poster presentations</chapter-title>, <publisher-name>AMEE</publisher-name>, <publisher-loc>Dundee</publisher-loc> <year>2009</year>.</mixed-citation></ref>
+</ref-list>
+</back></article>

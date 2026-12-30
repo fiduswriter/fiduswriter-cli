@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21921-102196-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Monitoring health interventions - who&#x2019;s afraid of LQAS?</article-title>
+</title-group>
+<contrib-group><contrib contrib-type="author">
+<name>
+<surname>Pezzoli</surname>
+<given-names initials="L.">Lorenzo</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Kim</surname>
+<given-names initials="S.H.">Sung Hye</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Epidemiology Consultant, London, UK</aff>
+<aff id="aff0002"><label>2</label>Consultant, Division of Pacific Technical Support, World Health Organization, Suva, Fiji</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Corresponding Author</bold> Dr Sung Hye Kim, Division of Pacific Technical Support, WHO, Suva, Fiji, <email>sunghye.kim@post.harvard.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-24"><day>24</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Lot quality assurance sampling (LQAS) is used to evaluate health services. Subunits of a population (lots) are accepted or rejected according to the number of failures in a random sample (N) of a given lot. If failures are &#x003E; decision value (d), we reject the lot and recommend corrective actions in the lot (i.e. intervention area); if they are &#x2264;d, we accept it. We used LQAS to monitor coverage during the last three days of a meningitis vaccination campaign in Niger.</p>
+</abstract>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="11"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title></title>
+<p>We selected one health area (lot) per day reporting the lowest administrative coverage in the previous two days. In the sampling plan we considered: N to be small enough to allow us to evaluate one lot per day, deciding to sample 16 individuals from the selected villages of each health area, using probability proportionate to population size; thresholds and d to vary according to administrative coverage reported; alpha&#x2264;5% (meaning that, if we would have conducted the survey 100 times, we would have accepted the lot up to five times when real coverage was at an unacceptable level) and beta&#x2264;20% (meaning that we would have rejected the lot up to 20 times, when real coverage was equal or above the satisfactory level).</p>
+<p>We classified all three lots as with acceptable coverage. LQAS appeared to be a rapid, simple, and statistically sound method for in-process coverage assessment. We encourage colleagues in the field to consider using LQAS in complement with other monitoring techniques such as house-to-house monitoring.</p>
+</sec>
+<sec id="s0002">
+<title>Short Communication</title>
+<p>When providing health services, such as vaccination (e.g. polio or meningitis vaccine), drugs (e.g. vitamin A or antihelmintics), or other interventions (e.g. mosquito nets), monitoring the extent of delivery is as important as the delivery itself, both during and after the process. In low- and middle-income countries, these field evaluations significantly absorb the already scarce human and financial resources, but do not always produce useable results (<xref ref-type="bibr" rid="cit0001">1</xref>).</p>
+<p>Lot quality assurance sampling (LQAS) is a quality control survey methodology, originated from the manufacturing industry, which has also been used to evaluate health services (<xref ref-type="bibr" rid="cit0002">2</xref>). Subunits of a population (lots) are accepted or rejected according to the number of failures in a random sample (N) of a given lot. If failures are more than <italic>d</italic>, the decision value, we reject the lot (i.e. the intervention area) and recommend corrective actions; if they are equal or less than <italic>d</italic>, we accept it. If the objective is to simply classify lots, then LQAS can be very rapid, since sampling can be truncated as soon as the number of failures exceeds <italic>d</italic> or a sample of <italic>N</italic>-<italic>d</italic> without a failure is achieved, rather thancollecting the full sample of N. In the statistics literature this is known as &#x201C;curtailed&#x201D; sampling (<xref ref-type="bibr" rid="cit0003">3</xref>). The decision value, d, is determined by consideration of <italic>N</italic>, two coverage thresholds -the lower threshold (LT) or minimum acceptable threshold and the upper threshold (UT) or desired coverage threshold-, and acceptable probabilities of classification error (alpha and beta). Alpha (or consumer risk) is the risk of accepting a lot when coverage is unacceptable, meaning that the population is not provided with a service of acceptable quality (i.e. high coverage) but the area will be considered to have achieved the target coverage. Beta (or provider risk) is the risk of rejecting the lot when coverage is of acceptable quality, meaning that additional interventions will be recommended in an area where a sufficient proportion of the target population has been already provided with the service.</p>
+<p>Generally, for coverage assessments, alpha is calculated from the LT and beta from the UT. Therefore, LQAS performs well (errors are equal or below the expected) when classifying lots with coverage that is at either extremes, as shown by the operative characteristic (OC) curve, which plots the binomial cumulative distribution as an exact function of coverage (<xref ref-type="fig" rid="f0001">Figure 1</xref>). When real coverage is neither high nor low, but moderate (i.e. is between UT and LT), the classification will be less precise. The probability of a lot with a moderate coverage being classified as high coverage or low coverage is approximately proportional to the proximity of the coverage in that area to the classification thresholds (<xref ref-type="bibr" rid="cit0004">4</xref>). This methodological characteristic is also one of the main advantages of LQAS, since, when the interval between the two thresholds, also known as "grey area", is wide enough, the classification errors will be low even with a very a small <italic>N</italic> (5;6). Logically, this advantage comes with the cost of increasing the area of uncertainty of our classification..</p>
+<fig id="f0001"><label>Figure 1</label><caption><title>Operating characteristic curve for LQAS rule rejecting programmes with more than four defectives (d=4) in a sample of sixteen (N=16), two vertical lines mark the lower threshold (LT=50%) and the upper threshold (UT=80%), Niger, December 2010</title></caption>
+<graphic xlink:href="21921-102196-1-ED_F0001.jpg"/>
+</fig>
+<p>Despite its advantages in terms of sample size, and rigorousaction-oriented  methodology, LQAS is used much less than other &#x201C;traditional&#x201D; house-to-house monitoring techniques, which are mainly  based on convenience sampling (7;8). Is this because users are intimidated by the unfamiliar statistical concepts of LQAS?</p>
+<p>&#x201C;Convenience&#x201D; approaches definitely sounds more appealing and simple. However, this term is intended as the non-probabilistic (thus non-generalizable) selection of units at-risk of low coverage, rather than as an easy and effortless way of sampling.</p>
+<p>In order to explore alternatives for house-to-house monitoring, we used LQAS to monitor coverage before the end of a 10-day meningitis vaccination campaign conducted in Niger in December 2010 (<xref ref-type="bibr" rid="cit0009">9</xref>). During the last three days of campaign, we selected an area covered by one primary health centre (lot) per day reporting the lowest administrative coverage in the suburb of the capital city, Niamey (i.e. the number of vaccine doses administered divided by the number of target population in the area) in the previous two days. The sample size for each lot was calculated using the freeware software SampleLQ v1.10 (<ext-link ext-link-type="uri" xlink:href="http://http:\\www.brixtonhealth.com/samplelq.html">http://www.brixtonhealth.com/samplelq.html</ext-link>), based on cumulative binomial probabilities (<xref ref-type="bibr" rid="cit0010">10</xref>). For each LQAS plan we considered: <italic>N</italic> to be small enough to allow us to evaluate one lot per day, deciding to sample 16 individuals; thresholds and <italic>d</italic> to vary according to administrative coverage reported; alpha to be maximum 5%  and beta maximum 20%. We had one team of two surveyors (one female and one male, both familiar with the area surveyed and fluent in the local languages) with a driver and a vehicle. Each day they visited one health area and completed one lot. They selected the 16 random sampling points per lot by probability proportionate to population size (PPS) from the list of villages with population data available from the corresponding primary health centre. Once in the selected village, the surveyors chose the first household randomly using a geographic sampling procedure. This entailed drafting a map of the locality, dividing it into smaller sectors according to existing divisions (streets, rivers, etc), and selecting one sector according to simple random sampling (SRS).Once a sector with approximately 20 houses or less was reached, one household was selected randomly.  Only one individual eligible for the vaccine (i.e. aged between one and 29 years) was selected randomly in the house for the survey. In case we had to select more than one person per village (this could have happened in large villages since PPS was used), we selected subsequent households by repeating the abovementioned procedure. Each day&#x2019;s survey was truncated as soon as a sample of <italic>N</italic>-<italic>d</italic> without a failure is achieved, before the full sample has been collected.</p>
+<p>Results of the three LQAS surveys are detailed in <xref ref-type="table" rid="t0001">Table 1</xref>. We classified all three areas as with acceptable coverage. In case of rejection, we would have recommended to exercise extra efforts in vaccinating the population in the problem areas identified, before the end of the campaign, while logistics were still in place and control measures could have been implemented more easily and rapidly.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label><caption><title>LQAS Sampling plans used day by day at health centre level during the meningitis A vaccination campaign, Niger, December 2010</title></caption>
+<table>
+<thead><tr><th align="left">Lot</th>
+<th align="center">Day of campaign</th>
+<th align="center">% Administrative Coverage (at days of campaign)</th>
+<th align="center">N</th>
+<th align="center">d</th>
+<th align="center">LT %</th>
+<th align="center">UT %</th>
+<th align="center">Alpha %</th>
+<th align="center">Beta %</th>
+<th align="center">V</th>
+<th align="center">U</th>
+<th align="center">Classification</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left">A</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">69.44-77.71 (<xref ref-type="bibr" rid="cit0006">6</xref>-<xref ref-type="bibr" rid="cit0007">7</xref>)</td>
+<td align="char" char=".">16</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">50</td>
+<td align="char" char=".">80</td>
+<td align="char" char=".">4</td>
+<td align="char" char="."> 20</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">0</td>
+<td align="left">Accepted</td>
+</tr>
+<tr><td align="left">B</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">68.64-73.11 (<xref ref-type="bibr" rid="cit0007">7</xref>-<xref ref-type="bibr" rid="cit0008">8</xref>)</td>
+<td align="char" char=".">16</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">55</td>
+<td align="char" char=".">85</td>
+<td align="char" char=".">3</td>
+<td align="char" char="."> 21</td>
+<td align="char" char=".">13</td>
+<td align="char" char=".">0</td>
+<td align="left">Accepted</td>
+</tr>
+<tr><td align="left">C</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">75.24-77.72 (<xref ref-type="bibr" rid="cit0008">8</xref>-<xref ref-type="bibr" rid="cit0009">9</xref>)</td>
+<td align="char" char=".">16</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">60</td>
+<td align="char" char=".">90</td>
+<td align="char" char=".">2</td>
+<td align="char" char="."> 21</td>
+<td align="char" char=".">14</td>
+<td align="char" char=".">0</td>
+<td align="left">Accepted</td>
+</tr></tbody></table>
+<table-wrap-foot>
+<fn id="tfn0001a"><p>N: lot sample size; d: decision value; LT: Lower Threshold; UT: Upper Threshold; V: number of vaccinated individuals found; U: &#x0009;number of unvaccinated individuals found.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>In our LQAS plans, we prioritized having lower alpha (i.e. the risk for the population) than beta (i.e. the risk for the service providers). Alpha of 5% or less meant that, if we would have conducted the survey 100 times, we may have classified a lot with acceptable coverage up to five times when real coverage below an unacceptable level (LT). Conversely, beta of 20% meant that we may have classified the lot as unacceptable coverage up to 20 times, when real coverage was above the satisfactory level (UT). These levels of error were achieved by having "grey areas" of at least 30% and the sample size of 16. Such a level of uncertainty may not be appropriate for accurate post-campaign coverage assessment, but served our purpose well during the campaign, since we needed to assess coverage rapidly.</p>
+<p>One possible limitation was that for simplicity of conduction the villages were chosen based on PPS instead of SRS of all residents in the lot. Although PPS is common practice in the field since it provides self-weighted samples, it could have introduced a certain degree of correlation affecting the LQAS errors, the effect of which is unknown.</p>
+<p>LQAS appeared to be a rapid, simple to use, and statistically sound method for in-process monitoring of coverage. Bearing in mind the mantra "for better coverage, measure coverage better" (<xref ref-type="bibr" rid="cit0011">11</xref>), we encourage colleagues in the field to consider using LQAS in alternative to or in complement with traditional house-to-house monitoring tools.</p>
+</sec>
+</body><back>
+<ack><title>Acknowledgements</title>
+<p>We thank the colleagues of the Ministry of Health of Niger for their support in the field and Dr Piers Mook for his review.</p></ack>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Morris</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Commentary: learning to love lot quality assurance sampling</article-title>. <source>Int J Epidemiol</source> <year>2007</year> <month>Aug</month>;<volume>36</volume>(<issue>4</issue>):<fpage>864</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lanata</surname> <given-names>CF</given-names></string-name>, <string-name><surname>Stroh</surname> <given-names>G, Jr.</given-names></string-name></person-group>, <article-title>Black RE. Lot quality assurance sampling in health monitoring</article-title>. <source>Lancet</source> <year>1988</year> <month>Jan 16</month>;<volume>1</volume>(<issue>8577</issue>):<fpage>122</fpage>&#x2013;<lpage>3</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Olives</surname> <given-names>C</given-names></string-name>, <string-name><surname>Valadez</surname> <given-names>JJ</given-names></string-name>, <string-name><surname>Brooker</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Pagano</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Multiple category-lot quality assurance sampling: a new classification system with application to schistosomiasis control</article-title>. <source>PLoS Negl Trop Dis</source> <year>2012</year>;<volume>6</volume>(<issue>9</issue>):<fpage>e1806</fpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Myatt</surname> <given-names>M</given-names></string-name>, <string-name><surname>Mai</surname> <given-names>NP</given-names></string-name>, <string-name><surname>Quynh</surname> <given-names>NQ</given-names></string-name></person-group>, et al. <article-title>Using lot quality-assurance sampling and area sampling to identify priority areas for trachoma control: Viet Nam</article-title>. <source>Bull World Health Organ</source> <year>2005</year> <month>Oct</month>;<volume>83</volume>(<issue>10</issue>):<fpage>756</fpage>&#x2013;<lpage>63</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pagano</surname> <given-names>M</given-names></string-name>, <string-name><surname>Valadez</surname> <given-names>JJ</given-names></string-name></person-group>. <article-title>Commentary: Understanding practical lot quality assurance sampling</article-title>. <source>Int J Epidemiol</source> <year>2010</year> <month>Feb</month>;<volume>39</volume>(<issue>1</issue>):<fpage>69</fpage>&#x2013;<lpage>71</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rhoda</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Fernandez</surname> <given-names>SA</given-names></string-name>, <string-name><surname>Fitch</surname> <given-names>DJ</given-names></string-name>, <string-name><surname>Lemeshow</surname> <given-names>S</given-names></string-name></person-group>. <article-title>LQAS: User Beware</article-title>. <source>Int J Epidemiol</source> <year>2010</year> <month>Feb</month>;<volume>39</volume>(<issue>1</issue>):<fpage>60</fpage>&#x2013;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hodges</surname> <given-names>MH</given-names></string-name>, <string-name><surname>Sonnie</surname> <given-names>M</given-names></string-name>, <string-name><surname>Turay</surname> <given-names>H</given-names></string-name>, <string-name><surname>Conteh</surname> <given-names>A</given-names></string-name>, <string-name><surname>Maccarthy</surname> <given-names>F</given-names></string-name>, <string-name><surname>Sesay</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Maintaining effective mass drug administration for lymphatic filariasis through in-process monitoring in Sierra Leone</article-title>. <source>Parasit Vectors</source> <year>2012</year>;<volume>5</volume>:<fpage>232</fpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dietz</surname> <given-names>V</given-names></string-name>, <string-name><surname>Venczel</surname> <given-names>L</given-names></string-name>, <string-name><surname>Izurieta</surname> <given-names>H</given-names></string-name></person-group>, et al. <article-title>Assessing and monitoring vaccination coverage levels: lessons from the Americas</article-title>. <source>Rev Panam Salud Publica</source> <year>2004</year> <month>Dec</month>;<volume>16</volume>(<issue>6</issue>):<fpage>432</fpage>&#x2013;<lpage>42</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Caini</surname> <given-names>S</given-names></string-name>, <string-name><surname>Beck</surname> <given-names>NS</given-names></string-name>, <string-name><surname>Yacouba</surname> <given-names>H</given-names></string-name></person-group>, et al. <chapter-title>From Agadez to Zinder: estimating coverage of the MenAfriVac conjugate vaccine against meningococcal serogroup A in Niger, September 2. Vaccine</chapter-title> <year>2013</year> <month>Jan 19</month>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Myatt</surname> <given-names>M</given-names></string-name></person-group>. <article-title>SampleLQ: a sample size calculator for community-based triage survey using lot quality assurance sampling</article-title>. <source>Brixton Health ICEH</source> <year>2001</year>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Papania</surname> <given-names>M</given-names></string-name>, <string-name><surname>Rodewald</surname> <given-names>L</given-names></string-name></person-group>. <article-title>For better immunisation coverage, measure coverage better</article-title>. <source>Lancet</source> <year>2006</year> <month>Mar 25</month>;<volume>367</volume>(<issue>9515</issue>):<fpage>965</fpage>&#x2013;<lpage>6</lpage>.</mixed-citation></ref>
+</ref-list>
+</back></article>

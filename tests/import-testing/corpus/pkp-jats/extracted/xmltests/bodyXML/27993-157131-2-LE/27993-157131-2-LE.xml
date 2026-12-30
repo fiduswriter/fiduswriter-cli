@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">27993-157131-2-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Review article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Acute Hyperkalemia leading to flaccid paralysis: a review of hyperkalemic manifestations</article-title>
+<alt-title>Karmacharya et al, Hyperkalemia</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Karmacharya</surname>
+<given-names initials="P.">Paras</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Poudel</surname>
+<given-names initials="D.R.">Dilli Ram</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Pathak</surname>
+<given-names initials="R.">Ranjan</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Rettew</surname>
+<given-names initials="A.">Andrew</given-names>
+</name>
+<degrees>DO</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Alweis</surname>
+<given-names initials="R.">Richard</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup> Department of Internal Medicine, Reading Health System, West Reading, Pennsylvania, 19612, USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding Author Paras Karmacharya, MD Reading Health System 6<sup>th</sup> Avenue and Spruce Street West Reading, PA 19612, USA Phone: 484-628-8255 Fax: 484-628-9292&#x00A0; Email: <email>paraskarmacharya@gmail.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2015-03-26">
+<day>26</day>
+<month>03</month>
+<year>2015</year>
+</date>
+<date date-type="accepted" iso-8601-date="2015-04-10">
+<day>10</day>
+<month>04</month>
+<year>2015</year>
+</date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<p>Author contribution: Authors PK, DRP and RP conceived, designed, participated in literature review and drafting the initial manuscript. AR and RA provided intellectual content, edited subsequent draft and approved final manuscript. PK is responsible as overall guarantor of the content.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>hyperkalemia</kwd>
+<kwd>arrhythmia</kwd>
+<kwd>paralysis</kwd>
+</kwd-group>
+<counts>
+<fig-count count="5"/>
+<table-count count="0"/>
+<ref-count count="9"/>
+<page-count count="7"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background</title>
+<p>Hyperkalemia can present with a spectrum of clinical manifestations ranging from asymptomatic to life-threatening arrhythmias and secondary hyperkalemic paralysis<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> depending upon the serum concentration and underlying comorbidities, such as concomitant renal failure. Prompt diagnosis and treatment can lead to complete resolution of symptoms and termination of arrhythmias and paralysis, whereas delays can lead to death. We report a case of severe hyperkalemia resulting in arrhythmia and flaccid paralysis as a springboard to review the EKG changes associated with hyperkalemia and management principles.</p>
+</sec>
+<sec id="s0002">
+<title>Case</title>
+<p>A 68-year-old female presented to the emergency department with progressive weakness involving the upper and lower extremities and subsequent difficulty with ambulation for 1 week. She was unable to get out of bed and walk on the day of presentation. Past medical history was significant for Gitelman&#x2019;s syndrome, with very labile, but generally very low, potassium levels being maintained on potassium sparing diuretics (eplerenone) and supplemental potassium 300 mEq/day. On presentation, she was afebrile with blood pressure of 106/51 mm of Hg, heart rate 96 beats/min, respiratory rate 16/min, and normal oxygen saturation on room air. Motor exam was significant for reduced power of 3/5 in both upper and lower extremities with flaccidity and diminished reflexes bilaterally. Sensation and cranial nerves were intact. Initial labs were as follows: sodium 131 mEq/L [range 135-153 mEq/L], potassium 9.9 mEq/L [range 3.5-5.3 mEq/L], blood urea nitrogen 41 mg/dL [range 5-26 mg/dL] and creatinine 2.1 mg/dL with baseline of 1.0 mg/dL [range 0.50-1.50 mg/dL]. Electrocardiogram (EKG) showed dramatically widened QRS complex and tall broad T waves (<xref ref-type="fig" rid="f0001">Figure 1</xref>). Emergent therapy for hyperkalemia was started with one gram of intravenous (IV) calcium gluconate, 10 units of regular insulin with 50 grams of dextrose, and 100 mEq of sodium bicarbonate. She also received albuterol nebulization and intravenous furosemide 120 mg. A dialysis line was placed and emergent dialysis was done with improvement of her potassium to 4.8 mEq/L post-dialysis. Neurological symptoms and EKG returned to baseline (<xref ref-type="fig" rid="f0002">Figure 2</xref>). She subsequently became hypokalemic requiring potassium repletion. Diuretics (torsemide, zaroxolyn, and eplerenone) were stopped and she was discharged on potassium chloride 60 mEq three times daily for maintenance. She shortly thereafter became profoundly hypokalemic and her maintenance dose of potassium was increased to 300 mEq/day.</p>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title>Electrocardiogram (EKG) at presentation showing dramatically widened QRS complex and tall broad T waves.</title></caption>
+<graphic xlink:href="17276-51376-4-RV_F0001.jpg"/>
+</fig>
+<fig id="f0002">
+<label>Figure 2.</label>
+<caption><title>EKG showing normalization of the rhythm to baseline after initial treatment of hyperkalemia.</title></caption>
+<graphic xlink:href="17276-51376-4-RV_F0002.jpg"/>
+</fig>
+</sec>
+<sec id="s0003">
+<title>Discussion</title>
+<p>Potassium (K&#x002B;) is a very tightly regulated cation present ubiquitously inside and outside all living cells. It is responsible for maintaining the cell membrane potential required for physiological functioning. As significant K&#x002B; gradient exists between inside and outside of cells, even a slight change in extracellular K&#x002B; level has a significant physiologic impact. Muscles, including the heart and nerves, are affected the most.</p>
+<p>The changes in K&#x002B; (hyper- or hypo-) have significant effect on heart muscle and its conduction system. Although absolute serum K&#x002B; level usually correlates with clinical symptoms, the rate of change is more important. Electrocardiogram (EKG) has an important role in detecting and delineating the effect of change. It is not very sensitive (0.34 &#x2013; 0.43) but the changes, if present, are specific (0.85-0.86).<sup><xref ref-type="bibr" rid="cit0003">3</xref>,<xref ref-type="bibr" rid="cit0004">4</xref></sup> The most widely used reference range for normal serum K&#x002B; level is 3.5-5.5 mEq/L. Any value above 6.5 mEq/L is an important cause of morbidity and mortality.<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup> EKG changes tend to occur above this level in a typical pattern (<xref ref-type="fig" rid="f0005">Figure 5</xref>) due to differences in sensitivity of cardiac tissues (in decreasing order - atria, ventricle, His cells, atrial nodes, and inter-atrial pathways) to the change in serum K&#x002B; level. The earliest change is peaking of symmetric T waves with narrow base in precordial (V2-V4) leads, defined as any T wave taller than corresponding R wave(<xref ref-type="fig" rid="f0003">Figure 3</xref>). Atria are the earliest to be affected up to levels of 7.5 mEq/L manifesting as lengthening of PR interval, followed by flattening and subsequent loss of P waves. This transforms the EKG pattern into development of &#x201C;nodal&#x201D; rhythm with absent P waves. By this time, the ventricles will also start to get affected manifesting as widening of QRS. If hyperkalemia sustains or worsens, conduction system is also affected. At levels between 7.0-8.0 mEq/L, QRS continues to widen and can merge with T wave to form a &#x201C;sine wave&#x201D; pattern (<xref ref-type="fig" rid="f0004">Figure 4</xref>) which is an indicator of impending ventricular fibrillation and cardiac arrest.<sup><xref ref-type="bibr" rid="cit0005">5</xref></sup></p>
+<fig id="f0003">
+<label>Figure 3.</label>
+<caption><title>EKG showing tall peaked symmetric T waves with narrow base (EKG courtesy - <ext-link ext-link-type="uri" xlink:href="http://lifeinthefastlane.com/hyperkalemia/">http://lifeinthefastlane.com/hyperkalemia/</ext-link>)</title></caption>
+<graphic xlink:href="17276-51376-4-RV_F0003.jpg"/>
+</fig>
+<fig id="f0004">
+<label>Figure 4.</label>
+<caption><title>EKG showing sine wave pattern (EKG courtesy - <ext-link ext-link-type="uri" xlink:href="http://lifeinthefastlane.com/hyperkalemia/">http://lifeinthefastlane.com/hyperkalemia/</ext-link>)</title></caption>
+<graphic xlink:href="17276-51376-4-RV_F0004.jpg"/>
+</fig>
+<fig id="f0005">
+<label>Figure 5.</label>
+<caption><title>Diagrammatic representation of EKG changes with increasing hyperkalemia (Figure courtesy - <ext-link ext-link-type="uri" xlink:href="http://lifeinthefastlane.com/hyperkalemia/">http://lifeinthefastlane.com/hyperkalemia/</ext-link>)</title></caption>
+<graphic xlink:href="17276-51376-4-RV_F0005.jpg"/>
+</fig>
+<p>Management of hyperkalemia involves addressing three different aspects: 1) preventing immediate complications, 2) correcting the serum K&#x002B; level to a physiologically stable level; and 3) elimination of excess potassium from the body. Most immediate complications are due to cardiac arrhythmias. This is controlled with infusion of calcium in the form of calcium gluconate or chloride which stabilizes the cardiac membrane potential. Immediate correction of serum K&#x002B; levels can be achieved with medications that affect the transcellular shift of K&#x002B;. Insulin and beta-agonists are the major agents used for this purpose. Used together, they have a synergistic effect. Insulin should, however, be used in conjunction with dextrose to prevent hypoglycemia. Bicarbonate infusion, although less effective, may be used if there is co-existing non-gap metabolic acidosis. Next, the elimination of elemental K&#x002B; from the body can be achieved via the kidneys or dialysis.<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup> Chelating agents, such as sodium polystyrene, are not recommended now because of delayed action, questionable efficacy and serious side effect profile including intestinal necrosis and undesirable sodium load.<sup><xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0005">5</xref></sup> Recent clinical trials have shown promise for two different oral medications with more selective K&#x002B; binding. Patiromer in patients with chronic kidney disease<sup><xref ref-type="bibr" rid="cit0008">8</xref></sup> and sodium zirconium cyclosilicate in patients with varying causes of hyperkalemia<sup><xref ref-type="bibr" rid="cit0009">9</xref></sup> have been shown to be effective in reduction and maintenance of normokalemia in these patients. However, these medications have only been studied in the outpatient population and mild to moderate hyperkalemia (&#x003C;6 .5 mEq/L) with no EKG changes. Hence, their efficacy in the acute emergency setting as a substitute for sodium polystyrene remains debatable. Similarly, loop diuretics can be used for the elimination of K&#x002B; via kidneys if renal function is intact. Dialysis can be used as a last resort for reduction of total body potassium.<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup></p>
+<p>Hyperkalemia can present with a spectrum of clinical symptoms with progressive EKG changes. Although no formal guidelines exist as to when to initiate treatment for hyperkalemia, it is generally recommended in clinically symptomatic patients with or without EKG changes. Timely diagnosis and reversal can relieve symptoms and prevent life-threatening arrhythmias.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kimmons</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Usery</surname> <given-names>JB</given-names></string-name></person-group>. <article-title>Acute Ascending Muscle Weakness Secondary to Medication-Induced Hyperkalemia</article-title>. <source><italic>Case Rep. Med</italic></source>. <year>2014</year>;<volume>2014</volume>:<comment>e789529. doi</comment>:<pub-id pub-id-type="doi">10.1155/2014/789529</pub-id>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Rastegar</surname> <given-names>A</given-names></string-name></person-group>. <chapter-title>Serum Potassium</chapter-title>. In: <person-group person-group-type="editor"><string-name><surname>Walker</surname> <given-names>HK</given-names></string-name>, <string-name><surname>Hall</surname> <given-names>WD</given-names></string-name>, <string-name><surname>Hurst</surname> <given-names>JW</given-names></string-name></person-group>, eds. <source><italic>Clinical Methods: The History, Physical, and Laboratory Examinations</italic></source>. <edition>3rd ed</edition>. <publisher-loc>Boston</publisher-loc>: <publisher-name>Butterworths</publisher-name>; <year>1990</year>. Available at: <ext-link ext-link-type="uri" xlink:href="http://www.ncbi.nlm.nih.gov/books/NBK307/">http://www.ncbi.nlm.nih.gov/books/NBK307/</ext-link>. <comment>Accessed January 7, 2015</comment>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Medford-Davis</surname> <given-names>L</given-names></string-name>, <string-name><surname>Rafique</surname> <given-names>Z</given-names></string-name></person-group>. <article-title>Derangements of potassium</article-title>. <source><italic>Emerg. Med. Clin. North Am</italic></source>. <year>2014</year>;<volume>32</volume>(<issue>2</issue>):<fpage>329</fpage>-<lpage>347</lpage>. <comment>doi</comment>:<pub-id pub-id-type="doi">10.1016/j.emc.2013.12.005</pub-id>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wrenn</surname> <given-names>KD</given-names></string-name>, <string-name><surname>Slovis</surname> <given-names>CM</given-names></string-name>, <string-name><surname>Slovis</surname> <given-names>BS</given-names></string-name></person-group>. <article-title>The ability of physicians to predict hyperkalemia from the ECG</article-title>. <source><italic>Ann. Emerg. Med</italic></source>. <year>1991</year>;<volume>20</volume>(<issue>11</issue>):<fpage>1229</fpage>-<lpage>1232</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Alfonzo</surname> <given-names>AVM</given-names></string-name>, <string-name><surname>Isles</surname> <given-names>C</given-names></string-name>, <string-name><surname>Geddes</surname> <given-names>C</given-names></string-name>, <string-name><surname>Deighan</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Potassium disorders&#x2014;clinical spectrum and emergency management</article-title>. <source><italic>Resuscitation</italic></source> <year>2006</year>;<volume>70</volume>(<issue>1</issue>):<fpage>10</fpage>-<lpage>25</lpage>. <comment>doi</comment>:<pub-id pub-id-type="doi">10.1016/j.resuscitation.2005.11.002</pub-id>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Varriale</surname> <given-names>P</given-names></string-name>, <string-name><surname>Ngai</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Sodium Polystyrene Sulfonate Use Revisited</article-title>. <source><italic>Am. J. Med</italic></source>. <year>2014</year>;<volume>127</volume>(<issue>8</issue>):<fpage>e37</fpage>. <comment>doi</comment>:<pub-id pub-id-type="doi">10.1016/j.amjmed.2013.10.022</pub-id>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mahoney</surname> <given-names>BA</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>W a. D</given-names></string-name>, <string-name><surname>Lo</surname> <given-names>DS</given-names></string-name>, <string-name><surname>Tsoi</surname> <given-names>K</given-names></string-name>, <string-name><surname>Tonelli</surname> <given-names>M</given-names></string-name>, <string-name><surname>Clase</surname> <given-names>CM</given-names></string-name></person-group>. <article-title>Emergency interventions for hyperkalaemia</article-title>. <source><italic>Cochrane Database Syst. Rev</italic></source>. <year>2005</year>;(<issue>2</issue>):<comment>CD003235. doi</comment>:<pub-id pub-id-type="doi">10.1002/14651858.CD003235.pub2</pub-id>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Weir</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Bakris</surname> <given-names>GL</given-names></string-name>, <string-name><surname>Bushinsky</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Mayo</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Garza</surname> <given-names>D</given-names></string-name>, <string-name><surname>Stasiv</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Wittes</surname> <given-names>J</given-names></string-name>, <string-name><surname>Christ-Schmidt</surname> <given-names>H</given-names></string-name>, <string-name><surname>Berman</surname> <given-names>L</given-names></string-name>, <string-name><surname>Pitt</surname> <given-names>B</given-names></string-name></person-group>, <article-title>OPAL-HK Investigators. Patiromer in patients with kidney disease and hyperkalemia receiving RAAS inhibitors</article-title>. <source><italic>N. Engl. J. Med</italic></source>. <year>2015</year>;<volume>372</volume>(<issue>3</issue>):<fpage>211</fpage>-<lpage>221</lpage>. <comment>doi</comment>:<pub-id pub-id-type="doi">10.1056/NEJMoa1410853</pub-id>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Packham</surname> <given-names>DK</given-names></string-name>, <string-name><surname>Rasmussen</surname> <given-names>HS</given-names></string-name>, <string-name><surname>Lavin</surname> <given-names>PT</given-names></string-name>, <string-name><surname>El-Shahawy</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Roger</surname> <given-names>SD</given-names></string-name>, <string-name><surname>Block</surname> <given-names>G</given-names></string-name>, <string-name><surname>Qunibi</surname> <given-names>W</given-names></string-name>, <string-name><surname>Pergola</surname> <given-names>P</given-names></string-name>, <string-name><surname>Singh</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Sodium zirconium cyclosilicate in hyperkalemia</article-title>. <source><italic>N. Engl. J. Med</italic></source>. <year>2015</year>;<volume>372</volume>(<issue>3</issue>):<fpage>222</fpage>-<lpage>231</lpage>. <comment>doi</comment>:<pub-id pub-id-type="doi">10.1056/NEJMoa1411487</pub-id>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

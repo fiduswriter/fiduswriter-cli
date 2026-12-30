@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">2144-5349-3-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Use of CHROMagar Candida for the presumptive identification of Candida species directly from clinical specimens in resource limited settings</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Nadeem</surname>
+<given-names initials="S.G.">S. G.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="aff" rid="aff0003"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hakim</surname>
+<given-names initials="S.T.">S.T.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Kazmi</surname>
+<given-names initials="S.U.">S.U.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Mycology Reference and Research Institute, Department of Microbiology, Jinnah University for Women, Karachi, Pakistan,</aff>
+<aff id="aff0002"><sup>2</sup>Virology and Tissue Culture Laboratory, Department of Microbiology, Jinnah University for Women, Karachi, Pakistan,</aff>
+<aff id="aff0003"><sup>3</sup>Immunology and Infectious Diseases Research Laboratory, Department of Microbiology, University of Karachi- Pakistan</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Sayyada Ghufrana Nadeem</bold> <email>Huma_45@hotmail.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Introduction:</bold> Identification of yeast isolated from clinical specimens to the species level has become increasingly important. Ever increasing numbers of immuno suppressed patients, a widening range of recognized pathogens and the discovery of resistance to antifungal drugs are contributing factors to this necessity. <bold>Materials and Method:</bold> A total of 487 yeast strains were studied for the primary isolation and presumptive identification, directly from clinical specimen. Efficacy of CHROMagar Candida has been evaluated with conventional methods including morphology on corn meal&#x2013;tween80 agar and biochemical methods by using API 20 C AUX. <bold>Results:</bold> The result of this study shows that CHROMagar Candida can easily identifies three species of <italic>Candida</italic> on the basis of colonial color and morphology and accurately differentiate between them i.e., <italic>Candida albicans, Candida tropicalis</italic>, and <italic>Candida krusei</italic>. The specificity and sensitivity of CHROMagar Candida for <italic>Candida albicans</italic> calculated as 99%, for <italic>Candida tropicalis</italic> calculated as 98%, and <italic>Candida krusei</italic> it is 100%. <bold>Conclusion:</bold> The data presented supports the use of CHROMagar Candida for the rapid identification of Candida species directly from clinical specimens in resource limited settings, which could be very helpful in developing appropriate therapeutic strategy and management of patients.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>CHROMagar Candida</kwd>
+<kwd>resource limited settings</kwd>
+<kwd>presumptive identification</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="2"/>
+<ref-count count="35"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Infection due to <italic>Candida</italic> species and other fungi have increased dramatically in recent years and are of particular importance because of rising number of Immuno-compromised patients [<xref ref-type="bibr" rid="cit0001">1</xref>]. Although <italic>Candida albicans</italic>remains the most common cause of human Candidiasis, the frequency of infection attributed to other member of the genus is also increasing [<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0003">3</xref>]. This is primarily due to the increase in the number of at risk individuals, particularly those with impaired immunity, such as transplant recipients, cancer patients, receiving chemotherapy and human Immunodeficiency virus&#x2013;infected patients [<xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0005">5</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>, and <xref ref-type="bibr" rid="cit0008">8</xref>]. In the 1980&#x2019;s <italic>Candida albicans</italic> accounted for more than 80% of all candidal isolates recovered from nosocomial yeast infection [<xref ref-type="bibr" rid="cit0009">9</xref>]. Now, <italic>Candida albicans</italic> accounts for more than 80% of all Candida blood isolates in a recent review [<xref ref-type="bibr" rid="cit0010">10</xref>]. The emergence of <italic>Candida</italic>species other than <italic>Candida albicans</italic> is a matter of concern in several major institutions [<xref ref-type="bibr" rid="cit0011">11</xref>,<xref ref-type="bibr" rid="cit0012">12</xref>,<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0013">13</xref>,<xref ref-type="bibr" rid="cit0014">14</xref>,<xref ref-type="bibr" rid="cit0003">3</xref>]. These species are also shown to have reduced susceptibility to antifungal agents. The frequency of isolation of <italic>Candida krusei, Candida glabrata, Candida tropicalis, Candida prapsilosis</italic>is steadily, increasing globally[<xref ref-type="bibr" rid="cit0015">15</xref>,<xref ref-type="bibr" rid="cit0016">16</xref>]. Fungal infections particularly caused by <italic>Candida</italic> species are being detected more frequently in clinical laboratories[<xref ref-type="bibr" rid="cit0017">17</xref>]. Changing <italic>Candida</italic>epidemiology and availability of newer antifungal drugs, with different antifungal spectrum means that physician can no longer make therapeutic decision based on broad identification of fungi as yeast and mold[<xref ref-type="bibr" rid="cit0018">18</xref>]. The conventional methods of yeast identification which mainly consist of assimilation and fermentation characteristic are reported to be cumbersome and beyond the expertise range available in local laboratories. In non-specialized clinical laboratories [<xref ref-type="bibr" rid="cit0019">19</xref>], especially with resource limited settings, identification of yeast and yeast like organisms requires evaluation of microscopic morphology, and biochemical studies. Some unusual yeast may require unique morphological and biochemical studies for identification, occasionally requiring up to 21 days of incubation[<xref ref-type="bibr" rid="cit0020">20</xref>]. Effective treatment requires both, an early diagnosis and facilitates prompt initiation of therapy against fungal infection[<xref ref-type="bibr" rid="cit0021">21</xref>]. As the traditional methods are tedious and time consuming to perform in the routine laboratories, numerous isolation media are available in the market that can identify pathogen within 4-72 hours, depending upon the system[<xref ref-type="bibr" rid="cit0022">22</xref>,,<xref ref-type="bibr" rid="cit0023">23</xref>,<xref ref-type="bibr" rid="cit0024">24</xref>,<xref ref-type="bibr" rid="cit0025">25</xref>,<xref ref-type="bibr" rid="cit0026">26</xref>]. Several brands of Chromogenic media are available for rapid identification of yeast. These special media yield microbial colonies with varying pigmentation secondary substrates that react with enzyme secreted by micro organism [<xref ref-type="bibr" rid="cit0027">27</xref>]. These media are species specific allowing the organisms to be identified to the species level by their color and colonial characteristics. The manufacturer of CHROMagar Candida currently advertise its product as able to detect and differentiate three species, <italic>Candida albicans</italic> by growth as light to medium green colonies, <italic>Candida tropicalis</italic> by growth as steel blue colonies accompanied by purple pigmentation diffused into surrounding agar and <italic>Candida krusei</italic> by growth as large fuzzy; rose colored colonies with white edges, after incubation of 48 hours at 37&#x25E6;C as also reported in several other studies [<xref ref-type="bibr" rid="cit0028">28</xref>,<xref ref-type="bibr" rid="cit0029">29</xref>,<xref ref-type="bibr" rid="cit0030">30</xref>,<xref ref-type="bibr" rid="cit0031">31</xref>,<xref ref-type="bibr" rid="cit0032">32</xref>]. Detection of Candida on CHROMagar <italic>Candida</italic> from poly fungal specimen also allow direct and more rapid and specific identification of <italic>Candida albicans</italic> and other spp. [<xref ref-type="bibr" rid="cit0029">29</xref>, <xref ref-type="bibr" rid="cit0032">32</xref>, <xref ref-type="bibr" rid="cit0033">33</xref>], that could specifically decrease the time required to obtain results. Use of chromogenic media in clinical microbiology laboratory for the isolation and presumptive identification of important <italic>candida</italic> species is easy to perform, requires less time and is cost effective too. In this study our goal was to evaluate the usefulness of CHROMagar Candida for detection and identification of major <italic>Candida</italic> species with accuracy to reduce the time of identification and its characterization from poly fungal specimens, especially in developing countries with resource limited settings.</p>
+</sec>
+<sec id="s0002">
+<title>Material and Methods:</title>
+<p><bold>Period of Study:</bold> April 2006 to September 2009</p>
+<sec id="s0003">
+<title>Clinical Isolates:</title>
+<p>A total of <bold>487</bold> yeast strains, including <italic>Candida albicans</italic><bold>(n=201)</bold>, <italic>Candida tropicalis</italic><bold>(n=140)</bold>, <italic>Candida prapsilosis</italic><bold>(n=32)</bold>, <italic>Candida krusei</italic><bold>(n=30)</bold>, <italic>Candida glabrata</italic><bold>(n=21)</bold>, <italic>Candida lusitaniae</italic><bold>(n=21)</bold>, <italic>Candida guilliermondii</italic><bold>(n=21)</bold> <italic>and Candida famata</italic><bold>(n=21)</bold>, were isolated from various clinical specimens (<bold>n=435</bold>) after direct plating on CHROMagar Candida (109 urine,1l blood ,81 sputum,22 wound,91vaginal secretion, and 21 peritoneal fluid).</p>
+</sec>
+<sec id="s0004">
+<title>Strain and Media:</title>
+<p>Quality control strains of <italic>Candida albicans</italic>(ATCC90029), <italic>Candida prapsilosis</italic>(ATCC 2201) and<italic>Candida krusei</italic> (ATCC6258) taken from ATCC (American type culture collection) and IIDRL lab, Department of Microbiology, University of Karachi. These control strains were first confirmed by using conventional methods including germ tube formation test, and morphological characteristics which includes macroscopic features (morphology, color, size, texture) on SDA, Corn Meal agar with tween 80 and CHROMagar Candida (CHROMagar Candida, France).</p>
+<p>CHROMagar Candida medium comprised per liter peptone (10gm), glucose (20g), agar (15g), and Chloramphenicol (0.5g), and Chromogenic ix. (2g), PH6.1. This medium was prepared according to the manufacturer&#x2019;s instructions, does not require autoclaving and dispensed into Petri plates after cooling. Culture was inoculated and incubation was done at 37&#x00B0;C, the colonial appearance including color, size and textures on CHROMagar Candida were analyzed.</p>
+</sec>
+<sec id="s0005">
+<title>Identification Methods:</title>
+<p>All samples were first plated on SDA and CHROMagar for 48 hour at 37&#x00B0;C, the production of colour and morphology as described by the manufacturer were recorded and the photographs were taken for the record to follow, for <italic>candida albicans</italic> the germ tube test was also performed to differentiate between <italic>candida albicans</italic> and <italic>non albicans candida</italic>. The colonies from CHROMagar and SDA were plated on Cornmeal agar with tween 80 for colonial morphological feature observed for the production of chlamydospores, blastospores, true hyphae and branched pseudohyphae. The result were again compared with the colonies that were grown on CHROMagar, these colonies from SDA were subjected to Biochemical analysis by API 20C Aux (Biomuriex). Finally the results were again compared with the cultural result and speciation was done. The data suggested that species which were identified by CHROMagar and Cornmeal-tween 80 agar were the same as were confirmed by API 20C Aux. It means that in the presence of CHROMagar it is not necessary to perform germ tube test for <italic>candida albicans</italic> to confirm, also reported by odds [<xref ref-type="bibr" rid="cit0031">31</xref>].</p>
+</sec>
+</sec>
+<sec id="s0006">
+<title>Results:</title>
+<p>We evaluated 487 yeast isolates from 435 clinical specimens during April 2006 to September 2009 (<xref ref-type="table" rid="t0001">Table1</xref>). These samples were directly plated on CHROMagar Candida (CHROMagar Candida, France) SDA (Oxoid), corn meal agar (Oxoid) with tween 80 and on CHROMagar Candida and SDA. Colonial growth was observed after 24 hours and 48 hours of incubation. The development of the colony color was noted on CHROMagar Candida, and we observed that the medium better differentiated the color of colonies after 48 hours of incubation, while after 72 hours of incubation a distinct deep color of the colonies was observed. It was also noted that colonial colors of isolated strain were deepened with passage of time and persistence of pigment was also observed on CHROMagar plates after more than 15 days, also reported by Pfaller, Houston and Coffmann<sup>[<xref ref-type="bibr" rid="cit0032">32</xref>].</sup></p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Growth and colonial characteristics of 487 yeast isolates incubated for 2 days on CHROMagar Candida and Corn meal - tween-80 agar at 37&#x00B0;C and Identification of clinical yeast isolates by API 20C Aux Candida kits (Biomerieux)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Species</th>
+<th align="center">Total Nos. of Isolates</th>
+<th align="center">Colony characteristics on CHROMagar Candida</th>
+<th align="center">Morphologic features on Cornmeal-tween 80 agar</th>
+<th align="center">Identification by API 20C AUX</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><bold><italic>C. albicans</italic></bold></td>
+<td align="char" char=".">201</td>
+<td align="left">Apple green colonies; consistent</td>
+<td align="left">Chlamydospores present,; abundant pseudohyphae, and true hyphae, clusters of blastospores are present</td>
+<td align="left">Identified as <italic>C. albicans</italic></td>
+</tr>
+<tr>
+<td align="left"><bold><italic>C. tropicalis</italic></bold></td>
+<td align="char" char=".">140</td>
+<td align="left">Dull blue, to purple color that diffused into surrounding agar with pale pink edges</td>
+<td align="left">Abundant pseudohyphae with blastoconidia</td>
+<td align="left">Identified as <italic>C. tropicalis</italic></td>
+</tr>
+<tr>
+<td align="left"><bold><italic>C. parapsilosis</italic></bold></td>
+<td align="char" char=".">32</td>
+<td align="left">white to pale pink colonies;</td>
+<td align="left">clusters of blastospores were seen occasionally giant cells</td>
+<td align="left">Identified as <italic>C. parapsilosis</italic></td>
+</tr>
+<tr>
+<td align="left"><bold><italic>C. krusei</italic></bold></td>
+<td align="char" char=".">30</td>
+<td align="left">Large, flat, spreading, pale pink colonies with matt surfaces</td>
+<td align="left">branched pseudo mycelium with clusters and chains of blastospores</td>
+<td align="left">Identified as <italic>C. krusei</italic></td>
+</tr>
+<tr>
+<td align="left"><bold><italic>C. glabrata</italic></bold></td>
+<td align="char" char=".">21</td>
+<td align="left">White Large glossy pale pink to violet colonies</td>
+<td align="left">Pseudohyphae not present</td>
+<td align="char" char=".">3 isolates were not <italic>C. glabrata</italic></td>
+</tr>
+<tr>
+<td align="left"><bold><italic>C. guilliermondii</italic></bold></td>
+<td align="char" char=".">21</td>
+<td align="left">Small pink to purple colonies;</td>
+<td align="left">Pseudohyphae with clusters of blastospores</td>
+<td align="left">Identified as <italic>C. guilliermondii</italic></td>
+</tr>
+<tr>
+<td align="left"><bold><italic>C. lusitaniae</italic></bold></td>
+<td align="char" char=".">21</td>
+<td align="left">Pink grey purple</td>
+<td align="left">Branched pseudohyphae present</td>
+<td align="left">Identified as <italic>C. lusitaniae</italic></td>
+</tr>
+<tr>
+<td align="left"><bold><italic>C. famata</italic></bold></td>
+<td align="char" char=".">21</td>
+<td align="left">White to light pink colonies</td>
+<td align="left">Pseudohyphae not present</td>
+<td align="left">Identified as <italic>C. famata</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The yeast cells were identified according to morphology, and color of colony on CHROM agar Candida. Germ tube formation for <italic>Candida albicans</italic> was done with microscopic morphology on Corn meal tween-80 agar and confirmed by API 20C Aux yeast identification panel (Biomuriex, France), based on assimilation of carbohydrates.</p>
+<p>The distribution of colony color on CHROMagar Candida was similar as given by the manufacturer i.e., green colonies of <italic>Candida albicans</italic>as indicated in(<xref ref-type="fig" rid="f0001">Figure1 C,D</xref>), steel blue colonies of <italic>Candida tropicalis</italic> (<xref ref-type="fig" rid="f0001">Figure1-A,B</xref><italic>)</italic> accompanied by purple pigmentation which diffuses into surrounding agar by growth, large fuzzy; rose colored colonies with white edges of <italic>Candida krusei</italic>, slightly white pale pink edges and Small pink to purple colonies of <italic>Candida guilliermondii</italic>, can easily differentiated from <italic>Candida norvegensis</italic>which also produces purple color colonies. The edges of the all colored colonies were paler and dark centered and the colonial size was in between 1-5 &#x00B5;m in diameter, also described by Odds and Bernaerts <sup>[<xref ref-type="bibr" rid="cit0031">31</xref>]</sup>. The smooth white to light pink colonies of <italic>Candida glabrata</italic> which later become pink (Figure 6) and others spp. of <italic>Candida</italic> appears off white which includes <italic>Candida lusitaniae, Candida famata, Candida Prapsilosis</italic>, and <italic>Candida rugosa</italic>.</p>
+<fig id="f0001">
+<label>Fig # 1(A)</label>
+<caption><title><italic>Candida tropicalis</italic>bluish purple colonies(B)the appearance of <italic>C.tropicalis</italic> after 72 hours of incubation on CHROMagar at 37&#x00B0;C. (C) Apple green color colonies of<italic>Candida albicans</italic> grown for 48 h on CHROMagar Candida at 37&#x00B0;C.(D) isolated Green color colonies of <italic>Candida albicans</italic> grown for 48 h on CHROMagar Candida at 37&#x00B0;C (E) Direct plating of sample on CHROMagar Candida for 48 h at 37&#x00B0;C.( Mix colonies of different species can also seen on this plate.(F) smooth pink colonies of<italic>Candida glabrata</italic> grown for 48 h on CHROMagar Candida at 37&#x00B0;C</title></caption>
+<graphic xlink:href="2144-5349-3-RV_F0001.jpg"/>
+</fig>
+<p>Ccomparative specificity and sensitivity of CHROMagar Candida (CHROMagar Candida, France) in terms of colonial growth showed maximum sensitivity and specificity with 95% Confidence level in the range of 95.3% - 100 % (<xref ref-type="table" rid="t0002">Table 2</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Comparative Specificity and Sensitivity of 03 different cultural media for Candida Spp.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Name of Media</th>
+<th align="left">Specificity (N=487)</th>
+<th align="left">Sensitivity (N=487)</th>
+<th align="left">95% Confidence Level</th>
+<th align="left">P Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">SDA</td>
+<td align="char" char=".">464(95.3%)</td>
+<td align="char" char=".">467 (95.9%)</td>
+<td align="char" char=".">94.5% - 100%</td>
+<td align="left">&#x003C;0.05</td>
+</tr>
+<tr>
+<td align="left">CHROMagar Candida</td>
+<td align="char" char=".">479(98.4%)</td>
+<td align="char" char=".">478 (98.2%)</td>
+<td align="char" char=".">95.3% - 100%</td>
+<td align="left">&#x003C;0.05</td>
+</tr>
+<tr>
+<td align="left">Corn meal Agar with Tween 80</td>
+<td align="char" char=".">470(96.5%)</td>
+<td align="char" char=".">463 (95.0%)</td>
+<td align="char" char=".">92% - 99.4%</td>
+<td align="left">&#x003C;0.05</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>CHROMagar Candida correctly identify 99% of <italic>Candida albicans</italic>, 98% <italic>Candida tropicalis</italic> 100%, <italic>Candida krusei</italic>, 94% of <italic>Candida glabrata</italic> with accuracy, but for other <italic>Candida</italic> species other tools of identification for e.g. API 20C Aux along with CHROMagar Candida (CHROMagar Candida, France) should be used for the correct identification. For example conventional methods which includes macroscopic / microscopic characteristic, and biochemical profile by API system of identification (gold standard) to facilitate the diagnosis with efficiency and accuracy, should be possible simultaneously so that the identification should be accomplished.</p>
+</sec>
+<sec id="s0007">
+<title>Discussion:</title>
+<p>In resource limited countries, lack of training, availability of proper reagents, supplies and equipment makes detection and rapid presumptive identification of yeast species quite difficult. In order to reduce the financial burden of the poor patients, these Laboratories do not go beyond the germ tube test and limit their diagnosis to <italic>Candida albicans</italic> or <italic>Non albicans Candida</italic>(NAC). The biochemical assimilation and fermentation tests are not used in these laboratories due to lack of resources, expertise and the time required for these tests which increases the cost of mycology cultures <sup>[<xref ref-type="bibr" rid="cit0032">32</xref>].</sup> As a result direct selection of appropriate agents for antifungal therapy or prophylaxis becomes almost impossible.</p>
+<p>In resource limited countries clinicians have little confidence in the accuracy and quality of laboratory test results. They continue to prescribe costly antifungals without knowing the exact antifungal profile of the infectious agent; thereby they increase the economic burden of the society which also contributes to the emergence of resistant<italic>Candida</italic> spp. in the environment.</p>
+<p>Without diagnostic tools, safe and effective drug treatment, prevention of resistance to antimicrobial therapy, and monitoring of resistance are not possible. In this setting there is always a need of a medium which helps not only in the isolation but also in the identification of the agent at specie level which was confirmed by PCR. The CHROMagar Candida medium was selected as primary culture medium along with SDA and we found it as an appropriate and affordable diagnostics medium in resource limiting setting. The reason is that an approximate cost per culture for complete identification of <italic>Candida</italic> using SDA, Corn meal agar, and API 20C Aux in Pakistan is around U.S. $15(Pak-Rs.1200), while CHROMagar Candida costs around US $ 3(Pak-Rs.250) per specimen culture, thus it is more economical.</p>
+<p>We also found that CHROMagar Candida, France easily identifies several species of <italic>Candida</italic> on the basis of colonial color and morphology and accurately differentiates between the three most common species of <italic>Candida</italic> i.e., <italic>Candida albicans, Candida tropicalis</italic>, and <italic>Candida krusei</italic>, this has been also reported by C K Murray and M L Beckius <italic>et al</italic><sup>[<xref ref-type="bibr" rid="cit0020">20</xref>]<bold><sup>.</sup></bold></sup> this medium easily facilitate the detection of more than two species in a single specimen, by giving different colored colonies on a plate at a time, and it was also observed that if the specimen was heavily inoculated, it was difficult to differentiate between mixtures of yeast species on single agar plate because of the different color reaction (Figure 5).</p>
+<p>The specificity and sensitivity of CHROMagar Candida for green color colony of <italic>Candida albicans</italic> calculated as 99%, for blue colonies with dark center surrounded by grey halo of <italic>Candida tropicalis</italic> calculated as 98%, and for pink rough and spreading colonies with broad white edges of <italic>Candida krusei</italic> it is 100%. The CHROMagar Candida (CHROMagar Candida, France) can be used as culture medium for the primary isolation and for presumptive identification of organism in cases where early diagnosis of infections is needed, without doing PCR albicans has also been discussed by odds and Bernaerts<sup>[<xref ref-type="bibr" rid="cit0031">31</xref>]</sup>. CHROMagar Candida (CHROMagar Candida, France) can also support the growth of fungi, in some cases where the causative agent might be a mold as reported by Beck-Sague et al <sup>[<xref ref-type="bibr" rid="cit0009">9</xref>]</sup>. This has also been observed in our study that some time we found the mixture of yeast and mold in a single specimen, so this property of medium to support the growth of mold can easily utilized in the laboratory setting.</p>
+</sec>
+<sec id="s0008">
+<title>Conclusion:</title>
+<p>On the whole it is observed that as the CHROMagar Candida (CHROMagar Candida, France) gives a presumptive identification within 48 hours, preliminary antifungal treatment can be administered with confidence while the confirmed identification is being obtained. In resource limited settings availability of this type of media not only facilitate the provision of rapid patient care, but may also assist to control the rise in antifungal agent resistance by reducing the time taken for presumptive identification of the organism at species level to start the therapeutic regime, by the clinicians as a result CHROMagar directly help the patient.</p>
+<p>We can conclude that use of fast and accurate diagnostic methods can help in rapid treatment and fast therapeutic management of patients.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements:</title>
+<p>I am grateful to CHROMagar Candida France and Biomerieux international for the generous donation of CHROMagar Candida and API 20C AUX used in this study, Dr. Uzair ul Ghani for his guidance, Prof. Dr. Riaz Ahmed Hashmi and administration of Jinnah University for Women, Karachi-Pakistan for their financial support, and Ms. Fasiha Saeed Lecturer Department of Microbiology, Jinnah University for Women, Karachi for her technical support throughout the study.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fraser</surname>, <given-names>V. J.</given-names></string-name>, <string-name><given-names>M.</given-names> <surname>Jones</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Dunkel</surname></string-name>, <string-name><given-names>S.</given-names> <surname>Storfer</surname></string-name>, <string-name><given-names>G.</given-names> <surname>Medoff</surname></string-name>, and <string-name><given-names>W. C.</given-names> <surname>Dunagan</surname></string-name></person-group>. <article-title>Candidemia in a tertiary care hospital: epidemiology, risk factors, and predictors of mortality</article-title>. <source>J Clin. Infect. Dis</source>. <year>1992</year>; <volume>15</volume>:<fpage>415</fpage>-<lpage>421</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Price</surname>, <given-names>M.F.</given-names></string-name>, <string-name><given-names>M.T.</given-names> <surname>La Rocco</surname></string-name>, and <string-name><given-names>L.O.</given-names> <surname>Gentry</surname></string-name></person-group>. <article-title>Fluconazole susceptibilities of <italic>Candida</italic> species and distribution of species recovered from blood cultures over a 5-year period</article-title>. <source>J Antimicrob. Agents Chemother</source>. <year>1994</year>; <volume>38</volume>:<fpage>1422</fpage>-<lpage>1424</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wingard</surname>, <given-names>J.R</given-names></string-name></person-group>. <article-title>Importance of <italic>Candida</italic> species other than <italic>C. albicans</italic> as pathogens in oncology patients</article-title>. <source>Clin. Infect. Dis</source>.<year>1995</year>; <volume>20</volume>:<fpage>115</fpage>-<lpage>125</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Beck-Sague</surname>, <given-names>C.M.</given-names></string-name>,<string-name><given-names>W.R.</given-names> <surname>Jarvis</surname></string-name>, <etal>et al</etal></person-group>. <article-title>Secular trends in the epidemiology of nosocomial fungal infections in the United States, 1980-1990</article-title>. <source>J. Infect. Dis</source>. <year>1993</year>; <volume>167</volume>:<fpage>1247</fpage>-<lpage>1251</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McNeil</surname>, <given-names>M. M.</given-names></string-name>, <string-name><given-names>S. L.</given-names> <surname>Nash</surname></string-name>, <string-name><given-names>R. A.</given-names> <surname>Hajjeh</surname></string-name>, <string-name><given-names>M. A.</given-names> <surname>Phelan</surname></string-name>, <string-name><given-names>L. A.</given-names> <surname>Conn</surname></string-name>, <string-name><given-names>B. D.</given-names> <surname>Plikaytis</surname></string-name>, and <string-name><given-names>D.W.</given-names><surname>Warnock</surname></string-name></person-group>. <article-title>Trends in mortality due to invasive mycotic diseases in the United States, 1980-1997</article-title>. <source>J Clin. Infect. Dis</source>. <year>2001</year>; <volume>33</volume>:<fpage>641</fpage>-<lpage>647</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Patterson</surname>, <given-names>T. F</given-names></string-name></person-group>. <article-title>Invasive mycoses: management and unmet medical needs. Curr. Opin</article-title>. <source>J Infect. Dis</source>. <year>2001</year>; <volume>14</volume>:<fpage>669</fpage>-<lpage>671</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Raad</surname>, <given-names>I. I.</given-names></string-name>, <string-name><given-names>R. Y.</given-names> <surname>Hachem</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Herbrecht</surname></string-name>, <string-name><given-names>J. R.</given-names> <surname>Graybill</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Hare</surname></string-name>, <string-name><given-names>G.</given-names> <surname>Corcoran</surname></string-name>, and <string-name><given-names>D. P.</given-names> <surname>Kontoyiannis</surname></string-name></person-group>. <article-title>Posaconazole as salvage treatment of invasive fusariosis in patients with underlying hematologic malignancy and other conditions</article-title>. <source>J.Clinical Infectious Diseases</source>. <year>2006</year>; <volume>42</volume>:<fpage>1398</fpage>&#x2013;<lpage>1403</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yasuda</surname>, <given-names>J. M</given-names></string-name></person-group>. <article-title>An update on antifungal therapy: a focus on systemic agents for invasive fungal infections. Calif</article-title>. <source>J. Health-Syst. Pharm</source>. <year>2001</year>; <volume>13</volume>:<fpage>4</fpage>-<lpage>12</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Beck-Sague</surname>, <given-names>C</given-names></string-name>. &#x0026; <string-name><surname>Jarvis</surname>, <given-names>W.R</given-names></string-name></person-group>. <article-title>National Nosocomial Infections Surveillance System: secular trends in the epidemiology of nosocomial fungal infections in the United States, 1980 &#x2013; 1990</article-title>. <source>J Infect Dis</source>. <year>1993</year>; <volume>167</volume>: <fpage>1247</fpage>-<lpage>1251</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rangel-Frausto</surname>, <given-names>M.S.</given-names></string-name>, <string-name><surname>Wiblin</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Blumberg</surname>, <given-names>H.M</given-names></string-name></person-group>. &#x0026; <article-title>8 other authors National Epidemiology of Mycoses Survey (NEMIS): variations in rates of bloodstream infections due to Candida species in seven surgical intensive care units and six neonatal intensive care units</article-title>. <source>Clin Infect Dis</source>. <year>1999</year>; <volume>29</volume>: <fpage>253</fpage>-<lpage>258</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>P faller</surname>, <given-names>M.A</given-names></string-name></person-group>. <article-title>nosocomial candidiasis: emerging species, reservoirs, and mode of transmission</article-title>. <source>J Clin. infect.dis</source>. <volume>22</volume> (<supplement>Suppl 2</supplement>) <year>1996</year>; <volume>6</volume>: <fpage>89</fpage>&#x2013;<lpage>94</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pfaller</surname> <given-names>M</given-names></string-name>, <string-name><surname>Cabezudo</surname> <given-names>I</given-names></string-name>, <string-name><surname>Koontz</surname> <given-names>F</given-names></string-name>, <string-name><surname>Bale</surname> <given-names>M</given-names></string-name>, <string-name><surname>Gingrich</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Predictive value of surveillance cultures for systemic infection due to Candida species</article-title>. <source>Eur J Clin Microbiol</source> <year>1987</year>; <volume>6</volume>: <fpage>628</fpage>-<lpage>33</lpage>. <fpage>37</fpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rex</surname> <given-names>JH</given-names></string-name>, <string-name><surname>Pfaller</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Barry</surname> <given-names>AL</given-names></string-name>, <string-name><surname>Nelson</surname> <given-names>PW</given-names></string-name>, <string-name><surname>Webb</surname> <given-names>CD</given-names></string-name></person-group>. <article-title>Antifungal susceptibility testing of isolates from a randomized, multicenter trial of fluconazole versus amphotericin B as treatment of non neutropenic patients with candidemia. NIAID Mycoses Study Group and the Candidemia Study Group</article-title>. <source>Antimicrob Agents Chemother</source>. <year>1995</year>; <volume>39</volume>(<issue>1</issue>):<fpage>40</fpage>&#x2013;<lpage>44</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sandford</surname> <given-names>GR</given-names></string-name>, <string-name><surname>Merz</surname> <given-names>WG</given-names></string-name>, <string-name><surname>Wingard</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Charache</surname> <given-names>P</given-names></string-name>, <string-name><surname>Saral</surname> <given-names>R</given-names></string-name></person-group>. <article-title>The value of fungal surveillance cultures as predictors of systemic fungal infections</article-title>. <source>J Infect Dis</source>. <year>1980</year>; <volume>142</volume>(<issue>4</issue>):<fpage>503</fpage>&#x2013;<lpage>509</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Magee</surname>, <given-names>B.B</given-names></string-name>. and <string-name><given-names>P.T</given-names> <surname>Magee</surname></string-name></person-group>,. <article-title>Recent advances in the genomic analysis of Candida albicans</article-title>. <source>Rev. Iberoam. Micol</source>. <year>2005</year>; <volume>22</volume>:<fpage>187</fpage>&#x2013;<lpage>193</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pontion</surname>, <given-names>J</given-names></string-name>., <string-name><given-names>R.</given-names> <surname>Ruckehl</surname></string-name>, <string-name><given-names>K.V.</given-names> <surname>Clemons</surname></string-name>, <string-name><given-names>D.C.</given-names> <surname>Coleman</surname></string-name>, <string-name><given-names>R.</given-names> <surname>Grillot</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Guarro</surname></string-name>, <string-name><given-names>D.</given-names> <surname>Aldebert</surname></string-name>, <string-name><given-names>P.</given-names> <surname>Ambroise-Thomas</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Cano</surname></string-name>, <string-name><given-names>A.J.</given-names> <surname>Carrillo-Munoz</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Gene</surname></string-name>, <string-name><given-names>C.</given-names> <surname>Pinel</surname></string-name>, <string-name><given-names>D.A.</given-names> <surname>Stevens</surname></string-name>, and <string-name><given-names>D.J.</given-names> <surname>Sullivan</surname></string-name></person-group>, <article-title>Emerging pathogens</article-title>. <source>Med. Mycol</source>. <year>2000</year>; <volume>38</volume>:<fpage>225</fpage>-<lpage>236</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fridkin</surname>, <given-names>S. K.</given-names></string-name>, and <string-name><given-names>W. R.</given-names> <surname>Jarvis</surname></string-name></person-group>. <article-title>Epidemiology of nosocomial fungal infections</article-title>. <source>J Clin. Microbiol. Rev</source>. <year>1996</year>; <volume>9</volume>:<fpage>499</fpage>-<lpage>511</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hospenthal</surname>, <given-names>D.R.</given-names></string-name>, <string-name><surname>Murray</surname>, <given-names>C.K</given-names></string-name>. &#x0026; <string-name><surname>Rinaldi</surname>, <given-names>M.G</given-names></string-name></person-group>. <article-title>The role of antifungal susceptibility testing in the therapy of candidiasis</article-title>. <source>J Diagn Microbiol Infect Dis</source>. <year>2004</year>; <volume>48</volume>: <fpage>153</fpage>-<lpage>160</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Freydiere</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Guinet</surname> <given-names>R</given-names></string-name>, <string-name><surname>Boiron</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Yeast identification in the clinical microbiology laboratory: phenotypical methods</article-title>. <source>Medical Mycology<italic></italic></source>. <year>2001</year>; <volume>39</volume>:<fpage>9</fpage>-<lpage>33</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>CK</given-names> <surname>Murray</surname></string-name>, <string-name><given-names>M L</given-names> <surname>Beckius</surname></string-name>, <string-name><given-names>JA</given-names> <surname>Green</surname></string-name> and <string-name><given-names>DR</given-names> <surname>Hospenthal</surname></string-name></person-group>. <article-title>Use of chromogenic medium in the isolation of yeasts from clinical specimens</article-title> .<source>J Med Microbiol</source>. <year>2005</year>; <volume>54</volume>: <fpage>981</fpage>-<lpage>985</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Maertens</surname>, <given-names>J. A</given-names></string-name></person-group>. <article-title>History of the development of azole derivatives</article-title>. <source>J Clin. Microbiol. Infect</source>. <year>2004</year>; <volume>10</volume>:<fpage>1</fpage>-<lpage>10</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fenn</surname>, <given-names>J. P.</given-names></string-name>, <string-name><given-names>H.</given-names> <surname>Segal</surname></string-name>, <string-name><given-names>B.</given-names> <surname>Barland</surname></string-name>, <string-name><given-names>D.</given-names> <surname>Denton</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Whisenant</surname></string-name>, <string-name><given-names>H.</given-names> <surname>Chun</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Christofferson</surname></string-name>, <string-name><given-names>L.</given-names> <surname>Hamilton</surname></string-name>, and <string-name><given-names>K.</given-names> <surname>Carroll</surname></string-name></person-group>. <article-title>Comparison of updated Vitek Yeast Biochemical Card and API 20C yeast identification systems</article-title>. <source>J. Clin. Microbiol</source>.<year>1994</year>; <volume>32</volume>:<fpage>1184</fpage>-<lpage>1187</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Heelan</surname>, <given-names>J. S.</given-names></string-name>, <string-name><given-names>E.</given-names> <surname>Sotomayor</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Coon</surname></string-name>, and <string-name><given-names>J. B.</given-names> <surname>D&#x2019;Arezzo</surname></string-name></person-group>. <article-title>Comparison of the Rapid Yeast Plus panel with the API20C yeast system for identification of clinically significant isolates of <italic>Candida</italic> species</article-title>. <source>J. Clin. Microbiol</source>. <year>1998</year>; <volume>36</volume>:<fpage>1443</fpage>-<lpage>1445</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>24)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kitch</surname>, <given-names>T. T.</given-names></string-name>, <string-name><given-names>M. R.</given-names> <surname>Jacobs</surname></string-name>, <string-name><given-names>M. R.</given-names> <surname>McGinnis</surname></string-name>, and <string-name><given-names>P. C.</given-names> <surname>Applebaum</surname></string-name></person-group>. <article-title>Ability of RapID Yeast Plus System to identify 304 clinically significant yeasts within 5 hours</article-title>. <source>J. Clin. Microbiol</source>. <year>1996</year>; <volume>34</volume>:<fpage>1069</fpage>-<lpage>1071</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25)</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Marler</surname>, <given-names>J. K.</given-names></string-name>, and <string-name><given-names>L. A.</given-names> <surname>Eriquez</surname></string-name></person-group>. <source>Comparison of the IDS RapID Yeast Plus System and the API 20C for the identification of medically important yeast in Proceedings of the of the 95th General Meeting of the American Society for Microbiology, Washington, D.C</source>. <year>1995</year>; <comment>abstr. C-418</comment>, p. <fpage>73</fpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schuffenecker</surname>, <given-names>I.</given-names></string-name>, <string-name><given-names>A.</given-names> <surname>Freydiere</surname></string-name>, <string-name><given-names>H.</given-names> <surname>de Montclos</surname></string-name>, and <string-name><given-names>Y.</given-names> <surname>Gille</surname></string-name></person-group>. <article-title>Evaluation of four commercial systems for identification of medically important yeasts. Eur</article-title>. <source>J. Clin. Microbiol. Infect. Dis</source>. <year>1993</year>; <volume>12</volume>:<fpage>255</fpage>-<lpage>260</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><label>27)</label><mixed-citation publication-type="other"><collab>www.CHROMagar Candida.com</collab></mixed-citation></ref>
+<ref id="cit0028"><label>28)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Baumgartner</surname>, <given-names>C.</given-names></string-name>, <string-name><given-names>A.</given-names> <surname>Freydiere</surname></string-name>, and <string-name><given-names>Y.</given-names> <surname>Gille</surname></string-name></person-group>. <article-title>Direct identification and recognition of yeast species from clinical material by using Albicans ID and CHROMagar Candida plates</article-title>. <source>J. Clin.Microbiol</source>.<year>1996</year>; <volume>34</volume>:<fpage>454</fpage>-<lpage>456</lpage>.</mixed-citation></ref>
+<ref id="cit0029"><label>29)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bernal</surname>, <given-names>S</given-names></string-name>., <string-name><given-names>E. M.</given-names> <surname>Mazuelos</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Garcia</surname></string-name>, <string-name><given-names>A. I.</given-names> <surname>Aller</surname></string-name>, <string-name><given-names>M. A.</given-names> <surname>Martinez</surname></string-name>, and <string-name><given-names>M. J.</given-names> <surname>Gutierrez</surname></string-name></person-group>. <article-title>Evaluation of CHROMagar Candida medium for isolation and presumptive identification of species of candida of clinical importance</article-title>. <source>.Diagn Microbiol Infect Dis</source>.<year>1996</year>; <volume>24</volume>:<fpage>201</fpage>-<lpage>204</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><label>30)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Huang</surname>, <given-names>L.</given-names></string-name>, <string-name><given-names>C.</given-names> <surname>Chen</surname></string-name>, <string-name><given-names>C.</given-names> <surname>Chou</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Lu</surname></string-name>, <string-name><given-names>W.</given-names> <surname>Chi</surname></string-name>, and <string-name><given-names>W.</given-names> <surname>Lee</surname></string-name></person-group>.. <article-title>A comparison of methods for yeast identification including CHROMagar Candida, vitek system YBC and a traditional biochemical method</article-title>. <source>Chin. Med. J</source>. <year>2001</year>; <volume>64</volume>:<fpage>568</fpage>-<lpage>574</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><label>31)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Odds</surname>, <given-names>F. C</given-names></string-name>., and <string-name><given-names>R.</given-names> <surname>Bernaerts</surname></string-name></person-group>. <article-title>CHROMagar Candida, a new differential isolation medium for presumptive identification of clinically important <italic>Candida</italic> species</article-title>. <source>J. Clin. Microbiol</source>. <year>1994</year>; <volume>32</volume>:<fpage>1923</fpage>-<lpage>1929</lpage>.</mixed-citation></ref>
+<ref id="cit0032"><label>32)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pfaller</surname>, <given-names>M. A</given-names></string-name>., <string-name><given-names>A.</given-names> <surname>Houston</surname></string-name>, and <string-name><given-names>S.</given-names> <surname>Coffmann</surname></string-name></person-group>. <article-title>Application of CHROMagar Candida for rapid screening of clinical specimens for <italic>Candida albicans</italic>, <italic>Candida tropicalis</italic>, <italic>Candida krusei</italic>, and <italic>Candida</italic> (<italic>Torulopsis</italic>) <italic>glabrata</italic></article-title>. <source>J. Clin. Microbiol</source>.<year>1996</year>; <volume>34</volume>:<fpage>58</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0033"><label>33)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Willinger</surname>, <given-names>B</given-names></string-name>., and <string-name><given-names>M.</given-names> <surname>Manafi</surname></string-name></person-group>. <article-title>Evaluation of CHROMagar Candida for rapid screening of clinical specimens for <italic>Candida</italic> species</article-title>. <source>Mycoses</source> <year>1999</year>; <volume>42</volume>:<fpage>61</fpage>-<lpage>65</lpage>.</mixed-citation></ref>
+<ref id="cit0034"><label>34)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ainscough</surname>, <given-names>S</given-names></string-name>., and <string-name><given-names>C. C.</given-names> <surname>Kibbler</surname></string-name></person-group>. <article-title>An evaluation of the cost-effectiveness of using CHROMagar Candida for yeast identification in a routine microbiology laboratory</article-title>. <source>J. Med. Microbiol</source>. <year>1998</year>; <volume>47</volume>:<fpage>623</fpage>-<lpage>628</lpage>.</mixed-citation></ref>
+<ref id="cit0035"><label>35)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Koehler</surname>, <given-names>A. P</given-names></string-name>., <string-name><given-names>K.</given-names> <surname>Chu</surname></string-name>, <string-name><given-names>E. T. S.</given-names> <surname>Houang</surname></string-name>, and <string-name><given-names>A. F. B.</given-names> <surname>Cheng</surname></string-name></person-group>. <article-title>Simple, reliable, and cost-effective yeast identification scheme for the clinical laboratory</article-title>. <source>J. Clin. Microbiol</source>.<year>1999</year>; <volume>37</volume>:<fpage>422</fpage>-<lpage>426</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,12 @@
+{
+  "sourceDoc": "/home/johannes/src/fiduswriter/import-testing/corpus/pkp-jats/extracted/xmltests/bodyDocx/19139-66125-2-RV.doc",
+  "visibleTextPath": "/home/johannes/src/fiduswriter/import-testing/corpus/doc-pandoc/text/19139-66125-2-RV/19139-66125-2-RV.txt",
+  "sourceRel": "pkp-jats/extracted/xmltests/bodyDocx/19139-66125-2-RV.doc",
+  "pandocFormat": "rtf",
+  "pandocVersion": "3.11",
+  "libreOfficeFormat": "rtf",
+  "stylesheetSanitized": true,
+  "footnoteDestinationNormalized": true,
+  "mediaDir": "/home/johannes/src/fiduswriter/import-testing/corpus/doc-pandoc/media/19139-66125-2-RV",
+  "pandocLog": ""
+}

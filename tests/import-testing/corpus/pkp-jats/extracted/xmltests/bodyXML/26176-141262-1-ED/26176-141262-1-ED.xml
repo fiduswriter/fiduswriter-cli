@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">26176-141262-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Prospects of Oral Disease Control in the Future &#x2013; an Opinion</article-title>
+<alt-title>Future oral disease control</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Marsh</surname>
+<given-names initials="P.D.">P D</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Head</surname>
+<given-names initials="D.A.">D A</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Devine</surname>
+<given-names initials="D.A.">D A</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001"><sup>a</sup>Department of Oral Biology, Leeds Dental Institute, University of Leeds</aff>
+<aff id="aff0002"><sup>b</sup>PHE Porton, Salisbury SP4 0JG, United Kingdom.</aff>
+<aff id="aff0003"><sup>c</sup>School of Computing, University of Leeds</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">P D Marsh e-mail: <email>p.d.marsh@leeds.ac.uk</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>The mouth supports a diverse microbiota which provides major benefits to the host. On occasions, this symbiotic relationship breaks down (dysbiosis), and disease can be a consequence. We argue that progress in the control of oral diseases will depend on a paradigm shift away from approaches that have proved successful in medicine for many diseases with a specific microbial aetiology. Factors that drive dysbiosis in the mouth should be identified and, where possible, negated, reduced or removed, while antimicrobial agents delivered by oral care products may function effectively, even at sub-lethal concentrations, by modulating the activity and growth of potentially pathogenic bacteria. In this way, the beneficial activities of the resident oral microbiota will be retained and the risk of dysbiosis occurring will be reduced.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>Plaque control</kwd>
+<kwd>biofilm</kwd>
+<kwd>oral microbiome</kwd>
+<kwd>antimicrobial agents</kwd>
+<kwd>modelling</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="0"/>
+<ref-count count="16"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Currently, one of the principal objectives of many grant funding bodies is to drive the translation of research findings into tangible public health benefits. It is apparent during visits to general medical practitioners that there has been considerable progress made in this area in medicine. There are new diagnostic tests, many of which are non-invasive, complemented by advances in drugs, vaccines and other interventions. There has also been progress towards assessing future risks of disease in patients, so that treatment can be targeted to their individual needs (personalised medicine). In contrast, an individual attending a routine appointment at a dentist would recognise fewer equivalent developments, either in diagnosis or treatment. This is despite the fact that in recent years we have seen advances in state-of-the-art molecular approaches being applied to extend our knowledge of the oral microbiome, the architecture of dental biofilms and the complexity of the host defences, as well as in the biochemistry of saliva and gingival crevicular fluid.</p>
+<p>Many of the concepts being adapted and applied to improve the diagnosis and treatment in oral biology have been derived from recent advances in medicine. Perhaps it is now time to accept that we need a paradigm shift away from these approaches and recognise that plaque-related diseases are a consequence of a dysbiosis in a normally beneficial oral microbiome, which also might invoke an inappropriate and damaging host response. Approaches that are being applied to understand and treat dysbiotic conditions that arise in other sites in the body, for example, inflammatory bowel disease or Crohns Disease, may provide more relevant models for oral disease. If we accept this premise, oral disease control wcould involve more subtle approaches. For example, rather than screening for broad spectrum antimicrobial agents (defined in a conventional way by MIC/MBC criteria) for use in oral care products to target particular &#x2018;&#x2018;pathogens&#x2019;&#x2019;, and which could inflict considerable by-stander damage to the oral microbiome, we should consider applying ecological principles to control rather than eliminate components of the microbiota, and identify and inhibit/remove the factors that are driving the dysbiosis in that patient (<xref ref-type="bibr" rid="cit0001">1</xref>). Some of the issues to consider when contemplating the control of the oral microbiota in this way will be described briefly in the following sections.</p>
+</sec>
+<sec id="s0002">
+<title>Key Factors to Consider when Attempting to Control the Oral Microbiota</title>
+<list list-type="order">
+<list-item><p>The oral microbiome is natural and beneficial. <bold>The oral microbiome is natural and beneficial.</bold> In medicine, the physician is often faced with treating an infection caused by specific micro-organisms not normally found at that site, or by microbes that have colonised a site that is normally sterile. In contrast, the mouth has a microbiome that is natural, and is essential for the normal development of the physiology of the host (<xref ref-type="bibr" rid="cit0002">2</xref>). Some of the beneficial aspects of the oral microbiota include:
+<list list-type="bullet">
+<list-item><p>Colonisation resistance, e.g. exclusion of exogenous micro-organisms (<xref ref-type="bibr" rid="cit0003">3</xref>);</p></list-item>
+<list-item><p>Immunomodulatory activity, e.g. down-regulation of excessive pro-inflammatory responses to the resident microbiota on mucosal surfaces (<xref ref-type="bibr" rid="cit0004">4</xref>); and</p></list-item>
+<list-item><p>Enhancement of host defences and host physiology, e.g. the metabolism of dietary nitrate to nitrite leads to a reduction in blood pressure, a stimulation of mucous production, and the generation of antibacterial nitric oxide (<xref ref-type="bibr" rid="cit0005">5</xref>).</p></list-item>
+</list></p>
+<p>Therefore, the eradication of the oral microbiome should not be attempted as these organisms have evolved to have a synergistic relationship with the host;. rRather, the beneficial members of the oral microbiome should be nurtured and their relative proportions maintained, although more research is needed to more fully characterise the composition and metabolic functions of the resident oral microbiota (see below).</p></list-item>
+<list-item><p>The oral microbiome exists as biofilms and microbial communities <bold>The oral microbiome exists as biofilms and microbial communities</bold>. Micro-organisms grow on oral surfaces in structurally- and metabolically-organised communities of interacting species termed biofilms (<xref ref-type="bibr" rid="cit0006">6</xref>). The properties of these microbial communities are more than the sum of the component organisms. The combination of the oral microbiome being both a biofilm and a microbial community makes it particularly difficult to treat with antimicrobial agents (<xref ref-type="bibr" rid="cit0007">7</xref>). There are a number of mechanisms whereby these complex structures are more tolerant of inhibitors, including restricted penetration of agents into the depths of the biofilm, the slow growth rate and an altered phenotype of surface-associated microbes, and cross-protection by neighbouring cells.</p>
+<p>Traditionally, microbiologists have focussed on the &#x2018;&#x2018;names&#x2019;&#x2019; of species present in a sample such as dental plaque. Selected representative species are then grown planktonically in pure culture to evaluate the spectrum of activity of antimicrobial agents using conventional MIC/MBC read-outs as applied routinely in medical microbiology. The application of contemporary molecular approaches to understand and define the diversity and metabolism of the oral microbiota is starting to challenge this approach. The Human Microbiome project is usinghas used metagenomics to characterise the microbiota at several sites around the body. When the microbial profiles of several hundred subjects were compared, there was a degree of heterogeneity in the individual taxa that were recovered from any one body site, such as the mouth, but when the samples were analysed in terms of biochemical functions (e.g. ATP synthesis, central carbohydrate metabolism, etc) then a huge degree of consistency was observed (<xref ref-type="bibr" rid="cit0008">8</xref>). The inference was that different species can perform identical roles in a microbial community;. tTherefore, the a way forward maycould be to consider developing assays to screen for (a) antimicrobial agents for their ability to that inhibit key metabolic &#x2018;&#x2018;functions&#x2019;&#x2019; rather than targeting specific bacterial species, and/or .(b) prebiotics that promote the growth of resident microbial populations with beneficial functions.</p></list-item>
+<list-item><p>There is a shift in the composition and metabolism of the oral microbiome in disease. <bold>There is a shift in the composition and metabolism of the oral microbiome in disease.</bold> Numerous studies, using either traditional culture or contemporary molecular approaches to compare the microbiota in biofilms from healthy surfaces to with that from sites with dental caries and periodontal diseases, have shown that there are substantial differences in the composition of the microbiota in disease (<xref ref-type="bibr" rid="cit0002">2</xref>). Many of the bacteria associated with disease (often referred to as &#x2018;&#x2018;pathogens&#x2019;&#x2019;) can be found in biofilms from healthy sites, but they are present in clinically irrelevant numbers and at a far lower frequency (<xref ref-type="bibr" rid="cit0009">9</xref>). Therefore, disease is due to shift in the composition of the biofilm (dysbiosis) rather than as a result of exogenous &#x2018;&#x2018;infection&#x2019;&#x2019;. Ideally, when a patient presents with disease, a clinician should attempt to determine the factors responsible for driving dysbiosis (e.g. impaired saliva flow; poor oral hygiene; inappropriate lifestyle, including dietary habits; presence of other risk factors), while recognising that these could vary from patient to patient. Unless there is an attempt to interfere with the factor(s) driving the dysbiosis then the patient is likely to return to the surgery suffering from further episodes of disease (<xref ref-type="bibr" rid="cit0010">10</xref>). Thus, oral disease control requires ana holistic approach.</p></list-item>
+<list-item><p>Antimicrobial paradox applies to the mouth<bold>Antimicrobial paradox applies to the mouth</bold>. Oral health care products that contain antimicrobial agents to control plaque biofilms are required to deliver two apparently contradictory requirements in order to meet regulatory guidelines. These are to deliver a relevant and measurable clinical and microbiological benefit, while at the same time not disrupting the natural microbial ecology of the mouth, for example, by permitting overgrowth by opportunistic pathogens (e.g. yeasts) or exogenous micro-organisms (<xref ref-type="bibr" rid="cit0011">11</xref>). Most antimicrobial agents used in oral care products are described as being broad spectrum (see earlier), but under the conditions of use in the mouth (twice daily for brief periods against drug tolerant biofilms) they are present at MIC or MBC levels for a relatively short time, while being with some retained for many hours at sub-lethal concentrations (for example, metal salts, Triclosan) (<xref ref-type="bibr" rid="cit0012">12</xref>). At these levels, these agents may have an important mode of action which is consistent with this new paradigm for oral care. At sub-lethal concentrations, these agents can can target key virulence traits such as sugar transport/acid production and protease activity, while also generally slowing bacterial growth. In this way, they may have a more selective mode of action in which they mainly inhibit the growth and metabolism of organisms implicated in disease while leaving those associated with oral health relatively unaffected (<xref ref-type="bibr" rid="cit0001">1</xref>). The use of any antimicrobial agent carries the potential for bacterial resistance to develop, especially if used at sub-lethal concentrations. However, there is no evidence for a change in MIC to agents used in oral care products following long-term clinical use (<xref ref-type="bibr" rid="cit0013">13</xref>-<xref ref-type="bibr" rid="cit0015">15</xref>). Unlike the principles behind antibiotic therapy, oral care products could function prophylactically to stabilise the normal oral microbiota under conditions that may otherwise predispose a site to caries or gingivitis, thereby maintaining the benefits derived from the resident microbiome.</p>
+<p>In order to pursue these theories, we have initiated in silico <italic>in silico</italic> modelling studies to model in a biofilm the behaviour of two distinct microbial populations in a biofilm that differ in their aciduricity. This model is based on a standard hybrid algorithm that has been widely employed in studies of environmental biofilms, and couples individual cells to continuous dispersed phases within a defined environment. These Our computational studies demonstrate how small changes to the local oral environment can have a major impact on the competitiveness of oral bacteria. The findings can be extrapolated to show how sub-lethal interference with the fluctuations in pH in a biofilm following dietary sugar intake can alter the proportions of different groups of bacteria over time. As shown in <xref ref-type="fig" rid="f0001">Figure 1(a)</xref>, by varying the buffering capacity of the plaque fluid, it wais possible to modulate the biofilm composition between a weakly-acidogenic state with a low fraction of aciduric bacteria, to a dysbiotic state where the aciduric population dominateds, resulting in a lower pH and an increased risk of enamel demineralisation. A similar trend iwas observed when varying the frequency of sugar intake was increased, as shown in <xref ref-type="fig" rid="f0001">Figure 1(b)</xref>. Both of these measured trends weare a sub-lethal consequence of differential growth between the two bacterial groups, and demonstrated that environmental alterations, such as those achieved by a putative external agent that reduces the rate or frequency of fall in environmental pH, can beneficially modulate biofilm community dynamics without requiring any form of direct lethal antimicrobial action. Full details of the model, including a range of other perturbations that similarly alter both biofilm composition and pH, can be found elsewhere (<xref ref-type="bibr" rid="cit0016">16</xref>).</p></list-item>
+</list>
+</sec>
+<sec id="s0003">
+<title>Concluding remarks</title>
+<p>It has been argued that advances in the control of oral diseases will require a move away from approaches that have proved successful in many areas of medicine. This may require a more holistic approach in which we monitor and manipulate the composition and metabolism of the oral microbiome in order to maintain the beneficial activities we derive from their presence and activity, while minimising the impact of any environmental and lifestyle factors that might lead to dysbiosis in the future.</p>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title>The effect of varying (a) the buffering capacity of the plaque fluid, and (b) the frequency of dietary sugar intake, on biofilm composition and acidogenicity the proportions of non-aciduric (light grey discs) and aciduric (black discs) in an in silico<italic>in silico</italic> simulation of biofilm development.</title>
+<p>(a) Increased buffering (here achieved by lowering the effective dissociation constant from Ka<sub>a</sub>effK<sub>a</sub><sup>eff</sup>=10-8<sup>-8</sup> to 10-10<sup>-10</sup>) resultsed in a higher pH during sugar intake (vertical axis), and reduced fraction proportions of aciduric bacteria (horizontal axis). For (a), iImage insets give representative examples of the composition of simulated biofilms at each end of the range sampled, where light grey (black) discs correspond to non-aciduric (aciduric) bacteria, respectively.</p>
+<p>(b) Increasing the frequency of sugar intake from once every 10h to once every 2h resultsed in the opposite trend, i.e. an increase in the proportions of aciduric bacteria. For (a), image insets give representative examples of biofilms at each end of the range sampled, where light grey (black) discs correspond to non-aciduric (aciduric) bacteria, respectively.</p>
+<p>Data and images awere taken after 20 days of sugar pulsing, starting from an initial state with an equal proportionsnumber of aciduric and non-aciduric bacteria. Error bars awere smaller than the symbols.</p></caption>
+<graphic xlink:href="26176-141262-1-ED_F0001.jpg"/>
+</fig>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Marsh</surname> <given-names>PD.</given-names></string-name></person-group> <article-title>Contemporary perspective on plaque control</article-title>. <source>Br Dent J</source>. <year>2012</year>;<volume>212</volume>:<fpage>601</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wade</surname> <given-names>WG.</given-names></string-name></person-group> <article-title>The oral microbiome in health and disease</article-title>. <source>Pharmacol Res</source>. <year>2013</year>;<volume>69</volume>:<fpage>137</fpage>-<lpage>43</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Van Eldere</surname> <given-names>J.</given-names></string-name></person-group> <article-title>The role of bacteria as a local defence mechanism in the ear, nose and throat</article-title>. <source>Acta Otorhinolaryngol Belg</source>. <year>2000</year>;<volume>54</volume>:<fpage>243</fpage>-<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cosseau</surname> <given-names>C</given-names></string-name>, <string-name><surname>Devine</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Dullaghan</surname> <given-names>E</given-names></string-name>, <string-name><surname>Gardy</surname> <given-names>JL</given-names></string-name>, <string-name><surname>Chikatamarla</surname> <given-names>A</given-names></string-name>, <string-name><surname>Gellatly</surname> <given-names>S</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>The commensal <italic>Streptococcus salivarius</italic>K12 downregulates the innate immune responses of human epithelial cells and promotes host-microbe homeostasis</article-title>. <source>Infect Immun</source>. <year>2008</year>;<volume>76</volume>:<fpage>4163</fpage>-<lpage>75</lpage></mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kapil</surname> <given-names>V</given-names></string-name>, <string-name><surname>Haydar</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Pearl</surname> <given-names>V</given-names></string-name>, <string-name><surname>Lundberg</surname> <given-names>JO</given-names></string-name>, <string-name><surname>Weitzberg</surname> <given-names>E</given-names></string-name>, <string-name><surname>Ahluwalia</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Physiological role for nitrate-reducing oral bacteria in blood pressure control</article-title>. <source>Free Radic Biol Med</source>. <year>2013</year>;<volume>55</volume>:<fpage>93</fpage>-<lpage>100</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zijnge</surname> <given-names>V</given-names></string-name>, <string-name><surname>van Leeuwen</surname> <given-names>MB</given-names></string-name>, <string-name><surname>Degener</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Abbas</surname> <given-names>F</given-names></string-name>, <string-name><surname>Thurnheer</surname> <given-names>T</given-names></string-name>, <string-name><surname>Gmur</surname> <given-names>R</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Oral biofilm architecture on natural teeth</article-title>. <source>PLoS ONE</source>. <year>2010</year>;<volume>5</volume>:<fpage>e9321</fpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Socransky</surname> <given-names>SS</given-names></string-name>, <string-name><surname>Haffajee</surname> <given-names>AD</given-names></string-name></person-group>. <article-title>Dental biofilms: difficult therapeutic targets</article-title>. <source>Periodontol 2000</source>. <year>2002</year>;<volume>28</volume>:<fpage>12</fpage>-<lpage>55</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><collab>The Human Microbiome project Consortium</collab>. <article-title>Structure, function and diversity of the healthy human microbiome</article-title>. <source>Nature</source>. <year>2012</year>;<volume>486</volume>(<issue>7402</issue>):<fpage>207</fpage>-<lpage>14</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>van Winkelhoff</surname> <given-names>A</given-names></string-name>, <string-name><surname>Boutaga</surname> <given-names>K.</given-names></string-name></person-group> <article-title>Transmission of periodontal bacteria and models of infection</article-title>. <source>J Clin Periodontol</source>. <year>2005</year>;<volume>32</volume>(<supplement>Suppl 6</supplement>):<fpage>16</fpage>-<lpage>27</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Marsh</surname> <given-names>PD</given-names></string-name></person-group>. <article-title>Are dental diseases examples of ecological catastrophes?</article-title> <source>Microbiology</source>. <year>2003</year>;<volume>149</volume>:<fpage>279</fpage>-<lpage>94</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Marsh</surname> <given-names>PD</given-names></string-name></person-group>. <article-title>Controlling the oral biofilm with antimicrobials</article-title>. <source>J Dent</source>. <year>2010</year>;<volume>38</volume> <supplement>Suppl 1</supplement>:<fpage>S11</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Duckworth</surname> <given-names>RM</given-names></string-name></person-group>. <article-title>Pharmacokinetics in the oral cavity: fluoride and other active ingredients</article-title>. <source>Monogr Oral Sci</source>. <year>2013</year>;<volume>23</volume>:<fpage>125</fpage>-<lpage>39</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sreenivasan</surname> <given-names>P</given-names></string-name>, <string-name><surname>Gaffar</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Antiplaque biocides and bacterial resistance: a review</article-title>. <source>J Clin Periodontol</source>. <year>2002</year>;<volume>29</volume>:<fpage>965</fpage>-<lpage>74</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cullinan</surname> <given-names>MP</given-names></string-name>, <string-name><surname>Bird</surname> <given-names>PS</given-names></string-name>, <string-name><surname>Heng</surname> <given-names>NC</given-names></string-name>, <string-name><surname>West</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Seymour</surname> <given-names>GJ</given-names></string-name></person-group>. <article-title>No evidence of triclosan-resistant bacteria following long-term use of triclosan-containing toothpaste</article-title>. <source>J Periodontal Res</source>. <year>2014</year>;<volume>49</volume>:<fpage>220</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gilbert</surname> <given-names>P</given-names></string-name>, <string-name><surname>McBain</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sreenivasan</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Common therapeutic approaches for the control of oral biofilms: microbiological safety and efficacy</article-title>. <source>Clin Microbiol Infect</source>. <year>2007</year>;<volume>13</volume>(<supplement>Suppl 4</supplement>):<fpage>17</fpage>-<lpage>24</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Head</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Marsh</surname> <given-names>PD</given-names></string-name>, <string-name><surname>Devine</surname> <given-names>DA</given-names></string-name></person-group>. <article-title>Non-lethal control of the cariogenic potential of an agent-based model for dental plaque</article-title>. <source>PLoS ONE</source>. <year>2014</year>;<volume>9</volume>:<fpage>e105012</fpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

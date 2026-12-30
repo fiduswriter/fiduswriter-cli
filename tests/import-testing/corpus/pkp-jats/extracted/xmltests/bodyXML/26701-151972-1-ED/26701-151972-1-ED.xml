@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">26701-151972-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Title</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background:</bold> Teaching interns patient-centered communication skills, including the practice of making structured telephone calls to patients after discharge, may improve transitions of care.</p>
+<p><bold>Objective:</bold> To evaluate for an association between a patient-centered care (PCC) curriculum and patients&#x2019; perspectives of the quality of transitional care</p>
+<p><bold>Methods:</bold> We implemented a novel PCC curriculum on 1 of 4 inpatient general medicine resident teaching teams in which interns make post-discharge telephone calls to patients, contact outpatient providers, perform medication adherence reviews, and engage in patient-centered discharge planning. Between July and November 2011 we conducted telephone surveys of patients from all 4 teaching teams within 30 days of discharge. We asked patients if they received a call from their hospital physician (intern) and administered the 3-Item Care Transitions Measure (CTM-3), which assesses patients&#x2019; perceptions of preparedness for the transition from hospital to home (maximum score, 100).</p>
+<p><bold>Results:</bold> The CTM-3 score (mean, SD) of PCC team patients (82.4, 17.3) was not different from that of patients from standard teams (79.6, 17.6; P&#x003D;0.53). Regardless of team assignment, patients who reported receiving a post-discharge telephone call had significantly higher CTM-3 scores (84.7, 16.0, n&#x003D;50 vs. 78.2, 17.4, n&#x003D;89; P&#x003D;0.032). Interns with exposure to the PCC curriculum were 83&#x0025; more likely to call their patients after hospital discharge than interns never exposed.</p>
+<p><bold>Conclusions:</bold> Although we cannot determine causality, we observed that the post-discharge telephone call, one element of PCC, is associated with higher scores on the CTM-3, which predicts a lower risk of requiring Emergency Department visits within 30 days of discharge.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>Patient-Centered Care</kwd>
+<kwd>Graduate Medical Education</kwd>
+<kwd>Post-Discharge Telephone Call</kwd>
+<kwd>Care Transitions</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="18"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The Institute of Medicine has highlighted the importance of patient-centered care (PCC) to health care quality (<xref ref-type="bibr" rid="cit0001">1</xref>). Explicit training in patient-centered communication skills is not part of most residency training program curricula (<xref ref-type="bibr" rid="cit0002">2</xref>). In the early post-discharge period, patients are at risk for new or worsening symptoms and incomplete understanding of instructions for self-management (<xref ref-type="bibr" rid="cit0003">3</xref>-<xref ref-type="bibr" rid="cit0004">4</xref>). Providing PCC during a hospitalization, coupled with a telephone call in the early post-discharge period, may mitigate these risks.</p>
+<p>We developed and implemented a PCC curriculum for internal medicine residents that emphasizes patient-centered communication skills, knowing patients as individuals, and telephone contact with patients after discharge, in order to achieve safer transitions of care (<xref ref-type="bibr" rid="cit0005">5</xref>). We have previously shown that this curriculum is associated with reduced 30-day heart failure readmissions (<xref ref-type="bibr" rid="cit0006">6</xref>), improved patient satisfaction (<xref ref-type="bibr" rid="cit0007">7</xref>), and improvements in residents&#x2019; self-assessed ability to communicate with patients about medications and transitions out of the hospital (<xref ref-type="bibr" rid="cit0007">7</xref>). This study examined whether patients discharged from the inpatient medicine team utilizing the PCC curriculum would report a higher quality transition of care out of the hospital. We also examined the relationship between post-discharge telephone calls, an important component of the PCC curriculum, and patients&#x2019; perceptions of care transitions.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>The study setting was the inpatient general medicine teaching service at Johns Hopkins Bayview Medical Center, a 335-bed, urban, academic medical center. In this observational cohort study, one of four inpatient general medicine resident teaching teams was the intervention team, which utilized a novel PCC curriculum. Each teaching team was made up of one attending, one resident, two interns, and two medical students. Patients were assigned to teaching teams based on a rotating call schedule; no specific patient characteristics played any role in team assignment. On the intervention team utilizing the novel PCC curriculum, interns learned, and had primary responsibility for, the practice of effective post-discharge telephone calls to patients, contact with outpatient providers, medication adherence reviews, and patient-centered discharge planning (<xref ref-type="bibr" rid="cit0005">5</xref>). The post-discharge calls followed the structure of the SCOTCH acronym: 1) <italic>S</italic>et up (ask whether the patient is ready to talk); 2) <italic>C</italic>heck the patient&#x2019;s understanding of the hospitalization; 3) ask about <italic>O</italic>pportunities for the medical team to improve; 4) ask how the <italic>T</italic>ransition home went; 5) <italic>C</italic>heck the patient&#x2019;s understanding of recommendations for ongoing care; and 6) offer to <italic>H</italic>elp as needed (<xref ref-type="bibr" rid="cit0005">5</xref>). While rotating on standard teams, interns were not explicitly asked to perform any of the PCC curricular activities, although some had been previously exposed to the PCC curriculum. Between July and November 2011, during certain weeks when a study team member was available, we administered telephone surveys to patients within 30 days of hospital discharge home by a teaching team. During each week a team member was available to make survey calls, all patients who had been discharged from a teaching team within the past 30 days were screened for eligibility. Patients were excluded if they did not speak English, were unable to participate due to hearing difficulties, unable to provide consent due to cognitive impairment, discharged to hospice, discharged against medical advice, were rehospitalized at the time of the attempted telephone survey, died prior to the attempted telephone survey, or lacked telephone access. The caller was blinded to the patients&#x2019; team assignments, was never involved in the care of any of the patients, and administered each telephone survey according to a script within a protocol approved by the institutional review board. The survey began with the 3-Item Care Transitions Measure (CTM-3), which assesses the degree to which patients agree that the hospital staff considered their preferences, clarified responsibilities in self-management, and explained the purpose for taking each medication. CTM-3 scores are reported on a 100-point scale; higher scores represent higher patient rating of transitional care (<xref ref-type="bibr" rid="cit0008">8</xref>). We chose the CTM-3 measure because it is a validated instrument that captures patients&#x2019; perspectives on preparedness for their care transition, predicts need for Emergency Department (ED) visits within 30 days of discharge (<xref ref-type="bibr" rid="cit0009">9</xref>), has endorsement from the National Quality Forum (<xref ref-type="bibr" rid="cit0010">10</xref>), and imposes less response burden than the 15-item version from which it derives (<xref ref-type="bibr" rid="cit0008">8</xref>). Following the CTM-3 questions, we also asked, &#x201C;Did your hospital doctor call you after you left the hospital?&#x201D; and, &#x201C;Did you feel that your doctor(s) really know you as a person?&#x201D; Mean CTM-3 scores were compared using t-tests, and categorical variables were compared using chi-squared tests. Statistical significance was set at a P value of 0.05 or less. A Johns Hopkins Institutional Review Board reviewed our study and determined it constituted program evaluation and therefore did not require ongoing oversight.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>During the study period, 12 interns rotated on the PCC team and 26 rotated on standard teams; the PCC team discharged 239 patients and the standard teams discharged 1190. Surveys were completed for a total of 139 patients (9.7&#x0025;); 18 for patients discharged from the PCC team (7.5&#x0025;) and 121 from the 3 standard teams (10.2&#x0025;). The CTM-3 score (mean, SD) of patients cared for on the PCC team (82.4, 17.3) was not different from that of patients on standard teams (79.6, 17.6; P&#x003D;0.53) (<xref ref-type="table" rid="t0001">Table</xref>). As expected, the majority of patients (82&#x0025;) cared for on the PCC team reported receiving a post-discharge telephone call; 30&#x0025; on the standard teams also reported receiving a call (P&#x2264;0.001). Patients receiving care from an intern ever vs. never exposed to the PCC curriculum were more likely to report having received a post-discharge telephone call (55&#x0025; vs. 30&#x0025;, P&#x003D;0.011). Patients who reported receiving a call had a higher CTM-3 score (84.7, 16.0, n&#x003D;50 vs. 78.2, 17.4, n&#x003D;89; P&#x003D;0.032).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table.</label>
+<caption><title>Survey Results</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"></th>
+<th align="center">Care by PCC<sup><xref ref-type="fn" rid="tfn0001a">a</xref></sup> vs. Standard Team</th>
+<th align="center">Care by Intern Ever vs. Never Exposed to PCC Curriculum</th>
+<th align="center">Impact of Post-Discharge Call</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="left">Care by PCC Team</td>
+<td align="left">Care by Standard Team</td>
+<td align="left">P</td>
+<td align="left">Care by Intern EVER exposed to PCC</td>
+<td align="left">Care by intern NEVER exposed to PCC</td>
+<td align="left">P</td>
+<td align="left">Received a call</td>
+<td align="left">Did not receive a call</td>
+<td align="left">P</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="char" char=".">(n&#x0024;18)</td>
+<td align="char" char=".">(n&#x0024;121)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">(n&#x0024;34)</td>
+<td align="char" char=".">(n&#x0024;105)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">(n&#x0024;50)</td>
+<td align="char" char=".">(n&#x0024;89)</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">Total CTM-3<sup><xref ref-type="fn" rid="tfn0001b">b</xref></sup></td>
+<td align="char" char=".">82.4</td>
+<td align="char" char=".">79.6</td>
+<td rowspan="2" align="char" char=".">0.530</td>
+<td align="char" char=".">84.2</td>
+<td align="char" char=".">78.6</td>
+<td rowspan="2" align="char" char=".">0.110</td>
+<td align="char" char=".">84.7</td>
+<td align="char" char=".">78.2</td>
+<td rowspan="2" align="char" char=".">0.032</td>
+</tr>
+<tr>
+<td align="left">Score, mean (SD)</td>
+<td align="char" char=".">(17.3)</td>
+<td align="char" char=".">(17.6)</td>
+<td align="char" char=".">(15.6)</td>
+<td align="char" char=".">(17.9)</td>
+<td align="char" char=".">(16.0)</td>
+<td align="char" char=".">(17.4)</td>
+</tr>
+<tr>
+<td align="left">Known as a person?</td>
+<td align="char" char=".">88&#x0025;</td>
+<td align="char" char=".">75&#x0025;</td>
+<td align="char" char=".">0.376</td>
+<td align="char" char=".">85&#x0025;</td>
+<td align="char" char=".">74&#x0025;</td>
+<td align="char" char=".">0.392</td>
+<td align="char" char=".">86&#x0025;</td>
+<td align="char" char=".">71&#x0025;</td>
+<td align="char" char=".">0.129</td>
+</tr>
+<tr>
+<td align="left">Doctor call you after discharge?</td>
+<td align="char" char=".">82&#x0025;</td>
+<td align="char" char=".">30&#x0025;</td>
+<td align="char" char=".">&#x003C;0.001</td>
+<td align="char" char=".">55&#x0025;</td>
+<td align="char" char=".">30&#x0025;</td>
+<td align="char" char=".">0.011</td>
+<td align="char" char=".">n/a<sup><xref ref-type="fn" rid="tfn0001c">c</xref></sup></td>
+<td align="char" char=".">n/a</td>
+<td align="char" char=".">n/a</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><label>a</label><p>PCC &#x003D; Patient-Centered Care</p></fn>
+<fn id="tfn0001b"><label>b</label><p>CTM-3 &#x003D; 3-item Care Transitions Measure<sup>6</sup></p></fn>
+<fn id="tfn0001c"><label>c</label><p>n/a &#x003D; not applicable</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>In this study, patients discharged from the PCC and standard teams reported a similar quality of transitional care based on CTM-3 scores. However, regardless of team assignment, patients who reported receiving a post-discharge telephone call had significantly higher CTM-3 scores compared with patients who reported not receiving a call. Interns who had been exposed to the PCC curriculum were 83&#x0025; more likely to call their patients after hospital discharge than interns never exposed.</p>
+<p>The absence of a difference in CTM-3 scores between patients cared for by the PCC vs. standard teams was unexpected, but could be explained by several factors. The sample size was small, leading to lower power to detect a difference. Additionally, some members of both the PCC and standard teams had already been exposed to the PCC curriculum as interns; this may have led to diffusion of PCC concepts and behaviors, limiting our ability to detect a difference. Of note, the CTM-3 scores were fairly high overall; CTM-3 scores reported in other studies have ranged from 64 to 83 (<xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0011">11</xref>-<xref ref-type="bibr" rid="cit0012">12</xref>).</p>
+<p>Patients who reported receiving a post-discharge call from their hospital physician (intern) scored significantly higher on the CTM-3, with a difference of 6.5 points. A similar absolute change in the CTM-15 score (also on a 100-point scale) distinguished between patients who did and did not require subsequent ED visits and hospital readmissions for the same principal diagnosis after hospital discharge (<xref ref-type="bibr" rid="cit0013">13</xref>).</p>
+<p>Given that patients are vulnerable soon after leaving the hospital, post-discharge telephone calls may improve clinical outcomes, but this is not the standard of care (<xref ref-type="bibr" rid="cit0014">14</xref>). A Cochrane review of hospital-based telephone follow-up after discharge from hospital to home found clinically equivalent results in the intervention (telephone call) and control groups (no call) (<xref ref-type="bibr" rid="cit0015">15</xref>). Some studies in this review showed improvement in outcomes such as knowledge, adherence, satisfaction, ED visits, and readmissions; other studies found no changes in these outcomes. However, most prior studies have evaluated impact of calls made by nurses or pharmacists who were not directly involved with care of the patients during hospitalization. In our intervention, a physician member of the patient&#x2019;s hospital care team made the post-discharge telephone call.</p>
+<p>Other studies have examined the impact of post-discharge calls from the primary care office (<xref ref-type="bibr" rid="cit0016">16</xref>-<xref ref-type="bibr" rid="cit0017">17</xref>). Both utilized scripted calls performed by a nurse at the patient&#x2019;s primary care clinic. New symptoms and medication concerns were among the most frequent problems identified and addressed (<xref ref-type="bibr" rid="cit0016">16</xref>). Balaban, et al, found that patients receiving a call were more likely to follow up in the primary care office within 21 days of discharge and to receive the follow up tests and evaluation recommended by the inpatient team (<xref ref-type="bibr" rid="cit0017">17</xref>). However, neither study demonstrated a reduction in readmission rates or ED visits. In addition, generalizability of these studies is limited, given that they only included patients with established primary care within a hospital system-associated clinic prior to the hospitalization.</p>
+<p>The structure of the telephone call explicitly taught in our PCC curriculum emphasized use of open-ended questions and checking patient understanding. This patient-centered approach may help explain the association between receiving a call and perceiving better preparedness for discharge home. The optimal content and structure of a post-discharge phone call has not been established (<xref ref-type="bibr" rid="cit0018">18</xref>), but a strength of our approach is the exploration of each patient&#x2019;s perspective, concerns, and understanding.</p>
+<p>Interns with exposure to the PCC curriculum were 83&#x0025; more likely to call their patients after discharge, regardless of team assignment. The persistence of this learned behavior on standard teams may suggest that interns perceived value in conducting these calls.</p>
+<p>Limitations of this study that must be considered include a small sample size, a single-institution setting, and non-randomized design. We cannot assess for a cause-effect relationship or for the independent impact of the telephone call; the interns who made post-discharge telephone calls may have also engaged in other behaviors that enhanced patients&#x2019; transitions home. Patients who lacked access to a working telephone were unable to benefit from a post-discharge telephone call or participate in the survey. We were unable to fully assess for differences in illness acuity or frequency of recent hospital admission between patients who responded to the telephone survey vs. those with attempted but incomplete telephone surveys. It is possible that the population sampled with completed telephone surveys is not entirely representative of all patients who would have been eligible for the study.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>Although we cannot determine causality, a hospital physician-initiated post-discharge telephone call, one element of PCC, is associated with higher scores on the CTM-3, which predicts a lower risk of requiring ED visits within 30 days of discharge (<xref ref-type="bibr" rid="cit0009">9</xref>). Whether routine, structured post-discharge telephone calls by physicians would achieve this outcome is worthy of further study.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>The authors thank Andrew Bilderback, M.S., for assistance with statistical analysis, and Evelyn Gathecha, M.D., for assistance with data collection. Development and implementation of the patient-centered care curriculum described here is made possible by the generosity of Ms. Aliki Perroti, through her support of the Aliki Initiative and the Johns Hopkins Center for Innovative Medicine. A Challenge Grant from the Picker Institute funded development of the portion of our curriculum focused on the patient-centered hospital discharge. The funding sources had no role in the design and conduct of the study; collection, management, analysis, and interpretation of the data; preparation, review, or approval of the manuscript; and decision to submit the manuscript for publication.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="web"><article-title>Defining the Contents of the Data Set: The National Health Care Quality Framework</article-title>. In: <source>Envisioning the National Healthcare Quality Report</source>, <year>2001</year>. <publisher-name>Institute of Medicine, National Academy Press</publisher-name>. <comment>Available from: <ext-link ext-link-type="uri" xlink:href="http://www.webcitation.org/6UG6eZO2U">http://www.webcitation.org/6UG6eZO2U</ext-link></comment>. [<comment>cited 21 November 2014</comment>].</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Levinson</surname> <given-names>W</given-names>,</string-name> <string-name><surname>Lesser</surname> <given-names>CS</given-names>,</string-name> <string-name><surname>Epstein</surname> <given-names>RM</given-names></string-name></person-group>. <article-title>Developing physician communication skills for patient-centered care</article-title>. <source>Health Aff (Millwood)</source>. <year>2010</year>;<volume>29</volume>(<issue>7</issue>):<fpage>1310</fpage>-<lpage>1318</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Epstein</surname> <given-names>K</given-names>,</string-name> <string-name><surname>Juarez</surname> <given-names>E</given-names>,</string-name> <string-name><surname>Loya</surname> <given-names>K</given-names>,</string-name> <string-name><surname>Gorman</surname> <given-names>MJ</given-names>,</string-name> <string-name><surname>Singer</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Frequency of new or worsening symptoms in the posthospitalization period</article-title>. <source>J Hosp Med</source>. <year>2007</year>;<volume>2</volume>(<issue>2</issue>):<fpage>58</fpage>-<lpage>68</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Calkins</surname> <given-names>DR</given-names>,</string-name> <string-name><surname>Davis</surname> <given-names>RB</given-names>,</string-name> <string-name><surname>Reiley</surname> <given-names>P</given-names>,</string-name> <etal>et al</etal></person-group>. <article-title>Patient-physician communication at hospital discharge and patients&#x0027; understanding of the postdischarge treatment plan</article-title>. <source>Arch Intern Med</source>. <year>1997</year>;<volume>157</volume>(<issue>9</issue>):<fpage>1026</fpage>-<lpage>1030</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Hanyok</surname> <given-names>L</given-names>,</string-name> <string-name><surname>Brandt</surname> <given-names>L</given-names>,</string-name> <string-name><surname>Christmas</surname> <given-names>C</given-names>,</string-name> <etal>et al</etal></person-group>. <article-title>The Johns Hopkins Aliki Initiative: A Patient-centered Curriculum for Internal Medicine Residents</article-title>. <source>MedEdPORTAL</source>; <year>2012</year>. <comment>Available from</comment>: <comment><ext-link ext-link-type="uri" xlink:href="http://www.webcitation.org/6UG7kUOey">http://www.webcitation.org/6UG7kUOey</ext-link></comment> [<comment>cited 21 November 2014</comment>].</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Record</surname> <given-names>JD</given-names>,</string-name> <string-name><surname>Rand</surname> <given-names>C</given-names>,</string-name> <string-name><surname>Christmas</surname> <given-names>C</given-names>,</string-name> <etal>et al</etal></person-group>. <article-title>Reducing heart failure readmissions by teaching patient-centered care to internal medicine residents</article-title>. <source>Arch Intern Med</source>. <year>2011</year>;<volume>171</volume>(<issue>9</issue>):<fpage>858</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ratanawongsa</surname> <given-names>N</given-names>,</string-name> <string-name><surname>Federowicz</surname> <given-names>MA</given-names>,</string-name> <string-name><surname>Christmas</surname> <given-names>C</given-names>,</string-name> <etal>et al</etal></person-group>. <article-title>Effects of a focused patient-centered care curriculum on the experiences of internal medicine residents and their patients</article-title>. <source>J Gen Intern Med</source>. <year>2012</year>;<volume>27</volume>(<issue>4</issue>):<fpage>473</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Parry</surname> <given-names>C</given-names>,</string-name> <string-name><surname>Mahoney</surname> <given-names>E</given-names>,</string-name> <string-name><surname>Chalmers</surname> <given-names>SA</given-names>,</string-name> <string-name><surname>Coleman</surname> <given-names>EA</given-names></string-name></person-group>. <article-title>Assessing the quality of transitional care: Further applications of the care transitions measure</article-title>. <source>Med Care</source>. <year>2008</year>;<volume>46</volume>(<issue>3</issue>):<fpage>317</fpage>-<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Coleman</surname> <given-names>EA</given-names>,</string-name> <string-name><surname>Parry</surname> <given-names>C</given-names>,</string-name> <string-name><surname>Chalmers</surname> <given-names>SA</given-names>,</string-name> <string-name><surname>Chugh</surname> <given-names>A</given-names>,</string-name> <string-name><surname>Mahoney</surname> <given-names>E</given-names></string-name></person-group>. <article-title>The central role of performance measurement in improving the quality of transitional care</article-title>. <source>Home Health Care Serv Q</source>. <year>2007</year>;<volume>26</volume>(<issue>4</issue>):<fpage>93</fpage>-<lpage>104</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="web"><collab>3-Item Care Transition Measure (CTM-3)</collab>. <article-title>Measures. National Quality Forum</article-title>. <comment>Available at</comment>: <comment><ext-link ext-link-type="uri" xlink:href="http://www.webcitation.org/6UG8IXQl3">http://www.webcitation.org/6UG8IXQl3</ext-link></comment> [<comment>cited 21 November 2014</comment>].</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Arbaje</surname> <given-names>AI</given-names>,</string-name> <string-name><surname>Maron</surname> <given-names>DD</given-names>,</string-name> <string-name><surname>Yu</surname> <given-names>Q</given-names>,</string-name> <etal>et al</etal></person-group>. <article-title>The geriatric floating interdisciplinary transition team</article-title>. <source>J Am Geriatr Soc</source>. <year>2010</year>;<volume>58</volume>(<issue>2</issue>):<fpage>364</fpage>-<lpage>370</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sides</surname> <given-names>EG</given-names>,</string-name> <string-name><surname>Zimmer</surname> <given-names>LO</given-names>,</string-name> <string-name><surname>Wilson</surname> <given-names>L</given-names>,</string-name> <etal>et al</etal></person-group>. <article-title>Medication coaching program for patients with minor stroke or TIA: A pilot study</article-title>. <source>BMC Public Health</source>. <year>2012</year>;<volume>12</volume>:<fpage>549</fpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Coleman</surname> <given-names>EA</given-names>,</string-name> <string-name><surname>Mahoney</surname> <given-names>E</given-names>,</string-name> <string-name><surname>Parry</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Assessing the quality of preparation for posthospital care from the patient&#x0027;s perspective: The care transitions measure</article-title>. <source>Med Care</source>. <year>2005</year>;<volume>43</volume>(<issue>3</issue>):<fpage>246</fpage>-<lpage>55</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="web"><collab>Quality Measures and Performance Standards &#x2013; Centers for Medicare &#x0026; Medicaid Services</collab>. <comment>Available at</comment>: <comment><ext-link ext-link-type="uri" xlink:href="http://www.webcitation.org/6UG8mwvFn">http://www.webcitation.org/6UG8mwvFn</ext-link></comment> [<comment>cited 21 November 2014</comment>].</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mistiaen</surname> <given-names>P</given-names>,</string-name> <string-name><surname>Poot</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Telephone follow-up, initiated by a hospital-based health professional, for postdischarge problems in patients discharged from hospital to home</article-title>. <source>Cochrane Database Syst Rev</source>. <year>2006</year>;(<volume>4</volume>)(<issue>4</issue>):<fpage>CD004510</fpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tang</surname> <given-names>N</given-names>,</string-name> <string-name><surname>Fujimoto</surname> <given-names>J</given-names>,</string-name> <string-name><surname>Karliner</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Evaluation of a primary care-based post-discharge phone call program: Keeping the primary care practice at the center of post-hospitalization care transition</article-title>. <source>J Gen Intern Med</source>. <year>2014</year> <comment>Nov</comment>;<volume>29</volume>(<issue>11</issue>):<fpage>1513</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Balaban</surname> <given-names>RB</given-names>,</string-name> <string-name><surname>Weissman</surname> <given-names>JS</given-names>,</string-name> <string-name><surname>Samuel</surname> <given-names>PA</given-names>,</string-name> <string-name><surname>Woolhandler</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Redefining and redesigning hospital discharge to enhance patient care: A randomized controlled study</article-title>. <source>J Gen Intern Med</source>. <year>2008</year> <comment>Aug</comment>;<volume>23</volume>(<issue>8</issue>):<fpage>1228</fpage>-<lpage>33</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Crocker</surname> <given-names>JB</given-names>,</string-name> <string-name><surname>Crocker</surname> <given-names>JT</given-names>,</string-name> <string-name><surname>Greenwald</surname> <given-names>JL</given-names></string-name></person-group>. <article-title>Telephone follow-up as a primary care intervention for postdischarge outcomes improvement: A systematic review</article-title>. <source>Am J Med</source>. <year>2012</year> <comment>Sep</comment>;<volume>125</volume>(<issue>9</issue>):<fpage>915</fpage>-<lpage>21</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">19541-69532-4-RV_Acrobat</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>A Review of Common Methods to Convert Morphine to Methadone</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Wong</surname>
+<given-names initials="E.">Eric</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Walker</surname>
+<given-names initials="K.A.">Kathryn A.</given-names>
+</name>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001">Eric Wong Doctor of Pharmacy Candidate, University of Maryland School of Pharmacy</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">*Kathryn A. Walker, PharmD, BCPS, CPE Assistant Professor, University of Maryland School of Pharmacy, Department of Pharmacy Practice and Science Pain/Palliative Medicine Clinical Specialist, Union Memorial Hospital, Department of Medicine 201 East University Parkway, 33<sup>rd</sup> St Bldg, #415 Baltimore, MD 21218 <email>Kathryn.walker@medstar.net</email> 410-554-2923</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>When dosed appropriately on carefully chosen patients, methadone can be a very safe and effective choice in managing chronic pain. Many authors have discussed important issues surrounding patient selection, drug interactions, screening for QTc prolongation and monitoring. This article will focus on the dosing dilemma that exists after the patient is deemed an appropriate candidate for methadone and a conversion is necessary from another opioid. Despite many publications dedicated to addressing this challenging topic, there is no consensus on the most appropriate method for converting an opioid regimen to methadone. Given the lack of concrete guidance, clinicians in a community setting are likely to be faced with an increased challenge if there are no available pain specialists to provide clinical support. Common methods for converting morphine to methadone will be reviewed and two clinical patient scenarios used to illustrate the outcomes of applying the methods.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key Words:</title>
+<kwd>methadone</kwd>
+<kwd>opioid rotation</kwd>
+<kwd>conversion</kwd>
+<kwd>pain management</kwd>
+<kwd>equianalgesic</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="4"/>
+<ref-count count="22"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The role of methadone in pain management is often misunderstood as it is traditionally associated with opioid agonist therapy related to substance abuse. However, when dosed appropriately on carefully chosen patients, methadone can be a very safe and effective second-line option in managing chronic pain. <sup><xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0004">4</xref></sup></p>
+<p>Utilizing methadone as an analgesic can be complicated by the pharmacokinetic and pharmacodynamic profile.<sup><xref ref-type="bibr" rid="cit0005">5</xref>-<xref ref-type="bibr" rid="cit0008">8</xref></sup> This presents a barrier when compared with more predicable opioids such as morphine. Many authors have discussed important issues surrounding patient selection, drug interactions, screening for QTc prolongation and monitoring.<sup><xref ref-type="bibr" rid="cit0009">9</xref>-<xref ref-type="bibr" rid="cit0012">12</xref></sup> This article will not discuss making the decision of whether to use methadone in a specific patient situation, but instead focus on the dosing dilemma that exists after the patient is deemed an appropriate candidate. Despite many publications dedicated to addressing this challenging topic, there is no consensus on the most appropriate method for converting an opioid regimen to methadone.<sup><xref ref-type="bibr" rid="cit0013">13</xref>-<xref ref-type="bibr" rid="cit0017">17</xref></sup> Given the lack of concrete guidance, clinicians in a community setting are likely to be faced with an increased challenge if pain specialists are not available to provide clinical support.</p>
+<p>Two things that are consistent among the different methods are 1) the use of oral morphine as the standard opioid to use in the conversion, and 2) unlike other opioids, conversion to methadone is not based on a linear model.<sup><xref ref-type="bibr" rid="cit0012">12</xref></sup> Methadone&#x2019;s unique mechanism of mu receptor agonism paired with N-Methyl-D-Aspartate (NMDA) antagonism is thought to be responsible for diminishing the tolerance developed as doses of other opioids are increased. Despite the evidence supporting this non-linear relationship, the decision of which method to use in clinical practice can be daunting.<sup><xref ref-type="bibr" rid="cit0003">3</xref>,<xref ref-type="bibr" rid="cit0010">10</xref>,<xref ref-type="bibr" rid="cit0012">12</xref>,<xref ref-type="bibr" rid="cit0014">14</xref>,<xref ref-type="bibr" rid="cit0018">18</xref>-<xref ref-type="bibr" rid="cit0021">21</xref></sup> We will illustrate the well-known methods for converting to methadone using community hospital case examples (<xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Case Examples</title></caption>
+<table>
+<tbody>
+<tr>
+<td valign="top">Case 1: A 52 year old Caucasian man with a history of esophageal cancer status post tracheostomy and PEG tube placement is receiving opioids for the management of chronic pain. His current course of pain medication is morphine 4 mg IV every 3 hours scheduled to avoid swallowing tablets and it has been effectively relieving his pain with minimal use of breakthrough opioid doses. The medical team is considering methadone liquid to provide long acting analgesia.</td>
+</tr>
+<tr>
+<td valign="top">Case 2: A 66 year old African American woman with a history of severe diabetic peripheral neuropathy and low back pain. She has benefited from the last increase in her long acting opioids, however she has presented with myoclonus thought to be related to the increase in dose. Opioid rotation to methadone is considered, requiring a conversion from her current regimen which is equivalent to 1,600 mg oral morphine.</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>To begin the process of initiating methadone therapy, one must consider many variables. The agent and patient variables must be carefully examined in light of the clinical scenario to determine whether a patient is an appropriate candidate for methadone therapy. Both case example patients have been screened and determined to be appropriate for methadone therapy, however a conversion method must be chosen.</p>
+</sec>
+<sec id="s0002">
+<title>Methadone Dosing Methods</title>
+<p>The manufacturer of methadone recommends that opioid-na&#x00EF;ve patients receive methadone 2.5-5 mg PO every 8-12 hours.<sup><xref ref-type="bibr" rid="cit0020">20</xref></sup> However, it is common for patients in a community hospital setting who are candidates for methadone therapy to be rotating from another opioid and not opioid-na&#x00EF;ve. Commonly cited methods and their corresponding ratios are described below for use in performing methadone conversions for patients currently receiving another opioid.</p>
+<p>In 1998, Ripamonti et al proposed a set of conversion ratios that were stratified based on the initial oral morphine dose (<xref ref-type="table" rid="t0002">Table 2</xref>). Smaller proportions were used for daily oral morphine equivalents over 300 mg. One criticism of this method and other methods that stratify ratios based on ranges of total daily morphine use is the illogical nature of the cut-points (e.g., 88 mg of morphine &#x003D; 22 mg oral methadone, whereas 93 mg of morphine &#x003D; 16 mg oral methadone). At doses near the cut-point between ratios, providers should be cautious in not over-estimating the dose.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Summary of Dosing Ratios</title></caption>
+<table>
+<thead>
+<tr>
+<th colspan="7" align="center">Ripamonti18</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">Morphine Dose (mg/day)</td>
+<td colspan="2" valign="top">30-90</td>
+<td colspan="2" valign="top">90-300</td>
+<td colspan="2" valign="top">&#x003E;300</td>
+</tr>
+<tr>
+<td valign="top">Morphine: methadone ratio</td>
+<td colspan="2" valign="top">4:1</td>
+<td colspan="2" valign="top">6:1</td>
+<td colspan="2" valign="top">8:1</td>
+</tr>
+<tr>
+<td colspan="7" valign="top">Ayonrinde3</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">Morphine Dose (mg/day)</td>
+<td valign="top">&#x003C;100</td>
+<td valign="top">101-300</td>
+<td valign="top">301-600</td>
+<td valign="top">601-800</td>
+<td valign="top">801-1,000</td>
+<td valign="top">&#x003E;1,001</td>
+</tr>
+<tr>
+<td valign="top">Morphine: methadone ratio</td>
+<td valign="top">3:1</td>
+<td valign="top">5:1</td>
+<td valign="top">10:1</td>
+<td valign="top">12:1</td>
+<td valign="top">15:1</td>
+<td valign="top">20:1</td>
+</tr>
+<tr>
+<td colspan="7" valign="top">Mercadante4</td>
+</tr>
+<tr>
+<td valign="top">Morphine Dose (mg/day)</td>
+<td colspan="2" valign="top">30-90</td>
+<td colspan="2" valign="top">90-300</td>
+<td colspan="2" valign="top">&#x003E;300</td>
+</tr>
+<tr>
+<td valign="top">Morphine: methadone ratio</td>
+<td colspan="2" valign="top">4:1</td>
+<td colspan="2" valign="top">8:1</td>
+<td colspan="2" valign="top">12:1</td>
+</tr>
+<tr>
+<td colspan="7" valign="top">Methadone Product Information20</td>
+</tr>
+<tr>
+<td valign="top">Morphine Dose (mg/day)</td>
+<td valign="top">&#x003C;100</td>
+<td valign="top">100-300</td>
+<td valign="top">300-600</td>
+<td valign="top">600-1,000</td>
+<td valign="top">&#x003E;1,000</td>
+</tr>
+<tr>
+<td valign="top">Oral methadone as percent of total daily morphine dose</td>
+<td valign="top">20-30%</td>
+<td valign="top">10-20%</td>
+<td valign="top">8-12%</td>
+<td valign="top">5-10%</td>
+<td valign="top">&#x003C;5%</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Another proposed model for converting morphine to methadone was presented in 1990 in the form of an algorithm (Figure 1). The Morley-Makin Model directs the clinician to offer a methadone dose equal to 10&#x0025; of the daily oral morphine dose (but not to exceed 30 mg) as needed every 3 hours.<sup><xref ref-type="bibr" rid="cit0021">21</xref></sup> After 5 days of administration, the total daily methadone doses required on days 4 and 5 are averaged. This represents the new total daily dose of methadone to be given in divided doses twice daily. In a community hospital setting this approach can be very resource intensive because of the frequent dose administration required for the first five days. If the patient is admitted during this time, it allows for verification of administered doses and increased confidence in calculating a safe dose for maintenance. This method is not ideal to use in a home setting where documentation of each dose and monitoring can be challenging.</p>
+<p>Ayonrinde and Bridge also performed a prospective study in 2000 that led to another set of conversion ratios (<xref ref-type="table" rid="t0002">Table 2</xref>).<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup> This protocol also calls for a loading dose of 25-50&#x0025; of the total daily methadone dose to be given on each of the first two days.</p>
+<p>Another approach published by Mercadante et al included a set of ratios using the same categories of morphine dose ranges as Ripamonti et al (<xref ref-type="table" rid="t0002">Table 2</xref>).<sup><xref ref-type="bibr" rid="cit0019">19</xref></sup> However, the ratios are different for the categories and they range from 4:1 to 12:1 for doses over 300 mg daily morphine. These ratios represent a more conservative approach compared to Ripamonti et al except for doses between 30-90 mg oral morphine daily where the ratio is the same.</p>
+<p>The product information for methadone includes a conversion method as well (<xref ref-type="table" rid="t0002">Table 2</xref>).<sup><xref ref-type="bibr" rid="cit0020">20</xref></sup> The manufacturer chose to present their conversions in terms of percentages rather than ratios. This method is very similar Ayonrinde&#x2019;s in proportion and cut-points.</p>
+<p>Friedman et al proposed another algorithm that takes into account the dose of morphine but is unique in also incorporating the patient&#x2019;s age (Figure 2).<sup><xref ref-type="bibr" rid="cit0010">10</xref></sup> This algorithm may underestimate the methadone requirement at lower doses because a very conservative percentage is used for a wide range of possible dosing scenarios. Any calculated methadone dose below that of the manufacturer&#x2019;s stated dose for an opioid na&#x00EF;ve patient should be rounded up to a starting dose. Many clinicians prefer using this dosing method because the simplicity makes it easy to memorize and it represents a conservative approach.<sup><xref ref-type="bibr" rid="cit0012">12</xref></sup></p>
+</sec>
+<sec id="s0003">
+<title>Case Review</title>
+<p>Case 1: As discussed in this review, we must first calculate his total daily oral morphine requirements. At his current dose, he is receiving 32 mg IV morphine daily which is the equivalent of 96 mg oral morphine daily. The summary of applying each method in converting his morphine to methadone reveals a variety of possible courses of action for this patient (<xref ref-type="table" rid="t0003">Table 3</xref>).</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Case 1 Example</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Method</th>
+<th align="center">Ripamonti</th>
+<th align="center">Ayonrinde</th>
+<th align="center">Mercadante</th>
+<th align="center">Product information</th>
+<th align="center">Morley-Makin</th>
+<th align="center">Friedman</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">Morphine: methadone ratio</td>
+<td valign="top">6:1</td>
+<td valign="top">3:1</td>
+<td valign="top">8:1</td>
+<td valign="top">20-30%</td>
+<td valign="top">10 % q3h prn</td>
+<td valign="top">10%</td>
+</tr>
+<tr>
+<td valign="top">Methadone daily dose</td>
+<td valign="top">16 mg</td>
+<td valign="top">32 mg</td>
+<td valign="top">12 mg</td>
+<td valign="top">19-29 mg</td>
+<td valign="top">10 mg q3h prn*</td>
+<td valign="top">10 mg</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>1</label><p>This is the initial dose offered for days 1-5, not the final calculated dose for day 6</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Based on the methods reviewed, the possible dosages ranged from 10 mg - 80 mg per day if the patient took every dose offered in the Morley-Makin model. In order to determine the most appropriate dose, a practitioner must weigh the risks and benefits of aggressive versus conservative methadone dosing. The Morley-Makin method would not be the most appropriate because this patient is approaching discharge from the hospital. Four of the methods recommend doses between 10 and 20 mg daily, so it would be appropriate to start with 5 mg methadone po every 8 hours.</p>
+<p>The convenience of converging doses with different methods is lost at higher doses. Figure 3 depicts the degree of divergence in methadone doses as the daily dose of oral morphine equivalents increases. The X axis represents increasing total daily doses of morphine and the Y axis represents the corresponding amount of methadone required by each method to provide equianalgesia. The large difference in recommended doses at higher morphine doses reflects the lack of data. The studies on which many of the conversion methods are based rarely included data for doses greater than 1,000 mg morphine/day, however the dosing schemes are left open ended to include higher doses.</p>
+<p>Case 2: Due to the high morphine requirements in this case, this patient developed signs of opioid-induced neurotoxicity and is planned to undergo opioid rotation to methadone from her current dose of 1,600 mg oral morphine equivalents. The summary of applying each method in converting her morphine to methadone reveals a variety of possible courses of action for this patient (<xref ref-type="table" rid="t0004">Table 4</xref>).</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4.</label>
+<caption><title>Case 2 Example</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Method</th>
+<th align="center">Ripamonti</th>
+<th align="center">Ayonrinde</th>
+<th align="center">Mercadante</th>
+<th align="center">Product information</th>
+<th align="center">Morley-Makin</th>
+<th align="center">Friedman</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">Morphine: methadone ratio</td>
+<td valign="top">8:1</td>
+<td valign="top">20:1</td>
+<td valign="top">12:1</td>
+<td valign="top">5%</td>
+<td valign="top">10 % q3h prn</td>
+<td valign="top">5%</td>
+</tr>
+<tr>
+<td valign="top">Methadone daily dose</td>
+<td valign="top">200 mg</td>
+<td valign="top">80 mg</td>
+<td valign="top">133 mg</td>
+<td valign="top">80 mg</td>
+<td valign="top">30 mg q3h prn*</td>
+<td valign="top">80 mg</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0002"><label>*</label><p>This is the initial dose offered for days 1-5, not the final calculated dose for day 6 (maximum dose recommended in this method)</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>In examining the existing options for Case 2, the divergence in doses becomes clearer and the decision-making difficulties more apparent. The patient in Case 2 could receive a methadone dose ranging from 80 mg daily using the Friedman method to 240 mg daily if every dose were taken using the Morley-Makin model. For patients on higher dosages of morphine, the lack of evidence forces clinicians to dose very conservatively. Providers that are inexperienced in initiating methadone should seek guidance from someone experienced in dosing methadone before embarking on <italic>any</italic> conversion, but especially one involving high doses. The most conservative dose produced from the various methods would be recommended and starting even lower would be prudent. Therefore, using the 20:1 conversion (i.e., 5&#x0025;&#x003D; 80 mg) would represent the highest dose recommended in this situation. Starting with 20 mg methadone given every 8 hours would be reasonable, along with providing liberal breakthrough doses of short acting opioids to cover uncontrolled pain.</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>It is often difficult to determine the clearest path in transitioning patients to methadone from other opioids in light of the variety of methods available, which sometimes conflict. However, a clinician motivated to use methadone should remember that opioid rotation should not be focused on the exact numerical dose of the method, but on the importance of individualized titration, diligent assessment and careful monitoring.<sup><xref ref-type="bibr" rid="cit0022">22</xref></sup> At lower doses of morphine, most of the methods reviewed are reasonable and result in comparable doses. The Friedman method does appear to produce the most conservative conversion across all dosage ranges. In contrast, the Ayonrinde method is the most aggressive at lower doses (i.e., &#x003C;300 mg morphine/day), in line with other methods in moderate doses (i.e., 300-1,000 mg morphine/day) and equally as conservative as the Friedman method at doses over 1,000 mg morphine/day. The Friedman method is the only method that encourages clinicians to adjust the ratio after the threshold of 2,000 mg morphine/day. Doses above this level should be approached with the utmost caution and much guidance from experienced pain specialists.</p>
+<p>In addition to the six methods reviewed, there are other methods published in the various resources. This article was not meant to review every possibility of methadone conversion, but to focus on the most commonly used methods. A systematic review of the evidence supporting methadone conversions concluded that no one method is superior to another.<sup><xref ref-type="bibr" rid="cit0022">22</xref></sup> Until new data emerges to allow a true equianalgesic relationship to be determined, clinical judgment and a review of timely and relevant methods should be carefully applied and individualized to care for pain patients effectively and safely.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mannino</surname> <given-names>R</given-names></string-name>, <string-name><surname>Coyne</surname> <given-names>P</given-names></string-name>, <string-name><surname>Swainey</surname> <given-names>C</given-names></string-name>, <string-name><surname>Hansen</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Lyckholm</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Methadone for cancer-related neuropathic pain: A review of the literature</article-title>. <source>J Opioid Manag</source>. <year>2006</year> <month>Sep-Oct</month>;<volume>2</volume>(<issue>5</issue>):<fpage>269</fpage>-<lpage>76</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bruera</surname> <given-names>E</given-names></string-name>, <string-name><surname>Palmer</surname> <given-names>JL</given-names></string-name>, <string-name><surname>Bosnjak</surname> <given-names>S</given-names></string-name>, <string-name><surname>Rico</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Moyano</surname> <given-names>J</given-names></string-name>, <string-name><surname>Sweeney</surname> <given-names>C</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Methadone versus morphine as a first-line strong opioid for cancer pain: A randomized, double-blind study</article-title>. <source>J Clin Oncol</source>. <year>2004</year> <month>Jan</month> <day>1</day>;<volume>22</volume>(<issue>1</issue>):<fpage>185</fpage>-<lpage>92</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ayonrinde</surname> <given-names>OT</given-names></string-name>, <string-name><surname>Bridge</surname> <given-names>DT</given-names></string-name></person-group>. <article-title>The rediscovery of methadone for cancer pain management</article-title>. <source>Med J Aust</source>. <year>2000</year> <month>Nov</month> <day>20</day>;<volume>173</volume>(<issue>10</issue>):<fpage>536</fpage>-<lpage>40</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mercadante</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Opioid rotation for cancer pain: Rationale and clinical aspects</article-title>. <source>Cancer</source>. <year>1999</year> <month>Nov</month> <day>1</day>;<volume>86</volume>(<issue>9</issue>):<fpage>1856</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lugo</surname> <given-names>RA</given-names></string-name>, <string-name><surname>Satterfield</surname> <given-names>KL</given-names></string-name>, <string-name><surname>Kern</surname> <given-names>SE</given-names></string-name></person-group>. <article-title>Pharmacokinetics of methadone</article-title>. <source>J Pain Palliat Care Pharmacother</source>. <year>2005</year>;<volume>19</volume>(<issue>4</issue>):<fpage>13</fpage>-<lpage>24</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Davis</surname> <given-names>MP</given-names></string-name>, <string-name><surname>Walsh</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Methadone for relief of cancer pain: A review of pharmacokinetics, pharmacodynamics, drug interactions and protocols of administration</article-title>. <source>Support Care Cancer</source>. <year>2001</year> <month>Mar</month>;<volume>9</volume>(<issue>2</issue>):<fpage>73</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Auret</surname> <given-names>K</given-names></string-name>, <string-name><surname>Roger Goucke</surname> <given-names>C</given-names></string-name>, <string-name><surname>Ilett</surname> <given-names>KF</given-names></string-name>, <string-name><surname>Page-Sharp</surname> <given-names>M</given-names></string-name>, <string-name><surname>Boyd</surname> <given-names>F</given-names></string-name>, <string-name><surname>Oh</surname> <given-names>TE</given-names></string-name></person-group>. <article-title>Pharmacokinetics and pharmacodynamics of methadone enantiomers in hospice patients with cancer pain</article-title>. <source>Ther Drug Monit</source>. <year>2006</year> <month>Jun</month>;<volume>28</volume>(<issue>3</issue>):<fpage>359</fpage>-<lpage>66</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fisher</surname> <given-names>K</given-names></string-name>, <string-name><surname>Stiles</surname> <given-names>C</given-names></string-name>, <string-name><surname>Hagen</surname> <given-names>NA</given-names></string-name></person-group>. <article-title>Characterization of the early pharmacodynamic profile of oral methadone for cancer-related breakthrough pain: A pilot study</article-title>. <source>J Pain Symptom Manage</source>. <year>2004</year> <month>Dec</month>;<volume>28</volume>(<issue>6</issue>):<fpage>619</fpage>-<lpage>25</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Toombs</surname> <given-names>JD</given-names></string-name></person-group>. <article-title>oral methadone dosing for chronic pain: A practitioner&#x0027;s guide</article-title>. <source>[Internet].: Pain Treatment Topics</source>; <year>2008</year> <comment>[updated 3/12/2008; cited 8/1/2012]</comment>. Available from: <ext-link ext-link-type="uri" xlink:href="http://pain-topics.org/pdf/OralMethadoneDosing.pdf">http://pain-topics.org/pdf/OralMethadoneDosing.pdf</ext-link>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Friedman</surname> <given-names>L</given-names></string-name>, <string-name><surname>Rodgers</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Pain management in palliative care</article-title>. <source>Clin Fam Pract</source>. <year>2004</year>;<volume>6</volume>:<fpage>371</fpage>-<lpage>93</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mercurio</surname> <given-names>TC</given-names></string-name> <string-name><surname>McPherson</surname> <given-names>ML</given-names></string-name></person-group>. <article-title>Using methadone effectively and safely as an analgesic</article-title>. <source>Practical Pain Management</source>. <year>2007</year>;<month>March</month>:<fpage>68</fpage>-<lpage>75</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McPherson</surname> <given-names>ML</given-names></string-name></person-group>. <article-title>Demystifying opioid conversion calculations: A guide for effective dosing</article-title>. <publisher-loc>Bethesda, MD</publisher-loc>: <publisher-name>American Society of Health-System Pharmacists, Inc</publisher-name>; <year>2010</year>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pollock</surname> <given-names>AB</given-names></string-name>, <string-name><surname>Tegeler</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Morgan</surname> <given-names>V</given-names></string-name>, <string-name><surname>Baumrucker</surname> <given-names>SJ</given-names></string-name></person-group>. <article-title>Morphine to methadone conversion: An interpretation of published data</article-title>. <source>Am J Hosp Palliat Care</source>. <year>2011</year> <month>Mar</month>;<volume>28</volume>(<issue>2</issue>):<fpage>135</fpage>-<lpage>40</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Walker</surname> <given-names>PW</given-names></string-name>, <string-name><surname>Palla</surname> <given-names>S</given-names></string-name>, <string-name><surname>Pei</surname> <given-names>BL</given-names></string-name>, <string-name><surname>Kaur</surname> <given-names>G</given-names></string-name>, <string-name><surname>Zhang</surname> <given-names>K</given-names></string-name>, <string-name><surname>Hanohano</surname> <given-names>J</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Switching from methadone to a different opioid: What is the equianalgesic dose ratio</article-title>? <source>J Palliat Med</source>. <year>2008</year> <month>Oct</month>;<volume>11</volume>(<issue>8</issue>):<fpage>1103</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mancini</surname> <given-names>I</given-names></string-name>, <string-name><surname>Lossignol</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Body</surname> <given-names>JJ</given-names></string-name></person-group>. <article-title>Opioid switch to oral methadone in cancer pain</article-title>. <source>Curr Opin Oncol</source>. <year>2000</year> <month>Jul</month>;<volume>12</volume>(<issue>4</issue>):<fpage>308</fpage>-<lpage>13</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Patanwala</surname> <given-names>AE</given-names></string-name>, <string-name><surname>Duby</surname> <given-names>J</given-names></string-name>, <string-name><surname>Waters</surname> <given-names>D</given-names></string-name>, <string-name><surname>Erstad</surname> <given-names>BL</given-names></string-name></person-group>. <article-title>Opioid conversions in acute care</article-title>. <source>Ann Pharmacother</source>. <year>2007</year> <month>Feb</month>;<volume>41</volume>(<issue>2</issue>):<fpage>255</fpage>-<lpage>66</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gammaitoni</surname> <given-names>AR</given-names></string-name>, <string-name><surname>Fine</surname> <given-names>P</given-names></string-name>, <string-name><surname>Alvarez</surname> <given-names>N</given-names></string-name>, <string-name><surname>McPherson</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Bergmark</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Clinical application of opioid equianalgesic data</article-title>. <source>Clin J Pain</source>. <year>2003</year> <month>Sep-Oct</month>;<volume>19</volume>(<issue>5</issue>):<fpage>286</fpage>-<lpage>97</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ripamonti</surname> <given-names>C</given-names></string-name>, <string-name><surname>Groff</surname> <given-names>L</given-names></string-name>, <string-name><surname>Brunelli</surname> <given-names>C</given-names></string-name>, <string-name><surname>Polastri</surname> <given-names>D</given-names></string-name>, <string-name><surname>Stavrakis</surname> <given-names>A</given-names></string-name>, <string-name><surname>De Conno</surname> <given-names>F</given-names></string-name></person-group>. <article-title>Switching from morphine to oral methadone in treating cancer pain: What is the equianalgesic dose ratio</article-title>? <source>J Clin Oncol</source>. <year>1998</year> <month>Oct</month>;<volume>16</volume>(<issue>10</issue>):<fpage>3216</fpage>-<lpage>21</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mercadante</surname> <given-names>S</given-names></string-name>, <string-name><surname>Casuccio</surname> <given-names>A</given-names></string-name>, <string-name><surname>Fulfaro</surname> <given-names>F</given-names></string-name>, <string-name><surname>Groff</surname> <given-names>L</given-names></string-name>, <string-name><surname>Boffi</surname> <given-names>R</given-names></string-name>, <string-name><surname>Villari</surname> <given-names>P</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Switching from morphine to methadone to improve analgesia and tolerability in cancer patients: A prospective study</article-title>. <source>J Clin Oncol</source>. <year>2001</year> <month>Jun</month> <day>1</day>;<volume>19</volume>(<issue>11</issue>):<fpage>2898</fpage>-<lpage>904</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="book"><source>Dolophine hydrochloride</source>. <publisher-loc>Columbus, OH</publisher-loc>: <publisher-name>Roxane Laboratories</publisher-name>; <year>2006</year>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Morley</surname> <given-names>J</given-names></string-name>, <string-name><surname>Makin</surname> <given-names>M</given-names></string-name></person-group>. <article-title>The use of methadone in cancer pain poorly responsive to other opioids</article-title>. <source>Pain Rev</source>. <year>1998</year>;<volume>5</volume>(<issue>1</issue>):<fpage>51</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Weschules</surname> <given-names>DJ</given-names></string-name>, <string-name><surname>Bain</surname> <given-names>KT</given-names></string-name></person-group>. <article-title>A systematic review of opioid conversion ratios used with methadone for the treatment of pain</article-title>. <source>Pain Med</source>. <year>2008</year> <month>Jul-Aug</month>;<volume>9</volume>(<issue>5</issue>):<fpage>595</fpage>-<lpage>612</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

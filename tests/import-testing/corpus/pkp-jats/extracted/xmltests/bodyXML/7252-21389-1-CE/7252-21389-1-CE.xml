@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">7252-21389-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>A New Approach to Learning How to Teach: Medical Students as Instructional Designers</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Novak</surname>
+<given-names initials="S.H.">Sean H.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Quinn</surname>
+<given-names initials="M.">Molly</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Canan</surname>
+<given-names initials="T.">Timothy</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Metten</surname>
+<given-names initials="S.">Shaleen</given-names>
+</name>
+<degrees>PhD</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wisco</surname>
+<given-names initials="J.J.">Jonathan J.</given-names>
+</name>
+<degrees>PhD</degrees>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wimmers</surname>
+<given-names initials="P.F.">Paul F.</given-names>
+</name>
+<degrees>PhD</degrees>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Uijtdehaage</surname>
+<given-names initials="S.">Sebastian</given-names>
+</name>
+<degrees>PhD</degrees>
+<xref ref-type="aff" rid="aff0005"/>
+</contrib>
+<aff id="aff0001">Sean H. Novak, Molly Quinn, and Timothy Canan are medical students at the David Geffen School of Medicine at the University of California, Los Angeles (UCLA)</aff>
+<aff id="aff0002">Dr. Metten is professor of Anatomy and Histopathology, co-chair of the Musculoskeletal Medicine Block, and director of the Integrative Anatomy Design Center at UCLA.</aff>
+<aff id="aff0003">Dr. Wisco is assistant professor of Anatomy and Histopathology at the David Geffen School of Medicine at UCLA.</aff>
+<aff id="aff0004">Dr. Wimmers is associate professor of Educational Development &#0038; Research at the David Geffen School of Medicine at UCLA.</aff>
+<aff id="aff0005">Dr. Uijtdehaage is adjunct associate professor of Medicine and Director of Research in the Center for Educational Development and Research at the David Geffen School of Medicine at UCLA.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding author: Sean H. Novak, 497 Phoenix Dr Apt 3, Campbell CA 95008, (805) 455-0141, <email>snovak@mednet.ucla.edu</email>
+</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-05"><day>05</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>As medical students at the David Geffen School of Medicine at UCLA, the student authors were given the opportunity to develop their own creative projects which would be used to teach future medical students. They chose their own topics, planned and researched their projects, and then implemented the projects in interactive digital Adobe Flash files. In the first project, they created interactive case-based radiology teaching files. In the second project, they integrated photographic images into the existing illustrative anatomy files. Students in subsequent years have learned from their files on computers both at home and in the school&#x0027;s anatomy lab. The experience of creating these files served as an opportunity for hands-on learning for the student authors, both of the material and of the practice of teaching. In this paper, they describe why they undertook these projects, what exactly they did, and the impact their creation had on them. The projects demonstrate that student-driven educational materials are both possible and beneficial. Furthermore, their experience has allowed them to conclude that faculty at other medical schools should consider providing their students with opportunities to develop their own creative projects that contribute to the curriculum.</p>
+</abstract>
+<kwd-group kwd-group-type="author"><title>Keywords:</title><kwd>creative project</kwd><kwd>teaching</kwd><kwd>anatomy</kwd><kwd>radiology</kwd><kwd>medical school curriculum</kwd></kwd-group>
+<counts>
+<fig-count count="2"/>
+<table-count count="0"/>
+<ref-count count="6"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The first two years of medical school at the David Geffen School of Medicine at UCLA are generally made up of faculty-driven lectures, labs, and problem-based learning (<xref ref-type="bibr" rid="cit0001">1</xref>). However, students are free to choose how to spend the eight weeks provided for the summer between first and second year. One option is to contribute to the school&#x0027;s digital educational materials, either by improving existing materials or by designing, researching, and creating new materials.</p>
+<p>While such contributions are beneficial in multiple ways, one aspect of key importance is in learning how to teach. In order to design the materials, students must think about how students learn and translate that into the actual production of the new learning materials. Although generally acknowledged to be an important skill, the ability to teach is not directly addressed in most medical school curricula. For doctors, teaching is of prime importance not only in educating medical students, but also colleagues and patients. According to the 2009 medical school graduation questionnaire by the Association of American Medical Colleges, 32.6% of graduating medical students in the United States indicate that they are interested in becoming academics/full-time university faculty (<xref ref-type="bibr" rid="cit0002">2</xref>). For such students, the experience in teaching is particularly valuable, if not crucial.</p>
+<p>The value of the student in medical curriculum development has been previously well-described (<xref ref-type="bibr" rid="cit0003">3</xref>,<xref ref-type="bibr" rid="cit0004">4</xref>). Administrators, medical educators, and students alike have attested to the benefit of the student perspective in curriculum review and development. One author described the contribution students can make as promoting a &#x201C;consumer-friendly curriculum&#x201D; (<xref ref-type="bibr" rid="cit0004">4</xref>). Indeed, it stands to reason that students are uniquely positioned to offer feedback based on their first-hand experiences with the curriculum and their understanding of what it is like to be a student at a particular point in time (<xref ref-type="bibr" rid="cit0004">4</xref>). For instance, we noticed a limitation of our existing anatomy educational files in that they included drawing representations only, so we started a project to create photographic correlates. The curricula improvements are customized to the specific needs of the school and its students, allowing for expanding specialty areas and filling in missing pieces. As each school's curriculum is individually specialized, so too can be its improvements. By continual revision of the teaching materials and new creative projects done by students under the tutelage of faculty members, the curriculum may become more student-friendly, and thus may improve every year. Furthermore, involving students in the development of new teaching materials may improve their knowledge and skills, and may ultimately create better doctors and better outcomes for patients.</p>
+<p>Medical students can provide a creative resource in a medical school as they are motivated, have a diverse array of backgrounds and experiences, and have ideas which are outside of the traditional academic box. One medical school benefited from their students' unique understanding through the implementation of a student-created website to consolidate, integrate and develop web resources for their peers (<xref ref-type="bibr" rid="cit0005">5</xref>). Another medical school described the use of student-generated digital teaching modules in their clinical anatomy course (<xref ref-type="bibr" rid="cit0006">6</xref>). As digital resources become utilized more heavily in medical school, the input and perspective of medical students as a younger generation more familiar with the technology will become ever-more valuable.</p>
+<boxed-text id="bt1"><label>Box 1.</label>
+<caption><title>Comments solicited from students in subsequent classes who learned from our files.</title></caption>
+<p>&#x201C;It was incredibly helpful to be able to visualize true human anatomy in the case files, especially when it came to complex systems of nerves and arteries such as the brachial plexus. The ability to highlight different vessels and quiz myself using the modules was a great study tool. Finally, being able to access such focused, real-life modules out of the anatomy lab allowed me to study anatomy at home as well, which was invaluable in keeping a balanced schedule during anatomy-heavy blocks. I wish they had used more cadaver images &#x2013; I don&#x2019;t remember there being very many!&#x201D;</p><p>&#x201C;I did use the radiology case files. These were particularly helpful in reviewing concepts that Dr. Zucker had gone over in lecture. Being able to link an image to an actual patient made it easier to remember certain disease processes on tests.&#x201D;</p><p>"I am a student who needs to quiz myself to learn and it was really helpful to have cases that were applicable to the radiology images on which to quiz myself. Questions and patients always help me remember images more, so that was extremely useful. More of the files should be that way!"</p>
+</boxed-text>
+</sec>
+<sec id="s0002">
+<title>Our Projects</title>
+<p>After a whirlwind first year of medical school, we entered what would be our last summer break with a number of exciting opportunities and experiences to choose from to fill our two summer months. Many of our classmates started research projects to continue their process of discovery in their field of interest. But we took advantage of the opportunity to sit down with one of our anatomy professors and examine the curriculum we had just completed. Based on our unique perspective, we discussed what could be improved to optimize the learning experience for future classes, and then made it happen.</p>
+<p>Interactive digital files produced by the anatomy faculty and made in Adobe Flash are the primary educational medium for presenting the vast amount of material that the first year medical student is required to know for anatomy, histology, and radiology at the David Geffen School of Medicine at UCLA. At the beginning of the summer, we formed a panel of students who volunteered to edit and provide feedback on the new generation of digital files that were being created. In the first few student panel meetings, a number of ideas were discussed and they inspired several independent projects. Based on our own interests, we came up with specific additions that we thought would benefit the current curriculum and discussed these with faculty members. They encouraged us to develop these ideas into our own projects, and gave us resources to make them happen such as the graphic designers at the Integrative Anatomy Design Center at UCLA.</p>
+<p>The first of these projects involved the radiology teaching files, which are integrated throughout the first- and second-year curriculum to teach basic radiologic anatomy. We noted that while the existing radiology files pointed out the important structures on radiographic images, they were lacking in clinical context. We developed new digital files to present the material in an interactive case-based format that included the classic findings of common injuries and diseases, differential diagnoses, and clinical correlations. The dozens of cases were organized and compiled into a large anthology and sent out to the class the following year. An example of a typical case (<xref ref-type="fig" rid="f0001">Fig. 1</xref>) shows a brief history of a 60-year-old patient with a prior cholecystectomy who now presents with acute abdominal pain and vomiting, and students are asked to interpret an abdominal plain film for findings, differential diagnosis, and final diagnosis. Once the answers are chosen, the student clicks a button and the correct answers are revealed. Over the course of the summer, we completed radiology case files for the head and neck, thorax, abdomen, pelvis, spine, upper extremity, and lower extremity.</p>
+<p>The second project that we chose to undertake involved the anatomy curriculum, a centerpiece of the first-year medical curricula nationwide and a defining experience for us as first-year medical students. In our anatomy course, students learn the required material both through the study of the cadavers and through reading a variety of digital files showing illustrations of the anatomical structures. Students have access to the files at home for preparation and review, as well as while in the lab to use as references to locate the structures in the cadavers and visualize the important spatial relationships.</p>
+<p>In our experience, however, these idealized color-coded diagrams were strikingly different from what we saw in our cadavers. We decided to enhance the existing illustrated files by adding labeled photographic images of the cadaveric dissections (<xref ref-type="fig" rid="f0002">Fig. 2</xref>). We reviewed the existing files to determine what we thought would be helpful to future students, and then we made our ideas reality using digital cameras to photograph the dissected cadavers as well as views of our own unique cadaveric dissections. One of the new dissections that we performed was a layer-by-layer approach to the brachial plexus, which we knew by personal experience to be one of the more challenging concepts to learn in the upper extremity region. We integrated the images of the photographic approach into existing anatomy laboratory modules so that students can now compare the illustrated and photographic views of the cadavers side-by-side, enhancing integrative learning of idealistic and real-life anatomy.</p>
+<fig id="f0001"><label>Fig. 1.</label>
+<caption><title>Representative screenshots from radiology case module demonstrates combination of imaging with interactive questions.</title></caption>
+<graphic xlink:href="7252-21389-1-CE_F0001.jpg"/>
+</fig>
+<fig id="f0002"><label>Fig. 2.</label>
+<caption><title>Students using the files in the anatomy lab.</title></caption>
+<graphic xlink:href="7252-21389-1-CE_F0002.jpg"/>
+</fig>
+</sec>
+<sec id="s0003">
+<title>Reflections</title>
+<p>We found the experience of creating these new learning materials to be both exciting and fulfilling. The projects enabled us to expand upon particular interests in a way that has historically not been encouraged in the traditional medical school curricula. By working on projects that we found interesting, we enjoyed learning about and exploring our chosen topics. The option of being able to choose projects and the methods for carrying them out gave us a sense of ownership, control, and responsibility for making them into good final products. During the following years, we have been thrilled to see our creations used and appreciated by subsequent classes (Box 1), and this signified for us that our effort was well-spent.</p>
+<p>Working on these files proved to be a rigorous learning opportunity for us. Through the process of trying to organize and present the information in order to teach it, we were forced to think deeply about it. Similar to studying a disease for a patient we are treating, we needed to carefully consider and apply the information. This active learning process gave us a solid grasp of the material, and we will remember it longer and understand it better than if we had studied it in a textbook or heard it in a lecture. One could argue that students should be able to learn the material equally well from a textbook or lecture, but we propose that experiental, active learning is more beneficial to student mastery, and furthermore, more akin to the style of life-long learning we expect to encounter in medicine.</p>
+<p>In addition to learning the material, working on these projects helped us sharpen several skills that are fundamental to the practice of medicine: how to create, how to collaborate, how to find opportunities for quality improvement and, importantly, how to teach. Although generally acknowledged to be important skills, they are not addressed formally in most current medical school curricula. Being a part of the educational material development process has inspired us to take our ideas and manifest them in concrete ways. It has given us experience in creating which we can apply in diverse future endeavors, from presenting a lecture, to writing a textbook chapter, to making the next generation of digital learning technologies.</p>
+<p>The goal of our projects was to educate future medical students, and the work of creating them gave us important practice in teaching. We needed to consider how best to present the information to make it understandable and memorable. This experience has helped prepare us for teaching in the future, which as doctors will be integral to our professional lives as we undertake the teaching of colleagues both formally in lecture settings and informally in the hospital or clinic. Perhaps more importantly, throughout our careers we will be teaching our patients about their diagnoses, treatments, and ways to live a healthy life. We would argue that teaching is at the core of what being a doctor is all about, and that our experience in these projects has been invaluable in making us better teachers for our professional careers.</p></sec>
+<sec id="s0004">
+<title>Conclusion</title>
+<p>We found that our projects could serve as valuable educational resources for both ourselves and other medical students. For us, the projects served as an effective exercise in teaching and active learning. For other students, the projects are useful in terms of the material taught, and as examples for future educational projects from which to expand. We were able to complete these projects because we were welcomed into an environment that encouraged us to do so. We are grateful to our faculty for providing us with the opportunity and structure in which we felt we could be creative. We worked with an established digital file structure, but other schools could accomplish similar projects through other mediums such as webpages or PowerPoint files with equal success. The key aspect which enabled us to work on these projects was medical educators being open to including students in educational material development. We encourage other schools to use our experience as a base upon which to build and expand their own student-driven projects.</p>
+<p>Acknowledgments: None</p>
+<p>Funding/Support: None</p>
+<p>Other disclosures: None</p>
+<p>Ethical approval: Not applicable</p>
+<p>Disclaimer: None</p>
+<p>Previous presentations: None</p>
+<p>Disclosure: Nothing to disclose</p>
+</sec>
+</body>
+<back>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wilkerson</surname> <given-names>L</given-names></string-name>, <string-name><surname>Wimmers</surname> <given-names>P</given-names></string-name>, <string-name><surname>Doyle</surname> <given-names>LH</given-names></string-name>, <string-name><surname>Uijtdehaage</surname> <given-names>S.</given-names></string-name></person-group> <article-title>Two perspectives on the effects of a curriculum change: student experience and the United States medical licensing examination, step 1</article-title>. <source>Acad Med</source>. <year>2007</year> <month>Oct</month>;<volume>82</volume>(<issue>10 Suppl</issue>):<fpage>S117</fpage>&#x2013;<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="book"><person-group person-group-type="author"><collab>Medical school graduation questionnaire [Internet]</collab></person-group>. <publisher-loc>Washington, DC</publisher-loc>: <publisher-name>Association of American Medical Colleges</publisher-name>; <comment>c1995-2010. Available from</comment>: <ext-link ext-link-type="uri" xlink:href="http://www.aamc.org/data/gq/">http://www.aamc.org/data/gq/</ext-link></mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eichna</surname> <given-names>LW</given-names></string-name></person-group><article-title>. Medical-school education, 1975-1979. A student&#x0027;s perspective</article-title>. <source>N Engl J Med</source>. <year>1980</year> <month>Sep 25</month>;<volume>303</volume>(<issue>13</issue>):<fpage>727</fpage>&#x2013;<lpage>34</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Huppatz</surname> <given-names>C.</given-names></string-name></person-group> <article-title>The essential role of the student in curriculum planning</article-title>. <source>Med Educ</source>. <year>1996</year> <month>Jan</month>;<volume>30</volume>(<issue>1</issue>):<fpage>9</fpage>&#x2013;<lpage>13</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rosenbaum</surname> <given-names>BP</given-names></string-name>, <string-name><surname>Gorrindo</surname> <given-names>TL</given-names></string-name>, <string-name><surname>Patel</surname> <given-names>SG</given-names></string-name>, <string-name><surname>McTigue</surname> <given-names>MP</given-names></string-name>, <string-name><surname>Rodgers</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Miller</surname> <given-names>BM.</given-names></string-name></person-group> <article-title>Medical student involvement in website development</article-title>. <source>Med Teach</source>. <year>2009</year> <month>Jul</month>;<volume>31</volume>(<issue>7</issue>):<fpage>627</fpage>&#x2013;<lpage>33</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Philip</surname> <given-names>CT</given-names></string-name>, <string-name><surname>Unruh</surname> <given-names>KP</given-names></string-name>, <string-name><surname>Lachman</surname> <given-names>N</given-names></string-name>, <string-name><surname>Pawlina</surname> <given-names>W.</given-names></string-name></person-group> <article-title>An explorative learning approach to teaching clinical anatomy using student generated content</article-title>. <source>Anat Sci Educ</source>. <year>2008</year> <month>May</month>;<volume>1</volume>(<issue>3</issue>):<fpage>106</fpage>&#x2013;<lpage>10</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

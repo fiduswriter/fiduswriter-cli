@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">27503-150339-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Symposium on Latent Growth Mixture Models (LGMM) to estimate PTSD-trajectories</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>van de Schoot</surname>
+<given-names initials="R.">Rens</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Utrecht University, Department of Methods and Statistics, The Netherlands</aff>
+<aff id="aff0002"><label>2</label>Optentia Research Program, Faculty of Humanities, North-West University, South Africa</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-09"><day>09</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="13"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title/>
+<p>Statistical models to estimate individual change over time and to investigate the existence of latent trajectories, where individuals belong to trajectories that are unobserved (latent), are becoming ever more popular. Such models are called <italic>Latent Growth Mixture Modeling</italic> (LGMM; see, e.g. Muthen and Muthen, 2000) and are often applied to estimate PTSD trajectories across several months/years that followed a traumatic event (see, e.g., .<xref ref-type="bibr" rid="cit0001">Armour et al, 2012</xref>; <xref ref-type="bibr" rid="cit0002">Berntsen et al, 2012</xref>; <xref ref-type="bibr" rid="cit0003">Bonanno et al., 2012</xref>; <xref ref-type="bibr" rid="cit0005">Forbes et al, 2010</xref>; <xref ref-type="bibr" rid="cit0009">Galatzer-Levy et al, 2013</xref>; <xref ref-type="bibr" rid="cit0010">Mouthaan, et al. 2013</xref>; <xref ref-type="bibr" rid="cit0013">van Loey et al, 2012</xref>). The purpose of LGMM is to search for &#x2018;hidden&#x2019; subpopulations that are characterized by a different developmental process (growth trajectory). With LGMM it is hypothesized that there are different latent classes each with their own growth model.</p>
+<p>Supported by a grant from the Netherlands Organization for Scientific Research an international meeting was organized to present the current state of affairs concerning LGMM to investigate the causes and consequences of post-traumatic stress (PTSD). Three key aspects of LGMM and its application in the field of psychotrauma were presented in the old University Hall at Utrecht University (founded in 1462), The Netherlands. The first presentation introduced LGMM and provided guidelines which models to run, how to interpret the results and what to report in a paper (<xref ref-type="bibr" rid="cit0011">Van de Schoot, 2015</xref>). The second presentation discussed the current state of affairs in applying LGMM models to PTSD data (<xref ref-type="bibr" rid="cit0006">Galatzer-Levy, 2015</xref>). The last presentation demonstrated that only the Bayesian approach results in a theory-driven solution of estimating the delayed onset trajectory (<xref ref-type="bibr" rid="cit0004">Depaoli, van de Schoot, van Loey, and Sijbrandij, 2015</xref>).</p>
+<p>The meeting is endorsed by the International Society for Traumatic Stress Studies (ISTSS), and part of the ISTSS global meetings program. &#x201C;We are excited about &#x201C;new and advanced&#x00A0;statistical techniques, in particular Bayesian&#x00A0;LGMM,&#x00A0;&#x00A0;since these can answer new research questions and deal with common encountered problems like having to deal with small data sets&#x201D; (<xref ref-type="bibr" rid="cit0008">Olff, 2015</xref>).</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgement:</title>
+<p>The author was supported by a grant from the Netherlands organization for scientific research: NWO-VENI-451-11-008.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Armour</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Shevlin</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Elklit</surname>, <given-names>A.</given-names></string-name>, &#x0026; <string-name><surname>Mroczek</surname>, <given-names>D.</given-names></string-name></person-group> (<year>2012</year>). <article-title>A Latent Growth Mixture Modeling Approach to PTSD Symptoms in Rape Victims.</article-title> <source>Traumatology</source>, <volume>18</volume>(<issue>1</issue>), <fpage>20</fpage>&#x2013;<lpage>28</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Berntsen</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Johannessen</surname>, <given-names>K. B.</given-names></string-name>, <string-name><surname>Thomsen</surname>, <given-names>Y. D.</given-names></string-name>, <string-name><surname>Bertelsen</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Hoyle</surname>, <given-names>R. H.</given-names></string-name>, &#x0026; <string-name><surname>Rubin</surname>, <given-names>D. C.</given-names></string-name></person-group> (<year>2012</year>). <article-title>Peace and War: Trajectories of Posttraumatic Stress Disorder Symptoms Before, During, and After Military Deployment in Afghanistan.</article-title> <source>Psychological Science</source>, <volume>23</volume>(<issue>12</issue>), <fpage>1557</fpage>&#x2013;<lpage>1565</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bonanno</surname>, <given-names>G. A.</given-names></string-name>, <string-name><surname>Mancini</surname>, <given-names>A. D.</given-names></string-name>, <string-name><surname>Horton</surname>, <given-names>J. L.</given-names></string-name>, <string-name><surname>Powell</surname>, <given-names>T. M.</given-names></string-name>, <string-name><surname>LeardMann</surname>, <given-names>C. A.</given-names></string-name>, <string-name><surname>Boyko</surname>, <given-names>E. J.</given-names></string-name>, <string-name><surname>Smith</surname>, <given-names>T. C.</given-names></string-name></person-group> (<year>2012</year>). <article-title>Trajectories of trauma symptoms and resilience in deployed US military service members: Prospective cohort study.</article-title> <source>British Journal of Psychiatry</source>, <volume>200</volume>(<issue>4</issue>), <fpage>317</fpage>&#x2013;<lpage>323</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Depaoli</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>van de Schoot</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>van Loey</surname>, <given-names>N.</given-names></string-name>, and <string-name><surname>Sijbrandij</surname>, <given-names>M.</given-names></string-name></person-group> (<year>2015</year>). <article-title>Using Bayesian Statistics for Modeling PTSD through Latent Growth Mixture Modeling: Implementation and Discussion.</article-title> <source>European Journal of Psychotraumatology THIS ISSUE</source></mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Forbes</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Parslow</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Creamer</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>O'Donnell</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Bryant</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>McFarlane</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Shalev</surname>, <given-names>A.</given-names></string-name></person-group> (<year>2010</year>). <article-title>A longitudinal analysis of posttraumatic stress disorder symptoms and their relationship with Fear and Anxious-Misery disorders: Implications for DSM-V.</article-title> <source>Journal of affective disorders</source>, <volume>127</volume>(<issue>1-3</issue>), <fpage>147</fpage>&#x2013;<lpage>152</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Galatzer-Levy</surname>, <given-names>I</given-names></string-name></person-group> (<year>2015</year>). <article-title>XXX.</article-title> <source>European Journal of Psychotraumatology THIS ISSUE</source></mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Muth&#x00E9;n</surname>, <given-names>B.</given-names></string-name> and <string-name><surname>Muth&#x00E9;n</surname>, <given-names>L. K.</given-names></string-name></person-group> (<year>2000</year>), <article-title>Integrating Person-Centered and Variable-Centered Analyses: Growth Mixture Modeling With Latent Trajectory Classes.</article-title> <source>Alcoholism: Clinical and Experimental Research</source>, <volume>24</volume>:&#x00A0;<fpage>882</fpage>&#x2013;<lpage>891.</lpage> doi:<pub-id pub-id-type="doi">10.1111/j.1530-0277.2000.tb02070.x</pub-id></mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Olff</surname>, <given-names>M.</given-names></string-name></person-group> (<year>2015</year>). <source>Quote taken</source> <comment>from</comment> <ext-link ext-link-type="uri" xlink:href="http://www.uu.nl/agenda/symposium-estimating-ptsd-trajectories">http://www.uu.nl/agenda/symposium-estimating-ptsd-trajectories</ext-link>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Galatzer-Levy</surname>, <given-names>I. R.</given-names></string-name>, <string-name><surname>Ankri</surname>, <given-names>Y.</given-names></string-name>, <string-name><surname>Freedman</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Israeli-Shalev</surname>, <given-names>Y.</given-names></string-name>, <string-name><surname>Roitman</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Gilad</surname>, <given-names>M.</given-names></string-name>, &#x0026; <string-name><surname>Shalev</surname>, <given-names>A. Y.</given-names></string-name></person-group> (<year>2013</year>). <article-title>Early PTSD Symptom Trajectories: Persistence, Recovery, and Response to Treatment: Results from the Jerusalem Trauma Outreach and Prevention Study (J-TOPS).</article-title> <source>PloS one</source>, <volume>8</volume>(<issue>8</issue>), <fpage>e70084</fpage>.;</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mouthaan</surname> <given-names>J</given-names></string-name>, <string-name><surname>Sijbrandij</surname> <given-names>M</given-names></string-name>, <string-name><surname>de Vries</surname> <given-names>GJ</given-names></string-name>, <string-name><surname>Reitsma</surname> <given-names>JB</given-names></string-name>, <string-name><surname>van de Schoot</surname> <given-names>R</given-names></string-name>, <string-name><surname>Goslings</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Luitse</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Bakker</surname> <given-names>FC</given-names></string-name>, <string-name><surname>Gersons</surname> <given-names>BP</given-names></string-name>, <string-name><surname>Olff</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Internet-based early intervention to prevent posttraumatic stress disorder in injury patients: randomized controlled trial.</article-title> <source>J Med Internet Res.</source> <year>2013</year>;<volume>15</volume>(<issue>8</issue>):<fpage>e165</fpage>. doi:<pub-id pub-id-type="doi">10.2196/jmir.2460</pub-id>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>van de Schoot</surname>, <given-names>R.</given-names></string-name></person-group> (<year>2015</year>). <article-title>Latent Trajectory Studies: The basics, how to interpret the results and what to report.</article-title> <source>European Journal of Psychotraumatology THIS ISSUE</source></mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Van de Schoot</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Broere</surname>, <given-names>J.J.</given-names></string-name>, <string-name><surname>Perryck</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Zondervan-Zwijnenburg</surname>, <given-names>M.</given-names></string-name>, &#x0026; <string-name><surname>Van Loey</surname>, <given-names>N.</given-names></string-name></person-group> <article-title>(in press). Analyzing Small Data Sets using Bayesian Estimation: The case of posttraumatic stress symptoms following mechanical ventilation in burn survivors.</article-title> <source>European Journal of Psychotraumatology</source></mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>van Loey</surname>, <given-names>N. E.</given-names></string-name>, <string-name><surname>van de Schoot</surname>, <given-names>R.</given-names></string-name>, &#x0026; <string-name><surname>Faber</surname>, <given-names>A. W.</given-names></string-name></person-group> (<year>2012</year>). <article-title>Posttraumatic stress symptoms after exposure to two fire disasters: Comparative study.</article-title> <source>PLoS ONE</source>, <volume>7</volume>(<issue>7</issue>).</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

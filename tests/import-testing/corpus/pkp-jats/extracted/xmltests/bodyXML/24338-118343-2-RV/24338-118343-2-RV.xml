@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">24338-118343-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Sessile macro-epibiotic community of solitary ascidians, ecosystem engineers in soft substrates of Potter Cove, Antarctica</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Rimondino</surname>
+<given-names initials="C.">C</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Torre</surname>
+<given-names initials="L.">L</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Sahade</surname>
+<given-names initials="R.">R</given-names>
+</name>
+<xref ref-type="corresp" rid="an0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Tati&#x00E1;n</surname>
+<given-names initials="M.">M</given-names>
+</name>
+<xref ref-type="corresp" rid="an0004"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Ecolog&#x00ED;a Marina, Facultad de Ciencias Exactas, F&#x00ED;sicas y Naturales, Universidad Nacional de C&#x00F3;rdoba (UNC), Av. V&#x00E9;lez S&#x00E1;rsfield 299 (5000) C&#x00F3;rdoba, Argentina</aff>
+<aff id="aff0002"><sup>2</sup>Instituto1Instituto de Diversidad y Ecolog&#x00ED;a Animal (CONICET-UNC) and Facultad de Ciencias Exactas, F&#x00ED;sicas y Naturales, Universidad Nacional de C&#x00F3;rdoba, Avenida V&#x00E9;lez Sarsfield 299, (5000) C&#x00F3;rdoba, Argentina.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">R. C. E-mail: <email>clararimondino@gmail.com</email></corresp>
+<corresp id="an0002">T. L. E-mail: <email>torreluciana@gmail.com</email></corresp>
+<corresp id="an0003">S. R. E-mail: <email>rsahade@efn.uncor.edu</email></corresp>
+<corresp id="an0004">T. M. E-mail: <email>mtatian@efn.uncor.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2016-02-29"><day>29</day><month>02</month><year>2016</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>The muddy bottoms that characterize the inner Potter Cove show a high density and richness of macrobenthic species, particularly ascidians. In other Antarctic areas, ascidians have beenwere reported to playbe responsible for the roletridimensional structure of ecosystem- engineersthe macrobenthic communities, as they support a significant number of epibionts, increasing benthic diversity. In this study, a total of 21 sessile macro-epibioticmacroepibiont taxa present on the ascidian species <italic>Corella antarctica</italic> Sluiter, 1905, <italic>Cnemidocarpa verrucosa</italic> (Lesson, 1830) and <italic>Molgula pedunculata</italic> Herdman, 1881 were identified, with Bryozoa being the most diverse taxa found. There were differences between the three ascidian species in terms of richness, percentpercentage cover and diversity of sessile macro-epibionts. The morphological characteristics of the tunic surface, the influence of the available area for colonization (and its relation with the age of the basibiont individuals)), and the pH of the ascidian tunic, seem to explain the observed differences. Recent environmental changes in the study area (increase of suspended particulate matter caused by glaciersthe retreat) of the surrounding glaciers) in the study area have been related to observed shifts in the benthic community structure, negatively affectingparticularly the abundance and distribution of the studied ascidian species. Considering the diversity of sessile macro-epibionts found on these species , the some ascidians. The impact of environmental these shifts mayon the epibionts that settle on ascidians seems to be greater than that estimated so far.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>sessile macro-epibiontepibiosis</kwd>
+<kwd>ascidian</kwd>
+<kwd>Antarctica</kwd>
+<kwd>ecosystem- engineer</kwd>
+</kwd-group>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>In coastal marine environments, the availability of substrate is one of the main factors influencing the distribution and abundance of macro-benthicmacrobenthic sessile organisms. Obtaining a suitable substrate for recruitment is an important event in the life cycle of any sessile benthic organism (Connell &#x0026; Keough <xref ref-type="bibr" rid="cit0008">1985</xref>; Wahl <xref ref-type="bibr" rid="cit0048">1989</xref>). To optimize space, some species have developed the ability to establish themselves on secondary substrates consisting of other organisms, a phenomenon known as <italic>epibiosis</italic> (Harder <xref ref-type="bibr" rid="cit0015">2008</xref>; WahlCerrano et al. 2007, <xref ref-type="bibr" rid="cit0049">2009</xref>). This can contribute to generating complex three-dimensional structures and increased diversity in benthic assemblages (Gutt &#x0026; Schickan <xref ref-type="bibr" rid="cit0013">1998</xref>; Barnes <xref ref-type="bibr" rid="cit0005">2001</xref>).</p>
+<p>Various factors may influencevary the intensity of epibiosis, especially seasonality, latitude and depth (Wahl <xref ref-type="bibr" rid="cit0048">1989</xref>; Barnes <xref ref-type="bibr" rid="cit0003">1994</xref>; Vasconcelos et al. <xref ref-type="bibr" rid="cit0046">2007</xref>). Other biological and physical processes, such as competitive interactions, predation or physical abrasion by water movement, can also determine the development of epibiotic communities (Ward &#x0026; Thorpe <xref ref-type="bibr" rid="cit0050">1991</xref>). However, epibiosis depends mostly on the epibiont/basibiont species interaction. A high degree of specialization in epibiotic communities has been detected related to the morphological and physicochemical features of the basibiont, i.e. shape, surface area, texture (Sebens <xref ref-type="bibr" rid="cit0039">1991</xref>; Harder <xref ref-type="bibr" rid="cit0015">2008</xref>) and its antifouling substances (Nylund &#x0026; Pavia <xref ref-type="bibr" rid="cit0030">2005</xref>). In the particular case of ascidians, some chemical characteristics such as vanadium concentration (Odate &#x0026; Pawlik <xref ref-type="bibr" rid="cit0031">2007</xref>; Koplovitz et al. <xref ref-type="bibr" rid="cit0021">2009</xref>), production of secondary metabolites (Mc Clintock et al. 2004) and acid pH (Stoecker <xref ref-type="bibr" rid="cit0042">1978</xref>,<xref ref-type="bibr" rid="cit0043">1980</xref>) may help to prevent epibiosis. , pH and its antifoulant substances (Smith &#x0026; Dehnel 1971; Stoecker <xref ref-type="bibr" rid="cit0042">1978</xref>, <xref ref-type="bibr" rid="cit0043">1980</xref>; Sebens <xref ref-type="bibr" rid="cit0039">1991</xref>).</p>
+<p>Ecosystem engineers are organisms that directly or indirectly, control the availability of resources to other life forms by causing changes in physical states, <italic>i.e</italic>. modifying or even increasing habitat heterogeneity (Jones et al. <xref ref-type="bibr" rid="cit0019">1994</xref>; Wright &#x0026; Jones <xref ref-type="bibr" rid="cit0052">2006</xref>). Ascidians often act as ecosystem engineers and enhance local diversity by providing living habitat for some groups of epibionts, such as algae and sponges (Monteiro et al. <xref ref-type="bibr" rid="cit0028">2002</xref>; Castilla et al. <xref ref-type="bibr" rid="cit0007">2004</xref>; Voultsiadou et al. <xref ref-type="bibr" rid="cit0047">2007</xref>).</p>
+<p>In Potter Cove, the surrounding Fourcade Glacier has been significantly retreating overin the last two decades (R&#x00FC;ckamp et al. <xref ref-type="bibr" rid="cit0034">2011</xref>). This has led to changes in hydrographical parameters, such as an increase in suspended particulate matter (Schloss et al. <xref ref-type="bibr" rid="cit0038">2012</xref>). These may have causedcould influence the changes observed in macro-epibenthicmacroepibenthic community structure, including the declinereduction of solitary ascidian populationsascidians and their replacement by other taxa, such as pennatulids (Sahade et al. <xref ref-type="bibr" rid="cit0037">2008</xref>), which havewith greater capacity to cope with higher suspended particle concentrationslevels (Torre et al. <xref ref-type="bibr" rid="cit0045">2012</xref>), but which are not suitable substrata for epibionts.).</p>
+<p>Although it has been suggested that the abundant solitary ascidians are important as a substrate for sessile macro-epibionts in Potter Cove (Tati&#x00E1;n et al. <xref ref-type="bibr" rid="cit0044">1998</xref>), no studies have so far been performed to understand the composition of their sessile epibiotic communities.</p>
+<p>The aim of this study is therefore to describe and compare the diversity of sessile macrobenthic taxamacroepibiont species living on the outer tunic of three of the most conspicuous solitary ascidian species inhabiting soft bottoms at Potter Cove. The results will make it possible to evaluate sessile macro-epibioticmacroepibiotic community changes in the study area and in other nearby Antarctic coastal ecosystems, in a context of shifts mediated by the global change.</p>
+</sec>
+<sec id="s0002">
+<title>Materials and Methods</title>
+<sec id="s0002a">
+<title>Study area and sampling</title>
+<p>Potter Cove, where the Argentine Carlini (ex-Jubany) Station and the Argentine-German Dallmann laboratory are situated, is an inlet of the larger Maxwell Bay system, at 25 de Mayo/King George (25 de Mayo) Island, South Shetlands, Antarctica (62&#x00BA;14&#x00B4;S, 58&#x00BA;38&#x00B4;W). It is 4 km long and 2.5 km wide and has a maximum depth of 100 m (Schloss et al. <xref ref-type="bibr" rid="cit0038">2012</xref>). The inner cove, characterized by soft bottoms, (consisting of fine sediments derived from creeks of melting snow and ice), is dominated by suspension feeders, mainly solitary ascidians (Sahade et al. <xref ref-type="bibr" rid="cit0036">1998</xref>).</p>
+<p>Individuals of the most abundant solitary ascidian species were collected haphazardly during February 2004. These species, which can reach a large size, were: <italic>Corella antarctica</italic> (= <italic>C. eumyota</italic>: AlurraldeTati&#x00E1;n et al. 20131998), n = 10 (from 8 to 13 cm in length); <italic>Cnemidocarpa verrucosa,</italic> n = 9 (from 3.5 to 10 cm in length) and <italic>Molgula pedunculata,</italic> n = 9 (from 8 to 14.5 cm in length) (<xref ref-type="fig" rid="f0001">Fig 1</xref>). Individuals were carefully taken by SCUBA diving from the muddy bottom of the inner cove at a depth of 30 m. Immediately after sampling, they were photographed and then fixed and stored in formaldehyde 2.5 % in seawater for analysis. The tunic pH was determined on fresh individuals collected during January 2013 (see below). <italic>C. antarctica</italic> has a flattened ovate body, with a cartilaginous tunic, and a smooth surface except in the dorsal area where it can have some shallow grooves. Large individuals may reach 24 cm in length (Tati&#x00E1;nAlurralde et al, <xref ref-type="bibr" rid="cit0044">1998</xref>. 2013). The species <italic>C. verrucosa</italic> is spherical or more or less cylindrical in shape. This ascidian has a resistant, rough tunic due to, from the presence of conical papillae ending in fine, transversely arranged spines, more abundant in the area of the siphons but less developed inon very large specimens. Larger individuals can reach 1820 cm in length (Kott <xref ref-type="bibr" rid="cit0020">1969</xref> Monniot &#x0026; Monniot 1983). <italic>M. pedunculata</italic> has ana large, ovoid or rectangular erect body, supported by a peduncle of variable lengthextension, reaching a total length of 30 cm (Herdman <xref ref-type="bibr" rid="cit0017">1882</xref> 18 cm in length (Monniot et al. 2011). The tunic is translucent and fairly flexible, naked or slightly downy, especially in the peduncle, with a smooth surface.</p>
+<fig id="f0001">
+<label>Fig. 1.</label>
+<caption><title>Studied basibiont ascidianPictures of study species: (a) <italic>Corella antarctica,</italic> dorsal view; (b) <italic>Cnemidocarpa verrucosa,</italic> lateral view<italic>;</italic> (c) <italic>Molgula pedunculata,</italic> lateral view. Scale bar: 1 cm.</title></caption>
+<graphic xlink:href="24338-118343-2-RV_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0002b">
+<title>Identification of sessile macro-epibiotic taxa</title>
+<p>Different taxa attached to the tunics of individuals (basibionts) of the three ascidian species were carefully observed under trinocular microscope (Labomed CZM4) and identified (H&#x00E4;ussermann &#x0026; F&#x00F6;rsterra <xref ref-type="bibr" rid="cit0016">2009</xref>). Vouchers of the examined material are stored at the Museo de Zoolog&#x00ED;a, Universidad Nacional de C&#x00F3;rdoba.). Identifications were performed, when possible, at the lower taxonomic level following specific literature (Kott <xref ref-type="bibr" rid="cit0020">1969</xref>; Barnes <xref ref-type="bibr" rid="cit0003">1994</xref>; L&#x00F3;pez de la Cuadra &#x0026; Garc&#x00ED;a G&#x00F3;mez 1997, 2000; Moyano &#x0026; Cancino 2002; Branch &#x0026; Hayward 2005; Moyano 2005, 2010).</p>
+</sec>
+<sec id="s0002c">
+<title>Estimation of percent cover of sessile macro-epibionts and data analyses</title>
+<p>ForOn every basibiont, richness was estimated as and percentage cover of the number of different sessile macro-epibiont taxa. Percent of epibionts were estimated. Percentage cover was assessed after Sahade et al. (<xref ref-type="bibr" rid="cit0036">1998</xref>) using a grid of 100 uniformly distributed points, superimposed on a picture corresponding to an ascidian individual. Each point of the grid was considered as 1 % cover. Taxa present, but that were not underlying any point but were present in the picture were considered a 0.5 % cover. Differences in the richness and percentpercentage cover of different taxa of sessile macro-epibionts on the three ascidian species were assessed by one-way analyses of variance (ANOVA) at a significance level of 5 % with a <italic>post-hoc</italic> Bonferroni test. Data normality and variance homogeneity were tested by Shapiro-Wilk and Cochran&#x00B4;s C test respectively.</p>
+<p>The relative abundance of higher sessile epibioticepibiont taxa (Phylum) on each ascidian species was estimated by their contribution torepresentation in the total percentpercentage cover of sessile macro-epibionts on each basibiont.</p>
+<p>The diversity of sessile macro-epibionts was estimated by means of Shannon-Wiener (H&#x00B4;) and Evenness (J&#x00B4;) indices. The Jackknifejackknife procedure was performed to compare diversity and evenness among the three ascidian species by one-way analysis of variance (ANOVA). When significant ( <italic>p</italic>&#x003C; 0.05), a <italic>post-hoc</italic> Bonferroni test was applied to determine differences between basibiont species.</p>
+</sec>
+<sec id="s0002d">
+<title>Estimation of the area available for colonization</title>
+<p>Colonization by benthic organisms varies according to the degree of exposure of the available substrate to colonize (Bowden <xref ref-type="bibr" rid="cit0006">2005</xref>). The body surfaces of the erect species, <italic>M. pedunculata</italic> and <italic>C. verrucosa,</italic> are equally exposed., unlike <italic>C. antarctica</italic> has awhose depressed shape (dorso ventral axis) and thereforemeans that there is an evident difference in the exposure of its dorsal and ventral surfacefaces (the latter being the fixation area of attachment).</p>
+<p>Thus, in orderTherefore, to better compare the species and avoid this bias in comparisons, only the exposed (dorsal) surfaceface of <italic>C. antarctica</italic> and one of the two surfacesequivalent face (randomly selected) of the other two species were considered. The available area for colonization by sessile macro-epibionts was estimated using the software &#x201C;Image J&#x201D; (freely available by the National Institute of Health, USAatUSA, <ext-link ext-link-type="uri" xlink:href="http://rsbweb.nih.gov/ij/">http://rsbweb.nih.gov/ij/</ext-link>). The relationship between the available area available for colonization and the percentpercentage cover of sessile epibionts in the three ascidian species was tested by a linear regression analysis.</p>
+</sec>
+<sec id="s0002e">
+<title>pH measurements on ascidian tunics</title>
+<p>The pH on the outer tunic surface was determined using analytical pH strips (range 1 to 14; resolution 1 pH unit). All pH measurements were made by removing the ascidians from seawater and then placing the pH strip against the &#x2018;dry&#x2019; outer tunic for a period of 10 min (according to Koplovitz et al. <xref ref-type="bibr" rid="cit0021">2009</xref>). These measurements were performed on specimens of <italic>C. antarctica</italic>(n= 4), <italic>C. verrucosa</italic>(n= 10) and <italic>M. pedunculata</italic>(n = 5). ) collected at Potter Cove during January 2013.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>A total of 21 sessile macro-epibioticmacroepibiont taxa were foundidentified on 28 individuals (basibionts) of the three ascidian species. Macro-epibionts Macroepibionts belonged to six different animal phyla and one macroalgal species. The Phylum Bryozoa (seven speciesmorphospecies) was the most diverse, followed by Chordata (5 different ascidian species belonging to Styelidae and Molgulidae). Ascidian identifications were performed up to species level, but two individuals were identified up to family and genus level, because of their scarce body and gonad development (<xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>List of epibioticepibiont taxa found on the three ascidian species. &#xF06C; indicates presence of a given taxa.</title></caption>
+<table>
+<tr>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<th align="right" colspan="2">Basibiont ascidian species</th>
+</tr>
+<tr>
+<th align="left">Pylum/ Division</th>
+<th align="left">Class</th>
+<th align="left">Order</th>
+<th align="left">Suborder</th>
+<th align="left">Family / Genus / Species Species</th>
+<th align="left"><italic>Corella antarctica</italic></th>
+<th align="left"><italic>Cnemidocarpa verrucosa</italic></th>
+<th align="left"><italic>Molgula pedunculata</italic></th>
+</tr>
+<tr>
+<td align="left">Porifera</td>
+<td align="left">Desmopongiae</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species P1</td>
+<td align="center">&#x2022;</td>
+<td align="center">&#x2022;</td>
+<td align="center">&#x2022;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species P2</td>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species P3</td>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x2022;</td>
+<td align="center">&#x2022;</td>
+</tr>
+<tr>
+<td align="left">Cnidaria</td>
+<td align="left">Anthozoa</td>
+<td align="left">Actiniaria</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species C1</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">Hydrozoa</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species C2</td>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species C3</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Bryozoa</td>
+<td align="left">Gymnolaemata</td>
+<td align="left">Cheilostomata</td>
+<td align="left">Anasca</td>
+<td align="left">species B1</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species B2</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species B3</td>
+<td align="center">&#x2022;</td>
+<td align="center">&#x2022;</td>
+<td align="center">&#x2022;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species B4</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x2022;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species B5</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x2022;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">Ascophora</td>
+<td align="left">species B6</td>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species B7</td>
+<td align="center">&#x2022;</td>
+<td align="center">&#x2022;</td>
+<td align="center">&#x2022;</td>
+</tr>
+<tr>
+<td align="left">Annelida</td>
+<td align="left">Polychaeta</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">species A1</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Mollusca</td>
+<td align="left">Gastropoda</td>
+<td align="left">Sorbeoconcha</td>
+<td align="left">Hypsogastropoda</td>
+<td align="left">Buccinidae/ <italic>Neobuccinum eatoni</italic></td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x2022;</td>
+</tr>
+<tr>
+<td align="left">Chordata</td>
+<td align="left">Ascidiacea</td>
+<td align="left">Stolidobranchia</td>
+<td align="left">&#x00A0;</td>
+<td align="left">Styelidae/ <italic>Cnemidocarpa verrucosa</italic></td>
+<td align="center">&#x2022;</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">Styelidae sp.</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x2022;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">Molgulidae/ <italic>Molgula enodis</italic></td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="right"><italic>M. pedunculata</italic></td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left"><italic>Molgula</italic> sp.</td>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Heterokontophyta</td>
+<td align="left">Phaeophyceae</td>
+<td align="left">Desmarestiales</td>
+<td align="left">&#x00A0;</td>
+<td align="left">Desmarestiaceae/ <italic>Desmarestia</italic> spp.</td>
+<td align="center">&#x2022;</td>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x2022;</td>
+</tr>
+</table>
+</table-wrap>
+<p>The richness of sessile macro-epibiontsepibiont taxa varied significantly inbetween the three ascidian species ( <italic>p</italic>= 0.042), with the highest richness observed in <italic>C. antarctica</italic>. Significant differences between the three ascidiansascidian species were also found in the diversity of sessile macro-epibionts, Shannon-Wiener (H&#x00B4;) ( <italic>p</italic>&#x003C; 0.01) and evenness (J&#x00B4;) ( <italic>p</italic>&#x003C; 0.01). <italic>C. antarctica</italic> revealed the highest H&#x00B4; and J&#x00B4;, while these indices were lowest in <italic>C. verrucosa</italic>. The total percentpercentage cover of epibionts varied significantly inbetween the three ascidian species ( <italic>p</italic>&#x003C; 0.01), reaching the highest percentpercentage cover in <italic>C. verrucosa</italic>. Considering the relative abundance of the different higher sessile macro-epibioticepibiont taxa, it is notable that Porifera reached over 95 % of the total percentpercentage cover in <italic>C. verrucosa</italic> and 61 % in <italic>M. pedunculata</italic>. <italic>C. antarctica</italic> showed the highest density of Bryozoa, with almost 45 % of the total percentpercentage cover (<xref ref-type="fig" rid="f0002">Fig. 2</xref>, <xref ref-type="table" rid="t0002">Table 2</xref>).</p>
+<fig id="f0002">
+<label>Fig. 2.</label>
+<caption><title>Relative abundance (%) of higher epibioticepibiont taxa (Phylum/Division) on the three basibiont ascidian species.</title></caption>
+<graphic xlink:href="24338-118343-2-RV_F0002.jpg"/>
+</fig>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Comparative parameters of basibiont ascidian species and their epibioticepibiont community: basibiont body size (range), species richness (S&#x00B4;) (number of epibiotictaxa), percentepibiont taxa), percentage cover (%), Shannon Wiener (H&#x2019;) and Evenness (J&#x2019;) indices (expressed as mean &#x00B1; standard error). Values of F and <italic>p</italic>corresponding to ANOVA analyses between basibiont species are also indicated. Different letters (in brackets) indicate significant differences between species (Bonferroni <italic>post- hoc</italic> test, <italic>p</italic>&#x003C; 0.05).</title></caption>
+<table>
+<thead>
+<tr>
+<th valign="top">Basibiont ascidian species</th>
+<th valign="top">Range size in cm<sup>2</sup> (mean &#x00B1; SD)</th>
+<th valign="top">S&#x2019; (number of macro-epibiotic taxa)</th>
+<th valign="top">% cover</th>
+<th valign="top">H&#x2019;</th>
+<th valign="top">J&#x2019;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><italic>Corella antarctica</italic> (n=10)</td>
+<td align="center">23- 76 (45 &#x00B1; 19)</td>
+<td align="center">14<sub>(A)</sub></td>
+<td align="center">10.63 &#x00B1; 3.38<sub>(A)</sub></td>
+<td align="center">2.23 &#x00B1; 0.03<sub>(A)</sub></td>
+<td align="center">0.85 &#x00B1; 0.01<sub>(A)</sub></td>
+</tr>
+<tr>
+<td align="left"><italic>Cnemidocarpa verrucosa</italic> (n=9)</td>
+<td align="center">23- 36 (19 &#x00B1; 9)</td>
+<td align="center">9<sub>(B)</sub></td>
+<td align="center">31.25 &#x00B1; 3.57<sub>(B)</sub></td>
+<td align="center">0.27 &#x00B1; 0.03<sub>(B)</sub></td>
+<td align="center">0.13 &#x00B1; 0.01<sub>(B)</sub></td>
+</tr>
+<tr>
+<td align="left"><italic>Molgula pedunculata</italic> (n=9)</td>
+<td align="center">16- 40 (25 &#x00B1;11)<sup>*</sup></td>
+<td align="center">9<sub>(A,B)</sub></td>
+<td align="center">11.79 &#x00B1; 3.57<sub>(A)</sub></td>
+<td align="center">1.53 &#x00B1; 0.03<sub>(C)</sub></td>
+<td align="center">0.66 &#x00B1; 0.01<sub>(C)</sub></td>
+</tr>
+<tr>
+<td align="right"><bold>F<sub>(2, 25)</sub></bold></td>
+<td align="center">&#x00A0;</td>
+<td align="center">3.61</td>
+<td align="center">10.73</td>
+<td align="center">1176.24</td>
+<td align="center">2338.21</td>
+</tr>
+<tr>
+<td align="center"><bold><italic>P</italic></bold></td>
+<td align="center">&#x00A0;</td>
+<td align="center">0.042</td>
+<td align="center">&#x003C; 0.01</td>
+<td align="center">&#x003C; 0.01</td>
+<td align="center">&#x003C; 0.01</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><label>*</label><p>The area in <italic>M. pedunculata</italic> does not include the stalk</p>
+</fn>
+</table-wrap-foot>
+</table-wrap>
+<p>The highest area A higher available area for colonization of sessile macro-epibionts was estimated in <italic>C. antarctica</italic> (23 - 78 cm<sup>2</sup>), with lower areas in <italic>C. verrucosa</italic> (10 - 36 cm<sup>2</sup>) and <italic>M. pedunculata</italic> (12 - 40 cm<sup>2</sup>). There was a clear trend between the percentpercentage cover of epibionts and the area available area for colonization in each of the three ascidian species. Nevertheless, this relationship was statistically significant only in the case of <italic>C. antarctica</italic> (linear regression analysis: r<sup>2</sup> = 74.88, n = 10, <italic>p</italic>&#x003C; 0.01) (<xref ref-type="fig" rid="f0003">Fig. 3</xref>).</p>
+<fig id="f0003">
+<label>Fig. 3.</label>
+<caption><title>Linear regression analyses between percentpercentage cover of epibionts and available area for colonization on the basibiont ascidian individuals. (&#x25A0;-Ca) <italic>Corella antarctica</italic>, (&#x25CF;-Cv) <italic>Cnemidocarpa verrucosa</italic>and (&#x25B2;-Mp) <italic>Molgula pedunculata</italic>.</title></caption>
+<graphic xlink:href="24338-118343-2-RV_F0003.jpg"/>
+</fig>
+<p>The pH values measured on the tunic of the different ascidian individuals were: <italic>C antarctica</italic> 1 - 2 (n = 4); <italic>C. verrucosa</italic> 7 - 8 (n = 10); <italic>M. pedunculata</italic>: 7 - 8 (n = 5).</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>At Potter Cove, a diverse macrobenthic community has been described, set on primary substrates, particularly on soft bottoms. This community is dominated by sessile suspension feederssuspensivores, such as ascidians, sponges, clams (<italic>Laternula elliptica</italic>) and), pennatulids as well as by and motile species such as: asteroids, ophiuroids and gastropods (Sahade et al. <xref ref-type="bibr" rid="cit0036">1998</xref>, <xref ref-type="bibr" rid="cit0037">2008</xref>). These previous studies, performed with phototransects, did not reflect the totality of the macrobenthic organisms, since they did not consider the macro-epibiontsminute ones settled on secondary substrates, like the ascidian tunics. Besides, these organisms were underestimated in cases whereif they were visually hidden in three-dimensional microhabitats. The present results report for the first time the sessile macro-epibiotic communities developed on three solitary ascidian species that are important members of that rich macrobenthic community.</p>
+<p>The rapid warming experienced by the Antarctic Peninsula in recent decades is said to be responsible for profound environmental and biological changes (Cook et al. <xref ref-type="bibr" rid="cit0009">2005</xref>; Ducklow et al. <xref ref-type="bibr" rid="cit0011">2007</xref>; McClintock Smale et al. <xref ref-type="bibr" rid="cit0027">2008</xref>; Smale <xref ref-type="bibr" rid="cit0040">2008</xref>; Montes- Hugo et al. <xref ref-type="bibr" rid="cit0029">2009</xref>; R&#x00FC;ckamp et al. <xref ref-type="bibr" rid="cit0034">2011</xref>; Schloss et al. <xref ref-type="bibr" rid="cit0038">2012</xref>). It may also be related to shifts detected in the structure of the benthic community at Potter Cove, particularly the abundance and distribution of ascidians. The latter wasThese were the dominant taxontaxa found in 1994, but hashave almost disappeared at 20 m depth, and showedshow a great declineretraction from 1998 to 2010 at 30 m (Sahade et al. <xref ref-type="bibr" rid="cit0036">1998</xref>, <xref ref-type="bibr" rid="cit0037">2008</xref>, unpubl. ms.). The ascidian species most affected is <italic>Molgula pedunculata</italic>, which was dominant in terms of density. The ascidians <italic>Corella antarctica</italic> and percentage cover. Other ascidian species like <italic>Ascidia challengeri</italic> also showed some reductionand Corella antarctica increased their densities but decreased their percentage cover, suggesting a decrease in density. The importancethe size of individuals. On the other hand, organisms such as the bivalve Laternula elliptica and the pennatulid Malacobelemnon daytoni, which were dominant at 15 m depth, became dominant at 20 m. Other non-filter feeders, such as gastropods, asteroids and ophiuroids, increased their abundance as well (Sahade et al. <xref ref-type="bibr" rid="cit0036">1998</xref>, <xref ref-type="bibr" rid="cit0037">2008</xref>).</p>
+<p>On soft bottoms, ascidian tunics formare a particularly suitable substrate for bryozoans. The latterThese have been described as common and often the most abundant epibionts established on a wide range of abiotic and biotic substrata, including hard substrates (Barnes <xref ref-type="bibr" rid="cit0004">1999</xref>), algae (Stebbing <xref ref-type="bibr" rid="cit0041">1972</xref>; ), serpulid tube worms (Rubin <xref ref-type="bibr" rid="cit0033">1985</xref>), corals (Jackson <xref ref-type="bibr" rid="cit0018">1979</xref>; ), mussels (Witman &#x0026; Suchanek <xref ref-type="bibr" rid="cit0051">1984</xref>; Rubin <xref ref-type="bibr" rid="cit0033">1985</xref>; ), cephalopods (Landman et al. <xref ref-type="bibr" rid="cit0024">1987</xref>;) and sea turtles (Frazier et al. <xref ref-type="bibr" rid="cit0012">1992</xref>; Barnes <xref ref-type="bibr" rid="cit0004">1999</xref>). The fine (muddy) sediment prevailingparticles present in the inner Potter Cove isare not suitable substratesubstrates for bryozoans and (they were practically absent in previous studies (: Sahade et al. <xref ref-type="bibr" rid="cit0036">1998</xref>, <xref ref-type="bibr" rid="cit0037">2008</xref>). Thus, the presence of) and ascidians isare essential for their establishment in that area.</p>
+<p>There were significant differences between the three ascidian species in terms of richness, percentpercentage cover and diversity of sessile macro-epibiotic taxa. A high degree of specialization has been previously found in epibiotic communities, depending on the morphological features of the basibiont, i.e. shape, texture, surface area (Sebens <xref ref-type="bibr" rid="cit0039">1991</xref>). Since the selected ascidian species show marked differences in their tunic structure, the percent cover and diversity of sessile macro-epibiontstunics, the intensity of epibiosis also varies. While the tunic surface of <italic>C. antarctica</italic> and <italic>M. pedunculata</italic> is smooth, the tunic of <italic>C. verrucosa</italic> is contractile, rough, with conical papillae arranged transversely and bearing thorns. The latter on these papillae. This species supported the highest percentpercentage cover of sessile epibionts, probably favoured by the variability in its tunic morphology.</p>
+<p>Area and time are difficult to separate when interpreting the diversity and intensity of epibiosis (Huston 1994). The size of basibiontsbasibiont individuals, constituting the area available for colonization by epibionts, seems to be directly related to their age (K&#x00FC;hne 1997, Kowalke et al. <xref ref-type="bibr" rid="cit0023">2001</xref>). So it is not possible to separate available area and time for the development of epibiotic communities and, since both factors promote diversity, a higher diversity of epibionts is to be expected on larger individuals. The upper size reported of <italic>C. antarctica C. verrucosa</italic> and <italic>M. pedunculata</italic> is higher than the measured in the studied individuals. They were haphazardly collected by divers and probably, they were not old specimens. The individuals of <italic>C. antarctica</italic> were larger and with greater diversity of sessile macro-epibionts than those of the other two species. These showed the same trend: <italic>M. pedunculata</italic> showed larger sizes and highermore diversity than <italic>C. verrucosa.</italic> However, <italic>C. antarctica</italic> and <italic>M. pedunculata</italic> supported a lower percentage cover of macroepibiontsepibionts compared with <italic>C. verrucosa</italic>. A single speciesepibiont morphospecies (Porifera) was predominant onin <italic>C. verrucosa</italic>, with 90 % of the total relative abundance.</p>
+<p>It has been previously reported that the larvae of some Porifera prefer shaded microhabitats such as ruts and cracks (Voultsiadou et al. <xref ref-type="bibr" rid="cit0048">2010</xref>), like the tunic surface of <italic>C. verrucosa</italic>. Larval recruitment to the tunic surface could be facilitated by a chemical cue from the tunic that triggers settlement (Hadfield &#x0026; Paul <xref ref-type="bibr" rid="cit0014">2001</xref>). Given its smaller size, alongtogether with the short period of development of the sessile epibiotic community on this ascidian, this phenomenon could be probably explained by a recruitment event of the epibioticepibiont sponge.</p>
+<p>Considerable progress has been made in understanding chemical ecological interactions among marine organisms. SomeIt is known that some Antarctic Porifera produceselaborate sea star feeding deterrents and inhibitors of fouling organisms, and metabolites which mediate predation via molt inhibition (Amsler et al. <xref ref-type="bibr" rid="cit0001">2001</xref>). According to Koplovitz et al. (<xref ref-type="bibr" rid="cit0021">2009</xref>) the acidity of the tunic of five species of Antarctic ascidians: <italic>Corella eumyota</italic>(probably <italic>Corella antactica</italic> Alurralde et al. <xref ref-type="bibr" rid="cit0002">2013</xref>),, <italic>Distaplia cylindrica</italic>, <italic>D. colligans</italic>, <italic>Sycozoa gaimardi</italic> and <italic>Trididemnum</italic> sp. may prevent theirits predation by starfishes; for these authors, colonial forms may be under greater selective pressure to employ chemical defences, since solitary Antarctic ascidians have tougher, more protective outer tunics than colonial forms, a characteristic that seems to be useful to prevent predation. According to Stoecker (<xref ref-type="bibr" rid="cit0042">1978</xref>, <xref ref-type="bibr" rid="cit0043">1980</xref>) acidic pH surface in ascidians may prevent epibiosis. In contrast, Davis &#x0026; Wright (<xref ref-type="bibr" rid="cit0010">1989</xref>) have suggested that secondary metabolites rather than acidic pH, are responsible for antifouling defenses. The measured pH values The acidity of the ascidian tunic could also be related to the absence of epibionts (Stoecker <xref ref-type="bibr" rid="cit0042">1978</xref>, <xref ref-type="bibr" rid="cit0043">1980</xref>). The pH values measured in the three species under study ranged from very acidic to moderately alkaline. These values matched those in previous studies: Koplovitz et al. (<xref ref-type="bibr" rid="cit0021">2009</xref>) reported pH 2 in <italic>C. eumyota</italic> (=(presumably <italic>C. antarctica</italic> according to recent findings of Alurralde et al. <xref ref-type="bibr" rid="cit0002">2013</xref>); pH values of.6.993 - 8.6 and 8 were measured in <italic>C. verrucosa</italic> (McClintock et al. <xref ref-type="bibr" rid="cit0025">1991</xref>; Koplovitz &#x0026; McClintock <xref ref-type="bibr" rid="cit0022">2011</xref>), while other molgulids (<italic>Molgula occidentalis</italic>) reached a slightly alkaline pH value of 8 (Koplovitz &#x0026; McClintock <xref ref-type="bibr" rid="cit0022">2011</xref>). The pHThese variations may also be related to epibiosis cover: <italic>C. antarctica</italic> showed the most acidic tunic and a lower percentthe lowest percentage cover than expected, considering the size of specimens, which are far larger than those of the other two species. M. pedunculata and C. verrucosa showed a higher pH and percentage cover. McClintock et al. (<xref ref-type="bibr" rid="cit0026">2004</xref>) measured very acidic outer colony surfaces (pH 1.5) in the colonial ascidian <italic>Distaplia cylindrica,</italic> a species that also possesses potent antifoulingantifoulant secondary metabolites. The same authors found that tissue-level concentrations of hydrophilic and lipophilic extracts caused significant mortality in a sympatric pennate diatom. According to Pisut &#x0026; PawlikPisuk &#x0026; Pawling (<xref ref-type="bibr" rid="cit0032">2002</xref>), there is no clear trade-off between the presence of secondary metabolites and inorganic acid defences in ascidians, suggesting that these defences are redundant, or that alternative chemical defences may have evolved for different predators or for different stages in the life history of the ascidians producing them. Chemical defences against sea stars and fish that are attributable to secondary metabolites, are not as prevalent in Antarctic solitary and colonial ascidians as they are in tropical or temperate ascidians or in other Antarctic organisms such as macroalgae and sponges (Koplovitz et al. <xref ref-type="bibr" rid="cit0021">2009</xref>). Nonetheless, inorganic chemical defences (acids) are not uncommon in Antarctic ascidians and may deter sea star predation or, as in the present study, may produce a reduction in epibiosis.</p>
+<p>The marked differences observed in sessile epibiotic communities and their patterns suggest that, at intraspecific level, the diversity and percentpercentage cover of epifaunal communities are related to the size (age) of the basibiont individuals. At interspecific level, the diversity of sessile macro-epibioticepibiont communities seems to be also related to the size (age) of the basibionts, while pH value and structural features of the ascidian tunics and pH value may determine epibiosis.</p>
+</sec>
+<sec id="s0005">
+<title>Acknowledgments</title>
+<p>The authors want to thank the members of the Carlini (Jubany) station. We are grateful to Laura Schejter and Carlos Mar&#x00ED;a L&#x00F3;pez-Fe for their useful suggestions for the observation of Porifera and Bryozoa and Joss Heywood, for his detailed review of the manuscript in English. We are also grateful to Eleni Voultsiadou and James McClintock whose critical comments and suggestions have improved considerably this manuscript. This study was supported by the Consejo Nacional de Investigaciones Cient&#x00ED;ficas y T&#x00E9;cnicas (CONICET), Direcci&#x00F3;n Nacional del Ant&#x00E1;rtico (DNA)/ Instituto Ant&#x00E1;rtico Argentino (IAA) and Universidad Nacional de C&#x00F3;rdoba (UNC). The work was partially funded by PICTO 2010 - 0019 (ANPCyT-DNA), PIP CONICET N&#x00BA; 11220100100089, SECyT (05/I602) and ECLIPSE project (Total Foundation).</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Amsler</surname> <given-names>C.D.</given-names></string-name>, <string-name><surname>McClintock</surname> <given-names>J.B.</given-names></string-name> &#x0026; <string-name><surname>Baker</surname> <given-names>B.J</given-names></string-name></person-group> <year>2001</year>. <article-title>Secondary metabolites as mediators of trophic interactions among Antarctic marine organisms</article-title>. <source>American Zoologist</source> <volume>41</volume>, <fpage>17</fpage>-<lpage>26</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Alurralde</surname> <given-names>G.</given-names></string-name>, <string-name><surname>Torre</surname> <given-names>L.</given-names></string-name>, <string-name><surname>Schwindt</surname> <given-names>E.</given-names></string-name>, <string-name><surname>Castilla</surname> <given-names>J.C.</given-names></string-name> &#x0026; <string-name><surname>Tati&#x00E1;n</surname> <given-names>M</given-names></string-name></person-group>. <year>2013</year>. <article-title>A re-evaluation of morphological characters of the invasive ascidian <italic>Corella eumyota</italic> reveals two different species at the tip of South America and in the South Shetland Islands, Antarctica</article-title>. <source>Polar Biology</source> <volume>36</volume>(<issue>7</issue>), <fpage>957</fpage>-<lpage>968</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Barnes</surname> <given-names>D.K.A.</given-names></string-name></person-group> <year>1994</year>. <article-title>Communities of epibiota on two erect species of Antarctic Bryozoa</article-title>. <source><italic>Journal ofthe Marine Biological Association UK</italic></source> <volume>74</volume>, <fpage>863</fpage>-<lpage>872</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Barnes</surname> <given-names>D.K.A.</given-names></string-name></person-group> <year>1999</year>. <article-title>Do life patterns differ between two Scotia Arc localities? A preliminary investigation of three erect Antarctic bryozoan species</article-title>. <source><italic>Antarctic Science</italic></source> <volume>11</volume>(<issue>3</issue>), <fpage>275</fpage>-<lpage>282</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Barnes</surname> <given-names>D.K.A.</given-names></string-name></person-group> <year>2001</year>. <article-title>The contribution of secondary space to benthic richness of a coral reef: colonization of <italic>Dendrostrea frons</italic> (Mollusca)</article-title>. <source><italic>Marine Ecology</italic></source> <volume>22</volume>, <fpage>189</fpage>-<lpage>200</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bowden</surname> <given-names>D.A.</given-names></string-name></person-group> <year>2005</year>. <article-title>Seasonality of recruitment in Antarctic sessile marine benthos</article-title>. <source><italic>Marine Ecology Progress Series</italic></source> <volume>297</volume>, <fpage>101</fpage>-<lpage>118</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Castilla</surname> <given-names>J.C.</given-names></string-name>, <string-name><surname>Lagos</surname> <given-names>N.A.</given-names></string-name>, <string-name><surname>Cerda</surname> <given-names>M</given-names></string-name></person-group>. <year>2004</year> <article-title>Marine ecosystem engineering by the alien ascidian <italic>Pyura praeputialis</italic> on a mid-intertidal rocky shore</article-title>. <source><italic>Marine Ecology Progress Series</italic></source> <volume>268</volume>, <fpage>119</fpage>-<lpage>130</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Connell</surname> <given-names>J.H.</given-names></string-name> &#x0026; <string-name><surname>Keough</surname> <given-names>M.J.</given-names></string-name></person-group> <year>1985</year>. <article-title>Disturbance and patch dynamics of subtidal marine animals on hard substrata</article-title>. In: <person-group person-group-type="editor"><string-name><given-names>S.T.A.</given-names> <surname>Pickett</surname></string-name> &#x0026; <string-name><given-names>P.S.</given-names> <surname>White</surname></string-name></person-group> (eds.): <source><italic>The ecology of natural disturbance and patch dynamics</italic></source>. Pp <fpage>125</fpage>-<lpage>151</lpage>. <publisher-loc>New York</publisher-loc>: <publisher-name>Academic Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cook</surname> <given-names>A.J.</given-names></string-name>, <string-name><surname>Fox</surname> <given-names>A.J.</given-names></string-name>, <string-name><surname>Vaughan</surname> <given-names>D.G.</given-names></string-name> &#x0026; <string-name><surname>Ferrigno</surname> <given-names>J.G.</given-names></string-name></person-group> <year>2005</year>. <article-title>Retreating glacier fronts on the Antarctic Peninsula over the past half-century</article-title>. <source><italic>Science</italic></source> <volume>308</volume> (<issue>5721</issue>), <fpage>541</fpage>&#x2013;<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Davis</surname> <given-names>A.R.</given-names></string-name> &#x0026; <string-name><surname>Wright</surname> <given-names>A.E</given-names></string-name></person-group>. <year>1989</year>. <article-title>Interspecific differences in fouling of two congeneric ascidians ( <italic>Eudistoma olivaceum</italic>and <italic>E. capsulatum</italic>): Is surface acidity an effective defense?</article-title> <source><italic>Marine Biology</italic></source> <volume>102</volume>:<fpage>491</fpage>&#x2013;<lpage>497</lpage></mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ducklow</surname> <given-names>H.W.</given-names></string-name>, <string-name><surname>Baker</surname> <given-names>K.</given-names></string-name>, <string-name><surname>Martinson</surname> <given-names>D.G.</given-names></string-name>, <string-name><surname>Quetin</surname> <given-names>L.B.</given-names></string-name>, <string-name><surname>Ross</surname> <given-names>R.M.</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>R.C.</given-names></string-name>, <string-name><surname>Stammerjohn</surname> <given-names>S.E.</given-names></string-name>, <string-name><surname>Vernet</surname> <given-names>M.</given-names></string-name> &#x0026; <string-name><surname>Fraser</surname> <given-names>W.</given-names></string-name></person-group> <year>2007</year>. <article-title>Marine pelagic ecosystems: the West Antarctic Peninsula</article-title>. <source><italic>Philosophical Transactions of the Royal Society B</italic></source>. <volume>362</volume> (<issue>1477</issue>), <fpage>67</fpage>-<lpage>94</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Frazier</surname> <given-names>J.G.</given-names></string-name>, <string-name><surname>Winston</surname> <given-names>J.E.</given-names></string-name> &#x0026; <string-name><surname>Ruckdeschel</surname> <given-names>C.A.</given-names></string-name></person-group> <year>1992</year>. <article-title>Epizoan communities on marine turtles. III. Bryozoa</article-title>. <source><italic>Bulletin of Marine Science</italic></source> <volume>51</volume>(<issue>1</issue>), <fpage>1</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gutt</surname> <given-names>J.</given-names></string-name> &#x0026; <string-name><surname>Schickan</surname> <given-names>T.</given-names></string-name></person-group> <year>1998</year>. <article-title>Epibiotic relationship in the Antarctic benthos</article-title>. <source><italic>Antarctic Science</italic></source> <volume>10</volume>, <fpage>398</fpage>-<lpage>405</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Hadfield</surname>, <given-names>M.G.</given-names></string-name> &#x0026; <string-name><surname>Paul</surname> <given-names>V.J.</given-names></string-name></person-group>. <year>2001</year>. <article-title>Natural Chemical Cues for Settlement and metamorphosis of Marine Invertebrate Larvae</article-title>. In <source><italic>Marine Chemical Ecology</italic></source>, ed. <person-group person-group-type="editor"><string-name><given-names>J.</given-names> <surname>McClintock</surname></string-name> and <string-name><given-names>B.</given-names> <surname>Baker</surname></string-name></person-group>, pp. <fpage>431</fpage>&#x2013;<lpage>462</lpage>. <publisher-loc>Boca Raton</publisher-loc>: <publisher-name>CRC Press</publisher-name></mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Harder</surname> <given-names>T.</given-names></string-name></person-group> <year>2008</year>. <article-title>Marine epibiosis: concepts, ecological consequences and host defence</article-title>. In <person-group person-group-type="editor"><string-name><surname>Flemming</surname> <given-names>H.C.</given-names></string-name>, <string-name><surname>Venkatesan</surname> <given-names>R.</given-names></string-name>, <string-name><surname>Murthy</surname> <given-names>S.P.</given-names></string-name> &#x0026; <string-name><surname>Cooksey</surname> <given-names>K.</given-names></string-name></person-group> (eds.) <source><italic>Marine and Industrial Biofouling.</italic></source>. Pp <fpage>219</fpage>-<lpage>232</lpage>. <publisher-name>Springer</publisher-name> <publisher-loc>Heidelberg New York</publisher-loc></mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="book"><person-group person-group-type="editor"><string-name><surname>H&#x00E4;ussermann</surname> <given-names>V.</given-names></string-name> &#x0026; <string-name><surname>F&#x00F6;rsterra</surname> <given-names>G.</given-names></string-name></person-group> (eds) <year>2009</year>. <source>Marine Benthic Fauna of Chilean Patagonia</source>. <publisher-loc>Santiago</publisher-loc>, <publisher-name>Nature in Focus</publisher-name>, <fpage>1</fpage>-<lpage>1000</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Herdman</surname> <given-names>W.A</given-names></string-name></person-group>. <year>1882</year>. <article-title>Preliminary Report on the Tunicata of the Challenger Expedition, IV.Molgulidae</article-title>. In: <source><italic>Proceedings of the Royal Society Edinburgh</italic></source>, <volume>XL</volume>: <fpage>233</fpage>-<lpage>240</lpage></mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jackson</surname> <given-names>J.B.C.</given-names></string-name></person-group> <year>1979</year>. <article-title>Overgrowth competition between encrusting cheilostome ectoprocts in a Jamaican cryptic reef environment</article-title>. <source><italic>Journal Animal Ecology</italic></source> <volume>48</volume>, <fpage>805</fpage>-<lpage>823</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jones</surname> <given-names>C.G.</given-names></string-name>, <string-name><surname>Lawton</surname> <given-names>J.H.</given-names></string-name> &#x0026; <string-name><surname>Shachak</surname> <given-names>M.</given-names></string-name></person-group> <year>1994</year>. <article-title>Organisms as ecosystem engineers</article-title>. <source><italic>Oikos</italic></source> <volume>69</volume>,<fpage>373</fpage>-<lpage>386</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kott</surname> <given-names>P.</given-names></string-name></person-group> <year>1969</year>. <article-title>Antarctic Ascidiacea</article-title>. <source><italic>Antarctic Research Series</italic></source> <volume>13</volume>, <fpage>1</fpage>-<lpage>239</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Koplovitz</surname> <given-names>G.</given-names></string-name>, <string-name><surname>McClintock</surname> <given-names>J.B.</given-names></string-name>, <string-name><surname>Amsler</surname> <given-names>C.D.</given-names></string-name> &#x0026; <string-name><surname>Baker</surname> <given-names>B.J.</given-names></string-name></person-group> <year>2009</year>. <article-title>Palatability and chemical anti-predatory defenses in common ascidians from the Antarctic Peninsula</article-title>. <source><italic>Aquatic Biology</italic></source> <volume>7</volume>, <fpage>81</fpage>-<lpage>92</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Koplovitz</surname> <given-names>G.</given-names></string-name> &#x0026; <string-name><surname>McClintock</surname> <given-names>J.B.</given-names></string-name></person-group> <year>2011</year>. <article-title>An evaluation of chemical and physical defenses against &#xFB01;sh predation in a suite of seagrass-associated ascidians</article-title>. <source><italic>Journal of Experimental Marine Biology and Ecology</italic></source> <volume>407</volume>, <fpage>48</fpage>-<lpage>53</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kowalke</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Tati&#x00E1;n</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Sahade</surname> <given-names>R.</given-names></string-name> &#x0026; <string-name><surname>Arntz</surname> <given-names>W.</given-names></string-name></person-group> <year>2001</year>. <article-title>Production and respiration of Antarctic ascidians</article-title>. <source><italic>Polar Biology</italic></source> <volume>24</volume>, <fpage>663</fpage>-<lpage>669</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Landman</surname> <given-names>N.H.</given-names></string-name>, <string-name><surname>Saunders</surname> <given-names>W.B.</given-names></string-name>, <string-name><surname>Winston</surname> <given-names>J.E.</given-names></string-name> &#x0026; <string-name><surname>Harries</surname> <given-names>P.J.</given-names></string-name></person-group> <year>1987</year>: <article-title>Incidence and kinds of epizoans on the shells of live Nautilus</article-title>. In: <person-group person-group-type="editor"><string-name><given-names>W.B.</given-names> <surname>Saunders</surname></string-name> &#x0026; <string-name><given-names>N.H.</given-names> <surname>Landman</surname></string-name></person-group> (eds.) <source><italic>Nautilus</italic></source>. Pp <fpage>163</fpage>-<lpage>177</lpage>. <publisher-loc>New York</publisher-loc>: <publisher-name>Plenum Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0025"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McClintock</surname> <given-names>J.B.</given-names></string-name>, <string-name><surname>Heine</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Slattery</surname> <given-names>M.</given-names></string-name> &#x0026; <string-name><surname>Weston</surname> <given-names>J.</given-names></string-name></person-group> <year>1991</year>. <article-title>Biochemical and energetic composition, population biology, and chemical defense of the antarctic ascidian <italic>Cnemidocarpa verrucosa</italic> Lesson</article-title>. <source><italic>Journal of Experimental Marine Biology and Ecology</italic></source> <volume>147</volume>, <fpage>163</fpage>-<lpage>175</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McClintock</surname> <given-names>J.B.</given-names></string-name>, <string-name><surname>Amsler</surname> <given-names>M.O.</given-names></string-name>, <string-name><surname>Amsler</surname> <given-names>C.D.</given-names></string-name>, <string-name><surname>Southworth</surname> <given-names>K.J.</given-names></string-name>, <string-name><surname>Petrie</surname> <given-names>C.</given-names></string-name> &#x0026; <string-name><surname>Baker</surname> <given-names>B.J.</given-names></string-name></person-group> <year>2004</year>. <article-title>Biochemical composition, energy content and chemical antifeedant and antifoulant defenses of the colonial Antarctic ascidian <italic>Distaplia cylindrica</italic></article-title>. <source><italic>Marine Biology</italic></source> <volume>145</volume>, <fpage>885</fpage>-<lpage>894</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McClintock</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Ducklow</surname>, <given-names>H.</given-names></string-name> and <string-name><surname>Fraser</surname>, <given-names>W.</given-names></string-name></person-group> <year>2008</year>. <article-title>Ecological responses to climate change on the Antarctic Peninsula</article-title>. <source><italic>American Scientist</italic></source> <volume>96</volume>, <fpage>302</fpage>-<lpage>310</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Monteiro</surname> <given-names>S.M.</given-names></string-name>, <string-name><surname>Chapman</surname> <given-names>M.G.</given-names></string-name>, <string-name><surname>Underwood</surname> <given-names>A.J.</given-names></string-name></person-group> <year>2002</year>. <article-title>Patches of the ascidian <italic>Pyura stolonifera</italic> (Heller, 1878): structure of habitat and associated intertidal assemblages</article-title>. <source><italic>Journal of Experimental Marine Biology and Ecology</italic></source> <volume>270</volume>, <fpage>171</fpage>-<lpage>189</lpage>.</mixed-citation></ref>
+<ref id="cit0029"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Montes-Hugo</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Doney</surname> <given-names>S.C.</given-names></string-name>, <string-name><surname>Ducklow</surname> <given-names>H.W.</given-names></string-name>, <string-name><surname>Fraser</surname> <given-names>W.</given-names></string-name>, <string-name><surname>Martinson</surname> <given-names>D.</given-names></string-name>, <string-name><surname>Stammerjohn</surname> <given-names>S.E.</given-names></string-name> &#x0026; <string-name><surname>Schofield</surname> <given-names>O</given-names></string-name></person-group>. <year>2009</year>. <article-title>Recent changes in phytoplankton communities associated with rapid regional climate change along the western Antarctic Peninsula</article-title>. <source><italic>Science</italic></source> <volume>323</volume>, <fpage>1470</fpage>-<lpage>1473</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nylund</surname> <given-names>G.M.</given-names></string-name> &#x0026; <string-name><surname>Pavia</surname> <given-names>H.</given-names></string-name></person-group> <year>2005</year> <article-title>Chemical versus mechanical inhibition of fouling in the red alga <italic>Dilsea carnosa</italic></article-title>. <source><italic>Marine Ecology Progress Series</italic></source>, <volume>299</volume>: <fpage>111</fpage>-<lpage>121</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Odate</surname> <given-names>S.</given-names></string-name> &#x0026; <string-name><surname>Pawlik</surname> <given-names>J.R.</given-names></string-name></person-group> <year>2007</year>. <article-title>The role of vanadium in the chemical defense of the solitary tunicate, <italic>Phallusia nigra</italic></article-title>. <source><italic>Journal of Chemical Ecology</italic></source> <volume>33</volume>:<fpage>643</fpage>&#x2013;<lpage>654</lpage></mixed-citation></ref>
+<ref id="cit0032"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pisut</surname> <given-names>D.P.</given-names></string-name> &#x0026; <string-name><surname>Pawlik</surname> <given-names>J.R.</given-names></string-name></person-group> <year>2002</year>. <article-title>Anti-predatory chemical defenses of ascidians: secondary metabolites or inorganic acids?</article-title> <source><italic>Journal of Experimental Marine Biology and Ecology</italic></source> <volume>270</volume>, <fpage>203</fpage>-<lpage>214</lpage>.</mixed-citation></ref>
+<ref id="cit0033"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rubin</surname> <given-names>J.A.</given-names></string-name></person-group> <year>1985</year>. <article-title>Mortality and avoidance of competitive overgrowth in encrusting Bryozoa</article-title>. <source><italic>Marine Ecology Progress Series</italic></source> <volume>23</volume>, <fpage>291</fpage>-<lpage>299</lpage>.</mixed-citation></ref>
+<ref id="cit0034"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>R&#x00FC;ckamp</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Braun</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Suckro</surname> <given-names>S.</given-names></string-name> &#x0026; <string-name><surname>Blindow</surname> <given-names>N.</given-names></string-name></person-group> <year>2011</year>. <article-title>Observed glacial changes on the King George Island ice cap, Antarctica, in the last decade</article-title>. <source><italic>Global Planet Change</italic></source> <volume>79</volume>, <fpage>99</fpage>&#x2013;<lpage>109</lpage>.</mixed-citation></ref>
+<ref id="cit0035"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>R&#x00FC;ckamp</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Braun</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Suckro</surname> <given-names>S.</given-names></string-name> &#x0026; <string-name><surname>Blindow</surname> <given-names>N.</given-names></string-name></person-group> <year>2011</year>. <article-title>Observed glacial changes on the King George Island ice cap, Antarctica, in the last decade</article-title>. <source><italic>Global Planet Change</italic></source> <volume>79</volume>, <fpage>99</fpage>&#x2013;<lpage>109</lpage>.</mixed-citation></ref>
+<ref id="cit0036"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sahade</surname> <given-names>R.</given-names></string-name>, <string-name><surname>Tati&#x00E1;n</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Kowalke</surname> <given-names>J.</given-names></string-name>, <string-name><surname>K&#x00FC;hne</surname> <given-names>S.</given-names></string-name> &#x0026; <string-name><surname>Esnal</surname> <given-names>G.B.</given-names></string-name></person-group> <year>1998</year>. <article-title>Benthic faunal associations on soft substrates at Potter Cove, King George Island, Antartica</article-title>. <source><italic>Polar Biology</italic></source> <volume>19</volume>, <fpage>85</fpage>-<lpage>91</lpage>.</mixed-citation></ref>
+<ref id="cit0037"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sahade</surname> <given-names>R.</given-names></string-name>, <string-name><surname>Tarantelli</surname> <given-names>S.</given-names></string-name>, <string-name><surname>Tati&#x00E1;n</surname> <given-names>M.</given-names></string-name> &#x0026; <string-name><surname>Mercuri</surname> <given-names>G.</given-names></string-name></person-group> <year>2008</year>. <article-title>Benthic community shifts: A possible linkage to climate change?</article-title> <source><italic>Reports on Polar Research</italic></source> <volume>571</volume>, <fpage>331</fpage>-<lpage>337</lpage>.</mixed-citation></ref>
+<ref id="cit0038"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schloss</surname> <given-names>I.R.</given-names></string-name>, <string-name><surname>Abele</surname> <given-names>D.</given-names></string-name>, <string-name><surname>Ferreyra</surname> <given-names>G.A.</given-names></string-name>, <string-name><surname>Gonz&#x00E1;lez</surname> <given-names>O.</given-names></string-name>, <string-name><surname>Moreau</surname> <given-names>S.</given-names></string-name>, <string-name><surname>Bers</surname> <given-names>V.</given-names></string-name> &#x0026; <string-name><surname>Demers</surname> <given-names>S.</given-names></string-name></person-group> <year>2012</year>. <article-title>Response of Potter Cove phytoplankton dynamics to long term climate trends</article-title>. <source><italic>Journal of Marine Systems</italic></source> <volume>92</volume>, <fpage>53</fpage>-<lpage>66</lpage>.</mixed-citation></ref>
+<ref id="cit0039"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Sebens</surname> <given-names>K.P.</given-names></string-name></person-group> <year>1991</year>: <article-title>Habitat structure and community dynamics in marine benthic systems</article-title>. In: <person-group person-group-type="editor"><string-name><given-names>S.S.</given-names> <surname>Bell</surname></string-name>, <string-name><given-names>E.D.</given-names> <surname>McCoy</surname></string-name> &#x0026; <string-name><given-names>H.R.</given-names> <surname>Mushinsky</surname></string-name></person-group> (eds.) <source><italic>Habitat structure. The physical arrangement of objects in space</italic></source>. Pp <fpage>211</fpage>-<lpage>234</lpage>. <publisher-loc>London</publisher-loc>: <publisher-name>Chapman &#x0026; Hall</publisher-name>.</mixed-citation></ref>
+<ref id="cit0040"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Smale</surname> <given-names>D.A.</given-names></string-name></person-group> <year>2008</year>. <article-title>Continuous benthic community change along a depth gradient in Antarctic shallows: evidence of patchiness but not zonation</article-title>. <source><italic>Polar Biology</italic></source> <volume>31</volume>, <fpage>189</fpage>-<lpage>198</lpage>.</mixed-citation></ref>
+<ref id="cit0041"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stebbing</surname> <given-names>A.R.D.</given-names></string-name></person-group> <year>1972</year>. <article-title>Preferential settlement of a bryozoan and serpulid larvae on the younger parts of Laminaria fronds</article-title>. <source><italic>Journal of the Marine Biological Association of the United Kingdom</italic></source> <volume>52</volume>, <fpage>765</fpage>-<lpage>772</lpage>.</mixed-citation></ref>
+<ref id="cit0042"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stoecker</surname> <given-names>D.</given-names></string-name></person-group> <year>1978</year>. <article-title>Resistance of a tunicate to fouling</article-title>. <source><italic>The Biological Bulletin</italic></source> <volume>155</volume>(<issue>3</issue>), <fpage>615</fpage>-<lpage>626</lpage>.</mixed-citation></ref>
+<ref id="cit0043"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stoecker</surname> <given-names>D.</given-names></string-name></person-group> <year>1980</year>. <article-title>Relationships between chemical defense and ecology in benthic ascidians</article-title>. <source><italic>Marine Ecology Progress Series</italic></source> <volume>3</volume>, <fpage>257</fpage>-<lpage>265</lpage>.</mixed-citation></ref>
+<ref id="cit0044"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tati&#x00E1;n</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Sahade</surname> <given-names>R.</given-names></string-name>, <string-name><surname>Doucet</surname> <given-names>M.</given-names></string-name> &#x0026; <string-name><surname>Esnal</surname> <given-names>G.</given-names></string-name></person-group> <year>1998</year>. <article-title>Ascidians (Tunicata, Ascidiacea) of Potter Cove, South Shetland Islands, Antartica</article-title>. <source><italic>Antarctic Science</italic></source> <volume>2</volume>, <fpage>147</fpage>-<lpage>152</lpage>.</mixed-citation></ref>
+<ref id="cit0045"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Torre</surname> <given-names>L.</given-names></string-name>, <string-name><surname>Servetto</surname> <given-names>N.</given-names></string-name>, <string-name><surname>E&#x00F6;ry</surname> <given-names>M.L.</given-names></string-name>, <string-name><surname>Momo</surname> <given-names>F.</given-names></string-name>, <string-name><surname>Tati&#x00E1;n</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Abele</surname> <given-names>D.</given-names></string-name> &#x0026; <string-name><surname>Sahade</surname> <given-names>R.</given-names></string-name></person-group> <year>2012</year>. <article-title>Respiratory responses of three Antarctic ascidians and a sea pen to increased sediment concentrations</article-title>. <source><italic>Polar Biology</italic></source> <volume>35</volume>, <fpage>1743</fpage>-<lpage>1748</lpage>.</mixed-citation></ref>
+<ref id="cit0046"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vasconcelos</surname> <given-names>P.</given-names></string-name>, <string-name><surname>Curdia</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Castro</surname> <given-names>M.</given-names></string-name> &#x0026; <string-name><surname>Gaspa</surname> <given-names>M.G.</given-names></string-name></person-group> <year>2007</year>. <article-title>The shell of <italic>Hexaplex</italic> (<italic>Trunculariopsis</italic>) <italic>trunculus</italic> (Gastropoda: Muricidae) as a mobile hard substratum for epibiotic polychaetes (Annelida: Polychaeta) in the Ria Formosa (Algarve coast-southern Portugal)</article-title>. <source><italic>Hydrobiology</italic></source> <volume>575</volume>,<fpage>161</fpage>-<lpage>172</lpage>.</mixed-citation></ref>
+<ref id="cit0047"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Voultsiadou</surname> <given-names>E.</given-names></string-name>, <string-name><surname>Pyrounaki</surname> <given-names>M.M.</given-names></string-name> &#x0026; <string-name><surname>Chintiroglou</surname> <given-names>C.</given-names></string-name></person-group> <year>2007</year>. <article-title>The habitat engineering tunicate <italic>Microcosmus sabatieri</italic> Roule, 1885 and its associate peracarid epifauna</article-title>. <source><italic>Estuarine Coastal and Shelf Science</italic></source> <volume>74</volume>, <fpage>197</fpage>-<lpage>204</lpage>.</mixed-citation></ref>
+<ref id="cit0048"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Voultsiadou</surname> <given-names>E.</given-names></string-name>, <string-name><surname>Kyrodimou</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Antoniadou</surname> <given-names>C.</given-names></string-name> &#x0026; <string-name><surname>Va&#xFB01;dis</surname> <given-names>D.</given-names></string-name></person-group> <year>2010</year>. <article-title>Sponge epibionts on ecosystem-engineering ascidians: The case of <italic>Microcosmus sabatieri</italic></article-title>. <source><italic>Estuarine, Coastal and Shelf Science</italic></source> <volume>86</volume>, <fpage>598</fpage>-<lpage>606</lpage>.</mixed-citation></ref>
+<ref id="cit0049"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wahl</surname> <given-names>M.</given-names></string-name></person-group> <year>1989</year>. <article-title>Marine epibiosis. I. Fouling and antifouling: some basic aspects</article-title>. <source><italic>Marine Ecology Progress Series</italic></source> <volume>58</volume>, <fpage>175</fpage>-<lpage>189</lpage>.</mixed-citation></ref>
+<ref id="cit0050"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Wahl</surname> <given-names>M.</given-names></string-name></person-group> <year>2009</year>. <article-title>Epibiosis: ecology, effects and defences</article-title>. In: <person-group person-group-type="editor"><string-name><surname>Wahl</surname> <given-names>M.</given-names></string-name></person-group> (eds.) <source><italic>Marine hard bottom communities. Ecological Studies</italic></source>. Pp <fpage>61</fpage>-<lpage>72</lpage>. <publisher-name>Springer</publisher-name> <publisher-loc>Berlin Heidelberg</publisher-loc></mixed-citation></ref>
+<ref id="cit0051"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ward</surname> <given-names>M.A.</given-names></string-name> &#x0026; <string-name><surname>Thorpe</surname> <given-names>J.P.</given-names></string-name></person-group> <year>1991</year>. <article-title>Distribution of encrusting bryozoans and other epifauna on the subtidal bivalve <italic>Chlamys opercularis</italic></article-title>. <source><italic>Marine Biology</italic></source> <volume>110</volume>, <fpage>253</fpage>-<lpage>259</lpage>.</mixed-citation></ref>
+<ref id="cit0052"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Witman</surname> <given-names>J.D.</given-names></string-name> &#x0026; <string-name><surname>Suchanek</surname> <given-names>T.H.</given-names></string-name></person-group> <year>1984</year>. <article-title>Mussels in flow: drag and dislodgement by epizoans</article-title>. <source><italic>Marine Ecology Progress Series</italic></source> <volume>16</volume>,<fpage>259</fpage>-<lpage>268</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

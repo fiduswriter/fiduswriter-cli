@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">27133-157251-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Effectiveness of a Quality Improvement (QI) Curriculum for Medical Students</article-title>
+<alt-title>QI Curriculum for Medical Students</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Tartaglia</surname>
+<given-names initials="K.M.">Kimberly M.</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Walker</surname>
+<given-names initials="C.">Curt</given-names>
+</name>
+<degrees>PhD</degrees>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Department of Internal Medicine, Wexner Medical Center at the Ohio State University</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Kimberly M. Tartaglia, MD Assistant Professor of Clinical Medicine M112 Starling Loving Hall 320 W. 10<sup>th</sup> Avenue Columbus, OH 43210 Phone (614) 293-7499 Fax: (614) 366-2360 Email: <email>Kimberly.Tartaglia@osumc.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2014-12-30">
+<day>30</day>
+<month>12</month>
+<year>2014</year>
+</date>
+<date date-type="accepted" iso-8601-date="2015-03-10">
+<day>10</day>
+<month>03</month>
+<year>2015</year>
+</date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Introduction: As health systems find ways to improve quality of care, medical training programs are finding opportunities to prepare learners on principles of quality improvement (QI). The impact of QI curricula for medical students as measured by student learning is not well delineated. The aim of this study is to evaluate the effectiveness of a quality improvement curriculum for senior medical students as measured by student knowledge and skills.</p>
+<p>Methods: This study was an observational study that involved a self-assessment and post-test (QIKAT) for intervention and control students. A QI curriculum consisting of online modules, live discussions, independent readings and reflective writing, and participation in a mentored QI project was offered to fourth year medical students completing an honor&#x2019;s elective (intervention group.) Senior medical students who received the standard QI curriculum only were recruited as controls.</p>
+<p>Results: Twenty-two intervention students and twelve control students completed the self-assessment and QIKAT. At baseline, there was no difference between groups in self-reported prior exposure to QI principles. Students in the intervention group reported more comfort with their skills in quality improvement overall and in nine of the twelve domains (p&#x003C;0.05). Additionally, intervention students performed better in each of the three case scenarios (p&#x003C;0.01.)</p>
+<p>Discussion: A brief QI curriculum for senior medical students results in improved comfort and knowledge with QI principles. The strengths of our curriculum include effective use of classroom time and faculty mentorship with reliance on pre-existing online modules and written resources. Additionally, the curriculum is easily expandable to larger groups of students and transferable to other institutions.</p>
+<p><bold>Conflicts of Interest:</bold> The authors declare that they have no competing interest</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>medical education-systems-based practice</kwd>
+<kwd>medical education-practice-based learning</kwd>
+<kwd>quality improvement</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="4"/>
+<ref-count count="14"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The Institute of Medicine reports <italic>To Err is Human</italic> and <italic>Crossing the Quality Chasm</italic> brought concepts of patient safety and healthcare quality to the forefront of medicine.(<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>) As healthcare delivery has become more complex, health systems are forced to adapt and find solutions to monitor patient safety and improve quality of care. In response to an increasingly complex process of healthcare delivery, medical training programs (medical schools, residencies, and fellowships) have sought opportunities to prepare learners for success in implementing safety measures and providing quality care through instruction of quality improvement (QI) principles. Review of quality improvement instruction has primarily focused on curriculum development, highlighting didactic education and experiential learning.(<xref ref-type="bibr" rid="cit0003">3</xref>-<xref ref-type="bibr" rid="cit0007">7</xref>)</p>
+<p>In addition to teaching quality improvement principles, institutions have struggled with how to meaningfully assess their learners&#x2019; knowledge, skills, and attitudes related to QI. Examples of published experience include reporting on learner attitudes through surveys and identifying the types of projects and outcomes that resulted from the resident or student involvement in a quality project.(<xref ref-type="bibr" rid="cit0008">8</xref>-<xref ref-type="bibr" rid="cit0010">10</xref>) Ogrinc, et al. published the impact of a quality curriculum for internal medicine residents that measured learning using a 12-item self-assessment and Quality Improvement Knowledge Application Tool (QIKAT.)(<xref ref-type="bibr" rid="cit0011">11</xref>) Using this tool, learners were given 3 scenarios and asked to propose an aim, measures, and potential interventions in response to the scenario. The use of the QIKAT as an assessment tool was replicated by Vinci et al, again used to assess the impact of a QI curriculum for Internal Medicine residents.(<xref ref-type="bibr" rid="cit0005">5</xref>) Recently, the Pritzker School of Medicine published their experience with implementation of a quality and safety track.(<xref ref-type="bibr" rid="cit0012">12</xref>) However, the evaluation of their curriculum was based only on student self-assessment of comfort with QI principles. To our knowledge, reports on the use of the knowledge portion of the QIKAT to evaluate QI curricula in medical students have not been published.</p>
+<p>The aim of this study is to evaluate the effectiveness of a quality improvement curriculum for senior medical students as measured by student knowledge and skills. We hypothesize that students who participate in our QI curriculum will have improved knowledge as measured by the QIKAT as well as a higher self-assessment of QI skills.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<sec id="s0002-0001">
+<title>Participants and Setting</title>
+<p>The participants in our study included fourth-year medical students who were applying to Internal Medicine residency programs and enrolled in an honor&#x2019;s elective in Internal Medicine. During that elective, students completed modules on quality improvement, leadership, education, evidence-based medicine, and physical diagnosis. A convenience sample of fourth year medical students applying to Internal Medicine residencies but who were not participating in the Honor&#x2019;s elective were recruited as controls. Control students received the standard curriculum in quality improvement which consisted of the Institute of Medicine reports and an electronic module resource (60-minutes) that outlined the principles and methodology of quality improvement.</p>
+</sec>
+<sec id="s0002-0002">
+<title>Curriculum Description</title>
+<p>The conceptual framework for the QI curriculum was to provide students with basic knowledge and experience with QI principles to be prepared to enter residency as a fully-engaged member of the healthcare team. Given the lack of background QI knowledge in traditional medical school curricula and the longitudinal nature of the elective, we needed to create a curriculum that allowed for significant portions to be completed by students asynchronously. The QI module embedded in the honor&#x2019;s elective spanned 9-months and included approximately 40-hours of exposure time. The curriculum consisted of 4 parts: 1) Completion of the Institute for Healthcare Improvement (IHI) modules on quality improvement, 2) Composition of a reflective writing based on their response to writings by Atul Gawande, 3) Discussion during 2 sessions with a content expert to reinforce and highlight important quality principles, and 4) Participation in a mentored QI project with a faculty member. Students enrolled in the Honor&#x2019;s elective completed these activities by assigned dates and presented their quality project to a general faculty audience at a spring reception. For their quality project, students worked individually or in pairs, and projects varied in setting (outpatient vs inpatient) and specialty (medical vs surgical.) (<xref ref-type="table" rid="t0001">Table 1</xref>)</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>List of Student Projects during QI curriculum</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="char" char=".">2009-2010</td>
+<td align="left">Goal Directed Therapy for Severe Sepsis and Septic Shock</td>
+</tr>
+<tr>
+<td align="left">Academic Year</td>
+<td align="left">Central Line Associated Blood Stream Infections in the Surgical ICU</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Antimicrobial Stewardship Program</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Reducing the Readmission Rates for Patients with Heart Failure with Normal</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Ejection Fraction</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Inpatient Asthma Guideline Compliance and Documented Best-Practices</td>
+</tr>
+<tr>
+<td align="char" char=".">2010-2011</td>
+<td align="left">Medication Reconciliation in the IM Residents' Clinic</td>
+</tr>
+<tr>
+<td align="left">Academic Year</td>
+<td align="left">Early Outpatient Follow Up After Discharge for Heart Failure</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Improving Inpatient Hyperbilirubinemia Care</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Reducing Bleeding Risk in Patients on Coumadin</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Relearning the H &#38; P</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">DVT Prophylaxis Revisited</td>
+</tr>
+<tr>
+<td align="char" char=".">2011-2012</td>
+<td align="left">Patient Safety Rounds and Safety Culture</td>
+</tr>
+<tr>
+<td align="left">Academic Year</td>
+<td align="left">Improving Patient Discharge Education by Medical Students</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Reducing Hospital-Acquired C.Difficile Infections</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Improving Hyperbilirubinemia Management</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Best Practices: Stage 3 Chronic Kidney Disease</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Assessing appropriate left-ventricular assist device (LVAD) placement in patients with severe systolic heart failure</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Feasibility of Antibiotic Time-outs in the Inpatient Setting</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0002-0003">
+<title>Study Design</title>
+<p>The study was conducted over three years (2010-2013) as an observational study that involved a self-assessment and post-test (QIKAT) for intervention and control students. The QIKAT and self-assessment were administered in the spring of students&#x2019; fourth year, upon the completion of the QI curriculum for intervention students but prior to their spring presentation of their QI project. The self-assessment consists of 12 questions, and students were asked to rate their comfort on a four-point scale from 1 (Not at all comfortable) to 4 (Extremely Comfortable.) The QIKAT consists of three scenarios (based in the emergency department, outpatient office, and dialysis unit of hospital) for which participants answered three questions related to the aim of a potential QI project as well as associated measures and potential interventions. Participant&#x2019;s responses were coded by one investigator (CW) and scored using a standardized scoring system by a blinded rater (KT.) Each QIKAT scenario was scored 0-5 with a total possible score of 15 using the scoring system published by Vinci (<xref ref-type="table" rid="t0002">Table 2</xref>.)(<xref ref-type="bibr" rid="cit0005">5</xref>) Previous QI experience by participants was collected through self-report.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Scoring system for QIKAT scenarios<sup><xref ref-type="fn" rid="tfn0001">*</xref></sup></title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Category</th>
+<th align="left">Points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Aim</td>
+<td valign="top">2 points for excellent aim, 1 point for good aim</td>
+</tr>
+<tr>
+<td align="left">Measure</td>
+<td valign="top">1 point for good measure</td>
+</tr>
+<tr>
+<td align="left">Intervention</td>
+<td valign="top">1 point for feasible intervention</td>
+</tr>
+<tr>
+<td align="left">Overall</td>
+<td valign="top">1 point for all answers related</td>
+</tr>
+<tr>
+<td align="left">Total</td>
+<td valign="top">5 points possible per scenario; 15 total possible points (3 scenarios)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>*</label><p>Published by University of Chicago Quality Assessment and Improvement Curriculum</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0002-0004">
+<title>Statistical Analysis</title>
+<p>All analyses were completed and study hypotheses tested using SPSS 21.0 (IBM Corp.). Statistical significance was defined as p&#x003C;0.05. We performed frequency analyses to assess sample distribution and a series of chi-square tests of association to assess sample differences in sample sizes and prior exposure to quality improvement between control and intervention groups. We performed a series of independent samples t-tests to test our study hypotheses. Finally, we calculated effect sizes for each outcome variable to assess the extent of difference between mean values in comfort with quality improvement principles and case scenario evaluations.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>Twenty-two students completed the QI curriculum embedded in an Honor&#x2019;s Internal Medicine elective and all students (100&#x0025;) completed the self-assessment and QIKAT. Twelve students who were applying to Internal Medicine but who participated in only the standard QI curriculum completed the self-assessment and QIKAT as controls. Results of a chi-square test of association indicate no differences between control and intervention group sample sizes, &#x03C7;2(2) &#x003D; 4.28, p&#x003D;0.12. When examining differences in students&#x2019; exposure to quality improvement, results of a series of chi-square tests of association suggest no differences between participants with prior exposure and those without in both study groups, control (&#x03C7;2(2) &#x003D; 1.71, p&#x003D;0.42) and intervention (&#x03C7;2(2) &#x003D; 3.85, p&#x003D;0.15). Results suggest sample sizes in the control and intervention groups are adequately similar to combine across classes for all study analyses.</p>
+<p>Students who completed the quality improvement curriculum reported greater comfort with their skills in quality improvement principles than students who completed the standard curriculum. Intervention students had a higher mean value of comfort with quality improvement principles using a composite measure which combined the scores of all twelve domains; t(32)&#x003D;-4.88, p&#x003C;0.01 (95&#x0025; CI: -0.99 to -0.41). Students who completed the QI curriculum also reported increased comfort in nine of the twelve domains (p&#x003C;0.01) (<xref ref-type="table" rid="t0003">Table 3</xref>). There were no differences between intervention and control students noted in the ability to write a clear problem statement, use measurement to improve skills, or implement a structured plan to test a change.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Self-assessed Comfort with Quality Improvement Principles</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Quality Improvement Principle</th>
+<th align="center">t-test</th>
+<th align="center">Control Mean<sup><xref ref-type="fn" rid="tfn000a">a</xref></sup> (SD)</th>
+<th align="center">Intervention Mean<sup><xref ref-type="fn" rid="tfn000b">b</xref></sup> (SD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">1. Writing a clear problem statement (goal, aim)</td>
+<td align="left">t(32)=-1.53</td>
+<td align="char" char=".">3.00 (0.60)</td>
+<td align="char" char=".">3.32 (0.57)</td>
+</tr>
+<tr>
+<td align="left">2. Applying the best professional knowledge best professional</td>
+<td align="left">t(32)=-3.43<sup><xref ref-type="fn" rid="tfn000c">*</xref></sup></td>
+<td align="char" char=".">2.58 (0.51)</td>
+<td align="char" char=".">3.23 (0.53)</td>
+</tr>
+<tr>
+<td align="left">3. Using measurement to improve your skills</td>
+<td align="left">t(32)=-2.00</td>
+<td align="char" char=".">2.83 (0.72)</td>
+<td align="char" char=".">3.27 (0.55)</td>
+</tr>
+<tr>
+<td align="left">4. Studying the process</td>
+<td align="left">t(32)=-3.06<sup><xref ref-type="fn" rid="tfn000c">*</xref></sup></td>
+<td align="char" char=".">2.50 (0.67)</td>
+<td align="char" char=".">3.32 (0.78)</td>
+</tr>
+<tr>
+<td align="left">5. Making changes in a system</td>
+<td align="left">t(32)=-3.10<sup><xref ref-type="fn" rid="tfn000c">*</xref></sup></td>
+<td align="char" char=".">2.00 (0.74)</td>
+<td align="char" char=".">2.82 (0.73)</td>
+</tr>
+<tr>
+<td align="left">6. Identifying whether a change leads to an improvement in your skills</td>
+<td align="left">t(32)=-3.76<sup><xref ref-type="fn" rid="tfn000c">*</xref></sup></td>
+<td align="char" char=".">2.67 (0.49)</td>
+<td align="char" char=".">3.32 (0.48)</td>
+</tr>
+<tr>
+<td align="left">7. Using small cycles of change</td>
+<td align="left">t(32)=-2.64<sup><xref ref-type="fn" rid="tfn000c">*</xref></sup></td>
+<td align="char" char=".">2.58 (0.51)</td>
+<td align="char" char=".">3.23 (0.75)</td>
+</tr>
+<tr>
+<td align="left">8. Identifying best practices and comparing these to your local practice</td>
+<td align="left">t(32)=-3.87<sup><xref ref-type="fn" rid="tfn000c">*</xref><xref ref-type="fn" rid="tfn000d">&#x2020;</xref></sup></td>
+<td align="char" char=".">2.75 (0.45)</td>
+<td align="char" char=".">3.45 (0.60)</td>
+</tr>
+<tr>
+<td align="left">9. Implementing a structured plan to test a change</td>
+<td align="left">t(32)=-1.60</td>
+<td align="char" char=".">2.58 (0.67)</td>
+<td align="char" char=".">3.00 (0.76)</td>
+</tr>
+<tr>
+<td align="left">10. Using the PDSA model as a systematic framework for trial and learning</td>
+<td align="left">t(32)=-6.16<sup><xref ref-type="fn" rid="tfn000c">*</xref></sup></td>
+<td align="char" char=".">1.58 (0.76)</td>
+<td align="char" char=".">3.32 (0.78)</td>
+</tr>
+<tr>
+<td align="left">11. Identifying how data is linked to specific processes</td>
+<td align="left">t(32)=-2.30<sup><xref ref-type="fn" rid="tfn000c">*</xref><xref ref-type="fn" rid="tfn000d">&#x2020;</xref></sup></td>
+<td align="char" char=".">2.50 (1.00</td>
+<td align="char" char=".">3.23 (0.61)</td>
+</tr>
+<tr>
+<td align="left">12. Building your next improvement upon prior success or failure</td>
+<td align="left">t(32)=-2.34<sup><xref ref-type="fn" rid="tfn000c">*</xref></sup></td>
+<td align="char" char=".">2.83 (0.58)</td>
+<td align="char" char=".">3.36 (0.66)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn000a"><label>a</label><p>n=12;</p></fn>
+<fn id="tfn000b"><label>b</label><p>n=22;</p></fn>
+<fn id="tfn000c"><label>*</label><p>p&#x003C;0.01</p></fn>
+<fn id="tfn000d"><label>&#x2020;</label><p>Equal variances not assumed</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Students who completed the quality improvement curriculum also performed better on the series of case scenarios than students who did not complete the curriculum. Results of an independent samples t-test indicated a difference in the mean value of the composite score of the case scenarios (p&#x003C;0.01, 95&#x0025; CI: -7.04 to -4.08). Furthermore, we noted statistically significant differences between intervention and control groups on all three case scenarios (<xref ref-type="table" rid="t0004">Table 4</xref>).</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4.</label>
+<caption><title>Results of QIKAT Case Scenarios</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Case Scenarios</th>
+<th align="center">t-test</th>
+<th align="center">Control Mean<sup><xref ref-type="fn" rid="tfn00aa">a</xref></sup> (SD)</th>
+<th align="center">Intervention Mean<sup><xref ref-type="fn" rid="tfn00bb">b</xref></sup> (SD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">1. Case 1</td>
+<td align="left">t(32)=-7.42<sup><xref ref-type="fn" rid="tfn0003">*</xref></sup></td>
+<td align="char" char=".">1.67 (0.89)</td>
+<td align="char" char=".">3.95 (0.84)</td>
+</tr>
+<tr>
+<td align="left">2. Case 2</td>
+<td align="left">t(32)=-3.91<sup><xref ref-type="fn" rid="tfn0003">*</xref></sup></td>
+<td align="char" char=".">2.50 (0.90)</td>
+<td align="char" char=".">3.82 (0.96)</td>
+</tr>
+<tr>
+<td align="left">3. Case 3</td>
+<td align="left">t(32)=-6.73<sup><xref ref-type="fn" rid="tfn0003">*</xref></sup></td>
+<td align="char" char=".">2.00 (0.85)</td>
+<td align="char" char=".">3.95 (0.78)</td>
+</tr>
+<tr>
+<td align="left">4. Composite</td>
+<td align="left">t(32)=-7.63<sup><xref ref-type="fn" rid="tfn0003">*</xref></sup></td>
+<td align="char" char=".">6.17 (1.95)</td>
+<td align="char" char=".">11.73 (2.07)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn00aa"><label>a</label><p>n=12;</p></fn>
+<fn id="tfn00bb"><label>b</label><p>n=22;</p></fn>
+<fn id="tfn0003"><label>*</label><p>p&#x003C;0.01</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>We calculated the effect sizes for each outcome variable to determine the size of the observed difference between the mean values of control and intervention group scores, indicating the effectiveness of the intervention curriculum. Using the sample mean values and pooled standard deviation, we calculated effect sizes of Cohen&#x2019;s d&#x003D;1.76 and d&#x003D;2.74 (&#x03B1;&#x003D;0.05; two-tailed test) for the outcome measures, comfort with quality improvement principles and case scenario evaluations, respectively. The observed differences were large (d &#x003E; 0.80), according to Cohen&#x2019;s conventions.(<xref ref-type="bibr" rid="cit0013">13</xref>)</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Our results demonstrate an association between a succinct QI curriculum for senior medical students and improved comfort and knowledge with QI principles compared with control students. The QIKAT scores for students in our curriculum were favorable compared to other studies. Our intervention composite score was 11.7 which is similar to the post-test mean reported by Ogrinc (11.4) and slightly higher than the post-test mean reported by Vinci (9.7.)(<xref ref-type="bibr" rid="cit0005">5</xref>, <xref ref-type="bibr" rid="cit0011">11</xref>) Additionally, student self-assessed comfort with QI principles in both the control and intervention groups in our study were similar to scores reported by Ogrinc. (<xref ref-type="bibr" rid="cit0011">11</xref>)</p>
+<p>The strength of our curriculum is the effective use of independent, asynchronous resources in addition to high-yield time with a content expert. Our use of IHI modules and writings by professionals in quality and patient safety allow the student to complete much of the curriculum at a time that is convenient for them. Additionally, students are able to successfully apply their QI knowledge by working alongside a faculty member to complete a QI project. Student comments during the end-of-course evaluation suggest that for many, the QI module and associated project work was the highlight of their Honor&#x2019;s elective experience (<xref ref-type="table" rid="b0001">Box 1</xref>.)</p>
+<p>Limitations of this study include a single site with a small sample size and lack of pre/post design. Our sample size was limited by the size of the Honor&#x2019;s IM elective which enrolled 6-8 students per year. Our decision to pursue a post-test only design was based on the concern that participants would learn from the pretest.(<xref ref-type="bibr" rid="cit0014">14</xref>) Furthermore, although members of the intervention and control were drawn from the same population, participation in the intervention was voluntary and resulting scores could be attributed to characteristics we did not measure prior to assignment. Significant differences in mean values and magnitude of effect sizes in the evaluations between control and intervention groups does, however, suggest that exposure to this QI curriculum relates to increased knowledge of and comfort with QI principles. Additionally, we do not have data on the downstream impact of this curriculum (i.e., whether this curriculum impacted students&#x2019; performance on QI initiatives in residency.)</p>
+<p>This curriculum is easily transferable to other institutions and expandable to larger groups of students. We have shared our curriculum framework with 3 institutions and have now rolled this curriculum out to all medical students in the OSU College of Medicine <italic>Lead.Serve.Inspire (LSI)</italic> curriculum (started August 2012.) In the <italic>LSI</italic> curriculum, students complete the IHI modules and foundational sessions with a content expert during the first 18-months before participating in rapid-cycle improvement projects during their clinical immersions. The students work in small groups to complete these projects which are facilitated by a faculty expert and institutional quality manager. Future directions include monitoring learning outcomes for students in the <italic>Lead.Serve.Inspire</italic> curriculum and obtaining post-graduation information for students who have completed the Honor&#x2019;s IM elective.</p>
+<table-wrap id="b0001" orientation="portrait">
+<label>Box 1.</label>
+<caption><title>Representative Student Comments for QI curriculum</title></caption>
+<table>
+<tbody>
+<tr>
+<td>&#x201C;This was my favorite part of the course. I received the appropriate amount of guidance throughout the project. I learned a great deal and felt like I really contributed to the community.&#x201D;
+&#x201C;This was one of the most effective modules. The IHI open school was actually very helpful.&#x201D;
+&#x201C;The QI module is the best part of the course. It is a very helpful and applicable module for next year.&#x201D;
+&#x201C;I really enjoyed the QI part of the honors elective. I would like to hopefully pursue some QI during residency now, and feel like I have the tools to do it.&#x201D;
+&#x201C;My favorite module of the Honors IM course. The skill set and vocabulary I gained already helps me communicate with leadership in the medical community.&#x201D;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kohn</surname> <given-names>LT</given-names></string-name>, <string-name><surname>Corrigan</surname> <given-names>J</given-names></string-name>, <string-name><surname>Donaldson</surname> <given-names>MS</given-names></string-name></person-group>, <article-title>Institute of Medicine. Committee on Quality of Health Care in America</article-title>. <source>To err is human</source>. <year>2000</year>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="book"><collab>Institute of Medicine</collab>. <chapter-title>Committee on Quality of Health Care in America</chapter-title>. <source>Crossing the quality chasm: A new health system for the 21st century</source>. <publisher-loc>Washington, D.C.</publisher-loc>: <publisher-name>National Academy Press</publisher-name>; <year>2001</year>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Weingart</surname> <given-names>SN</given-names></string-name>, <string-name><surname>Tess</surname> <given-names>A</given-names></string-name>, <string-name><surname>Driver</surname> <given-names>J</given-names></string-name>, <string-name><surname>Aronson</surname> <given-names>MD</given-names></string-name>, <string-name><surname>Sands</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Creating a quality improvement elective for medical house officers</article-title>. <source>J Gen Intern Med</source>. <year>2004</year> Aug;<volume>19</volume>(<issue>8</issue>):<fpage>861</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ogrinc</surname> <given-names>G</given-names></string-name>, <string-name><surname>Headrick</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Mutha</surname> <given-names>S</given-names></string-name>, <string-name><surname>Coleman</surname> <given-names>MT</given-names></string-name>, <string-name><surname>O&#x0027;Donnell</surname> <given-names>J</given-names></string-name>, <string-name><surname>Miles</surname> <given-names>PV</given-names></string-name></person-group>. <article-title>A framework for teaching medical students and residents about practice-based learning and improvement, synthesized from a literature review</article-title>. <source>Acad Med</source>. <year>2003</year> Jul;<volume>78</volume>(<issue>7</issue>):<fpage>748</fpage>-<lpage>56</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vinci</surname> <given-names>LM</given-names></string-name>, <string-name><surname>Oyler</surname> <given-names>J</given-names></string-name>, <string-name><surname>Johnson</surname> <given-names>JK</given-names></string-name>, <string-name><surname>Arora</surname> <given-names>VM</given-names></string-name></person-group>. <article-title>Effect of a quality improvement curriculum on resident knowledge and skills in improvement</article-title>. <source>Quality &#x0026; Safety in Health Care</source>. <year>2010</year> Aug;<volume>19</volume>(<issue>4</issue>):<fpage>351</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Varkey</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Educating to improve patient care: Integrating quality improvement into a medical school curriculum</article-title>. <source>Am J Med Qual</source>. <year>2007</year> Mar-Apr;<volume>22</volume>(<issue>2</issue>):<fpage>112</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gould</surname> <given-names>BE</given-names></string-name>, <string-name><surname>O&#x0027;Connell</surname> <given-names>MT</given-names></string-name>, <string-name><surname>Russell</surname> <given-names>MT</given-names></string-name>, <string-name><surname>Pipas</surname> <given-names>CF</given-names></string-name>, <string-name><surname>McCurdy</surname> <given-names>FA</given-names></string-name></person-group>. <article-title>Teaching quality measurement and improvement, cost-effectiveness, and patient satisfaction in undergraduate medical education: The UME-21 experience</article-title>. <source>Fam Med</source>. <year>2004</year> <volume>Jan</volume>;<supplement>36 Suppl</supplement>:<fpage>S57</fpage>-<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Oyler</surname> <given-names>J</given-names></string-name>, <string-name><surname>Vinci</surname> <given-names>L</given-names></string-name>, <string-name><surname>Arora</surname> <given-names>V</given-names></string-name>, <string-name><surname>Johnson</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Teaching internal medicine residents quality improvement techniques using the ABIM&#x0027;s practice improvement modules</article-title>. <source>J Gen Intern Med</source>. <year>2008</year> Jul;<volume>23</volume>(<issue>7</issue>):<fpage>927</fpage>-<lpage>30</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Weeks</surname> <given-names>WB</given-names></string-name>, <string-name><surname>Robinson</surname> <given-names>JL</given-names></string-name>, <string-name><surname>Brooks</surname> <given-names>WB</given-names></string-name>, <string-name><surname>Batalden</surname> <given-names>PB</given-names></string-name></person-group>. <article-title>Using early clinical experiences to integrate quality-improvement learning into medical education</article-title>. <source>Acad Med</source>. <year>2000</year> Jan;<volume>75</volume>(<issue>1</issue>):<fpage>81</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Holmboe</surname> <given-names>ES</given-names></string-name>, <string-name><surname>Prince</surname> <given-names>L</given-names></string-name>, <string-name><surname>Green</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Teaching and improving quality of care in a primary care internal medicine residency clinic</article-title>. <source>Acad Med</source>. <year>2005</year> Jun;<volume>80</volume>(<issue>6</issue>):<fpage>571</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ogrinc</surname> <given-names>G</given-names></string-name>, <string-name><surname>Headrick</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Morrison</surname> <given-names>LJ</given-names></string-name>, <string-name><surname>Foster</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Teaching and assessing resident competence in practice-based learning and improvement</article-title>. <source>J Gen Intern Med</source>. <year>2004</year> <month>May</month>;<volume>19</volume>(<issue>5 Pt 2</issue>):<fpage>496</fpage>-<lpage>500</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vinci</surname> <given-names>L</given-names></string-name>, <string-name><surname>Oyler</surname> <given-names>J</given-names></string-name>, <string-name><surname>Arora</surname> <given-names>V</given-names></string-name></person-group>. <article-title>The quality and safety track: Training future physician leaders</article-title>. <source>American Journal of Medical Quality: The Official Journal of the American College of Medical Quality</source>. <year>2014</year>;<volume>29</volume>(<issue>4</issue>):<fpage>277</fpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Cohen</surname> <given-names>J</given-names></string-name></person-group>. <source>Statistical power analysis for the behavioral sciences</source>. <edition>2nd ed</edition>. <publisher-loc>Hillsdale, N.J.</publisher-loc>: <publisher-name>L. Erlbaum Associates</publisher-name>; <year>1988</year>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ringsted</surname> <given-names>C</given-names></string-name>, <string-name><surname>Hodges</surname> <given-names>B</given-names></string-name>, <string-name><surname>Scherpbier</surname> <given-names>A</given-names></string-name></person-group>. &#x0027;<article-title>The research compass</article-title>&#x0027;: <source>An introduction to research in medical education: AMEE guide no. 56. Med Teach</source>. <year>2011</year>;<volume>33</volume>(<issue>9</issue>):<fpage>695</fpage>-<lpage>709</lpage>.</mixed-citation></ref>
+</ref-list>
+<glossary>
+<title>Abbreviations:</title>
+<def-list id="DL1">
+<def-item>
+<term>QI-quality</term>
+<def>
+<p>improvement</p>
+</def>
+</def-item>
+<def-item>
+<term>QIKAT-QI</term>
+<def>
+<p>Knowledge Application Tool</p>
+</def>
+</def-item>
+</def-list>
+</glossary>
+</back>
+</article>

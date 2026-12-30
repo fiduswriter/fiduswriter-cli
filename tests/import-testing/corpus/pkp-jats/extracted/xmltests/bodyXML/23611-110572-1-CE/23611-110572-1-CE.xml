@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">23611-110572-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Review article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The workforce for health in a globalized context - Global shortages and international migration</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Aluttis</surname>
+<given-names initials="C.">Christoph</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bishaw</surname>
+<given-names initials="T.">Tewabech</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Frank</surname>
+<given-names initials="M.W.">Martina W.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Maastricht University, Faculty of Health, Medicine and Life Sciences, School for Public Health and Primary Care, Department of International Health</aff>
+<aff id="aff0002"><sup>2</sup>Ethiopian Public Health Association (EPHA); Alliance For Brain-Gain and Innovative Development (ABIDE); African Federation of Public Health Associations (AFPHAs)</aff>
+<aff id="aff0003"><sup>3</sup>Independent Consultant, Global Health</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Christoph Aluttis Maastricht University Department of International Health <email>Christoph.Aluttis@maastrichtuniversity.nl</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>The &#x2018;crisis in human resources&#x2019; in the health sector has been described as one of the most pressing global health issues of our time. The World Health Organization (WHO) estimates that the world faces a global shortage of almost 4.3 million doctors, midwives, nurses and other health care professionals. A global undersupply of these threatens the quality and sustainability of health systems worldwide. This undersupply is concurrent with globalization and the resulting liberalization of markets, which allow health workers to offer their services in countries other than those of their origin. The opportunities of health workers to seek employment abroad has led to a complex migration pattern, characterized by a flow of health professionals from low- to high-income countries. This global migration pattern has sparked a broad international debate about the consequences for health systems worldwide, including questions about sustainability, justice and global social accountabilities. This chapter provides a review of this phenomenon and gives an overview of the current scope of health workforce migration patterns. It further focuses on the scientific discourse regarding health workforce migration and its effects on both high- and low income countries in an interdependent world. The chapter also reviews the internal and external factors that fuel health worker migration and illustrates how health workforce migration is a classic global health issue of our time. Accordingly, it elaborates on the international community&#x2019;s approach to solving the workforce crisis, focusing in particular on the WHO Code of Practice, established in 2010.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>Health workforce migration</kwd>
+<kwd>global health</kwd>
+<kwd>globalization</kwd>
+<kwd>WHO Code of Practice</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="30"/>
+<page-count count="15"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Health care services is a rapidly growing sector of the world economy. Globalization processes and the worldwide increase in demand for health care have not only fueled the trade in health care technologies, but also opened domestic borders for foreign labor in the health sector, resulting in cross-border migration of health workers<sup>1</sup><fn><label>1</label><p>A health worker is defined as &#x2018;anyone engaged in actions whose primary intent is to enhance health&#x2019; (<xref ref-type="bibr" rid="cit0003">3</xref>). In this article however, we limit our analysis to doctors and nurses, as data is mainly available for these two professions (<xref ref-type="bibr" rid="cit0003">3</xref>). When we refer to health workers, we therefore address doctors and nurses &#x2013; unless otherwise specified.</p></fn>. While the phenomenon of international health workforce migration was discussed as early as 1974 (<xref ref-type="bibr" rid="cit0001">1</xref>), it has dramatically increased in scale due to the liberalization of markets and changes in population dynamics over the past two decades (<xref ref-type="bibr" rid="cit0002">2</xref>). While it is difficult to provide a precise picture of global migratory flows, various studies indicate a pattern that is characterized by migration from low- and middle income countries (LMICs) to high-income countries (HICs) in North America and Western Europe (<xref ref-type="bibr" rid="cit0003">3</xref>-<xref ref-type="bibr" rid="cit0006">6</xref>).</p>
+<p>The freedom of health workers to offer their services on a globalized employment market must be seen within the context of a global undersupply of human resources for health. The World Health Organization (WHO) stated in 2006 that globally there was a shortage of almost 4.3 million doctors, midwives, nurses and other health workers. It further estimated that globally, 75 countries had less than 2.5 health workers per 1000 population, which is the &#x2018;minimum number necessary to deliver basic health services&#x2019; (<xref ref-type="bibr" rid="cit0003">3</xref>). According to the same report, the large majority of countries with a serious shortage of health workers are located on the African continent. Already stressed health systems in countries such as Zimbabwe, Nigeria, Ghana, Zambia and South Africa experience a net-outflow of health workers, while high-income countries in north-America, Europe, the Middle East and Oceania actively &#x2018;import&#x2019; health service labor in order to sustain their health care systems in the light of existing or anticipated shortages (<xref ref-type="bibr" rid="cit0004">4</xref>).</p>
+<p>The HICs&#x2019; reliance on health workers from overseas contributes to the so-called &#x2018;brain drain&#x2019; phenomenon in LMICs, in which highly skilled personnel leave a particular country in order to offer their services elsewhere. This shift in resources is believed to play out particularly intensely in Africa. According to WHO, Africa has only 10% of the world&#x2019;s population, which yet bear 25% of the global disease burden. This disease burden in turn is confronted by only 3% of the whole global health workforce (<xref ref-type="bibr" rid="cit0003">3</xref>). While the African continent already is a particular hotspot when it comes to shortages in health service delivery, health workforce migration is likely to exacerbate the situation. Depending on the particular profession and country, African countries are estimated to lose up to 70% of their health workforces to high income countries. Approximately 65,000 African-born physicians and 70,000 African-born professional nurses are currently working overseas in high income countries (<xref ref-type="bibr" rid="cit0004">4</xref>). This lack of health workers on the African continent can literally create life-endangering situations for communities, where the health services simply vanish overnight due to the emigration of qualified personnel. Especially in sub-Saharan countries, health worker migration is believed to have serious negative effects on the availability and quality of health services (<xref ref-type="bibr" rid="cit0001">5</xref>-<xref ref-type="bibr" rid="cit0007">7</xref>). Further, it has been claimed that LMICs do not only lose manpower in the health sector, they also effectively lose out on their financial investments into training and education (<xref ref-type="bibr" rid="cit0005">5</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>).</p>
+</sec>
+<sec id="s0002">
+<title>Health workforce flow in in a globalized context</title>
+<p>Adequately quantifying the flows and stocks of health workers in a globalized world is a very difficult endeavour, as reliable information is nearly impossible to obtain, generally described as of poor quality (<xref ref-type="bibr" rid="cit0007">7</xref>) or even anecdotal (<xref ref-type="bibr" rid="cit0009">9</xref>). The difficulties in establishing accurate data on global workforce flows stem, among other factors, from a lack of registration data in both sending and receiving countries, the complexities of migration pathways and the definition of a migrating health worker&#x2019;s status in the receiving country (i.e. whether the migration is temporary or permanent) (<xref ref-type="bibr" rid="cit0007">7</xref>-<xref ref-type="bibr" rid="cit0009">9</xref>). The lack of reliable data makes it therefore very difficult to sketch an accurate picture of workforce migration patterns. One sophisticated attempt to map and quantify health workforce flows was conducted in 2007 by the OECD, which reviewed the in- and outflow of doctors and nurses for OECD countries based on best-available data. Regarding OECD members which are also members of the European Union (EU), the authors estimated that the percentage of foreign-born nurses ranged from 0.4% in Finland to 25,8% in Luxembourg. In Switzerland, which is not a member of the EU-28, this number even rises to 28,6%. For doctors, the percentages ranged from 3.2% in Poland to 35.3% in Ireland (<xref ref-type="bibr" rid="cit0009">9</xref>). A full overview of selected countries from Europe included in the OECD study can be found in <xref ref-type="table" rid="t0001">Table 1</xref>. In addition, the study showed that over the past 25 years the number and the percentage of foreign trained nurses and doctors increased significantly in European countries (<xref ref-type="bibr" rid="cit0009">9</xref>). Making a distinction between <italic>foreign-born</italic> and <italic>foreign-trained</italic>health professionals is important, as it is the foreign <italic>trained</italic> health workers that are of relevance in the discussion on migration and the related shortages of health workers&#x2014;and not the foreign <italic>born</italic> professionals, who may have gotten their degree in the country of current residence.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Number and percentage of foreign trained nurses and doctors in European OECD countries (Source: OECD 2007)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left" rowspan="3">Country of residence</th>
+<th align="center" colspan="3">Nurses</th>
+<th align="center" colspan="3">Doctors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"/>
+<td align="left">Total</td>
+<td align="left">Foreign born</td>
+<td align="left">% Total</td>
+<td align="left">Total</td>
+<td align="left">Foreign born</td>
+<td align="left">% Total</td>
+</tr>
+<tr>
+<td align="left">Austria</td>
+<td align="char" char=".">56 797</td>
+<td align="char" char=".">8 217</td>
+<td align="char" char=".">14.5</td>
+<td align="char" char=".">30.068</td>
+<td align="char" char=".">4.400</td>
+<td align="char" char=".">14.6</td>
+</tr>
+<tr>
+<td align="left">Belgium</td>
+<td align="char" char=".">127.384</td>
+<td align="char" char=".">8.409</td>
+<td align="char" char=".">6,6</td>
+<td align="char" char=".">39.133</td>
+<td align="char" char=".">4.629</td>
+<td align="char" char=".">11,8</td>
+</tr>
+<tr>
+<td align="left">Denmark</td>
+<td align="char" char=".">57.047</td>
+<td align="char" char=".">2.320</td>
+<td align="char" char=".">4,1</td>
+<td align="char" char=".">14.977</td>
+<td align="char" char=".">1.629</td>
+<td align="char" char=".">10,9</td>
+</tr>
+<tr>
+<td align="left">Finland</td>
+<td align="char" char=".">56.365</td>
+<td align="char" char=".">470</td>
+<td align="char" char=".">0.8</td>
+<td align="char" char=".">14.560</td>
+<td align="char" char=".">575</td>
+<td align="char" char=".">4.0</td>
+</tr>
+<tr>
+<td align="left">France</td>
+<td align="char" char=".">421.602</td>
+<td align="char" char=".">23.308</td>
+<td align="char" char=".">5.5</td>
+<td align="char" char=".">200.358</td>
+<td align="char" char=".">33.879</td>
+<td align="char" char=".">16.9</td>
+</tr>
+<tr>
+<td align="left">Germany</td>
+<td align="char" char=".">781.300</td>
+<td align="char" char=".">74.990</td>
+<td align="char" char=".">10,4</td>
+<td align="char" char=".">282.124</td>
+<td align="char" char=".">28.494</td>
+<td align="char" char=".">11,1</td>
+</tr>
+<tr>
+<td align="left">Greece</td>
+<td align="char" char=".">39.952</td>
+<td align="char" char=".">3.883</td>
+<td align="char" char=".">9.7</td>
+<td align="char" char=".">13.744</td>
+<td align="char" char=".">1.181</td>
+<td align="char" char=".">8.6</td>
+</tr>
+<tr>
+<td align="left">Hungary</td>
+<td align="char" char=".">49.738</td>
+<td align="char" char=".">1.538</td>
+<td align="char" char=".">3.1</td>
+<td align="char" char=".">24.671</td>
+<td align="char" char=".">2.724</td>
+<td align="char" char=".">11.0</td>
+</tr>
+<tr>
+<td align="left">Ireland</td>
+<td align="char" char=".">43.320</td>
+<td align="char" char=".">6.204</td>
+<td align="char" char=".">14.3</td>
+<td align="char" char=".">8.208</td>
+<td align="char" char=".">2.895</td>
+<td align="char" char=".">35.3</td>
+</tr>
+<tr>
+<td align="left">Luxembourg</td>
+<td align="char" char=".">2.551</td>
+<td align="char" char=".">658</td>
+<td align="char" char=".">25.8</td>
+<td align="char" char=".">882</td>
+<td align="char" char=".">266</td>
+<td align="char" char=".">30.2</td>
+</tr>
+<tr>
+<td align="left">Netherlands</td>
+<td align="char" char=".">259.569</td>
+<td align="char" char=".">17.780</td>
+<td align="char" char=".">6.9</td>
+<td align="char" char=".">42.313</td>
+<td align="char" char=".">7.032</td>
+<td align="char" char=".">16.7</td>
+</tr>
+<tr>
+<td align="left">Norway</td>
+<td align="char" char=".">70.698</td>
+<td align="char" char=".">4.281</td>
+<td align="char" char=".">6.1</td>
+<td align="char" char=".">12.761</td>
+<td align="char" char=".">2.117</td>
+<td align="char" char=".">16.6</td>
+</tr>
+<tr>
+<td align="left">Poland</td>
+<td align="char" char=".">243.225</td>
+<td align="char" char=".">1.074</td>
+<td align="char" char=".">0.4</td>
+<td align="char" char=".">99.687</td>
+<td align="char" char=".">3.144</td>
+<td align="char" char=".">3.2</td>
+</tr>
+<tr>
+<td align="left">Portugal</td>
+<td align="char" char=".">36.595</td>
+<td align="char" char=".">5.077</td>
+<td align="char" char=".">13.9</td>
+<td align="char" char=".">23.131</td>
+<td align="char" char=".">4.552</td>
+<td align="char" char=".">19.7</td>
+</tr>
+<tr>
+<td align="left">Spain</td>
+<td align="char" char=".">167.498</td>
+<td align="char" char=".">5.638</td>
+<td align="char" char=".">3,4</td>
+<td align="char" char=".">126.248</td>
+<td align="char" char=".">9.433</td>
+<td align="char" char=".">7.5</td>
+</tr>
+<tr>
+<td align="left">Sweden</td>
+<td align="char" char=".">98.505</td>
+<td align="char" char=".">8.710</td>
+<td align="char" char=".">8.9</td>
+<td align="char" char=".">26.983</td>
+<td align="char" char=".">6.148</td>
+<td align="char" char=".">22.9</td>
+</tr>
+<tr>
+<td align="left">Switzerland</td>
+<td align="char" char=".">62.194</td>
+<td align="char" char=".">17.636</td>
+<td align="char" char=".">28,6</td>
+<td align="char" char=".">23.039</td>
+<td align="char" char=".">6.431</td>
+<td align="char" char=".">28,1</td>
+</tr>
+<tr>
+<td align="left">United Kingdom</td>
+<td align="char" char=".">538.647</td>
+<td align="char" char=".">81.623</td>
+<td align="char" char=".">15.2</td>
+<td align="char" char=".">147.677</td>
+<td align="char" char=".">49.780</td>
+<td align="char" char=".">33.7</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The OECD study showed that nearly all European OECD countries increasingly rely on recruiting health workers from abroad to fill their shortages. The Health Professional Mobility in the European Union Study (PROMeTHEUS) point to the same direction as the OECD findings and estimated that countries such as Estonia, Slovakia and Poland have little reliance on foreign medical doctors, with a demand ranging from 0.02% to 0.7% of the total workforce. On the contrary, countries like Switzerland, Slovenia, Ireland and the United Kingdom were found to be among the European countries with very high reliance on foreign medical doctors, with 22.5% to 36.8% of their current workforce having been trained abroad (<xref ref-type="bibr" rid="cit0010">10</xref>). Both OECD and PROMeTHEUS studies express that migration occurs heavily between European countries. For example, most of Ireland&#x2019;s foreign trained nurses were trained in the UK. In Norway, the large majority of migrant nurses come from other Scandinavian countries. Unfortunately, the immigration of doctors and nurses from non-European countries can hardly be assessed systematically, as data on the exact flows of personnel is very limited and difficult to obtain. This prevents us from establishing a clear Europe-wide picture of the flow of health workers between European countries and the rest of the world. Nevertheless, in a study of 10 EU member states, Dussault, Fronteira and Cabral estimate that, on average, one third of migrant doctors came from outside the EU. This figure rises to 60% in France and Italy and even to 80% in both Ireland and the UK (<xref ref-type="bibr" rid="cit0011">11</xref>).</p>
+<sec id="s0002-1">
+<title>Push and Pull factors</title>
+<p>A wealth of contemporary literature is concerned with reviewing the so-called &#x2018;push and pull&#x2019; factors that determine whether a person will remain in their country of training or work elsewhere (<xref ref-type="bibr" rid="cit0012">12</xref>-<xref ref-type="bibr" rid="cit0014">14</xref>). <italic>Push factors</italic> are internal in nature, and they describe those factors that exist in the country of origin and drive a health worker away from the health system in which they were trained. <italic>Pull factors</italic> in turn are external, as they describe those circumstances in the destination countries which provide an incentive for health workers to immigrate. Recent systematic literature reviews highlighted that various financial, professional, political, social and personal factors can act as both push and pull factors that contribute to health workers&#x2019; decisions to migrate. These factors include better remuneration in other countries, professional advancement and better career opportunities, a safer and better working environment, and better quality of life (<xref ref-type="bibr" rid="cit0012">12</xref>). Also political factors, such as getting away from unstable regions, can act as push factors and play a major role in decisions to leave the country (<xref ref-type="bibr" rid="cit0014">14</xref>). Clemens found that there is a positive correlation between greater political stability and prosperity, and health worker retention (<xref ref-type="bibr" rid="cit0004">4</xref>). Alternatively, civil war and economic stagnation were strong predictors for health worker emigration (<xref ref-type="bibr" rid="cit0011">11</xref>). Additional push factors can include extremely unsatisfactory working conditions in the country of origin, lack of medicine and inadequate supplies and equipment, a large nurse-to-patient ratio, and epidemics of HIV/AIDs and other serious illnesses, which contribute to making work stressful in developing countries (<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>).</p>
+<p>The high global demand for health workers and the liberalized global market are further revealed by a variety of employment organisations in HICs, which pursue active recruitment strategies in LMICs. It has been estimated that in the US alone 270 companies were engaged in international nurse recruitment, a sharp increase from approximately 40 companies that existed in the late 1990s (<xref ref-type="bibr" rid="cit0015">15</xref>). This, despite the fact that overseas recruitment has been widely described as unjust, unethical and even criminal by some (<xref ref-type="bibr" rid="cit0016">16</xref>, <xref ref-type="bibr" rid="cit0017">17</xref>).</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Cost and benefits of workforce migration</title>
+<p>There is a broad consensus in the scientific literature that health worker migration has negative effects on the sending country and its people, while the receiving country and the health worker himself will benefit. However, the picture is somewhat more complex and any review should include all possible factors that can be considered beneficial or detrimental. A comprehensive overview of the costs and benefits of health worker migration can be found in <xref ref-type="table" rid="t0002">Table 2</xref>, which complements a previous review of Stewart, Clark and Clark (<xref ref-type="bibr" rid="cit0018">18</xref>) and provides an overview of the relevant claims in the current discussion. Stewart, Clark and Clark suggests that in principle there are two groups who benefit most from health workforce migration: the migrants themselves and the residents of the recipient country (<xref ref-type="bibr" rid="cit0018">18</xref>). At first, health workers themselves clearly benefit due to usually better working conditions, career opportunities and higher salaries. In addition, the residents of the recipient country benefit from an adequate supply of health care services and savings of tax moneys through training fewer health care professionals than they would otherwise need (<xref ref-type="bibr" rid="cit0019">19</xref>). Some argue that the sending countries benefit to some extent as well from receiving financial remittances from the health workers living in developed countries (<xref ref-type="bibr" rid="cit0020">20</xref>). However, this view has not been uncontested, as remittances throughout the whole life course can hardly match the training and education costs invested in the migrant (<xref ref-type="bibr" rid="cit0005">5</xref>). Further, doctors and nurses receive publicly financed education, whereas remittances are usually sent back to families in private. Remittances therefore may even have a negative effect of exacerbating inequalities by increasing the wealth of the privileged while impoverishing the poor (<xref ref-type="bibr" rid="cit0021">21</xref>, <xref ref-type="bibr" rid="cit0022">22</xref>). Others argue that in the case of circular migration patterns, countries can gain significant skills and knowledge if the emigrant worker returns home after a few years abroad. One survey found that 50% of physicians in the UK who emigrated from a LIC had the intention to return to their home countries at some point (<xref ref-type="bibr" rid="cit0023">23</xref>). The underlying assumption here is that these individuals will have enhanced knowledge and skills that they can put to use once they return back to their home country. Although heavily contested, one article even argues that the net effects of this circular migration are even positive for the receiving country, implicitly contributing to a brain <italic>gain</italic> for the country of origin (<xref ref-type="bibr" rid="cit0024">24</xref>). Contrary to this, a study by Mills et al. of nine Sub-Saharan countries asserts that the collective investment loss for training those doctors who are currently working abroad approaches $2.17bn (<xref ref-type="bibr" rid="cit0007">7</xref>). Reportedly, Kenya alone loses about half a million US dollar investment for every doctor who migrates. For each emigrating nurse Kenya loses investments worth $300.000 (<xref ref-type="bibr" rid="cit0006">6</xref>). Accordingly, the gains of these investments shift to the receiving countries, who can save on their training investments. It has been estimated that the total financial savings of recruiting doctors from abroad amounted up to $2.7bn for the UK and $846m for the United States, thereby effectively acting as a subsidy for HIC health systems (<xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>In addition to the economic dimensions, the sustainability of health care systems in developing countries comes increasingly under pressure as facilities become understaffed, the quality of care decreases and the morale among the remaining staff deteriorates. With regard to the effect of migration on health outcomes, only a few studies exist that try to link health outcomes with migration, as it is very difficult to establish a causal relationship. One notable study showed that in countries in which the HIV prevalence rate exceeds 3 percent, a doubling of the medical brain-drain rate was associated with a 20 percent increase in adult deaths from HIV/AIDs (<xref ref-type="bibr" rid="cit0025">25</xref>). However, the currently existing scientific evidence is insufficient to make any sound statements on the direct health effects of health worker migration. However, it seems common sense that losing health workers will <italic>prima facie</italic> lead to a deterioration of quality of health services, which will ultimately lead to more negative health outcomes (<xref ref-type="bibr" rid="cit0021">21</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Costs and Benefits in sending and receiving countries</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Effects of health worker migration</th>
+<th align="left">Sending countries</th>
+<th align="left">Receiving countries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><bold>Costs</bold></td>
+<td align="left">
+<list list-type="bullet">
+<list-item><p>Shortages in domestic health care service capacity</p></list-item>
+<list-item><p>Financial loss in investment of training and educating the workforce</p></list-item>
+<list-item><p>Financial loss of consumption and tax receipts</p></list-item>
+<list-item><p>Decline in morale and commitment among remaining workers</p></list-item>
+<list-item><p>Loss of social and human capital</p></list-item>
+<list-item><p>Knowledge spillover losses</p></list-item>
+<list-item><p>Undermining institution building and development as a whole</p></list-item>
+<list-item><p>Loss of expert knowledge in academia and education centers</p></list-item>
+<list-item><p>Loss of role models for young students</p></list-item></list></td>
+<td align="left">
+<list list-type="bullet">
+<list-item><p>Some administrative costs involved</p></list-item>
+<list-item><p>Enhanced local competition</p></list-item></list></td>
+</tr>
+<tr>
+<td align="left"><bold>Benefits</bold></td>
+<td align="left">
+<list list-type="bullet">
+<list-item><p>Remittances received from people working abroad</p></list-item>
+<list-item><p>Improvements in skills of returnees</p></list-item>
+<list-item><p>Collaborative partnership between diaspora and local professionals</p></list-item></list></td>
+<td align="left">
+<list list-type="bullet">
+<list-item><p>Relief of supply shortages</p></list-item>
+<list-item><p>Improved quality of health care</p></list-item>
+<list-item><p>Tax receipts from foreign workers</p></list-item></list></td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><label>Source:</label> <p>Adopted from Stewart, Clark and Clark 2007 and further enhanced.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>WHO&#x2019;s Code of Practice</title>
+<p>This review has shown that migration of health workers is a phenomenon in which decisions and actions taken in one country can have substantial and direct effects on another country. Recruiting doctors and nurses from a LMIC to serve the demand in HICs effectively creates a shortage in the country of origin, and hence contributes to worse health outcomes. Finding solutions to this problem therefore can only occur at the international level, as the problem&#x2019;s determinants often cross borders and governments. From a global health governance perspective, one of the most notable actions to tackle the health workforce crisis was formulated in 2010 during WHO&#x2019;s 63<sup>rd</sup> World Health Assembly. The &#x2018;Global Code of Practice on the International Recruitment of Health Personnel&#x2019; intends to serve as a policy framework for addressing the health workforce crisis at global scale. It establishes a framework for the ethical recruitment of health personnel and guides its member states in the development of national frameworks for ethical recruiting (<xref ref-type="bibr" rid="cit0028">28</xref>). The Code of Practice proposes that conditions for the recruitment of health personnel should be set out in bilateral agreements between source and destination countries, thereby creating win-win situations in the context of health workforce migration. These bilateral agreements could for instance foresee a reimbursement of the source country for every migrating doctor. But yet again, this would require systematic and effective monitoring of migratory flows. The Code further stresses that it respects the rights of individual health workers to migrate and therefore asks source countries to address the factors that drive the health worker&#x2019;s emigration. This is an important point, as the individual right of a migrant to seek opportunities elsewhere can conflict with the country&#x2019;s goals to secure the provision of health services of its people. Improving health worker retention while at the same time respecting their individual rights can be achieved by improving working conditions in the donor country itself. In return, the destination countries are particularly asked by the Code to ensure adequate and context-specific long-term health workforce planning, focusing on capacity building of local professionals in order to decrease the pressure to &#x2018;import&#x2019; health workers from elsewhere. Further, destination countries are asked to support sending countries technically and financially to mitigate the current effects of migration of health personnel (<xref ref-type="bibr" rid="cit0028">28</xref>). These solutions to the workforce crisis have been widely discussed and considered effective in tackling the shortages of health workers (<xref ref-type="bibr" rid="cit0029">29</xref>).</p>
+<p>The Code of Practice can be viewed as a laudable initiative, as it identifies a global understanding of the problem at hand, and functions as an early attempt to coordinate international cooperation across health systems. Fidler even describes the Code as part of a series of &#x2018;groundbreaking governance regimes&#x2019; for global health problems of our time (<xref ref-type="bibr" rid="cit0030">30</xref>). However, as with many international agreements, one of the Code&#x2019;s major weaknesses is that it is voluntary in nature to its signatories. Member States and other stakeholders are therefore merely &#x2018;encouraged&#x2019; to apply the Code to their national practices and compliance to the Code is hardly monitored of enforced. This raises the question whether the current Code is sufficiently powerful to change countries&#x2019; behaviour toward more ethical recruitment guidelines. In this regard, some notable suggestions have been made to improve its effectiveness and to alleviate the health workforce crisis. First of all, as the lack of data substantially hampers the effective implementation of any workforce policies, Glinos et al. call for a systematic monitoring of migratory flows in order to understand whether policies and strategies suggested by the Code are being respected and effective. Even HICs across Europe struggle in monitoring the in- and outflow of migrant health workers (<xref ref-type="bibr" rid="cit0011">11</xref>). Addressing this issue is key to successfully developing policies and interventions to meet the problems caused by health worforce migration. Secondly, Glinos et al. suggest the introduction of national accountability frameworks that ensure compliance with the Code, including compliance from public administration and health care providers. Such accountability frameworks could ensure compliance at national level, as they could include sanctions or fines for non-compliance (<xref ref-type="bibr" rid="cit0029">29</xref>). Despite these certainly useful recommendations, it remains questionable whether high-income countries will move toward this direction. Currently, it is simply too easy (and financially lucrative) for high-income countries to secure their undersupply of health professionals by importing foreign staff. Incentives to change the current policies under the Code of Practice are therefore relatively small and the current global power relations seem to be skewed in such a way that many HICs benefit from the current practice, which makes them likely to resist any actions that put restrictions on them.</p>
+</sec>
+<sec id="s0005">
+<title>Summary and conclusion</title>
+<p>The phenomenon of health workforce migration can be labeled a classic global health issue of our time. Globalization fuels migration and health workers worldwide are becoming increasingly mobile, connected and aware of the opportunities in other, more affluent countries. While there is still a lack of systematic monitoring of migratory flows, existing studies show that a global market for health professionals has developed, leading to a global increase of doctors and nurses migrating to other countries. However, from a health needs perspective, this global market for doctors, nurses and other health professionals appears to be distorted. In a globalized market, HICs can address their shortages in health personnel by recruiting and importing qualified health workers from elsewhere. Shortages thereby are shifted from HICs to LMICs, thereby increasing global inequities. As many of the so-called &#x2018;pull&#x2019; factors are external in nature (i.e. outside a country&#x2019;s regulatory boundaries), a LMIC can do little to influence these factors in order to prevent the emigration of its qualified health workforce.</p>
+<p>This chapter has discussed several issues around this problem. It showed how the shift of labor can have both positive and negative implications, depending on the country&#x2019;s role in the migratory scheme. While the migrating health workers and the receiving countries benefit in general, it is the donor countries and its citizens who suffer most from the brain drain. While health worker migration is not desirable in terms of health care service quality and equity, it also reveals a structural problem of health care systems worldwide. The chronic global undersupply of health workers points to the fact that many of the high income country health care systems are unsustainable, as they rely on foreign labor in order to provide their services. In many EU countries, sufficient provision of health workers already depends on immigration. In the light of aging societies and projected future increases in the demand for health workers, this current status is highly unsustainable. Even worse, in times of economic crisis, countries less affected by recession could attract even more health professionals from countries where salaries in the medical sector are cut and the health workforce is being downsized. The current practice by many HICs to fill their staff needs by recruiting therefore merely serves as a &#x2018;quick fix&#x2019; and cloaks unsustainable practices, as the underlying problems of undersupply are not tackled effectively. For European countries, it should be apparent that recruiting health workers from overseas does not solve the global workforce crisis; it only shifts shortages to a country that is even less well-situated to cope with the shortages, potentially inducing life-threatening situations in those countries. But as long as the international demand outweighs its supply, training more health workers in low-income countries will not be an effective solution, as this simply serves to further fuel the export market. The WHO Code of Practice has been a small step in the right direction. However, the only realistic and sustainable policy option can be to simply create a greater supply of health workers in HICs by means of increasing the training capacities, improving overall working conditions and making the jobs of nursing and other health care professionals more attractive to the domestic workforce. While this is not the easiest and cheapest solution, it is the only one that can effectively tackle the global undersupply, while also being fair and sustainable to LMICs.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bhagwati</surname> <given-names>J</given-names></string-name> and <string-name><surname>Hamada</surname> <given-names>K</given-names></string-name></person-group>. <article-title>The brain drain, international integration of markets for professionals and unemployment: A theoretical analysis</article-title>. <source>Journal of Development Economics</source>, <year>1974</year>. <volume>1</volume>(<issue>1</issue>): pp. <fpage>19</fpage>-<lpage>42</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Clark</surname> <given-names>PF</given-names></string-name>, <string-name><surname>Stewart</surname> <given-names>JB</given-names></string-name>, <string-name><surname>Clark</surname> <given-names>DA</given-names></string-name></person-group>. <article-title>The globalization of the labour market for health-care professionals</article-title>. <source>International Labour Review</source>, <year>2006</year>. <volume>145</volume>(<issue>1-2</issue>): pp. <fpage>37</fpage>-<lpage>64</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="book"><collab>World Health Organization</collab>. <source>The World Health Report 2006 - working together for health</source>. <publisher-loc>Geneva, Switzerland</publisher-loc>: <publisher-name>World Health Organization</publisher-name>; <year>2006</year>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Clemens</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Pettersson</surname> <given-names>G</given-names></string-name></person-group>. <article-title>New data on African health professionals abroad</article-title>. <source>Human Resources for Health</source>. <year>2008</year>;<volume>6</volume>(<issue>1</issue>):<fpage>1</fpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gathercole</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Free movement of professionals: Opening up opportunities or perpetuating problems</article-title>? <source>European Public Health Alliance</source>. <year>2003</year>; <comment>Update No. 62</comment>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kirigia</surname> <given-names>J</given-names></string-name>, <string-name><surname>Gbary</surname> <given-names>A</given-names></string-name>, <string-name><surname>Muthuri</surname> <given-names>L</given-names></string-name>, <string-name><surname>Nyoni</surname> <given-names>J</given-names></string-name>, <string-name><surname>Seddoh</surname> <given-names>A</given-names></string-name></person-group>. <article-title>The cost of health professionals&#x2019; brain drain in Kenya</article-title>. <source>BMC Health Services Research</source>. <year>2006</year>;<volume>6</volume>:<fpage>89</fpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mills</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Kanters</surname> <given-names>S</given-names></string-name>, <string-name><surname>Hagopian</surname> <given-names>A</given-names></string-name>, <string-name><surname>Bansback</surname> <given-names>N</given-names></string-name>, <string-name><surname>Nachega</surname> <given-names>J</given-names></string-name>, <string-name><surname>Alberton</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>The financial cost of doctors emigrating from sub-Saharan Africa: human capital analysis</article-title>. <source>BMJ</source>, <year>2011</year>, <volume>343</volume> <comment>doi</comment>: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1136/bmj.d7031">http://dx.doi.org/10.1136/bmj.d70311</ext-link></mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bach</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Migration patterns of physicians and nurses: still the same story</article-title>? <source>Bulletin of the World Health Organization</source>, <year>2004</year>. <volume>82</volume>: pp. <fpage>624</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="book"><collab>OECD</collab>. <source>Immigrant Health Workers in OECD countries in the broader context of highly skilled migration</source>. <publisher-name>OECD</publisher-name>. <year>2007</year>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Wismar</surname> <given-names>M</given-names></string-name>, <string-name><surname>Maier</surname> <given-names>C</given-names></string-name>, <string-name><surname>Glinos</surname> <given-names>I</given-names></string-name>, <string-name><surname>Bremner</surname> <given-names>J</given-names></string-name>, <string-name><surname>Dussault</surname> <given-names>G</given-names></string-name>, <string-name><surname>Figueras</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Health professional mobility and health systems in Europe: an introduction</article-title>. In: <person-group person-group-type="editor"><string-name><surname>Wismar</surname> <given-names>M</given-names></string-name>, <string-name><surname>Maier</surname> <given-names>CB</given-names></string-name>, <string-name><surname>Claudia</surname>, <given-names>Glinos IA</given-names></string-name>, <string-name><surname>Dussault</surname> <given-names>G</given-names></string-name>, <string-name><surname>Figueras</surname> <given-names>J</given-names></string-name></person-group>, editors. <source>Health Professional Mobility and Health Systems Evidence from 17 European countries</source>. <publisher-loc>Brussels</publisher-loc>: <publisher-name>European Observatory on Health Systems and Policies</publisher-name>; <year>2011</year>, <fpage>3</fpage>-<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Dussault</surname> <given-names>G</given-names></string-name>, <string-name><surname>Fronteira</surname> <given-names>I</given-names></string-name>, <string-name><surname>Cabral</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Migration of health personell in the WHO European Region</article-title>. <source>World Health Organization Regional Office for Europe</source>. <year>2009</year>; <publisher-loc>Copenhagen</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>de Mesquita</surname> <given-names>JB</given-names></string-name>, <string-name><surname>Gordon</surname> <given-names>M</given-names></string-name></person-group>. <article-title>The International Migration of Health Workers: A Human Right Analysis</article-title>. <source>Medact</source>, <year>2005</year>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dywili</surname> <given-names>S</given-names></string-name>, <string-name><surname>Bonner</surname> <given-names>ANN</given-names></string-name>, <string-name><surname>O&#x2019;Brien</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Why do nurses migrate? &#x2013; a review of recent literature</article-title>. <source>Journal of Nursing Management</source>. <year>2013</year>; <volume>21</volume>(<issue>3</issue>):pp. <fpage>511</fpage>-<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="thesis"><person-group person-group-type="author"><string-name><surname>Oosthuizen</surname> <given-names>MJ</given-names></string-name></person-group>. <article-title>An analysis of the factors contributing to the emigration of South Africa nurses</article-title>. <comment>PhD Dissertation</comment>, <publisher-name>University of South Africa</publisher-name> (<publisher-loc>Pretoria</publisher-loc>). <year>2005</year>:<fpage>177</fpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eckenwiler</surname> <given-names>LA</given-names></string-name></person-group>. <article-title>Care Worker Migration and Transnational Justice</article-title>. <source>Public Health Ethics</source>. <year>2009</year> <volume>2</volume>(<issue>2</issue>): pp.<fpage>171</fpage>-<lpage>83</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mills</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Schabas</surname> <given-names>WA</given-names></string-name>, <string-name><surname>Volmink</surname> <given-names>J</given-names></string-name>, <string-name><surname>Walker</surname> <given-names>R</given-names></string-name>, <string-name><surname>Ford</surname> <given-names>N</given-names></string-name>, <string-name><surname>Katabira</surname> <given-names>E</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Should active recruitment of health workers from sub-Saharan Africa be viewed as a crime</article-title>? <source>The Lancet</source>. <year>2008</year>; <volume>371</volume>(<issue>9613</issue>): pp. <fpage>685</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hooper</surname> <given-names>CR</given-names></string-name></person-group>. <article-title>Adding insult to injury: the healthcare brain drain</article-title>. <source>Journal of Medical Ethics</source>. <year>2008</year>; <volume>34</volume>(<issue>9</issue>): pp. <fpage>684</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stewart</surname> <given-names>J</given-names></string-name>, <string-name><surname>Clark</surname> <given-names>D</given-names></string-name>, <string-name><surname>Clark</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Migration and Recruitment of Healthcare Professionals: Causes, Consequences and Policy Responses</article-title>. <source>Policy Brief Focus Migration</source>. <year>2007</year>; No. <volume>7</volume>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ahmad</surname> <given-names>OB</given-names></string-name></person-group>. <source>Managing medical migration from poor countries</source>. <source>BMJ</source>. <year>2005</year>; <volume>331</volume> (<issue>7507</issue>) <fpage>43</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Adams</surname> <given-names>RH</given-names></string-name></person-group>. <article-title>International migration, remittances, and the brain drain: a study of 24 labor exporting countries</article-title>,. <source>World Bank Policy Research Working Paper Series</source>. <year>2003</year>, <comment>No. 3069</comment></mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hooper</surname> <given-names>CR</given-names></string-name></person-group>. <article-title>Reply to Hidalgo&#x2019;s &#x2018;The active recruitment of health workers: a defence&#x2019; article</article-title>. <source>Journal of Medical Ethics</source>. <year>2013</year>;<comment>doi</comment>:<pub-id pub-id-type="doi">10.1136/medethics-2013-101409</pub-id></mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brock</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Is active recruitment of health workers really not guilty of enabling harm or facilitating wrongdoing</article-title>? <source>Journal of Medical Ethics</source>. <year>2012</year>; <volume>39</volume>: <fpage>612</fpage>-<lpage>614</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kangasniemi</surname> <given-names>M</given-names></string-name>, <string-name><surname>Winters</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Commander</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Is the medical brain drain beneficial</article-title>? <source>Evidence from overseas doctors in the UK. Social Science &#x0026; Medicine</source>. <year>2007</year>; <volume>65</volume>(<issue>5</issue>):<fpage>915</fpage>-<lpage>23</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Clemens</surname> <given-names>MA</given-names></string-name></person-group>. <article-title>The financial consequences of high-skill emigration: lessons from African doctors abroad</article-title>. In: <person-group person-group-type="editor"><string-name><surname>Plaza</surname> <given-names>S</given-names></string-name>, <string-name><surname>Ratha</surname> <given-names>D</given-names></string-name></person-group>, (eds), <source>Diaspora for development in Africa</source>. <publisher-loc>Washington</publisher-loc>: <publisher-name>The World Bank</publisher-name>. <year>2011</year>, Ch 6, <fpage>165</fpage>&#x2013;<lpage>18225</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bhargava</surname> <given-names>A</given-names></string-name>, <string-name><surname>Docquier</surname> <given-names>F</given-names></string-name></person-group>. <article-title>HIV Pandemic, Medical Brain Drain, and Economic Development in Sub-Saharan Africa</article-title>. <source>The World Bank Economic Review</source>. <year>2008</year>;<volume>22</volume>(<issue>2</issue>): pp. <fpage>345</fpage>-<lpage>66</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Clemens</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Do Visas Kill? Health Effects of African Health Professional Emigration</article-title>. <source>Center of Global Development Working Paper 114</source>. <year>2007</year>.</mixed-citation></ref>
+<ref id="cit0027"><label>27.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cutcliffe</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Bajkay</surname> <given-names>R</given-names></string-name>, <string-name><surname>Forster</surname> <given-names>S</given-names></string-name>, <string-name><surname>Small</surname> <given-names>R</given-names></string-name>, <string-name><surname>Travale</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Nurse Migration in an Increasingly Interconnected World: The Case for Internationalization of Regulation of Nurses and Nursing Regulatory Bodies</article-title>. <source>Archives of Psychiatric Nursing</source>. <year>2011</year>;<volume>25</volume>(<issue>5</issue>):pp. <fpage>320</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><label>28.</label><mixed-citation publication-type="book"><collab>World Health Organization</collab>. <source>Resolution WHA63.16. The WHO Global Code of Practice on the International Recruitment of Health Personnel. Sixty-third World Health Assembly</source>. <year>2010</year>.</mixed-citation></ref>
+<ref id="cit0029"><label>29.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Buchan</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Migration of health workers in Europe: policy problem or policy solution</article-title>? In <person-group person-group-type="editor"><string-name><surname>Dubois</surname> <given-names>CA</given-names></string-name>, <string-name><surname>McKee</surname> <given-names>M</given-names></string-name>, and <string-name><surname>Nolte</surname> <given-names>E</given-names></string-name></person-group>. (eds), <source>Human Resources for health in Europe, Chapter 3</source>, pp. <fpage>41</fpage>-<lpage>62</lpage>. <comment>Open University Press, 2006. Glinos IA, Wismar M, Maier CB, Palm W, Figueras J. Health professional mobility and health systems in Europe: conclusions from the case-studies. In: Wismar M, Maier CB, Glinos IA, Dussault G, Figueras J, editors. Health Professional Mobility and Health Systems Evidence from 17 European countries. Brussels: World Health Organization, on behalf of the European Observatory on Health Systems and Policies</comment>; <year>2011</year>, <fpage>67</fpage>-<lpage>86</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><label>30.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fidler</surname>, <given-names>DP</given-names></string-name></person-group>. <article-title>Rise and Fall of Global Health as a Foreign Policy Issue</article-title>. <source>Global Health Governance</source>. Vol <volume>4</volume> (<issue>2</issue>) <year>2011</year>, <comment>available at</comment> <ext-link ext-link-type="uri" xlink:href="http://www.ghgj.org/Volume%20IV%20Issue%202.htm">http://www.ghgj.org/Volume%20IV%20Issue%202.htm</ext-link>, accessed July 8, 2011.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

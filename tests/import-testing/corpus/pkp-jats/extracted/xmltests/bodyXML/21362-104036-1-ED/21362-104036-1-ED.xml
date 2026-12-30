@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21362-104036-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Reliability and acceptability of a five-station multiple mini interview (MMI) model for residency program recruitment</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Background: Standard interviews are used by most residency programs in the United States for assessment of aptitude of the non-cognitive competencies, but variability of interviewer skill, interviewer bias, interviewer leniency or stringency, and context specificity limit reliability.</p>
+<p>Aim: To investigate reliability and acceptability of five-station Multiple Mini-Interview model for resident selection into an Internal Medicine residency program in the United States.</p>
+<p>Setting: One Independent Academic Medical Center.</p>
+<p>Participants: 237 applicants and 17 faculty interviewers.</p>
+<p>Program Description: Five, 10-minute MMI stations with five different interviewers blinded to the candidate&#x2019;s records and one traditional 20-minute interview with the program director. Candidates were rated on two items: interpersonal and communication skills and overall performance.</p>
+<p>Program Evaluation: Generalizability data showed that the reliability of our process was high (&#x003E;0.9). The results of anonymous surveys demonstrated that both applicants and interviewers consider the MMI as a fair and more effective tool to evaluate non-cognitive traits, and prefer the MMI over standard interviews.</p>
+<p>Discussion: : The MMI process for residency interviews can generate reliable interview results using only five stations, and is acceptable and preferred over standard interview modalities by the applicants and faculty members of one United States residency program.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>education</kwd>
+<kwd>interviews</kwd>
+<kwd>medical graduate</kwd>
+<kwd>residency admission</kwd>
+<kwd>reliability</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="22"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>In 1999, the Accreditation Council for Medical Education (ACGME) endorsed core competencies in six different areas to evaluate residents during training: Patient Care, Medical Knowledge, System-Based Practice, Practice-Based Learning and Improving, Professionalism, and Interpersonal and Communication Skills. Success in training is defined by achieving competence in the six core areas to the level expected of a new practitioner (<xref ref-type="bibr" rid="cit0001">1</xref>). Standard interviews are used by most of residency programs in the United States for assessment of aptitude of the non-cognitive competencies such as professionalism and interpersonal and communication skills. However variability of interviewer skill, interviewer bias, interviewer leniency or stringency, and context specificity make reliability too low for the &#x201C;high-stakes&#x201D; resident selection process (<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0005">5</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0009">9</xref>, <xref ref-type="bibr" rid="cit0010">10</xref>) leading one author to describe the process as an &#x2018;elaborate, labor-intensive lottery&#x2019; (<xref ref-type="bibr" rid="cit0011">11</xref>).</p>
+<p>The Multiple Mini-Interview (MMI) model was first developed in 2001 by Eva et al., to mitigate interviewer bias and context specificity by increasing the number of interviewers and standardizing interview questions (<xref ref-type="bibr" rid="cit0012">12</xref>). Since then, the MMI model has been used as a recruitment tool in several medical schools and some residency programs in Canada and the United Kingdom (<xref ref-type="bibr" rid="cit0010">10</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>). Evidence for its high reliability has been demonstrated using six to twelve interview stations (<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>, <xref ref-type="bibr" rid="cit0016">16</xref>, <xref ref-type="bibr" rid="cit0017">17</xref>). Interviewers and applicants have found it to be an acceptable alternative to a traditional interview (<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0018">18</xref>). The MMI has also shown predictive validity to clinical performance measures and licensing examination scores (<xref ref-type="bibr" rid="cit0019">19</xref>, <xref ref-type="bibr" rid="cit0020">20</xref>).</p>
+<p>The objective of this research was to investigate the acceptability and reliability of a five-station MMI model in selecting residents into an Internal Medicine residency program in the United States.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>This study was a non-randomized, retrospective cohort study analyzing the ratings and post-interview surveys from the applicants and interviewers of the residency interviews in a single independent academic medical center.</p>
+<p>In May of 2011, our resident selection committee proposed implementation of the MMI model to address our challenges in recruiting residents with, the non-cognitive skills that we believed were critical to physicianship. We developed different scenarios that allowed for assessment of professionalism, communication skills, critical thinking, ethical behavior, tolerance for uncertainty, and teamwork. A traditional, 20 minute interview with the program director was maintained, though given less value in the creation of the rank order list, to assuage faculty concerns about the loss of some of the program specific information that could be exchanged in that setting.</p>
+<p>All interviewers received 2 hours of training in MMI concepts and logistics, which included practice during a simulated MMI station. The interviewer panel included faculty members and senior internal medicine resident volunteers.</p>
+<p>On the interview day, each applicant completed five 10-minute MMI stations and one traditional 20-minute interview with the program director. MMI interviewers were blinded to the content of applicant files to minimize biases incurred by advance knowledge of the applicant. At each MMI station, applicants had 2 minutes to read background information on the scenario and 8 minutes to address the scenario with the interviewer. Interviewers spent a total of 90 minutes per interview session. Separate rooms and a single interviewer were assigned to each station. At the end of each station, candidates were rated on two items, interpersonal and communication skills and overall performance, using a 7-point anchored Likert scale. Interviewers were also allowed to note any &#x201C;red flag&#x201D; issues in a free-text commentary field.</p>
+<p>Applicants were surveyed anonymously as to their perceptions regarding the differences between the use of the MMI and the traditional interviews in the domains of fairness, stress level, and effectiveness in evaluating their non-cognitive traits. These surveys were submitted to a departmental secretary whom had no knowledge of their applicant file. Interviewers who performed both traditional interviews and MMI interviews were also surveyed anonymously as to their perceptions regarding the differences between the MMI and traditional interview in terms of fairness, effectiveness in assessing non-cognitive skills, and preference compared to standard interview formats. Paired t-tests were used for comparisons between methods with a p-value of 0.05 used to determine significance.</p>
+<p>The data from the interviews were entered into an Excel data base which was then restructured to facilitate the Univariate Generalized Linear Model (GLM). Once positioned the data were imported into SPSS for analysis and the model GLM was run using the score obtained from the interview as the dependent variable, and the candidate, station and interviewer as random effects. Random effects models were used to compute estimated variance values which are needed for calculation of the G-coefficients (<xref ref-type="bibr" rid="cit0012">12</xref>). G-coefficients were computed for each individual station as well as combinations of candidate within the station, station within interviewer and interviewer within candidate.</p>
+<p>The study was approved by the Reading Hospital Institutional Review Board as a quality improvement project, therefore informed consent was not obtained.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>There were five interview stations in the data (Medical Error, Family Meeting, Last Call, Mentor Meeting and Overloaded Census) which were fully crossed by both interviewer and candidate. Seventeen interviewers performed 1,185 total interviews. There were 237 candidates each of whom participated in all five interview stations.</p>
+<p>G-coefficients are reported for each station and ranged from a minimum of 0.9797 for the Last Call station to a high of 0.9848 for the Overloaded Census station (<xref ref-type="table" rid="t0003">Table 3</xref>). G-coefficients for the combinations of candidate within station, station within interviewer and interviewer within candidate were 0.9615, 0.9814 and 0.9548 respectively.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3:</label>
+<caption><title>G-coefficients for MMI subscales as well as combined reliability</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Category</th>
+<th align="center">G-Coefficient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Medical Error</td>
+<td align="char" char=".">0.9819</td>
+</tr>
+<tr>
+<td align="left">Family Meeting</td>
+<td align="char" char=".">0.9832</td>
+</tr>
+<tr>
+<td align="left">Last Call</td>
+<td align="char" char=".">0.9797</td>
+</tr>
+<tr>
+<td align="left">Mentor Meeting</td>
+<td align="char" char=".">0.9829</td>
+</tr>
+<tr>
+<td align="left">OC</td>
+<td align="char" char=".">0.9848</td>
+</tr>
+<tr>
+<td align="left">Candidate within Station</td>
+<td align="char" char=".">0.9615</td>
+</tr>
+<tr>
+<td align="left">Station within Interviewer</td>
+<td align="char" char=".">0.9814</td>
+</tr>
+<tr>
+<td align="left">Interviewer within Candidate</td>
+<td align="char" char=".">0.9548</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Of the 237 applicants that were interviewed, 180 (76&#x0025;) returned the anonymous survey. Applicants indicated that they agreed with the statements that &#x2018;the MMI was fair&#x2019; more strongly than with &#x2018;a traditional interview is fair&#x2019; (5.12 vs. 4.07, p&#x003C;0.001) (<xref ref-type="table" rid="t0001">Table 1</xref>). They had higher agreement that &#x2018;the MMI is effective at evaluating non-cognitive skills&#x2019; than for &#x2018;the traditional interview is effective evaluating non-cognitive skills&#x2019; (5.05 vs. 3.41, p&#x003C;0.001). There was no difference in perceived stressfulness of the MMI compared to the traditional interview (3.06 vs 3.18, p&#x003D;0.32). The mean agreement with the statement that &#x201C;the MMI process was enjoyable&#x201D; was 5.32 on a 6-point Likert scale.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Applicant survey data with selected paired t-tests as indicated. (n&#x003D;150 for each item)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Survey Question</th>
+<th align="center">Mean (SD)</th>
+<th align="center">P Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Traditional interview is fair</td>
+<td align="char" char=".">4.07 (1.26)</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">MMI is fair</td>
+<td align="char" char=".">5.12 (0.79)</td>
+<td align="char" char=".">&#x003C;0.001</td>
+</tr>
+<tr>
+<td align="left">I enjoyed the MMI</td>
+<td align="char" char=".">5.32 (0.81)</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Traditional interview is stressful</td>
+<td align="char" char=".">3.18 (1.34)</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">MMI is stressful</td>
+<td align="char" char=".">3.06 (1.39)</td>
+<td align="char" char=".">0.32</td>
+</tr>
+<tr>
+<td align="left">Traditional interview is effective evaluating non-cognitive skills</td>
+<td align="char" char=".">3.41 (1.31)</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">MMI is effective evaluating non-cognitive skills</td>
+<td align="char" char=".">5.05 (0.77)</td>
+<td align="char" char=".">&#x003C;0.001</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>All eight interviewers that had experience performing both a traditional interview and the MMI model returned the interviewer survey (100&#x0025;). Interviewers agreed with the statements that regarding fairness of the MMI more strongly than with statements regarding fairness of the traditional interview (5.44 vs. 3.38, p&#x003D;0.01) (<xref ref-type="table" rid="t0002">Table 2</xref>). Interviewers noted higher agreement with statements of the effectiveness of the MMI at evaluating non-cognitive skills than a similar statement regarding the traditional interview (5.44 vs. 3.25, p&#x003C;0.002). Interviewers also had higher agreement with a statement that the MMI was enjoyable than a statement that standard interviews were enjoyable (5.75 vs. 4.25, p&#x003C;0.008). Faculty interviewers were in favor of continuing using the MMI as a recruitment tool in our residency program (average of 5.88 on a 6-point Likert scale).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Interviewer survey data with selected paired t-tests as indicated. (n&#x003D;8 for each item)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Survey Question</th>
+<th align="center">Mean (SD)</th>
+<th align="center">P value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Traditional interview is fair assessment tool in screening applicants</td>
+<td align="char" char=".">3.38 (0.74)</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">MMI is fair assessment tool in screening applicants</td>
+<td align="char" char=".">5.44 (1.05)</td>
+<td align="left">p=0.01</td>
+</tr>
+<tr>
+<td align="left">Traditional interview is enjoyable for me</td>
+<td align="char" char=".">4.25 (1.04)</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">MMI is enjoyable for me</td>
+<td align="char" char=".">5.75 (0.71)</td>
+<td align="char" char=".">p=0.01</td>
+</tr>
+<tr>
+<td align="left">Traditional interview is effective tool in screening applicants</td>
+<td align="char" char=".">3.25 (0.46)</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">MMI is effective tool in screening applicants</td>
+<td align="char" char=".">5.44 (0.90)</td>
+<td align="char" char=".">P =0.002</td>
+</tr>
+<tr>
+<td align="left">I am in favor of continuing to use MMI instead of traditional interviews</td>
+<td align="char" char=".">5.88 (0.35)</td>
+<td align="left">&#x00A0;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Our study investigated the reliability and acceptability of a five-station MMI model for internal medicine residency program recruitment. Our generalizability data showed that even with only 5 stations, the reliability of our process was high enough for high-stakes decisions such as admissions (&#x003E;0.9 for candidate within station). Prior research has demonstrated similar high reliability values of the MMI model, although using more stations. Eva et al. have found reliability coefficients of 0.73, 0.76, and 0.85 using 8, 9, and 12 stations respectively (<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>, <xref ref-type="bibr" rid="cit0019">19</xref>). Roberts at al. described a reliability coefficient of 0.7 on an eight-station MMI study (<xref ref-type="bibr" rid="cit0017">17</xref>). Hofmeister et al. reported a reliability value of 0.67 with the use of 12 stations (<xref ref-type="bibr" rid="cit0021">21</xref>). Our research adds to what is known by demonstrating acceptable reliability for high-stakes decisions (&#x003E;0.9) using fewer MMI interviews, which may be beneficial to residency programs with fewer available personnel and resources for the interview process.</p>
+<p>We also demonstrated that the MMI process was acceptable to a pool of interviewers and interviewees previously exposed to standard interview formats. Interviewees did not find the process more stressful and felt that it was fairer and more effective tool to evaluate their non-cognitive traits. Interviewers echoed these feelings and preferred it over standard interviews. Several studies have confirmed this finding about the MMI experience (<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0018">18</xref>, <xref ref-type="bibr" rid="cit0022">22</xref>). Hofmeister et al. reported evidence of acceptability of the MMI process in a group of seventy one international medical graduates applying to a family medicine residency program and interviewers in Alberta, Canada (<xref ref-type="bibr" rid="cit0014">14</xref>). Dore et al., in a group of 484 Canadian and international medical graduates to three residency programs in Canada, reported that 88&#x0025; of candidates believed they could accurately portray themselves during the MMI, and 74&#x0025; of interviewers believed the MMI outperformed the traditional interview (<xref ref-type="bibr" rid="cit0022">22</xref>). Reading hospital interviewers were highly in favor of continuing the utilization of MMI for resident recruitment. This does not appear to be secondary to a time-saving bias as the total time spent in the interview process using MMI was 90 minutes per interviewer, similarly the traditional interview style required 80 minutes per interviewer.</p>
+<p>Our study limitations include the fact that it was conducted in a single institution, and that the number of interviewees was relatively small, so the positive survey findings may be attributable to other aspects of this faculty or applicant pool. Interviewers had undergone training for the MMI during which a case was made regarding the limitations of standard interviews; those interviewers also assisted in developing the cases, making it more likely that they would believe in the process and possibly biasing their answers against standard interviews. Finally, interviewees interested in our program may very well have felt &#x201C;obligated&#x201D; to give positive feedback regarding the MMI process, possibly causing a response bias in favor of the MMI.</p>
+<p>In conclusion, the MMI process can generate reliable interview results using only five stations at the residency level, and was found to be acceptable and preferred over standard interview modalities by applicants to one United States residency program and its faculty. Whether this five-station MMI process can predict residents who have communication or professionalism problems in residency or in practice as the longer MMIs have (<xref ref-type="bibr" rid="cit0019">19</xref>, <xref ref-type="bibr" rid="cit0020">20</xref>) and whether our findings can be replicated at larger US residencies are matters for further study. A multi-center study with residency programs of various sizes in both community and university settings is needed to verify our findings.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references"><title>Bibliography</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Paul</given-names> <surname>Batalden</surname></string-name>, <string-name><given-names>David</given-names> <surname>Leach</surname></string-name>, <string-name><given-names>Susan</given-names> <surname>Swing</surname></string-name>, <string-name><given-names>Dreyfus</given-names> <surname>Hubert</surname></string-name>, <string-name><given-names>Dreyfus</given-names> <surname>Stuart</surname></string-name></person-group>, <article-title>&#x201C;General Competencies and Accreditation in Graduate Medical Education,&#x201D;</article-title> <source><italic>Health Affairs (Project Hope)</italic></source> <volume>21</volume>, no. <issue>5</issue> (<comment>October</comment> <year>2002</year>): <fpage>103</fpage>&#x2013;<lpage>111</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>P H</given-names> <surname>Harasym</surname></string-name>, <string-name><surname>Woloschuk</surname> <given-names>W</given-names></string-name>, <string-name><surname>Mandin</surname> <given-names>H</given-names></string-name>, <string-name><surname>Brundin-Mather</surname> <given-names>R</given-names></string-name></person-group>, <article-title>&#x201C;Reliability and Validity of Interviewers&#x2019; Judgments of Medical School Candidates,&#x201D;</article-title> <source><italic>Academic Medicine: Journal of the Association of American Medical Colleges</italic></source> <volume>71</volume>, no. <issue>1</issue> <comment>Suppl</comment> (<comment>January</comment> <year>1996</year>): <fpage>S40</fpage>&#x2013;<lpage>42</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>J C</given-names> <surname>Edwards</surname></string-name>, <string-name><given-names>E K</given-names> <surname>Johnson</surname></string-name>, and <string-name><given-names>J B</given-names> <surname>Molidor</surname></string-name></person-group>, <article-title>&#x201C;The Interview in the Admission Process,&#x201D;</article-title> <source><italic>Academic Medicine: Journal of the Association of American Medical Colleges</italic></source> <volume>65</volume>, no. <issue>3</issue> (<comment>March</comment> <year>1990</year>): <fpage>167</fpage>&#x2013;<lpage>177</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>C L</given-names> <surname>Elam</surname></string-name> and <string-name><given-names>M A</given-names> <surname>Andrykowski</surname></string-name></person-group>, <article-title>&#x201C;Admission Interview Ratings: Relationship to Applicant Academic and Demographic Variables and Interviewer Characteristics,&#x201D;</article-title> <source><italic>Academic Medicine: Journal of the Association of American Medical Colleges</italic></source> <volume>66</volume>, no. <issue>9</issue> <comment>Suppl</comment> (<comment>September</comment> <year>1991</year>): <fpage>S13</fpage>&#x2013;<lpage>15</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>C L</given-names> <surname>Elam</surname></string-name> and <string-name><given-names>M M</given-names> <surname>Johnson</surname></string-name></person-group>, <article-title>&#x201C;An Analysis of Admission Committee Voting Patterns,&#x201D;</article-title> <source><italic>Academic Medicine: Journal of the Association of American Medical Colleges</italic></source> <volume>72</volume>, no. <issue>10</issue> <comment>Suppl 1</comment> (<comment>October</comment> <year>1997</year>): <fpage>S72</fpage>&#x2013;<lpage>75</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>A J</given-names> <surname>Quintero</surname></string-name>, <string-name><surname>Segal</surname> <given-names>L</given-names></string-name>, <string-name><surname>King</surname> <given-names>S</given-names></string-name>, <string-name><surname>Black</surname> <given-names>K</given-names></string-name></person-group>, <article-title>&#x201C;The Personal Interview: Assessing the Potential for Personality Similarity to Bias the Selection of Orthopaedic Residents,&#x201D;</article-title> <source><italic>Academic Medicine: Journal of the Association of American Medical Colleges</italic></source> <volume>84</volume>, no. <issue>10</issue> (<comment>October</comment> <year>2009</year>): <fpage>1364</fpage>&#x2013;<lpage>1372</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>W C</given-names> <surname>Mann</surname></string-name></person-group>, <article-title>&#x201C;Interviewer Scoring Differences in Student Selection Interviews,&#x201D;</article-title> <source><italic>The American Journal of Occupational Therapy: Official Publication of the American Occupational Therapy Association</italic></source> <volume>33</volume>, no. <issue>4</issue> (<comment>April</comment> <year>1979</year>): <fpage>235</fpage>&#x2013;<lpage>239</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kevin</surname> <given-names>W Eva</given-names></string-name></person-group>, <article-title>&#x201C;On the Generality of Specificity,&#x201D;</article-title> <source><italic>Medical Education</italic></source> <volume>37</volume>, no. <issue>7</issue> (<comment>July</comment> <year>2003</year>): <fpage>587</fpage>&#x2013;<lpage>588</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Clarence</surname> <given-names>D</given-names></string-name> <string-name><surname>Kreiter</surname></string-name>, <string-name><surname>Ying</surname> <given-names>P</given-names></string-name>, <string-name><surname>Solow</surname> <given-names>C</given-names></string-name>, <string-name><surname>Brennan</surname> <given-names>R</given-names></string-name></person-group>, <article-title>&#x201C;Investigating the Reliability of the Medical School Admissions Interview,&#x201D;</article-title> <source><italic>Advances in Health Sciences Education: Theory and Practice</italic></source> <volume>9</volume>, no. <issue>2</issue> (<year>2004</year>): <fpage>147</fpage>&#x2013;<lpage>159</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Susanna</given-names> <surname>Harris</surname></string-name> and <string-name><given-names>Cathy</given-names> <surname>Owen</surname></string-name></person-group>, <article-title>&#x201C;Discerning Quality: Using the Multiple Mini-interview in Student Selection for the Australian National University Medical School,&#x201D;</article-title> <source><italic>Medical Education</italic></source> <volume>41</volume>, no. <issue>3</issue> (<comment>March</comment> <year>2007</year>): <fpage>234</fpage>&#x2013;<lpage>241</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Geoff</given-names> <surname>Norman</surname></string-name></person-group>, <article-title>&#x201C;The Morality of Medical School Admissions,&#x201D;</article-title> <source><italic>Advances in Health Sciences Education: Theory and Practice</italic></source> <volume>9</volume>, no. <issue>2</issue> (<year>2004</year>): <fpage>79</fpage>&#x2013;<lpage>82</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kevin</surname> <given-names>W Eva</given-names></string-name>, <string-name><given-names>Rosenfeld</given-names> <surname>Jack</surname></string-name>, <string-name><given-names>Reiter</given-names> <surname>Harold</surname></string-name>, <string-name><given-names>Norman</given-names> <surname>Geoffrey</surname></string-name></person-group>, <article-title>&#x201C;An Admissions OSCE: The Multiple Mini-interview,&#x201D;</article-title> <source><italic>Medical Education</italic></source> <volume>38</volume>, no. <issue>3</issue> (<comment>March</comment> <year>2004</year>): <fpage>314</fpage>&#x2013;<lpage>326</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Sarah</given-names> <surname>Humphrey</surname></string-name>, <string-name><given-names>Dowson</given-names> <surname>Simon</surname></string-name>, <string-name><given-names>Wall</given-names> <surname>David</surname></string-name>, <string-name><given-names>Diwakar</given-names> <surname>Vinod</surname></string-name>, <string-name><given-names>Goodyear Helen</given-names> <surname>M</surname></string-name></person-group>, <article-title>&#x201C;Multiple Mini-interviews: Opinions of Candidates and Interviewers,&#x201D;</article-title> <source><italic>Medical Education</italic></source> <volume>42</volume>, no. <issue>2</issue> (<comment>February</comment> <year>2008</year>): <fpage>207</fpage>&#x2013;<lpage>213</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Marianna</given-names> <surname>Hofmeister</surname></string-name>, <string-name><given-names>Jocelyn</given-names> <surname>Lockyer</surname></string-name>, and <string-name><given-names>Rod</given-names> <surname>Crutcher</surname></string-name></person-group>, <article-title>&#x201C;The Acceptability of the Multiple Mini Interview for Resident Selection,&#x201D;</article-title> <source><italic>Family Medicine</italic></source> <volume>40</volume>, no. <issue>10</issue> (<comment>December</comment> <year>2008</year>): <fpage>734</fpage>&#x2013;<lpage>740</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kevin</surname> <given-names>W Eva</given-names></string-name>, <string-name><surname>Reiter</surname> <given-names>Harold</given-names></string-name>, <string-name><surname>Rosenfeld</surname> <given-names>Jack</given-names></string-name>, <string-name><surname>Norman</surname> <given-names>Geoffrey</given-names></string-name></person-group>, <article-title>&#x201C;The Relationship Between Interviewers&#x2019; Characteristics and Ratings Assigned During a Multiple Mini-interview,&#x201D;</article-title> <source><italic>Academic Medicine: Journal of the Association of American Medical Colleges</italic></source> <volume>79</volume>, no. <issue>6</issue> (<comment>June</comment> <year>2004</year>): <fpage>602</fpage>&#x2013;<lpage>609</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Jean-Fran&#x00E7;ois</given-names> <surname>Lemay</surname></string-name>, <string-name><given-names>Lockyer</given-names> <surname>Joselyn</surname></string-name>, <string-name><given-names>Colin</given-names> <surname>Terri</surname></string-name>, <string-name><given-names>Brownell</given-names> <surname>Keith</surname></string-name></person-group>, <article-title>&#x201C;Assessment of Non-cognitive Traits Through the Admissions Multiple Mini-interview,&#x201D;</article-title> <source><italic>Medical Education</italic></source> <volume>41</volume>, no. <issue>6</issue> (<comment>June</comment> <year>2007</year>): <fpage>573</fpage>&#x2013;<lpage>579</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Chris</given-names> <surname>Roberts</surname></string-name>, <string-name><given-names>Walton</given-names> <surname>Merrilyn</surname></string-name>, <string-name><given-names>Rothnie</given-names> <surname>Imogene</surname></string-name> <etal>et al</etal></person-group>., <article-title>&#x201C;Factors Affecting the Utility of the Multiple Mini-interview in Selecting Candidates for Graduate-entry Medical School,&#x201D;</article-title> <source><italic>Medical Education</italic></source> <volume>42</volume>, no. <issue>4</issue> (<comment>April</comment> <year>2008</year>): <fpage>396</fpage>&#x2013;<lpage>404</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Saleem</given-names> <surname>Razack</surname></string-name>, <string-name><given-names>Faremo</given-names> <surname>Sonia</surname></string-name>, <string-name><given-names>Drolet</given-names> <surname>France</surname></string-name>, <string-name><given-names>Snell</given-names> <surname>Linda</surname></string-name>, <string-name><given-names>Wiseman</given-names> <surname>Jeffrey</surname></string-name>, <string-name><given-names>Pickering</given-names> <surname>Joyce</surname></string-name></person-group>, <article-title>&#x201C;Multiple Mini-interviews Versus Traditional Interviews: Stakeholder Acceptability Comparison,&#x201D;</article-title> <source><italic>Medical Education</italic></source> <volume>43</volume>, no. <issue>10</issue> (<comment>October</comment> <year>2009</year>): <fpage>993</fpage>&#x2013;<lpage>1000</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kevin</surname> <given-names>W Eva</given-names></string-name>, <string-name><given-names>Reiter</given-names> <surname>Harold</surname></string-name>, <string-name><given-names>Trinh</given-names> <surname>Kien</surname></string-name>, <string-name><given-names>Wasi</given-names> <surname>Parveen</surname></string-name>, <string-name><given-names>Rosenfeld</given-names> <surname>Jack</surname></string-name>, <string-name><given-names>Norman</given-names> <surname>Geoffrey</surname></string-name></person-group>, <article-title>&#x201C;Predictive Validity of the Multiple Mini-interview for Selecting Medical Trainees,&#x201D;</article-title> <source><italic>Medical Education</italic></source> <volume>43</volume>, no. <issue>8</issue> (<comment>August</comment> <year>2009</year>): <fpage>767</fpage>&#x2013;<lpage>775</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Harold</surname> <given-names>I Reiter</given-names></string-name>, <string-name><given-names>Eva</given-names> <surname>Kevin</surname></string-name>, <string-name><given-names>Rosenfeld</given-names> <surname>Jack</surname></string-name>, <string-name><given-names>Norman</given-names> <surname>Geoffrey</surname></string-name></person-group>, <article-title>&#x201C;Multiple Mini-interviews Predict Clerkship and Licensing Examination Performance,&#x201D;</article-title> <source><italic>Medical Education</italic></source> <volume>41</volume>, no. <issue>4</issue> (<comment>April</comment> <year>2007</year>): <fpage>378</fpage>&#x2013;<lpage>384</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Marianna</given-names> <surname>Hofmeister</surname></string-name>, <string-name><given-names>Jocelyn</given-names> <surname>Lockyer</surname></string-name>, and <string-name><given-names>Rodney</given-names> <surname>Crutcher</surname></string-name></person-group>, <article-title>&#x201C;The Multiple Mini-interview for Selection of International Medical Graduates into Family Medicine Residency Education,&#x201D;</article-title> <source><italic>Medical Education</italic></source> <volume>43</volume>, no. <issue>6</issue> (<comment>June</comment> <year>2009</year>): <fpage>573</fpage>&#x2013;<lpage>579</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Kelly L</given-names> <surname>Dore</surname></string-name>, <string-name><given-names>Kreuger</given-names> <surname>Sharyn</surname></string-name>, <string-name><given-names>Ladhani</given-names> <surname>Moyez</surname></string-name> <etal>et al</etal></person-group>., <article-title>&#x201C;The Reliability and Acceptability of the Multiple Mini-Interview as a Selection Instrument for Postgraduate Admissions,&#x201D;</article-title> <source><italic>Academic Medicine: Journal of the Association of American Medical Colleges</italic></source> <volume>85</volume>, no. <issue>10</issue> <comment>Suppl</comment> (<comment>October</comment> <year>2010</year>): <fpage>S60</fpage>&#x2013;<lpage>63</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

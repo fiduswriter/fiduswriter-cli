@@ -1,0 +1,1896 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20470-79873-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Cancer incidence and mortality in Chukotka, 1997-2010</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Dudarev</surname>
+<given-names initials="A.A.">Alexey A.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Chupakhin</surname>
+<given-names initials="V.S.">Valery S.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Odland</surname>
+<given-names initials="J.O.">Jon Oyvind</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><italic>1 - Northwest Public Health Research Centre, St. Petersburg, Russia;</italic></aff>
+<aff id="aff0002"><italic>2 - AMAP secretariat, Tromso University, Norway</italic></aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Alexey A. Dudarev, Ph.D., Dr.Med.Sc. head of hygiene department Northwest Public Health Research Center, 4, 2-Sovetskaya st., 191036, St-Petersburg, Russia Ph.: &#x002B;7(812) 717-0154; fax: &#x002B;7(812) 717-02-64; e-mail: <email>alexey.d@inbox.ru</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Objectives</bold>. The general aim was to assess cancer incidence and mortality among the general population of Chukotka in 1997-2010 and to compare it with the population of Russia.</p>
+<p><bold>Methods.</bold> Cancer data were abstracted from the annual statistical reports of the P.A. Hertzen Research Institute of Oncology in Moscow. The annual number and percent of cases, crude and age-standardized cancer incidence (ASIR) and mortality (ASMR) rates per 100,000 among men and women in the Chukotka Autonomous Okrug were determined for the period 1997-2010 for incidence and 1999-2010 for mortality. Two years&#x2019; data were aggregated to generate temporal trends during the period. In age-standardization, the Segi-Doll world standard population used by the International Agency for Research on Cancer was used.</p>
+<p><bold>Results.</bold> The higher incidence and mortality rate of cancer (all sites combined) among men compared to women, which was observed in Russia nationally, was reflected also in Chukotka, although the difference between men and women was not statistically significant. Overall the pattern of cancer sites are similar between Chuktoka and Russia, with cancer of the lung/trachea/bronchus and stomach occupying the top ranks among men. Eosphageal cancer is common in Chukotka but not in Russia, whereas prostate cancer is common in Russia but not in Chukotka. Among women, breast cancer is either the commonest or second commonest cancer in terms of incidence or mortality in both Chukotka and Russia. Cancer of the lung/trachea/bronchi ranks higher in Chukotka than in Russia. The rate of cancer incidence and mortality for all sites combined during the 13-year period was relatively stable in Russia. Dividing the period into two halves, an increase among both men and women were observed in Chukotka for all sites combined, and also for colorectal cancer.</p>
+<p><bold>Conclusions.</bold> This paper presents previously unavailable cancer epidemiological data on Chukotka. They provide a basis for comparative studies across circumpolar regions and countries. With its small population, cancer rates in Chukotka tend to be highly unstable and fluctuate widely from year to year. Even when aggregated over a decade or more years, only broad conclusions regarding patterns and trends can be made regarding some of the commonest cancer sites, or with all sites combined. Chukotka experienced substantial social and economic dislocations during the period under study which could conceivably affect risk factor distribution and the quality of medical care.</p>
+<p>Conflict of interest</p>
+<p>The authors state no conflict of interests.</p>
+<p>Funding</p>
+<p>Funding for this study was provided by the Arctic Monitoring and Assessment Program (AMAP).</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>Chukotka</kwd>
+<kwd>Russian Arctic</kwd>
+<kwd>general population</kwd>
+<kwd>cancer incidence</kwd>
+<kwd>epidemiology</kwd>
+</kwd-group>
+<counts>
+<fig-count count="2"/>
+<table-count count="5"/>
+<ref-count count="12"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Little information on the epidemiology of cancer in the Russian Arctic is available in English. This study is the first assessment of cancer incidence in the general population of Chukotka during the last decade.</p>
+</sec>
+<sec id="s0002">
+<title>Materials and Methods</title>
+<p>Information was collected from the official statistical collections of the P.A. Hertzen Research Institute of Oncology in Moscow, which publishes annually a report entitled &#x201C;Malignant neoplasms in Russia (incidence and mortality)&#x201D; (<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0011">11</xref>), covering the whole of Russia and its regions, based on reports in the regional oncology centres.</p>
+<p>The number and percent of cases by age, sex and site were extracted from the reports, covering the 1997-2010 period for incidence and 1999-2010 period for mortality. Sex-specific crude and age-standardized cancer incidence (ASIR) and mortality (ASMR) rates and their 95&#x0025; confidence interval (95&#x0025;CI) for the Chukotka Autonomous Okrug and the Russian Federation were computed, using the Segi-Doll world standard population (<xref ref-type="bibr" rid="cit0012">12</xref>) used by the International Agency for Research on Cancer. To establish temporal trends over this period, the number of cases over 2-year intervals were averaged.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>Appendix <xref ref-type="table" rid="t0001">Tables 1</xref>-<xref ref-type="table" rid="t0004">4</xref> present the average number of cases, crude and age-standardized rates of cancer by site in Chukotka and the whole of Russia, among men and women separately. For all sites combined, the ASIR among Chukotka men was 277 per 100,000 (95&#x0025; CI: 185, 378), compared to 211 per 100,000 (95&#x0025; CI: 150, 288) among women, which is not statistically significantly different. The ASIR among Russian men (269 per 100,000, 95&#x0025; CI: 267.5, 269.8) are significantly higher than among Russian women (193 per 100,000, 95&#x0025;CI: 192.9, 194.6).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Appendix Table 1.</label>
+<caption><title>Average annual number of cases, percent, crude and age-standardized cancer incidence rates (ASIR) per 100,000 among men in Chukotka and Russian Federation, 1997-2010</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left" colspan="3">MALE</th>
+<th align="left" colspan="3">Chukotka</th>
+<th align="left" colspan="5">Russia</th>
+</tr>
+<tr>
+<th align="left"></th>
+<th align="left">cases/year</th>
+<th align="left">%</th>
+<th align="left">crude</th>
+<th align="left">ASIR</th>
+<th align="left">95% CI</th>
+<th align="left">cases/year</th>
+<th align="left">%</th>
+<th align="left">crude</th>
+<th align="left">ASIR</th>
+<th align="left">95% CI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Lips</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">1,5</td>
+<td align="char" char=".">0 - 4,3</td>
+<td align="char" char=".">3242,5</td>
+<td align="char" char=".">1,5</td>
+<td align="char" char=".">4,8</td>
+<td align="char" char=".">3,9</td>
+<td align="char" char=".">3,6 - 3,8</td>
+</tr>
+<tr>
+<td align="left">Tongue</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">2,9</td>
+<td align="char" char=".">2,7</td>
+<td align="char" char=".">0 - 7,2</td>
+<td align="char" char=".">1717,2</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">2 - 2,2</td>
+</tr>
+<tr>
+<td align="left">Salivary glands</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0 - 1,8</td>
+<td align="char" char=".">575</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0,6 - 0,8</td>
+</tr>
+<tr>
+<td align="left">Other parts of oral cavity</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1,6</td>
+<td align="char" char=".">3,7</td>
+<td align="char" char=".">6,9</td>
+<td align="char" char=".">0 - 19,7</td>
+<td align="char" char=".">2637,1</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">3,2</td>
+<td align="char" char=".">3,1 - 3,3</td>
+</tr>
+<tr>
+<td align="left">Oropharynx</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">2,4</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">0 - 13,9</td>
+<td align="char" char=".">1681,8</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">2,5</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">1,9 - 2,1</td>
+</tr>
+<tr>
+<td align="left">Nasopharynx</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">1,5</td>
+<td align="char" char=".">1,5</td>
+<td align="char" char=".">0 - 4,3</td>
+<td align="char" char=".">372,5</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,4 - 0,5</td>
+</tr>
+<tr>
+<td align="left">Laryngopharynx</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">4,5</td>
+<td align="char" char=".">0 - 13</td>
+<td align="char" char=".">1524,6</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">1,9</td>
+<td align="char" char=".">1,8 - 2</td>
+</tr>
+<tr>
+<td align="left">Esophagus</td>
+<td align="char" char=".">3,6</td>
+<td align="char" char=".">5,8</td>
+<td align="char" char=".">11,9</td>
+<td align="char" char=".">13,2</td>
+<td align="char" char=".">0 - 28,3</td>
+<td align="char" char=".">5648,4</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">8,5</td>
+<td align="char" char=".">6,9</td>
+<td align="char" char=".">6,6 - 7</td>
+</tr>
+<tr>
+<td align="left">Stomach</td>
+<td align="char" char=".">7,8</td>
+<td align="char" char=".">12,1</td>
+<td align="char" char=".">25,5</td>
+<td align="char" char=".">47,5</td>
+<td align="char" char=".">2,3 - 88,3</td>
+<td align="char" char=".">25261,1</td>
+<td align="char" char=".">11,4</td>
+<td align="char" char=".">37,8</td>
+<td align="char" char=".">30,3</td>
+<td align="char" char=".">29,2 - 30</td>
+</tr>
+<tr>
+<td align="left">Colon</td>
+<td align="char" char=".">2,8</td>
+<td align="char" char=".">4,5</td>
+<td align="char" char=".">9,5</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">0 - 18,1</td>
+<td align="char" char=".">11836,6</td>
+<td align="char" char=".">5,3</td>
+<td align="char" char=".">17,8</td>
+<td align="char" char=".">14,2</td>
+<td align="char" char=".">14,1 - 14,6</td>
+</tr>
+<tr>
+<td align="left">Rectum/RSJ/anus</td>
+<td align="char" char=".">3,3</td>
+<td align="char" char=".">5,4</td>
+<td align="char" char=".">11,8</td>
+<td align="char" char=".">16,1</td>
+<td align="char" char=".">0 - 37,4</td>
+<td align="char" char=".">10283,5</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">16,6</td>
+<td align="char" char=".">13,2</td>
+<td align="char" char=".">13,1 - 13,6</td>
+</tr>
+<tr>
+<td align="left">Liver/bile ducts</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">3,2</td>
+<td align="char" char=".">7,3</td>
+<td align="char" char=".">10,1</td>
+<td align="char" char=".">0 - 24,6</td>
+<td align="char" char=".">3800,1</td>
+<td align="char" char=".">1,7</td>
+<td align="char" char=".">5,7</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">4,4 - 4,7</td>
+</tr>
+<tr>
+<td align="left">Pancreas</td>
+<td align="char" char=".">1,5</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">5,4</td>
+<td align="char" char=".">7,9</td>
+<td align="char" char=".">0 - 21,5</td>
+<td align="char" char=".">6939,8</td>
+<td align="char" char=".">3,1</td>
+<td align="char" char=".">10,4</td>
+<td align="char" char=".">8,4</td>
+<td align="char" char=".">8,1 - 8,5</td>
+</tr>
+<tr>
+<td align="left">Larynx</td>
+<td align="char" char=".">1,5</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">4,7</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">0 - 10</td>
+<td align="char" char=".">6555,6</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">9,8</td>
+<td align="char" char=".">7,9</td>
+<td align="char" char=".">7,6 - 8</td>
+</tr>
+<tr>
+<td align="left">Lung/trachea/bronchi</td>
+<td align="char" char=".">16,7</td>
+<td align="char" char=".">26,3</td>
+<td align="char" char=".">56,2</td>
+<td align="char" char=".">63,8</td>
+<td align="char" char=".">24,1 - 106,9</td>
+<td align="char" char=".">49480,5</td>
+<td align="char" char=".">22,4</td>
+<td align="char" char=".">74,2</td>
+<td align="char" char=".">59,6</td>
+<td align="char" char=".">58 - 59,1</td>
+</tr>
+<tr>
+<td align="left">Bones/cartilages</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">0 - 14</td>
+<td align="char" char=".">1170,5</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">1,8</td>
+<td align="char" char=".">1,6</td>
+<td align="char" char=".">1,4 - 1,6</td>
+</tr>
+<tr>
+<td align="left">Skin melanoma</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">1,9</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">0 - 3,8</td>
+<td align="char" char=".">2664,5</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">3,2</td>
+<td align="char" char=".">3,1 - 3,4</td>
+</tr>
+<tr>
+<td align="left">Other MSN</td>
+<td align="char" char=".">1,7</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">10,2</td>
+<td align="char" char=".">0 - 24,8</td>
+<td align="char" char=".">20505,7</td>
+<td align="char" char=".">9,2</td>
+<td align="char" char=".">30,8</td>
+<td align="char" char=".">24,7</td>
+<td align="char" char=".">24,5 - 25,2</td>
+</tr>
+<tr>
+<td align="left">Connective/other ST</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">0 - 2,6</td>
+<td align="char" char=".">1528,1</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">1,9 - 2,1</td>
+</tr>
+<tr>
+<td align="left">Prostate</td>
+<td align="char" char=".">1,8</td>
+<td align="char" char=".">2,7</td>
+<td align="char" char=".">6,3</td>
+<td align="char" char=".">10,1</td>
+<td align="char" char=".">0 - 24,6</td>
+<td align="char" char=".">16839</td>
+<td align="char" char=".">7,5</td>
+<td align="char" char=".">25,4</td>
+<td align="char" char=".">20,1</td>
+<td align="char" char=".">20,5 - 21,1</td>
+</tr>
+<tr>
+<td align="left">Kidneys</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">11,2</td>
+<td align="char" char=".">12,4</td>
+<td align="char" char=".">0 - 28,9</td>
+<td align="char" char=".">8654,1</td>
+<td align="char" char=".">3,9</td>
+<td align="char" char=".">13</td>
+<td align="char" char=".">10,5</td>
+<td align="char" char=".">10,5 - 11</td>
+</tr>
+<tr>
+<td align="left">Urinary bladder</td>
+<td align="char" char=".">1,8</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">6,5</td>
+<td align="char" char=".">9,5</td>
+<td align="char" char=".">0 - 24,4</td>
+<td align="char" char=".">9911,3</td>
+<td align="char" char=".">4,5</td>
+<td align="char" char=".">14,9</td>
+<td align="char" char=".">11,9</td>
+<td align="char" char=".">11,7 - 12,2</td>
+</tr>
+<tr>
+<td align="left">Brain/CNS</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">1,7</td>
+<td align="char" char=".">3,9</td>
+<td align="char" char=".">3,4</td>
+<td align="char" char=".">0 - 8,9</td>
+<td align="char" char=".">3015,3</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">4 - 4,3</td>
+</tr>
+<tr>
+<td align="left">Thyroid gland</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">2,9</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">0 - 6,2</td>
+<td align="char" char=".">1191</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">1,8</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">1,4 - 1,6</td>
+</tr>
+<tr>
+<td align="left">Lymphoid/HT</td>
+<td align="char" char=".">3,8</td>
+<td align="char" char=".">6,3</td>
+<td align="char" char=".">11,8</td>
+<td align="char" char=".">10,3</td>
+<td align="char" char=".">0 - 21,8</td>
+<td align="char" char=".">10690,1</td>
+<td align="char" char=".">4,8</td>
+<td align="char" char=".">16,1</td>
+<td align="char" char=".">14,1</td>
+<td align="char" char=".">13,9 - 14,4</td>
+</tr>
+<tr>
+<td align="left">Other sites</td>
+<td align="char" char=".">4,1</td>
+<td align="char" char=".">6,5</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">14013,8</td>
+<td align="char" char=".">6,3</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left">All sites</td>
+<td align="char" char=".">63,3</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">214,5</td>
+<td align="char" char=".">277,3</td>
+<td align="char" char=".">185,2 - 378,4</td>
+<td align="char" char=".">221739,3</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">332,8</td>
+<td align="char" char=".">269</td>
+<td align="char" char=".">267,5 - 269,8</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Abbreviations:</p>
+<p>Rectum/RSJ/anus - Rectum/rectum-sigmoid junction/anus</p>
+<p>Other MSN - Other malignant skin neoplasm</p>
+<p>Connective/other ST - Connective/other soft tissues</p>
+<p>Lymphoid/HT - Lymphoid/hematopoietic tissues</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Appendix Table 2.</label>
+<caption><title>Average annual number of cases, percent, crude and age-standardized cancer incidence rates (ASIR) per 100,000 among women in Chukotka and Russian Federation, 1997-2010</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left" colspan="3">FEMALE</th>
+<th align="left" colspan="3">Chukotka</th>
+<th align="left" colspan="5">Russia</th>
+</tr>
+<tr>
+<th align="left"></th>
+<th align="left">cases/year</th>
+<th align="left">%</th>
+<th align="left">crude</th>
+<th align="left">ASIR</th>
+<th align="left">95% CI</th>
+<th align="left">cases/year</th>
+<th align="left">%</th>
+<th align="left">crude</th>
+<th align="left">ASIR</th>
+<th align="left">95% CI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Lips</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0 - 0</td>
+<td align="char" char=".">1063,0</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0,6 - 0,6</td>
+</tr>
+<tr>
+<td align="left">Tongue</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0 -1,3</td>
+<td align="char" char=".">535,0</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,4 - 0,5</td>
+</tr>
+<tr>
+<td align="left">Salivary glands</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">0 - 3,6</td>
+<td align="char" char=".">524,0</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,4 - 0,5</td>
+</tr>
+<tr>
+<td align="left">Other parts of oral cavity</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">1,5</td>
+<td align="char" char=".">2,0</td>
+<td align="char" char=".">0 - 5,9</td>
+<td align="char" char=".">677,4</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,5 - 0,6</td>
+</tr>
+<tr>
+<td align="left">Oropharynx</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0 - 1,3</td>
+<td align="char" char=".">195,2</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,2 - 0,2</td>
+</tr>
+<tr>
+<td align="left">Laryngopharynx</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0 - 0</td>
+<td align="char" char=".">107,2</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,1 - 0,1</td>
+</tr>
+<tr>
+<td align="left">Esophagus</td>
+<td align="char" char=".">1,5</td>
+<td align="char" char=".">2,9</td>
+<td align="char" char=".">5,4</td>
+<td align="char" char=".">9,3</td>
+<td align="char" char=".">0 - 25,2</td>
+<td align="char" char=".">1747,0</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">1 - 1,1</td>
+</tr>
+<tr>
+<td align="left">Stomach</td>
+<td align="char" char=".">2,9</td>
+<td align="char" char=".">5,6</td>
+<td align="char" char=".">10,7</td>
+<td align="char" char=".">12,3</td>
+<td align="char" char=".">0 - 26,1</td>
+<td align="char" char=".">19100,5</td>
+<td align="char" char=".">7,8</td>
+<td align="char" char=".">24,9</td>
+<td align="char" char=".">13,0</td>
+<td align="char" char=".">12,5 - 12,9</td>
+</tr>
+<tr>
+<td align="left">Colon</td>
+<td align="char" char=".">4,3</td>
+<td align="char" char=".">7,7</td>
+<td align="char" char=".">16,0</td>
+<td align="char" char=".">18,8</td>
+<td align="char" char=".">0 - 40,2</td>
+<td align="char" char=".">17046,5</td>
+<td align="char" char=".">6,9</td>
+<td align="char" char=".">22,3</td>
+<td align="char" char=".">11,7</td>
+<td align="char" char=".">11,6 - 12</td>
+</tr>
+<tr>
+<td align="left">Rectum/RSJ/anus</td>
+<td align="char" char=".">3,1</td>
+<td align="char" char=".">5,9</td>
+<td align="char" char=".">11,3</td>
+<td align="char" char=".">13,0</td>
+<td align="char" char=".">0 - 28,7</td>
+<td align="char" char=".">11803,3</td>
+<td align="char" char=".">4,8</td>
+<td align="char" char=".">15,4</td>
+<td align="char" char=".">8,4</td>
+<td align="char" char=".">8,3 - 8,6</td>
+</tr>
+<tr>
+<td align="left">Liver/bile ducts</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">1,9</td>
+<td align="char" char=".">3,4</td>
+<td align="char" char=".">0 - 9,3</td>
+<td align="char" char=".">2986,3</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">3,9</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">2 - 2,1</td>
+</tr>
+<tr>
+<td align="left">Pancreas</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">1,0</td>
+<td align="char" char=".">2,4</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">0 - 7,1</td>
+<td align="char" char=".">6644,2</td>
+<td align="char" char=".">2,7</td>
+<td align="char" char=".">8,7</td>
+<td align="char" char=".">4,4</td>
+<td align="char" char=".">4 - 4,2</td>
+</tr>
+<tr>
+<td align="left">Larynx</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">0 - 6,6</td>
+<td align="char" char=".">390,2</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,3 - 0,3</td>
+</tr>
+<tr>
+<td align="left">Lung/trachea/bronchi</td>
+<td align="char" char=".">4,9</td>
+<td align="char" char=".">9,1</td>
+<td align="char" char=".">18,6</td>
+<td align="char" char=".">24,9</td>
+<td align="char" char=".">1,9 - 51</td>
+<td align="char" char=".">10079,8</td>
+<td align="char" char=".">4,1</td>
+<td align="char" char=".">13,1</td>
+<td align="char" char=".">7,0</td>
+<td align="char" char=".">6,8 - 7,1</td>
+</tr>
+<tr>
+<td align="left">Bones/cartilages</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">0 - 2,5</td>
+<td align="char" char=".">923,7</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">1,0</td>
+<td align="char" char=".">0,9 - 1</td>
+</tr>
+<tr>
+<td align="left">Skin melanoma</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">3,6</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">0 - 5,5</td>
+<td align="char" char=".">4427,8</td>
+<td align="char" char=".">1,8</td>
+<td align="char" char=".">5,8</td>
+<td align="char" char=".">3,7</td>
+<td align="char" char=".">3,7 - 3,9</td>
+</tr>
+<tr>
+<td align="left">Other MSN</td>
+<td align="char" char=".">2,5</td>
+<td align="char" char=".">4,4</td>
+<td align="char" char=".">9,3</td>
+<td align="char" char=".">9,4</td>
+<td align="char" char=".">0 - 20</td>
+<td align="char" char=".">33018,8</td>
+<td align="char" char=".">13,3</td>
+<td align="char" char=".">43,1</td>
+<td align="char" char=".">21,8</td>
+<td align="char" char=".">21,7 - 22,2</td>
+</tr>
+<tr>
+<td align="left">Connective/other ST</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">0 - 4,5</td>
+<td align="char" char=".">1690,8</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">1,6</td>
+<td align="char" char=".">1,5 - 1,7</td>
+</tr>
+<tr>
+<td align="left">Breast</td>
+<td align="char" char=".">12,3</td>
+<td align="char" char=".">22,7</td>
+<td align="char" char=".">45,4</td>
+<td align="char" char=".">40,1</td>
+<td align="char" char=".">15 - 67,7</td>
+<td align="char" char=".">48852,3</td>
+<td align="char" char=".">19,7</td>
+<td align="char" char=".">63,8</td>
+<td align="char" char=".">40,6</td>
+<td align="char" char=".">40,7 - 41,5</td>
+</tr>
+<tr>
+<td align="left">Cervix uteri</td>
+<td align="char" char=".">4,9</td>
+<td align="char" char=".">9,1</td>
+<td align="char" char=".">18,3</td>
+<td align="char" char=".">17,4</td>
+<td align="char" char=".">0,1 - 36,4</td>
+<td align="char" char=".">12999,8</td>
+<td align="char" char=".">5,2</td>
+<td align="char" char=".">17,0</td>
+<td align="char" char=".">12,0</td>
+<td align="char" char=".">11,9 - 12,3</td>
+</tr>
+<tr>
+<td align="left">Corpus uteri</td>
+<td align="char" char=".">2,8</td>
+<td align="char" char=".">5,0</td>
+<td align="char" char=".">10,2</td>
+<td align="char" char=".">8,6</td>
+<td align="char" char=".">0 - 19,6</td>
+<td align="char" char=".">16964,5</td>
+<td align="char" char=".">6,8</td>
+<td align="char" char=".">22,1</td>
+<td align="char" char=".">13,9</td>
+<td align="char" char=".">13,8 - 14,3</td>
+</tr>
+<tr>
+<td align="left">Ovaries</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">3,9</td>
+<td align="char" char=".">7,4</td>
+<td align="char" char=".">9,2</td>
+<td align="char" char=".">0 - 23,5</td>
+<td align="char" char=".">12192,3</td>
+<td align="char" char=".">4,9</td>
+<td align="char" char=".">15,9</td>
+<td align="char" char=".">10,5</td>
+<td align="char" char=".">10,3 - 10,7</td>
+</tr>
+<tr>
+<td align="left">Kidneys</td>
+<td align="char" char=".">1,3</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">5,3</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">0 - 11,9</td>
+<td align="char" char=".">6818,3</td>
+<td align="char" char=".">2,7</td>
+<td align="char" char=".">8,9</td>
+<td align="char" char=".">5,5</td>
+<td align="char" char=".">5,5 - 5,8</td>
+</tr>
+<tr>
+<td align="left">Urinary bladder</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">2,0</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">0 - 6,9</td>
+<td align="char" char=".">2621,6</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">3,4</td>
+<td align="char" char=".">1,7</td>
+<td align="char" char=".">1,7 - 1,8</td>
+</tr>
+<tr>
+<td align="left">Brain/CNS</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">1,3</td>
+<td align="char" char=".">0 - 4,1</td>
+<td align="char" char=".">2841,3</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">3,7</td>
+<td align="char" char=".">3,1</td>
+<td align="char" char=".">3 - 3,2</td>
+</tr>
+<tr>
+<td align="left">Thyroid gland</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">3,9</td>
+<td align="char" char=".">8,2</td>
+<td align="char" char=".">5,7</td>
+<td align="char" char=".">0 - 13,3</td>
+<td align="char" char=".">6990,9</td>
+<td align="char" char=".">2,8</td>
+<td align="char" char=".">9,1</td>
+<td align="char" char=".">6,6</td>
+<td align="char" char=".">6,6 - 7</td>
+</tr>
+<tr>
+<td align="left">Lymphoid/HT</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">4,2</td>
+<td align="char" char=".">8,3</td>
+<td align="char" char=".">10,1</td>
+<td align="char" char=".">0 - 24,1</td>
+<td align="char" char=".">10997,6</td>
+<td align="char" char=".">4,4</td>
+<td align="char" char=".">14,4</td>
+<td align="char" char=".">10,4</td>
+<td align="char" char=".">10,2 - 10,7</td>
+</tr>
+<tr>
+<td align="left">Other sites</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">4,1</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0 - 0</td>
+<td align="char" char=".">13608,8</td>
+<td align="char" char=".">5,5</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">0,0</td>
+</tr>
+<tr>
+<td align="left">All sites</td>
+<td align="char" char=".">54,5</td>
+<td align="char" char=".">100,0</td>
+<td align="char" char=".">201,8</td>
+<td align="char" char=".">211,8</td>
+<td align="char" char=".">150,4 - 288,5</td>
+<td align="char" char=".">248091,9</td>
+<td align="char" char=".">100,0</td>
+<td align="char" char=".">323,7</td>
+<td align="char" char=".">192,5</td>
+<td align="char" char=".">192,9 - 194,6</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Abbreviations: see Appendix <xref ref-type="table" rid="t0001">Table 1</xref></p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Appendix Table 3.</label>
+<caption><title>Average annual number of deaths, percent, crude and age-standardized cancer mortality rates (ASMR) per 100,000 among men in Chukotka and Russian Federation, 1999-2010</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left" colspan="3">MALE</th>
+<th align="left" colspan="3">Chukotka</th>
+<th align="left" colspan="5">Russia</th>
+</tr>
+<tr>
+<th align="left"></th>
+<th align="left">deaths/year</th>
+<th align="left">%</th>
+<th align="left">crude</th>
+<th align="left">ASMR</th>
+<th align="left">95% CI</th>
+<th align="left">deaths/year</th>
+<th align="left">%</th>
+<th align="left">crude</th>
+<th align="left">ASMR</th>
+<th align="left">95% CI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Lips/oral cavity/pharynx</td>
+<td align="char" char=".">1,8</td>
+<td align="char" char=".">4,4</td>
+<td align="char" char=".">6,4</td>
+<td align="char" char=".">6,9</td>
+<td align="char" char=".">0 - 15,5</td>
+<td align="char" char=".">7103,9</td>
+<td align="char" char=".">4,5</td>
+<td align="char" char=".">10,7</td>
+<td align="char" char=".">8,6</td>
+<td align="char" char=".">8,4 - 8,8</td>
+</tr>
+<tr>
+<td align="left">Esophagus</td>
+<td align="char" char=".">3,1</td>
+<td align="char" char=".">7,3</td>
+<td align="char" char=".">10,2</td>
+<td align="char" char=".">13,2</td>
+<td align="char" char=".">0 - 29,8</td>
+<td align="char" char=".">5247,5</td>
+<td align="char" char=".">3,3</td>
+<td align="char" char=".">7,9</td>
+<td align="char" char=".">6,3</td>
+<td align="char" char=".">6,2 - 6,5</td>
+</tr>
+<tr>
+<td align="left">Stomach</td>
+<td align="char" char=".">5,4</td>
+<td align="char" char=".">13,3</td>
+<td align="char" char=".">18,7</td>
+<td align="char" char=".">41,3</td>
+<td align="char" char=".">0 - 85,3</td>
+<td align="char" char=".">22389,5</td>
+<td align="char" char=".">14,3</td>
+<td align="char" char=".">33,7</td>
+<td align="char" char=".">26,6</td>
+<td align="char" char=".">26,2 - 27</td>
+</tr>
+<tr>
+<td align="left">Small intestine</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0 - 0,6</td>
+<td align="char" char=".">519,3</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0,6 - 0,7</td>
+</tr>
+<tr>
+<td align="left">Colon</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">7,1</td>
+<td align="char" char=".">11,2</td>
+<td align="char" char=".">0 - 28,6</td>
+<td align="char" char=".">8255,9</td>
+<td align="char" char=".">5,3</td>
+<td align="char" char=".">12,4</td>
+<td align="char" char=".">9,8</td>
+<td align="char" char=".">9,6 - 10</td>
+</tr>
+<tr>
+<td align="left">Rectum/RS J/anus</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">5,3</td>
+<td align="char" char=".">7,7</td>
+<td align="char" char=".">9,7</td>
+<td align="char" char=".">0 - 24,1</td>
+<td align="char" char=".">8014</td>
+<td align="char" char=".">5,1</td>
+<td align="char" char=".">12,1</td>
+<td align="char" char=".">9,5</td>
+<td align="char" char=".">9,3 - 9,7</td>
+</tr>
+<tr>
+<td align="left">Liver/bile ducts</td>
+<td align="char" char=".">2,5</td>
+<td align="char" char=".">6,1</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">11,3</td>
+<td align="char" char=".">0 - 27</td>
+<td align="char" char=".">4636,5</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">5,6</td>
+<td align="char" char=".">5,4 - 5,7</td>
+</tr>
+<tr>
+<td align="left">Pancreas</td>
+<td align="char" char=".">1,5</td>
+<td align="char" char=".">3,6</td>
+<td align="char" char=".">5,1</td>
+<td align="char" char=".">8,2</td>
+<td align="char" char=".">0 - 21,5</td>
+<td align="char" char=".">7158,5</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">10,8</td>
+<td align="char" char=".">8,6</td>
+<td align="char" char=".">8,3 - 8,8</td>
+</tr>
+<tr>
+<td align="left">Other digestive organs</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0 - 1</td>
+<td align="char" char=".">1536,3</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">1,8</td>
+<td align="char" char=".">1,7 - 1,9</td>
+</tr>
+<tr>
+<td align="left">Larynx</td>
+<td align="char" char=".">1,5</td>
+<td align="char" char=".">3,6</td>
+<td align="char" char=".">4,9</td>
+<td align="char" char=".">6,4</td>
+<td align="char" char=".">0 - 15,2</td>
+<td align="char" char=".">4914,5</td>
+<td align="char" char=".">3,1</td>
+<td align="char" char=".">7,4</td>
+<td align="char" char=".">5,9</td>
+<td align="char" char=".">5,7 - 6,1</td>
+</tr>
+<tr>
+<td align="left">Lung/trachea/bronchi</td>
+<td align="char" char=".">13,1</td>
+<td align="char" char=".">32</td>
+<td align="char" char=".">45,3</td>
+<td align="char" char=".">61,4</td>
+<td align="char" char=".">17,9 - 97,8</td>
+<td align="char" char=".">45412,6</td>
+<td align="char" char=".">28,9</td>
+<td align="char" char=".">68,3</td>
+<td align="char" char=".">54,2</td>
+<td align="char" char=".">53,7 - 54,7</td>
+</tr>
+<tr>
+<td align="left">Other respiratory organs</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0 - 2</td>
+<td align="char" char=".">1064,7</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">1,6</td>
+<td align="char" char=".">1,3</td>
+<td align="char" char=".">1,2 - 1,4</td>
+</tr>
+<tr>
+<td align="left">Bones/cartilages</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">0 - 2,9</td>
+<td align="char" char=".">1121,5</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">1,7</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">1,3 - 1,5</td>
+</tr>
+<tr>
+<td align="left">Skin melanoma</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">1,3</td>
+<td align="char" char=".">0 - 3,9</td>
+<td align="char" char=".">1335,5</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">1,6</td>
+<td align="char" char=".">1,5 - 1,7</td>
+</tr>
+<tr>
+<td align="left">Other MSN</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0 - 0</td>
+<td align="char" char=".">757,7</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">0,8 - 1</td>
+</tr>
+<tr>
+<td align="left">Connective/other ST</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">1,6</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">1,7</td>
+<td align="char" char=".">0 - 4,9</td>
+<td align="char" char=".">1451,3</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">1,8</td>
+<td align="char" char=".">1,7 - 1,9</td>
+</tr>
+<tr>
+<td align="left">Prostate</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">0 - 7</td>
+<td align="char" char=".">8248,6</td>
+<td align="char" char=".">5,3</td>
+<td align="char" char=".">12,4</td>
+<td align="char" char=".">9,8</td>
+<td align="char" char=".">9,6 - 10</td>
+</tr>
+<tr>
+<td align="left">Other male genital organs</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">1,3</td>
+<td align="char" char=".">0 - 3</td>
+<td align="char" char=".">710,9</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">0,8 - 0,9</td>
+</tr>
+<tr>
+<td align="left">Kidneys</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">2,7</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">0 - 12,9</td>
+<td align="char" char=".">4841,1</td>
+<td align="char" char=".">3,1</td>
+<td align="char" char=".">7,3</td>
+<td align="char" char=".">5,8</td>
+<td align="char" char=".">5,7 - 6</td>
+</tr>
+<tr>
+<td align="left">Urinary bladder</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">2,4</td>
+<td align="char" char=".">3,5</td>
+<td align="char" char=".">3,7</td>
+<td align="char" char=".">0 - 7,7</td>
+<td align="char" char=".">5628,7</td>
+<td align="char" char=".">3,6</td>
+<td align="char" char=".">8,5</td>
+<td align="char" char=".">6,7</td>
+<td align="char" char=".">6,5 - 6,9</td>
+</tr>
+<tr>
+<td align="left">Other urinary organs</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0 - 0</td>
+<td align="char" char=".">355,5</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,4 - 0,5</td>
+</tr>
+<tr>
+<td align="left">Brain/CNS</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">3,2</td>
+<td align="char" char=".">2,4</td>
+<td align="char" char=".">0 - 5,7</td>
+<td align="char" char=".">3098,8</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">4,7</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">3,8 - 4,1</td>
+</tr>
+<tr>
+<td align="left">Lymphoid/HT</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">3,2</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">0 - 11,5</td>
+<td align="char" char=".">7266,6</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">10,9</td>
+<td align="char" char=".">9,1</td>
+<td align="char" char=".">8,9 - 9,4</td>
+</tr>
+<tr>
+<td align="left">Other sites</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">1,8</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">5828,6</td>
+<td align="char" char=".">3,7</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left">All sites</td>
+<td align="char" char=".">40,9</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">141,1</td>
+<td align="char" char=".">199,8</td>
+<td align="char" char=".">113,5 - 286,1</td>
+<td align="char" char=".">156898</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">236</td>
+<td align="char" char=".">188,3</td>
+<td align="char" char=".">187,3 - 189,2</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Abbreviations: see Appendix <xref ref-type="table" rid="t0001">Table 1</xref></p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Appendix Table 4.</label>
+<caption><title>Average annual number of deaths, percent, crude and age-standardized cancer mortality rates (ASMR) per 100,000 among women in Chukotka and Russian Federation, 1999-2010</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left" colspan="3">FEMALE</th>
+<th align="left" colspan="3">Chukotka</th>
+<th align="left" colspan="5">Russia</th>
+</tr>
+<tr>
+<th align="left"></th>
+<th align="left">deaths/year</th>
+<th align="left">%</th>
+<th align="left">crude</th>
+<th align="left">ASMR</th>
+<th align="left">95% CI</th>
+<th align="left">deaths/year</th>
+<th align="left">%</th>
+<th align="left">crude</th>
+<th align="left">ASMR</th>
+<th align="left">95% CI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Lips/oral cavity/pharynx</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0 - 2</td>
+<td align="char" char=".">1563,2</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">1,1 - 1,2</td>
+</tr>
+<tr>
+<td align="left">Esophagus</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">5,5</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">7,8</td>
+<td align="char" char=".">0 - 19,6</td>
+<td align="char" char=".">1569,3</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">0,9 - 1</td>
+</tr>
+<tr>
+<td align="left">Stomach</td>
+<td align="char" char=".">2,9</td>
+<td align="char" char=".">11,2</td>
+<td align="char" char=".">10,7</td>
+<td align="char" char=".">13,4</td>
+<td align="char" char=".">0 - 30,2</td>
+<td align="char" char=".">16772,4</td>
+<td align="char" char=".">12,7</td>
+<td align="char" char=".">21,9</td>
+<td align="char" char=".">10,9</td>
+<td align="char" char=".">10,7 - 11,1</td>
+</tr>
+<tr>
+<td align="left">Small intestine</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0 - 3</td>
+<td align="char" char=".">612,2</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,4 - 0,4</td>
+</tr>
+<tr>
+<td align="left">Colon</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">10,4</td>
+<td align="char" char=".">9,8</td>
+<td align="char" char=".">14,7</td>
+<td align="char" char=".">0 - 31,9</td>
+<td align="char" char=".">11745,1</td>
+<td align="char" char=".">8,9</td>
+<td align="char" char=".">15,4</td>
+<td align="char" char=".">7,4</td>
+<td align="char" char=".">7,2 - 7,5</td>
+</tr>
+<tr>
+<td align="left">Rectum/RS J/anus</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">3,6</td>
+<td align="char" char=".">4,1</td>
+<td align="char" char=".">0 - 11</td>
+<td align="char" char=".">8422,8</td>
+<td align="char" char=".">6,4</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">5,4</td>
+<td align="char" char=".">5,3 - 5,6</td>
+</tr>
+<tr>
+<td align="left">Liver/bile ducts</td>
+<td align="char" char=".">0,9</td>
+<td align="char" char=".">3,7</td>
+<td align="char" char=".">3,4</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">0 - 9,9</td>
+<td align="char" char=".">3613,7</td>
+<td align="char" char=".">2,7</td>
+<td align="char" char=".">4,7</td>
+<td align="char" char=".">2,4</td>
+<td align="char" char=".">2,3 - 2,5</td>
+</tr>
+<tr>
+<td align="left">Pancreas</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">3,3</td>
+<td align="char" char=".">0 - 8,5</td>
+<td align="char" char=".">6834</td>
+<td align="char" char=".">5,2</td>
+<td align="char" char=".">8,9</td>
+<td align="char" char=".">4,4</td>
+<td align="char" char=".">4,3 - 4,5</td>
+</tr>
+<tr>
+<td align="left">Other digestive organs</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1,6</td>
+<td align="char" char=".">0 - 4,7</td>
+<td align="char" char=".">2691,8</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">3,5</td>
+<td align="char" char=".">1,7</td>
+<td align="char" char=".">1,6 - 1,8</td>
+</tr>
+<tr>
+<td align="left">Larynx</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0 - 1,9</td>
+<td align="char" char=".">239,5</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,2 - 0,2</td>
+</tr>
+<tr>
+<td align="left">Lung/trachea/bronchi</td>
+<td align="char" char=".">5,5</td>
+<td align="char" char=".">21,1</td>
+<td align="char" char=".">21</td>
+<td align="char" char=".">28,8</td>
+<td align="char" char=".">2,9 - 49,1</td>
+<td align="char" char=".">8555,2</td>
+<td align="char" char=".">6,5</td>
+<td align="char" char=".">11,2</td>
+<td align="char" char=".">5,7</td>
+<td align="char" char=".">5,6 - 5,8</td>
+</tr>
+<tr>
+<td align="left">Other respiratory organs</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0 - 2,2</td>
+<td align="char" char=".">597,3</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,4 - 0,5</td>
+</tr>
+<tr>
+<td align="left">Bones/cartilages</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0 - 1,9</td>
+<td align="char" char=".">819,2</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0,6 - 0,8</td>
+</tr>
+<tr>
+<td align="left">Skin melanoma</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">1,6</td>
+<td align="char" char=".">1,7</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0 - 2,9</td>
+<td align="char" char=".">1616,1</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">1,2 - 1,3</td>
+</tr>
+<tr>
+<td align="left">Other MSN</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">0 - 3,6</td>
+<td align="char" char=".">930,8</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0,5 - 0,6</td>
+</tr>
+<tr>
+<td align="left">Connective/other ST</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">0 - 4,1</td>
+<td align="char" char=".">1605,9</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">1,3</td>
+<td align="char" char=".">1,2 - 1,4</td>
+</tr>
+<tr>
+<td align="left">Breast</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">11,6</td>
+<td align="char" char=".">11,6</td>
+<td align="char" char=".">12,6</td>
+<td align="char" char=".">0 - 27,5</td>
+<td align="char" char=".">22467,4</td>
+<td align="char" char=".">17</td>
+<td align="char" char=".">29,3</td>
+<td align="char" char=".">17,2</td>
+<td align="char" char=".">17 - 17,4</td>
+</tr>
+<tr>
+<td align="left">Cervix uteri</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">4,3</td>
+<td align="char" char=".">4,3</td>
+<td align="char" char=".">5,7</td>
+<td align="char" char=".">0 - 14,7</td>
+<td align="char" char=".">6156,8</td>
+<td align="char" char=".">4,7</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">5,1</td>
+<td align="char" char=".">4,9 - 5,2</td>
+</tr>
+<tr>
+<td align="left">Corpus uteri</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">4,4</td>
+<td align="char" char=".">4,5</td>
+<td align="char" char=".">5,1</td>
+<td align="char" char=".">0 - 12,3</td>
+<td align="char" char=".">6236,4</td>
+<td align="char" char=".">4,7</td>
+<td align="char" char=".">8,1</td>
+<td align="char" char=".">4,4</td>
+<td align="char" char=".">4,3 - 4,5</td>
+</tr>
+<tr>
+<td align="left">Ovaries</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">2,7</td>
+<td align="char" char=".">6,3</td>
+<td align="char" char=".">0 - 18</td>
+<td align="char" char=".">7429,2</td>
+<td align="char" char=".">5,6</td>
+<td align="char" char=".">9,7</td>
+<td align="char" char=".">5,7</td>
+<td align="char" char=".">5,6 - 5,9</td>
+</tr>
+<tr>
+<td align="left">Kidneys</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">1,9</td>
+<td align="char" char=".">0 - 5,1</td>
+<td align="char" char=".">3035</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">2 - 2,2</td>
+</tr>
+<tr>
+<td align="left">Urinary bladder</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">1,5</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">0 - 6,5</td>
+<td align="char" char=".">1390,6</td>
+<td align="char" char=".">1,1</td>
+<td align="char" char=".">1,8</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">0,7 - 0,8</td>
+</tr>
+<tr>
+<td align="left">Other urinary organs</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">195,3</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,1</td>
+<td align="char" char=".">0,1 - 0,2</td>
+</tr>
+<tr>
+<td align="left">Brain/CNS</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">2,3</td>
+<td align="char" char=".">1,6</td>
+<td align="char" char=".">0 - 4,7</td>
+<td align="char" char=".">2885,1</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">3,8</td>
+<td align="char" char=".">2,8</td>
+<td align="char" char=".">2,7 - 2,9</td>
+</tr>
+<tr>
+<td align="left">Lymphoid/HT</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">2,8</td>
+<td align="char" char=".">2,8</td>
+<td align="char" char=".">4,4</td>
+<td align="char" char=".">0 - 11,2</td>
+<td align="char" char=".">7087,3</td>
+<td align="char" char=".">5,4</td>
+<td align="char" char=".">9,2</td>
+<td align="char" char=".">5,8</td>
+<td align="char" char=".">5,7 - 6</td>
+</tr>
+<tr>
+<td align="left">Other sites</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">3,3</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7097,4</td>
+<td align="char" char=".">5,4</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left">All sites</td>
+<td align="char" char=".">25,6</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">97</td>
+<td align="char" char=".">129</td>
+<td align="char" char=".">69,6 - 188,5</td>
+<td align="char" char=".">132168,8</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">172,6</td>
+<td align="char" char=".">93,5</td>
+<td align="char" char=".">92,9 - 94</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Abbreviations: see Appendix <xref ref-type="table" rid="t0001">Table 1</xref></p>
+<p>The ASMR among Chukotka men was 200 per 100,000 (95&#x0025; CI: 114, 286), compared to 129 per 100,000 (95&#x0025; CI: 70, 189) among women. In the whole of Russia, the ASMR among men was 188 per 100,000 (95&#x0025; CI: 187.3, 189.2), considerably higher than among women, with a rate of 93 per 100,000 (95&#x0025; CI: 92.9, 94.0).</p>
+<p>For both incidence and mortality, the differences between Chukotka and Russia are not statistically significant, taking into consideration the small number of cases in Chukotka and the wide confidence intervals associated with its rates.</p>
+<p>The top 5 ranking cancers in terms of incidence and mortality among men and women in either Chukotka or Russia are shown in <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<table-wrap id="t0005" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Top 5 ranking cancers in Chukotka and Russia, 1997-2010</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left" colspan="5">Incidence</th>
+<th align="left" colspan="5">Mortality</th>
+</tr>
+<tr>
+<th align="left"></th>
+<th align="left" colspan="2">Chukotka</th>
+<th align="left" colspan="2">Russia</th>
+<th align="left"></th>
+<th align="left" colspan="2">Chukotka</th>
+<th align="left" colspan="2">Russia</th>
+</tr>
+<tr>
+<th align="left">Site</th>
+<th align="left">Percent</th>
+<th align="left">Rank</th>
+<th align="left">Percent</th>
+<th align="left">Rank</th>
+<th align="left">Site</th>
+<th align="left">Percent</th>
+<th align="left">Rank</th>
+<th align="left">Percent</th>
+<th align="left">Rank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Male</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Male</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Lung/trachea/bronchi</td>
+<td align="char" char=".">26.3</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">22.4</td>
+<td align="char" char=".">1</td>
+<td align="left">Lung/trachea/bronchi</td>
+<td align="char" char=".">32.0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">28.9</td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left">Stomach</td>
+<td align="char" char=".">12.1</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">11.4</td>
+<td align="char" char=".">2</td>
+<td align="left">Stomach</td>
+<td align="char" char=".">13.3</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">14.3</td>
+<td align="char" char=".">2</td>
+</tr>
+<tr>
+<td align="left">Lymphoid/HT</td>
+<td align="char" char=".">6.3</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">4.8</td>
+<td align="char" char=".">5</td>
+<td align="left">Esophagus</td>
+<td align="char" char=".">7.3</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">3.3</td>
+<td align="char" char=".">10</td>
+</tr>
+<tr>
+<td align="left">Esophagus</td>
+<td align="char" char=".">5.8</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">2.6</td>
+<td align="char" char=".">11</td>
+<td align="left">liver/bile ducts</td>
+<td align="char" char=".">6.1</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">3.0</td>
+<td align="char" char=".">13</td>
+</tr>
+<tr>
+<td align="left">Rectum/RS/anus</td>
+<td align="char" char=".">5.4</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4.6</td>
+<td align="char" char=".">6</td>
+<td align="left">Rectum/RS/anus</td>
+<td align="char" char=".">5.3</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">5.1</td>
+<td align="char" char=".">5</td>
+</tr>
+<tr>
+<td align="left">Colon</td>
+<td align="char" char=".">4.5</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">5.3</td>
+<td align="char" char=".">4</td>
+<td align="left">Colon</td>
+<td align="char" char=".">5.0</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">5.3</td>
+<td align="char" char=".">3</td>
+</tr>
+<tr>
+<td align="left">Prostate</td>
+<td align="char" char=".">2.7</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">7.5</td>
+<td align="char" char=".">3</td>
+<td align="left">Prostate</td>
+<td align="char" char=".">1.4</td>
+<td align="char" char=".">15</td>
+<td align="char" char=".">5.3</td>
+<td align="char" char=".">4</td>
+</tr>
+<tr>
+<td align="left">Female</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Female</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Breast</td>
+<td align="char" char=".">22.7</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">19.7</td>
+<td align="char" char=".">1</td>
+<td align="left">Lung/trachea/bronchi</td>
+<td align="char" char=".">21.1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">6.5</td>
+<td align="char" char=".">4</td>
+</tr>
+<tr>
+<td align="left">Lung/trachea/bronchi</td>
+<td align="char" char=".">9.1</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">4.1</td>
+<td align="char" char=".">8</td>
+<td align="left">Breast</td>
+<td align="char" char=".">11.6</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">17.0</td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left">Cervix</td>
+<td align="char" char=".">9.1</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">5.2</td>
+<td align="char" char=".">5</td>
+<td align="left">Stomach</td>
+<td align="char" char=".">11.2</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">12.7</td>
+<td align="char" char=".">2</td>
+</tr>
+<tr>
+<td align="left">Colon</td>
+<td align="char" char=".">7.7</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">6.9</td>
+<td align="char" char=".">3</td>
+<td align="left">Colon</td>
+<td align="char" char=".">10.4</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">8.9</td>
+<td align="char" char=".">3</td>
+</tr>
+<tr>
+<td align="left">Rectum/RS/anus</td>
+<td align="char" char=".">5.9</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4.8</td>
+<td align="char" char=".">7</td>
+<td align="left">Esophagus</td>
+<td align="char" char=".">5.5</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">1.2</td>
+<td align="char" char=".">17</td>
+</tr>
+<tr>
+<td align="left">Stomach</td>
+<td align="char" char=".">5.6</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">7.8</td>
+<td align="char" char=".">2</td>
+<td align="left">Rectum/RS/anus</td>
+<td align="char" char=".">4.0</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">6.4</td>
+<td align="char" char=".">5</td>
+</tr>
+<tr>
+<td align="left">Uterus</td>
+<td align="char" char=".">5.0</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">6.8</td>
+<td align="char" char=".">4</td>
+<td align="left">Uterus</td>
+<td align="char" char=".">4.4</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">4.7</td>
+<td align="char" char=".">9</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Among men, cancer of lung/trachea/bronchi and cancer of the stomach, whether in terms of incidence or mortality, are predominating in both Chukotka and Russia. Eosphageal cancer is common in Chukotka but not in Russia, whereas prostate cancer is common in Russia but not in Chukotka.</p>
+<p>Among women, breast cancer is either the commonest or second commonest cancer in terms of incidence or mortality in both Chukotka and Russia. Cancer of the lung/trachea/bronchi ranks higher in Chukotka than in Russia.</p>
+<p>The rate of cancer incidence for all sites combined during the 13-year period was relatively stable in Russia (<xref ref-type="fig" rid="f0001">Fig.1</xref>), while in Chukotka it has increased by 80&#x0025; among men between the 1997-2002 and 2003-2010 periods, and by 150&#x0025; among women between the two periods.</p>
+<fig id="f0001"><label>Fig. 1.</label>
+<caption><title>Age-standardized incidence rates (ASIR per 100,000) of cancer (all sites combined) among men and women in Chukotka and Russian Federation, 1997-2010.</title></caption>
+<graphic xlink:href="20470-79873-1-LE_F0001.jpg"/>
+</fig>
+<p>For mortality, the rate for all sites combined has also remained stable in Russia, but showed an 85&#x0025; increase among men and a doubling among women comparing the 1999-2002 and 2003-2010 periods (<xref ref-type="fig" rid="f0002">Fig.2</xref>).</p>
+<fig id="f0002"><label>Fig. 2.</label>
+<caption><title>Age-standardized mortality rates (ASMR per 100,000) of cancer (all sites combined) among men and women in Chukotka and Russian Federation, 1999-2010.</title></caption>
+<graphic xlink:href="20470-79873-1-LE_F0002.jpg"/>
+</fig>
+<p>In terms of individual cancer sites, no single site stands out as having changed significantly during the study period in Russia. In Chukotka there has been a substantial increase among both men and women in the rates of some cancers between the two periods: colon among women (by 150&#x0025;) and rectum/rectosigmoid/anus among men (by 170&#x0025;).</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>This paper presents epidemiological data on cancer in one of Russia&#x2019;s most remote Arctic regions which have not been previously available in English publications outside Russia. They provide a basis for comparative studies across circumpolar regions and countries.</p>
+<p>Cancer mortality is often used as a proxy for incidence if the latter is not available. Both are available for Chukotka and Russia. Mortality is a function of both incidence and survival, which depends on the access to and quality of health care.</p>
+<p>With its small population, cancer rates in Chukotka tend to be highly unstable and fluctuate widely from year to year. Even when aggregated over a decade or more years, only broad conclusions regarding patterns and trends can be made regarding some of the commonest cancer sites, or with all sites combined.</p>
+<p>Chukotka experienced substantial social and economic dislocations during the period under study (see Dudarev et al, in this Special Issue). Such changes could conceivably affect risk factor distribution and the quality of medical care &#x2013; which in turn affects not only survival, but also detection - and thus the cancer morality and incidence rates. There is also a major re-distribution of the population, substantially increasing the proportion of indigenous people within the total regional population due to out-migration of non-indigenous people. The epidemiology of cancer among Chukotka natives is the subject of a companion paper in this Special Issue.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><collab>Malignant neoplasms in Russia in 1997 (incidence and mortality)</collab>. <person-group person-group-type="author"><string-name><surname>Chissov</surname> <given-names>VI</given-names></string-name>, <string-name><surname>Starinsky</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Remennik</surname> <given-names>LV</given-names></string-name></person-group>, eds. <person-group person-group-type="editor"><string-name><surname>Moscow</surname>, <given-names>P.A.</given-names></string-name></person-group> <source>Hertzen Research Institute of Oncology</source>, <year>1999</year>. <volume>288</volume> p. [Statistical collection in Russian].</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><collab>Malignant neoplasms in Russia in 1999 (incidence and mortality)</collab>. <person-group person-group-type="author"><string-name><surname>Chissov</surname> <given-names>VI</given-names></string-name>, <string-name><surname>Starinsky</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Remennik</surname> <given-names>LV</given-names></string-name></person-group>, eds. <person-group person-group-type="editor"><string-name><surname>Moscow</surname>, <given-names>P.A.</given-names></string-name></person-group> <source>Hertzen Research Institute of Oncology named after Herzen P.A.</source>, <year>2000</year>. <volume>264</volume> p. [Statistical collection in Russian].</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><collab>Malignant neoplasms in Russia in 2000 (incidence and mortality)</collab>. <person-group person-group-type="author"><string-name><surname>Chissov</surname> <given-names>VI</given-names></string-name>, <string-name><surname>Starinsky</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Remennik</surname> <given-names>LV</given-names></string-name></person-group>, eds. <person-group person-group-type="editor"><string-name><surname>Moscow</surname>, <given-names>P.A.</given-names></string-name></person-group> <source>Hertzen Research Institute of Oncology named after Herzen P.A.</source>, <year>2002</year>. <volume>268</volume> p. [Statistical collection in Russian].</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><collab>Malignant neoplasms in Russia in 2001 (incidence and mortality)</collab>. <person-group person-group-type="author"><string-name><surname>Chissov</surname> <given-names>VI</given-names></string-name>, <string-name><surname>Starinsky</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Petrova</surname> <given-names>GV</given-names></string-name></person-group>, eds. <person-group person-group-type="editor"><string-name><surname>Moscow</surname>: <given-names>P.A.</given-names></string-name></person-group> <source>Hertzen Research Institute of Oncology</source>, <year>2003</year>. <volume>240</volume> p. [Statistical collection in Russian].</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><collab>Malignant neoplasms in Russia in 2003 (incidence and mortality)</collab>. <person-group person-group-type="author"><string-name><surname>Chissov</surname> <given-names>VI</given-names></string-name>, <string-name><surname>Starinsky</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Petrova</surname> <given-names>GV</given-names></string-name></person-group>, eds. <person-group person-group-type="editor"><string-name><surname>Moscow</surname>, <given-names>P.A.</given-names></string-name></person-group> <source>Hertzen Research Institute of Oncology</source>, <year>2005</year>. <volume>256</volume> p. [Statistical collection in Russian].</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><collab>Malignant neoplasms in Russia in 2004 (incidence and mortality)</collab>. <person-group person-group-type="author"><string-name><surname>Chissov</surname> <given-names>VI</given-names></string-name>, <string-name><surname>Starinsky</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Petrova</surname> <given-names>GV</given-names></string-name></person-group>, eds. <person-group person-group-type="editor"><string-name><surname>Moscow</surname>, <given-names>P.A.</given-names></string-name></person-group> <source>Hertzen Research Institute of Oncology</source>, <year>2006</year>. <volume>248</volume> p. [Statistical collection in Russian].</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><collab>Malignant neoplasms in Russia in 2005 (incidence and mortality)</collab>. <person-group person-group-type="author"><string-name><surname>Chissov</surname> <given-names>VI</given-names></string-name>, <string-name><surname>Starinsky</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Petrova</surname> <given-names>GV</given-names></string-name></person-group>, eds. <person-group person-group-type="editor"><string-name><surname>Moscow</surname>, <given-names>P.A.</given-names></string-name></person-group> <source>Hertzen Research Institute of Oncology</source>, <year>2007</year>. <volume>252</volume> p. [Statistical collection in Russian].</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><collab>Malignant neoplasms in Russia in 2006 (incidence and mortality)</collab>. <person-group person-group-type="author"><string-name><surname>Chissov</surname> <given-names>VI</given-names></string-name>, <string-name><surname>Starinsky</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Petrova</surname> <given-names>GV</given-names></string-name></person-group>, eds. <person-group person-group-type="editor"><string-name><surname>Moscow</surname>, <given-names>P.A.</given-names></string-name></person-group> <source>Hertzen Research Institute of Oncology</source>, <year>2008</year>. <volume>248</volume> p. [Statistical collection in Russian].</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><collab>Malignant neoplasms in Russia in 2007 (incidence and mortality)</collab>. <person-group person-group-type="author"><string-name><surname>Chissov</surname> <given-names>VI</given-names></string-name>, <string-name><surname>Starinsky</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Petrova</surname> <given-names>GV</given-names></string-name></person-group>, eds. <person-group person-group-type="editor"><string-name><surname>Moscow</surname>, <given-names>P.A.</given-names></string-name></person-group> <source>Hertzen Research Institute of Oncology</source>, <year>2009</year>. <volume>244</volume> p. [Statistical collection in Russian].</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><collab>Malignant neoplasms in Russia in 2009 (incidence and mortality)</collab>. <person-group person-group-type="author"><string-name><surname>Chissov</surname> <given-names>VI</given-names></string-name>, <string-name><surname>Starinsky</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Petrova</surname> <given-names>GV</given-names></string-name></person-group>, eds. <person-group person-group-type="editor"><string-name><surname>Moscow</surname>, <given-names>P.A.</given-names></string-name></person-group> <source>Hertzen Research Institute of Oncology</source>, <year>2011</year>. <volume>260</volume> p. [Statistical collection in Russian].</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><collab>11. Malignant neoplasms in Russia in 2010 (incidence and mortality)</collab>. <person-group person-group-type="author"><string-name><surname>Chissov</surname> <given-names>VI</given-names></string-name>, <string-name><surname>Starinsky</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Petrova</surname> <given-names>GV</given-names></string-name></person-group>, eds. <person-group person-group-type="editor"><string-name><surname>Moscow</surname>, <given-names>P.A.</given-names></string-name></person-group> <source>Hertzen Research Institute of Oncology</source>, <year>2012</year>. <volume>260</volume> p. [Statistical collection in Russian].</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Parkin</surname> <given-names>DM</given-names></string-name>, <string-name><surname>Whelan</surname> <given-names>SL</given-names></string-name>, <string-name><surname>Ferlay</surname> <given-names>J</given-names></string-name>, <string-name><surname>Teppo</surname> <given-names>L</given-names></string-name>, <string-name><surname>Thomas</surname> <given-names>DB</given-names></string-name></person-group>, eds. <article-title>Cancer Incidence in Five Continents</article-title>, vol. <volume>8</volume>. <source>Lyon: International Agency for Research on Cancer</source>; <year>2002</year>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

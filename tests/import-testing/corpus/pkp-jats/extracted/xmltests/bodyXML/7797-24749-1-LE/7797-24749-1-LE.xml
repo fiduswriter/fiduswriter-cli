@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">7797-24749-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>School trip photomarathons: Engaging primary school visitors using a topic focused photo competition</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Collins</surname>
+<given-names initials="T.">Trevor</given-names>
+</name>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Joiner</surname>
+<given-names initials="R.">Richard</given-names>
+</name>
+<xref ref-type="corresp" rid="an0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>White</surname>
+<given-names initials="A.">Alice</given-names>
+</name>
+<xref ref-type="corresp" rid="an0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Braidley</surname>
+<given-names initials="A.">Lindsey</given-names>
+</name>
+<xref ref-type="corresp" rid="an0004"/>
+</contrib>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Trevor Collins email: <email>t.d.collins@open.ac.uk</email></corresp>
+<corresp id="an0002">Richard Joiner email: <email>r.joiner@bath.ac.uk</email></corresp>
+<corresp id="an0003">Alice email: <email>aw333@bath.ac.uk</email></corresp>
+<corresp id="an0004">Lindsey Braidley email: <email>lindsey_braidley@bathnes.gov.uk</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>The aim of this study was to explore the potential of photomarathons as a fun and engaging way to support students making connections between what they learn during a museum visit and what they learn in school or other contexts. Sixty primary school pupils aged between six and eleven took part in a photomarathon activity during their trip to the Roman Baths. The children were split into three groups. During their visit each group undertook three one-hour activities, namely: a photomarathon, a hands-on artefact exploration activity with a museum education officer, and a school-group handheld audio tour. For the photomarathon activity the children worked in subgroups of three and, for 15 to 20 minutes, took photos on three themes around the museum. At the end of the available time the children submitted a set of photos, one photo for each theme. Photo galleries for each theme were then generated and made available on a website for the pupils. The students voted for the best photo in each theme gallery, and a small prize was awarded to the members of each team that took the winning photo. A week after the visit the children were asked a number of questions concerning their visit. The photomarathon was spontaneously mentioned by 41% (23/56) of the children as the best activity in their visit to the Roman Baths, which was more than any other activity they engaged in during the visit. Overall, of the three activities the children liked the photomarathon the best. There were no age differences in how engaging the children found the photomarathon activity and all children regardless of age were able to take photographs.</p>
+</abstract>
+<counts>
+<fig-count count="6"/>
+<table-count count="1"/>
+<ref-count count="20"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Photomarathons are a timed competition in which a group of photographers are given a set of themes to take photos on. At the end of the available time (typically around 12 hours) each entrant submits a set of photos, one photo for each theme in the given order. The judges then choose the best photos and award prizes.</p>
+<p>As a school trip activity, a photomarathon can be completed within an hour (including the judging and prize giving). The visiting group of pupils are first introduced to the rules of the competition and the judging process; they are then given cameras and three or four curriculum-related topics to take photos on. After a set time limit (typically 15 to 20 minutes) the pupils return to upload their photos and vote for their favourite within each topic category. By using topics provided prior to the visit by the teacher and/or the pupils, the photos taken during the visit form a personal collection of resources that can be used after the trip as a basis for further class discussion or student research activities.</p>
+<p>We were interested to see if pupils enjoy the photomarathon activity and to what extent it can help motivate visitors to engage with museum exhibits. We argue that aligning the competition topics with the curriculum encourages pupils to think about those topics during their trip, and helps them to relate what they learn during the trip to the work they do afterwards in class. This paper introduces the research that motivated the development of the school trip photomarathon activity and the outcomes of a formative evaluation trial, including the design of the activity, the development of the technology used, the feedback received, and the subsequent re-development of our photomarathon toolset.</p>
+</sec>
+<sec id="s0002">
+<title>Related work</title>
+<p>Class visits to museums are a long established and popular activity for schools. For example, the Roman Baths in Bath had 50,140 visitors in self guided educational groups between April 2009 and March 2010, and a further 9,889 visitors in educational groups that took part in a teaching session organised by the Roman Baths.</p>
+<p>School museum visits such as these are important because they:</p>
+<list list-type="bullet">
+<list-item><p>expose students to subject matter that cannot be covered in the classroom,</p></list-item>
+<list-item><p>introduce them to resources in their community,</p></list-item>
+<list-item><p>provide a varied social experience,</p></list-item>
+<list-item><p>are memorable experiences for the students which can be drawn upon after the visit by the teachers in appropriate learning situations, and</p></list-item>
+<list-item><p>can offer cross curriculum learning opportunities.</p></list-item>
+</list>
+<p>Research on museums has reported mixed findings in terms of knowledge and cognitive gains after visits to museums (Donald <xref ref-type="bibr" rid="cit0005">1991</xref>, Griffin <xref ref-type="bibr" rid="cit0009">2004</xref>). However, knowledge gains are not the only outcome of museum visits. Students can also gain in terms of positive attitudes and motivation towards the museum and its subject matter (Falk, Scott, Dierking, Rennie, &#x0026; Cohen-Jones <xref ref-type="bibr" rid="cit0007">2004</xref>, Jarvis &#x0026; Pell <xref ref-type="bibr" rid="cit0012">2005</xref>, Rennie &#x0026; McClafferty 1996). These gains are in some ways more important because they not only inspire further study and visits to the museum, but also motivate and engage the students in further school work based on their visit. Considerable research has found that high levels of motivation and engagement in schools are related to higher academic achievement (for a recent review see Ryan &#x0026; Deci <xref ref-type="bibr" rid="cit0019">2009</xref>). Further research has shown that post-visit visit activities in the school are important because they help students assimilate new concepts and resolve possible misconceptions (Anderson, Lucas, &#x0026; Ginns <xref ref-type="bibr" rid="cit0001">2003</xref>, Anderson, Lucas, Ginns, &#x0026; Dierking <xref ref-type="bibr" rid="cit0002">2000</xref>). Falk and Dieking (<xref ref-type="bibr" rid="cit0006">2000</xref>) argue that it is only after a visit that the experience becomes relevant and useful.</p>
+<p>There has been considerable research on the use of mobile devices to support school visits (see for example Cabrera et al. <xref ref-type="bibr" rid="cit0003">2005</xref>, Galani et al. <xref ref-type="bibr" rid="cit0008">2003</xref>, Hsi &#x0026; Fait <xref ref-type="bibr" rid="cit0011">2005</xref>, Mulholland, Collins, &#x0026; Zdrahal <xref ref-type="bibr" rid="cit0015">2005</xref>; O&#x2019;Hara et al. <xref ref-type="bibr" rid="cit0016">2007</xref>, Papadimitriou, Komis, Tselios, &#x0026; Avouris <xref ref-type="bibr" rid="cit0017">2006</xref>). This work has moved beyond the audio guide found in most museums, and developed systems that facilitate exploration, information searching, communication and documentation (Hsi, <xref ref-type="bibr" rid="cit0010">2002</xref>).</p>
+<p>There have, however, been few studies that have tried to bridge pre-visit, visit and post visit learning in the museum and the school. One notable exception is MyArtSpace, which was a service developed to run on mobile phones to support inquiry learning by (Vavoula, Sharples, Rudman, Meek &#x0026; Lonsdale <xref ref-type="bibr" rid="cit0020">2009</xref>). The process begins prior to the visit with goal-setting at the school. During the visit the students use MyArtSpace to gather information either through taking photographs or field notes during their school field trip. This information is automatically sent to a website where the students can view and present their work after the visit. The authors report that the service was effective in enabling students to gather information in a museum, and provided resources for effective construction and reflection in the classroom.</p>
+<p>Another recent example that supports inquiry learning across contexts is the Zydeco system (Cahill et al. 2010, Kuhn et al. <xref ref-type="bibr" rid="cit0014">2010</xref>). The system includes an online web component allowing students to define goals, questions and information for their science inquiries. This information is uploaded to a handheld device so that students can photograph, tag and annotate information in a museum. Students can then access their museum work back in the classroom to complete their investigations.</p>
+<p>Both of these systems are designed to support inquiry learning, an approach intended to encourage students to explore topics of interest that relates resources and activities to a focused problem or topic under investigation. The aim of this paper is to build on this work by exploring the potential of photomarathons as a fun and engaging way to support students making connections between what they learn in their museum visit and what they learn in school or other contexts.</p>
+</sec>
+<sec id="s0003">
+<title>Formative evaluation trial</title>
+<sec id="s0004">
+<title>Participants</title>
+<p>The sixty primary school visitors were divided into three more manageable groups. The first two groups were made up of pupils from two classes with an age range of nine to eleven year olds; the third group consisted of younger pupils, aged seven to eight. <xref ref-type="table" rid="t0001">Table 1</xref> presents the distribution of pupils, teachers and assistants between the three groups. During the day each group undertook three one-hour activities, namely: the photomarathon, a hands-on artefact exploration session with one of the museum education officers, and a school-group audio tour using individual handheld audio guides.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>The distribution of pupils, teachers and parental assistants across the three groups undertaking the photo marathon activity during a one day school visit in October 2010.</title></caption>
+<table>
+<tbody>
+<tr>
+<th align="left">Group</th>
+<th align="left">Start time (duration 1 hour)</th>
+<th align="left">Age range</th>
+<th align="left">Number of pupils per group</th>
+<th align="left">Number of pupils per subgroup</th>
+<th align="left">Number of teachers</th>
+<th align="left">Number of assistants</th>
+</tr>
+<tr>
+<td align="left">Group 1</td>
+<td align="char" char=".">10:30</td>
+<td align="left">9 to 11</td>
+<td align="left">24 pupils in seven subgroups</td>
+<td align="left">4 groups of three pupils and 3 groups of four pupils</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">2</td>
+</tr>
+<tr>
+<td align="left">Group 2</td>
+<td align="char" char=".">11:30</td>
+<td align="left">9 to 11</td>
+<td align="left">21 in six subgroups</td>
+<td align="left">3 groups of three pupils and 3 groups of four pupils</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">2</td>
+</tr>
+<tr>
+<td align="left">Group 3</td>
+<td align="char" char=".">14:00</td>
+<td align="left">7 to 8</td>
+<td align="left">15 in five subgroups</td>
+<td align="left">5 groups of three pupils</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">4</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The session plan for the one-hour photomarathon was as follows:</p>
+<list list-type="bullet">
+<list-item><p>Introductions (10 minutes)</p>
+<list list-type="bullet">
+<list-item><p>Introduce the researchers and explain the competition rules and regulations, give each subgroup a camera, and explain how to use the camera (reminding the pupils about their three topics, which are also printed along with the rules on a label attached to each camera).</p></list-item>
+</list>
+</list-item>
+<list-item><p>Pupils exploration and photo taking (20 minutes)</p>
+<list list-type="bullet">
+<list-item><p>Pupils (supervised by their teacher and the assistants) go around the museum taking photos on each topic.</p></list-item>
+</list>
+</list-item>
+<list-item><p>Photo uploading (5 minutes)</p>
+<list list-type="bullet">
+<list-item><p>Upload the photos to a computer using three topic folders. Each subgroup selects a photo for each topic, which is placed in the corresponding topic folder.</p></list-item>
+</list>
+</list-item>
+<list-item><p>Reviewing and judging (15 minutes)</p>
+<list list-type="bullet">
+<list-item><p>Show each topic folder as a photo gallery and ask the pupils which ones they prefer and why (keeping the discussion focused on the specified topic). Before moving on to the next topic, ask the pupils to vote for their favourite (having discussed them for a couple of minutes). The goal is to identify the photograph that best represents the topic (i.e. not the clearest or best composed photo).</p></list-item>
+</list>
+</list-item>
+<list-item><p>Prizes (5 minutes)</p>
+<list list-type="bullet">
+<list-item><p>Award a small prize (age appropriate) for the best photo in each topic.</p></list-item>
+</list>
+</list-item>
+<list-item><p>Reset (5 minutes)</p>
+<list list-type="bullet">
+<list-item><p>The group moves on to the next activity while the researchers reset the cameras and computer for the next session.</p></list-item>
+</list>
+</list-item>
+</list>
+</sec>
+<sec id="s0005">
+<title>Resources</title>
+<p>A large office was made available in the back rooms of the museum for the photomarathon sessions (<xref ref-type="fig" rid="f0001">see Figure 1</xref>). A data projector and screen were used to show the photo galleries and some introductory PowerPoint slides. Canon PowerShot A460 (point-and-click) cameras were used by the pupils. As noted above, laminated labels reminding the pupils of their photomarathon themes and rules were attached to the pupils&#x2019; cameras.</p>
+<fig id="f0001">
+<label>Figure 1</label>
+<caption><title>The room setting and equipment used for the photomarathon activity.</title></caption>
+<graphic xlink:href="7797-24749-1-LE_F0001.jpg"/>
+</fig>
+<p>A printed copy of the PowerPoint slides containing information on the activity and details of the website were given to each teacher (prior to the pupils taking photos), along with a set of small paper leaflets with the web address and password details to enable each of the pupils to access their gallery online after the visit (these were given to each of the teachers at the end of the photomarathon session).</p>
+<p>Three computers (two netbooks and a laptop) were used by the authors to upload the photos. The photos were then copied from the two netbooks onto the laptop, which was running a local web server XAMPP. This is an easy to install Apache distribution containing MySQL, PHP and Perl (<ext-link ext-link-type="uri" xlink:href="http://www.apachefriends.org/en/xampp.html">http://www.apachefriends.org/en/xampp.html</ext-link>). It could generate image galleries for each topic folder. The resulting gallery folders were copied to a publicly available web server at the end of the day.</p>
+</sec>
+<sec id="s0006">
+<title>Formative evaluation</title>
+<p>The children completed a pre-test one week before their trip to the Roman Baths, which was a general assessment of their knowledge of the Romans. A week after their visit to the Roman Baths, the children were given a post-test. It consisted of a general assessment of their knowledge of the Romans, which was the same as the pre-test, and an evaluation questionnaire of their experience at the Roman Baths.</p>
+<p>The questionnaire consisted of an open ended question asking &#x2018;what was the best thing about the visit to the Roman Baths?&#x2019; The next four questions asked the children to rate their visit to the Roman Baths overall, the photomarathon, the audio tour, and the teaching session. The children used a five point &#x2018;smiley face&#x2019; scale which ranged from &#x2018;awful&#x2019; to &#x2018;brilliant&#x2019;. The smiley face scale was developed and validated by Reed and McFarlane (2006) as a means of surveying children in the age group taking part in the study. The children were asked which activity they liked the most and which activity they liked the least. Finally, they were asked whether they found taking pictures easy and whether they had visited the photomarathon website.</p>
+<sec id="s0007">
+<title>Findings</title>
+<p>The 18 subgroups took 154 photos in total. On average each group took 8.6 photos (with only one group taking less than three). In the evaluation questionnaire, the children were first asked what they thought was the best thing about the Roman Baths. We noted the number of children who mentioned either: the photomarathon, the audio tour, the teaching session, a general comment about the Roman Baths, a specific comment about the Roman Baths, or lunch.</p>
+<p><xref ref-type="fig" rid="f0002">Figure 2</xref> shows that 41% (23/56) of the children commented that the photomarathon was the best thing about their trip to the Roman Baths, compared to 18% (10/56) who mentioned the teaching session, 11% (6/56) who mentioned the audio tour, 14% (8/56) who mentioned the Roman Baths in general; 12% (7/56) who mentioned something specific about the Roman Baths and 4% (2/56) who mentioned lunch. On this measure the photomarathon was the best aspect of their visit.</p>
+<fig id="f0002">
+<label>Figure 2</label>
+<caption><title>The students&#x2019; reported best thing about the visit, for each class and total.</title></caption>
+<graphic xlink:href="7797-24749-1-LE_F0002.jpg"/>
+</fig>
+<p>The next set of questions asked children to rate their visit to the Roman Baths using a five point smiley face scale.</p>
+<p><xref ref-type="fig" rid="f0003">Figure 3</xref> shows that 64% (36/56) of students rated their trip to the Roman baths as brilliant, 20% (11/56) rated it as really good and only one child rated it as not very good. There was an age difference, with 83% (10/12) of younger children (i.e. Class 2) rating it brilliant compared to 35% (7/20) of the older children (Chi-squared = 16.8, df = 6, p &#x003C; 0.05).</p>
+<fig id="f0003">
+<label>Figure 3</label>
+<caption><title>The students&#x2019; ratings of their visit to the Roman Baths, for each class and total.</title></caption>
+<graphic xlink:href="7797-24749-1-LE_F0003.jpg"/>
+</fig>
+<p>Fifty percent of the children (28/56) rated the photomarathon as brilliant, 29% (16/56) rated it really good and only one child rated it not very good (<xref ref-type="fig" rid="f0004">see Figure 4</xref>). There was no age difference (Chi-squared = 3.0, df = 6, p > 0.05). Fifty seven percent of children (32/56) rated the audio tour as brilliant, 16% (9/56) as really good, 7% (4/56) rated it not very good and one child rated it as awful. There was no age difference (Chi-squared = 11.6, df = 8, p > 0.05). Fifty five percent of the children (30/55) rated the teaching session as brilliant, 16% (9/55) rated it as really good, one child rated it not very good and one child rated it awful. There was no age difference (Chi-squared = 9.9, df = 8, p > 0.05). Comparing the three activities, the most highly rated was the audio tour followed by the photomarathon and then the teaching session. The differences are very small and not significant.</p>
+<fig id="f0004">
+<label>Figure 4</label>
+<caption><title>The students&#x2019; ratings of the photomarathon activity, for each class and total.</title></caption>
+<graphic xlink:href="7797-24749-1-LE_F0004.jpg"/>
+</fig>
+<p>The children next had to select which of the activities they liked the best (<xref ref-type="fig" rid="f0005">Figure 5 left</xref>). Overall, the most popular activities were the audio tour and the photomarathon, both selected by 40% of children (21/53). The teaching activity was selected by 20% of the students (11/53). They were next asked which activity they liked the least (<xref ref-type="fig" rid="f0005">see Figure 5 right</xref>). Forty nine percent of the students (24/49) said they least liked the teaching activity, followed by 31% (15/49) choosing the audio tour and 20% (10/49) least liking the photomarathon. A third of the children (19/57) said they had looked at the photomarathon website and 88% of the children (50/57) said they had found the cameras easy to use.</p>
+<fig id="f0005">
+<label>Figure 5</label>
+<caption><title>The students&#x2019; most liked (left) and least liked (right) activity for each class.</title></caption>
+<graphic xlink:href="7797-24749-1-LE_F0005.jpg"/>
+</fig>
+<p>Comparing the children&#x2019;s knowledge of Roman Britain as assessed by the pre and post questionnaire, there were no significant differences in the children&#x2019;s knowledge after visiting the Roman Baths compared to before.</p>
+</sec>
+<sec id="s0008">
+<title>Discussion</title>
+<p>The aim of this evaluation was to investigate the use of photomarathons as a way of supporting students making connections between what they learn during their museum visit and what they learn in school or other contexts. The photomarathon was spontaneously mentioned by 41% of the children as the best activity in their visit to the Roman Baths, which was more than any other activity they engaged in during the visit. Fifty percent of the children thought the photomarathon was brilliant, and only one child did not think the photomarathon was good. There were no age differences in how engaging the children found the photomarathon activity and all children regardless of age were able to take photographs. Thus, as an activity the students found it a fun and engaging experience. Unfortunately, we found no significant difference in learning outcome after the visit, which is not unusual (Griffin 2004) and possibly can be explained in terms of the short duration of the visit and the unfamiliar and unusual location (Donald 1991).</p>
+<p>There were a number of difficulties that emerged with the photomarathon activity. The timings of each photomarathon session were challenging to manage. The pupils quickly grasped the goal of the competition, they understood the topics, and had no difficulty operating the cameras. The photo uploading process took longer than expected. This was partially due to the logistics of asking each group to identify their selected photo for each topic.</p>
+<p>The peer judging of photos generally worked well. Each student could vote for one photo in each topic category, but could not vote for their own photos. In cases where the vote was split between entries one of the researchers took on the role of a (television talent show) judge to choose a winner. The teacher for the pupils in the youngest age group suggested after the session that it may also be appropriate to include a small prize for taking part in the competition.</p>
+<p>Some problems also occurred regarding the attribution of photos to each group. As identical cameras were used, the automatically generated image filenames were similar for every group. For some of the topics multiple groups had photographed the same or very similar objects, resulting in a couple of cases were the attribution of the winning photo was difficult.</p>
+</sec>
+</sec>
+</sec>
+<sec id="s0009">
+<title>Activity revision and toolset re-development</title>
+<p>In general, the photomarathon activity went well and the pupils enjoyed it. However, due to the timing and photo attribution challenges discussed above, an alternate means was sought for uploading and labelling photos. A solution has been developed that uses Android mobile phones; a web server, such as the temporary laptop server used above; and a wireless local area network. The photos taken with the camera on each phone can be automatically synchronised onto the local web server over the wireless network (<xref ref-type="fig" rid="f0006">see Figure 6</xref>). This approach uses commonly available relatively cheap technology, along with an existing set of free phone applications.</p>
+<fig id="f0006">
+<label>Figure 6</label>
+<caption><title>An example photomarathon toolset for collecting photos from a set of Android mobile phones, comprising of a wireless router, a netbook computer and some phones.</title></caption>
+<graphic xlink:href="7797-24749-1-LE_F0006.jpg"/>
+</fig>
+<p>To automatically synchronise the images from each phone, a scaled down web server application (such as kWS) running on each phone will make the photos on each phone&#x2019;s SD card available as a website. A web synchronising program (such as Wget or rsync) running on the local laptop web server is then used to download the images from each phone to the relevant group folder on the web server. As the students return from taking their photos the phones automatically connect to the WiFi network (if only available locally) and the photos are uploaded to the website. Each group can then select their preferred image for each topic and submit it (i.e. drag it) to the corresponding topic gallery. The attribution of photos is handled automatically by appending a group name or identifier to each photo file as it is uploaded to the website.</p>
+</sec>
+<sec id="s0010">
+<title>Conclusions</title>
+<p>Critical for the success of Photomarathons is the engagement of the teachers. The teachers in our study were very engaged, and were active in selecting the appropriate themes prior to the visit to the Roman Baths and the follow on activities using the photo galleries in the school. It was also important to discuss the themes with the educational staff at the Roman Baths to ensure they were suitable for the site.</p>
+<p>The revised design of the proposed system means that the Photomarathons could be an activity ran by the museum or the school. It only requires Android mobile phones with a digital camera and WiFi connectivity, and a network enabled netbook (or laptop) computer. In our study a projector and screen were set up in a room at the Roman Baths, but it would be possible to run the presentation and judging process at the school after the children return from their visit. It is unclear whether it would be more beneficial educationally to run the judging process during the visit or after the visit. After the visit, it would be another way to connect the visit to the museum with the learning taking place at the school. The advantage of supporting the activity in the museum would be that it would have dedicated resources and staff for supporting and running Photomarathons, which would require minimal preparation on the part of the teachers to set up. The flexibility of the system also means that it could be run in non-institutional contexts (e.g. field trips) and visits to locations where it may be difficult to run the judging process in situ (e.g. visits to cities).</p>
+<p>Another issue which may be worth exploring is whether Photomarathons are more beneficial as a group activity or an individual activity. Currently, they are a group based activity and research has consistently shown the benefits of group based activities over individual activities (Lou et al. <xref ref-type="bibr" rid="cit0013">2001</xref>). Informal observation of the groups provided evidence for and against this view. Some groups would discuss the themes and have discussion about which images would best illustrate those themes, however other groups would distribute the activity between themselves with each child taking one photograph with little or no discussion. In future research, we are planning to investigate the discussion children have concerning the photographs and whether this is related to their benefits of participating in Photomarathons.</p>
+<p>This study has shown that Photomarathons are a fun and engaging activity. Further research is being undertaken to investigate the potential of Photomarathons, using the revised design as a means of successfully linking visits to museums with learning in schools.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>We would like to acknowledge the support of the staff at the Roman Baths, without whose support and enthusiasm we would have been unable to conduct the study. We would also like to thank Eileen Scanlon and the Personal Inquiry Project for the loan of the cameras and Clifton School for allowing us to observe their visit to the Roman Baths, which gave us the initial idea for the project. Above all, we would like to thank Anne Hewitt, Jenny Crossthwaite, Darren Roberts, Ruth Roberts and the children of Farmborough School for participating in the activity during their visit, and for offering activity design suggestions and competition themes prior to visit, as well as their feedback and comments afterwards.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Anderson</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Lucas</surname>, <given-names>K. B.</given-names></string-name>, &#x0026; <string-name><surname>Ginns</surname>, <given-names>I. S</given-names></string-name></person-group>. (<year>2003</year>). <article-title>Theoretical perspectives on learning in an informal setting</article-title>. <source><italic>Journal of Research in Science Teaching</italic></source>, <volume>40</volume>(<issue>2</issue>), <fpage>177</fpage>&#x2013;<lpage>199</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Anderson</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Lucas</surname>, <given-names>K. B.</given-names></string-name>, <string-name><surname>Ginns</surname>, <given-names>I. S.</given-names></string-name>, &#x0026; <string-name><surname>Dierking</surname>, <given-names>L. D</given-names></string-name></person-group>. (<year>2000</year>). <article-title>Development of knowledge about electricity and magnetism during a visit to a science museum and related postvisitactivities</article-title>. <source><italic>Science Education</italic></source>, <volume>84</volume>, <fpage>658</fpage>&#x2013;<lpage>679</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Cabrera</surname>, <given-names>J. S.</given-names></string-name>, <string-name><surname>Frutos</surname>, <given-names>H. M.</given-names></string-name>, <string-name><surname>Stoica</surname>, <given-names>A. G.</given-names></string-name>, <string-name><surname>Avouris</surname>, <given-names>N.</given-names></string-name>, <string-name><surname>Dimitriadis</surname>, <given-names>Y.</given-names></string-name>, <string-name><surname>Fiotakis</surname>, <given-names>G</given-names></string-name></person-group>. <etal/>. (<year>2005</year>). <article-title>Mystery in the museum: Collaborative learning activities using handheld devices</article-title>. In <conf-name>Proceedings of Mobile HCI 2005</conf-name>, <conf-loc>Salzburg, Austria</conf-loc>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><given-names>Clara</given-names> <surname>Cahill</surname></string-name>, <string-name><given-names>Alex</given-names> <surname>Kuhn</surname></string-name>, <string-name><given-names>Shannon</given-names> <surname>Schmoll</surname></string-name>, <string-name><given-names>Alex</given-names> <surname>Pompe</surname></string-name>, and <string-name><given-names>Chris</given-names> <surname>Quintana</surname></string-name></person-group>. <year>2010</year>. <article-title>Zydeco: using mobile and web technologies to support seamless inquiry between museum and school contexts</article-title>. In <conf-name>Proceedings of the 9th International Conference on Interaction Design and Children (IDC &#x2018;10)</conf-name>. <publisher-name>ACM</publisher-name>, <conf-loc>New York, NY, USA</conf-loc>, <fpage>174</fpage>-<lpage>177</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Donald</surname>, <given-names>J. G</given-names></string-name></person-group>. (<year>1991</year>). <article-title>The measurement of learning in the museum</article-title>. <source><italic>Canadian Journal of Education</italic></source>, <volume>16</volume>(<issue>3</issue>), <fpage>371</fpage>&#x2013;<lpage>382</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Falk</surname>, <given-names>J. H.</given-names></string-name>, &#x0026; <string-name><surname>Dierking</surname>, <given-names>L. D</given-names></string-name></person-group>. (<year>2000</year>). <source><italic>Learning from museums: Visitors&#x2019; experiences and their making of meaning</italic></source>. <publisher-loc>Walnut Creek, CA</publisher-loc>: <publisher-name>Altamira Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Falk</surname>, <given-names>J. H.</given-names></string-name>, <string-name><surname>Scott</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Dierking</surname>, <given-names>L. D.</given-names></string-name>, <string-name><surname>Rennie</surname>, <given-names>L.</given-names></string-name>, &#x0026; <string-name><surname>Cohen-Jones</surname>, <given-names>M</given-names></string-name></person-group>. (<year>2004</year>). <article-title>Interactives and visitor learning</article-title>. <source><italic>Curator</italic></source>, <volume>47</volume>, <fpage>171</fpage>&#x2013;<lpage>198</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Galani</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Chalmers</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Brown</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>MacColl</surname>, <given-names>I.</given-names></string-name>, <string-name><surname>Randell</surname>, <given-names>C.</given-names></string-name>, &#x0026; <string-name><surname>Steed</surname>, <given-names>A</given-names></string-name></person-group>. (<year>2003</year>). <article-title>Developing a mixed reality co-visiting experience for local and remote museum companions</article-title>. In <source><italic>Proceedings of HCI international 2003 (HCII 2003)</italic></source>. <publisher-loc>Crete, Greece</publisher-loc>: <publisher-name>Lawrence Erlbaum Associates</publisher-name>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Griffin</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2004</year>). <article-title>Research on students and museums: Looking more closely at the students in school groups</article-title>. <source><italic>Science Education</italic></source>, <volume>88</volume>(Suppl. <issue>I</issue>), <fpage>S59</fpage>&#x2013;<lpage>S70</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Hsi</surname>, <given-names>S</given-names></string-name></person-group>. (<year>2002</year>). <article-title>The electronic guidebook: A study of user experiences using mobile web conent in a museum</article-title>. In <person-group person-group-type="editor"><string-name><given-names>M.</given-names> <surname>Milrad</surname></string-name>, <string-name><given-names>U.</given-names> <surname>Hoppe</surname></string-name>, &#x0026; <string-name><given-names>Kinshuk</given-names></string-name></person-group> (Eds.), <source><italic>Proceedings of IEEE international workshop on wireless and mobile technologies in education</italic></source>. <publisher-name>Vaxjo</publisher-name>, <publisher-loc>Sweden</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hsi</surname>, <given-names>S.</given-names></string-name>, &#x0026; <string-name><surname>Fait</surname>, <given-names>H</given-names></string-name></person-group>. (<year>2005</year>). <article-title>RFID enhances visitors&#x2019; museum experience at the Exploratorium</article-title>. <source><italic>Communications of the ACM</italic></source>, <volume>48</volume>(<issue>9</issue>).</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jarvis</surname>, <given-names>T.</given-names></string-name>, &#x0026; <string-name><surname>Pell</surname>, <given-names>A</given-names></string-name></person-group>. (<year>2005</year>). <article-title>Factors influencing elementary school children&#x2019;s attitudes toward science before, during, and after a visit to the UK national space centre</article-title>. <source><italic>Journal of Research in Science Teaching</italic></source>, <volume>42</volume>(<issue>1</issue>), <fpage>53</fpage>&#x2013;<lpage>83</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lou</surname>, <given-names>Y.</given-names></string-name>, <string-name><surname>Abrami</surname>, <given-names>P. C.</given-names></string-name>, &#x0026; <string-name><surname>d&#x2019;Apollonia</surname>, <given-names>S</given-names></string-name></person-group>. (<year>2001</year>). <article-title>Small group and individual learning with technology: A meta-analysis</article-title>. <source>Review of Educational Research</source>, <volume>71</volume>, <fpage>449</fpage>-<lpage>521</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Kuhn</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Cahill</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Quintana</surname>, <given-names>C</given-names></string-name>., and <string-name><surname>Soloway</surname>, <given-names>E</given-names></string-name></person-group>. <year>2010</year>. <article-title>Scaffolding science inquiry in museums with Zydeco</article-title>. In <conf-name>Proceedings of the 28th of the international Conference Extended Abstracts on Human Factors in Computing Systems (CHI EA &#x2018;10)</conf-name>. <conf-loc>Atlanta, Georgia, USA</conf-loc>, <conf-date>April 10 - 15, 2010</conf-date>. <publisher-name>ACM</publisher-name>, <publisher-loc>New York, NY</publisher-loc>, <fpage>3373</fpage>-<lpage>3378</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mulholland</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Collins</surname>, <given-names>T</given-names></string-name>. &#x0026; <string-name><surname>Zdrahal</surname>, <given-names>Z</given-names></string-name></person-group>. (<year>2005</year>). <article-title>Bletchley Park Text: Using mobile and semantic web technologies to support the post-visit use of online museum resources</article-title>. <source><italic>Journal of Interactive Media in Education</italic></source> <comment>(Special Issue: Portable Learning: Experiences with Mobile Devices)</comment>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>O&#x2019;Hara</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Kindberg</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Glancy</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Baptista</surname>, <given-names>L.</given-names></string-name>, <string-name><surname>Sukumaran</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>Kahana</surname>, <given-names>G.</given-names></string-name>, <etal>et al</etal></person-group>. (<year>2007</year>). <article-title>Collecting and sharing location-based content on mobile phones in a zoo visitor experience</article-title>. <source>Computer Supported Cooperative Work</source>, <volume>16</volume>(<issue>1</issue>), <fpage>11</fpage>&#x2013;<lpage>44</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Papadimitriou</surname>, <given-names>I.</given-names></string-name>, <string-name><surname>Komis</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>Tselios</surname>, <given-names>N</given-names></string-name>. &#x0026; <string-name><surname>Avouris</surname>, <given-names>N</given-names></string-name></person-group>. (<year>2006</year>). <article-title>Designing PDA mediated educational activities for a museum visit</article-title>. In <source><italic>Proceedings of cognition and exploratory learning in the digital age (CELDA 2006)</italic></source>, <publisher-loc>Barcelona, Spain</publisher-loc></mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rennie</surname>, <given-names>L. J.</given-names></string-name>, &#x0026; <string-name><surname>McClafferty</surname>, <given-names>T. P</given-names></string-name></person-group>. (<year>1995</year>). <article-title>Using visits to interactive science and technology centers, museums, aquaria, and zoos to promote learning in science</article-title>. <source><italic>Journal of Science Teacher Educational Evaluation and Policy Analysis</italic></source>, <volume>6</volume>, <fpage>175</fpage>&#x2013;<lpage>185</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Ryan</surname>, <given-names>R. M.</given-names></string-name>, &#x0026; <string-name><surname>Deci</surname>, <given-names>E. L</given-names></string-name></person-group>. (<year>2009</year>). <article-title>Promoting self-determined school engagement: Motivation, learning, and well-being</article-title>. In <person-group person-group-type="editor"><string-name><given-names>K. R.</given-names> <surname>Wentzel</surname></string-name> &#x0026; <string-name><given-names>A.</given-names> <surname>Wigfield</surname></string-name></person-group> (Eds.), <source><italic>Handbook on motivation at school</italic></source> (pp. <fpage>171</fpage>-<lpage>196</lpage>). <publisher-loc>New York</publisher-loc>: <publisher-name>Routledge</publisher-name></mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vavoula</surname>, <given-names>G.</given-names></string-name>, <string-name><surname>Sharples</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Rudman</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Meek</surname>, <given-names>J.</given-names></string-name> and <string-name><surname>Lonsdale</surname>, <given-names>P</given-names></string-name></person-group> (<year>2009</year>). <article-title>MyArtSpace: Design and evaluation of support for learning with multimedia phones between classrooms and museums</article-title>. <source><italic>Computers &#x0026; Education</italic></source>, <volume>53</volume>, <issue>2</issue>, <fpage>286</fpage>-<lpage>299</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

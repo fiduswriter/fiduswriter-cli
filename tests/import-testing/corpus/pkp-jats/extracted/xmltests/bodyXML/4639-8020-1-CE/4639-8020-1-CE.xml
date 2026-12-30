@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">4639-8020-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The effect of providing a USB syllabus on resident reading of landmark articles</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Chahla</surname>
+<given-names initials="M.">Mayy</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+<xref ref-type="corresp" rid="an0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Eberlein</surname>
+<given-names initials="M.">Michael</given-names>
+</name>
+<degrees>MD PhD</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="aff" rid="aff0004"/>
+<xref ref-type="corresp" rid="an0001"/>
+<xref ref-type="corresp" rid="an0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wright</surname>
+<given-names initials="S.">Scott</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Division of Hospital Medicine</aff>
+<aff id="aff0002"><label>2</label>Division of Pulmonary and Critical Care Medicine</aff>
+<aff id="aff0003"><label>3</label>Division of General Internal Medicine, Johns Hopkins University School of Medicine, Baltimore, MD, USA</aff>
+<aff id="aff0004"><label>4</label>Critical Care Medicine Department, Clinical Center, National Institutes of Health, Bethesda, MD, USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Correspondence</bold> Lead author&#x0027;s name: Mayy Chahla and Michael Eberlein E-mail: <email>mchahla1@jhmi.edu</email> and <email>meberle3@jhmi.edu</email></corresp>
+<fn id="an0002"><p>&#x002A;contributed equally to this work and share first authorship</p></fn>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-10-28"><day>28</day><month>10</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<sec>
+<title>Background</title>
+<p>The acquisition of new knowledge is a primary goal of residency training. Retrieving and retaining influential primary and secondary medical literature can be challenging for house officers. We set out to investigate the effect of a USB drive loaded with landmark scientific articles on housestaff education in a pilot study.</p>
+</sec>
+<sec>
+<title>Methods</title>
+<p>We created a USB syllabus that contains one-hundred-eighty-seven primary scientific research articles. The electronic syllabus had links to the full-text articles and is organized using an html webpage with a table of contents according to medical subspecialties. We performed a pprospective cohort study of fifty-three house officers in the internal medicine residency program who received the USB syllabus. We evaluated the impact of the USB syllabus on resident education with surveys at the beginning and conclusion of the nine-month study period.</p>
+</sec>
+<sec>
+<title>Results</title>
+<p>All 50 respondents (100%) reported to have used the USB Syllabus. The self-reported number of original articles read each month was higher at the end of the nine-month study period compared to baseline. Housestaff rated original articles as being a more valuable educational resource after the intervention.</p>
+</sec>
+<sec>
+<title>Conclusions</title>
+<p>An electronic syllabus with landmark scientific articles placed on a USB drive was widely utilized by housestaff, increased the self-reported reading of original scientific articles and seemed to have positively influenced resident&#x0027;s attitude towards original medical literature.</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>Medical education</kwd>
+<kwd>Electronic syllabus</kwd>
+<kwd>USB drive</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="3"/>
+<ref-count count="13"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title/>
+<p>The acquisition of new knowledge is a primary goal of residency training. House officers are expected to be familiar with the landmark studies that have shaped clinical practice or guidelines and stay abreast of new discoveries that are published in the medical literature. Retrieving and retaining influential primary and secondary medical literature can be challenging for residents. Resources like &#x201C;UptoDate&#x201D;<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> and e-medicine<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup> are valuable in synthesizing data into readily digestible bites, however in using these materials, trainees do not have to critically appraise publications or extract the clinical messages. It is believed that habits formed early in one&#x0027;s career can shape our actions and promote lifelong learning.<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup></p>
+<p>Individual physician-teachers often give relevant medical literature to medical trainees to read and to keep. However, this process is not standardized and the exposure of trainees to scientific research articles is variable. Medical trainees believe that a fundamental role of attending physicians is to share and teach them about scientific articles that are &#x201C;need-to-knows&#x201D;.<sup><xref ref-type="bibr" rid="cit0004">4</xref></sup> Analysis of evaluations completed by medical trainees show that they desire and value articles that are shared with them by others in clinical settings.<sup><xref ref-type="bibr" rid="cit0005">5</xref></sup></p>
+<p>In an attempt to standardize this process, house officers at the Johns Hopkins Bayview Medical Center (JHBMC) Internal Medicine residency program were provided with a USB drive loaded with landmark scientific articles related to the subspecialties of internal medicine. We hypothesized that a USB syllabus would encourage trainees to read the influential primary and secondary medical literature and stimulate house officers to read more primary medical literature. We posited that the electronic format on a USB drive with a structured yet editable format would facilitate their keeping track of their reading and would make the process more efficient. This manuscript describes the result of this pilot effort at our institution.</p></sec>
+<sec id="s0002">
+<title>Methods</title>
+<sec id="s0002-0001">
+<title>Study Design</title>
+<p>The effect of the USB syllabus on resident education was assessed in a prospective observational cohort pilot study. This study was conducted during the 2006 /2007 academic year at the Johns Hopkins Bayview Medical Center (JHBMC). The Institutional Review Board approved the study and informed consent was obtained from study participants.</p></sec>
+<sec id="s0002-0002">
+<title>Study population</title>
+<p>The residency program in Internal Medicine at the JHBMC is an ACGME accredited university-based training program that had 53 house officers during the academic year 2006&#x2013;2007, <xref ref-type="table" rid="t0001">Table 1</xref>. The stated goal of the residency program is &#x201C;to develop healers and leaders in medicine&#x201D;. All 53 residents of the JHBMC internal medicine residency program received a 256 MB USB drive with a hyperlinked electronic syllabus.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Characteristics of the study population (n=53)</title></caption>
+<table>
+<thead>
+<tr>
+<td align="left">Age in years, mean (SD)</td>
+<td align="center">29 (2.5)</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Female gender, n (%)</td>
+<td align="char" char=".">30 (57)</td>
+</tr>
+<tr>
+<td colspan="2" align="left">Level of Training, n (%)</td>
+</tr>
+<tr>
+<td align="left">PGY 1</td>
+<td align="char" char=".">25 (48)</td>
+</tr>
+<tr>
+<td align="left">PGY 2</td>
+<td align="char" char=".">14 (26)</td>
+</tr>
+<tr>
+<td align="left">PGY 3</td>
+<td align="char" char=".">14 (26)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Baseline characteristics of the 45 respondents</title></caption>
+<table>
+<thead>
+<tr>
+<td align="left">Age in years, mean (SD)</td>
+<td align="center">28 (2.4)</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Female gender, n (%)</td>
+<td align="char" char=".">25 (56)</td>
+</tr>
+<tr>
+<td colspan="2" align="left">Level of Training, n (%)</td>
+</tr>
+<tr>
+<td align="left">PGY 1</td>
+<td align="char" char=".">20 (44)</td>
+</tr>
+<tr>
+<td align="left">PGY 2</td>
+<td align="char" char=".">14 (31)</td>
+</tr>
+<tr>
+<td align="left">PGY 3</td>
+<td align="char" char=".">11 (24)</td>
+</tr>
+<tr>
+<td align="left">Plan for Career in Academia, n (%)</td>
+<td align="char" char=".">36 (80)</td>
+</tr>
+<tr>
+<td align="left">Plan for Career as an investigator / researcher, n (%)</td>
+<td align="char" char=".">31(69)</td>
+</tr>
+<tr>
+<td align="left">Current USB usage, n (%)</td>
+<td align="char" char=".">40 (89)</td>
+</tr>
+<tr>
+<td align="left">&#x2018;Strongly Agree&#x2019; that computers will become increasingly valuable in medical education, n (%)</td>
+<td align="char" char=".">43 (95)</td>
+</tr>
+<tr>
+<td align="left">&#x2018;Agree&#x2019; or &#x2018;Strongly Agree&#x2019; with the statement: &#x201C;I love computers&#x201D;, n (%)</td>
+<td align="char" char=".">33 (73)</td>
+</tr>
+<tr>
+<td colspan="2" align="left">Educational Value of Resources, mean (SD)</td>
+</tr>
+<tr>
+<td align="left">Original Articles</td>
+<td align="char" char=".">3.6 (0.8)</td>
+</tr>
+<tr>
+<td align="left">Review Articles</td>
+<td align="char" char=".">4.4 (0.8)</td>
+</tr>
+<tr>
+<td align="left">Electronic resources such as &#x2018;Up to Date&#x2019;</td>
+<td align="char" char=".">4.7 (0.6)</td>
+</tr>
+<tr>
+<td align="left">Textbooks</td>
+<td align="char" char=".">3.1 (1.2)</td>
+</tr>
+<tr>
+<td colspan="2" align="left">(5-point Likert scale with 1= useless and 5=excellent)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Number of original articles read (n=45)</title></caption>
+<table>
+<thead>
+<tr>
+<td align="left">Level of Training (n)</td>
+<td align="center">Pre mean (SD)</td>
+<td align="center">Post mean (SD)</td>
+<td align="center">p-Value</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Total (45)</td>
+<td align="char" char=".">3.4 (2.6)</td>
+<td align="char" char=".">4.5 (3.0)</td>
+<td align="char" char=".">&#x003C;0.005</td>
+</tr>
+<tr>
+<td align="left">PGY-1 (20)</td>
+<td align="char" char=".">2.0 (1.2)</td>
+<td align="char" char=".">3.2 (1.8)</td>
+<td align="char" char=".">0.01</td>
+</tr>
+<tr>
+<td align="left">PGY-2 (14)</td>
+<td align="char" char=".">4.2 (2.1)</td>
+<td align="char" char=".">5.3 (2.4)</td>
+<td align="char" char=".">0.18</td>
+</tr>
+<tr>
+<td align="left">PGY-3 (11)</td>
+<td align="char" char=".">5.1 (3.0)</td>
+<td align="char" char=".">5.9 (3.1)</td>
+<td align="char" char=".">0.33</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0003a"><p>Number of original articles read by trainee per month according to level of training. The comparison between baseline survey and post-intervention survey was available for 45 residents.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<fig id="f0001">
+<label>Figure 1:</label>
+<caption><title>Rating of the value of specific educational resources (n=45) Rating of the value of specific educational resources with respect to the trainees&#x2019; acquisition of knowledge at baseline and at the end of the study period (mean values). The comparison between baseline survey and post-intervention survey was available for 45 residents.</title></caption>
+<graphic xlink:href="4639-8020-1-CE_F0001.jpg"/></fig>
+</sec>
+<sec id="s0002-0003">
+<title>USB Syllabus</title>
+<p>The USB syllabus contains links to one-hundred-eighty-seven primary scientific research articles. The links to the full-text articles are organized on the USB drive using an html webpage with a table of contents, which had 14 headings according to medical subspecialties (e.g. Cardiology, Endocrinology, etc).</p>
+<p>The headings of the table of content are hyperlinked to specific heading locations on the html webpage, where each medical subspecialty is then divided into 2&#x2013;12 context related subheadings (e.g. Cardiology has the subheadings atrial fibrillation, congestive heart failure, etc.). The titles of the individual articles are organized under the subheadings on the html webpage and provide the hyperlink to the full text article in PDF format in the medical school&#x0027;s digital library. The individual user can download the full-text article in PDF format using a structured folder system on the USB drive, resembling the headings and subheadings of the html webpage, to organize the downloaded primary and secondary scientific research articles. To comply with copyright regulations the fulltext PDF documents could not be stored <italic>a priori</italic> on the USB syllabus. Once the article is downloaded and stored in the pre-organized folder system it can be used on any computer (e.g. at home) and its use is not dependent on internet access.</p>
+<p>Article selection for inclusion in the USB syllabus focused on landmark scientific articles. One author (M.E.) surveyed local experts; senior faculty members in the Department of Medicine at the Johns Hopkins University School of Medicine. The experts were asked to recommend the most influential and commonly cited primary and secondary research articles related to their field of specific expertise.</p>
+<p>The USB drives are usable at every USB port of any computer at JHBMC and the syllabus can be expanded and edited by the individual learner. The structured folder system was constructed in a way to allow for both expansion of the literature collection and for keeping track of reading progress. The residents retain the USB syllabus as their personal property.</p>
+<p>Trainees were also encouraged to save other important information related to the acquisition of clinical competence on the &#x201C;my portfolio&#x201D; section of the USB including: (i) interesting patients seen, (ii) presentations given, and (iii) procedures performed. The USB drives were individualized and were password protected.</p></sec>
+<sec id="s0002-0004">
+<title>Data Collection and Evaluation</title>
+<p>Housestaff filled out a brief baseline survey before receiving the USB drive in September 2006. The baseline survey included questions pertaining to the following areas: (a) 4 demographic questions, (b) 2 questions about their reading of primary medical literature, and (c) 7 questions related to the use of computers, USB drives, and use of educational resources. Most questions had Likert scale response options.</p>
+<p>At the conclusion of the study period in May 2007, an end-of-study survey was completed. The end-of-study survey primarily asked participants about (a) their reading of primary medical literature, (b) their use of and experiences with the USB Syllabus, and (c) suggestions about ways to improve the USB syllabus.</p></sec>
+<sec id="s0002-0005">
+<title>Data Analysis</title>
+<p>For each variable, we examined frequency of responses to look for irregularities in the distribution of responses. For the continuous variables, distributions and descriptive statistics were examined for evidence of skewness, outliers, and non-normality to ensure the appropriate use of parametric statistical tests. Comparisons of the data from before and after the <italic>&#x2018;USB syllabus intervention&#x2019;</italic> were examined using t-tests and the Wilcoxon signed-rank test. Data were analyzed using STATA 8.0 (STATA Corp., College Station, Texas).</p></sec></sec>
+<sec id="s0003">
+<title>Results</title>
+<p>Forty-five of the fifty-three (85 %) house officers at JHBMC completed the baseline survey. The majority of internal medicine house officers at JHBMC are planning a career in academic medicine (80%) &#x2013; most as clinical investigators (69%).</p>
+<p>Almost all house officers (89%) had been using USB drives, and most (95%) affirmed that computer-based learning is valuable in medical education. With respect to the perceived &#x2018;educational value&#x2019; of resources at their disposal, at baseline (prior to the intervention) house officers rated electronic resources like &#x201C;UptoDate&#x201D; as most valuable (mean: 4.7, SD &#x00B1;0.8, on a 5-point Likert scale with 1= useless and 5=excellent). Original articles were rated as &#x201C;fair &#x2013; good&#x201D; (mean 3.6, SD &#x00B1; 0.8) and textbooks were rated the least favorable (mean 3.1, SD &#x00B1;1.2).</p>
+<sec>
+<title>Characterization of Usage and Impact of the USB Syllabus</title>
+<p>At the conclusion of the nine month study period, fifty out of fifty-three (94%) house officers completed the end of study survey. All fifty respondents (100%) reported to have used the USB Syllabus. Two of the 50 house officers (4%) lost their USB Syllabus during the study period and both were given a replacement.</p>
+<p>In characterizing their experience, forty-five out of fifty house officers (90%) strongly agreed with the following: &#x201C;I liked the idea that I was given the USB syllabus.&#x201D; When asked, if their time using the USB syllabus was well spent, 80% agreed or strongly agreed. Forty-nine out of fifty house officers (98%) disagreed or strongly disagreed that there were technical difficulties using the USB syllabus.</p>
+<p>Most house officers (86%) agreed or strongly agreed that the USB Syllabus met their educational needs. Similarly, 90% agreed or strongly agreed that the USB syllabus stimulated them to read more primary literature. When asked whether the USB syllabus helped them to take better care of patients, 88% agreed or strongly agreed.</p>
+<p>As 45 residents had filled out the baseline survey and 50 residents the post-intervention survey we were able to compare pre- and post surveys for 45 residents. Self-reported original articles read by house staff increased from 3.4 per month at baseline to 4.5 per month by the end of the nine month study period, p&#x003C;0.005.</p>
+<p>Sixteen of the forty-five (45%) increased their self-reported reading of original medical papers by more than three articles per month. PGY-1 level trainees showed the greatest self-reported increase in original articles read per month; from 2.0 to 3.2 per month, p=0.01. Housestaff rated original articles as being more valuable to them for the acquisition of knowledge after being exposed to this intervention as compared to baseline (p&#x003C;0.005).</p>
+<p>Review articles also were rated higher (p=0.02), whereas the perceived value of other educational resources (electronic media like &#x201C;UpToDate&#x201D; (p=0.09), and textbooks (p=0.18)) did not change significantly.</p>
+<p>Selected comments to an open ended question are presented below. All comments were positive and spoke to the usefulness and merit of the USB syllabus.</p>
+<disp-quote><p><italic>&#x201C;This is an awesome resource!&#x201D;</italic></p><p><italic>&#x201C;Super creative idea. I don&#x2019;t think I can do without this tool, now that I have it. I find myself adding to it.&#x201D;</italic></p><p><italic>&#x201C;Excellent! Often referred to it to find useful articles on common topics for my own benefit and for teaching medical students&#x201D;.</italic></p><p><italic>&#x201C;I loved having a portable resource for all of my rotations &#x2013; I wish someone had thought of this sooner!&#x201D;</italic></p><p><italic>&#x201C;The introduction of the USB Syllabus was a fantastic idea that should definitely be perpetuated&#x201D;</italic></p></disp-quote>
+</sec>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>In this pilot study of internal medicine house officers who were given a USB syllabus with pertinent research articles, it appears as if the intervention may have stimulated trainees to read more original articles. In addition to reading more landmark studies that had been chosen by senior clinicians because of their clinical relevance, house officers developed a newfound appreciation of the educational value of original research articles.</p>
+<p>All respondents were using the USB syllabus making it, percentage-wise, a highly accepted electronic medical education resource, comparing favorably to the use of electronic educational resources reported in the literature. Kabrhel and colleagues reported on an online collection of emergency medicine literature for their trainees and showed that one month after its installation, 34% of residents were actively using the web-based electronic syllabus.<sup><xref ref-type="bibr" rid="cit0006">6</xref></sup> Using a similar approach, Tannery reported on an educational website developed as an adjunct education resource for a community and ambulatory medicine clerkship that included links to influential full text journal articles and web resources.<sup><xref ref-type="bibr" rid="cit0007">7</xref></sup> They found that 69% of the students were using this electronic resource regularly. In contrast to these web based educational interventions, the USB drive, has several advantages: (i) favorite articles can be saved and read even without internet and server access, (ii) the collection can be expanded and edited by the individual learner, and (iii) other clinically relevant materials and information can be saved on it.</p>
+<p>The cohort of house officers in our study was comfortable with and frequently used electronic resources for their learning needs. This is in line with the reports by others and speaks to the technological sophistication of contemporary trainees.<sup><xref ref-type="bibr" rid="cit0008">8</xref>,<xref ref-type="bibr" rid="cit0009">9</xref></sup> Lai studied reading habits in primary care internal medicine residents and noted that electronic materials were the most commonly used educational media - 98% reported using resources like &#x201C;UpToDate&#x201D; regularly.<xref ref-type="bibr" rid="cit0008"><sup>8</sup></xref></p>
+<p>Resources like &#x201C;UpToDate&#x201D; or e-medicine, while wonderfully valuable and superb for finding answers or guidance efficiently, do not involve critical appraisal and do not challenge house officers to extract the relevant clinical messages. Studies have shown that trainees primarily go to these authoritative resources, rather than original research articles, to answer their clinical questions,<sup><xref ref-type="bibr" rid="cit0008">8</xref>,<xref ref-type="bibr" rid="cit0010">10</xref></sup> and that time constraint is the primary obstacle related to evidence based practice.<xref ref-type="bibr" rid="cit0011"><sup>11</sup></xref><xref ref-type="bibr" rid="cit0012"><sup>, 12</sup></xref> The USB Syllabus described herein may have impacted upon the concerns about efficiency, possibly because of its organization and the effort that went into article selection. If these factors were responsible for the residents&#x2019; increased reading of the primary medical literature, the syllabus has realized its primary goal.</p>
+<p>The USB syllabus was organized by specialty around common clinical questions in an easy to use format. The prepared format also provided trainees with an information management framework that allowed them to systematically keep track of their reading and learning. The house officers in our study felt that their time using the USB syllabus was well spent. Developing effective reading habits during residency may very well continue throughout these physicians&#x2019; professional lives and the USB syllabus has the potential to have a positive influence on their approach to lifelong learning and information management.<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup></p>
+<sec id="s0004-0001">
+<title>Limitations</title>
+<p>Several limitations of this study should be considered. First, this study relied exclusively on self-report and we were unable to actually observe the trainees reading practices and patterns. Second, our study design was observational and thus the findings in this paper represent associations rather than causality. As all residents received the USB syllabus, we cannot test the educational effect against a control group. While some comments to the investigators during the study period make us believe that the increased reading of original research articles was because of the USB syllabus, we cannot be certain that other stimuli were not also influential. It is not possible to differentiate the effect of 9 months of clinical training (study period) on reading habits of the house-staff from the educational impact of the USB syllabus. The curricula of the PGY-1, PGY-2 and PGY-3 year in the residency program at JHBMC differ significantly. The PGY-1 year in general has the longest working hours and least amount of elective time. In the PGY-2 and more so in the PGY-3 year the elective time increases and average working hours decrease. This difference in available time to read literature could explain why the post-intervention PGY-1 group was found to read fewer articles then the pre-intervention PGY-2 group (the baseline reading assessment was performed 3 months after the start of the academic year). Third, reading more original medical literature by itself may not necessarily translate into practicing evidence based medicine. Windish and colleagues have found that some residents lack knowledge in biostatistics that may be needed to interpret published clinical research.<sup><xref ref-type="bibr" rid="cit0013">13</xref></sup> Although residents felt that the USB syllabus helped them in taking care of their patients, this study design did not allow us to test such hypotheses and we do not know if this resource translated into improved patient care and patient outcomes. Fourth, it is unclear how the USB syllabus would compare to other electronic resources, e.g. web-based only formats. Fifth, this pilot study was performed at an academic medical center, where the majority residents reported planning a scientific career and the majority of graduates pursue academic careers. Thus the external validity and generalizibility of our findings to other residency programs remains unclear. Finally, a limitation of the USB syllabus is that a structured mechanism to update the most recent best evidence is not included. However one could envision a system of a web-based syllabus that includes regular updates combined with a personalized USB syllabus handed to house officers at the beginning of their training to capitalize on the benefit of each technology.</p>
+</sec>
+</sec>
+<sec id="s0005">
+<title>Conclusions</title>
+<p>In conclusion, this USB drive based electronic syllabus seems to have had a positive effect on resident education. Importantly, this intervention eliminated the haphazard way in which trainees are exposed to the medical education. All 3 authors can recall back to points in their training when they were thrilled that they had been given a particular article by an attending physician, and even felt somewhat covetous when seeing colleagues being given articles by role models. Additional research may help to more accurately quantify the effect of a USB syllabus on residents&#x2019; reading practices and patient care, or how this intervention might influence the acquisition of the six ACGME core competencies. Creative solutions using computers and technology will allow us to more effectively educate the physicians of tomorrow in innovative ways.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>The authors are indebted to Dr Hellmann, Dr Ziegelstein, Dr Wolfe and Dr Christmas for providing the USB drives. Dr Rastegar, Dr Lane, Dr Wung, Dr Murthy and Ms. Cheri Smith for their involvement in this project.</p>
+<p>Dr. Wright is an Arnold P. Gold Foundation Associate Professor of Medicine.</p>
+<p>Dr. Wright receives support as a Miller-Coulson Family Scholars through the Johns Hopkins Center for Innovative Medicine.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="web"><collab>UpToDate</collab>. <comment><ext-link ext-link-type="uri" xlink:href="http://www.uptodate.com/home/index.html">http://www.uptodate.com/home/index.html</ext-link></comment></mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="web"><collab>eMedicine</collab>. <comment><ext-link ext-link-type="uri" xlink:href="http://emedicine.medscape.com">http://emedicine.medscape.com</ext-link></comment></mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hojat</surname> <given-names>M</given-names></string-name>, <string-name><surname>Veloski</surname> <given-names>J</given-names></string-name>, <string-name><surname>Nasca</surname> <given-names>TJ</given-names></string-name>, <string-name><surname>Erdmann</surname> <given-names>JB</given-names></string-name>, <string-name><surname>Gonnella</surname> <given-names>JS.</given-names></string-name></person-group> <article-title>Assessing Physicians&#x2019; Orientation Toward Lifelong Learning</article-title>, <source>J Gen Intern Med</source> <year>2006</year>; <volume>21</volume>:<fpage>931</fpage>&#x2013;<lpage>936</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Toedter</surname> <given-names>LJ</given-names></string-name>, <string-name><surname>Thompson</surname> <given-names>LL</given-names></string-name>, <string-name><surname>Rohatgi</surname> <given-names>C.</given-names></string-name></person-group> <article-title>Training surgeons to do evidence-based surgery: a collaborative approach</article-title>. <source>J Am Coll Surg.</source> <year>2004</year> <comment>Aug</comment>: <volume>199</volume>(<issue>2</issue>):<fpage>293</fpage>&#x2013;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Epling</surname> <given-names>J</given-names></string-name>, <string-name><surname>Smucny</surname> <given-names>J</given-names></string-name>, <string-name><surname>Patil</surname> <given-names>A</given-names></string-name>, <string-name><surname>Tudiver</surname> <given-names>F.</given-names></string-name></person-group> <article-title>Teaching evidence-based medicine skills through a residency-developed guideline</article-title>. <source>Fam Med.</source> <year>2002</year> <comment>Oct</comment>;<volume>34</volume>(<issue>9</issue>):<fpage>646</fpage>&#x2013;<lpage>8</lpage></mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kabrhel</surname> <given-names>C</given-names></string-name>, <string-name><surname>Liu</surname> <given-names>S</given-names></string-name>, <string-name><surname>Takayesu</surname> <given-names>JK</given-names></string-name>, <string-name><surname>Thomas</surname> <given-names>SH.</given-names></string-name></person-group> <article-title>Creation of an online collection of emergency medicine literature</article-title>. <source>Acad Emerg Med.</source> <year>2005</year> <comment>Feb</comment>;<volume>12</volume>(<issue>2</issue>):<fpage>173</fpage>&#x2013;<lpage>5</lpage></mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tannery</surname> <given-names>NH</given-names></string-name>, <string-name><surname>Foust</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Gregg</surname> <given-names>AL</given-names></string-name>, <string-name><surname>Hartman</surname> <given-names>LM</given-names></string-name>, <string-name><surname>Kuller</surname> <given-names>AB</given-names></string-name>, <string-name><surname>Worona</surname> <given-names>P</given-names></string-name>, <string-name><surname>Tulsky</surname> <given-names>AA.</given-names></string-name></person-group> <article-title>Use of Web-based library resources by medical students in community and ambulatory settings</article-title>. <source>J Med Libr Assoc.</source> <year>2002</year> <comment>Jul</comment>;<volume>90</volume>(<issue>3</issue>):<fpage>305</fpage>&#x2013;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lai</surname> <given-names>CJ</given-names></string-name>, <string-name><surname>Aagaard</surname> <given-names>E</given-names></string-name>, <string-name><surname>Brandenburg</surname> <given-names>S</given-names></string-name>, <string-name><surname>Nadkarni</surname> <given-names>M</given-names></string-name>, <string-name><surname>Wei</surname> <given-names>HG</given-names></string-name>, <string-name><surname>Baron</surname> <given-names>R.</given-names></string-name></person-group> <article-title>Brief report: Multiprogram evaluation of reading habits of primary care internal medicine residents on ambulatory rotations</article-title>. <source>J Gen Intern Med.</source> <year>2006</year> <comment>May</comment>;<volume>21</volume>(<issue>5</issue>):<fpage>486</fpage>&#x2013;<lpage>9</lpage></mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jao</surname> <given-names>CS</given-names></string-name>, <string-name><surname>Brint</surname> <given-names>SU</given-names></string-name>, <string-name><surname>Hier</surname> <given-names>DB.</given-names></string-name></person-group><article-title>Making the neurology clerkship more effective: can e-Textbook facilitate learning?</article-title> <source>Neurol Res.</source> <year>2005</year> <comment>Oct</comment>;<volume>27</volume>(<issue>7</issue>):<fpage>762</fpage>&#x2013;<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McCord</surname> <given-names>G</given-names></string-name>, <string-name><surname>Smucker</surname> <given-names>WD</given-names></string-name>, <string-name><surname>Selius</surname> <given-names>BA</given-names></string-name>, <string-name><surname>Hannan</surname> <given-names>S</given-names></string-name>, <string-name><surname>Davidson</surname> <given-names>E</given-names></string-name>, <string-name><surname>Schrop</surname> <given-names>SL</given-names></string-name>, <string-name><surname>Rao</surname> <given-names>V</given-names></string-name>, <string-name><surname>Albrecht</surname> <given-names>P.</given-names></string-name></person-group> <article-title>Answering questions at the point of care: do residents practice EBM or manage information sources?</article-title> <source>Acad Med.</source> <year>2007</year> <comment>Mar</comment>;<volume>82</volume>(<issue>3</issue>):<fpage>298</fpage>&#x2013;<lpage>303</lpage></mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bhandari</surname> <given-names>M</given-names></string-name>, <string-name><surname>Montori</surname> <given-names>V</given-names></string-name>, <string-name><surname>Devereaux</surname> <given-names>PJ</given-names></string-name>, <string-name><surname>Dosanjh</surname> <given-names>S</given-names></string-name>, <string-name><surname>Sprague</surname> <given-names>S</given-names></string-name>, <string-name><surname>Guyatt</surname> <given-names>GH.</given-names></string-name></person-group> <article-title>Challenges to the practice of evidence-based medicine during residents' surgical training: a qualitative study using grounded theory</article-title>. <source>Acad Med.</source> <year>2003</year> <comment>Nov</comment>;<volume>78</volume>(<issue>11</issue>):<fpage>1183</fpage>&#x2013;<lpage>90</lpage></mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Green</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Ruff</surname> <given-names>TR.</given-names></string-name></person-group> <article-title>Why do residents fail to answer their clinical questions? A qualitative study of barriers to practicing evidence-based medicine.</article-title> <source>Acad Med.</source> <year>2005</year> <comment>Feb</comment>;<volume>80</volume>(<issue>2</issue>):<fpage>176</fpage>&#x2013;<lpage>82</lpage></mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Windish</surname> <given-names>DM</given-names></string-name>, <string-name><surname>Huot</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Green</surname> <given-names>ML.</given-names></string-name></person-group> <article-title>Medicine residents' understanding of the biostatistics and results in the medical literature.</article-title> <source>JAMA.</source> <year>2007</year> <comment>Sep 5</comment>; <volume>298</volume>(<issue>9</issue>):<fpage>1010</fpage>&#x2013;<lpage>22</lpage>.</mixed-citation></ref></ref-list>
+</back>
+</article>

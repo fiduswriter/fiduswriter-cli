@@ -1,0 +1,552 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">26033-144162-1-SP</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>A prediction model for Clostridium difficile recurrence</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>LaBarbera</surname>
+<given-names initials="F.D.">F.D.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Nikiforov</surname>
+<given-names initials="I.">I.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Parvathenani</surname>
+<given-names initials="A.">A.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Pramil</surname>
+<given-names initials="V.">V.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Gorrepati</surname>
+<given-names initials="S.">S.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0005"/>
+</contrib>
+<aff id="aff0001">Department of Internal Medinicine, PinnacleHealth Hospital, Harrisburg PA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Francis Daniel LaBarbera, MD : <email>flabarbera@pinnaclehealth.org</email> Department of Internal Medicine 205 South Front Street, 3<sup>rd</sup> floor Harrisburg, PA 17104 Brady Building</corresp>
+<corresp id="an0002">Ivan Nikiforov, MD: <email>RushingCraze@gmail.com</email> Department of Internal Medicine 205 South Front Street, 3<sup>rd</sup> floor Harrisburg, PA 17104 Brady Building</corresp>
+<corresp id="an0003">Arvin Parvathenani, MD, MS: <email>Doctorarvin@gmail.com</email> Department of Internal Medicine 205 South Front Street, 3<sup>rd</sup> floor Harrisburg, PA 17104 Brady Building</corresp>
+<corresp id="an0004">Varsha Pramil BS: <email>VP227@cornell.edu</email> Department of Internal Medicine 205 South Front Street, 3<sup>rd</sup> floor Harrisburg, PA 17104 Brady Building</corresp>
+<corresp id="an0005">Subhash Gorrepati MD, MS: <email>SGorrepati@pinnaclehealth.org</email> Department of Internal Medicine 205 South Front Street, 3<sup>rd</sup> floor Harrisburg, PA 17104 Brady Building</corresp>
+<fn>
+<p>I, Francis Daniel LaBarbera, am the guarantor for all parts of this paper.</p>
+</fn>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract:</title>
+<p><italic>Clostridium difficile</italic> infection(CDI) is a growing problem in the community and hospital setting. Its incidence has been on the rise over the last 2 decades and it is quickly becoming a major concern for the health care system. One of the major hurdles in the sucesul treatment of <italic>Clostridium difficile</italic> infection is its high rate of recurrence. There have been few studies that have looked at patterns of recurrence. The studies currently available, have shown a number of risk factors associated with <italic>Clostridium difficle</italic> recurrence(CDR), however, there is little consensus on the impact of most identified risk factors.</p>
+<p>Our study was a retrospective chart review of 198 patients. In our study we decided to use a machine learning algorithm called the Random Forest(RF), to analyze all of the factors which have been proposed to be associated with CDR. This model is capable of making predictions based on a large number of variables, and has outperformed numerous other models and statistical methods. We came up with a model that was able to accurately predict the C. diff recurrence with a sensitivity of 83.3&#x0025;, specificity of 63.1&#x0025;, and area under curve of 82.6&#x0025;. Like other similar studies that have used the RF model, we also had very impressive results. We hope that in the future machine learning algorithms, such as the RF, will see a wider application.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key Words:</title>
+<kwd>Random Forest</kwd>
+<kwd>machine learning algorithm</kwd>
+<kwd>hospital infection</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="21"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background:</title>
+<p><italic>Clostridium difficile</italic> (<italic>C.diff</italic>) is a spore forming, gram-positive bacillus-bacteria that is associated with severe and often life threatening infections and inflammation of the colon. The disease processes can range from mild diarrhea to fulminant colitis and death. <italic>C.diff</italic> has become the most frequent cause of nosocomial diarrhea in the United States. According to the Centers for Disease Control, the infection is responsible for over 14,000 deaths per year. Due to more virulent strains and evolving antimicrobial resistance, the rates of incidence and recurrence have been increasing(<xref ref-type="bibr" rid="cit0001">1</xref>). Additionally, <italic>Clostridium difficle</italic> infection (CDI) contribute to a heavy burden on health care expenses and account for an increased use of medical resources. Recent studies have shown that health care costs ranged from &#x0024;2,871 to &#x0024;4,846 per case for primary CDI and from &#x0024;13,655 to &#x0024;18,067 per case for recurrent CDI (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>Factors, which are known to alter the normal enteric flora, are associated with risk of <italic>C.diff</italic> colonization (<xref ref-type="bibr" rid="cit0003">3</xref>). Although the predominant risk factor among them is associated with antibiotic therapy (<xref ref-type="bibr" rid="cit0004">4</xref>), other postulated risk factors such as: advanced age, chronic illnesses or Co-morbidities, hospitalizations, nonsurgical gastrointestinal procedures, chemotherapy and other immunosuppressants also play a major role in altering the flora and subsequent acquisition of CDI (<xref ref-type="bibr" rid="cit0005">5</xref>). There have been multiple publications that have demonstrated the association of these different variables with acquiring CDI and subsequent re-infections; however, the use of an organized machine-learning, sensitivity analysis approach, such as a Random Forest (RF) statistical model, has not been utilized. In our study, we emulated the wonderful work by Amalukuhan et al (<xref ref-type="bibr" rid="cit0017">17</xref>) and the prediction model they created using a RF model in predicting patients at risk for chronic obstructive pulmonary disease (COPD) exacerbation. We employed the RF machine learning algorithm to accurately predict <italic>Clostridium difficile</italic> recurrence(CDR).</p>
+</sec>
+<sec id="s0002">
+<title>Methodology</title>
+<sec id="s0002-0001">
+<title>Definitions</title>
+<p>&#x2018;Recurrence of CDI&#x2019; was defined as confirmed presence of <italic>C. diff</italic> toxin via Polymerase Chain Reaction (PCR), after complete resolution of diarrhea for a minimum of 2 weeks and a maximum of 6 months and completion of antibiotic therapy (<xref ref-type="bibr" rid="cit0005">5</xref>,<xref ref-type="bibr" rid="cit0006">6</xref>).</p>
+<p>&#x2018;RF is a statistical model used for classification and regression which works by using input variables to create an output of regresin trees. The mode class of all the classes of the individual trees is then chosen as the ouput and is used to determine the variables of interest.</p>
+<p>&#x2018;Regression Trees&#x2019; are binary trees with nodes that correspond to different values in the input variables. These trees are developed using a training set. At each node or branch, the RF algorithm searches for a value that best separates all instances within that node based on the outcome of interest. If the instance chosen is not able to be separated further, then it is called a terminal node. This process is repeated until all instances are terminal nodes.(<xref ref-type="bibr" rid="cit0017">17</xref>).</p>
+</sec>
+<sec id="s0002-0002">
+<title>Variables</title>
+<p>The variables used in this study were selected after an extensive review of literature using only the most common co morbidities associated in patients with CDI and re-infection. Among the numerous existing variables, twenty five of the most strongly associated variables have been selected. Variables which were not found to be significant have not been included in order to optimize the RF algorithm. <xref ref-type="table" rid="t0001">Table 1</xref> depicts the significant variables used in the RF model in this study.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Explanatory Variables used in this study</title></caption>
+<table>
+<tr>
+<td align="left">Age</td>
+<td align="left">Smoking</td>
+</tr>
+<tr>
+<td align="left">Coronary Artery disease</td>
+<td align="left">Low risk antibiotics</td>
+</tr>
+<tr>
+<td align="left">Chronic kidney disease</td>
+<td align="left">High risk antibiotics</td>
+</tr>
+<tr>
+<td align="left">Gastrointestinal (GI) Malignancy</td>
+<td align="left">H2 antagonist</td>
+</tr>
+<tr>
+<td align="left">Gender</td>
+<td align="left">Alcohol use</td>
+</tr>
+<tr>
+<td align="left">Peptic ulcer disease</td>
+<td align="left">No GI surgery</td>
+</tr>
+<tr>
+<td align="left">Inflammatory bowel disease</td>
+<td align="left">One GI surgery</td>
+</tr>
+<tr>
+<td align="left">Immunosuppression</td>
+<td align="left">Two GI surgeries</td>
+</tr>
+<tr>
+<td align="left">Race</td>
+<td align="left">Hypertension</td>
+</tr>
+<tr>
+<td align="left">Gastro esophageal reflux disease</td>
+<td align="left">Proton Pump Inhibitor (PPI) 20 mg</td>
+</tr>
+<tr>
+<td align="left">Corticosteroids</td>
+<td align="left">PPI 40 mg</td>
+</tr>
+<tr>
+<td align="left">Chemotherapy</td>
+<td align="left">PPI 80 mg</td>
+</tr>
+<tr>
+<td align="left">Diabetes</td>
+<td align="left"></td>
+</tr>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0002-0003">
+<title>Sample Selection</title>
+<p>A retrospective chart review was performed on patients diagnosed with CDI based on International Classification of Disease (ICD-9) Codes. The selection of the study population, selection criteria, and samplings were all performed in subject to the approval of the Institutional Review Board (IRB).</p>
+</sec>
+<sec id="s0002-0004">
+<title>Inclusion Criteria</title>
+<p>Patients diagnosed with CDI via Polymerase chain reaction (PCR) between January 2009 and June 2013.</p>
+</sec>
+<sec id="s0002-0005">
+<title>Exclusion Criteria</title>
+<list id="l0001" list-type="order">
+<list-item><p>Patients with recurrence within 2 weeks or &#x003E; 6 months of initial CDI.</p></list-item>
+<list-item><p>Patients with documented &#x201C;non-compliance&#x201D; to prescribed medical therapy.</p></list-item>
+</list>
+</sec>
+<sec id="s0002-0006">
+<title>Sample Size</title>
+<p>Using these criteria, data was collected on 200 randomized patients diagnosed with CDI. Two patients were subsequently removed due to our set exclusion criteria. The prevalence of CDI recurrence within the randomly selected sample size was 15&#x0025; (30 patients).</p>
+</sec>
+<sec id="s0002-0007">
+<title>Data Analysis:</title>
+<p>RF statistical analysis and randomization was performed using the SPM Salford Predictive Modeler&#x00AE; version 6.0 (Salford System, San Diego, CA). The predictive model was designed by University of California, Los Angeles professors Leo Breiman and Adele Cutler. Our sample population were randomly separated into two distinct groups, a training group and a validation group. The training group was composed of 70 &#x0025; of our patients. The remaining 30 &#x0025; were placed in the validation group. The training group was used essentially to create our &#x201C;learning algorithm,&#x201D; which was composed of 2000 regression trees. Each tree is composed of binary nodes or branches, which contributes its results to the variables of interest. At each node, a variable is tested (example 80 mg PPI). At that node, the data entered will either fall into a branch of CDI recurrence or no recurrence. Through the 2000 regression trees, the outcome of interest (recurrence of CDI) will be distinguished. The cumulative predictions created in the 2000 trees will create the probability of the patient having a recurrence of an initial CDI.</p>
+<p>The training and testing groups, although broken into two groups, still allow for all patients in the sample selection to be run through the predictive model. The 30&#x0025; represents only one validation group in one of 500 runs. This group essentially can be completely different from one run to the next. This statement remains the same for the 70&#x0025; training group. As opposed to Amalakuhan&#x2019;s study, which used a 75&#x0025; training group to 25&#x0025; validation group distribution split (<xref ref-type="bibr" rid="cit0018">18</xref>,<xref ref-type="bibr" rid="cit0019">19</xref>), we used an experimental 70&#x0025;: 30&#x0025; distributional split. This allowed an additional 10 patients to our validation group, presumptively strengthening the end result and predictive probability of our model.</p>
+<p>Within both the training and validation group, the predicted probability of determining the patients who had CDR was almost completely equal. The random forest model using the indices as set above was run 500 times, and for each of these 500 runs, the accuracy of the predictive model was assessed by calculating the sensitivity, specificity, area under the curve (AUC) for receiver operating characteristic (ROC), and precision.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results:</title>
+<p>Our population consisted of 198 patients from two sister hospitals in a community setting with a documented CDI. Of those patients, 30 had CDR, giving us a prevalence rate of approximately 15&#x0025;. The mean age of the patients in the recurrence group was 70.8 (SD 17), while the mean age of the population without recurrence was 68.7 (SD 17.7). The majority of the population was Caucasian (88.4&#x0025;) with the remainder of the population being either African American (6.6&#x0025;) or other races (5.0&#x0025;).</p>
+<p>Our final model based on 500 runs of the random forest produced the following results: sensitivity of 83.3&#x0025;, the specificity of 63.1&#x0025;, the overall correct predicted percentage of 66.16&#x0025;, and area under curve of 82.6&#x0025;.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Demographic and Risk FactorTable</title></caption>
+<table>
+<tr>
+<td></td>
+<td align="center">No Recurrence</td>
+<td align="center">Recurrence</td>
+<td align="center">p-Value</td>
+</tr>
+<tr>
+<td align="left">Total Number of Patients</td>
+<td align="char" char=".">168</td>
+<td></td>
+<td align="char" char=".">30</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td align="left"><bold>Demographics</bold></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td align="left">Age (mean, SD, range)</td>
+<td align="char" char=".">68.7 (17.7)</td>
+<td align="char" char=".">3 - 96</td>
+<td align="char" char=".">70.8 (17.0)</td>
+<td align="char" char=".">28 - 93</td>
+<td align="char" char=".">0.5339</td>
+</tr>
+<tr>
+<td align="left">Male (number, %)</td>
+<td align="char" char=".">62</td>
+<td align="char" char=".">36.69%</td>
+<td align="char" char=".">17</td>
+<td align="char" char=".">56.67%</td>
+<td align="char" char=".">0.0393</td>
+</tr>
+<tr>
+<td align="left">Race</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td align="right">Caucasian</td>
+<td align="char" char=".">151</td>
+<td align="char" char=".">89.35%</td>
+<td align="char" char=".">25</td>
+<td align="char" char=".">83.33%</td>
+<td align="char" char=".">0.3544</td>
+</tr>
+<tr>
+<td align="right">African American</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">5.33%</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">13.33%</td>
+<td align="char" char=".">0.1126</td>
+</tr>
+<tr>
+<td align="right">Others</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">5.33%</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">3.33%</td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left"><bold>Risk Factors</bold></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td align="right">Smoking</td>
+<td align="char" char=".">60</td>
+<td align="char" char=".">35.50%</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">26.67%</td>
+<td align="char" char=".">0.3364</td>
+</tr>
+<tr>
+<td align="right">ETOH</td>
+<td align="char" char=".">43</td>
+<td align="char" char=".">25.44%</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">26.67%</td>
+<td align="char" char=".">0.8876</td>
+</tr>
+<tr>
+<td align="right">Hypertension</td>
+<td align="char" char=".">133</td>
+<td align="char" char=".">78.70%</td>
+<td align="char" char=".">22</td>
+<td align="char" char=".">73.33%</td>
+<td align="char" char=".">0.5141</td>
+</tr>
+<tr>
+<td align="right">CAD</td>
+<td align="char" char=".">78</td>
+<td align="char" char=".">46.15%</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">40.00%</td>
+<td align="char" char=".">0.5326</td>
+</tr>
+<tr>
+<td align="right">CKD</td>
+<td align="char" char=".">51</td>
+<td align="char" char=".">30.18%</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">36.67%</td>
+<td align="char" char=".">0.4794</td>
+</tr>
+<tr>
+<td align="right">Diabetes</td>
+<td align="char" char=".">56</td>
+<td align="char" char=".">33.14%</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">40.00%</td>
+<td align="char" char=".">0.4651</td>
+</tr>
+<tr>
+<td align="right">GERD</td>
+<td align="char" char=".">46</td>
+<td align="char" char=".">27.22%</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">26.67%</td>
+<td align="char" char=".">0.9500</td>
+</tr>
+<tr>
+<td align="right">PUD</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">6.51%</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">10.00%</td>
+<td align="char" char=".">0.4479</td>
+</tr>
+<tr>
+<td align="right">IBD</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">1.78%</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0.00%</td>
+<td align="char" char=".">1.0000</td>
+</tr>
+<tr>
+<td align="right">IBS</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">3.55%</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">3.33%</td>
+<td align="char" char=".">1.0000</td>
+</tr>
+<tr>
+<td align="right">GI Cancer</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">2.96%</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">3.33%</td>
+<td align="char" char=".">1.0000</td>
+</tr>
+<tr>
+<td align="right">Immunosuppressed</td>
+<td align="char" char=".">23</td>
+<td align="char" char=".">13.61%</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">13.33%</td>
+<td align="char" char=".">1.0000</td>
+</tr>
+<tr>
+<td align="right">Low risk Antibiotics</td>
+<td align="char" char=".">55</td>
+<td align="char" char=".">32.54%</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">36.67%</td>
+<td align="char" char=".">0.6585</td>
+</tr>
+<tr>
+<td align="right">High risk Antibiotics</td>
+<td align="char" char=".">104</td>
+<td align="char" char=".">61.54%</td>
+<td align="char" char=".">17</td>
+<td align="char" char=".">56.67%</td>
+<td align="char" char=".">0.6145</td>
+</tr>
+<tr>
+<td align="right">H2 Antagonist</td>
+<td align="char" char=".">13</td>
+<td align="char" char=".">7.69%</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">3.33%</td>
+<td align="char" char=".">0.6988</td>
+</tr>
+<tr>
+<td align="right">Corticosteroids</td>
+<td align="char" char=".">26</td>
+<td align="char" char=".">15.38%</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">30.00%</td>
+<td align="char" char=".">0.0527</td>
+</tr>
+<tr>
+<td align="right">Chemothrapy</td>
+<td align="char" char=".">14</td>
+<td align="char" char=".">8.28%</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">3.33%</td>
+<td align="char" char=".">0.7022</td>
+</tr>
+<tr>
+<td align="left"><bold>Number of GI Surgeries</bold></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td align="right">One</td>
+<td align="char" char=".">35</td>
+<td align="char" char=".">20.71%</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">40.00%</td>
+<td align="char" char=".">0.0219</td>
+</tr>
+<tr>
+<td align="right">Two or more</td>
+<td align="char" char=".">16</td>
+<td align="char" char=".">9.47%</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">10.00%</td>
+<td align="char" char=".">1.0000</td>
+</tr>
+<tr>
+<td align="right">None</td>
+<td align="char" char=".">118</td>
+<td align="char" char=".">69.82%</td>
+<td align="char" char=".">15</td>
+<td align="char" char=".">50.00%</td>
+<td align="char" char=".">0.0336</td>
+</tr>
+<tr>
+<td align="left"><bold>PPI Dose</bold></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td align="right">20 mg</td>
+<td align="char" char=".">16</td>
+<td align="char" char=".">9.47%</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">13.33%</td>
+<td align="char" char=".">0.5126</td>
+</tr>
+<tr>
+<td align="right">40mg</td>
+<td align="char" char=".">117</td>
+<td align="char" char=".">69.23%</td>
+<td align="char" char=".">16</td>
+<td align="char" char=".">53.33%</td>
+<td align="char" char=".">0.0883</td>
+</tr>
+<tr>
+<td align="right">80 mg</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0.59%</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">10.00%</td>
+<td align="char" char=".">0.0113</td>
+</tr>
+</table>
+</table-wrap>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3:</label>
+<caption><title>Receiver Operating Curve with Area Under Curve</title></caption>
+<table>
+<tr>
+<td><graphic xlink:href="26033-144162-1-SP_T0003.jpg"/></td>
+</tr>
+</table>
+</table-wrap>
+<sec id="s0003-0001">
+<title>Discussion:</title>
+<p>CDI is a growing concern in the health care system, and it represents one of the most difficult challenges faced by clinicians. Throughout the 1990&#x2019;s and 2000&#x2019;s the amount of <italic>C. diff</italic> related hospital stays per 100,000 population has been steadily increasing, peaking at 114.6 in 2008 from a low of 33.2 in 1993(<xref ref-type="bibr" rid="cit0020">20</xref>). The major problem associated with <italic>C. diff</italic> infection is the high rate of recurrence of 20&#x0025; to 35&#x0025;. If a recurrence has occurred, the chances of a second recurrence further increases to 45-65&#x0025;(<xref ref-type="bibr" rid="cit0011">11</xref>,<xref ref-type="bibr" rid="cit0015">15</xref>). CDR increases mortality and morbidity, length of hospital stay, health care costs, and utilization of other health care resources. It also puts additional burden on the patient&#x2019;s quality of life and their families. Previous studies have also documented that CDR resulted in 265 additional days of vancomycin use and 19.7 days of metronidazole use (<xref ref-type="bibr" rid="cit0013">13</xref>). Although some studies have looked at the causes, there is little consensus on the factors that affect CDR. Prervious studies have identified the following risk factors: age, Horn&#x2019;s index, proton pump inhibitor use, antibiotic use, alteration of colonic microflora, initial disease severity, and hospital exposure (<xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0008">8</xref>,<xref ref-type="bibr" rid="cit0009">9</xref>,<xref ref-type="bibr" rid="cit0012">12</xref>,<xref ref-type="bibr" rid="cit0014">14</xref>).</p>
+<p>For this study, we created a random forest predictive model using multiple well-known risk factors associated with CDI identified in previous studies. After 500 runs of the tree-based algorithm, the random forest model performed extremely well in classifying predictors of <italic>C. diff</italic> recurrence versus non-recurrent cases. The overall accuracy of our random forest model was 66.1&#x0025; with a sensitivity and specificity of 83.3&#x0025; and 63.1&#x0025;, respectively. The area under the receiver-operating curve was 82.6&#x0025;, which was comparable to other strong models. Our literature review did not reveal many studies using prediction models to identify CDR. Hu et al showed similar results. Our study expanded on their work by using a larger amount of patients that were followed for a longer period of time of 3 years. Additionally, specific important co-variables such as PPI&#x2019;s chemotherapy, corticosteroids, and antibiotic use were used in our study(<xref ref-type="bibr" rid="cit0016">16</xref>). We also had a substantially higher sensitivity and AUC.</p>
+<p>The RF has already been used successfully in other studies in determining predictors in various chronic and acute conditions. The study done by Amalakuhan et al (<xref ref-type="bibr" rid="cit0017">17</xref>) previously demonstrated that the RF was excellent at predicting factors associated with readmissions for COPD exacerbation. A well-documented study by Adrienne Chu demonstrated that the random forest machine-learning algorithm outperformed six other prediction models in determining the cause of gastrointestinal bleeding (<xref ref-type="bibr" rid="cit0010">10</xref>). The models that were outperformed included well-known algorithms such as the support vector machine, boosting, artificial neural network, linear discriminant analysis, and logistic regression.</p>
+<p>One of the major strengths of our study was that it contained a large number of patients who were followed for several years (2009-2013). We also used a large number of significant variables in this study to create the prediction model. The study had a high AUC and high sensitivity. One of the major limitations of our study was that the majority of our sample population was Caucasian.</p>
+</sec>
+</sec>
+<sec id="s00014">
+<title>Conclusion</title>
+<p><italic>C. diff</italic> is a growing problem in the hospital and community setting. The recurrent nature of infection is worrisome since repeated use of antibiotics against the same strain of bacteria could lead to resistance mechanisms. In this study, we used the RF machine-learning algorithm to create a strong prediction model with high sensitivity to predict CDR. In the evolving field of medical informatics, the use of such learning algorithm models can be used in risk factor stratification for hospitalized patients. If patients at risk for CDR could be accurately identified, specific management strategies could be developed resulting in better management, decreased morbidity and mortality, better health care resource utilization, and decreased length of hospital stay. We believe that the advantages offered by the RF makes it the ideal tool for this task.</p>
+</sec>
+<sec id="s0005">
+<title>Conflicts of Interest</title>
+<p>The authors would like to report that there are no conflicts of interest in publishing this paper. No private funding was received for this research project.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgments</title>
+<p>We would like to acknowledge Ms. Yijin Wert MS, biostatistician for PinnacleHealth Hospital Systems. We would also like to acknowledge Franklin Fontem MD and Anix Vyas MD for their assistance editing and data gathering for this project.s</p>
+</ack>
+<ref-list id="references">
+<title>Referrences.</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>J.</given-names> <surname>Freeman</surname></string-name>, <string-name><given-names>M. P.</given-names> <surname>Bauer</surname></string-name>, <string-name><given-names>S. D.</given-names> <surname>Baines</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Corver</surname></string-name>, <string-name><given-names>W. N.</given-names>, <surname>Fawley</surname></string-name>, <string-name><given-names>B.</given-names> <surname>Goorhuis</surname></string-name>, <string-name><given-names>E. J.</given-names> <surname>Kuijper</surname></string-name> and <string-name><given-names>M. H.</given-names> <surname>Wilcox</surname></string-name></person-group>. <article-title>The Changing Epidemiology of <italic>Clostridium difficile</italic> Infections</article-title>. <source>Clinical Microbiology Rev</source>. <year>2010</year>, <volume>23</volume>(<issue>3</issue>):<fpage>529</fpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ghantoji</surname> <given-names>SS</given-names></string-name>, <string-name><surname>Sail</surname> <given-names>K</given-names></string-name>, <string-name><surname>Lairson</surname> <given-names>DR</given-names></string-name>, <string-name><surname>DuPont</surname> <given-names>HL</given-names></string-name>, <string-name><surname>Garey</surname> <given-names>KW</given-names></string-name></person-group>. <article-title>Economic healthcare costs of Clostridium difficile infection: a systematic review</article-title>. <source>J Hosp Infect</source>. <year>2010</year> <comment>Apr</comment>; <volume>74</volume>(<issue>4</issue>):<fpage>309</fpage>-<lpage>18</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stuart</surname> <given-names>H.</given-names></string-name> <string-name><surname>Cohen</surname>, <given-names>MD</given-names></string-name>; <string-name><surname>Dale</surname> <given-names>N.</given-names></string-name> <string-name><surname>Gerding</surname>, <given-names>MD</given-names></string-name>; <string-name><surname>Stuart Johnson</surname>, <given-names>MD</given-names></string-name>; <string-name><surname>Ciaran</surname> <given-names>P.</given-names></string-name> <string-name><surname>Kelly</surname>, <given-names>MD</given-names></string-name>; <string-name><surname>Vivian</surname> <given-names>G.</given-names></string-name> <string-name><surname>Loo</surname>, <given-names>MD</given-names></string-name>; <string-name><given-names>L.</given-names> <surname>Clifford</surname></string-name> <string-name><surname>McDonald</surname>, <given-names>MD</given-names></string-name>; <string-name><surname>Jacques Pepin</surname>, <given-names>MD</given-names></string-name>; <string-name><surname>Mark</surname> <given-names>H.</given-names></string-name> <string-name><surname>Wilcox</surname>, <given-names>MD</given-names></string-name></person-group>. <article-title>Clinical Practice Guidelines for Clostridium difficile Infection in Adults: 2010 Update by the Society for Healthcare Epidemiology of America (SHEA) and the Infectious Diseases Society of America (IDSA) Infection control and Hospital epidemiology may</article-title> <year>2010</year>, vol. <volume>31</volume>, no. <issue>5</issue>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McFarland</surname> <given-names>LV</given-names></string-name></person-group>. <article-title>Alternative treatments for Clostridium difficile disease: what really works?</article-title> <source>Journal of Medical Microbiology</source>. <year>2005</year> <comment>Feb</comment>; <volume>54</volume>(<issue>Pt 2</issue>):<fpage>101</fpage>-<lpage>11</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Christina M.</given-names> <surname>Surawicz</surname></string-name>, <string-name><given-names>Lynne V.</given-names> <surname>McFarland</surname></string-name>,, <string-name><given-names>Richard N.</given-names> <surname>Greenberg</surname></string-name>, <string-name><given-names>Moshe</given-names> <surname>Rubin</surname></string-name>, <string-name><given-names>Robert</given-names> <surname>Fekety</surname></string-name>, <string-name><given-names>Maury E.</given-names> <surname>Mulligan</surname></string-name>, <string-name><given-names>Reuben J.</given-names> <surname>Garcia</surname></string-name>, <string-name><given-names>Sally</given-names> <surname>Brandmarker</surname></string-name>, <string-name><given-names>Karen</given-names> <surname>Bowen</surname></string-name>, <string-name><given-names>Delia</given-names> <surname>Borjal</surname></string-name>, and <string-name><given-names>Gary W.</given-names> <surname>Elmer</surname></string-name></person-group>. <article-title>The Search for a Better Treatment for Recurrent Clostridium difficile Disease: Use of High-Dose Vancomycin Combined with Saccharomyces boulardii</article-title>. <source>Clin Infect Dis</source>. (<year>2000</year>) <volume>31</volume> (<issue>4</issue>): <fpage>1012</fpage>-<lpage>1017</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Jacques</given-names> <surname>P&#x00E9;pin</surname></string-name>, <string-name><given-names>Sophie</given-names> <surname>Routhier</surname></string-name>, <string-name><given-names>Sandra</given-names> <surname>Gagnon</surname></string-name>, and <string-name><given-names>Isabel</given-names> <surname>Brazeau</surname></string-name></person-group>. <article-title>Management and Outcomes of a First Recurrence of Clostridium difficile-Associated Disease in Quebec, Canada</article-title>. <source>Clin Infect Dis</source>. (<year>2006</year>) <volume>42</volume> (<issue>6</issue>): <fpage>758</fpage>-<lpage>764</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eyre</surname> <given-names>DW</given-names></string-name>, <string-name><surname>Walker</surname> <given-names>AS</given-names></string-name>, <string-name><surname>Wyllie</surname> <given-names>D</given-names></string-name>, <string-name><surname>Dingle</surname> <given-names>KE</given-names></string-name>, <string-name><surname>Griffiths</surname> <given-names>D</given-names></string-name>, <string-name><surname>Finney</surname> <given-names>J</given-names></string-name>, <string-name><surname>O&#x0027;Connor</surname> <given-names>L</given-names></string-name>, <string-name><surname>Vaughan</surname> <given-names>A</given-names></string-name>, <string-name><surname>Crook</surname> <given-names>DW</given-names></string-name>, <string-name><surname>Wilcox</surname> <given-names>MH</given-names></string-name>, <string-name><surname>Peto</surname> <given-names>TE</given-names></string-name></person-group>; <article-title>Infections in Oxfordshire Research Database.Predictors of first recurrence of Clostridium difficile infection: implications for initial management</article-title>. <source>Clin Infect Dis</source>. <year>2012</year> <comment>Aug</comment>;<volume>55</volume><supplement>Suppl 2</supplement>:<fpage>S77</fpage>-<lpage>87</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Mary Y.</given-names> <surname>Hu</surname></string-name>, <string-name><given-names>Kianoosh</given-names><surname>Katchar</surname></string-name>, <string-name><given-names>Lorraine</given-names> <surname>Kyne</surname></string-name>, <string-name><given-names>Seema</given-names><surname>maroo</surname></string-name>, <string-name><given-names>Sanjeev</given-names> <surname>Tummala</surname></string-name>, <string-name><given-names>Valley</given-names> <surname>Dreisbach</surname></string-name>, <string-name><given-names>Hua</given-names> <surname>Xu</surname></string-name>, <string-name><given-names>Daniel A.</given-names> <surname>Leffler</surname></string-name>, and <string-name><given-names>Ciar&#x00E1;n P.</given-names> <surname>Kelly</surname></string-name></person-group>. <article-title>Prospective Derivation and Validation of a Clinical Prediction Rule for Recurrent <italic>Clostiridium difficle</italic> infection</article-title>. <source>GASTROENTEROLOGY</source> <year>2009</year>;<volume>136</volume>:<fpage>1206</fpage>-<lpage>1214</lpage></mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><collab>JP Kelly</collab>; <article-title>Can we identify patients at high risk of recurrent Clostridium difficile infection?</article-title> <source>ClinMicrobiol Infect</source>. <year>2012</year> <comment>Dec</comment>;<volume>18</volume> <supplement>Suppl 6</supplement>:<fpage>21</fpage>-<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Adrienne</given-names> <surname>Chu</surname></string-name>, <string-name><given-names>Hongshik</given-names> <surname>Ahn</surname></string-name>, <string-name><given-names>Bhawna</given-names> <surname>Halwan</surname></string-name>, <string-name><given-names>Everson LA</given-names> <surname>Artifon</surname></string-name>, <string-name><given-names>Alan</given-names> <surname>Barkun</surname></string-name>, <string-name><given-names>Michail G.</given-names> <surname>Lagoudakis</surname></string-name> and <string-name><given-names>Atul</given-names> <surname>Kumar</surname></string-name></person-group>. <article-title>A decision support system to facilitate management of patients with acute gastrointestinal bleeding</article-title>. <source>Journal of Artificial Intelligence in Medicine</source>. <year>2008</year> <comment>Mar</comment>; Vol <volume>42</volume> Issue <issue>3</issue>,<fpage>247</fpage>-<lpage>259</lpage></mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><article-title>Breaking the cycle: treatment strategies for 163 cases of recurrent Clostridium difficile disease</article-title>. <person-group person-group-type="author"><string-name><surname>McFarland</surname> <given-names>LV</given-names></string-name>; <string-name><surname>Elmer</surname> <given-names>GW</given-names></string-name>; <string-name><surname>Surawicz</surname> <given-names>CM</given-names></string-name></person-group>. <source>Am J Gastroenterol</source>. <year>2002</year>; <volume>97</volume>(<issue>7</issue>):<fpage>1769</fpage>-<lpage>75</lpage></mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><given-names>Robert</given-names> <surname>Fekety</surname></string-name>, <string-name><given-names>Lynne V.</given-names> <surname>McFarland</surname></string-name>, <string-name><given-names>Christina M.</given-names> <surname>Surawicz</surname></string-name>, <string-name><given-names>Richard N.</given-names> <surname>Greenberg</surname></string-name>, <string-name><given-names>Gary W.</given-names> <surname>Elmer</surname></string-name>, and <string-name><given-names>Maury Ellis</given-names> <surname>Mulligan</surname></string-name></person-group>. <source>Recurrent <italic>Clostridium difficile</italic> Diarrhea: Characteristics of and the Risk Factors for Patients Enrolled in a Prospective, Randomized, Double Blind Trial</source>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><article-title>Fecal microbiota transplantation in relapsing Clostridium difficile infection</article-title>. <person-group person-group-type="author"><string-name><given-names>Faith</given-names> <surname>Rohlke</surname></string-name>, <string-name><given-names>Neil</given-names> <surname>Stollman</surname></string-name></person-group>. <source>TherapAdvGastroenterol</source>. <comment>Nov</comment> <year>2012</year>; <volume>5</volume>(<issue>6</issue>): <fpage>403</fpage>&#x2013;<lpage>420</lpage></mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Samie</surname> <given-names>AA</given-names></string-name>, <string-name><surname>Traub</surname> <given-names>M</given-names></string-name>, <string-name><surname>Bachmann</surname> <given-names>K</given-names></string-name>, <string-name><surname>Kopischke</surname> <given-names>K</given-names></string-name>, <string-name><surname>Theilmann</surname> <given-names>L</given-names></string-name></person-group>. <source>Risk factors for recurrence of clostridium difficle associated diarrhea</source>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><given-names>Marya D</given-names> <surname>Zilberberg</surname></string-name>, <string-name><given-names>Kimberly</given-names> <surname>Reske</surname></string-name>, <string-name><given-names>Margaret</given-names> <surname>Olsen</surname></string-name>, <string-name><given-names>Yan</given-names> <surname>Yan</surname></string-name> and <string-name><given-names>Erik R</given-names> <surname>Dubberke</surname></string-name></person-group>. <source>Risk factors for recurrent Clostridium difficile infection (CDI) hospitalization among hospitalized patients with an initial CDI episode: a retrospective cohort study</source>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Daniel E</given-names> <surname>Freedberg</surname></string-name>, <string-name><given-names>Hojjat</given-names> <surname>Salmasian</surname></string-name>, <string-name><given-names>Carol</given-names> <surname>Friedman</surname></string-name> and <string-name><given-names>Julian A</given-names> <surname>Abrams</surname></string-name></person-group>. <article-title>Proton Pump Inhibitors and Risk for Recurrent Clostridium difficile Infection AmongInpatients</article-title>. <source>The American Journal of Gastroenterology</source> <volume>108</volume>, <fpage>1794</fpage>-<lpage>1801</lpage></mixed-citation></ref>
+<ref id="cit0017"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Bravein</given-names> <surname>Amalakuhan</surname></string-name>, <string-name><given-names>Lukasz</given-names> <surname>Kiljanek</surname></string-name>, <string-name><given-names>Arvin</given-names> <surname>Parvathaneni</surname></string-name>, <string-name><given-names>Michael</given-names> <surname>Hester</surname></string-name>, <string-name><given-names>Pramil</given-names> <surname>Cheriyath</surname></string-name>, and <string-name><given-names>Daniel</given-names> <surname>Fischman</surname></string-name></person-group>. <article-title>A prediction model for COPD readmissions: catching up, catching our breath, and improving a national problem</article-title>. <source>Journal of Community Hospital Internal Medicine Perspectives</source> <year>2012</year>, <volume>2</volume>: <fpage>9915</fpage></mixed-citation></ref>
+<ref id="cit0018"><label>19.</label><mixed-citation publication-type="web"><collab>R project</collab>. <article-title>R Project Contributors</article-title>. <comment>Available from</comment>: <comment><ext-link ext-link-type="uri" xlink:href="http://www.r-project.org/">http://www.r-project.org/</ext-link></comment> <comment>[cited 27 February 2011]</comment>.</mixed-citation></ref>
+<ref id="cit0019"><label>20.</label><mixed-citation publication-type="web"><collab>Random Forest package for R project</collab>. <comment>Fortran original: Leo Breiman, Adele Cutler, R port: Andy Liaw, Matthew Wiener. Available from</comment>: <comment><ext-link ext-link-type="uri" xlink:href="http://cran.r-project.org/web/packages/randomForest/index.html">http://cran.r-project.org/web/packages/randomForest/index.html</ext-link></comment> <comment>[cited 27 February 2011]</comment>.</mixed-citation></ref>
+<ref id="cit0020"><label>21.</label><mixed-citation publication-type="web"><article-title>Clostridium difficile Infections (CDI) in Hospital Stays</article-title>, <year>2009</year>. <person-group person-group-type="author"><string-name><given-names>Jennifer</given-names> <surname>Lucado</surname>, <degrees>M.P.H.</degrees></string-name>, <string-name><given-names>Carolyn</given-names> <surname>Gould</surname>, <degrees>M.D., M.S.C.R.</degrees></string-name>, and <string-name><given-names>Anne</given-names> <surname>Elixhauser</surname>, <degrees>Ph.D.</degrees></string-name></person-group> <comment><ext-link ext-link-type="uri" xlink:href="http://www.hcup-us.ahrq.gov/reports/statbriefs/sb124.pdf">http://www.hcup-us.ahrq.gov/reports/statbriefs/sb124.pdf</ext-link></comment></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

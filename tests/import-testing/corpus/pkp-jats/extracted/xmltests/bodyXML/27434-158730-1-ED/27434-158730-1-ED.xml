@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">27434-158730-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Title</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="1"/>
+<table-count count="3"/>
+<ref-count count="29"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background:</title>
+<p>The student-teacher relationship is at the core of medical education, and effective relationships are critical for achieving favorable learning outcomes for medical students.<sup>[<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0004">4</xref>]</sup> Such relationships take time to develop, and studies suggest that medical students&#x2019; clinical experiences may be enhanced by deliberately structuring longitudinal attachments to supervisors.<sup>[<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0005">5</xref>]</sup></p>
+<p>However, schedule alterations, most recently in response to ACGME duty hour regulations implemented in July 2011, may lead to an increase in team fragmentation and all too often come at the expense of team continuity.<sup>[<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>-<xref ref-type="bibr" rid="cit0009">9</xref>]</sup> Such discontinuity begets inefficiency and lack of connection, leading to great frustration and anxiety in learners and incredible challenges for teachers.<sup>[<xref ref-type="bibr" rid="cit0010">10</xref>, <xref ref-type="bibr" rid="cit0011">11</xref>]</sup> At the University of Colorado School of Medicine (UCSOM), 3<sup>rd</sup> year medical students on the inpatient internal medicine clerkship rotate through 2 of 6 possible sites, which include a university hospital, a large public hospital, a veterans affairs hospital, and 3 community hospitals. Inpatient teams are structured as follows: university: 1 attending, 1 resident, 1 intern, and 1 student; public hospital: 1 attending, 1 resident, 1 intern, and 1 student; veterans affairs hospital: 1 attending, 1 resident, 2 interns, and 2 students; and community hospitals: 1 attending; 0-1 resident; 0-2 interns; and 1-2 students. For many years, the public hospital has utilized a shift-based system wherein residents rotate among day, swing (5-11 pm), and night shifts. In July 2012, in response to duty hour reform, the university hospital restructured resident rotations to adopt a similar schedule. At both sites, medical students stay on the day shift, and do not rotate with the residents as they move between shift types. The other 4 hospitals have continued to utilize a night float or an overnight call system with consistent pairing of students and residents during the day shifts.</p>
+<p>We hypothesized that exposure to shift-based schedules with rotating residents would influence student supervision, feedback, teaching, and well-being, through the increase in team fragmentation, thereby leading to a worse medical student educational experience.</p>
+</sec>
+<sec id="s0002">
+<title>Methods:</title>
+<p>A cross-sectional, 46-item survey was performed at the UCSOM as part of <italic>A National Study Of The Impact Of Resident Duty Hours Reform On Medical Student Education During Internal Medicine Clerkship</italic> [publication pending]. All 3<sup>rd</sup> year medical students on internal medicine rotations during the study periods of March-June 2011 (N&#x003D;75) and March-June 2012 (N&#x003D;75) received an invitation via email explaining the purpose of the study and a link to the online survey. Participation was voluntary. Non-respondents received up to 2 additional email invitations to participate. Respondent identifying information was removed prior to analysis. Students were considered exposed to the shift-based model of training if at least one of the two sites at which they rotated during their inpatient internal medicine rotation had adopted a shift-based schedule at the time of their rotation.</p>
+<p>Survey items were grouped into categories measuring student perspectives on teaching/supervision, assessment, percentage of patients already worked up, team support, patient care, and well-being. They were measured using a Likert scale, unless otherwise noted, ranging from 1 to 5 representing strongly disagree, disagree, neutral, agree, or strongly agree. Demographic characteristics are reported according to exposure groups as percentages for dichotomous characteristics and as mean with standard deviation for age at time of survey completion. Interest in an internal medicine career was defined by at least one of five possible career choices identified including internal medicine, medicine-pediatrics, medicine-dermatology, medicine-psychiatry, or medicine-genetics. Likert item responses are reported according to exposure groups as medians [interquartile ranges].</p>
+<p>Differences according to exposure groups were tested with 2-sided chi-square tests and unpaired t-tests. As needed, items were reverse coded so that higher values represented more favorable responses.</p>
+<p>For each of the categories, separate logistic regression models were used to assess the relationship between a shift-based schedule (outcome) and the measures of interest (predictors). Univariate differences in the ordinal Likert responses according to exposure were assessed with Cochran-Mantel-Haenszel tests. Items with univariate p-value &#x2264;0.1 were included as potential covariates in the logistic regression model. For some items measuring teaching/supervision and assessment, the students assessed their attendings, residents and interns separately. If any of the attending, resident, or intern components of an item had a univariate p-value &#x2264;0.1, the item and all of its components were included as potential covariates in the logistic regression model. Backward selection methods were used to determine final models when multiple potential covariates were identified. Pearson correlation coefficients were used to determine correlation between items found to be statistically significant between groups. Statistical analyses were carried out using SAS version 9.3 (SAS Institute, Cary, NC).</p>
+<p>A reverse power calculation indicated that given 30 subjects per group, it would be possible to detect an absolute difference of about 30&#x0025; between the two groups with a power of more than 80&#x0025;.<sup>[<xref ref-type="bibr" rid="cit0012">12</xref>-<xref ref-type="bibr" rid="cit0015">15</xref>]</sup></p>
+<p>The Colorado Multiple Institutional Review Board approved the study.</p>
+</sec>
+<sec id="s0003">
+<title>Results:</title>
+<p>Sixty-seven (44.7&#x0025;) of 150 eligible 3<sup>rd</sup> year medical students responded. Demographics were consistent with those of the class overall. Thirty-seven students (54&#x0025;) were exposed to shift-based schedules, while 31 students (46&#x0025;) were not. Two students, both in the group exposed to shift-based schedules, only completed the demographic data portion of the survey and were, therefore, included only in the demographics.</p>
+<p>More students were exposed to shift-based schedules during Spring 2012 due to the university site adopting a such a schedule (<xref ref-type="table" rid="t0001">Table 1</xref>). Overall, greater than 90&#x0025; reported they strongly agreed or agreed that they were satisfied with the clerkship, and 66&#x0025; expressed interest in internal medicine or a combined specialty with internal medicine. These variables did not vary by exposure.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Demographic Data</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="left">Exposed (n&#x003D;36)</td>
+<td align="left">Not Exposed (n&#x003D;31)</td>
+<td align="left">p-value</td>
+</tr>
+<tr>
+<td align="left">Age Mean (SD)</td>
+<td align="char" char=".">26.5 (2.3)</td>
+<td align="char" char=".">26.3 (2.5)</td>
+<td align="char" char=".">0.76</td>
+</tr>
+<tr>
+<td align="left">Gender, Female N (&#x0025;)</td>
+<td align="char" char=".">19 (52.8)</td>
+<td align="char" char=".">12 (38.7)</td>
+<td align="char" char=".">0.25</td>
+</tr>
+<tr>
+<td align="left">March-June 2011 N (&#x0025;)</td>
+<td align="char" char=".">13 (36.1)</td>
+<td align="char" char=".">21 (67.7)</td>
+<td align="char" char=".">0.01</td>
+</tr>
+<tr>
+<td align="left">March-June 2012 N (&#x0025;)</td>
+<td align="char" char=".">23 (63.9)</td>
+<td align="char" char=".">10 (32.3)</td>
+<td align="char" char=".">0.01</td>
+</tr>
+<tr>
+<td align="left">Interest in Career in Internal Medicine</td>
+<td align="char" char=".">27 (75.0)</td>
+<td align="char" char=".">17 (54.8)</td>
+<td align="char" char=".">0.08</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Univariate analysis yielded 6 survey items with a p value of &#x2264;0.1. These items and all of their components were included as potential covariates in the logistic regression model</p>
+<sec id="s0003-0001">
+<title>Teaching and Supervision</title>
+<p>In response to the question, &#x201C;My attendings were committed to teaching me,&#x201D; the median response of exposed students was 4 with an interquartile range of [4,5], compared with 5 [4,5] for not exposed students (<xref ref-type="table" rid="t0002">Table 2</xref>). Logistic regression analysis showed a statistically significant OR of 0.35 with 95&#x0025; CI of 0.13-0.90 (p&#x003D;0.01). Responses to similar questions involving interns and residents did not significantly vary by exposure. However, students exposed to shift-based schedules were statistically more likely to perceive that interns were able to observe them at the bedside (4 [4,5] vs. 4 [2,4], OR 1.89, 95&#x0025; CI 1.08-3.13, p&#x003D;0.02). Notably, few students in both the exposed and not exposed groups felt that their attendings were able to observe them at the bedside (3[2,3] vs. 3 [2,4]), a difference which did not vary by exposure.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Complete Survey Results prior to Logistic Regression Analysis* Distribution of 5-point Likert questions: 1&#x003D; Strongly Disagree, 2&#x003D; Disagree, 3&#x003D; Neutral, 4&#x003D; Agree, 5&#x003D; Strongly Agree</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">Category</td>
+<td align="left">Question</td>
+<td align="left">Overall (N&#x003D;65)</td>
+<td align="left">Exposed (N&#x003D;34)</td>
+<td align="left">Not Exposed (N&#x003D;31)</td>
+<td align="left">p-Value</td>
+</tr>
+<tr>
+<td align="left">Teaching and Supervision</td>
+<td align="left">Time to Teach</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Attendings</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">0.11</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Residents</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">0.89</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Interns</td>
+<td align="char" char=".">4 [2, 4]</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">4 [2, 4]</td>
+<td align="char" char=".">0.77</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Able to observe at bedside</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Attendings</td>
+<td align="char" char=".">3 [2, 4]</td>
+<td align="char" char=".">3 [2, 3]</td>
+<td align="char" char=".">3 [2, 4]</td>
+<td align="char" char=".">0.13</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Residents</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">4 [3, 5]</td>
+<td align="char" char=".">1.0</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Interns&#x2020;</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [2, 4]</td>
+<td align="char" char=".">0.04</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Effective Teaching</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Attendings&#x2020;</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">0.02</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Residents&#x2020;</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">0.10</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Interns</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [3, 5]</td>
+<td align="char" char=".">0.43</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Committed to Teaching</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Attendings&#x2020;</td>
+<td align="char" char=".">N&#x003D;64 5 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">N&#x003D;305 [4, 5]</td>
+<td align="char" char=".">0.04</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Residents</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">4.5 [4, 5]</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">0.70</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Interns</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">0.41</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Appropriately Supervised</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Attendings</td>
+<td align="char" char=".">N&#x003D;64 4 [3, 4]</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">N&#x003D;30 4 [3, 5]</td>
+<td align="char" char=".">0.15</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Residents</td>
+<td align="char" char=".">N&#x003D;64 4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">N&#x003D;30 5 [4, 5]</td>
+<td align="char" char=".">0.38</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Interns</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">0.82</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Rotation enabled me to learn internal medicine</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">0.59</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">I feel adequately prepared for my sub-I</td>
+<td align="char" char=".">N&#x003D;62 4 [4, 5]</td>
+<td align="char" char=".">N&#x003D;33 4 [4, 5]</td>
+<td align="char" char=".">N&#x003D;29 4 [4, 5]</td>
+<td align="char" char=".">0.52</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Overall satisfaction</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">0.41</td>
+</tr>
+<tr>
+<td align="left">Assessment</td>
+<td align="char" char=".">Useful feedback</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Attendings</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 4]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">0.11</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Residents</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">0.58</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Interns</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">0.61</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Had sufficient exposure to me to evaluate my performance</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Attendings&#x2020;</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">4 [3, 5]</td>
+<td align="char" char=".">0.06</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Residents</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">0.30</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Interns</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">4.5 [4, 5]</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">0.49</td>
+</tr>
+<tr>
+<td align="left">Patient Care</td>
+<td align="char" char=".">Satisfaction with care able to deliver</td>
+<td align="char" char=".">4 [4, 4]</td>
+<td align="char" char=".">4 [4, 4]</td>
+<td align="char" char=".">4 [4, 4]</td>
+<td align="char" char=".">0.37</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Able to follow a patient throughout their hospitalization</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">0.30</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">The care of patients on this service was fragmented**</td>
+<td align="char" char=".">3 [2, 4]</td>
+<td align="char" char=".">3 [2, 4]</td>
+<td align="char" char=".">3 [2, 4]</td>
+<td align="char" char=".">0.38</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Residents appeared satisfied with the care they deliver</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">4 [3, 4]</td>
+<td align="char" char=".">0.93</td>
+</tr>
+<tr>
+<td align="left">Well-being</td>
+<td align="char" char=".">Established meaningful relationship with team members</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">0.31</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Felt supported by my team&#x2020;</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">4 [4, 5]</td>
+<td align="char" char=".">5 [4, 5]</td>
+<td align="char" char=".">0.08</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><label>*</label><p>Reported as Median [Interquartile Range]</p></fn>
+<fn id="tfn0001b"><label>&#x2020;</label><p>Included in Logistic Regression Model</p></fn>
+<fn id="tfn0001c"><label>**</label><p>Reverse coded: 1&#x003D; Strongly Agree; 2&#x003D; Agree; 3&#x003D; Neutral, 4&#x003D; Disagree; 5&#x003D; Strongly Disagree</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Students exposed to shift-based schedules were less likely to perceive their attending provided effective teaching (4 [4,5] vs. 5 [4,5], OR 0.34, 95&#x0025; CI 0.14-0.81, p&#x003D;0.01); however, this question was highly correlated with the question regarding attending commitment to teaching by Pearson correlation coefficients, thus bringing the significance of this finding into question.</p>
+</sec>
+<sec id="s0003-0002">
+<title>Assessment</title>
+<p>Exposed students perceived that residents were statistically less likely to have sufficient contact to assess their performance (OR 0.29, 95&#x0025; CI 0.09-0.91, p&#x003D;0.03), but felt that interns were more likely to have sufficient exposure to them to assess their performance (OR 3.00, 95&#x0025; CI 1.01-8.86, p&#x003D;0.05). The percentage of students reporting their attendings having sufficient exposure to them to assess their performance was low in both exposed (4 [3,4]) and not exposed (4 [3,5]) groups, although the difference did not vary between groups.</p>
+</sec>
+<sec id="s0003-0003">
+<title>Patient Care</title>
+<p>Students in the exposed groups were significantly more likely to report admitting patients who were previously worked up (OR 3.10, 95&#x0025; CI 1.62-5.96, p&#x003D;&#x003C;0.001) (<xref ref-type="fig" rid="f0001">Figure</xref>). However, there was no variation by exposure with regard to perceived satisfaction with the patient care students were able to deliver, ability to follow a patient through their hospitalization, or patient care fragmentation.</p>
+<fig id="f0001"><label>Figure</label>
+<caption><title>Percent of Patients Admitted Who Were Previously Worked Up</title></caption>
+<graphic xlink:href="27434-158730-1-ED_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0003-0004">
+<title>Well-Being</title>
+<p>There was a non-statistically significant trend towards students feeling less team support in the exposed group (OR 0.51, 95&#x0025; CI 0.24-1.11, p&#x003D;0.09). There was no difference in perceived establishment of meaningful relationships with team members.</p>
+</sec>
+</sec>
+<sec id="s0004">
+<title>Discussion:</title>
+<p>Although duty hour regulations are here to stay, schedule modifications to comply with these regulations remain largely up to individual programs.<sup>[<xref ref-type="bibr" rid="cit0016">16</xref>]</sup> As residency programs adjust resident schedules, the impact on medical students should be considered. In our survey, we found that exposure to shift-based schedules decreased student perception of attendings&#x2019; commitment to teaching, decreased student perception of residents&#x2019; ability to assess student performance, increased student perception of interns&#x2019; ability to assess student performance and observe them at the bedside, and increased student perception of admitting previously worked up patients. These results raise important questions about the teaching, supervision and assessment of medical students in the context of their teams&#x2019; schedules.</p>
+<p>First, the role of the intern with students appears to be increasingly important in the setting of shift-based schedules. This largely reflects that, in the university schedule, interns do not rotate through swing and night shifts and, therefore, remain in more continuity with the medical students. Although perhaps less optimal than experienced clinician educators,<sup>[<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0017">17</xref>, <xref ref-type="bibr" rid="cit0018">18</xref>]</sup> house officers have been shown to have important roles in student career choice as well as undergraduate medical education.<sup>[<xref ref-type="bibr" rid="cit0019">19</xref>-<xref ref-type="bibr" rid="cit0023">23</xref>]</sup> Our study suggests that additional time and resources should be invested in efforts to ensure that interns (or the resident level maximally paired with the medical student) are ready to serve as teachers. Additionally, these house officers are in a unique position to evaluate medical students, and could provide an assessment of medical student performance based on direct observations. Furthermore, in our study, very few students felt that attendings were able to directly observe them at the patient&#x2019;s bedside. House officer training in medical student assessment will be critical given this changing role.</p>
+<p>Second, our results that shift-based schedules increase student exposure to previously worked-up patients are consistent with the literature to date.<sup>[<xref ref-type="bibr" rid="cit0024">24</xref>]</sup> A prior study by Lang, et. al. suggested that teams admitting daily rather than on an every 4<sup>th</sup> day call cycle increased student exposure to hand-off patients by 50&#x0025;.<sup>[<xref ref-type="bibr" rid="cit0025">25</xref>]</sup> They found a small association between &#x201C;fresh&#x201D; patients without prior evaluation seen by medical students and improved performance on the NBME subject exam.<sup>[<xref ref-type="bibr" rid="cit0025">25</xref>]</sup> Further analysis suggested that those students in the lowest quartile of performance on the NBME benefitted the most from admission of &#x201C;fresh&#x201D; patients,<sup>[<xref ref-type="bibr" rid="cit0025">25</xref>]</sup> suggesting that application of shift-based schedules adversely effects the performance of those students who are most at risk.</p>
+<p>Third, exposure to the shift schedule decreases medical student perception of attendings&#x2019; commitment to teaching but not that of residents or interns. This may be due to increased attending physician stress in the setting of rapid team turnover. Additionally, changes in resident and intern schedules may have adversely affected attending physicians in other ways including increased perceived workload.<sup>[<xref ref-type="bibr" rid="cit0026">26</xref>]</sup> These changes came at a time when stress and burnout among US physicians is already very high.<sup>[<xref ref-type="bibr" rid="cit0027">27</xref>-<xref ref-type="bibr" rid="cit0029">29</xref>]</sup></p>
+<p>This study has several limitations. First, self-reported survey data is, by its very nature, subjective. The sample size was small and from a single institution, limiting generalizability. The low response rate introduces the possibility of non-response bias. Although students rotated through 2 of 6 possible sites, only a single survey was conducted at the end of their rotation, introducing recall bias and potentially introducing additional confounding variables not solely explained by exposure to shift-based schedules. However, faculty and site evaluations across sites were otherwise consistent for the clerkship as a whole on end of rotation evaluations. Moreover, given that we counted any exposure to the shift-based system as exposed, recall bias would likely reduce the impact of shift-based systems on overall student experiences. Also, although the results showed multiple statistical differences, the precise magnitude of these differences are difficult to determine. More exposed students came from Spring 2012 data due to the university adopting a shift-based, rotating resident schedule after duty hour reform, potentially causing the data to reflect the impact of duty hour changes.</p>
+</sec>
+<sec id="s0005">
+<title>Summary/Next Steps:</title>
+<p>Despite these limitations, we believe this is one of the first studies to assess the impact of shift-based schedules on medical students. Designing longitudinal team-based experiences could enhance relationships between students, residents, and attendings thereby improving team-based education and ultimately patient care.<sup>[<xref ref-type="bibr" rid="cit0002">2</xref>]</sup> Continued research should be conducted to explore the impact of shift-based schedules and team discontinuity and efforts towards limiting its effects should be implemented and evaluated.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3:</label>
+<caption><title>Logistic Regression Model Statistically Significant Results</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">Question</td>
+<td align="left">OR*</td>
+<td align="left">95&#x0025; CI</td>
+<td align="left">p-Value</td>
+</tr>
+<tr>
+<td align="left">Attendings committed to teaching</td>
+<td align="char" char=".">0.35</td>
+<td align="char" char=".">0.13-0.90</td>
+<td align="char" char=".">0.01</td>
+</tr>
+<tr>
+<td align="left">Interns observe at the bedside</td>
+<td align="char" char=".">1.89</td>
+<td align="char" char=".">1.08-3.13</td>
+<td align="char" char=".">0.02</td>
+</tr>
+<tr>
+<td align="left">Interns assess student performance</td>
+<td align="char" char=".">3.00</td>
+<td align="char" char=".">1.01-8.86</td>
+<td align="char" char=".">0.05</td>
+</tr>
+<tr>
+<td align="left">Residents assess student performance</td>
+<td align="char" char=".">0.29</td>
+<td align="char" char=".">0.09-0.91</td>
+<td align="char" char=".">0.03</td>
+</tr>
+<tr>
+<td align="left">Meaningful relationships</td>
+<td align="char" char=".">0.51</td>
+<td align="char" char=".">0.24-1.11</td>
+<td align="char" char=".">0.09</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001d"><label>*</label><p>Positive OR favors exposure</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Haidet</surname>, <given-names>P.</given-names></string-name> and <string-name><given-names>H.F.</given-names> <surname>Stein</surname></string-name></person-group>, <article-title>The role of the student-teacher relationship in the formation of physicians. The hidden curriculum as process</article-title>. <source>J Gen Intern Med</source>, <year>2006</year>. <volume>21</volume> <issue>Suppl 1</issue>: p. <fpage>S16</fpage>-<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hirsh</surname>, <given-names>D.A.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>&#x0022;Continuity&#x0022; as an organizing principle for clinical education reform</article-title>. <source>N Engl J Med</source>, <year>2007</year>. <volume>356</volume>(<issue>8</issue>): p. <fpage>858</fpage>-<lpage>66</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Irby</surname>, <given-names>D.M.</given-names></string-name></person-group>, <article-title>Teaching and learning in ambulatory care settings: a thematic review of the literature</article-title>. <source>Acad Med</source>, <year>1995</year>. <volume>70</volume>(<issue>10</issue>): p. <fpage>898</fpage>-<lpage>931</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Paukert</surname>, <given-names>J.L.</given-names></string-name> and <string-name><given-names>B.F.</given-names> <surname>Richards</surname></string-name></person-group>, <article-title>How medical students and residents describe the roles and characteristics of their influential clinical teachers</article-title>. <source>Acad Med</source>, <year>2000</year>. <volume>75</volume>(<issue>8</issue>): p. <fpage>843</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hauer</surname>, <given-names>K.E.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>More is better: students describe successful and unsuccessful experiences with teachers differently in brief and longitudinal relationships</article-title>. <source>Acad Med</source>, <year>2012</year>. <volume>87</volume>(<issue>10</issue>): p. <fpage>1389</fpage>-<lpage>96</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kogan</surname>, <given-names>J.R.</given-names></string-name>, <string-name><given-names>L.M.</given-names> <surname>Bellini</surname></string-name>, and <string-name><given-names>J.A.</given-names> <surname>Shea</surname></string-name></person-group>, <article-title>The impact of resident duty hour reform in a medicine core clerkship</article-title>. <source>Acad Med</source>, <year>2004</year>. <volume>79</volume>(<issue>10 Suppl</issue>): p. <fpage>S58</fpage>-<lpage>61</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Weinstein</surname>, <given-names>D.F.</given-names></string-name></person-group>, <article-title>Duty hours for resident physicians--tough choices for teaching hospitals</article-title>. <source>N Engl J Med</source>, <year>2002</year>. <volume>347</volume>(<issue>16</issue>): p. <fpage>1275</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Steinbrook</surname>, <given-names>R.</given-names></string-name></person-group>, <article-title>The debate over residents&#x0027; work hours</article-title>. <source>N Engl J Med</source>, <year>2002</year>. <volume>347</volume>(<issue>16</issue>): p. <fpage>1296</fpage>-<lpage>302</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="web"><collab><italic>ACGME Common Program Requirements</italic></collab>. <year>2010</year> <comment>[cited 2012 September 28]</comment>; Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://www.acgme.org/acgmeweb/GraduateMedicalEducation/DutyHours.aspx">http://www.acgme.org/acgmeweb/GraduateMedicalEducation/DutyHours.aspx</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Irby</surname>, <given-names>D.M.</given-names></string-name></person-group>, <article-title>Educational continuity in clinical clerkships</article-title>. <source>N Engl J Med</source>, <year>2007</year>. <volume>356</volume>(<issue>8</issue>): p. <fpage>856</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bernabeo</surname>, <given-names>E.C.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Lost in transition: the experience and impact of frequent changes in the inpatient learning environment</article-title>. <source>Acad Med</source>, <year>2011</year>. <volume>86</volume>(<issue>5</issue>): p. <fpage>591</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Lachin</surname>, <given-names>J.M.</given-names></string-name></person-group>, <chapter-title><italic>Biostatistical methods : the assessment of relative risks</italic></chapter-title>. <source>Wiley series in probability and statistics</source>. <year>2000</year>, <publisher-loc>New York</publisher-loc>: <publisher-name>Wiley</publisher-name>. <fpage>xvii</fpage>, <lpage>529 p</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Chow</surname>, <given-names>S.-C.</given-names></string-name>, <string-name><given-names>J.</given-names> <surname>Shao</surname></string-name>, and <string-name><given-names>H.</given-names> <surname>Wang</surname></string-name></person-group>, <chapter-title><italic>Sample size calculations in clinical research</italic></chapter-title>. <source>Biostatistics</source>. <year>2003</year>, <publisher-loc>New York</publisher-loc>: <publisher-name>Marcel Dekker</publisher-name>. <fpage>ix</fpage>, <lpage>358 p</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fleiss</surname>, <given-names>J.L.</given-names></string-name>, <string-name><given-names>B.A.</given-names> <surname>Levin</surname></string-name>, and <string-name><given-names>M.C.</given-names> <surname>Paik</surname></string-name></person-group>, <source><italic>Statistical methods for rates and proportions</italic></source>. <comment>3rd ed</comment>. <source>Wiley series in probability and statistics</source>. <year>2003</year>, <person-group person-group-type="author"><string-name><surname>Hoboken</surname>, <given-names>N.J.</given-names></string-name>: <string-name><given-names>J.</given-names> <surname>Wiley</surname></string-name></person-group>. <fpage>xxvii</fpage>, <lpage>760 p</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Machin</surname>, <given-names>D.</given-names></string-name></person-group>, <chapter-title><italic>Sample size tables for clinical studies</italic></chapter-title>. <comment>2nd ed</comment>. <year>1997</year>, <publisher-loc>Oxford England ; Malden, MA, USA</publisher-loc>: <publisher-name>Blackwell Science</publisher-name>. <fpage>x</fpage>, <lpage>315 p</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="web"><collab><italic>ACGME Common Program Requirements</italic></collab>. <year>2010</year>; Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://www.acgme.org/acgmeweb/GraduateMedicalEducation/DutyHours.aspx">http://www.acgme.org/acgmeweb/GraduateMedicalEducation/DutyHours.aspx</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fishbein</surname>, <given-names>R.H.</given-names></string-name></person-group>, <article-title>Professionalism and &#x0027;the master clinician&#x0027;--an early learning experience</article-title>. <source>J Eval Clin Pract</source>, <year>2000</year>. <volume>6</volume>(<issue>3</issue>): p. <fpage>241</fpage>-<lpage>3</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Beckman</surname>, <given-names>T.J.</given-names></string-name></person-group>, <article-title>Lessons learned from a peer review of bedside teaching</article-title>. <source>Acad Med</source>, <year>2004</year>. <volume>79</volume>(<issue>4</issue>): p. <fpage>343</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sternszus</surname>, <given-names>R.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Residents as role models: impact on undergraduate trainees</article-title>. <source>Acad Med</source>, <year>2012</year>. <volume>87</volume>(<issue>9</issue>): p. <fpage>1282</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wright</surname>, <given-names>S.</given-names></string-name>, <string-name><given-names>A.</given-names> <surname>Wong</surname></string-name>, and <string-name><given-names>C.</given-names> <surname>Newill</surname></string-name></person-group>, <article-title>The impact of role models on medical students</article-title>. <source>J Gen Intern Med</source>, <year>1997</year>. <volume>12</volume>(<issue>1</issue>): p. <fpage>53</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hill</surname>, <given-names>A.G.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>A systematic review of resident-as-teacher programmes</article-title>. <source>Med Educ</source>, <year>2009</year>. <volume>43</volume>(<issue>12</issue>): p. <fpage>1129</fpage>-<lpage>40</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Musunuru</surname>, <given-names>S.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Effective surgical residents strongly influence medical students to pursue surgical careers</article-title>. <source>J Am Coll Surg</source>, <year>2007</year>. <volume>204</volume>(<issue>1</issue>): p. <fpage>164</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nguyen</surname>, <given-names>S.Q.</given-names></string-name> and <string-name><given-names>C.M.</given-names> <surname>Divino</surname></string-name></person-group>, <article-title>Surgical residents as medical student mentors</article-title>. <source>Am J Surg</source>, <year>2007</year>. <volume>193</volume>(<issue>1</issue>): p. <fpage>90</fpage>-<lpage>3</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Horwitz</surname>, <given-names>L.I.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Transfers of patient care between house staff on internal medicine wards: a national survey</article-title>. <source>Arch Intern Med</source>, <year>2006</year>. <volume>166</volume>(<issue>11</issue>): p. <fpage>1173</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lang</surname>, <given-names>V.J.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Association between hand-off patients and subject exam performance in medicine clerkship students</article-title>. <source>J Gen Intern Med</source>, <year>2009</year>. <volume>24</volume>(<issue>9</issue>): p. <fpage>1018</fpage>-<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dozois</surname>, <given-names>E.J.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Perceived impact of the 80-hour workweek: five years later</article-title>. <source>J Surg Res</source>, <year>2009</year>. <volume>156</volume>(<issue>1</issue>): p. <fpage>3</fpage>-<lpage>15</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><label>27.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Reed</surname>, <given-names>D.A.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Effect of residency duty-hour limits: views of key clinical faculty</article-title>. <source>Arch Intern Med</source>, <year>2007</year>. <volume>167</volume>(<issue>14</issue>): p. <fpage>1487</fpage>-<lpage>92</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><label>28.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Arora</surname>, <given-names>V.</given-names></string-name> and <string-name><given-names>D.</given-names> <surname>Meltzer</surname></string-name></person-group>, <article-title>Effect of ACGME duty hours on attending physician teaching and satisfaction</article-title>. <source>Arch Intern Med</source>, <year>2008</year>. <volume>168</volume>(<issue>11</issue>): p. <fpage>1226</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0029"><label>29.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shanafelt</surname>, <given-names>T.D.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Burnout and Satisfaction With Work-Life Balance Among US Physicians Relative to the General US Population</article-title>. <source>Arch Intern Med</source>, <year>2012</year>: p. <fpage>1</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

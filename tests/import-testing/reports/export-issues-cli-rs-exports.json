@@ -1,0 +1,119 @@
+{
+  "label": "cli-rs-exports",
+  "generatedAt": "2026-12-30T09:04:15.499Z",
+  "totalFiles": 1388,
+  "exportedBothOk": 1388,
+  "failed": 0,
+  "issues": [
+    {
+      "rel": "iypt/2010_17_Kelvin's_dropper_Georgia_AB_v1.docx",
+      "basename": "2010_17_Kelvin's_dropper_Georgia_AB_v1.fidus",
+      "corpus": "iypt",
+      "importLabel": "cli-rs",
+      "fidusPath": "/home/johannes/src/fiduswriter/fiduswriter-cli-rs/import-testing/out/fidus/cli-rs/iypt/2010_17_Kelvin's_dropper_Georgia_AB_v1.fidus",
+      "ok": true,
+      "odt": {
+        "ok": true,
+        "outputPath": "/home/johannes/src/fiduswriter/fiduswriter-cli-rs/import-testing/out/export/cli-rs-exports/iypt/2010_17_Kelvin's_dropper_Georgia_AB_v1.odt",
+        "sizeBytes": 795673,
+        "durationMs": 2162,
+        "exportError": null,
+        "warnings": [],
+        "errors": [],
+        "reader": {
+          "tool": "pandoc",
+          "ok": true,
+          "format": "odt",
+          "durationMs": 158,
+          "textChars": 16559,
+          "error": null,
+          "stderr": "[WARNING] Could not convert TeX math \\frac{dU}{dt} = \\alpha U, rendering as TeX\n[WARNING] Could not convert TeX math \\alpha \\sim \\frac{1}{C + C_{Load}} \\cdot \\left( {nC_{Drop} - \\frac{a}{R_{Ground}} - \\frac{b}{R_{({1\\leftrightarrow 2})}},C,R,R} \\right), rendering as TeX\n[WARNING] Could not convert TeX math nC_{Drop} < \\frac{a}{R_{Ground}} + \\frac{b}{R_{({1\\leftrightarrow 2})}}, rendering as TeX\n[WARNING] Could not convert TeX math I_{2} = C\\frac{dU_{L}}{dt}, rendering as TeX\n[WARNING] Could not convert TeX math I_{3} = \\frac{U_{L} - U_{R}}{R_{Load}}, rendering as TeX\n[WARNING] Could not convert TeX math I_{4} = I_{5} + I_{6} = \\frac{\\left. \\left( {C_{Load} \\cdot d\\left( U \\right.} \\right)_{Load} - U_{R} \\right)}{dt} + \\frac{U_{L}}{R_{Ground}}, rendering as TeX\n[WARNING] Could not convert TeX math \\left( {\\left. - nC_{Drop} + \\frac{1}{R_{Load}} \\right)\\left( {U} \\right)_{R} - \\left( \\frac{1}{R_{Load}} + \\frac{1}{R_{Ground}},C,R,U,R,R \\right.} \\right)U_{L} = C\\frac{dU_{L}}{dt} + \\frac{\\l"
+        }
+      },
+      "docx": {
+        "ok": true,
+        "outputPath": "/home/johannes/src/fiduswriter/fiduswriter-cli-rs/import-testing/out/export/cli-rs-exports/iypt/2010_17_Kelvin's_dropper_Georgia_AB_v1.docx",
+        "sizeBytes": 941407,
+        "durationMs": 2847,
+        "exportError": null,
+        "warnings": [
+          "Type not supported: merror"
+        ],
+        "errors": [],
+        "reader": {
+          "tool": "pandoc",
+          "ok": true,
+          "format": "docx",
+          "durationMs": 334,
+          "textChars": 16076,
+          "error": null,
+          "stderr": "[WARNING] Could not convert TeX math \\frac{dU}{dt} = \\alpha U, rendering as TeX\n[WARNING] Could not convert TeX math \\alpha \\sim \\frac{1}{C + C_{Load}} \\cdot (nC_{Drop} - \\frac{a}{R_{Ground}} - \\frac{b}{R_{(1 \\leftrightarrow 2)}},C,R,R), rendering as TeX\n[WARNING] Could not convert TeX math nC_{Drop} < \\frac{a}{R_{Ground}} + \\frac{b}{R_{(1 \\leftrightarrow 2)}}, rendering as TeX\n[WARNING] Could not convert TeX math I_{2} = C\\frac{dU_{L}}{dt}, rendering as TeX\n[WARNING] Could not convert TeX math I_{3} = \\frac{U_{L} - U_{R}}{R_{Load}}, rendering as TeX\n[WARNING] Could not convert TeX math I_{4} = I_{5} + I_{6} = \\frac{{(C_{Load} \\cdot d(U)}_{Load} - U_{R})}{dt} + \\frac{U_{L}}{R_{Ground}}, rendering as TeX\n[WARNING] Could not convert TeX math ( - nC_{Drop} + \\frac{1}{R_{Load}}){(U)}_{R} - (\\frac{1}{R_{Load}} + \\frac{1}{R_{Ground}},C,R,U,R,R)U_{L} = C\\frac{dU_{L}}{dt} + \\frac{{(C_{Load} \\cdot d(U)}_{Load} - U_{R})}{dt}, rendering as TeX\n[WARNING] Could not convert TeX math ( - nC_{Drop} + "
+        }
+      },
+      "workerError": null,
+      "workerStderr": null,
+      "issues": [
+        {
+          "kind": "warning",
+          "format": "docx",
+          "detail": "Type not supported: merror"
+        }
+      ]
+    },
+    {
+      "rel": "iypt/2010_17_Kelvin's_dropper_Georgia_AB_v2.docx",
+      "basename": "2010_17_Kelvin's_dropper_Georgia_AB_v2.fidus",
+      "corpus": "iypt",
+      "importLabel": "cli-rs",
+      "fidusPath": "/home/johannes/src/fiduswriter/fiduswriter-cli-rs/import-testing/out/fidus/cli-rs/iypt/2010_17_Kelvin's_dropper_Georgia_AB_v2.fidus",
+      "ok": true,
+      "odt": {
+        "ok": true,
+        "outputPath": "/home/johannes/src/fiduswriter/fiduswriter-cli-rs/import-testing/out/export/cli-rs-exports/iypt/2010_17_Kelvin's_dropper_Georgia_AB_v2.odt",
+        "sizeBytes": 796720,
+        "durationMs": 2260,
+        "exportError": null,
+        "warnings": [],
+        "errors": [],
+        "reader": {
+          "tool": "pandoc",
+          "ok": true,
+          "format": "odt",
+          "durationMs": 230,
+          "textChars": 17317,
+          "error": null,
+          "stderr": "[WARNING] Could not convert TeX math \\frac{dU}{dt} = \\alpha U, rendering as TeX\n[WARNING] Could not convert TeX math \\alpha \\sim \\frac{1}{C + C_{Load}} \\cdot \\left( {nC_{Drop} - \\frac{a}{R_{Ground}} - \\frac{b}{R_{({1\\leftrightarrow 2})}},C,R,R} \\right), rendering as TeX\n[WARNING] Could not convert TeX math nC_{Drop} < \\frac{a}{R_{Ground}} + \\frac{b}{R_{({1\\leftrightarrow 2})}}, rendering as TeX\n[WARNING] Could not convert TeX math I_{2} = C\\frac{dU_{L}}{dt}, rendering as TeX\n[WARNING] Could not convert TeX math I_{3} = \\frac{U_{L} - U_{R}}{R_{Load}}, rendering as TeX\n[WARNING] Could not convert TeX math I_{4} = I_{5} + I_{6} = \\frac{\\left. \\left( {C_{Load} \\cdot d\\left( U \\right.} \\right)_{Load} - U_{R} \\right)}{dt} + \\frac{U_{L}}{R_{Ground}}, rendering as TeX\n[WARNING] Could not convert TeX math \\left( {\\left. - nC_{Drop} + \\frac{1}{R_{Load}} \\right)\\left( {U} \\right)_{R} - \\left( \\frac{1}{R_{Load}} + \\frac{1}{R_{Ground}},C,R,U,R,R \\right.} \\right)U_{L} = C\\frac{dU_{L}}{dt} + \\frac{\\l"
+        }
+      },
+      "docx": {
+        "ok": true,
+        "outputPath": "/home/johannes/src/fiduswriter/fiduswriter-cli-rs/import-testing/out/export/cli-rs-exports/iypt/2010_17_Kelvin's_dropper_Georgia_AB_v2.docx",
+        "sizeBytes": 944483,
+        "durationMs": 2997,
+        "exportError": null,
+        "warnings": [
+          "Type not supported: merror"
+        ],
+        "errors": [],
+        "reader": {
+          "tool": "pandoc",
+          "ok": true,
+          "format": "docx",
+          "durationMs": 245,
+          "textChars": 16835,
+          "error": null,
+          "stderr": "[WARNING] Could not convert TeX math \\frac{dU}{dt} = \\alpha U, rendering as TeX\n[WARNING] Could not convert TeX math \\alpha \\sim \\frac{1}{C + C_{Load}} \\cdot (nC_{Drop} - \\frac{a}{R_{Ground}} - \\frac{b}{R_{(1 \\leftrightarrow 2)}},C,R,R), rendering as TeX\n[WARNING] Could not convert TeX math nC_{Drop} < \\frac{a}{R_{Ground}} + \\frac{b}{R_{(1 \\leftrightarrow 2)}}, rendering as TeX\n[WARNING] Could not convert TeX math I_{2} = C\\frac{dU_{L}}{dt}, rendering as TeX\n[WARNING] Could not convert TeX math I_{3} = \\frac{U_{L} - U_{R}}{R_{Load}}, rendering as TeX\n[WARNING] Could not convert TeX math I_{4} = I_{5} + I_{6} = \\frac{{(C_{Load} \\cdot d(U)}_{Load} - U_{R})}{dt} + \\frac{U_{L}}{R_{Ground}}, rendering as TeX\n[WARNING] Could not convert TeX math ( - nC_{Drop} + \\frac{1}{R_{Load}}){(U)}_{R} - (\\frac{1}{R_{Load}} + \\frac{1}{R_{Ground}},C,R,U,R,R)U_{L} = C\\frac{dU_{L}}{dt} + \\frac{{(C_{Load} \\cdot d(U)}_{Load} - U_{R})}{dt}, rendering as TeX\n[WARNING] Could not convert TeX math ( - nC_{Drop} + "
+        }
+      },
+      "workerError": null,
+      "workerStderr": null,
+      "issues": [
+        {
+          "kind": "warning",
+          "format": "docx",
+          "detail": "Type not supported: merror"
+        }
+      ]
+    }
+  ]
+}

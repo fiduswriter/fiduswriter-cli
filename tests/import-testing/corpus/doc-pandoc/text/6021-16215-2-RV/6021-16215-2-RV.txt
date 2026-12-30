@@ -1,0 +1,102 @@
+﻿EVALUATING THE HEALTH OF NATIONS: A LIBYAN PERSPECTIVE 
+Please add the names of the authors and their affiliation
+
+Researchers leave no doubt regarding the importance of a health system, since health is considered as a fundamental contributor to the welfare of every country (1). As a, the evaluation and ranking of countries based on their health status therefore is a crucial issue. Despite numerous attempts, health systems are a difficult issue to measure. The vast majority of researchers use mortality rates as indicator of the country’s health status (2). However, this approach assumes that health is a one-dimensional concept, which is not precisely true (3, 4).
+In this paper, more variables are incorporated into analysis by using the statistical I2-distance method to create a synthesised indicator. Consequently, each country’s health status will be quantified and differences between them evaluated. Further, on, the correlation of each indicator with the I2-distance value will be presented. This approach will provide information on which indicators are more significant (than others) in determining the health status of countries (5). 
+The I2-distance Method
+I2-distance method was proposed and defined by Ivanovic (6, 7). Ivanovic devised this method in order to rank countries according to their level of socio-economic development. 
+For a selected set of variableschosen to characterize the entities, the I2-distance between two entities  and  is defined as
+
+where  is the square distance between the values of variable  for and , e.g. discriminate effect,
+, 		
+ the standard deviation of , and  is a partial coefficient of the correlation between  and , .
+Data and Results
+The selection of the indicators was done in order to reflect the health of individuals and state of health services (4). Data from the Statistical Information System of the World Health Organisation and EMRO (add the full name of EMRO) was used (3, 5).
+Indicators of the Health of Individuals
+Total life expectancy at birth (years) 
+Neonatal mortality rate (per 1,000 live births)
+Infant mortality rate (per 1,000 live births) 
+Under five mortality rate (per 1,000 live births)
+Maternal mortality rate (per 1,000 live births)
+Indicators of Health Services
+Population with access to local health services, total (%)
+The number of dentists per 10,000 people
+The number of nurses per 10,000 people
+The number of physicians per 10,000 people 
+The number of pharmacists per 10,000 people
+One year-olds immunized with measles vaccine (%)
+One year-olds immunized DTP3 (%)
+One year-olds immunized HBV3 (%)
+One year-olds immunized BCG (%)
+One year-olds immunized OPV3 (%)
+Total expenditure on health (per capita) Avg. US$
+Government expenditure on health (per capita) Avg. US$
+Total expenditure on health of % of GDP
+
+The results achieved through the use of the I2-distance ranking method are presented in Table 1.
+Qatar tops the list of EMR “healthiest countries”. As can be seen, Libya is in the 5th position. On the other hand, Afghanistan and Yemen are at the bottom of the list. To fully understand the rankings, it was essential to find which of the input variables is the most important for measuring health.
+Correlation coefficient of each variable with the I2-distance value was determined and is presented in Table 2.
+The most significant variable for determining the health status of a country is its number of nurses. Various papers have already elaborated upon the number of nurses as being a key factor for a country’s health (8). This is precisely one of the key reasons why Qatar was able to take the 1st rank as it has the largest number of nurses (73.8 per 10,000 people). Following Qatar is Libya with the second largest number of nurses (54 per 10,000 people). Thus, it is crucial for Libya to maintain such a high number of medical staff. 
+The mortality rate for children under-5 is the second most significant variable. Libya has much higher mortality rate than the two “healthiest” countries, Qatar and the United Arab Emirates. We must point out that mortality rates for children are three of the top five most significant health indicators. Thus, child health service is essential and it must be improved (9). 
+Conclusion
+Our aim has been to evaluate the health system performance of EMRO countries by applying the statistical I2-distance method. The results have clearly shown a great disparity exists between EMRO members. 
+Several contributions should be pointed out. With the approach presented in this work, it is possible to evaluate every country’s health system performance. In addition, the I2-distance method has provided information as to which input variables are crucial for determining a country’s health system performance. 
+Libya is in a good position to become the leader in EMRO countries if it makes effort to improve key health indicators elaborated in this paper.
+
+References
+(1)	Jankovic J, Simic S, Marinkovic J. Inequalities that hurt: demographic, socio-economic and health status inequalities in the utilization of health services in Serbia. European Journal of Public Health 2010; 20;4: 389-396.
+(2)	Nolte E, McKee C. Measuring the health of nations: Updating an earlier analysis. Health Affairs 2008; 27: 58–71. doi:10.1377/hlthaff.27.
+(3)	WHO. World Health Organization 2010. WHO statistical information system [downloaded October 15]. Available from: http://www.who.int/whosis/en/
+(4)	Klomp J, de Haan J. Measuring health: a multivariate approach. Social Indicators Research 2010; 96; 3: 433-457.
+(5)	EMRO. World Health Organization – Regional Office of the Eastern Mediterranean 2010 [downloaded October 19]. Available from: http://www.emro.who.int/index.asp.
+(6)	Ivanovic B. A method of establishing a list of development indicators. Paris: United Nations educational, scientific and cultural organization; 1973.
+(7)	Jeremic V, Radojicic Z. A New Approach in the Evaluation of Team Chess Championships Rankings. Journal of Quantitative Analysis in Sports 2010; 6:3. doi: 10.2202/1559-0410.1257.
+(8)		Smith SL, Neupane S. Factors in health initiative success: Learning from Nepal’s newborn survival initiative. Social Science & Medicine 2010, In Press, doi: 10.1016/j.socscimed.2010.11.022
+(9)	Rechel B, Spencer N, Blackburn C, Holland R, Rechel B. Impact of health reforms on child health services in Europe: the case of Bulgaria. European Journal of Public Health 2009; 19; 3: 326-330.
+Tables
+Table 1. The Results of the I2-distance Method, I-distance Values and Rank
+Country	I2-distance	Rank
+Qatar       	50,420	1
+The United Arab Emirates  	30,923	2
+Jordan      	28,337	3
+Kuwait      	27,993	4
+Libya       	27,253	5
+Egypt       	26,993	6
+Oman        	26,168	7
+Bahrain     	24,775	8
+Palestine   	24,529	9
+Saudi Arabia	23,952	10
+Lebanon     	23,064	11
+Tunisia     	22,571	12
+Syria	21,377	13
+Iran        	19,108	14
+Morocco     	16,922	15
+Sudan       	14,674	16
+Djibouti    	10,382	17
+Pakistan    	8,733	18
+Iraq        	7,068	19
+Afghanistan 	4,260	20
+Yemen       	3,291	21
+Table 2. The Correlation between the I2-distance and Input Variables
+	r
+The number of nurses 	0,891**
+Under five mortality rate 	0,819**
+Infant mortality rate 	0,811**
+Total life expectancy at birth 	0,797**
+Neonatal mortality rate	0,794**
+Total expenditure on health 	0,779**
+Government expenditure on health 	0,762**
+One year-olds immunized OPV3 	0,705**
+One year-olds immunized with measles vaccine 	0,663**
+One year-olds immunized DTP3 	0,654**
+The number of physicians 	0,615**
+One year-old immunized BCG 	0,601**
+The number of pharmacists	0,578**
+The number of dentists 	0,534*
+Population with access to local health services	0,441*
+Maternal mortality rate 	0,335
+One year-old immunized HBV3 	0,130
+Total expenditure on health of % of GDP	0,05
+** p<0.01.
+*p<0.05.
+

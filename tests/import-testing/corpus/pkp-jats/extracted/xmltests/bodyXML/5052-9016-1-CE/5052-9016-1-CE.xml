@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5052-9016-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Perspective Obtaining a Nano-View of Single Molecules in Actions </article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Lu</surname>
+<given-names initials="H.P.">H. Peter</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001">Bowling Green State University, Center for Photochemical Sciences, Department of Chemistry, Bowling Green, OH 43403, USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Email:<email>hplu@bgsu.edu</email>
+</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-05"><day>05</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="5"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec>
+<title/><p>In 1959, Nobel laureate Richard Feynman suggested that "there is plenty of room at the bottom," predicting the possibility of single-molecule detections and studies. Over the last twenty years, we have witnessed a rapid development of single-molecule spectroscopy. The single-molecule spectroscopy and imaging have been demonstrated to be a powerful molecular analytical approach of studying complex and inhomogeneous chemical, biological, and physical processes involving in protein dynamics, protein-protein interactions, protein-DNA interaction dynamics, and biological and chemical catalyses, and interfacial dynamics.[<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0005">5</xref>] The discipline of single-molecule spectroscopy has been expanded across a broad range including optical imaging, optical spectroscopy of fluorescence and Raman, atomic force spectroscopy, and various forms of scanning probe microscopy.[<xref ref-type="bibr" rid="cit0003">3</xref>,<xref ref-type="bibr" rid="cit0004">4</xref>] The significant character of this exciting development is that the single-molecule spectroscopy develops hand-in-hand with the recent advancements of nanotechnology, imaging technologies, ultrafast dynamics technologies, theoretical modeling and analyses, and computational technologies .[<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0005">5</xref>]</p>
+<p>Molecular sciences in condensed phase, including chemistry, biophysics, and biology, have been traditionally conducted at the ensemble-averaged level. For complex and inhomogeneous systems such as proteins, and molecular processes at the chemical and biological interfaces, the averaged properties are often insufficient for a molecule-level understanding of the temporal and spatial behaviors of the systems. The complexity of molecular interaction and the inherent inhomogeneity of the molecular structure and dynamics often hinder the efficiency and specificity in the exploration of fundamental understanding of the systems. It is now technically possible to directly probe the single-molecule dynamics in real time, even the single-molecule spectroscopic and topographic properties simultaneously.[<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0005">5</xref>] The static and dynamic inhomogeneities of the complex molecular systems can be identified, characterized, and/or resolved by studying one molecule at a time. Single-molecule spectroscopy reveals statistical distributions correlated with microscopic parameters and their fluctuations, which are often hidden in ensemble-averaged measurements. Single molecules and molecular complexes are observed in real time as they traverse a range of energy states, and the effect of this ever-changing "system configuration" on chemical reactions and other dynamical processes can be mapped. Some of the most exciting research fields of the single-molecule spectroscopy and biophysics are the dynamics of proteins and interfacial chemical and biological processes. For example, single-molecule spectroscopy has been applied to studying photochemical reactions and photo-induced catalytic reactions in solar energy conversion, light harvesting, and catalyses. [<xref ref-type="bibr" rid="cit0005">5</xref>]</p>
+<p>Following the success of the human genome project, it is increasingly clear that protein dynamics is critical to the molecular understanding of human health and diseases. Subtle conformational changes play a crucial role in protein functions, and protein conformations are highly dynamic rather than static. Using only a static structure characterization from an ensemble-averaged measurement at equilibrium is often inadequate for predicting dynamic conformations and understanding correlated functions of proteins in real time. The new paradigm of the protein structure-function relationship is that the dynamics of protein structures play critical roles in protein functions. Thus, understanding of protein conformational dynamics is critical for manipulating the biological functions of proteins and structure-based drug/vaccine design. To characterize and study such dynamics, single-molecule approaches, which reach beyond ensemble-averaged approaches, are particularly powerful and informative. Capable of probing and analyzing protein conformational changes, the single-molecule spectroscopy holds high promise to obtain mechanistic understanding of enhanced or inhibited activities.</p>
+<p>One of the most informative single-molecule protein dynamics researches is the single-molecule enzymology. Enzymes involve many critical biological processes, and enzymes can change the biological reaction pathways and accelerate the reaction rate by thousands and even millions of times. It is the enzyme-substrate interactions and complex formation that often play a critical role in defining the enzymatic reaction landscape, including reaction potential surface, transition states of chemical transformation, and reaction pathways. Static structural characterization, from an ensemble-averaged measurement at equilibrium is often inadequate in predicting dynamic conformations and understanding correlated enzyme functions in real time involving in non-equilibrium, multiple-step, multiple-conformation complex chemical interactions and transformations. Single-molecule enzymology has provided a unique and powerful molecular-level analysis and nanoscale characterization of each step in the enzymatic reaction turnover cycle in real-time. Especially, in recent years, the development of combined single-molecule spectroscopy and atomic force microscopy approaches to study individual enzyme proteins under reaction conditions provide a nano-view of many local sites, one at a time. This will enable us to probe and record single-molecule reaction temporal and spatial trajectories without the need for requiring synchronization or other approaches for deconvolution of static inhomogeneity.</p>
+<p>In recent years, there are significant developments and demonstrations on manipulating and analyzing protein conformations, and biomolecular interactions by AFM tip force pulling, and by the manipulations of optical and magnetic tweezers. [<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0003">3</xref>] These approaches expanded the reach of single-molecule science and technology to eventually change molecules at nanoscale. AFM topographic imaging can also characterize single-molecule proteins in membranes and biological surfaces. Combined AFM-fluorescence and near-field scanning microscopy are able to obtain correlated spectroscopic and topographic imaging at single-molecule level, which have demonstrated significant applications in studies of chemical and biological systems. In the future, one of the most promising advancements in single-molecule researches will be topographic and optical manipulation of single-molecule protein conformations to explore protein function and structure and analyze such exclusive states in real-time at an extreme molecular sensitivity. New exciting developments demonstrate the advancement of probing molecular processes in living cells at single-molecule sensitivities.[<xref ref-type="bibr" rid="cit0004">4</xref>] Ultimately, combining real-time measurements of protein conformation with methods for the external manipulate of protein structure will help on the development of molecular-level understanding of human diseases and medical treatments.</p>
+</sec>
+</body>
+<back>
+<ref-list id="reference"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="book">&#x201C;<source><italic>Handbook of Single-Molecule Biophysics</italic></source>,&#x201D; Edited by <person-group person-group-type="editor"><string-name><given-names>P.</given-names> <surname>Hinterdorfer</surname></string-name> and <string-name><given-names>A.</given-names> <surname>van Oijen</surname></string-name></person-group>, <publisher-name>Springer</publisher-name>, <year>2009</year></mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="book"> &#x201C;<source><italic>Single Molecules and Nanotechnology</italic></source>,&#x201D; Edited by <person-group person-group-type="editor"><string-name><given-names>R.</given-names> <surname>Rigler</surname></string-name> and <string-name><given-names>H.</given-names> <surname>Vogel</surname></string-name></person-group>, <publisher-name>Springer</publisher-name>, <year>2007</year></mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="book"> &#x201C;<source><italic>Biology at the Single-Molecule Level</italic></source>,&#x201D; Edited by <person-group person-group-type="editor"><string-name><given-names>S. H.</given-names> <surname>Leuba</surname></string-name> and <string-name><given-names>J.</given-names> <surname>Zlatanova</surname></string-name></person-group>, <publisher-name>Pergamon</publisher-name>, <year>2001</year>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="book"> &#x201C;<source>Single-Molecule Techniques</source>,&#x201D; Edited by <person-group person-group-type="editor"><string-name><given-names>P. R.</given-names> <surname>Selvin</surname></string-name> and <string-name><given-names>T.</given-names> <surname>Ha</surname></string-name></person-group>, <publisher-name>Cold Spring Harbor Laboratory Press</publisher-name>, <year>2007</year>. </mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="book"> &#x201C;<source>Single Molecule Spectroscopy Nobel Conference Lectures</source>,&#x201D; Edited by <person-group person-group-type="editor"><string-name><given-names>R.</given-names> <surname>Rigler</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Orrit</surname></string-name>, and <string-name><given-names>T.</given-names> <surname>Basch&#x00E9;</surname></string-name></person-group>, <publisher-name>Springer</publisher-name>, <year>2002</year></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

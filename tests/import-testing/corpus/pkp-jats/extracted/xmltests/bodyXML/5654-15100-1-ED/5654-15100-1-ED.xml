@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5654-15100-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Assessing and improving the quality of vitamin data in food composition databases</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Roe</surname>
+<given-names initials="M.A.">M.A.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Finglas</surname>
+<given-names initials="P.M.">P.M.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">Institute of Food Research, Norwich, UK, <email>marka.roe@bbsrc.ac.uk</email>, <email>paul.finglas@bbsrc.ac.uk</email></aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-12-08"><day>08</day><month>12</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<kwd-group kwd-group-type="author">
+<title>Key Words</title><kwd>Food composition</kwd><kwd>data quality</kwd><kwd>vitamins</kwd><kwd>EuroFIR</kwd></kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="4"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The EuroFIR (European Food Information Resource; <ext-link ext-link-type="uri" xlink:href="http:\\www.eurofir">www.eurofir.org</ext-link>) project has developed the first comprehensive pan-European Food Data Platform, using state-of-the-art database linking. Data from 25 countries are available online (<ext-link ext-link-type="uri" xlink:href="http:\\www.eurofir.org">www.eurofir.org</ext-link>) and include vitamin contents of an extensive range of over 27,000 foods. The datasets have been compiled based on a technical standard developed within the project and this standardisation of data allows effective management, updating, extending and comparability of data across Europe. Most datasets have traditionally been published in forms that do not easily allow publication of additional information but EuroFIR datasets are supported by extensive additional documentation of individual values that allow users to trace original references and laboratory reports and evaluate the quality of values according to their intended use.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>The Project Committee &#x2013; Food Composition Data was officially accepted by CEN (European Committee for Standardization) in 2008 and a draft standard is currently being reviewed and finalised by members of the CEN/387 committee. Data quality has always been considered to be a key feature of food composition data at both the international and the regional level and the standard is based on EuroFIR initiatives which build on previous international collaborations. The standard includes harmonised description of data in areas including food description, component identification, value description, sample description, analytical method and reference. The level of detail that can be documented is very comprehensive and documentation properties are split into mandatory properties that are required to build the core set of documented data needed to properly identify and describe food composition data and optional properties that provide additional information.</p>
+<p>A quality management framework for EuroFIR compilers is being developed based on the principles of ISO9001 and the main objective is to reduce artificial differences when calculating and comparing nutrient intake based on different food composition datasets. The quality framework includes a system for quality evaluation of data from analytical reports and scientific literature and has been developed based on evaluation of food description, component identification, sampling (number and type of samples), sample handling, analytical method and analytical performance.</p>
+</sec>
+<sec id="s0003">
+<title>Results and discussion</title>
+<p>Food composition data is searchable via an online facility (eSearch) that includes documentation of the source reference and other meta-data. Many references, including laboratory analytical reports, are available through the CiteXplore citation database, allowing further investigation of values. Vitamins included in EuroFIR e-search are A, D, E, K, B group (thiamin, riboflavin, niacin, niacin equivalents, pantothenic acid, biotin, folate, B6, B12) and vitamin C. Data for additional vitamin components is available through individual datasets.</p>
+<p>Documentation related to food description (including cooking procedures, processing treatments, fortification practice, preservation methods, cultivar etc), sampling (geographic origin, retail location, season etc), sample handling and analytical method are particularly important for vitamins and allow assessment of the relative strengths and weaknesses of data so that data can be used with more confidence.  Changes in methods and/or terminology may occur over the time period that a database is compiled and consequently the terminology used does not always correspond to the specific vitamin entity or to user requirements. Clarity of component description has been improved with the recent harmonisation of EuroFIR component identifiers and INFOODS tagnames, resulting in preferred terms that clearly identify vitamins and vitamers e.g. &#x2018;folate, total&#x2019; and &#x2018;folic acid (synthetic)&#x2019; and &#x2018;folate (food)&#x2019;. Calculated values related to vitamin activity, e.g. total vitamin A as retinol equivalents from retinol and carotenoid activities or total vitamin E as alpha-tocopherol equivalents from E vitamer activities are documented so that compounds included and activity factors used to calculate values are clear.</p>
+<p>The accessibility of data from different datasets provides valuable additional information on the range of values likely to be found in foods and provides access to data for foods that may be more common to specific geographic areas. The availability of documentation on vitamin contents in foods in European databases will provide the user with greater confidence in the quality of the data and its use for food and nutritional research in the future.</p>
+</sec>
+<sec id="s0004">
+<title>Conclusions</title>
+<p>The CEN food composition standard and the EuroFIR quality framework will improve the quality and comparability of data and will be particularly important with respect to vitamin content which can be highly variable and dependent on sampling and analytical methods. The improved access to European datasets and documented data will allow users to assess the strengths and weaknesses of data relative to their intended use.</p>
+</sec>
+</body><back>
+<ack><title>Acknowledgements</title>
+<p>This work was funded in part under the EU FP6 &#x2018;Food Quality and Safety Programme&#x2019; project contract no FP6-513944.</p></ack>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Burlingame</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Fostering quality data in food composition databases: Visions for the future</article-title>. <source>J Food Comp Anal</source> <year>2004</year>;<volume>17</volume>:<fpage>251</fpage>&#x2013;<lpage>258</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Charrondiere</surname> <given-names>UR</given-names></string-name>, <string-name><surname>Vignat</surname> <given-names>J</given-names></string-name>, <string-name><surname>M&#x00F8;ller</surname> <given-names>A</given-names></string-name>, <string-name><surname>Ireland</surname> <given-names>J</given-names></string-name>, <string-name><surname>Becker</surname> <given-names>W</given-names></string-name>, <string-name><surname>Church</surname> <given-names>S</given-names></string-name></person-group>, <etal>et al</etal>. <article-title>The European nutrient database (ENDB) for nutritional epidemiology</article-title>. <source>J Food Comp Anal</source> <year>2002</year>;<volume>15</volume>(<issue>4</issue>):<fpage>435</fpage>&#x2013;<lpage>451</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Deharveng</surname> <given-names>G</given-names></string-name>, <string-name><surname>Charrondiere</surname> <given-names>UR</given-names></string-name>, <string-name><surname>Slimani</surname> <given-names>N</given-names></string-name>, <string-name><surname>Southgate</surname> <given-names>DAT</given-names></string-name>, <string-name><surname>Riboli</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Comparison of nutrients in food composition tables available in the nine European countries participating in EPIC</article-title>. <source>Eur J Clin Nutr</source> <year>1999</year>;<volume>53</volume>(<issue>1</issue>):<fpage>60</fpage>&#x2013;<lpage>79</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Castanheira</surname> <given-names>I</given-names></string-name>, <string-name><surname>Roe</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Westenbrink</surname> <given-names>S</given-names></string-name>, <string-name><surname>Ireland</surname> <given-names>J.</given-names></string-name>, <string-name><surname>M&#x00F8;ller</surname> <given-names>A</given-names></string-name>, <string-name><surname>Salvini</surname> <given-names>S</given-names></string-name></person-group>, et al. <article-title>Establishing quality management systems for European food composition databases</article-title>. <source>Food Chem</source> <year>2009</year>;<volume>113</volume>:<fpage>76</fpage>&#x2013;<lpage>780</lpage>.</mixed-citation></ref></ref-list>
+</back></article>

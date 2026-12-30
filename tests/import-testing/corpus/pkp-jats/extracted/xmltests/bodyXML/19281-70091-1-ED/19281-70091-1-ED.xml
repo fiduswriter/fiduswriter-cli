@@ -1,0 +1,1348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">19281-70091-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Strengthening standardized interpretation of verbal autopsy data: the new InterVA-4 tool</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Byass</surname>
+<given-names initials="P.">Peter</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="aff" rid="aff0003"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Chandramohan</surname>
+<given-names initials="D.">Daniel</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Clark</surname>
+<given-names initials="S.J.">Samuel J</given-names>
+</name>
+<xref ref-type="aff" rid="aff0005"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>D&#8217;Ambruoso</surname>
+<given-names initials="L.">Lucia</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Fottrell</surname>
+<given-names initials="E.">Edward</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0006"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Graham</surname>
+<given-names initials="W.J.">Wendy J</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Herbst</surname>
+<given-names initials="A.J.">Abraham J</given-names>
+</name>
+<xref ref-type="aff" rid="aff0007"/>
+<xref ref-type="aff" rid="aff0008"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hodgson</surname>
+<given-names initials="A.">Abraham</given-names>
+</name>
+<xref ref-type="aff" rid="aff0009"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hounton</surname>
+<given-names initials="S.">Sennen</given-names>
+</name>
+<xref ref-type="aff" rid="aff0010"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Kahn</surname>
+<given-names initials="K.">Kathleen</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Krishnan</surname>
+<given-names initials="A.">Anand</given-names>
+</name>
+<xref ref-type="aff" rid="aff0011"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Leitao</surname>
+<given-names initials="J.">Jordana</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Odhiambo</surname>
+<given-names initials="F.">Frank</given-names>
+</name>
+<xref ref-type="aff" rid="aff0012"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Sankoh</surname>
+<given-names initials="O.A.">Osman A</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="aff" rid="aff0008"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Tollman</surname>
+<given-names initials="S.M.">Stephen M</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="aff" rid="aff0008"/>
+<xref ref-type="aff" rid="aff0013"/>
+</contrib>
+<aff id="aff0001">1. Ume&#229; Centre for Global Health Research, Dept. of Public Health and Clinical Medicine, Ume&#229; University, 90187 Ume&#229;, Sweden</aff>
+<aff id="aff0002">2. School of Public Health, Faculty of Health Sciences, University of the Witwatersrand, Johannesburg, South Africa</aff>
+<aff id="aff0003">3. IMMPACT, University of Aberdeen, Foresterhill, Aberdeen AB25 2ZD, UK</aff>
+<aff id="aff0004">4. London School of Hygiene and Tropical Medicine, Keppel Street, London WC1E 7HT, UK</aff>
+<aff id="aff0005">5. Department of Sociology, University of Washington, Seattle, USA</aff>
+<aff id="aff0006">6. Centre for International Health and Development, Institute of Child Health, 30 Guildford Street, London WC1N 1EH, UK</aff>
+<aff id="aff0007">7. Africa Centre for Health and Population Studies, University of KwaZulu-Natal, Somkhele, South Africa</aff>
+<aff id="aff0008">8. INDEPTH Network, PO Box KD213, Kanda, Accra, Ghana</aff>
+<aff id="aff0009">9. Ghana Health Service, Accra, Ghana</aff>
+<aff id="aff0010">10. UNFPA, 605 Third Avenue, New York 10158, USA</aff>
+<aff id="aff0011">11. Centre for Community Medicine, All India Institute of Medical Sciences, New Delhi 110029, India</aff>
+<aff id="aff0012">12. Kenya Medical Research Institute/Centers for Disease Control and Prevention (CDC) Research and Public Health Collaboration, P.O. Box 1578, Kisumu, Kenya</aff>
+<aff id="aff0013">* Authors are listed in alphabetical order</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Peter Byass Ume&#229; Centre for Global Health Research, Department of Public Health and Clinical Medicine, Ume&#229; University, Ume&#229; 90187, Sweden. e-mail: <email>peter.byass@epiph.umu.se</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Background</p>
+<p>Verbal autopsy (VA) is the only available approach for determining the cause of many deaths, where routine certification is not in place. Therefore it is important to use standards and methods for VA that maximise efficiency, consistency and comparability. The World Health Organization (WHO) has led the development of the 2012 WHO VA instrument as a new standard, intended both as a research tool and for routine registration of deaths.</p>
+<p>Objective</p>
+<p>A new public-domain probabilistic model for interpreting VA data, InterVA-4, is described, which builds on previous versions and is aligned with the 2012 WHO VA instrument.</p>
+<p>Design</p>
+<p>The new model has been designed to use the VA input indicators defined in the 2012 WHO VA instrument and to deliver causes of death compatible with the International Classification of Diseases version 10 (ICD-10) categorised into 62 groups as defined in the 2012 WHO VA instrument. In addition, known shortcomings of previous InterVA models have been addressed in this revision, as well as integrating other work on maternal and perinatal deaths.</p>
+<p>Results</p>
+<p>The InterVA-4 model is presented here to facilitate its widespread use and to enable further field evaluation to take place. Results from a demonstration dataset from Agincourt, South Africa, show continuity of interpretation between InterVA-3 and InterVA-4, as well as differences reflecting specific issues addressed in the design and development of InterVA-4.</p>
+<p>Conclusions</p>
+<p>InterVA-4 is made freely available as a new standard model for interpreting VA data into causes of death. It can be used for determining cause of death both in research settings and for routine registration. Further validation opportunities will be explored. These developments in cause of death registration are likely to substantially increase the global coverage of cause-specific mortality data.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>verbal autopsy</kwd>
+<kwd>cause of death</kwd>
+<kwd>vital registration</kwd>
+<kwd>InterVA</kwd>
+<kwd>World Health Organization</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="33"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background</title>
+<p>Verbal autopsy (VA) covers the entire process of interviewing close caregivers - relatives, friends or witnesses - about the details of a death that occurred and then uses the interview data to arrive at a probable cause of death. This is not a new concept, and although VA might not necessarily be the best or most accurate approach for determining individual causes of death, it is nevertheless a much better option than simply allowing deaths to pass unrecorded. Provided VA is implemented with reasonable rigour and consistency, it leads to information on cause-specific mortality patterns which is otherwise unavailable. The need for more comprehensive death registration, and the potential contribution of VA in this, is described in a recent blog (<xref ref-type="bibr" rid="cit0001">1</xref>).</p>
+<p>In recent years increasing attention has been paid to computerised procedures for determining cause of death from VA data (<xref ref-type="bibr" rid="cit0002">2</xref>). VA data have commonly been interpreted by physicians, but this has proved to be a costly, slow and non-reproducible process in many situations, yielding VA cause of death information that cannot readily be compared between settings (<xref ref-type="bibr" rid="cit0003">3</xref>). Proponents of physician interpretation argue that a more nuanced approach to detailed causes of death (including co-morbidities) can be achieved by physicians considering a narrative account of the circumstances leading to death (<xref ref-type="bibr" rid="cit0004">4</xref>), while computerised processes can be comparatively fast, cheap and reproducible over time and place, and also speed up VA interviews by obviating the need for transcribing lengthy narratives (<xref ref-type="bibr" rid="cit0005">5</xref>).</p>
+<p>Over the past decade, a series of InterVA models have been developed using Bayesian probabilistic modelling as a means of interpreting VA data to derive causes of death. Starting on a very experimental basis with VA data from Vietnam (<xref ref-type="bibr" rid="cit0006">6</xref>), these models progressed to InterVA-3 which has been widely used in a variety of settings across Africa, Asia and Latin America (<xref ref-type="bibr" rid="cit0007">7</xref>-<xref ref-type="bibr" rid="cit0015">15</xref>) and an associated model, InterVA-M, which dealt separately with deaths among women of reproductive age (<xref ref-type="bibr" rid="cit0016">16</xref>-<xref ref-type="bibr" rid="cit0017">17</xref>). Additional developments for handling neonatal deaths have also been reported previously (<xref ref-type="bibr" rid="cit0018">18</xref>).</p>
+<p>In parallel with these technical developments for ascertaining cause of death, concern has grown about the large proportion of deaths in the world that are not certified by cause and which therefore contribute nothing to global evidence on cause of death and the implications for public health. It is also clear that the chances of a death being registered are strongly determined by geographic location and socio-economic status (<xref ref-type="bibr" rid="cit0019">19</xref>), meaning that widening the scope of death registration (including cause determination) also represents a means of reducing global bias in cause of death information. This has led the World Health Organization (WHO), the Health Metrics Network and the United Nations Statistical Commission to seek ways forward for extending routine death registration on a much wider scale. Hitherto VA has been largely used in research settings, such as the Health and Demographic Surveillance Sites of the INDEPTH Network (<xref ref-type="bibr" rid="cit0020">20</xref>). Now, particularly with the development of shorter and more automated methods, VA offers new opportunities for wider implementations of routine cause of death registration, not only in research environments.</p>
+<p>This paper presents the underlying principles of the latest model in the InterVA suite, InterVA-4, which integrates experience accumulated from previous versions, latest data and research findings, and revisions by an expert panel. The InterVA-4 model is freely available and can be downloaded from <ext-link ext-link-type="uri" xlink:href="http://www.interva.net">www.interva.net</ext-link> The InterVA-4 User Guide is attached to this paper as Supplementary Material. As well as reflecting previous experience, this latest model has been constructed to reflect the structure of the 2012 WHO Verbal Autopsy instrument, developed in an expert consultation in Geneva in December 2011 (<xref ref-type="bibr" rid="cit0021">21</xref>). InterVA-4 aims to provide a consistent and generally applicable means of interpreting VA data, being modelled on (but not restricted to) the 2012 WHO Verbal Autopsy instrument, and hence applicable prospectively and retrospectively. The model is intended for use both within already-enumerated populations and as a stand-alone death registration tool, both in research and in civil registration.</p>
+</sec>
+<sec id="s0002">
+<title>Probabilistic Methods</title>
+<p>Bayes&#8217; theorem (<xref ref-type="bibr" rid="cit0022">22</xref>) links the probability of an event happening given a particular circumstance with the unconditional probability of the same event and the conditional probability of the circumstance given the event. If the event of interest is a particular cause of death, and the circumstance is part of the events leading to death, then Bayes&#8217; theorem can be applied in terms of circumstances and causes of death.</p>
+<p>Specifically, if there are a predetermined set of possible causes of death C<sub>1</sub>&#8230;C<sub>m</sub> and another set of indicators I<sub>1</sub>&#8230;I<sub>n</sub> representing various signs, symptoms and circumstances leading to death, then Bayes&#8217; general theorem for any particular <italic>C<sub>i</sub></italic> and <italic>I<sub>j</sub></italic> can be stated as:</p>
+<disp-formula>
+<mml:math id="M01"><mml:mrow><mml:mtext>P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>C</mml:mtext><mml:mtext>i</mml:mtext></mml:msub><mml:msub><mml:mrow><mml:mtext>&#x007C;I</mml:mtext></mml:mrow><mml:mtext>j</mml:mtext></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mtext>&#x00A0;</mml:mtext><mml:mfrac><mml:mrow><mml:mtext>P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>I</mml:mtext><mml:mtext>j</mml:mtext></mml:msub><mml:msub><mml:mrow><mml:mtext>&#x007C;C</mml:mtext></mml:mrow><mml:mtext>i</mml:mtext></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mtext>&#x00A0;x&#x00A0;P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>C</mml:mtext><mml:mtext>i</mml:mtext></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:mtext>P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>I</mml:mtext><mml:mtext>j</mml:mtext></mml:msub><mml:msub><mml:mrow><mml:mtext>&#x007C;C</mml:mtext></mml:mrow><mml:mtext>i</mml:mtext></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mtext>&#x00A0;x&#x00A0;P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>C</mml:mtext><mml:mtext>i</mml:mtext></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mo>+</mml:mo><mml:mtext>P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>I</mml:mtext><mml:mtext>j</mml:mtext></mml:msub><mml:mtext>&#x007C;</mml:mtext><mml:mo>!</mml:mo><mml:msub><mml:mtext>C</mml:mtext><mml:mtext>i</mml:mtext></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mtext>&#x00A0;x&#x00A0;P</mml:mtext><mml:mo stretchy='false'>(</mml:mo><mml:mo>!</mml:mo><mml:msub><mml:mtext>C</mml:mtext><mml:mtext>i</mml:mtext></mml:msub><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:mfrac></mml:mrow></mml:math>
+</disp-formula>
+<p>where P(!C<sub>i</sub>) is (1&#x2212;P(C<sub>i</sub>))</p>
+<p>Over the whole set of causes of death C<sub>1</sub>&#8230;C<sub>m</sub> a set of probabilities for each C<sub>i</sub> can be calculated using a normalising assumption so that the total conditional probability over all causes totals unity:</p>
+<disp-formula>
+<mml:math id="M02"><mml:mrow><mml:mtext>P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>C</mml:mtext><mml:mtext>i</mml:mtext></mml:msub><mml:msub><mml:mrow><mml:mtext>&#x007C;I</mml:mtext></mml:mrow><mml:mtext>j</mml:mtext></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mtext>&#x00A0;</mml:mtext><mml:mfrac><mml:mrow><mml:mtext>P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>I</mml:mtext><mml:mtext>j</mml:mtext></mml:msub><mml:msub><mml:mrow><mml:mtext>&#x007C;C</mml:mtext></mml:mrow><mml:mtext>i</mml:mtext></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mtext>&#x00A0;x&#x00A0;P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>C</mml:mtext><mml:mtext>i</mml:mtext></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:msubsup><mml:mstyle mathsize='140%' displaystyle='true'><mml:mo>&#x2211;</mml:mo></mml:mstyle><mml:mrow><mml:mtext>i</mml:mtext><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mtext>m</mml:mtext></mml:msubsup><mml:mtext>P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>C</mml:mtext><mml:mtext>i</mml:mtext></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:mfrac></mml:mrow></mml:math>
+</disp-formula>
+<p>Using an initial set of unconditional probabilities for causes of death C<sub>1</sub>&#8230;C<sub>m</sub> (which can be thought of as P(C<sub>i</sub>&#x007C;I<sub>0</sub>) ) and a matrix of conditional probabilities P(I<sub>j</sub>&#x007C;C_<sub>i</sub>) for indicators I<sub>1</sub>&#8230;I<sub>n</sub> and causes C<sub>1</sub>&#8230;C<sub>m</sub> it is possible to repeatedly apply the same calculation process for each I<sub>1</sub>&#8230;I<sub>n</sub> that applies to a particular death:</p>
+<disp-formula>
+<mml:math id="M03"><mml:mrow><mml:mtext>P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>C</mml:mtext><mml:mtext>i</mml:mtext></mml:msub><mml:msub><mml:mrow><mml:mtext>&#x007C;I</mml:mtext></mml:mrow><mml:mrow><mml:mn>1</mml:mn><mml:mo>&#x2026;</mml:mo><mml:mtext>n</mml:mtext></mml:mrow></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mtext>&#x00A0;</mml:mtext><mml:mfrac><mml:mrow><mml:mtext>P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>I</mml:mtext><mml:mtext>j</mml:mtext></mml:msub><mml:msub><mml:mrow><mml:mtext>&#x007C;C</mml:mtext></mml:mrow><mml:mtext>i</mml:mtext></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow><mml:mtext>&#x00A0;x&#x00A0;P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>C</mml:mtext><mml:mtext>i</mml:mtext></mml:msub><mml:msub><mml:mrow><mml:mtext>&#x007C;I</mml:mtext></mml:mrow><mml:mrow><mml:mn>0</mml:mn><mml:mo>&#x2026;</mml:mo><mml:mtext>n</mml:mtext><mml:mo>&#x2212;</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow><mml:mrow><mml:msubsup><mml:mstyle mathsize='140%' displaystyle='true'><mml:mo>&#x2211;</mml:mo></mml:mstyle><mml:mrow><mml:mtext>i</mml:mtext><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mtext>m</mml:mtext></mml:msubsup><mml:mtext>P</mml:mtext><mml:mrow><mml:mo>(</mml:mo><mml:mrow><mml:msub><mml:mtext>C</mml:mtext><mml:mtext>i</mml:mtext></mml:msub><mml:msub><mml:mrow><mml:mtext>&#x007C;I</mml:mtext></mml:mrow><mml:mrow><mml:mn>0</mml:mn><mml:mo>&#x2026;</mml:mo><mml:mtext>n</mml:mtext><mml:mo>&#x2212;</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msub></mml:mrow><mml:mo>)</mml:mo></mml:mrow></mml:mrow></mml:mfrac></mml:mrow></mml:math>
+</disp-formula>
+<p>This process typically results in the probabilities of most causes reducing, while a few likely causes are characterised by their increasing probabilities as successive indicators are processed.</p>
+</sec>
+<sec id="s0003">
+<title>The InterVA-4 model</title>
+<p>InterVA-4 aims to be a tool for interpreting VA data which can be applied simply, quickly and cheaply to generate cause of death data, compatible with the International Classification of Diseases version 10 (ICD-10). It offers the consistency and reproducibility that is characteristic of mathematical models and thus facilitates comparisons of VA cause of death between different places and over time. Furthermore, as a public-domain resource it is freely available and runs on any Windows&#174;-based personal computer, or under the Mac OS&#174; as a virtual Windows&#174; instance. It builds on experience with previous InterVA models , but brings a new standard of VA interpretation by conforming to the 2012 WHO VA instrument in terms of cause of death categories and input indicators. Indicators relating to durations in the WHO instrument are split into pre-defined categories for processing in InterVA-4. Tables of cause of death categories and input indicators from the 2012 WHO VA instrument as handled by InterVA-4 are included in the InterVA-4 User Guide (Supplementary Material).</p>
+<p>For deaths among women of reproductive age, a separate sub-model is incorporated which uses exactly the same methodology over three pregnancy status outcomes to assess the likelihood of pregnancy being associated with the death (but not necessarily in a causal sense). This was previously implemented in InterVA-M and is important in cases where pregnancy status at death may be ambiguous in the VA data.(<xref ref-type="bibr" rid="cit0016">16</xref>)</p>
+<p>Apart from the mathematics, the major challenge in building a probabilistic model covering all causes of death to a reasonable level of detail lies in populating the matrix of conditional probabilities P(I<sub>j</sub>&#x007C;C<sub>i</sub>). There is no overall source of data available which systematically quantifies probabilities of various signs, symptoms and circumstances leading to death in terms of their associations with particular causes. Therefore these conditional probabilities have to be estimated from a diversity of incomplete sources (including previous InterVA models) and modulated by expert opinion. In the various versions of InterVA that have been developed, expert panels have been convened to capture clinical expertise on the relationships between indicators and causes (<xref ref-type="bibr" rid="cit0023">23</xref>). In this case an expert panel (DC, AH, SH, AK, KK) convened in Geneva in December 2011 and continued to deliberate subsequently, particularly considering issues that built on previous InterVA versions. Experience has shown that gradations in levels of perceived probabilities correspond more to a logarithmic than linear scale (<xref ref-type="bibr" rid="cit0024">24</xref>), and in the expert consultation for InterVA-4 we used a perceived probability scale that was subsequently converted to numbers on a logarithmic scale as shown in <xref ref-type="table" rid="t0001">Table 1</xref>. This was similar to scales used previously, but was extended into additional low probability categories. We have also demonstrated by means of sensitivity analyses within the probability matrix that although the conditional probability values are important, the model does not require a high level of precision for these estimates (<xref ref-type="bibr" rid="cit0025">25</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Qualitative probability scale used as the basis for eliciting expert opinion on probabilities</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">label</th>
+<th align="center">value</th>
+<th align="center">interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">I</td>
+<td align="char" char=".">1.0</td>
+<td align="center">always</td>
+</tr>
+<tr>
+<td align="center">A+</td>
+<td align="char" char=".">0.8</td>
+<td align="center">almost always</td>
+</tr>
+<tr>
+<td align="center">A</td>
+<td align="char" char=".">0.5</td>
+<td align="center" rowspan="2">common</td>
+</tr>
+<tr>
+<td align="center">A-</td>
+<td align="char" char=".">0.2</td>
+</tr>
+<tr>
+<td align="center">B+</td>
+<td align="char" char=".">0.1</td>
+<td align="center" rowspan="3">often</td>
+</tr>
+<tr>
+<td align="center">B</td>
+<td align="char" char=".">0.05</td>
+</tr>
+<tr>
+<td align="center">B-</td>
+<td align="char" char=".">0.02</td>
+</tr>
+<tr>
+<td align="center">C+</td>
+<td align="char" char=".">0.01</td>
+<td align="center" rowspan="3">unusual</td>
+</tr>
+<tr>
+<td align="center">C</td>
+<td align="char" char=".">0.005</td>
+</tr>
+<tr>
+<td align="center">C-</td>
+<td align="char" char=".">0.002</td>
+</tr>
+<tr>
+<td align="center">D+</td>
+<td align="char" char=".">0.001</td>
+<td align="center" rowspan="3">rare</td>
+</tr>
+<tr>
+<td align="center">D</td>
+<td align="char" char=".">0.0005</td>
+</tr>
+<tr>
+<td align="center">D-</td>
+<td align="char" char=".">0.0001</td>
+</tr>
+<tr>
+<td align="center">E</td>
+<td align="char" char=".">0.00001</td>
+<td align="center">hardly ever</td>
+</tr>
+<tr>
+<td align="center">N</td>
+<td align="char" char=".">0</td>
+<td align="center">never</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>As was the case in InterVA-3 (<xref ref-type="bibr" rid="cit0005">5</xref>), there are special arrangements for two causes of death (HIV/AIDS and malaria) the occurrences of which vary appreciably in different locations. As described in the InterVA-4 User Guide, the model has a facility for setting the unconditional probabilities for each of these causes to reflect their occurrence in a particular population. Conceptually this is analogous to a physician&#8217;s background knowledge of local disease profiles, irrespective of the details of a particular case. In the new model, the setting for malaria is also applied to the unconditional probability for deaths due to sickle cell disease, because of the genetically-determined geographical overlap between the two diseases (<xref ref-type="bibr" rid="cit0026">26</xref>).</p>
+<p>Having experienced difficulties in previous versions of the software with proprietary data file formats, which tend to change in unpredictable ways over time, InterVA-4 has reverted to text with comma-separated values (CSV) for data input and output, as the lowest common denominator in file formats. CSV data can be relatively easily read and written by most analysis software packages, and examples of Stata scripts for generating InterVA-4 input and processing output from InterVA-4 in a standard way, deriving cause-specific mortality fractions (CSMFs) are included in the User Guide.</p>
+<p>Having calculated a set of conditional probabilities P(C<sub>i</sub>&#x007C;I<sub>1</sub>&#8230;n) for causes C<sub>1</sub>&#8230;C<sub>m</sub> for each case, methods have to be applied for interpreting the output in ways that make sense from medical cause of death and public health perspectives. In the interests of transparency, InterVA-4 automatically outputs the complete P(C<sub>i</sub>&#x007C;I<sub>1</sub>&#8230;n) data grid for all causes and cases in a batch as a CSV file. However this is not a very convenient format for routinely analysing cause of death data, and hence the InterVA-4 software also undertakes basic post-processing of the basic cause of death data into a more readily useable format. Although experience shows that the majority of cases arrive at a single overwhelmingly likely cause, some cases, particularly if there is scanty or somewhat contradictory information available, may end up with two or three causes of comparable likelihood. This is analogous to a physician&#8217;s differential diagnosis in which ambiguity remains between multiple likely causes. In a further minority of cases, there is no high likelihood cause, amounting to no clear conclusion on cause of death. To handle all this in a standardised way, InterVA-4 post-processes likely cause data in the same way that we have previously discussed in relation to InterVA-3 (<xref ref-type="bibr" rid="cit0005">5</xref>). If no single cause has a final likelihood of at least 0.4 the cause of death is considered to be indeterminate. The 0.4 cut-off is considerably higher than the unconditional probability of any cause, and conceptually includes a level approaching a 50:50 possibility for a particular cause, while leaving scope for other likely causes to be included in the overall consideration of the case. Multiple causes are only reported if they reach half of the likelihood of the leading cause. Any residual margin of likelihood not accounted for by the likelihood of the first and, where applicable, second and third, causes can then be considered as a partial indeterminate component in analysing overall cause of death and CSMF patterns. We suggest that this is a much more appropriate approach than aggregating the sums of small residual probabilities of unlikely causes, which can lead to misleading results over large numbers of cases.</p>
+<p>Since an important part of the objectives behind this model is to extend the use of VA into routine death registration procedures, additional non-medical questions about circumstances of death have been included in the 2012 WHO VA instrument to facilitate the interpretation of cause of death in non-enumerated populations. Although these are not in any way intended to replace the developing role of social autopsy (<xref ref-type="bibr" rid="cit0027">27</xref>), future developments in describing and modelling non-medical factors associated with cause of death are anticipated and will be reflected in future developments of InterVA.</p>
+</sec>
+<sec id="s0004">
+<title>Comparing InterVA-3 and InterVA-4</title>
+<p>As with any software tool, one of our aims in developing this new version of InterVA was to improve the scope of the tool and address known shortcomings of the previous version. The differences between InterVA-3 and InterVA-4 are considerable, even though the same basic mathematical model lies at the heart of both versions. Both the range of causes of death and the scope of input indicators are considerably expanded in the new version, and brought into line with the 2012 WHO VA instrument, but this makes a direct and meaningful comparison between the versions difficult. To demonstrate the similarities and differences, we have taken a random sample of 1,000 cases from the Agincourt, South Africa, dataset previously analysed (<xref ref-type="bibr" rid="cit0005">5</xref>). These cases have been run with the InterVA-3 and InterVA-4 models, but without adding data for the additional InterVA-4 indicators. Age-specific CSMFs from both models for these same 1,000 cases are shown in <xref ref-type="table" rid="t0002">Table 2</xref>. This demonstrates the more detailed classification of neoplasms in the new model, as well as the detailed maternal causes brought in from InterVA-M. This illustrative dataset included 44/62 of the 2012 WHO VA instrument possible causes of death.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Comparison of age- and cause-specific mortality fractions (CSMF) using the InterVA-3 and InterVA-4 models on 1,000 randomly selected VA records from a previous analysis of data in Agincourt HDSS, South Africa (<xref ref-type="bibr" rid="cit0012">12</xref>). (CSMFs are rounded to nearest 1&#37;, 0 representing a finite value &#60; 0.5&#37;)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="center" rowspan="4">InterVA-4 cause (WHO 2012 categories<sup><xref ref-type="fn" rid="tfn0001">1</xref></sup>)</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left" colspan="16">cause-specific mortality fractions by age group (%)</td>
+<td align="left" rowspan="4">InterVA-3 cause</td>
+</tr>
+<tr>
+<td align="left">all-age</td>
+<td align="left">&#60;= 28 days</td>
+<td align="left">1-11 months</td>
+<td align="left">1-4 years</td>
+<td align="left">5-14 years</td>
+<td align="left">15-49 years</td>
+<td align="left">50-64 years</td>
+<td align="left">65+ years</td>
+</tr>
+<tr>
+<td align="left">n = 1000</td>
+<td align="left">n = 15</td>
+<td align="left">n = 50</td>
+<td align="left">n = 79</td>
+<td align="left">n = 35</td>
+<td align="left">n = 437</td>
+<td align="left">n = 139</td>
+<td align="left">n = 245</td>
+</tr>
+<tr>
+<td align="left">v4</td>
+<td align="left">v3</td>
+<td align="left">v4</td>
+<td align="left">v3</td>
+<td align="left">v4</td>
+<td align="left">v3</td>
+<td align="left">v4</td>
+<td align="left">v3</td>
+<td align="left">v4</td>
+<td align="left">v3</td>
+<td align="left">v4</td>
+<td align="left">v3</td>
+<td align="left">v4</td>
+<td align="left">v3</td>
+<td align="left">v4</td>
+<td align="left">v3</td>
+</tr>
+<tr>
+<td align="left">01.02 ARI, including pneumonia</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">35</td>
+<td align="char" char=".">25</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">3</td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">6</td>
+<td align="left">pneumonia/sepsis</td>
+</tr>
+<tr>
+<td align="left">01.03 HIV/AIDS related death</td>
+<td align="char" char=".">19</td>
+<td align="char" char=".">17</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">16</td>
+<td align="char" char=".">22</td>
+<td align="char" char=".">39</td>
+<td align="char" char=".">49</td>
+<td align="char" char=".">15</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">25</td>
+<td align="char" char=".">25</td>
+<td align="char" char=".">16</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">0</td>
+<td align="left">HIV/AIDS related death</td>
+</tr>
+<tr>
+<td align="left">01.04 diarrhoeal diseases</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">21</td>
+<td align="char" char=".">13</td>
+<td align="char" char=".">5</td>
+<td align="left"></td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="left">diarrhoea</td>
+</tr>
+<tr>
+<td align="left">01.05 malaria</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">5</td>
+<td align="left"></td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left">malaria</td>
+</tr>
+<tr>
+<td align="left">01.07 meningitis</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">3</td>
+<td align="left"></td>
+<td align="char" char=".">15</td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="left">meningitis</td>
+</tr>
+<tr>
+<td align="left">01.08 tetanus</td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left">tetanus</td>
+</tr>
+<tr>
+<td align="left">01.09 pulmonary tuberculosis</td>
+<td align="char" char=".">19</td>
+<td align="char" char=".">20</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">25</td>
+<td align="char" char=".">26</td>
+<td align="char" char=".">21</td>
+<td align="char" char=".">20</td>
+<td align="char" char=".">19</td>
+<td align="char" char=".">22</td>
+<td align="left">pulmonary tuberculosis</td>
+</tr>
+<tr>
+<td align="left">01.10 pertussis</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">01.99 other infectious diseases</td>
+<td align="char" char=".">3</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">8</td>
+<td align="left"></td>
+<td align="char" char=".">3</td>
+<td align="left"></td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">02.01 oral neoplasms</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">02.02 digestive neoplasms</td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="char" char=".">9</td>
+<td align="left"></td>
+<td align="char" char=".">8</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left" rowspan="5">02.03 respiratory neoplasms</td>
+<td align="char" char="." rowspan="5">3</td>
+<td align="char" char="." rowspan="5">1</td>
+<td align="left" rowspan="5"></td>
+<td align="left" rowspan="5"></td>
+<td align="left" rowspan="5"></td>
+<td align="left" rowspan="5"></td>
+<td align="left" rowspan="5"></td>
+<td align="left" rowspan="5"></td>
+<td align="left" rowspan="5"></td>
+<td align="left" rowspan="5"></td>
+<td align="char" char="." rowspan="5">2</td>
+<td align="char" char="." rowspan="5">0</td>
+<td align="char" char="." rowspan="5">4</td>
+<td align="char" char="." rowspan="5">2</td>
+<td align="char" char="." rowspan="5">5</td>
+<td align="char" char="." rowspan="5">3</td>
+<td align="left" rowspan="5">malignancy</td>
+</tr>
+<tr>
+<td align="left">02.05, 02.06 reproductive neoplasms</td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="char" char=".">5</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">02.99 other neoplasms</td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">03.02 severe malnutrition</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">3</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="left">malnutrition</td>
+</tr>
+<tr>
+<td align="left">03.03 diabetes mellitus</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">3</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">5</td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">5</td>
+<td align="left">diabetes</td>
+</tr>
+<tr>
+<td align="left">04.01 acute cardiac disease</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">0</td>
+<td align="left">acute cardiac death</td>
+</tr>
+<tr>
+<td align="left">04.02 stroke</td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">2</td>
+<td align="left">stroke</td>
+</tr>
+<tr>
+<td align="left">04.03 sickle cell with crisis</td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="char" char=".">11</td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">haemoglobinopathy</td>
+</tr>
+<tr>
+<td align="left">04.99 other cardiac disease</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">9</td>
+<td align="left">chronic cardiac death</td>
+</tr>
+<tr>
+<td align="left">05.01 COPD</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">3</td>
+<td align="left">chronic respiratory disease</td>
+</tr>
+<tr>
+<td align="left">05.02 asthma</td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">3</td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">06.01 acute abdomen</td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">06.02 liver cirrhosis</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">8</td>
+<td align="left">liver disease</td>
+</tr>
+<tr>
+<td align="left">07.01 renal failure</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">4</td>
+<td align="left">kidney disease</td>
+</tr>
+<tr>
+<td align="left">08.01 epilepsy</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left">disease of nervous system</td>
+</tr>
+<tr>
+<td align="left">98 other NCD</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">09.01 ectopic pregnancy</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">09.02 abortion-related death</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">09.06 pregnancy-related sepsis</td>
+<td align="char" char="." rowspan="4">0</td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4"></td>
+<td align="char" char="." rowspan="4">0</td>
+<td align="char" char="." rowspan="4">1</td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4"></td>
+<td align="left" rowspan="4">maternal related death</td>
+</tr>
+<tr>
+<td align="left">09.07 anaemia of pregnancy</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">10.01 prematurity</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">24</td>
+<td align="char" char=".">13</td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">pre-term/small baby</td>
+</tr>
+<tr>
+<td align="left">10.02 birth asphyxia</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">19</td>
+<td align="char" char=".">43</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">perinatal asphyxia</td>
+</tr>
+<tr>
+<td align="left">10.03 neonatal pneumonia</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">40</td>
+<td align="char" char=".">26</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">pneumonia/sepsis</td>
+</tr>
+<tr>
+<td align="left">10.06 congenital malformation</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">10.99 other neonatal conditions</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="char" char=".">5</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">12.01 road traffic accident</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">4</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="left">transport-related accident</td>
+</tr>
+<tr>
+<td align="left">12.03 accidental fall</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="char" char=".">3</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">12.04 accidental drowning</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">5</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">accidental drowning</td>
+</tr>
+<tr>
+<td align="left">12.05 smoke, fire and flames</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">12.07 accidental poisoning</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">3</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="left">accidental poisoning</td>
+</tr>
+<tr>
+<td align="left">12.08 intentional self-harm</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="left">suicide</td>
+</tr>
+<tr>
+<td align="left">12.09 assault</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">3</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="left">homicide</td>
+</tr>
+<tr>
+<td align="left">12.99 other external causes</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">2</td>
+<td align="left"></td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">0</td>
+<td align="left">other fatal accident</td>
+</tr>
+<tr>
+<td align="left">99 indeterminate</td>
+<td align="char" char=".">17</td>
+<td align="char" char=".">29</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">18</td>
+<td align="char" char=".">18</td>
+<td align="char" char=".">23</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">22</td>
+<td align="char" char=".">23</td>
+<td align="char" char=".">36</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">26</td>
+<td align="char" char=".">15</td>
+<td align="char" char=".">31</td>
+<td align="char" char=".">19</td>
+<td align="char" char=".">31</td>
+<td align="left">indeterminate</td>
+</tr>
+<tr>
+<td align="left">total over all causes</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+<td align="left">total over all causes</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>*</label><p>these demonstration data included 44/62 of the cause of death categories in the 2012 WHO VA instrument and InterVA-4</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0005">
+<title>Discussion</title>
+<p>The new InterVA-4 model presented here represents a substantial advance in automated cause of death modelling. It is specifically aligned to the new WHO 2012 Verbal Autopsy instrument (<xref ref-type="bibr" rid="cit0021">21</xref>), although it can be used retrospectively for processing archived VA data, provided a reasonable spread of the necessary indicators are available. It offers the advantages of standardised interpretation over time and place; is freely available as a public-domain resource, and on a typical computer can process around 10,000 cases per hour. These attributes mean that it offers new opportunities for cause of death data to be gathered routinely in settings where hitherto there have been few or no such records and where physicians to assess VAs are few. The speed of processing can yield cause of death information with the potential to feed into local and national health policy development in a timely fashion. Standardised assessment means that trends in causes of death can be tracked over time and can be compared across different settings. We have previously shown that using a standard model across a wide range of settings yields appreciably different, and plausible, cause of death profiles (<xref ref-type="bibr" rid="cit0028">28</xref>).</p>
+<p>The potential disadvantage of using any mathematical model for interpreting cause of death is that some subtlety and nuance may be lost as compared to routine physician certification of cause of death (either from attending physicians, or from physicians coding individual VA cases). It is certainly true that mathematical models will fail to identify very unusual or complex causes of death. However, such cases tend to be of more local or esoteric interest rather than contributing significantly to the public health understanding of population mortality patterns.</p>
+<p>Considering the validity of any VA approach raises difficult issues. VA is normally used in settings where other sources of information on circumstances of death are lacking, precluding many direct comparisons. The VA interview stage carries inherent uncertainty as the quality of information obtained depends on a variety of factors including relationship of respondent to deceased, knowledge of signs and symptoms during terminal illness, recall and willingness to disclose information, especially for conditions that are stigmatised or have culturally sensitive connotations (<xref ref-type="bibr" rid="cit0029">29</xref>). The absolute validity of deaths certified by attending physicians is by no means a given, and studies have shown considerable inconsistencies between hospital causes of death and pathologists&#8217; findings (<xref ref-type="bibr" rid="cit0030">30</xref>,<xref ref-type="bibr" rid="cit0031">31</xref>). The validity of physician interpretation of VA material has also been shown to be questionable (<xref ref-type="bibr" rid="cit0003">3</xref>) and subject to inter-observer variation (<xref ref-type="bibr" rid="cit0012">12</xref>). It is also clear that any approach to VA data must involve some degree of capturing expert opinion, alongside the use of established information (<xref ref-type="bibr" rid="cit0032">32</xref>). Previous InterVA models have been extensively evaluated against local physician interpretations, with generally concordant findings (<xref ref-type="bibr" rid="cit0005">5</xref>,<xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0010">10</xref>,<xref ref-type="bibr" rid="cit0012">12</xref>,<xref ref-type="bibr" rid="cit0014">14</xref>,<xref ref-type="bibr" rid="cit0015">15</xref>). One evaluation suggested that InterVA-3 did not perform well against VA data from tertiary health facilities (<xref ref-type="bibr" rid="cit0033">33</xref>), but those data were not available for further study. Nevertheless, certain shortcomings have been identified in InterVA-3, including over-diagnosis of meningitis, under-diagnosis and lack of differentiation between various cancers, and fairly high levels of indeterminate cases. InterVA-4 is designed to handle these more effectively, and we will continue to explore realistic opportunities for further validations.</p>
+<p>The comparison between InterVA-3 and InterVA-4 demonstrated in <xref ref-type="table" rid="t0002">Table 2</xref> says nothing about the absolute validity of either model, nor about the mortality profile in the Agincourt population. It does demonstrate, however, the general continuity in results between the two versions of the model, when using exactly the same input data, as well as evidence of deliberately introduced changes in response to some of the shortcomings identified in InterVA-3. This comparison does not necessarily make the most of some of the new aspects of InterVA-4, since data for new indicators were not included in order to demonstrate continuity. We will continue to make InterVA-3 and InterVA-M available as legacy downloads, but we recommend the use of InterVA-4 wherever possible.</p>
+<p>InterVA-4 is launched here as a global resource. It offers substantial benefits over the default situation of not routinely capturing cause of death data (which is the de facto standard in many resource-limited parts of the world), considerable improvements over previous versions and the ability to more reliably compare causes of death across different settings and over time. This is important for research, for example as INDEPTH cross-site research accelerates (<xref ref-type="bibr" rid="cit0020">20</xref>), and also offers new opportunities for cause-specific civil registration of deaths on a much wider scale. Work is in progress on a portable electronic version of the model which will be particularly useful for routine registration. In the longer term, there will undoubtedly be further evaluations and developments as the science and methods of attributing cause of death improve. We will continue to work with old and new collaborators on further refinements in this process.</p>
+</sec>
+<sec id="s0006">
+<title>Acknowledgements</title>
+<p>The core development work for InterVA-4 was undertaken within The Ume&#229; Centre for Global Health Research which is supported from FAS, the Swedish Council for Working Life and Social Research (<ext-link ext-link-type="uri" xlink:href="http://www.fas.se">www.fas.se</ext-link>) (grant no. 2006-1512). The Agincourt health and socio-demographic surveillance system, including verbal autopsies, has been funded by The Wellcome Trust, UK, (grants 058893/Z/99/A; 069683/Z/02/Z; 085477/Z/08/Z) with contributions from the Medical Research Council and University of the Witwatersrand, South Africa, and the William and Flora Hewlett Foundation, National Institute on Aging (NIA) of the NIH, and Andrew W Mellon Foundation, USA. Contributions to this work of collaborators at the World Health Organization, the INDEPTH Network, University College London, the University of Aberdeen and other institutions are appreciated. The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P</given-names></string-name></person-group>. <article-title>A new era dawns for death registration</article-title>. <source>PLoS Speaking of Medicine</source>, <day>22</day> <month>August</month> <year>2012</year>. Available at: <comment><ext-link ext-link-type="uri" xlink:href="http://blogs.plos.org/speakingofmedicine/2012/08/22/a-new-era-dawns-for-death-registration/">blogs.plos.org/speakingofmedicine/2012/08/22/a-new-era-dawns-for-death-registration/</ext-link></comment></mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Verbal Autopsy &#8211; methods in transition</article-title>. <source>Epidemiologic Reviews</source> <year>2010</year>; <volume>32</volume>:<fpage>38</fpage>-<lpage>55</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lozano</surname> <given-names>R</given-names></string-name>, <string-name><surname>Lopez</surname> <given-names>AD</given-names></string-name>, <string-name><surname>Atkinson</surname> <given-names>C</given-names></string-name>, <string-name><surname>Naghavi</surname> <given-names>M</given-names></string-name>, <string-name><surname>Flaxman</surname> <given-names>AD</given-names></string-name>, <string-name><surname>Murray</surname> <given-names>CJ</given-names></string-name></person-group>; <article-title>Population Health Metrics Research Consortium (PHMRC). Performance of physician-certified verbal autopsies: multisite validation study using clinical diagnostic gold standards</article-title>. <source>Population Health Metrics</source> <year>2011</year>;<fpage>9</fpage>:<lpage>32</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Montgomery</surname> <given-names>AL</given-names></string-name>, <string-name><surname>Morris</surname> <given-names>SK</given-names></string-name>, <string-name><surname>Bassani</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Kumar</surname> <given-names>R</given-names></string-name>, <string-name><surname>Jotkar</surname> <given-names>R</given-names></string-name>, <string-name><surname>Jha</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Factors associated with physician agreement and coding choices of cause of death using verbal autopsies for 1130 maternal deaths in India</article-title>. <source>PLoS One</source>. <year>2012</year>;<volume>7</volume>:<fpage>e33075</fpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Kahn</surname> <given-names>K</given-names></string-name>, <string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Collinson</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Tollman</surname> <given-names>SM</given-names></string-name></person-group>. <article-title>Moving from data on deaths to public health policy in Agincourt, South Africa: Approaches to analysing and understanding verbal autopsy findings</article-title>. <source>PLoS Medicine</source> <year>2010</year> <volume>7</volume>: <fpage>e1000325</fpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Huong</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Minh</surname> <given-names>HV</given-names></string-name></person-group>, <article-title>A probabilistic approach to interpreting verbal autopsies: methodology and preliminary validation in Vietnam</article-title>. <source>Scandinavian Journal of Public Health</source> <year>2003</year>; <volume>31</volume>(<supplement>Suppl 62</supplement>):<fpage>32</fpage>-<lpage>37</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fantahun</surname> <given-names>M</given-names></string-name>, <string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Berhane</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Wall</surname> <given-names>S</given-names></string-name>, <string-name><surname>H&#246;gberg</surname> <given-names>U</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Assessing a new approach to verbal autopsy interpretation in a rural Ethiopian community: the InterVA model</article-title>. <source>Bulletin of the World Health Organization</source> <year>2006</year>;<volume>84</volume>:<fpage>204</fpage>-<lpage>210</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><collab>WHO Global Malaria Programme</collab>. <source>Deployment at community level of artemether-lumefantrine and rapid diagnostic tests, Raya Valley, Tigray, Ethiopia</source>. <publisher-name>World Health Organization</publisher-name>, <publisher-loc>Geneva</publisher-loc>, <year>2009</year>. <comment>ISBN 978 92 4 159837 8</comment>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tensou</surname> <given-names>B</given-names></string-name>, <string-name><surname>Araya</surname> <given-names>T</given-names></string-name>, <string-name><surname>Telake</surname> <given-names>DS</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Berhane</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Kebebew</surname> <given-names>T</given-names></string-name>, <string-name><surname>Sanders</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Reniers</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Evaluating the InterVA model for determining AIDS mortality from verbal autopsies in the adult population of Addis Ababa</article-title>. <source>Tropical Medicine and International Health</source> <year>2010</year>;<volume>15</volume>:<fpage>547</fpage>-<lpage>553</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bauni</surname> <given-names>E</given-names></string-name>, <string-name><surname>Ndila</surname> <given-names>C</given-names></string-name>, <string-name><surname>Mochamah</surname> <given-names>G</given-names></string-name>, <string-name><surname>Nyutu</surname> <given-names>G</given-names></string-name>, <string-name><surname>Matata</surname> <given-names>L</given-names></string-name>, <string-name><surname>Ondieki</surname> <given-names>C</given-names></string-name>, <string-name><surname>Mambo</surname> <given-names>B</given-names></string-name>, <string-name><surname>Mutinda</surname> <given-names>M</given-names></string-name>, <string-name><surname>Tsofa</surname> <given-names>B</given-names></string-name>, <string-name><surname>Maitha</surname> <given-names>E</given-names></string-name>, <string-name><surname>Etyang</surname> <given-names>A</given-names></string-name>, <string-name><surname>Williams</surname> <given-names>TN</given-names></string-name></person-group>. <article-title>Validating physician-certified verbal autopsy and probabilistic modeling (InterVA) approaches to verbal autopsy interpretation using hospital causes of adult deaths</article-title>. <source>Population Health Metrics</source> <year>2011</year>;<volume>9</volume>:<fpage>49</fpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Herbst</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Mafojane</surname> <given-names>T</given-names></string-name>, <string-name><surname>Newell</surname> <given-names>M-L</given-names></string-name></person-group>. <article-title>Verbal autopsy-based cause-specific mortality trends in rural KwaZulu-Natal, South Africa, 2000-2009</article-title>. <source>Population Health Metrics</source> <year>2011</year>;<volume>9</volume>:<fpage>47</fpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Kahn</surname> <given-names>K</given-names></string-name>, <string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Mee</surname> <given-names>P</given-names></string-name>, <string-name><surname>Collinson</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Tollman</surname> <given-names>SM</given-names></string-name></person-group>. <article-title>Using verbal autopsy to track epidemic dynamics: the case of HIV-related mortality in South Africa</article-title>. <source>Population Health Metrics</source> <year>2011</year>;<volume>9</volume>:<fpage>46</fpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ferri</surname> <given-names>CP</given-names></string-name>, <string-name><surname>Acosta</surname> <given-names>D</given-names></string-name>, <string-name><surname>Guerra</surname> <given-names>M</given-names></string-name>, <string-name><surname>Huang</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Llibre-Rodriguez</surname> <given-names>JJ</given-names></string-name>, <string-name><surname>Salas</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sosa</surname> <given-names>AL</given-names></string-name>, <string-name><surname>Williams</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Gaona</surname> <given-names>C</given-names></string-name>, <string-name><surname>Liu</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Noreiga-Fernandez</surname> <given-names>L</given-names></string-name>, <string-name><surname>Jotheeswaram</surname> <given-names>AT</given-names></string-name>, <string-name><surname>Prince</surname> <given-names>MJ</given-names></string-name></person-group>. <article-title>Socioeconomic factors and all cause and cause-specific mortality among older people in Latin America, India and China: a population-based cohort study</article-title>. <source>PLoS Med</source> <year>2012</year>; <issue>9</issue>:<fpage>e1001179</fpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ramroth</surname> <given-names>H</given-names></string-name>, <string-name><surname>Lorenz</surname> <given-names>E</given-names></string-name>, <string-name><surname>Rankin</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Y&#233;</surname> <given-names>M</given-names></string-name>, <string-name><surname>Neuhann</surname> <given-names>F</given-names></string-name>, <string-name><surname>Ssennono</surname> <given-names>M</given-names></string-name>, <string-name><surname>Si&#233;</surname> <given-names>A</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Becher</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Cause of death distribution with InterVA and physician coding in a rural area of Burkina Faso</article-title>. <source>Tropical Medicine and International Health</source> <year>2012</year>; <volume>17</volume>:<fpage>904</fpage>-<lpage>913</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Oti</surname> <given-names>SO</given-names></string-name>, <string-name><surname>Kyobutungi</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Verbal autopsy interpretation: a comparative analysis of the InterVA model versus physician review in determining causes of death in the Nairobi DSS</article-title>. <source>Population Health Metrics</source> <year>2010</year>; <volume>8</volume>:<fpage>21</fpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Ouedraogo</surname> <given-names>T</given-names></string-name>, <string-name><surname>Tamini</surname> <given-names>C</given-names></string-name>, <string-name><surname>Gbangou</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sombie</surname> <given-names>I</given-names></string-name>, <string-name><surname>Hogberg</surname> <given-names>U</given-names></string-name>, <string-name><surname>Witten</surname> <given-names>K</given-names></string-name>, <string-name><surname>Bhattacharya</surname> <given-names>S</given-names></string-name>, <string-name><surname>Desta</surname> <given-names>T</given-names></string-name>, <string-name><surname>Deganus</surname> <given-names>S</given-names></string-name>, <string-name><surname>Tornui</surname> <given-names>J</given-names></string-name>, <string-name><surname>Fitzmaurice</surname> <given-names>A</given-names></string-name>, <string-name><surname>Meda</surname> <given-names>N</given-names></string-name>, <string-name><surname>Graham</surname> <given-names>W</given-names></string-name></person-group>. <article-title>Revealing the burden of maternal mortality: a probabilistic model for determining pregnancy-related causes of death from verbal autopsies</article-title>. <source>Population Health Metrics</source> <year>2007</year>; <volume>5</volume>:<fpage>1</fpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bell</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Ouedraogo</surname> <given-names>M</given-names></string-name>, <string-name><surname>Ganaba</surname> <given-names>R</given-names></string-name>, <string-name><surname>Sombie</surname> <given-names>I</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Baggaley</surname> <given-names>RF</given-names></string-name>, <string-name><surname>Filippi</surname> <given-names>V</given-names></string-name>, <string-name><surname>Fitzmaurice</surname> <given-names>AE</given-names></string-name>, <string-name><surname>Graham</surname> <given-names>WJ</given-names></string-name></person-group>. <article-title>The epidemiology of pregnancy outcomes in rural Burkina Faso</article-title>. <source>Tropical Medicine and International Health</source> <year>2008</year>; <volume>13</volume> (<supplement>suppl 1</supplement>):<fpage>31</fpage>-<lpage>43</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vergnano</surname> <given-names>S</given-names></string-name>, <string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Osrin</surname> <given-names>D</given-names></string-name>, <string-name><surname>Kazembe</surname> <given-names>PN</given-names></string-name>, <string-name><surname>Mwansambo</surname> <given-names>C</given-names></string-name>, <string-name><surname>Manandhar</surname> <given-names>DS</given-names></string-name>, <string-name><surname>Munjanja</surname> <given-names>SP</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Lewycka</surname> <given-names>S</given-names></string-name>, <string-name><surname>Costello</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Adaptation of a probabilistic method (InterVA) of verbal autopsy to improve the interpretation of cause of stillbirth and neonatal death in Malawi, Nepal, and Zimbabwe</article-title>. <source>Population Health Metrics</source> <year>2011</year>; <volume>9</volume>:<fpage>48</fpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P</given-names></string-name></person-group>. <article-title>The unequal world of health data</article-title>. <source>PLoS Medicine</source> <year>2009</year>, <volume>6</volume>: <fpage>e1000155</fpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sankoh</surname> <given-names>O</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P</given-names></string-name></person-group>. <article-title>The INDEPTH Network: filling some international gaps in epidemiology</article-title>. <source>International Journal of Epidemiology</source> <year>2012</year>; <volume>41</volume>:<fpage>579</fpage>-<lpage>588</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="web"><collab>World Health Organization</collab>. <article-title>Verbal autopsy standards: The 2012 WHO verbal autopsy instrument</article-title>. <source>WHO Geneva</source>, <year>2012</year>. <comment>ISBN 978 92 4 154847 2</comment> available at <comment><ext-link ext-link-type="uri" xlink:href="http://www.who.int/healthinfo/statistics/WHO&#95;VA&#95;2012&#95;RC1&#95;Instrument.pdf">www.who.int/healthinfo/statistics/WHO&#95;VA&#95;2012&#95;RC1&#95;Instrument.pdf</ext-link></comment></mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bayes</surname> <given-names>T</given-names></string-name></person-group>. <article-title>A problem in the doctrine of chances</article-title>. <source>Philosophical Transactions of the Royal Society of London</source> <year>1763</year>; <volume>53</volume>:<fpage>370</fpage>-<lpage>418</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Huong</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Berhane</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Corrah</surname> <given-names>T</given-names></string-name>, <string-name><surname>Kahn</surname> <given-names>K</given-names></string-name>, <string-name><surname>Muhe</surname> <given-names>L</given-names></string-name>, <string-name><surname>Van</surname> <given-names>DD</given-names></string-name></person-group>. <article-title>Refining a probabilistic model for interpreting verbal autopsy data</article-title>. <source>Scandinavian Journal of Public Health</source> <year>2006</year>; <volume>34</volume>:<fpage>26</fpage>-<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kong</surname> <given-names>A</given-names></string-name>, <string-name><surname>Barnett</surname> <given-names>GO</given-names></string-name>, <string-name><surname>Mosteller</surname> <given-names>F</given-names></string-name>, <string-name><surname>Youtz</surname> <given-names>C</given-names></string-name></person-group>. <article-title>How medical professionals evaluate expressions of probability</article-title>. <source>New England Journal of Medicine</source> <year>1986</year>; <volume>315</volume>:<fpage>740</fpage>-<lpage>744</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Kahn</surname> <given-names>K</given-names></string-name>, <string-name><surname>Tollman</surname> <given-names>S</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Probabilistic Methods for Verbal Autopsy Interpretation: InterVA Robustness in Relation to Variations in A Priori Probabilities</article-title>. <source>PLoS ONE</source> <year>2011</year>; <volume>6</volume>: <fpage>e27200</fpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Grosse</surname> <given-names>SD</given-names></string-name>, <string-name><surname>Odame</surname> <given-names>I</given-names></string-name>, <string-name><surname>Atrash</surname> <given-names>HK</given-names></string-name>, <string-name><surname>Amendah</surname> <given-names>DD</given-names></string-name>, <string-name><surname>Piel</surname> <given-names>FB</given-names></string-name>, <string-name><surname>Williams</surname> <given-names>TN</given-names></string-name></person-group>. <article-title>Sickle cell disease in Africa: a neglected cause of early childhood mortality</article-title>. <source>Am J Prev Med</source>. <year>2011</year>; <volume>41</volume>(<supplement>6 Suppl 4</supplement>):<fpage>S398</fpage>-<lpage>405</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><label>27.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Waiswa</surname> <given-names>P</given-names></string-name>, <string-name><surname>Kalter</surname> <given-names>HD</given-names></string-name>, <string-name><surname>Jakob</surname> <given-names>R</given-names></string-name>, <string-name><surname>Black</surname> <given-names>RE</given-names></string-name></person-group>; <article-title>for the Social Autopsy Working Group. Increased use of social autopsy is needed to improve maternal, neonatal and child health programmes in low-income countries</article-title>. <source>Bulletin of the World Health Organization</source> <year>2012</year>; <volume>90</volume>:<fpage>403</fpage>.</mixed-citation></ref>
+<ref id="cit0028"><label>28.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Kahn</surname> <given-names>K</given-names></string-name>, <string-name><surname>Ng</surname> <given-names>N</given-names></string-name>, <string-name><surname>Sartorius</surname> <given-names>B</given-names></string-name>, <string-name><surname>Huong</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Minh</surname> <given-names>HV</given-names></string-name>, <string-name><surname>Fantahun</surname> <given-names>M</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Mortality measurement in transition: proof of principle for standardised multi-country comparisons</article-title>. <source>Tropical Medicine and International Health</source> <year>2010</year>; <volume>15</volume>:<fpage>1256</fpage>-<lpage>65</lpage>.</mixed-citation></ref>
+<ref id="cit0029"><label>29.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>D&#39;Ambruoso</surname> <given-names>L</given-names></string-name>, <string-name><surname>Ouedraogo</surname> <given-names>M</given-names></string-name>, <string-name><surname>Qomariyah</surname> <given-names>SN</given-names></string-name></person-group>. <article-title>Assessing the repeatability of verbal autopsy for determining cause of death: two case studies among women of reproductive age in Burkina Faso and Indonesia</article-title>. <source>Population Health Metrics</source> <year>2009</year>; <volume>7</volume>:<fpage>6</fpage>.</mixed-citation></ref>
+<ref id="cit0030"><label>30.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cox</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Lukande</surname> <given-names>RL</given-names></string-name>, <string-name><surname>Lucas</surname> <given-names>S</given-names></string-name>, <string-name><surname>Nelson</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Van Marck</surname> <given-names>E</given-names></string-name>, <string-name><surname>Colebunders</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Autopsy causes of death in HIV-positive individuals in sub-Saharan Africa and correlation with clinical diagnoses</article-title>. <source>AIDS Review</source> <year>2010</year>; <volume>12</volume>:<fpage>183</fpage>-<lpage>194</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><label>31.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shojania</surname> <given-names>K</given-names></string-name>, <string-name><surname>Burton</surname> <given-names>E</given-names></string-name>, <string-name><surname>McDonald</surname> <given-names>K</given-names></string-name>, <string-name><surname>Goldman</surname> <given-names>L</given-names></string-name></person-group>. <article-title>The Autopsy as an Outcome and Performance Measure. Rockville, MD: Agency for Healthcare Research and Quality</article-title>; <year>2002</year>, <source>Evidence Report/Technology Assessment No. 58 (Prepared by the University of California at San Francisco-Stanford. Evidence-based Practice Center under Contract No. 290-97-0013)</source>. <comment>AHRQ Publication No. 03-E002</comment>.</mixed-citation></ref>
+<ref id="cit0032"><label>32.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Whither verbal autopsy?</article-title> <source>Population Health Metrics</source> <year>2011</year>; <fpage>9</fpage>:<lpage>23</lpage>.</mixed-citation></ref>
+<ref id="cit0033"><label>33.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lozano</surname> <given-names>R</given-names></string-name>, <string-name><surname>Freeman</surname> <given-names>MK</given-names></string-name>, <string-name><surname>James</surname> <given-names>SL</given-names></string-name>, <string-name><surname>Campbell</surname> <given-names>B</given-names></string-name>, <string-name><surname>Lopez</surname> <given-names>AD</given-names></string-name>, <string-name><surname>Flaxman</surname> <given-names>AD</given-names></string-name>, <string-name><surname>Murray</surname> <given-names>CJL</given-names></string-name></person-group>, <article-title>the Population Health Metrics Research Consortium. Performance of InterVA for assigning causes of death to verbal autopsies: multisite validation study using clinical diagnostic gold standards</article-title>. <source>Population Health Metrics</source> <year>2011</year>; <fpage>9</fpage>:<lpage>50</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

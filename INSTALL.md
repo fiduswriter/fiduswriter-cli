@@ -1,39 +1,46 @@
-# Installing fidusconvert
+# Installing fidusconvert (Rust standalone binary)
 
-## Prerequisites
+`fiduswriter-cli-rs` builds a single self-contained binary named
+`fidusconvert`. It embeds QuickJS and the compiled JavaScript conversion
+libraries, so the installed binary does **not** require Node.js at runtime.
 
-- Node.js 18 or later
-- npm (comes with Node.js)
+## Build prerequisites
 
-## npm (all platforms)
+- Rust toolchain (edition 2021, Rust 1.87+)
+- A C compiler (`cc`, `gcc`, or `clang`)
+- Node.js and `pnpm` (build time only, for esbuild)
+- Sibling checkouts of `fiduswriter-document-ts`, `fiduswriter-books-ts` and
+  `fwtoolkit` next to this repository (or set `FIDUSWRITER_DOCUMENT_TS_DIR`,
+  `FIDUSWRITER_BOOKS_TS_DIR`, `FWTOOLKIT_DIR`)
+
+## Install from crates.io
 
 ```bash
-npm install -g @fiduswriter/cli
+cargo install fiduswriter-cli-rs
 ```
 
-## From source
+## Build and install from source
 
 ```bash
 git clone ssh://git@git.fiduswriter.org/fiduswriter/fiduswriter-cli-ts.git
 cd fiduswriter-cli-ts
-npm install
-npm run build
-npm link
+pnpm install
+cargo build --release
+sudo install -Dm755 target/release/fidusconvert /usr/local/bin/fidusconvert
 ```
+
+The repository ships a prebuilt JS bundle under `prebuilt/bundle` and `build.rs`
+automatically uses it when the sibling TypeScript checkouts or Node.js are not
+available (for example when building the published crate). You can also
+explicitly point at another bundle with
+`FIDUS_PREBUILT_BUNDLE=/path/to/bundle cargo build --release`.
 
 ## Debian / Ubuntu
 
 ```bash
-# Build the .deb package
 cd packaging/debian
-chmod +x build.sh
 ./build.sh
-
-# Install it
-sudo dpkg -i fidusconvert_0.1.0_all.deb
-
-# Fix any missing dependencies
-sudo apt-get install -f
+sudo dpkg -i target/debian/fidusconvert_*.deb
 ```
 
 ## Arch Linux
@@ -43,27 +50,12 @@ cd packaging/arch
 makepkg -si
 ```
 
-## Fedora / RHEL / CentOS
-
-```bash
-# Build the RPM
-rpmbuild -bb packaging/rpm/fidusconvert.spec
-
-# Install it
-sudo dnf install ~/rpmbuild/RPMS/noarch/fidusconvert-0.1.0-1.*.noarch.rpm
-```
-
-## macOS (Homebrew)
-
-```bash
-brew install --formula packaging/homebrew/fidusconvert.rb
-```
-
 ## Verify installation
 
 ```bash
 fidusconvert --version
 fidusconvert --help
+fidusconvert book --help
 ```
 
 ## Quick start
@@ -83,6 +75,9 @@ fidusconvert -s chicago-author-date document.fidus output.html.zip
 
 # Show information about a .fidus file
 fidusconvert info document.fidus
+
+# Convert a book (.fidusbook)
+fidusconvert book book.fidusbook output.html.zip
 ```
 
 ## Supported formats
@@ -91,7 +86,8 @@ fidusconvert info document.fidus
 - `fidus` — Fidus Writer native format (`.fidus`)
 - `docx` — Microsoft Word (Office Open XML, `.docx`)
 - `odt` — OpenDocument Text (`.odt`)
-- `pandoc` — Pandoc JSON (`.json`)
+- `pandoc` — Pandoc JSON (`.json`; extracted media in sibling/media directory is loaded)
+- `html` — Fidus Writer HTML export (`.html` or `.html.zip`)
 
 ### Output formats
 - `fidus` — Fidus Writer native format (`.fidus`)
@@ -102,6 +98,14 @@ fidusconvert info document.fidus
 - `epub` — EPUB e-book (`.epub`)
 - `jats` — Journal Article Tag Suite (`.jats.zip`)
 - `pandoc` — Pandoc JSON (`.pandoc.json.zip`)
+- `tei` — TEI XML (`.tei.xml.zip`)
+- `markdown` — Markdown (`.md.zip`)
+- `typst` — Typst (`.typ.zip`)
+
+Books (`.fidusbook` via the `book` subcommand) can be written as
+`fidusbook`, DOCX, ODT, LaTeX (`.latex.zip`), HTML (`.html.zip`), EPUB and
+JATS/BITS (`.jats.zip`).
 
 Format is auto-detected from the file extension when `--from` / `--to` are
-omitted. Use the flags when the extension is ambiguous or missing.
+omitted. Use the flags when the extension is ambiguous or missing, or when
+using `-` for stdin/stdout piping.

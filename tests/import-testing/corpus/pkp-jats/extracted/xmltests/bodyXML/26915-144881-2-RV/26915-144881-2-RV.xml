@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">26915-144881-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Idiopathic fibrotic lung disease at a university hospital setting: management and prognostic factors</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Rad</surname>
+<given-names initials="P.">Parya</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Karlsson</surname>
+<given-names initials="C.A.">Carl-Axel</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Janson</surname>
+<given-names initials="C.">Christer</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">Department of Medical Sciences: Respiratory, Allergy and Sleep Research, Uppsala University, Uppsala Sweden</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Correspondence to Christer Janson Department of Medical Sciences: Respiratory, Allergy and Sleep Research, Uppsala University, Akademiska sjukhuset 751 85 Uppsala Sweden <email>christer.janson@medsci.uu.se</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><italic>Background</italic>: Idiopathic fibrosing interstitial pneumonia consists of many subtypes, most associated with a poor prognosis. The aim of the study was to evaluate diagnostic procedures and treatment as well as survival in patients with idiopathic fibrosing interstitial pneumonia.</p>
+<p><italic>Methods:</italic> This study comprised 175 patients with idiopathic fibrosing interstitial pneumonia (ICD 10 code J84) that had been diagnosed at Uppsala University Hospital, during 2005 to 2012. Patient records were reviewed concerning: gender, age, smoking, occupational exposure, comorbidities, procedures, lung function and treatment. Information on survival and cause of death was collected.</p>
+<p><italic>Results:</italic> A total of 98&#x0025; had been examined with computed tomography, 93&#x0025; with spirometry, 49&#x0025; with measurement of diffusion capacity, 48&#x0025; with bronchoalveolar lavage and 23&#x0025; with lung biopsy. Prednisolone had been prescribed to 74&#x0025; while N-acetylcysteine and omeprazol were prescribed to 54&#x0025; respectively. Five year survival was 46&#x0025;. Mortality was associated with high age, low diffusion capacity and the use of N-acetylcysteine.</p>
+<p><italic>Conclusion:</italic> High age and a low diffusion capacity are related to shorter survival in idiopathic fibrosing interstitial pneumonia. We also unexpectedly found that use of N-acetylcysteine was related to shorter survival. A relatively low proportion of the patients were examined with diffusion capacity measurement. Thus there is a possibility to improve diagnostic procedures and thereby improve estimation of prognosis in fibrotic lung disease.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>fibrotic lung disease</kwd>
+<kwd>idiopathic pulmonary fibrosis</kwd>
+<kwd>diagnostics</kwd>
+<kwd>prognosis</kwd>
+<kwd>survival</kwd>
+</kwd-group>
+<counts>
+<fig-count count="3"/>
+<table-count count="3"/>
+<ref-count count="20"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Idiopathic fibrosing interstitial pneumonia consists of several subgroups the most common form being idiopathic pulmonary fibrosis (IPF) (<xref ref-type="bibr" rid="cit0001">1</xref>). Other subgroups in this disease group include idiopathic nonspecific interstitial pneumonia, desquamative interstitial pneumonia, cryptogenic organizing pneumonia and acute interstitial pneumonia (<xref ref-type="bibr" rid="cit0002">2</xref>). The main common feature is the development of a restrictive lung function and impaired carbon dioxide diffusion capacity (DL<sub>CO</sub>). Furthermore, for most patients the primary symptom is progressive effort dyspnea as well as a non-productive cough. The tissue damage is mainly localized in the lung&#x2019;s interstitium, the space between the capillary endothelium and alveolar epithelium (<xref ref-type="bibr" rid="cit0003">3</xref>).</p>
+<p>The recommendation of the diagnostic procedure of fibrotic lung disease is that a multidisciplinary approach, including pulmonary clinicians, pathologists and radiologists in joint rounds should be applied to greatest extent possible (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0004">4</xref>). Previously major and minor criteria were used in the diagnosis of IPF. If the criteria for a patient were not met lung biopsy was recommended (<xref ref-type="bibr" rid="cit0005">5</xref>). During the last few years the expertise of the subject has concluded that a classical UIP-pattern on high resolution computed tomography (HRCT) in combination with typical clinical findings is sufficient for the diagnosis IPF (<xref ref-type="bibr" rid="cit0001">1</xref>). UIP is characterized on HRCT by the presence of reticular opacities, often associated with traction bronchiectasis. Honeycombing is common, and is critical for making a definite diagnosis. In some patients surgical lung biopsies are needed to make the diagnosis (<xref ref-type="bibr" rid="cit0001">1</xref>)</p>
+<p>Treatment guidelines for fibrosing interstitial pneumonia have mainly been developed for IPF. Pulmonary transplantation is in the current situation the only treatment that can provide a significant long term survival in IPF (<xref ref-type="bibr" rid="cit0001">1</xref>). Treatment with pirfenidone has been shown to lead to a slower decline in lung function and 6 minutes walking test and render a longer progression free survival (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>). Recently there has also been data indicating a positive effect of pirfenidone on overall mortality (<xref ref-type="bibr" rid="cit0007">7</xref>). Previous treatment guidelines of IPF included the use of prednisolone together with immunosuppressive agents such as cyclophosphamide and azathioprine (<xref ref-type="bibr" rid="cit0005">5</xref>). These recommendations have, however, recently been revised as this kind of treatment has been shown to have a negative effect on survival in IPF (<xref ref-type="bibr" rid="cit0008">8</xref>). N-Acetylcysteine (NAC) given at high doses has been suggested as having beneficial effect on lung function in IPF (<xref ref-type="bibr" rid="cit0009">9</xref>), but a recent randomized controlled trial failed to show such an effect(<xref ref-type="bibr" rid="cit0010">10</xref>). A high prevalence of gastroesophageal reflux has been found among patients with IPF(<xref ref-type="bibr" rid="cit0011">11</xref>) and some studies indicate that antacid treatment may have a positive effect in IPF(<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>).</p>
+<p>In fibrosing interstitial pneumonia the radiologic pattern non-specific interstitial pneumonia (NSIP) is related to better survival compared to usual interstitial pneumonia (UIP) (<xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>). Shorter survival in IPF has been related to high age, male gender, low forced expiratory volume FVC, a high ratio of forced expiratory volume in one second (FEV<sub>1</sub>) and FVC (FEV<sub>1</sub>/FVC) and low diffusion capacity (DL<sub>CO</sub>,) (<xref ref-type="bibr" rid="cit0015">15</xref>-<xref ref-type="bibr" rid="cit0017">17</xref>). A higher number of macrophages in bronchoalveolar fluid (BAL) has also been associated to shorter survival (<xref ref-type="bibr" rid="cit0014">14</xref>).</p>
+<p>The objectives of the study were to evaluate diagnostic procedures and treatment as well as finding prognostic factors of survival in patients with idiopathic fibrosing interstitial pneumonia.</p>
+</sec>
+<sec id="s0002">
+<title>Method</title>
+<p>The study population comprised all patients that had been diagnosed with idiopathic fibrosing interstitial pneumonia (IC10 code J84) at the Department of Respiratory and Allergy Disease at the University Hospital Uppsala during the period 2005 to 2012. In total 177 patients were included. Two patients that got their diagnosis on the day that they deceased were excluded.</p>
+<p>Information on the following variables was collected through the patient&#x2019;s records: age at time of diagnosis, ICD 10 codes, smoking status, occupation, radiological examination and other diagnostic procedures.</p>
+<p>Results regarding the following lung function variables were collected: FVC, FEV<sub>1</sub>, FEV<sub>1</sub>/FVC and DL<sub>CO</sub>.</p>
+<p>Results from analyses of blood samples were recorded for rheumatoid factor, anti nuclear antibodies (ANA), anti-neutrophil cytoplasmic antibodies with cytoplasmic pattern (C-ANCA) and anti-neutrophil cytoplasmic antibodies with perinuclear pattern (P-ANCA). Cell counts from bronchioalveolar lavage (BAL) were recorded.</p>
+<p>The following treatment options were recorded: NAC, prednisolone, azathioprine, cyclophosphamide, omeprazole, pirfenidone and lung transplantation.</p>
+<p>Information on mortality and cause of death was obtained from the Swedish Cause of Death Register for the period of 1<sup>st</sup> of January 2005 to 1<sup>st</sup> of September 2013.</p>
+<p>An ethical approval of the study was obtained from The Regional Ethical Review Board in Uppsala, diary number 2013/337.</p>
+<sec id="s0002-0001">
+<title>Statistics</title>
+<p>Descriptive statistic methods were used to describe diagnostic procedures, examination results and treatments. Cox regression was used to study the impact of different factors upon survival. Hazard risk ratios with a confidence interval of 95 &#x0025; were calculated. Correlations with a p-value &#x003C;0.05 were considered to be significant.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>The majority of the 175 included patients were men and J84.1 which includes IPF was the dominating diagnosis code. Many of the patients were previously smokers and comorbidities were common.</p>
+<p>Computed tomography and spirometry had been performed in almost all patients. DL<sub>CO</sub> and BAL in almost half and biopsies in about one fourth of the patients (<xref ref-type="fig" rid="f0001">Figure 1</xref>). During the study period the proportion of patients undergoing a biopsy had decreased from 37&#x0025; in those diagnosed before 2009 to 14&#x0025; in those diagnosed 2011 and 2012 (p&#x003D;0.01). Assessment of DLCo also declined from 57&#x0025; before 2009 to 34&#x0025; 2011 and 2012 (p&#x003D;0.02). No significant time trend was seen for any other diagnostic procedure.</p>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title>Diagnostic procedures in the patient cohort.</title></caption>
+<graphic xlink:href="26915-144881-2-RV_F0001.jpg"/>
+</fig>
+<p>Mean FVC was about 70&#x0025; of predicted value and DLco 50&#x0025; of the predicted value at diagnosis. Macrophages were the dominating cell type in BAL (<xref ref-type="table" rid="t0001">Table 1</xref>). A positive rheumatoid factor was found in 40&#x0025; of the 76 patients where this was measured, while a positive antinuclear antibody was found in 27&#x0025;, while &#x00A0;perinuclear anti-neutrophil cytoplasmic antibodies (P-ANCA) in 7&#x0025; and cytoplasmic antineutrophil cytoplasmic antibodies (C-ANCA) in 5&#x0025; was found in of the patients where such a measurement was performed (n&#x003D;75).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Age, sex, diagnoses, smoking status, exposition (mean&#x00B1;SD and n (&#x0025;).</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">Age</td>
+<td align="char" char=".">68&#x00B1;13</td>
+</tr>
+<tr>
+<td align="left">Women</td>
+<td align="char" char=".">64 (37)</td>
+</tr>
+<tr>
+<td align="left">Diagnoses</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">- J84.0 Alveolar and parietoalveolar conditions</td>
+<td align="char" char=".">5 (3)</td>
+</tr>
+<tr>
+<td align="left">- J84.1 Other interstitial pulmonary diseases with fibrosis</td>
+<td align="char" char=".">136 (78)</td>
+</tr>
+<tr>
+<td align="left">- J84.8 Other specified interstitial pulmonary diseases</td>
+<td align="char" char=".">20 (11)</td>
+</tr>
+<tr>
+<td align="left">- J84.9 Interstitial pulmonary disease, unspecified</td>
+<td align="char" char=".">57 (33)</td>
+</tr>
+<tr>
+<td align="left">Smoking</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">Never</td>
+<td align="char" char=".">65 (38)</td>
+</tr>
+<tr>
+<td align="left">Previous</td>
+<td align="char" char=".">98 (57)</td>
+</tr>
+<tr>
+<td align="left">Current</td>
+<td align="char" char=".">10 (6)</td>
+</tr>
+<tr>
+<td align="left">Occupations with exposition for airway irritants<xref ref-type="fn" rid="tfn0001a">*</xref></td>
+<td align="char" char=".">69 (41)</td>
+</tr>
+<tr>
+<td align="left">Co-morbidities</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">Essential hypertension</td>
+<td align="char" char=".">85 (49)</td>
+</tr>
+<tr>
+<td align="left">Ischemic heart disease</td>
+<td align="char" char=".">48 (27)</td>
+</tr>
+<tr>
+<td align="left">Rheumatic disesases</td>
+<td align="char" char=".">43 (25)</td>
+</tr>
+<tr>
+<td align="left">Diabetes mellitus</td>
+<td align="char" char=".">40 (23)</td>
+</tr>
+<tr>
+<td align="left">COPD</td>
+<td align="char" char=".">29 (17)</td>
+</tr>
+<tr>
+<td align="left">Cerebrovascular diseases</td>
+<td align="char" char=".">13 (7)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><label>*</label><p>Available in 170 subjects</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Prednisolone, NAC and omeprazole were the dominating pharmacological treatments (<xref ref-type="fig" rid="f0002">Figure 2</xref>). Of the patients that had used N-acetylcysteine 24 (25&#x0025;) had used high dose treatment, 600 mg three times daily.</p>
+<fig id="f0002">
+<label>Figure 2.</label>
+<caption><title>Treatments used in the patient cohort.</title></caption>
+<graphic xlink:href="26915-144881-2-RV_F0002.jpg"/>
+</fig>
+<p>Of the 175 patients followed 67 (38&#x0025;) died during the time of the study. This corresponded to a five year survival of 46&#x0025; (<xref ref-type="fig" rid="f0003">Figure 3</xref>). The cause of death was available for 59 patients. In a majority the primary cause of death was airway related disease (63&#x0025;) while 15&#x0025; died of cancer and 14&#x0025; of cardiovascular disease.</p>
+<fig id="f0003">
+<label>Figure 3.</label>
+<caption><title>Survival in the patient cohort.</title></caption>
+<graphic xlink:href="26915-144881-2-RV_F0003.jpg"/>
+</fig>
+<p>The factors shown to be statistically significant to mortality in the univariate analyses were age, smoking status, ischemic heart disease, DL<sub>CO</sub> and treatment with NAC (<xref ref-type="table" rid="t0002">Table 2</xref>). After adjustment for age, DL<sub>CO</sub> and use of high doses of NAC remained significantly associated with mortality (<xref ref-type="table" rid="t0003">Table 3</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Pulmonary function (&#x0025; of predicted) and cell count (&#x0025;) in bronchioalveoalar lavalge.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"></th>
+<th align="center">Mean &#x00B1;SD</th>
+<th align="center">Range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Lung function</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">FVC</td>
+<td align="char" char=".">71 &#x00B1; 18</td>
+<td align="char" char=".">28-125</td>
+</tr>
+<tr>
+<td align="left">FEV<sub>1</sub>/VC</td>
+<td align="char" char=".">107 &#x00B1; 15</td>
+<td align="char" char=".">50-139</td>
+</tr>
+<tr>
+<td align="left">DL<sub>co</sub></td>
+<td align="char" char=".">52 &#x00B1; 17</td>
+<td align="char" char=".">20-100</td>
+</tr>
+<tr>
+<td align="left">BAL</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">Makrophages</td>
+<td align="char" char=".">62 &#x00B1;25</td>
+<td align="char" char=".">6-98</td>
+</tr>
+<tr>
+<td align="left">Neutrophilic granulocytes</td>
+<td align="char" char=".">12&#x00B1;16</td>
+<td align="char" char=".">0-84</td>
+</tr>
+<tr>
+<td align="left">Eosinophilic granulocytes</td>
+<td align="char" char=".">4&#x00B1;9</td>
+<td align="char" char=".">0-68</td>
+</tr>
+<tr>
+<td align="left">Lymphocytes</td>
+<td align="char" char=".">22 &#x00B1;21</td>
+<td align="char" char=".">0-94</td>
+</tr>
+<tr>
+<td align="left">Monocytes</td>
+<td align="char" char=".">1&#x00B1;3</td>
+<td align="char" char=".">0-14</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Variables associated with mortality in the patient cohort (Hazzard risks ration (HRR)).</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"></th>
+<th align="char" char="."><bold>Unadjusted</bold></th>
+<th align="char" char="."><bold>Adjusted*</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="char" char="."><bold>HRR (95&#x0025; CI)</bold></td>
+<td align="char" char="."><bold>HRR (95&#x0025; CI)</bold></td>
+</tr>
+<tr>
+<td align="left">Age (per 10 years)</td>
+<td align="char" char=".">1.92 (1.49 - 2.48)</td>
+<td align="char" char=".">1.91 (1.45 - 2.52)</td>
+</tr>
+<tr>
+<td align="left">Smoking (ever)</td>
+<td align="char" char=".">1.97 (1.14 - 3.40)</td>
+<td align="char" char=".">1.24 (0.71 - 2.18)</td>
+</tr>
+<tr>
+<td align="left">Ischemic heart disease</td>
+<td align="char" char=".">2.16 (1.30 - 3.59)</td>
+<td align="char" char=".">1.09 (0.64 - 1.86)</td>
+</tr>
+<tr>
+<td align="left">DL<sub>co</sub> (10 units)</td>
+<td align="char" char=".">0.70 (0.55 - 0.89)</td>
+<td align="char" char=".">0.72 (0.35 - 0.97)</td>
+</tr>
+<tr>
+<td align="left">N-acetylcysteine</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">Low dose</td>
+<td align="char" char=".">2.15 (1.22-3.89)</td>
+<td align="char" char=".">1.74 (0.98-3.09)</td>
+</tr>
+<tr>
+<td align="left">High dose</td>
+<td align="char" char=".">2.60 (1.27-5.30)</td>
+<td align="char" char=".">2.88 (1.37-6.08)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>The main finding of this study is that idiopathic fibrosing interstitial pneumonia is a condition with a high mortality with less than 50&#x0025; of the patients alive after a five year period. High age and low diffusion capacity were independently related to mortality. Surprisingly enough we also found that high dose treatment with NAC was associated with an almost three times higher risk of dying in idiopathic fibrotic lung disease.</p>
+<p>This study was a retrospective study based on a review of patient records. It therefor has several methodological weaknesses especially as it covers a time period where the diagnostic procedures and managements of fibrotic lung diseases have undergone large changes. In this study it is also not possible to distinguish IPF from the other kinds of idiopathic fibrotic lung diseases. Nevertheless we believe that this kind of real life study may shed some light on how these kinds of patients are managed in the everyday clinical practice.</p>
+<p>As expected nearly all patients had undergone CT and spirometry during the diagnostic phase, but only half had a measurement of diffusion capacity. An increased use of DL<sub>CO</sub> should be encouraged as this is a non-invasive method which has been shown to be of considerable prognostic value in IPF (<xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0016">16</xref>). On the other hand almost half of the patients had undergone BAL, which seems like a rather high figure since BAL is not recommended as a routine method in the majority of patients with idiopathic fibrosing interstitial pneumonia (<xref ref-type="bibr" rid="cit0001">1</xref>). A likely explanation to the high use of BAL is probably that this was recommended as procedure for excluding other diagnosis in previous IPF guideline that were not replace until 2011 (<xref ref-type="bibr" rid="cit0005">5</xref>). Multidisciplinary rounds are advocated in the management of fibrotic lung disease (<xref ref-type="bibr" rid="cit0018">18</xref>). Such rounds have been used at the department since 2011, but unfortunately information on this was not possible to find in our review of the patient&#x2019;s records.</p>
+<p>Prednisolone, NAC and omeprazole were the most commonly used pharmacological treatments. The pharmacological management of especially IPF is undergoing large changes with some medications such as prednisolone and NAC being shown to be of questionable value (<xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0010">10</xref>) while the evidence is increasing of the benefit of other treatment options such as pirfenidone (<xref ref-type="bibr" rid="cit0007">7</xref>). There are also new drugs being tested that may further improve the prognosis of IPF (<xref ref-type="bibr" rid="cit0019">19</xref>).</p>
+<p>Five year survival was 46&#x0025; in the present study; this is comparable to what Gribbin <italic>et al</italic> reported where the three- and five year survival in IPF was 57&#x0025; and 43&#x0025;, respectively (<xref ref-type="bibr" rid="cit0020">20</xref>). High age and low DL<sub>CO</sub> were as expected associated with shorter survival (<xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>). Comorbidities were common among the patients and in the unadjusted analysis having ischemic heart disease was associated with higher mortality. This association disappeared after adjusting for age which may imply that part of the association between age and mortality in IPF is mediated through comorbidities such as ischemic heart disease.</p>
+<p>One theory of why treatment with NAC correlated with a poor prognosis in this study could be that patients with repeated exacerbations are more often prescribed the drug, as it is regarded as a relatively harmless and simple treatment. However, prednisolone is also often prescribed primarily during periods of exacerbations and no association was found between the use of prednisolone and mortality. It was also notable that the highest risk of mortality was found in patients receiving high dose treatment. Another possibility is that high dose NAC treatment primarily was used in IPF patients and IPF has a poorer prognosis than the other forms of idiopathic fibrotic lung disease.</p>
+<p>The conclusion of this study is that higher age and low diffusion capacity for carbon monoxide is associated with shorter survival in interstitial lung diseases. We also found an unexpected negative correlation between use of NAC and survival. Relatively few patients had been examined with DL<sub>CO</sub>. Thus there is a possibility to improve diagnostic procedures and thereby improve estimation of prognosis in idiopathic fibrosing interstitial pneumonia.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgement</title>
+<p>Parya Rad received a scholarship from InterMune for working with this study</p>
+</ack>
+<ref-list id="References">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Raghu</surname> <given-names>G</given-names></string-name>, <string-name><surname>Collard</surname> <given-names>HR</given-names></string-name>, <string-name><surname>Egan</surname> <given-names>JJ</given-names></string-name>, <string-name><surname>Martinez</surname> <given-names>FJ</given-names></string-name>, <string-name><surname>Behr</surname> <given-names>J</given-names></string-name>, <string-name><surname>Brown</surname> <given-names>KK</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>An official ATS/ERS/JRS/ALAT statement: idiopathic pulmonary fibrosis: evidence-based guidelines for diagnosis and management</article-title>. <source>American journal of respiratory and critical care medicine</source>. <year>2011</year>;<volume>183</volume>(<issue>6</issue>):<fpage>788</fpage>-<lpage>824</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Travis</surname> <given-names>WD</given-names></string-name>, <string-name><surname>Costabel</surname> <given-names>U</given-names></string-name>, <string-name><surname>Hansell</surname> <given-names>DM</given-names></string-name>, <string-name><surname>King</surname> <given-names>TE</given-names>, <suffix>Jr.</suffix></string-name>, <string-name><surname>Lynch</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Nicholson</surname> <given-names>AG</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>An official American Thoracic Society/European Respiratory Society statement: Update of the international multidisciplinary classification of the idiopathic interstitial pneumonias</article-title>. <source>American journal of respiratory and critical care medicine</source>. <year>2013</year>;<volume>188</volume>(<issue>6</issue>):<fpage>733</fpage>-<lpage>48</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bradley</surname> <given-names>B</given-names></string-name>, <string-name><surname>Branley</surname> <given-names>HM</given-names></string-name>, <string-name><surname>Egan</surname> <given-names>JJ</given-names></string-name>, <string-name><surname>Greaves</surname> <given-names>MS</given-names></string-name>, <string-name><surname>Hansell</surname> <given-names>DM</given-names></string-name>, <string-name><surname>Harrison</surname> <given-names>NK</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Interstitial lung disease guideline: the British Thoracic Society in collaboration with the Thoracic Society of Australia and New Zealand and the Irish Thoracic Society</article-title>. <source>Thorax</source>. <year>2008</year>;<volume>63</volume> <supplement>Suppl 5</supplement>:<fpage>v1</fpage>-<lpage>58</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Flaherty</surname> <given-names>KR</given-names></string-name>, <string-name><surname>King</surname> <given-names>TE</given-names>, <suffix>Jr.</suffix></string-name>, <string-name><surname>Raghu</surname> <given-names>G</given-names></string-name>, <string-name><surname>Lynch</surname> <given-names>JP</given-names></string-name>, 3rd, <string-name><surname>Colby</surname> <given-names>TV</given-names></string-name>, <string-name><surname>Travis</surname> <given-names>WD</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Idiopathic interstitial pneumonia: what is the effect of a multidisciplinary approach to diagnosis?</article-title> <source>Am J Respir Crit Care Med</source>. <comment>170. United States</comment> <year>2004</year>. p. <fpage>904</fpage>-<lpage>10</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><collab>American Thoracic Society</collab>. <article-title>Idiopathic pulmonary fibrosis: diagnosis and treatment. International consensus statement. American Thoracic Society (ATS), and the European Respiratory Society (ERS)</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2000</year>;<volume>161</volume>(<issue>2 Pt 1</issue>):<fpage>646</fpage>-<lpage>64</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Noble</surname> <given-names>PW</given-names></string-name>, <string-name><surname>Albera</surname> <given-names>C</given-names></string-name>, <string-name><surname>Bradford</surname> <given-names>WZ</given-names></string-name>, <string-name><surname>Costabel</surname> <given-names>U</given-names></string-name>, <string-name><surname>Glassberg</surname> <given-names>MK</given-names></string-name>, <string-name><surname>Kardatzke</surname> <given-names>D</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Pirfenidone in patients with idiopathic pulmonary fibrosis (CAPACITY): two randomised trials</article-title>. <source>The Lancet</source>. <year>2011</year>;<volume>377</volume>(<issue>9779</issue>):<fpage>1760</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>King</surname> <given-names>TE</given-names>, <suffix>Jr.</suffix></string-name>, <string-name><surname>Bradford</surname> <given-names>WZ</given-names></string-name>, <string-name><surname>Castro-Bernardini</surname> <given-names>S</given-names></string-name>, <string-name><surname>Fagan</surname> <given-names>EA</given-names></string-name>, <string-name><surname>Glaspole</surname> <given-names>I</given-names></string-name>, <string-name><surname>Glassberg</surname> <given-names>MK</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>A phase 3 trial of pirfenidone in patients with idiopathic pulmonary fibrosis</article-title>. <source>The New England journal of medicine</source>. <year>2014</year>;<volume>370</volume>(<issue>22</issue>):<fpage>2083</fpage>-<lpage>92</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><collab>Idiopathic Pulmonary Fibrosis Clinical Research N</collab>, <person-group person-group-type="author"><string-name><surname>Raghu</surname> <given-names>G</given-names></string-name>, <string-name><surname>Anstrom</surname> <given-names>KJ</given-names></string-name>, <string-name><surname>King</surname> <given-names>TE</given-names>, <suffix>Jr.</suffix></string-name>, <string-name><surname>Lasky</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Martinez</surname> <given-names>FJ.</given-names></string-name></person-group> <article-title>Prednisone, azathioprine, and N-acetylcysteine for pulmonary fibrosis</article-title>. <source>The New England journal of medicine</source>. <year>2012</year>;<volume>366</volume>(<issue>21</issue>):<fpage>1968</fpage>-<lpage>77</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Demedts</surname> <given-names>M</given-names></string-name>, <string-name><surname>Behr</surname> <given-names>J</given-names></string-name>, <string-name><surname>Buhl</surname> <given-names>R</given-names></string-name>, <string-name><surname>Costabel</surname> <given-names>U</given-names></string-name>, <string-name><surname>Dekhuijzen</surname> <given-names>R</given-names></string-name>, <string-name><surname>Jansen</surname> <given-names>HM</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>High-dose acetylcysteine in idiopathic pulmonary fibrosis</article-title>. <source>The New England journal of medicine</source>. <year>2005</year>;<volume>353</volume>(<issue>21</issue>):<fpage>2229</fpage>-<lpage>42</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><collab>Idiopathic Pulmonary Fibrosis Clinical Research N</collab>, <person-group person-group-type="author"><string-name><surname>Martinez</surname> <given-names>FJ</given-names></string-name>, <string-name><surname>de Andrade</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Anstrom</surname> <given-names>KJ</given-names></string-name>, <string-name><surname>King</surname> <given-names>TE</given-names>, <suffix>Jr.</suffix></string-name>, <string-name><surname>Raghu</surname> <given-names>G.</given-names></string-name></person-group> <article-title>Randomized trial of acetylcysteine in idiopathic pulmonary fibrosis</article-title>. <source>The New England journal of medicine</source>. <year>2014</year>;<volume>370</volume>(<issue>22</issue>):<fpage>2093</fpage>-<lpage>101</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Raghu</surname> <given-names>G</given-names></string-name>, <string-name><surname>Freudenberger</surname> <given-names>TD</given-names></string-name>, <string-name><surname>Yang</surname> <given-names>S</given-names></string-name>, <string-name><surname>Curtis</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Spada</surname> <given-names>C</given-names></string-name>, <string-name><surname>Hayes</surname> <given-names>J</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>High prevalence of abnormal acid gastro-oesophageal reflux in idiopathic pulmonary fibrosis</article-title>. <source>The European respiratory journal</source>. <year>2006</year>;<volume>27</volume>(<issue>1</issue>):<fpage>136</fpage>-<lpage>42</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lee</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Collard</surname> <given-names>HR</given-names></string-name>, <string-name><surname>Anstrom</surname> <given-names>KJ</given-names></string-name>, <string-name><surname>Martinez</surname> <given-names>FJ</given-names></string-name>, <string-name><surname>Noth</surname> <given-names>I</given-names></string-name>, <string-name><surname>Roberts</surname> <given-names>RS</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Anti-acid treatment and disease progression in idiopathic pulmonary fibrosis: an analysis of data from three randomised controlled trials</article-title>. <source>The Lancet Respiratory medicine</source>. <year>2013</year>;<volume>1</volume>(<issue>5</issue>):<fpage>369</fpage>-<lpage>76</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lee</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Ryu</surname> <given-names>JH</given-names></string-name>, <string-name><surname>Elicker</surname> <given-names>BM</given-names></string-name>, <string-name><surname>Lydell</surname> <given-names>CP</given-names></string-name>, <string-name><surname>Jones</surname> <given-names>KD</given-names></string-name>, <string-name><surname>Wolters</surname> <given-names>PJ</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Gastroesophageal reflux therapy is associated with longer survival in patients with idiopathic pulmonary fibrosis</article-title>. <source>American journal of respiratory and critical care medicine</source>. <year>2011</year>;<volume>184</volume>(<issue>12</issue>):<fpage>1390</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Thomeer</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Vansteenkiste</surname> <given-names>J</given-names></string-name>, <string-name><surname>Verbeken</surname> <given-names>EK</given-names></string-name>, <string-name><surname>Demedts</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Interstitial lung diseases: characteristics at diagnosis and mortality risk assessment</article-title>. <source>Respiratory medicine</source>. <year>2004</year>;<volume>98</volume>(<issue>6</issue>):<fpage>567</fpage>-<lpage>73</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>King</surname> <given-names>TE</given-names>, <suffix>Jr.</suffix></string-name>, <string-name><surname>Tooze</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Schwarz</surname> <given-names>MI</given-names></string-name>, <string-name><surname>Brown</surname> <given-names>KR</given-names></string-name>, <string-name><surname>Cherniack</surname> <given-names>RM.</given-names></string-name></person-group> <article-title>Predicting survival in idiopathic pulmonary fibrosis: scoring system and survival model</article-title>. <source>American journal of respiratory and critical care medicine</source>. <year>2001</year>;<volume>164</volume>(<issue>7</issue>):<fpage>1171</fpage>-<lpage>81</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schwartz</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Helmers</surname> <given-names>RA</given-names></string-name>, <string-name><surname>Galvin</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Van Fossen</surname> <given-names>DS</given-names></string-name>, <string-name><surname>Frees</surname> <given-names>KL</given-names></string-name>, <string-name><surname>Dayton</surname> <given-names>CS</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Determinants of survival in idiopathic pulmonary fibrosis</article-title>. <source>American journal of respiratory and critical care medicine</source>. <year>1994</year>;<volume>149</volume>(<issue>2 Pt 1</issue>):<fpage>450</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Thomeer</surname> <given-names>M</given-names></string-name>, <string-name><surname>Demedts</surname> <given-names>M</given-names></string-name>, <string-name><surname>Behr</surname> <given-names>J</given-names></string-name>, <string-name><surname>Buhl</surname> <given-names>R</given-names></string-name>, <string-name><surname>Costabel</surname> <given-names>U</given-names></string-name>, <string-name><surname>Flower</surname> <given-names>CD</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Multidisciplinary interobserver agreement in the diagnosis of idiopathic pulmonary fibrosis</article-title>. <source>The European respiratory journal</source>. <year>2008</year>;<volume>31</volume>(<issue>3</issue>):<fpage>585</fpage>-<lpage>91</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>du Bois</surname> <given-names>RM.</given-names></string-name></person-group> <article-title>Evolving concepts in the early and accurate diagnosis of idiopathic pulmonary fibrosis</article-title>. <source>Clin Chest Med</source>. <year>2006</year>;<volume>27</volume>(<supplement>1 Suppl 1</supplement>):<fpage>S17</fpage>-<lpage>25</lpage>, <fpage>v</fpage>-<lpage>vi</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Richeldi</surname> <given-names>L</given-names></string-name>, <string-name><surname>du Bois</surname> <given-names>RM</given-names></string-name>, <string-name><surname>Raghu</surname> <given-names>G</given-names></string-name>, <string-name><surname>Azuma</surname> <given-names>A</given-names></string-name>, <string-name><surname>Brown</surname> <given-names>KK</given-names></string-name>, <string-name><surname>Costabel</surname> <given-names>U</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Efficacy and safety of nintedanib in idiopathic pulmonary fibrosis</article-title>. <source>The New England journal of medicine</source>. <year>2014</year>;<volume>370</volume>(<issue>22</issue>):<fpage>2071</fpage>-<lpage>82</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gribbin</surname> <given-names>J</given-names></string-name>, <string-name><surname>Hubbard</surname> <given-names>RB</given-names></string-name>, <string-name><surname>Le Jeune</surname> <given-names>I</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>CJ</given-names></string-name>, <string-name><surname>West</surname> <given-names>J</given-names></string-name>, <string-name><surname>Tata</surname> <given-names>LJ.</given-names></string-name></person-group> <article-title>Incidence and mortality of idiopathic pulmonary fibrosis and sarcoidosis in the UK</article-title>. <source>Thorax</source>. <year>2006</year>;<volume>61</volume>(<issue>11</issue>):<fpage>980</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

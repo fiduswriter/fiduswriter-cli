@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">6021-16215-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Evaluating the Health of Nations: A Libyan Perspective</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="9"/>
+<page-count count="6"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>Researchers leave no doubt regarding the importance of a health system, since health is considered as a fundamental contributor to the welfare of every country (<xref ref-type="bibr" rid="cit0001">1</xref>). As a, the evaluation and ranking of countries based on their health status therefore is a crucial issue. Despite numerous attempts, health systems are a difficult issue to measure. The vast majority of researchers use mortality rates as indicator of the country&#x2019;s health status (<xref ref-type="bibr" rid="cit0002">2</xref>). However, this approach assumes that health is a one-dimensional concept, which is not precisely true (<xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0004">4</xref>).</p>
+<p>In this paper, more variables are incorporated into analysis by using the statistical I<sup>2</sup>-distance method to create a synthesised indicator. Consequently, each country&#x2019;s health status will be quantified and differences between them evaluated. Further, on, the correlation of each indicator with the I<sup>2</sup>-distance value will be presented. This approach will provide information on which indicators are more significant (than others) in determining the health status of countries (<xref ref-type="bibr" rid="cit0005">5</xref>).</p>
+<sec id="s0001">
+<title>The I<sup>2</sup>-distance Method</title>
+<p>I<sup>2</sup>-distance method was proposed and defined by Ivanovic (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>). Ivanovic devised this method in order to rank countries according to their level of socio-economic development.</p>
+<p>For a selected set of variables <inline-formula><mml:math id="im01"><mml:mrow><mml:msup><mml:mi>X</mml:mi><mml:mi>T</mml:mi></mml:msup><mml:mo>=</mml:mo><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>X</mml:mi><mml:mrow><mml:mn>1</mml:mn><mml:mo>,</mml:mo></mml:mrow></mml:msub><mml:msub><mml:mi>X</mml:mi><mml:mrow><mml:mn>2</mml:mn><mml:mo>,</mml:mo></mml:mrow></mml:msub><mml:mn>&#x2026;</mml:mn><mml:mo>,</mml:mo><mml:msub><mml:mi>X</mml:mi><mml:mi>k</mml:mi></mml:msub><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:math></inline-formula> chosen to characterize the entities, the I<sup>2</sup>-distance between two entities <inline-formula><mml:math id="im02"><mml:mrow><mml:msub><mml:mi>e</mml:mi><mml:mi>r</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mrow><mml:mn>1</mml:mn><mml:mi>r</mml:mi><mml:mo>,</mml:mo></mml:mrow></mml:msub><mml:msub><mml:mi>x</mml:mi><mml:mrow><mml:mn>2</mml:mn><mml:mi>r</mml:mi><mml:mo>,</mml:mo></mml:mrow></mml:msub><mml:mn>&#x2026;</mml:mn><mml:mo>,</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mrow><mml:mi>k</mml:mi><mml:mi>r</mml:mi></mml:mrow></mml:msub><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:math></inline-formula> and <inline-formula><mml:math id="im03"><mml:mrow><mml:msub><mml:mi>e</mml:mi><mml:mi>s</mml:mi></mml:msub><mml:mo>=</mml:mo><mml:mo stretchy='false'>(</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mrow><mml:mn>1</mml:mn><mml:mi>s</mml:mi><mml:mo>,</mml:mo></mml:mrow></mml:msub><mml:msub><mml:mi>x</mml:mi><mml:mrow><mml:mn>2</mml:mn><mml:mi>s</mml:mi><mml:mo>,</mml:mo></mml:mrow></mml:msub><mml:mn>&#x2026;</mml:mn><mml:mo>,</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mrow><mml:mi>k</mml:mi><mml:mi>s</mml:mi></mml:mrow></mml:msub><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:math></inline-formula> is defined as</p>
+<p><disp-formula><mml:math id="UM0001"><mml:mrow><mml:msup><mml:mi>D</mml:mi><mml:mn>2</mml:mn></mml:msup><mml:mo stretchy='false'>(</mml:mo><mml:mi>r</mml:mi><mml:mo>,</mml:mo><mml:mi>s</mml:mi><mml:mo stretchy='false'>)</mml:mo><mml:mo>=</mml:mo><mml:mstyle displaystyle='true'><mml:munderover><mml:mo>&#x2211;</mml:mo><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mi>k</mml:mi></mml:munderover><mml:mrow><mml:mfrac><mml:mrow><mml:msubsup><mml:mi>d</mml:mi><mml:mi>i</mml:mi><mml:mn>2</mml:mn></mml:msubsup><mml:mo stretchy='false'>(</mml:mo><mml:mi>r</mml:mi><mml:mo>,</mml:mo><mml:mi>s</mml:mi><mml:mo stretchy='false'>)</mml:mo></mml:mrow><mml:mrow><mml:msubsup><mml:mi>&#x03C3;</mml:mi><mml:mi>i</mml:mi><mml:mn>2</mml:mn></mml:msubsup></mml:mrow></mml:mfrac></mml:mrow></mml:mstyle><mml:mstyle displaystyle='true'><mml:munderover><mml:mo>&#x220F;</mml:mo><mml:mrow><mml:mi>j</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mrow><mml:mi>i</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:munderover><mml:mrow><mml:mo stretchy='false'>(</mml:mo><mml:mn>1</mml:mn><mml:mo>&#x2212;</mml:mo><mml:msubsup><mml:mi>r</mml:mi><mml:mrow><mml:mi>j</mml:mi><mml:mi>i</mml:mi><mml:mn>.12&#x2026;</mml:mn><mml:mi>j</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mn>1</mml:mn></mml:mrow><mml:mn>2</mml:mn></mml:msubsup><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:mstyle></mml:mrow></mml:math></disp-formula></p>
+<p>where <inline-formula><mml:math id="im04"><mml:mrow><mml:msubsup><mml:mi>d</mml:mi><mml:mi>i</mml:mi><mml:mn>2</mml:mn></mml:msubsup><mml:mo stretchy='false'>(</mml:mo><mml:mi>r</mml:mi><mml:mo>,</mml:mo><mml:mi>s</mml:mi><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:math></inline-formula> is the square distance between the values of variable <inline-formula><mml:math id="im05"><mml:mrow><mml:msub><mml:mi>X</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:math></inline-formula> for <inline-formula><mml:math id="im06"><mml:mrow><mml:msub><mml:mi>e</mml:mi><mml:mi>r</mml:mi></mml:msub></mml:mrow></mml:math></inline-formula> and <inline-formula><mml:math id="im07"><mml:mrow><mml:msub><mml:mi>e</mml:mi><mml:mi>s</mml:mi></mml:msub></mml:mrow></mml:math></inline-formula>, e.g. discriminate effect,</p>
+<p><disp-formula><mml:math id="UM0002"><mml:mrow><mml:msub><mml:mi>d</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:mo stretchy='false'>(</mml:mo><mml:mi>r</mml:mi><mml:mo>,</mml:mo><mml:mi>s</mml:mi><mml:mo stretchy='false'>)</mml:mo><mml:mo>=</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mrow><mml:mi>i</mml:mi><mml:mi>r</mml:mi></mml:mrow></mml:msub><mml:mo>&#x2212;</mml:mo><mml:msub><mml:mi>x</mml:mi><mml:mrow><mml:mi>i</mml:mi><mml:mi>s</mml:mi></mml:mrow></mml:msub><mml:mo>,</mml:mo><mml:mi>i</mml:mi><mml:mo>&#x2208;</mml:mo><mml:mo stretchy='false'>(</mml:mo><mml:mn>1</mml:mn><mml:mo>,</mml:mo><mml:mn>&#x2026;</mml:mn><mml:mo>,</mml:mo><mml:mi>k</mml:mi><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:math></disp-formula></p>
+<p><inline-formula><mml:math id="im08"><mml:mrow><mml:msub><mml:mi>&#x03C3;</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:math></inline-formula> the standard deviation of <inline-formula><mml:math id="im09"><mml:mrow><mml:msub><mml:mi>X</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:math></inline-formula>, and <inline-formula><mml:math id="im10"><mml:mrow><mml:msub><mml:mi>r</mml:mi><mml:mrow><mml:mi>j</mml:mi><mml:mi>i</mml:mi><mml:mn>.12&#x2026;</mml:mn><mml:mi>j</mml:mi><mml:mo>&#x2212;</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:msub></mml:mrow></mml:math></inline-formula> is a partial coefficient of the correlation between <inline-formula><mml:math id="im11"><mml:mrow><mml:msub><mml:mi>X</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:math></inline-formula> and <inline-formula><mml:math id="im12"><mml:mrow><mml:msub><mml:mi>X</mml:mi><mml:mi>j</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:mo stretchy='false'>(</mml:mo><mml:mi>j</mml:mi><mml:mo>&#x003C;</mml:mo><mml:mi>i</mml:mi><mml:mo stretchy='false'>)</mml:mo></mml:mrow></mml:math></inline-formula>.</p>
+</sec>
+<sec id="s0002">
+<title>Data and Results</title>
+<p>The selection of the indicators was done in order to reflect the health of individuals and state of health services (<xref ref-type="bibr" rid="cit0004">4</xref>). Data from the Statistical Information System of the World Health Organisation and EMRO was used (<xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0005">5</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<table>
+<tbody>
+<tr>
+<td align="left">Indicators of the Health of Individuals</td>
+</tr>
+<tr>
+<td align="left">Total life expectancy at birth (years)</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">Neonatal mortality rate (per 1,000 live births)</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">Infant mortality rate (per 1,000 live births)</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">Under five mortality rate (per 1,000 live births)</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">Maternal mortality rate (per 1,000 live births)</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">Indicators of Health Services</td>
+</tr>
+<tr>
+<td align="left">Population with access to local health services, total (%)</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">The number of dentists per 10,000 people</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">The number of nurses per 10,000 people</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">The number of physicians per 10,000 people</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">The number of pharmacists per 10,000 people</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">One year-olds immunized with measles vaccine (%)</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">One year-olds immunized DTP3 (%)</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">One year-olds immunized HBV3 (%)</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">One year-olds immunized BCG (%)</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">One year-olds immunized OPV3 (%)</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">Total expenditure on health (per capita) Avg. US&#x0024;</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">Government expenditure on health (per capita) Avg. US&#x0024;</td>
+<td align="right"></td>
+</tr>
+<tr>
+<td align="left">Total expenditure on health of % of GDP</td>
+<td align="right"></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The results achieved through the use of the I<sup>2</sup>-distance ranking method are presented in <xref ref-type="table" rid="t0002">Table 1</xref>.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>The Results of the I<sup>2</sup>-distance Method, I-distance Values and Rank</title></caption>
+<graphic xlink:href="6021-16215-2-RV_T0001.jpg"/>
+<table>
+<thead>
+<tr>
+<td align="left">Country</td>
+<td align="center">I2-distance</td>
+<td align="center">Rank</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Qatar</td>
+<td align="center">50,420</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">The United Arab Emirates</td>
+<td align="center">30,923</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left">Jordan</td>
+<td align="center">28,337</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left">Kuwait</td>
+<td align="center">27,993</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td align="left">Libya</td>
+<td align="center">27,253</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="left">Egypt</td>
+<td align="center">26,993</td>
+<td align="center">6</td>
+</tr>
+<tr>
+<td align="left">Oman</td>
+<td align="center">26,168</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td align="left">Bahrain</td>
+<td align="center">24,775</td>
+<td align="center">8</td>
+</tr>
+<tr>
+<td align="left">Palestine</td>
+<td align="center">24,529</td>
+<td align="center">9</td>
+</tr>
+<tr>
+<td align="left">Saudi Arabia</td>
+<td align="center">23,952</td>
+<td align="center">10</td>
+</tr>
+<tr>
+<td align="left">Lebanon</td>
+<td align="center">23,064</td>
+<td align="center">11</td>
+</tr>
+<tr>
+<td align="left">Tunisia</td>
+<td align="center">22,571</td>
+<td align="center">12</td>
+</tr>
+<tr>
+<td align="left">Syria</td>
+<td align="center">21,377</td>
+<td align="center">13</td>
+</tr>
+<tr>
+<td align="left">Iran</td>
+<td align="center">19,108</td>
+<td align="center">14</td>
+</tr>
+<tr>
+<td align="left">Morocco</td>
+<td align="center">16,922</td>
+<td align="center">15</td>
+</tr>
+<tr>
+<td align="left">Sudan</td>
+<td align="center">14,674</td>
+<td align="center">16</td>
+</tr>
+<tr>
+<td align="left">Djibouti</td>
+<td align="center">10,382</td>
+<td align="center">17</td>
+</tr>
+<tr>
+<td align="left">Pakistan</td>
+<td align="center">8,733</td>
+<td align="center">18</td>
+</tr>
+<tr>
+<td align="left">Iraq</td>
+<td align="center">7,068</td>
+<td align="center">19</td>
+</tr>
+<tr>
+<td align="left">Afghanistan</td>
+<td align="center">4,260</td>
+<td align="center">20</td>
+</tr>
+<tr>
+<td align="left">Yemen</td>
+<td align="center">3,291</td>
+<td align="center">21</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Qatar tops the list of EMR &#x201C;healthiest countries&#x201D;. As can be seen, Libya is in the 5<sup>th</sup> position. On the other hand, Afghanistan and Yemen are at the bottom of the list. To fully understand the rankings, it was essential to find which of the input variables is the most important for measuring health.</p>
+<p>Correlation coefficient of each variable with the I<sup>2</sup>-distance value was determined and is presented in <xref ref-type="table" rid="t0003">Table 2</xref>.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>The Correlation between the I<sup>2</sup>-distance and Input Variables</title></caption>
+<graphic xlink:href="6021-16215-2-RV_T0002.jpg"/>
+<table>
+<thead>
+<tr>
+<td align="left"></td>
+<td align="right">r</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">The number of nurses</td>
+<td align="right">0,891&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">Under five mortality rate</td>
+<td align="right">0,819&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">Infant mortality rate</td>
+<td align="right">0,811&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">Total life expectancy at birth</td>
+<td align="right">0,797&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">Neonatal mortality rate</td>
+<td align="right">0,794&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">Total expenditure on health</td>
+<td align="right">0,779&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">Government expenditure on health</td>
+<td align="right">0,762&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">One year-olds immunized OPV3</td>
+<td align="right">0,705&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">One year-olds immunized with measles vaccine</td>
+<td align="right">0,663&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">One year-olds immunized DTP3</td>
+<td align="right">0,654&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">The number of physicians</td>
+<td align="right">0,615&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">One year-old immunized BCG</td>
+<td align="right">0,601&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">The number of pharmacists</td>
+<td align="right">0,578&#x002A;&#x002A;</td>
+</tr>
+<tr>
+<td align="left">The number of dentists</td>
+<td align="right">0,534&#x002A;</td>
+</tr>
+<tr>
+<td align="left">Population with access to local health services</td>
+<td align="right">0,441&#x002A;</td>
+</tr>
+<tr>
+<td align="left">Maternal mortality rate</td>
+<td align="right">0,335</td>
+</tr>
+<tr>
+<td align="left">One year-old immunized HBV3</td>
+<td align="right">0,130</td>
+</tr>
+<tr>
+<td align="left">Total expenditure on health of % of GDP</td>
+<td align="right">0,05</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>&#x002A;&#x002A;</label><p>p&#x003C;0.01.</p></fn>
+<fn id="tfn0002"><label>&#x002A;</label><p>p&#x003C;0.05.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>The most significant variable for determining the health status of a country is its number of nurses. Various papers have already elaborated upon the number of nurses as being a key factor for a country&#x2019;s health (<xref ref-type="bibr" rid="cit0008">8</xref>). This is precisely one of the key reasons why Qatar was able to take the 1<sup>st</sup> rank as it has the largest number of nurses (73.8 per 10,000 people). Following Qatar is Libya with the second largest number of nurses (54 per 10,000 people). Thus, it is crucial for Libya to maintain such a high number of medical staff.</p>
+<p>The mortality rate for children under-5 is the second most significant variable. Libya has much higher mortality rate than the two &#x201C;healthiest&#x201D; countries, Qatar and the United Arab Emirates. We must point out that mortality rates for children are three of the top five most significant health indicators. Thus, child health service is essential and it must be improved (<xref ref-type="bibr" rid="cit0009">9</xref>).</p>
+</sec>
+<sec id="s0003">
+<title>Conclusion</title>
+<p>Our aim has been to evaluate the health system performance of EMRO countries by applying the statistical I<sup>2</sup>-distance method. The results have clearly shown a great disparity exists between EMRO members.</p>
+<p>Several contributions should be pointed out. With the approach presented in this work, it is possible to evaluate every country&#x2019;s health system performance. In addition, the I<sup>2</sup>-distance method has provided information as to which input variables are crucial for determining a country&#x2019;s health system performance.</p>
+<p>Libya is in a good position to become the leader in EMRO countries if it makes effort to improve key health indicators elaborated in this paper.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>(1)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jankovic</surname> <given-names>J</given-names></string-name>, <string-name><surname>Simic</surname> <given-names>S</given-names></string-name>, <string-name><surname>Marinkovic</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Inequalities that hurt: demographic, socio-economic and health status inequalities in the utilization of health services in Serbia</article-title>. <source>European Journal of Public Health</source> <year>2010</year>; <volume>20</volume>;<issue>4</issue>: <fpage>389</fpage>-<lpage>396</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>(2)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nolte</surname> <given-names>E</given-names></string-name>, <string-name><surname>McKee</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Measuring the health of nations: Updating an earlier analysis</article-title>. <source>Health Affairs</source> <year>2008</year>; <volume>27</volume>: <fpage>58</fpage>&#x2013;<lpage>71</lpage>. <comment>doi</comment>:<pub-id pub-id-type="doi">10.1377/hlthaff.27</pub-id>.</mixed-citation></ref>
+<ref id="cit0003"><label>(3)</label><mixed-citation publication-type="web"><collab>WHO. World Health Organization</collab> <year>2010</year>. <source>WHO statistical information system [downloaded October 15]</source>. Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://www.who.int/whosis/en/">http://www.who.int/whosis/en/</ext-link></comment></mixed-citation></ref>
+<ref id="cit0004"><label>(4)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Klomp</surname> <given-names>J</given-names></string-name>, <string-name><surname>de Haan</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Measuring health: a multivariate approach</article-title>. <source>Social Indicators Research</source> <year>2010</year>; <volume>96</volume>; <issue>3</issue>: <fpage>433</fpage>-<lpage>457</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>(5)</label><mixed-citation publication-type="web"><collab>EMRO</collab>. <source>World Health Organization &#x2013; Regional Office of the Eastern Mediterranean 2010 [downloaded October 19]</source>. Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://www.emro.who.int/index.asp">http://www.emro.who.int/index.asp</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0006"><label>(6)</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Ivanovic</surname> <given-names>B</given-names></string-name></person-group>. <source>A method of establishing a list of development indicators</source>. <publisher-loc>Paris</publisher-loc>: <publisher-name>United Nations educational, scientific and cultural organization</publisher-name>; <year>1973</year>.</mixed-citation></ref>
+<ref id="cit0007"><label>(7)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jeremic</surname> <given-names>V</given-names></string-name>, <string-name><surname>Radojicic</surname> <given-names>Z</given-names></string-name></person-group>. <article-title>A New Approach in the Evaluation of Team Chess Championships Rankings</article-title>. <source>Journal of Quantitative Analysis in Sports</source> <year>2010</year>; <volume>6</volume>:<issue>3</issue>. <comment>doi</comment>: <pub-id pub-id-type="doi">10.2202/1559-0410.1257</pub-id>.</mixed-citation></ref>
+<ref id="cit0008"><label>(8)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Smith</surname> <given-names>SL</given-names></string-name>, <string-name><surname>Neupane</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Factors in health initiative success: Learning from Nepal&#x2019;s newborn survival initiative</article-title>. <source>Social Science &#x0026; Medicine</source> <year>2010</year>, In Press, <comment>doi</comment>: <pub-id pub-id-type="doi">10.1016/j.socscimed.2010.11.022</pub-id></mixed-citation></ref>
+<ref id="cit0009"><label>(9)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rechel</surname> <given-names>B</given-names></string-name>, <string-name><surname>Spencer</surname> <given-names>N</given-names></string-name>, <string-name><surname>Blackburn</surname> <given-names>C</given-names></string-name>, <string-name><surname>Holland</surname> <given-names>R</given-names></string-name>, <string-name><surname>Rechel</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Impact of health reforms on child health services in Europe: the case of Bulgaria</article-title>. <source>European Journal of Public Health</source> <year>2009</year>; <volume>19</volume>; <issue>3</issue>: <fpage>326</fpage>-<lpage>330</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

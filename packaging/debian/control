@@ -2,17 +2,18 @@ Source: fidusconvert
 Section: utils
 Priority: optional
 Maintainer: Johannes Wilm <johannes@wilm.one>
-Build-Depends: debhelper (>= 13), nodejs (>= 18), npm
+Build-Depends: debhelper (>= 13), rustc, cargo, nodejs (>= 18), pnpm | npm
 Standards-Version: 4.6.2
 Homepage: https://fiduswriter.org
 
 Package: fidusconvert
-Architecture: all
-Depends: nodejs (>= 18), ${misc:Depends}
-Description: Command-line tool for Fidus Writer document conversion
- fidusconvert provides command-line tools for converting between
- Fidus Writer (.fidus) document format and various other formats including
- DOCX, ODT, LaTeX, HTML, EPUB, JATS, and Pandoc JSON.
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Standalone command-line tool for Fidus Writer document conversion
+ fidusconvert converts between Fidus Writer (.fidus) documents and books
+ (.fidusbook) and formats including DOCX, ODT, LaTeX, HTML, EPUB, JATS/BITS,
+ TEI, Markdown, Typst, and Pandoc JSON.
  .
- It is built on top of the @fiduswriter/document library which implements
- the Fidus Writer document schema, importers, and exporters.
+ This package embeds the QuickJS JavaScript interpreter and compiles in the
+ @fiduswriter/document conversion libraries at build time, so it runs without
+ Node.js installed.

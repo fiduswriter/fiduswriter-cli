@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">6366-17296-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Single-Molecule Photochemical Reactions of Auger Ionized Quantum Dots</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Hamada</surname>
+<given-names initials="M.">Morihiko</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Shibu</surname>
+<given-names initials="E. S.">E. S.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Itoh</surname>
+<given-names initials="T.">Tamitake</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Kiran</surname>
+<given-names initials="M. S.">M. S.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Nakanishi</surname>
+<given-names initials="S.">Shunsuke</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ishikawa</surname>
+<given-names initials="M.">Mitsuru</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Biju</surname>
+<given-names initials="V.">Vasudevanpillai</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001"><label>1</label><italic>Health Research Institute, National Institute of Advanced Industrial Science and Technology (AIST), 2217-14 Hayashi-Cho, Takamatsu, Kagawa, Japan</italic></aff>
+<aff id="aff0002"><label>2</label><italic>Department of Advanced Materials Science, Kagawa University, 2217-20 Hayashi-Cho, Takamatsu, Kagawa, Japan</italic></aff>
+<aff id="aff0003"><label>3</label><italic>Precursory Research for Embryonic Science and Technology (PRESTO), Japan Science and Technology Agency (JST), Tokyo, Japan</italic></aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><label>*</label> Address correspondence to <email>v.biju@aist.go.jp</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Photoinduced electron transfer in donor-acceptor systems composed of quantum dots (QDs) and electron donors or acceptors is a subject of considerable recent research interest due to the potential applications of such systems in both solar energy harvesting and degradation of organic pollutants. Herein we employed single-molecule imaging and spectroscopy techniques for the detection of photochemical reactions between 1,4-diaminobutane (DAB) and CdSe/ZnS single QDs. We investigated the reactions by analyzing photoluminescence (PL) intensity and lifetime of QDs at ensemble and single-molecule levels. While DAB was applied to single QDs tethered on a cover slip or QDs dispersed in a solution, PL intensity of QD continuously decreased with a concomitant increase in the PL lifetime. Interestingly, these changes in the PL properties of QD were predominant under high-intensity photoactivation. We hypothesize that the above changes in the PL properties surface due to the transfer of an electron from DAB to Auger ionized QD followed by elimination of a proton from DAB and the formation of a QD-DAB adduct. Thus, continuous decrease in the PL intensity of QDs under high-intensity photoactivation is attributed to continuous photochemical reactions of DAB with single QDs and the formation of QD-(DAB)<sub>n</sub> adducts. We believe that detection and analysis of such photochemical reactions of single QDs with amines will be of considerable broad interest due to the significant impact of photoinduced electron transfer reactions in energy management and environmental remediation.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title><kwd>Quantum dots</kwd><kwd>single-molecule</kwd><kwd>electron transfer</kwd><kwd>Auger ionization</kwd><kwd>CdSe/ZnS</kwd><kwd>photoluminescence</kwd><kwd>photochemical reaction</kwd>
+</kwd-group>
+<counts>
+<fig-count count="4"/>
+<table-count count="0"/>
+<ref-count count="17"/>
+<page-count count="5"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Colloidal quantum dots (QDs) show unique optical properties such as broad absorption and narrow emission bands as well as bright, stable and size-dependent tunable photoluminescence (PL) (<xref ref-type="bibr" rid="cit0001">1</xref>,<xref ref-type="bibr" rid="cit0002">2</xref>). Also, the large surface area of QDs is promising for the conjugation of various organic and biomolecules (<xref ref-type="bibr" rid="cit0003">3</xref>). The unique optical and structural properties formulate QDs to be ideal donors or acceptors of electrons in the construction of donor-acceptor systems for modern photovoltaic devices (<xref ref-type="bibr" rid="cit0004">4</xref>-<xref ref-type="bibr" rid="cit00014">14</xref>).</p>
+<p>Given the significance of QDs in solar energy harvesting, investigation of photoinduced electron transfer in QD-based donor-acceptor systems such as QD-TiO<sub>2</sub> (<xref ref-type="bibr" rid="cit0005">5</xref>-<xref ref-type="bibr" rid="cit0009">9</xref>), QD-Indium Tin Oxide (ITO) (<xref ref-type="bibr" rid="cit00010">10</xref>), QD-inorganic complexes (<xref ref-type="bibr" rid="cit00011">11</xref>), QD-C<sub>60</sub> (<xref ref-type="bibr" rid="cit00012">12</xref>) and QD-polymer (<xref ref-type="bibr" rid="cit00013">13</xref>) is a subject of considerable current research interest. In these systems, transfer of an electron from a photoactivated QD to the corresponding acceptor results in the formation of charge-separated states. Solar cells based on donor-acceptor systems are designed by directing the charge carrier recombination through an external electrical circuit. Although photoinduced electron transfer processes in QD-based donor-acceptor systems are greatly investigated, photochemical reactions between organic molecules and photoactivated QDs as well as potentials of such reactions for environmental remediation remain mostly unattended.</p>
+<p>Recently, Sharma <italic>et al.</italic> found that <italic>p-</italic>phenylenediamine lowers the PL quantum efficiency of CdSe QD by accepting an electron from it (<xref ref-type="bibr" rid="cit00014">14</xref>). On the other hand, <italic>n-</italic>butyl amine is known to passivate surface defects in CdSe QD, suppress non-radiative carrier recombination in the defects, and enhance the PL quantum efficiency of QD (<xref ref-type="bibr" rid="cit00014">14</xref>). Nonetheless, controversies exist in the amine-induced variations of QD&#x2019;s PL quantum efficiency. For example, <italic>n-</italic>butyl amine itself at higher concentrations activates non-radiative carrier recombination in CdSe QD and lowers its PL quantum efficiency (<xref ref-type="bibr" rid="cit00015">15</xref>). To-date electron transfer interactions in the above QD-based donor-acceptor systems are found to be reversible by energy wasting back electron transfer. Although reversible electron transfer interactions of QDs with donors or acceptors of electron are greatly investigated, photochemical reactions between hole-acceptors and QDs remain mostly unattended. Importantly, photochemical reactions of highly photostable QDs with dyes, amines and other organic pollutants would be of great value for environmental waste management. Here we found that photoactivation of CdSe/ZnS QDs in the presence of 1,4-diaminobutane (DAB) results in a gradual but irreversible decrease in the PL intensity of single QDs. This irreversible decrease in the PL intensity is apparent only under high-intensity photoactivation of QDs, which gives us the notion that Auger ionized QDs accept electrons from DAB molecules and subsequent elimination of a proton from the QD-DAB<sup>&#x002B;</sup> complex results in the formation of a QD-DAB adduct. Thus, we propose that the gradual but irreversible decrease in the PL intensity of single QDs is due to successive photochemical reactions of Auger ionized QDs with a large number of DAB molecules and the formation of QD-(DAB)<sub>n</sub> adducts.</p>
+</sec>
+<sec id="s0002">
+<title>Results and Discussion</title>
+<p>We have investigated photochemical reactions of DAB with QDs at ensemble and single-molecule levels by recording and analyzing PL spectra of QD solutions and PL intensity trajectories of single QDs both in the presence of DAB and under high-intensity photoactivation. <xref ref-type="fig" rid="f0001">Fig. 1A</xref> shows the effect of concentration of DAB on the PL spectra of a QD solution. As the concentration of DAB was increased, PL intensity of QDs decreased. Also, we have examined temporal changes in the PL intensity of QDs under continuous photoactivation. <xref ref-type="fig" rid="f0001">Fig. 1B</xref> shows PL spectra of a QD solution in the presence of DAB and under continuous photoactivation. Here, PL intensity of QDs continuously decreased with time but without any changes in the concentration of DAB.</p>
+<fig id="f0001">
+<label>Fig 1.</label>
+<caption><title>(A) PL spectra of a 1 &#x00B5;M QD solution in toluene and in the presence or absence of DAB: top to bottom are spectra recorded without adding DAB and with increase in the concentration of DAB. (B) PL spectra of a 1 &#x00B5;M QD solution in toluene supplemented with 3 mM DAB solution: top to bottom are spectra recorded at 1 min intervals after photoactivation (400 nm).</title></caption>
+<graphic xlink:href="6366-17296-2-RV_F0001.jpg"/>
+</fig>
+<p>Decrease in the PL intensity of QDs with increase in the concentration of DAB (<xref ref-type="fig" rid="f0001">Fig. 1A</xref>) and temporal decrease in the PL intensity of QDs under continuous photoactivation (<xref ref-type="fig" rid="f0001">Fig. 1B</xref>) are attributed to photochemical reactions of DAB with QDs and the formation of QD-DAB adducts having lower PL quantum efficiencies than pristine QDs.</p>
+<p>To validate photochemical reaction of DAB with QDs, we have recorded and analyzed the PL intensity trajectories of single QDs in the presence and absence of DAB and under low-(0.22kW/cm<sup>2</sup>) and high- (2.2kW/cm<sup>2</sup>) intensity photoactivation. <xref ref-type="fig" rid="f0002">Fig. 2</xref> shows PL intensity trajectories of single QDs tethered on a cover slip, immersed in water, and recorded in the presence or absence of DAB. Interestingly, in the presence of DAB and under high-intensity photoactivation, we detected a continuous decrease in the PL intensity of single QDs (<xref ref-type="fig" rid="f0001">Fig. 1B-F</xref>). On the other hand, PL intensities of single QDs under high-intensity photoactivation but without DAB remained intact even after several minutes (<xref ref-type="fig" rid="f0002">Fig. 2A</xref>). The excitation power density (2.2kW/cm<sup>2</sup>) applied in these experiments was high-enough to activate multiple exciton pairs and induce Auger ionization in QDs, which is apparent from intermittent PL blinking of single QDs. Our hypothesis for the gradual decrease in the PL intensity of single QDs in the presence of DAB is that Auger ionized QDs react with DAB and form QD-DAB adducts having photoluminescence quantum efficiencies lower than that of QDs. Reaction of DAB with QD probably took place by the transfer of an electron from DAB to Auger ionized QD followed by the elimination of a proton from QD-DAB<sup>&#x002B;</sup> adduct. Steps involved in the photochemical reactions of DAB with photoactivated QD is schematically presented in <xref ref-type="fig" rid="f0003">Fig. 3</xref>. Under continuous photoactivation, a large number of DAB molecules can be added onto the surface of QDs. Thus, the continuous decrease in the PL intensity can be attributed to the formation of poorly-luminescent QD-(DAB)<sub>n</sub> adducts.</p>
+<fig id="f0002">
+<label>Fig 2.</label>
+<caption><title>PL intensity trajectories of single QDs recorded under high-intensity photoactivation (at 532 nm, 2.2 kW/cm<sup>2</sup>): (A) without DAB, (B) with 10 &#x00B5;M DAB solution, (C) with 10 &#x00B5;M DAB solution and at 15 s intervals of photoactivation, (D) with 10 &#x00B5;M DAB solution and at 60 s intervals of photoactivation, (E) with 0.1 mM DAB solution, and (F) with 1 mM solution.</title></caption>
+<graphic xlink:href="6366-17296-2-RV_F0002.jpg"/>
+</fig>
+<p>The above hypothesis was investigated by intermittent photoactivation of single QDs in the presence of DAB and under high excitation intensity (2.2kW/cm<sup>2</sup>). <xref ref-type="fig" rid="f0002">Fig. 2C</xref> and <xref ref-type="fig" rid="f0002">D</xref> shows PL intensity trajectories of single QDs excited at 15 s and 60 s laser &#x2018;on&#x2019;/&#x2018;off&#x2019; intervals. We found that the PL intensities of single QDs remained essentially unaffected before and after each laser &#x2018;off&#x2019; period, which indicates that reaction of DAB with QD should be absolutely photoinduced. In other words, DAB does not react with QDs in the dark. Our hypothesis was further investigated by photoactivating single QDs in the presence of DAB but under low excitation intensity (0.22kW/cm<sup>2</sup>), which is insufficient to activate multiple excitons and induce Auger ionization. Under these conditions, we found that PL intensities of single QDs remained essentially intact even after10 min. Relation between concentration of DAB and PL intensities of single QDs is shown in <xref ref-type="fig" rid="f0002">Fig. 2B</xref>, <xref ref-type="fig" rid="f0002">E</xref> and <xref ref-type="fig" rid="f0002">F</xref>. Here, as the concentration of a DAB solution in a single QD sample was increased (10 &#x00B5;M for <xref ref-type="fig" rid="f0002">Fig. 2B</xref>, 100 &#x00B5;M for <xref ref-type="fig" rid="f0002">Fig. 2E</xref> and 1 mM for <xref ref-type="fig" rid="f0002">Fig. 2F</xref>), the rate at which PL intensities of single QDs decreased was also increased. These results and the gradual decrease in the PL intensity of single QDs support our hypothesis that Auger ionized QDs react with DAB.</p>
+<fig id="f0003">
+<label>Fig 3.</label>
+<caption><title>Schematic presentation of electron transfer from DAB to an Auger ionized QD and subsequent formation of QD-(DAB)<sub>n</sub> adducts.</title></caption>
+<graphic xlink:href="6366-17296-2-RV_F0003.jpg"/>
+</fig>
+<fig id="f0004">
+<label>Fig 4.</label>
+<caption><title>PL decay profiles of QD solutions: (A) decays recorded at 2 min intervals in the presence of DAB and under high-intensity (2.2kW/cm<sup>2</sup>) photoactivation, and (B) decays recorded at 2 min intervals in the presence of DAB and under low-intensity (0.22kW/cm<sup>2</sup>) photoactivation. Inset of A: decays recorded at 2 min intervals without DAB and under high-intensity photoactivation.</title></caption>
+<graphic xlink:href="6366-17296-2-RV_F0004.jpg"/>
+</fig>
+<p>Photochemical reaction between QD and DAB was further investigated by recording and analyzing PL decay profiles of QD solutions. <xref ref-type="fig" rid="f0004">Fig. 4</xref> shows PL decay profiles of a QD solution recorded at 2 min intervals in the presence of DAB and under high-intensity (2.2kW/cm<sup>2</sup>) photoactivation. Auger ionization of QDs under such high-intensity photoactivation is apparent from evolution of a fast component in the decay profiles (<xref ref-type="fig" rid="f0004">Fig. 4A</xref> and inset). Interestingly, we detected a gradual increase (from 5.9 ns to 9.8 ns, 66&#x0025;) in the PL lifetime of QDs with time under photoactivation (<xref ref-type="fig" rid="f0004">Fig. 4A</xref>). On the other hand, PL lifetime of a QD solution was increased by only &#x003C;20&#x0025; when photoactivated without the addition of DAB (inset of <xref ref-type="fig" rid="f0004">Fig. 4A</xref>). The spontaneous increase in the PL lifetime of QDs is associated with an increase in the PL quantum efficiency, which originates from an increase in the contribution of radiative carrier recombination in the surface states (<xref ref-type="bibr" rid="cit00016">16</xref>,<xref ref-type="bibr" rid="cit00017">17</xref>). However, increase in the PL lifetime of QDs under high-intensity photoactivation in the presence of DAB is associated with a gradual but irreversible decrease in PL intensity. Because amines are known to passivate surface defects in QDs, we attribute the changes in the PL properties of QDs to surface passivation of QDs by photoinduced electron transfer reaction with DAB and the formation of QD-(DBA)<sub>n</sub> adducts. Contribution of DAB to an increase in the PL lifetime of QDs was further investigated by recording and analyzing PL decays of QDs under low-intensity photoactivation. <xref ref-type="fig" rid="f0004">Fig. 4B</xref> shows PL decay profiles of a QD solution recorded at 2 min intervals in the presence of DAB and under low (0.22kW/cm<sup>2</sup>) excitation intensity, which is insufficient to activate multi-exciton pairs and induce Auger ionization. Therefore, photochemical reactions of DAB with QD takes place only under high-intensity photoactivation. In other words, the decrease in the PL intensity of QDs with time under photoactivation in the presence of DAB can be attributed to photoinduced electron transfer reactions between Auger ionized QD and DAB and subsequent formation of poorly-luminescent QD-(DBA)<sub>n</sub> adducts.</p>
+<p>In short, single-molecule photochemical reactions of DAB on the surface of QDs were detected by analyzing PL intensity trajectories and lifetimes of QDs at ensemble and single particle levels. As QDs were photoactivated in the presence of DAB, we found continuous decrease in the PL intensity of QDs and concomitant increase in their PL lifetime values. These changes in the PL properties were apparent only under high-intensity photoactivation of QDs, during which Auger ionization is operational. Thus, the changes in the PL properties of single QDs are attributed to photoinduced electron transfer reaction of DAB with Auger ionized QDs and the formation of QD-(DAB)<sub>n</sub> adducts. Such photochemical reactions of organic molecules on the surface of single QDs and other nanoparticles would be of great value for energy management and environment remediation.</p>
+</sec>
+<sec id="s0003">
+<title>Experimental Procedure</title>
+<p>CdSe/ZnS (PL maximum ~600/655nm) QDs were obtained from Invitrogen Corporation and DAB from Aldrich. Single-molecule samples were prepared by tethering QDs on cover slips. Procedure for the preparation of single-molecule samples is reported elsewhere (<xref ref-type="bibr" rid="cit0009">9</xref>). In short, cover slips were cleaned by dipping in a nascent chlorine solution and silanized using a 0.5&#x0025; solution of 3-aminopropyltriethoxy silane in acetone. Silanized cover slips were copiously washed with water and acetone, and biotinylated by dipping in a 10 &#x00B5;M aqueous solution of biotin 3-sulfo <italic>N</italic>-hydroxysuccinimide ester for 30 min. Biotinylated cover slips were copiously washed with deionized water and successively, CdSe/ZnS QDs were uniformly tethered on the cover slips by placing a 10 pM solution of QD655-streptavidin conjugate on one side of the cover slip. After incubation for 30 min at room temperature, unbound QDs were removed by washing with deionized water. Finally, QDs were dipped in deionized water, and recorded single-molecule images, PL intensity trajectories and PL lifetimes. Single-molecule experiments were carried out in an inverted optical microscope (Olympus IX 70) equipped with a 60X objective lens (Olympus, NA 0.98). Fluorescence signals collected using the objective lens were filtered through a 620 nm long pass filter, magnified using a 2.5X telescopic lens, and recorded using an image intensifier- charge-coupled device assembly (Hamamatsu Photonics). For PL lifetime measurements, samples were excited with 400 nm fs laser pulses from an optical parametric amplifier (OPA). The OPA was pumped by 800 nm pulses (200 kHz) from a regenerative amplifier that was seeded by a mode-locked Ti:sapphire laser (76 MHz). Fluorescence decay profiles were recorded using an assembly of a polychromater and a streak-scope (Hamamatsu Photonics).</p>
+</sec>
+</body>
+<back>
+<ack><title>Acknowledgement</title>
+<p>This work was supported by Precursory Research for Embryonic Science and Technology (to V.B.) from Japan Science and Technology Agency.</p>
+</ack>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Murray</surname> <given-names>CB</given-names></string-name>, <string-name><surname>Norris</surname> <given-names>DJ</given-names></string-name>, <string-name><surname>Bawendi</surname> <given-names>MG</given-names></string-name>.</person-group> <article-title>Synthesis and characterization of nearly monodisperse CdE (E &#x003D; Sulfur, Selenium, Tellurium) semiconductor nanocrystallites</article-title>. <source>J. Am. Chem. Soc</source>. <year>1993</year>; <volume>115</volume>: <fpage>8706</fpage>&#x2013;<lpage>15</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Biju</surname> <given-names>V</given-names></string-name>, <string-name><surname>Itoh</surname> <given-names>T</given-names></string-name>, <string-name><surname>Anas</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sujith</surname> <given-names>A</given-names></string-name>, <string-name><surname>Ishikawa</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Semiconductor quantum dots and metal nanoparticles Syntheses, optical properties, and biological applications</article-title>. <source>Anal. Bioanal. Chem</source>. <year>2008</year>; <volume>391</volume>: <fpage>2469</fpage>&#x2013;<lpage>95</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Biju</surname> <given-names>V</given-names></string-name>, <string-name><surname>Itoh</surname> <given-names>T</given-names></string-name>, <string-name><surname>Ishikawa</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Delivering quantum dots to cells: Bioconjugated quantum dots for targeted and nonspecific extracellular and intracellular imaging</article-title>. <source>Chem. Soc. Rev</source>. <year>2010</year>; <volume>39</volume>: <fpage>3031</fpage>-<lpage>56</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wood</surname> <given-names>V</given-names></string-name>, <string-name><surname>Bulovi&#x0107;</surname> <given-names>V.</given-names></string-name></person-group> <article-title>Colloidal quantum dot light- emitting devices</article-title>. <source>Nano Reviews</source> <year>2010</year>; <volume>1</volume>: <fpage>5202</fpage>-<lpage>08</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Robel</surname> <given-names>I</given-names></string-name>, <string-name><surname>Subramanian</surname> <given-names>V</given-names></string-name>, <string-name><surname>Kuno</surname> <given-names>M</given-names></string-name>, <string-name><surname>Kamat</surname> <given-names>PV.</given-names></string-name></person-group> <article-title>Quantum dot solar cells. Harvesting light energy with CdSe nanocrystals molecularly linked to mesoscopic TiO<sub>2</sub> films</article-title>. <source>J. Am. Chem. Soc</source>. <year>2006</year>; <volume>128</volume>: <fpage>2385</fpage>&#x2013;<lpage>93</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kamat</surname> <given-names>PV.</given-names></string-name></person-group> <article-title>Quantum dot solar cells. Semiconductor nanocrystals as light harvesters</article-title>. <source>J. Phys. Chem. C</source> <year>2008</year>; <volume>112</volume>: <fpage>18737</fpage>&#x2013;<lpage>53</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Robel</surname> <given-names>I</given-names></string-name>, <string-name><surname>Kuno</surname> <given-names>M</given-names></string-name>, <string-name><surname>Kamat</surname> <given-names>PV.</given-names></string-name></person-group> <article-title>Size-dependent electron injection from excited CdSe quantum dots into TiO<sub>2</sub> nanoparticles</article-title>. <source>J. Am. Chem. Soc</source>. <year>2007</year>; <volume>129</volume>: <fpage>4136</fpage>-<lpage>37</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jin</surname> <given-names>S</given-names></string-name>, <string-name><surname>Lian</surname> <given-names>T.</given-names></string-name></person-group> <article-title>Electron transfer dynamics from single CdSe/ZnS quantum dots to TiO<sub>2</sub> nanoparticles</article-title>. <source>Nano Lett</source>. <year>2009</year>; <volume>9</volume>: <fpage>2448</fpage>&#x2013;<lpage>54</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hamada</surname> <given-names>M</given-names></string-name>, <string-name><surname>Nakanishi</surname>, <given-names>S</given-names></string-name>, <string-name><surname>Itoh</surname>, <given-names>T</given-names></string-name>, <string-name><surname>Ishikawa</surname> <given-names>M</given-names></string-name>, <string-name><surname>Biju</surname> <given-names>V.</given-names></string-name></person-group> <article-title>Blinking suppression in CdSe/ZnS single quantum dots by TiO<sub>2</sub> nanoparticles</article-title>. <source>ACS Nano</source> <year>2010</year>; <volume>4</volume>: <fpage>4445</fpage>-<lpage>4454</lpage>.</mixed-citation></ref>
+<ref id="cit00010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jin</surname> <given-names>S</given-names></string-name>, <string-name><surname>Song</surname> <given-names>N</given-names></string-name>, <string-name><surname>Lian</surname> <given-names>T.</given-names></string-name></person-group> <article-title>Suppressed blinking dynamics of single QDs on ITO</article-title>. <source>ACS Nano</source> <year>2010</year>; <volume>4</volume>: <fpage>1545</fpage>&#x2013;<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit00011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Huang</surname> <given-names>J</given-names></string-name>, <string-name><surname>Stockwell</surname> <given-names>D</given-names></string-name>, <string-name><surname>Huang</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Mohler</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Lian</surname> <given-names>T.</given-names></string-name></person-group> <article-title>Photoinduced ultrafast electron transfer from CdSe quantum dots to re-bipyridyl complexes</article-title>. <source>J. Am. Chem. Soc</source>. <year>2008</year>; <volume>130</volume>: <fpage>5632</fpage>&#x2013;<lpage>33</lpage>.</mixed-citation></ref>
+<ref id="cit00012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Song</surname> <given-names>N</given-names></string-name>, <string-name><surname>Zhu</surname> <given-names>H</given-names></string-name>, <string-name><surname>Jin</surname> <given-names>S</given-names></string-name>, <string-name><surname>Zhan</surname> <given-names>W</given-names></string-name>, <string-name><surname>Lian</surname> <given-names>T.</given-names></string-name></person-group> <article-title>Poisson-distributed electron-transfer dynamics from single quantum dots to C<sub>60</sub> molecules</article-title>. <source>ACS Nano</source> <year>2011</year> (ASAP).</mixed-citation></ref>
+<ref id="cit00013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Greenham</surname> <given-names>NC</given-names></string-name>, <string-name><surname>Peng</surname> <given-names>XG</given-names></string-name>, <string-name><surname>Alivisatos</surname> <given-names>AP.</given-names></string-name></person-group> <article-title>Charge separation and transport in conjugated-polymers/ semiconductor-nanocrystal composites studied by photoluminescence quenching and photoconductivity</article-title>. <source>Phys. Rev. B</source>.<year>1996</year>; <volume>54</volume>: <fpage>17628</fpage>-<lpage>37</lpage>.</mixed-citation></ref>
+<ref id="cit00014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sharma</surname> <given-names>SN</given-names></string-name>, <string-name><surname>Pillai</surname> <given-names>ZS</given-names></string-name>, <string-name><surname>Kamat</surname> <given-names>PV.</given-names></string-name></person-group> <article-title>Photoinduced charge transfer between CdSe quantum dots and p-Phenylenediamine</article-title>. <source>J. Phys. Chem. B</source> <year>2003</year>; <volume>107</volume>: <fpage>10088</fpage>-<lpage>93</lpage>.</mixed-citation></ref>
+<ref id="cit00015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Landes</surname> <given-names>C</given-names></string-name>, <string-name><surname>Burda</surname> <given-names>C</given-names></string-name>, <string-name><surname>Braun</surname> <given-names>M</given-names></string-name>, <string-name><surname>El-Sayed</surname> <given-names>MA.</given-names></string-name></person-group> <article-title>Photoluminescence of CdSe nanoparticles in the presence of a hole acceptor: n-Butylamine</article-title>. <source>J. Phys. Chem. B</source> <year>2001</year>; <volume>105</volume>: <fpage>2981</fpage>-<lpage>86</lpage>.</mixed-citation></ref>
+<ref id="cit00016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wang</surname> <given-names>X</given-names></string-name>, <string-name><surname>Qu</surname> <given-names>L</given-names></string-name>, <string-name><surname>Zhang</surname> <given-names>J</given-names></string-name>, <string-name><surname>Peng</surname> <given-names>X</given-names></string-name>, <string-name><surname>Xiao</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Surface-related emission in highly luminescent CdSe quantum dots</article-title>. <source>Nano Lett</source>. <year>2003</year>; <volume>3</volume>: <fpage>1103</fpage>-<lpage>06</lpage>.</mixed-citation></ref>
+<ref id="cit00017"><label>17</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Biju</surname> <given-names>V</given-names></string-name>, <string-name><surname>Kanemoto</surname> <given-names>R</given-names></string-name>, <string-name><surname>Matsumoto</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Ishii</surname> <given-names>S</given-names></string-name>, <string-name><surname>Nakanishi</surname> <given-names>S</given-names></string-name>, <string-name><surname>Itoh</surname> <given-names>T</given-names></string-name>, <string-name><surname>Baba</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Ishikawa</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Photoinduced photoluminescence variations of CdSe quantum dots in polymer solutions</article-title>. <source>J. Phys. Chem. C</source> <year>2007</year>; <volume>111</volume>: <fpage>7924</fpage>-<lpage>32</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">25537-135026-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>A national study on weight classes among children in Greenland at school-entry</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Karsten</surname>
+<given-names initials="R.">Rex</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Nicolai</surname>
+<given-names initials="H.L.">H. Larsen</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hanne</surname>
+<given-names initials="R.">Rex</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Birgit</surname>
+<given-names initials="N.">Niclasen</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Michael</surname>
+<given-names initials="L.P.">L. Pedersen</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001">Queen Ingrid Healthcare Center Nuuk</aff>
+<aff id="aff0002">National Institute of Public Health, University of Southern Denmark</aff>
+<aff id="aff0003">Greenland Center for Health Research, Institute of Nursing and Health Science, University of Greenland</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Correspondence to: Karsten Fleischer Rex Gertrud Rasksvej 6, Postboks 1417, 3900 Nuuk, Greenland e-mail: <email>karsten_rex@hotmail.com</email> Mobile: 00299 53 92 35</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Objectives</bold>: To estimate the proportion of gender specific thinness, overweight and obesity among children born in 2005 at school entry in Greenland and to compare figures between the capital, Nuuk, with the rest of Greenland.</p>
+<p><bold>Study design</bold>: A cross-sectional study based on data from electronic medical records (EMR).</p>
+<p><bold>Methods</bold>: All children born in 2005 with permanent address in Greenland at the time of data extraction with a registered weight and height in EMR from January 1st 2011 to February 2013 were included in the study. Information about height without shoes and weight in light indoor clothing was obtained. Body Mass Index (BMI) was calculated. Participants were categorized into age and gender specific weight classes based on the International Obesity Task Force (IOTF) cut-offs for child overweight, obesity and thinness.</p>
+<p><bold>Results</bold>: A total of 842 children born in 2005 were identified. Of those, 72% (N=607, 308 boys and 299 girls) had a recorded weight and height in the study period. In total 74.6% (71.2-78.1) were categorized as of normal weight. The proportion of children with overweight was 15.8% (12.9-18.7) while 6.8% (4.8-8.8) were obese. In all 2.9% were categorized as thin. The proportion of overweight among boys (12.7%) was lower (p=0.031) than among girls (19.1%) and boys in Nuuk had a lover median BMI compared to the rest of Greenland. No differences in distribution of age and gender specific overweight and obesity were observed between the capital and the rest of Greenland.</p>
+<p><bold>Conclusion</bold>: Nearly one quarter of Greenlandic children are overweight or obese at school entry. No differences were observed between Nuuk and the rest of Greenland. Information about weight and height is available in the EMR for the majority of all children at school entry in Greenland. Continuous monitoring of the proportion of overweight and obesity among children using data from the EMR in Greenland is recommended.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>Inuit</kwd>
+<kwd>Greenland</kwd>
+<kwd>overweight</kwd>
+<kwd>obesity</kwd>
+<kwd>thinness</kwd>
+<kwd>normal weight</kwd>
+<kwd>children</kwd>
+<kwd>cross-sectional</kwd>
+<kwd>BMI</kwd></kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="35"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Childhood obesity is a serious public health problem globally and its prevalence has increased to an alarming rate in many countries (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>). Also among circumpolar Inuit overweight and obesity has been documented to be on the increase during the last decades both among adults and children (<xref ref-type="bibr" rid="cit0003">3</xref>-<xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>Greenland is the world&#x2019;s largest island situated in the North Atlantic Ocean between Europe and Canada. It is populated only along coastal areas and mainly on the west coast. Transportation is by air or by sea. The total population is about 56.300. One quarter of the population of Greenland live in the capital, Nuuk, a city of about 16.5 thousand inhabitants. The socio-economic development in Nuuk is generally higher than in the rest of Greenland, as the administration and most larger institutions are placed here. In other parts of Greenland 15 smaller towns and about 60 settlements are scattered and only 4 other towns consist of populations above 3000 inhabitants.</p>
+<p>In Nuuk a more than two fold increase in overweight and obesity has been documented in the 30 years from 1972 to 2002 with an increase from 9.6% to 22.5% of all children at school-entry (<xref ref-type="bibr" rid="cit0006">6</xref>). However, it is unknown if the prevalence of overweight and obesity among children in Nuuk has continued to rise in the last 10 years. It is also unknown if the prevalence of overweight and obesity in Nuuk reflects the prevalence in all of Greenland since Nuuk as a capital has a more well educated, affluent population with a more westernized life style, and due to its larger size, the population has access to more health care services, more different foods and more recreational activities compared to the rest of Greenland. In addition, approximately 17% of the study population in the capital is born outside Greenland compared to around 4 % in the rest of Greenland leaving a possibility of ethnical and cultural differences (<xref ref-type="bibr" rid="cit0008">8</xref>).</p>
+<p>Obesity is associated with increased morbidity and mortality in children as well as in adults (<xref ref-type="bibr" rid="cit0001">1</xref>). Prevention is crucial. Once obesity is attained it is difficult to treat with permanent results although lifestyle programs can reduce the level of overweight in child and adolescent obesity 6 and 12 months after the beginning of the program (<xref ref-type="bibr" rid="cit0009">9</xref>). Still information on the long-term outcome of obesity treatment in children and adolescents is limited (<xref ref-type="bibr" rid="cit0009">9</xref>). Also in Greenland, childhood obesity and overweight at school-entry has been found as a strong predictor for adolescent overweight and obesity (<xref ref-type="bibr" rid="cit0006">6</xref>).</p>
+<p>Implementation of ongoing extraction of weight and height among children through the EMR in Greenland might make it possible to visualize trends and evolution of overweight and obesity in the country over a shorter or longer period of time in a feasible and easy way, although the method remains unexplored.</p>
+<p>The objective of this study was to estimate the proportion of gender specific thinness, overweight and obesity among children born in 2005 at school entry in Greenland using the EMR and compare these figures between the capital, Nuuk, and the rest of Greenland.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>A free and mandatory school system is in use throughout Greenland. Children start school in the year they turn six. All children must according to regulations be offered a routine health examination within the first two years of school attendance. Since 2007 Electronic Medical Records (EMR) was implemented throughout Greenland. Data from school health examinations was included in the EMR in 2011. All children born in 2005 with a permanent address in Greenland and an EMR registered weight and height within the last 25 months from January 1st 2011 to February 2013 were included in the study. Only one weight and one height measurement for each child was present in the EMR as a result of data not being implemented before 2011. Their permanent address was affiliated to one of the 16 districts.</p>
+<p>Information about gender, age at examinations time, height without shoes and weight in light indoor clothing was obtained. The study was approved by the ethical commission for health research in Greenland (Reference number 2013-081849). Body Mass Index (BMI) was calculated as kg/m2. Participants were categorized into age and gender specific weight classes based on the IOTF cutoffs for child overweight, obesity and thinness (<xref ref-type="bibr" rid="cit0010">10</xref>,<xref ref-type="bibr" rid="cit0011">11</xref>) which permits comparison of results with earlier studies from Greenland (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>), Canada (<xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>) and Denmark (<xref ref-type="bibr" rid="cit0016">16</xref>). Thinness grade III corresponds to BMI below 16 kg/m2, thinness grade II to BMI below 17 kg/m2 and thinness grade I to BMI below 18.5 kg/m2 at age 18 years while overweight BMI corresponds to BMI above 25 kg/m2 and obesity BMI to BMI above 30 kg/m2 at age 18 years. A sub-analysis including review of the medical records in children in Nuuk with no weight registered in the EMR was performed to find the reason for their non-participation.</p>
+<p>Variables were described using medians and inter quartile range (IQR). Proportions were calculated with 95% confidence intervals (95% CI). Medians were analyzed using Mann-Whitney U-test while proportions were compared using Chi square test. P-value below 0.05 was used as significance level.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>A total of 842 children born in 2005 with residence in Greenland were identified. Of those, 72% (N=607, 308 boys and 299 girls, range 5.1-8.0 years) had a recorded weight and height in the study period. The missing 28% (233 children) were either not examined or not registered correctly in the EMR. The proportion of investigated children varied among districts. In Nuuk, 221 children were registered, and data was found on 155 corresponding to 70%. In Aasiaat 55 children were examined (90%), while the same figures for Ilulissat were 65 (87%), for Maniitsoq 35 (81%), Nanortalik 20 (83%), Narsaq 17 (65%), Paamiut 3 (11%), Qaqortoq 10 (22 %), Qasigiannguit 5 (29%), Qeqertarsuaq 16 (70%), Sisimiut 81 (74%), Uummannaq 24 (77%), Illoqqortoormiut 5 (100%), Qaanaaq 14 (93%), Tasiilaq 61 (88%), and Upernavik 43 (84%). The sub-analysis included the 66 of 221 children (30%) in Nuuk with no weight registered in the EMR showing that 38 children were new settlers or children that had moved from Nuuk temporarily, while 28 refrained from attending.</p>
+<p>Age, height, weight and BMI for boys and girls in Nuuk and for the rest of Greenland are listed in <xref ref-type="table" rid="t0001">Table 1</xref>. Boys in Nuuk had a lower median BMI than boys in the rest of Greenland (p=0.013). No other differences between Nuuk and the rest of Greenland were observed.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Distribution age, height, weight, and BMI among boys and girls in Nuuk and the rest of Greenland</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"></th>
+<th align="center" colspan="3">Male N=308</th>
+<th align="center" colspan="2">Female N=299</th>
+<th align="center" colspan="4">Total N=607</th>
+</tr>
+<tr>
+<th align="center"></th>
+<th align="center">Nuuk N=79</th>
+<th align="center">Rest of Greenland N=229</th>
+<th align="center">p</th>
+<th align="center">Nuuk N=76</th>
+<th align="center">Rest of Greenland N=223</th>
+<th align="center">p</th>
+<th align="center">Nuuk N=155</th>
+<th align="center">Rest of Greenland N=452</th>
+<th align="center">p</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"></td>
+<td align="center">Median (IQR)</td>
+<td align="center">Median (IQR)</td>
+<td align="center"></td>
+<td align="center">Median (IQR)</td>
+<td align="center">Median (IQR)</td>
+<td align="center"></td>
+<td align="center">Median (IQR)</td>
+<td align="center">Median (IQR)</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left">Age (years)</td>
+<td align="char" char=".">6.5 (0.5)</td>
+<td align="char" char=".">6.6 (0.5)</td>
+<td align="char" char=".">0.070</td>
+<td align="char" char=".">6.6 (0.6)</td>
+<td align="char" char=".">6.5 (0.7)</td>
+<td align="char" char=".">0.441</td>
+<td align="char" char=".">6.5 (0.5)</td>
+<td align="char" char=".">6.6 (0.6)</td>
+<td align="char" char=".">0.179</td>
+</tr>
+<tr>
+<td align="left">Weight (kg)</td>
+<td align="char" char=".">23.5 (4.0)</td>
+<td align="char" char=".">24.1 (4.7)</td>
+<td align="char" char=".">0.174</td>
+<td align="char" char=".">24.7 (4.55)</td>
+<td align="char" char=".">23.6 (4.6)</td>
+<td align="char" char=".">0.78</td>
+<td align="char" char=".">24.0 (4.5)</td>
+<td align="char" char=".">24.0 (4.6)</td>
+<td align="char" char=".">0.751</td>
+</tr>
+<tr>
+<td align="left">Height (m)</td>
+<td align="char" char=".">1.23 (0.06)</td>
+<td align="char" char=".">1.22 (0.3)</td>
+<td align="char" char=".">0.639</td>
+<td align="char" char=".">1.21 (0.06)</td>
+<td align="char" char=".">1.20 (0.08)</td>
+<td align="char" char=".">0.219</td>
+<td align="char" char=".">1.22 (0.06)</td>
+<td align="char" char=".">1.21 (0.08)</td>
+<td align="char" char=".">0.493</td>
+</tr>
+<tr>
+<td align="left">BMI (kg/m<sup>2</sup>)</td>
+<td align="char" char=".">16.0 (1.9)</td>
+<td align="char" char=".">16.6 (1.8)</td>
+<td align="char" char="."><bold>0.013</bold></td>
+<td align="char" char=".">16.7 (2.9)</td>
+<td align="char" char=".">16.3 (2.1)</td>
+<td align="char" char=".">0.267</td>
+<td align="char" char=".">16.2 (2.3)</td>
+<td align="char" char=".">16.5 (2.0)</td>
+<td align="char" char=".">0.218</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p>Medians analyzed using Mann-Whitney U-test. Proportions were compared using Chi square test. P-value below 0.05 was used as significance level. Abbreviations: IQR: Inter quartile range.</p>
+<p>BMI: Body Mass Index.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Girls had a lower median height (1.20 m) at examination than boys (1.22 m) (p=0.016). No differences in age, weight or BMI were observed between genders (data not shown).</p>
+<p>Distribution of weight classes for boys and girls in all of Greenland are shown in <xref ref-type="table" rid="t0002">Table 2</xref>. In total 74.6% were categorized as normal weight. In all 22.6% were above normal weight while 2.8 % were categorized as thin. The proportion of boys with overweight was 12.7%, which was significantly (p=0.031) lower than the proportion of girls with overweight 19.1%. No differences in the distribution of weight classes were observed between Nuuk and the rest of Greenland neither for boys or girls (see <xref ref-type="table" rid="t0003">table 3</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Distribution of weight classes among Greenlandic boys and girls at school-entry</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">&#x0009;</th>
+<th align="center">Male N=308</th>
+<th align="center">Female N=299</th>
+<th align="center">P</th>
+<th align="center">Total N=607</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Weight Class</td>
+<td align="char" char=".">% (CI 95)</td>
+<td align="char" char=".">%(CI 95)</td>
+<td align="center"></td>
+<td align="char" char=".">%(CI 95)</td>
+</tr>
+<tr>
+<td align="left">Thinness grade 1-3</td>
+<td align="char" char=".">2.3 (0.6-3.9)</td>
+<td align="char" char=".">3.3 (1.3-5.4)</td>
+<td align="char" char=".">0.424</td>
+<td align="char" char=".">2.8 (1.5-4.1)</td>
+</tr>
+<tr>
+<td align="left">Normal weight</td>
+<td align="char" char=".">79.2 (74.7-83.8)</td>
+<td align="char" char=".">69.9 (64.7-75.1)</td>
+<td align="char" char="."><bold>0.008</bold></td>
+<td align="char" char=".">74.6 (71.2-78.1)</td>
+</tr>
+<tr>
+<td align="left">Overweight</td>
+<td align="char" char=".">12.7 8.9-16.4)</td>
+<td align="char" char=".">19.1 (14.6-23.5)</td>
+<td align="char" char="."><bold>0.031</bold></td>
+<td align="char" char=".">15.8 (12.9-18.7)</td>
+</tr>
+<tr>
+<td align="left">Obesity</td>
+<td align="char" char=".">&#x0009;5.8</td>
+<td align="char" char=".">(3.2-8.5)&#x0009;7.7</td>
+<td align="char" char=".">(4.7-10.7)&#x0009;0.36&#x0009;6.8</td>
+<td align="char" char=".">(4.8-8.8)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p>Proportions compared using Chi square test. P-value below 0.05 was used as significance level.</p>
+<p>Thinness grade III corresponds to BMI below 16 kg/m2, thinness grade II to BMI below 17 kg/m2 and thinness grade I to BMI below 18.5 kg/m2 at age 18 years while overweight BMI corresponds to BMI above 25 kg/m2 and obesity BMI to BMI above 30 kg/m2 at age 18 years.</p>
+<p>Abbreviations:</p>
+<p>CI 95: 95% confidence intervals.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3:</label>
+<caption><title>Distribution of weight classes in Nuuk and in the rest of Greenland.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Weight Class</th>
+<th align="center" colspan="3">Male N=308</th>
+<th align="center" colspan="3">Female N=299</th>
+<th align="center" colspan="3">Total N=607</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td></td>
+<td align="center">Nuuk N=79</td>
+<td align="center">Rest of Greenland N=229</td>
+<td align="center">P</td>
+<td align="center">Nuuk N=76</td>
+<td align="center">Rest of Greenland N=223</td>
+<td align="center">P</td>
+<td align="center">Nuuk N=155</td>
+<td align="center">Rest of Greenland N=452</td>
+<td align="center">P</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="char" char=".">% (CI 95)</td>
+<td align="char" char=".">% (CI95)</td>
+<td align="center"></td>
+<td align="char" char=".">% (CI95)</td>
+<td align="char" char=".">% (CI95)</td>
+<td align="center"></td>
+<td align="char" char=".">% (CI95)</td>
+<td align="char" char=".">% (CI95)</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left">Thinness grade 1-3</td>
+<td align="char" char=".">3.8 (-0.4-8.0)</td>
+<td align="char" char=".">1.7 (0.0-3.4)</td>
+<td align="center">NA</td>
+<td align="char" char=".">1.3 (-0.2-2.9)</td>
+<td align="char" char=".">3.1 (0.9-5.4)</td>
+<td align="char" char=".">0.29</td>
+<td align="char" char=".">3.9 (0.8-6.9)</td>
+<td align="char" char=".">2.4 (0.1-3.9)</td>
+<td align="char" char=".">0.35</td>
+</tr>
+<tr>
+<td align="left">Normal weight</td>
+<td align="char" char=".">84.8 (76.9-92.7)</td>
+<td align="char" char=".">77.3 (71.9-82.7)</td>
+<td align="char" char=".">0.16</td>
+<td align="char" char=".">67.1 (56.5-77.7)</td>
+<td align="char" char=".">70.9 (64.9-76.8)</td>
+<td align="char" char=".">0.54</td>
+<td align="char" char=".">76.1 (69.4-82.8)</td>
+<td align="char" char=".">74.1 (70.1-78.2)</td>
+<td align="char" char=".">0.62</td>
+</tr>
+<tr>
+<td align="left">Overweigth</td>
+<td align="char" char=".">8.9 (2.6-15.1)</td>
+<td align="char" char=".">14.0 (9.5-18.5)</td>
+<td align="char" char=".">0.24</td>
+<td align="char" char=".">17.1 (8.6-25.6)</td>
+<td align="char" char=".">19.7 (14.5-25.0)</td>
+<td align="char" char=".">0.62</td>
+<td align="char" char=".">12.9 (7.6-18.2)</td>
+<td align="char" char=".">16.8 (13.4-20.3)</td>
+<td align="char" char=".">0.25</td>
+</tr>
+<tr>
+<td align="left">Obese</td>
+<td align="char" char=".">2.5 (-0.9-6.0)</td>
+<td align="char" char=".">7.0 (3.7-10.3)</td>
+<td align="char" char=".">0.15</td>
+<td align="char" char=".">11.8 (4.6-19.1)</td>
+<td align="char" char=".">6.3 (3.1-9.5)</td>
+<td align="char" char=".">0.12</td>
+<td align="char" char=".">7.1 (3.1-11.1)</td>
+<td align="char" char=".">6.6 (4.3-8.9)</td>
+<td align="char" char=".">0.84</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p>Proportions were compared using Chi square test. P-value below 0.05 was used as significance level.</p>
+<p>Thinness grade III corresponds to BMI below 16 kg/m2, thinness grade II to BMI below 17 kg/m2 and thinness grade I to BMI below 18.5 kg/m2 at age 18 years while overweight BMI corresponds to BMI above 25 kg/m2 and obesity BMI to BMI above 30 kg/m2 at age 18 years.</p>
+<p>Abbreviations:</p>
+<p>CI 95: 95% confidence intervals.</p>
+<p>NA: Data not applicable.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>This study showed that the majority (74.6 %) of children in Greenland born in 2005 had a normal weight at school-entry. The proportion of children with overweight was 15.8% (12.9-18.7) while 6.8% (4.8-8.8) were obese. Only, 2.8 % (1.5-4.1) were categorized as thin. More girls than boys were overweight. No differences between Nuuk and the rest of Greenland were observed.</p>
+<p>According to Schnohr, Niclasen et al. (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>) overweight and obesity at school entry in Nuuk has been on the increase since the 1970s with around 9% overweight and 0.8% obese up until the 1990s with 17% overweight and 5% obesity. Hereafter the proportion of overweight was steady around 17 % and obesity around 5-6% in the 1990s. Based on the same BMI cut-offs (<xref ref-type="bibr" rid="cit0010">10</xref>) our data showed a prevalence in Nuuk of overweight of 12.9% and for obesity 7.1%. This indicates that the total amount of children above normal weight is stable around 20 to 25% or might even be decreasing. The proportion of obesity may be increasing. The proportion of overweight is comparable to the Danish ones. Thus, a Danish study reported 16.6% overweight and 4.2% to be obese among Danish children at school-entry (<xref ref-type="bibr" rid="cit0017">17</xref>).</p>
+<p>In our study significantly more girls were overweight (19.1%) than boys (12.7%) (p=0.031). The same trend has been reported in a Danish cohort study among children in Copenhagen. They reported 21% overweight and 4% obesity among girls. Among boys 15% were overweight and 5% obese (<xref ref-type="bibr" rid="cit0016">16</xref>).</p>
+<p>This pattern has also been reported among adult Greenlanders (<xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0018">18</xref>, <xref ref-type="bibr" rid="cit0019">19</xref>). Although, among adult Canadian and Alaskan Inuit earlier studies have shown that women have a higher prevalence of obesity, but lower prevalence of overweight than men (<xref ref-type="bibr" rid="cit0020">20</xref>, <xref ref-type="bibr" rid="cit0021">21</xref>).</p>
+<p>Among adult Danes overweight and obesity is more pronounced among men (<xref ref-type="bibr" rid="cit0022">22</xref>).</p>
+<p>Even if about one quarter of Greenlandic children are overweight or obese, the figures are not as alarming as in other Inuit societies. Egeland, Galloway and Johnson-Down et al. (<xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>, <xref ref-type="bibr" rid="cit0023">23</xref>) used data derived from the Nunavut Inuit Child Health Survey 2007-2008 including 388 or 26% of the 3-5 year old Inuit population. Based on both the CDC (<xref ref-type="bibr" rid="cit0024">24</xref>) and the IOTF/Cole 2000 standard (<xref ref-type="bibr" rid="cit0010">10</xref>) on BMI in children, 67% of the 5 year olds were found overweight (39 %) or obese (28%). The authors related overweight and obesity to the very high frequency of food insecurity found (<xref ref-type="bibr" rid="cit0014">14</xref>). The relationship between food insecurity and obesity is still debated (<xref ref-type="bibr" rid="cit0025">25</xref>). Still, it might be at least one explanatory factor in young Inuit as studies have revealed a much lower frequency of food insecurity in Greenland (<xref ref-type="bibr" rid="cit0026">26</xref>). Both the closer resemblance between BMI at school-entry between Danish and Greenlandic children than between Greenlandic children and other Inuit, and the lower proportion of food insecurity found in Greenland indicate environmental and societal organization as important factors for the development of obesity. In Greenland, the provision of basic healthy food is considered to be a governmental responsibility. Healthy foods are subsidized and made available to the population in remote areas through publicly owned stores. It secures basic foods to prices resembling town level, even if the variety of basic foods provided depends on the actual population size. In Canada and the United States, a more complex pattern of subsidized market mechanisms and charity exists (<xref ref-type="bibr" rid="cit0027">27</xref>-<xref ref-type="bibr" rid="cit0029">29</xref>). In contrast, studies among adult Inuit in Greenland and Canada show that affluence has been associated with obesity for both men and women (<xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0020">20</xref>).</p>
+<p>While overweight and obesity is found related to low income and low education in high income western countries (<xref ref-type="bibr" rid="cit0002">2</xref>), it has been found related to high affluence in many developing countries (<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0030">30</xref>). In adults obesity still has been found positively related to affluence among Greenlanders (<xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0031">31</xref>) while in this study boys from other parts of Greenland had a higher median BMI than boys in Nuuk (p=0,013) (<xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<p>Earlier, overweight may have been considered as positive by Greenlanders, indicating culturally that the family was well supplied. If this point of view exists among groups of Greenlanders today it has not yet been proven through research, yet overweight is not always considered undesirable (<xref ref-type="bibr" rid="cit0032">32</xref>) and people&#x2019;s perceptions of body image and BMI among children could be different between Nuuk and other parts of Greenland, affected by traditional Greenlandic culture, interference of other ethnic cultures and difference in socioeconomic structure.</p>
+<sec id="s0005">
+<title>Strength and weaknesses</title>
+<p>The major strength of the study is that data was collected nationally and could be identified electronically. The main limitation is that only one birth year is represented limiting the statistical power of the study. However, we could not include earlier data since the electronic registration of weight and height was not implemented nationally before 2011. Even in this study only 72% of all children were represented. While the drop-out in Nuuk was caused by migration and by non-attendance, discrepancy in the registration practice seems to exist in the rest of Greenland.</p>
+<p>Measurements of weight and height may slightly differ between observers, although systematic bias is unlikely. Due to only having a single measure of weight and height for each child, inter- and intra-observer error could not be calculated.</p>
+<p>No socio-economic or lifestyle variables were used nor ethnic origin.</p>
+<p>BMI is an index of weight to height (kg/m<sup>2</sup>). While it is not a direct measure of body fat or lean tissue it is the most commonly used indicator of health risks associated with overweight such as type 2 diabetes mellitus, insulin resistance and cardiovascular disease and underweight such as osteoporosis and infertility in adults (<xref ref-type="bibr" rid="cit0033">33</xref>). For children BMI varies strongly by gender and age.</p>
+<p>An overestimation of BMI for Inuit due to shorter extremities compared to other races has also been suggested (<xref ref-type="bibr" rid="cit0033">33</xref>, <xref ref-type="bibr" rid="cit0034">34</xref>). A 10% overestimation of BMI in adult Inuit compared to Caucasians has been proposed (<xref ref-type="bibr" rid="cit0034">34</xref>). Still, BMI is useful for predicting overweight at the population level, and BMI is a widely used as an indirect measurement of overweight and obesity in childhood due to its feasibility, practicality and non-invasiveness (<xref ref-type="bibr" rid="cit0017">17</xref>, <xref ref-type="bibr" rid="cit0035">35</xref>). Despite its limitations and for reason of direct comparison with studies among Greenlandic, other Inuit, and Danish children we used BMI and the Cole 2000 Standard (<xref ref-type="bibr" rid="cit0010">10</xref>) for overweight and obesity BMI cut-offs for children.</p>
+<p>Although age-specific BMI cut offs were used the few 5-, 7- and 8-year-old children examined may reduce the comparability of the results and may introduce potential bias as outliers.</p>
+</sec>
+<sec id="s0006">
+<title>Conclusion and perspective</title>
+<p>Potential interventions of obesity in youth span a continuum from preventing the development of obesity to treating established obesity and its complications, but tailoring preventive programmes requires knowledge on the distribution and tracking of weight in children. This study demonstrates that extraction of data from the EMR could be a feasible way to monitor childhood BMI and BMI subgroups at school-entry in Greenland prospectively. Correct registry of height and weight in the EMR is recommended for easy and universal data extraction. We recommend the BMI at school-entry as an indicator of early childhood thinness, overweight and obesity in Greenland. Further research on childhood overweight and obesity in Greenland is needed to enlighten the found gender difference, health aspects and to assess future differences in the development across the country.</p>
+</sec>
+<sec id="s0007">
+<title>Conflicts of Interest</title>
+<p>None of the authors have any conflicts of interest.</p>
+</sec>
+<sec id="s0008">
+<title>Ethics</title>
+<p>The study was approved by the ethical commission for health research in Greenland.</p>
+</sec>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Daniels</surname> <given-names>S</given-names></string-name>, <string-name><surname>Arnett</surname> <given-names>D</given-names></string-name>, <string-name><surname>Eckel</surname> <given-names>R</given-names></string-name>, <string-name><surname>Gidding</surname> <given-names>S</given-names></string-name>, <string-name><surname>Hayman</surname> <given-names>L</given-names></string-name>, <string-name><surname>Kumanyika</surname> <given-names>S</given-names></string-name>, <etal>et al</etal></person-group>. <source>Overweight in children and adolescents: pathophysiology, consequences, prevention, and treatment. Circulation</source>. <year>2005</year>;<volume>111</volume>:(<issue>15</issue>):<fpage>1999</fpage>-<lpage>2012</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lobstein</surname> <given-names>T</given-names></string-name>, <string-name><surname>Baur</surname> <given-names>L</given-names></string-name>, <string-name><surname>Uauy</surname> <given-names>R</given-names></string-name></person-group>. <source>IASO International Obesity Task Force. Obesity in children and young people: a crisis in public health. Obes</source> Rev. <year>2004</year>;<supplement>Suppl 1</supplement>:<fpage>4</fpage>-<lpage>104</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chateau-Degat</surname> <given-names>M-L</given-names></string-name>, <string-name><surname>Dewailly</surname> <given-names>E</given-names></string-name>, <string-name><surname>Louchini</surname> <given-names>R</given-names></string-name>, <string-name><surname>Counil</surname> <given-names>&#x00C9;</given-names></string-name>, <string-name><surname>No&#x00EB;l</surname> <given-names>M</given-names></string-name>, <string-name><surname>Ferland</surname> <given-names>A</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Cardiovascular burden and related risk factors among Nunavik (Quebec) Inuit: Insights from baseline findings in the circumpolar Inuit Health in Transition cohort study</article-title>. <source>Can J Cardiol</source>. <year>2010</year>;<volume>26</volume>(<issue>6</issue>):<fpage>e190</fpage>&#x2013;<lpage>e6</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bjerregaard</surname> <given-names>P</given-names></string-name>, <string-name><surname>J&#x00F8;rgensen</surname> <given-names>M</given-names></string-name></person-group>. <article-title>The Greenland Population Study Group. Prevalence of Obesity Among Inuit in Greenland and Temporal Trend by Social Position</article-title>. <source>Am J Hum Biol</source>. <year>2013</year>:doi: 10.1002/jhb.22372.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Galloway</surname> <given-names>T</given-names></string-name>, <string-name><surname>Blackett</surname> <given-names>H</given-names></string-name>, <string-name><surname>Chatwood</surname> <given-names>S</given-names></string-name>, <string-name><surname>Jeppesen</surname> <given-names>C</given-names></string-name>, <string-name><surname>Kandola</surname> <given-names>K</given-names></string-name>, <string-name><surname>Linton</surname> <given-names>J</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Obesity studies in the circumpolar Inuit: a scoping review</article-title>. <source>Int J Circumpolar Health</source>. <year>2012</year>;<volume>71</volume>:<fpage>18698</fpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Niclasen</surname> <given-names>B</given-names></string-name>, <string-name><surname>Petzold</surname> <given-names>M</given-names></string-name>, <string-name><surname>Schnohr</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Overweight and obesity at school entry as predictor of overweight in adolescence in an Arctic child population</article-title>. <source>Eur J Public Health</source>. <year>2006</year>;<volume>17</volume>(<issue>1</issue>):<fpage>17</fpage>-<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nolin</surname> <given-names>B</given-names></string-name>, <string-name><surname>Lamontagne</surname> <given-names>P</given-names></string-name>, <string-name><surname>Tremblay</surname> <given-names>A</given-names></string-name>, <string-name><surname>Rochette</surname> <given-names>L</given-names></string-name></person-group>. <source>Physical activity, anthropometry and perception of body weight. Qanuippitaa? How are we? Quebec Government du Q&#x00FA;ebec</source> <year>2007</year>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="web"><collab>Statistics Greenland</collab>. <ext-link ext-link-type="uri" xlink:href="http://www.stat.gl/">http://www.stat.gl/</ext-link></mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Luttikhuis</surname> <given-names>HO</given-names></string-name>, <string-name><surname>Baur</surname> <given-names>L</given-names></string-name>, <string-name><surname>Jansen</surname> <given-names>H</given-names></string-name>, <string-name><surname>Shrewsbury</surname> <given-names>V</given-names></string-name>, <string-name><surname>O&#x2019;Malley</surname> <given-names>C</given-names></string-name>, <string-name><surname>Stolk</surname> <given-names>R</given-names></string-name>, <etal>et al</etal></person-group>. <source>Interventions for treating obesity in children. Cochrane Database of Systematic Reviews</source>. <year>2009</year>(<issue>1</issue>):Art. No.: CD001872. DOI: 10.1002/14651858.CD001872.pub2.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cole</surname> <given-names>T</given-names></string-name>, <string-name><surname>Bellizzi</surname> <given-names>M</given-names></string-name>, <string-name><surname>Flegal</surname> <given-names>K</given-names></string-name>, <string-name><surname>Dietz</surname> <given-names>W</given-names></string-name></person-group>. <article-title>Establishing a standard definition for child overweight and obesity worldwide: international survey</article-title>. <source>BMJ</source>. <year>2000</year>;<volume>320</volume>(<issue>7244</issue>):<fpage>1240</fpage>-<lpage>3</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cole</surname> <given-names>TJ</given-names></string-name>, <string-name><surname>Flegal</surname> <given-names>KM</given-names></string-name>, <string-name><surname>Nicholls</surname> <given-names>D</given-names></string-name>, <string-name><surname>Jackson</surname> <given-names>AA</given-names></string-name></person-group>. <source>Body mass index cut offs to define thinness in children and adolescents: international survey. BMJ</source>. <year>2007</year> Jul 28;<volume>335</volume>(<issue>7612</issue>):<fpage>194</fpage></mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schnohr</surname> <given-names>C</given-names></string-name>, <string-name><surname>S&#x00F8;rensen</surname> <given-names>T</given-names></string-name>, <string-name><surname>BV</surname> <given-names>N</given-names></string-name></person-group>. <source>Changes since 1980 in body mass index and the prevalence of overweight among inschooling children in Nuuk, Greenland. Int J Circumpolar Health</source>. <year>2005</year>;<volume>64</volume>(<issue>2</issue>):<fpage>157</fpage>-<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schnohr</surname> <given-names>C</given-names></string-name>, <string-name><surname>Petersen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Niclasen</surname> <given-names>B</given-names></string-name></person-group>. <source>Onset of overweight in Nuuk, Greenland: a retrospective cohort study of children from 1973 to 1992. Obesity</source>. <year>2008</year>;<volume>16</volume>(<issue>12</issue>):<fpage>2734</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Egeland</surname> <given-names>G</given-names></string-name>, <string-name><surname>Pacey</surname> <given-names>A</given-names></string-name>, <string-name><surname>Cao</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Sobol</surname> <given-names>I</given-names></string-name></person-group>. <article-title>Food insecurity among Inuit preschoolers: Nunavut Inuit Child Health Survey, 2007-2008</article-title>. <source>CMAJ</source>. <year>2010</year>;<volume>182</volume>(<issue>3</issue>):<fpage>243</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Johnson-Down</surname> <given-names>L</given-names></string-name>, <string-name><surname>Egeland</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Adequate nutrient intakes are associated with traditional food consumption in Nunavut Inuit children aged 3-5 years</article-title>. <source>J Nutr</source>. <year>2010</year>;<volume>140</volume>(<issue>7</issue>):<fpage>1311</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pearson</surname> <given-names>S</given-names></string-name>, <string-name><surname>Olsen</surname> <given-names>LW</given-names></string-name>, <string-name><surname>Hansen</surname> <given-names>B</given-names></string-name>, <string-name><surname>S&#x00F8;rensen</surname> <given-names>TI</given-names></string-name></person-group>. <article-title>Increase in overweight and obesity amongst Copenhagen schoolchildren, 1947-2003</article-title>. <source>Ugeskr Laeger</source>. <year>2005</year>;<volume>167</volume>(<issue>2</issue>):<fpage>158</fpage>-<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Svendsen</surname> <given-names>M</given-names></string-name>, <string-name><surname>Brixval</surname> <given-names>C</given-names></string-name>, <string-name><surname>Holstein</surname> <given-names>B</given-names></string-name></person-group>, <source>Styregruppen for Databasen B&#x00F8;rns Sundhed. [Weight status in the first years of life and at school-entry] In danish</source>. <publisher-loc>Copenhagen</publisher-loc>: <publisher-name>National Institute of Public Health</publisher-name> <year>2013</year>.</mixed-citation></ref>
+<ref id="cit0018"><label>18</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Andersen</surname> <given-names>S</given-names></string-name>, <string-name><surname>Mulvad</surname> <given-names>G</given-names></string-name>, <string-name><surname>Pedersen</surname> <given-names>HS</given-names></string-name>, <string-name><surname>Laurberg</surname> <given-names>P</given-names></string-name></person-group>. <source>Body proportions in healthy adult Inuit in East Greenland in 1963. Int J Circumpolar Health</source>. <year>2004</year>;<volume>63</volume> <supplement>Suppl 2</supplement>:<fpage>73</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Andersen</surname> <given-names>S</given-names></string-name>, <string-name><surname>Rex</surname> <given-names>KF</given-names></string-name>, <string-name><surname>Noahsen</surname> <given-names>P</given-names></string-name>, <string-name><surname>S&#x00F8;rensen</surname> <given-names>HC</given-names></string-name>, <string-name><surname>Larsen</surname> <given-names>NH</given-names></string-name>, <string-name><surname>Mulvad</surname> <given-names>G</given-names></string-name>, <string-name><surname>Laurberg</surname> <given-names>P</given-names></string-name></person-group>. <source>Forty-five year trends in overweight and obesity in an indigenous arctic inuit society in transition and spatiotemporal trends. Am J Hum Biol</source>. <year>2014</year> <month>Jul-Aug</month>;<volume>26</volume>(<issue>4</issue>):<fpage>511</fpage>-<lpage>7</lpage>. doi: 10.1002/ajhb.22556. Epub 2014 May 2.</mixed-citation></ref>
+<ref id="cit0020"><label>20</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zienczuk</surname> <given-names>N</given-names></string-name>, <string-name><surname>Egeland</surname> <given-names>GM</given-names></string-name></person-group>. <source>Association between socioeconomic status and overweight and obesity among Inuit adults: International Polar Year Inuit Health Survey, 2007-2008. Int J Circumpolar Health</source>. <year>2012</year> May 4;<volume>71</volume>(<issue>0</issue>):<fpage>1</fpage>-<lpage>7</lpage>. doi: 10.3402/ijch.v71i0.18419.</mixed-citation></ref>
+<ref id="cit0021"><label>21</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Risica</surname> <given-names>PM</given-names></string-name>, <string-name><surname>Schraer</surname> <given-names>C</given-names></string-name>, <string-name><surname>Ebbesson</surname> <given-names>SO</given-names></string-name>, <string-name><surname>Nobmann</surname> <given-names>ED</given-names></string-name>, <string-name><surname>Caballero</surname> <given-names>B</given-names></string-name></person-group>. <source>Overweight and obesity among Alaskan Eskimos of the Bering Straits Region: the Alaska Siberia project. Int J Obes Relat Metab Disord</source>. <year>2000</year> Aug;<volume>24</volume>(<issue>8</issue>):<fpage>939</fpage>-<lpage>44</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Heitmann</surname> <given-names>BL</given-names></string-name></person-group>. <source>Ten-year trends in overweight and obesity among Danish men and women aged 30-60 years. Int J Obes Relat Metab Disord</source>. <year>2000</year> Oct;<volume>24</volume>(<issue>10</issue>):<fpage>1347</fpage>-<lpage>52</lpage></mixed-citation></ref>
+<ref id="cit0023"><label>23</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Galloway</surname> <given-names>T</given-names></string-name>, <string-name><surname>Young</surname> <given-names>T</given-names></string-name>, <string-name><surname>Egeland</surname> <given-names>G</given-names></string-name></person-group>. <source>Emerging obesity among preschool-aged Canadian Inuit children: results from the Nunavut Inuit Child Health Survey. 69</source>. <year>2010</year>;<volume>2</volume>(<issue>151-7</issue>).</mixed-citation></ref>
+<ref id="cit0024"><label>24</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kuczmarski</surname> <given-names>R</given-names></string-name>, <string-name><surname>Ogden</surname> <given-names>C</given-names></string-name>, <string-name><surname>Guo</surname> <given-names>S</given-names></string-name>, <string-name><surname>Grummer-Strawn</surname> <given-names>L</given-names></string-name>, <string-name><surname>Flegal</surname> <given-names>K</given-names></string-name>, <string-name><surname>Mei</surname> <given-names>Z</given-names></string-name>, <etal>et al</etal></person-group>. <source>2000 CDC Growth Charts for the United States: methods and development. Vital Health Stat</source>. <year>2002</year>;<volume>246</volume>(<issue>246</issue>):<fpage>1</fpage>-<lpage>190</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eisenmann</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Gundersen</surname> <given-names>C</given-names></string-name>, <string-name><surname>Lohman</surname> <given-names>BJ</given-names></string-name>, <string-name><surname>Garasky</surname> <given-names>S</given-names></string-name>, <string-name><surname>Stewart</surname> <given-names>SD</given-names></string-name></person-group>. <source>Is food insecurity related to overweight and obesity in children and adolescents? A summary of studies, 1995&#x2013;2009. Obesity reviews (2011)</source> <year>2011</year>;<volume>12</volume>:<fpage>e73</fpage>&#x2013;<lpage>e83</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Niclasen</surname> <given-names>B</given-names></string-name>, <string-name><surname>Molcho</surname> <given-names>M</given-names></string-name>, <string-name><surname>Arnfjord</surname> <given-names>S</given-names></string-name>, <string-name><surname>Schnohr</surname> <given-names>C</given-names></string-name></person-group>. <source>Conceptualizing and contextualizing food insecurity among Greenlandic children. Int J Circumpolar Health</source>. <year>2013</year>: doi: 10.3402/ijch.v72i0.19928.</mixed-citation></ref>
+<ref id="cit0027"><label>27</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Furgal</surname> <given-names>C</given-names></string-name>, <string-name><surname>Hamilton</surname> <given-names>S</given-names></string-name>, <string-name><surname>Meakin</surname> <given-names>S</given-names></string-name>, <string-name><surname>Rajdev</surname> <given-names>V</given-names></string-name></person-group>; <source>Government of Nunavut. Policy options and recommendations for addressing food (In) security in Nunavut: synthesis document</source>. <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0028"><label>28</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wakegijig</surname> <given-names>J</given-names></string-name>, <string-name><surname>Osborne</surname> <given-names>G</given-names></string-name>, <string-name><surname>Statham</surname> <given-names>S</given-names></string-name>, <string-name><surname>Issaluk</surname> <given-names>MD</given-names></string-name></person-group>. <source>Collaborating toward improving food security in Nunavut. Int J Circumpolar Health</source>. <year>2013</year> Aug 5;<volume>72</volume>. doi: 10.3402/ijch.v72i0.21201. eCollection 2013</mixed-citation></ref>
+<ref id="cit0029"><label>29</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gerlach</surname> <given-names>SC</given-names></string-name>, <string-name><surname>Loring</surname> <given-names>PA</given-names></string-name></person-group>. <source>Rebuilding northern foodsheds, sustainable food systems, community well-being, and food security. Int J Circumpolar Health</source>. <year>2013</year>; <volume>72</volume>: 10.3402/ijch.v72i0.21560. Published online Aug 5, 2013. doi: 10.3402/ijch.v72i0.21560 PMCID: PMC3748440</mixed-citation></ref>
+<ref id="cit0030"><label>30</label><mixed-citation publication-type="book"><collab>World Health Organization</collab>. <source>Obesity. preventing and Managing the Global Epidemic</source>. <publisher-loc>Geneva</publisher-loc>: <publisher-name>World Health Organization</publisher-name> <year>1998</year>.</mixed-citation></ref>
+<ref id="cit0031"><label>31</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bjerregaard</surname> <given-names>P</given-names></string-name>, <string-name><surname>Dahl-Petersen</surname> <given-names>IK</given-names></string-name></person-group>. <source>Befolkningsunders&#x00F8;gelsen i Gr&#x00F8;nland 2005-2007 - Levevilk&#x00E5;r, livsstil og helbred</source>. <publisher-loc>Copenhagen</publisher-loc>: <publisher-name>National Institute of Public Health</publisher-name> <year>2008</year>.</mixed-citation></ref>
+<ref id="cit0032"><label>32</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sternhagen Nielsen</surname> <given-names>AB</given-names></string-name></person-group>. <source>Body size perception among Inuit women in Greenland: Do obese women consider themselves obese? Activity: Lecture and oral contribution. University of southern Denmark</source>. <ext-link ext-link-type="uri" xlink:href="http://findresearcher.sdu.dk:8080/portal/en/activities/body-size-perception-among-inuit-women-in-greenlanddo-obese-women-consider-themselves-obese(7f511a30-4380-11de-b5e8-000ea68e967b).html">http://findresearcher.sdu.dk:8080/portal/en/activities/body-size-perception-among-inuit-women-in-greenlanddo-obese-women-consider-themselves-obese(7f511a30-4380-11de-b5e8-000ea68e967b).html</ext-link></mixed-citation></ref>
+<ref id="cit0033"><label>33</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Charbonneau-Roberts</surname> <given-names>G</given-names></string-name>, <string-name><surname>Saudny-Unterberger</surname> <given-names>H</given-names></string-name>, <string-name><surname>HV</surname> <given-names>HK</given-names></string-name>, <string-name><surname>Egeland</surname> <given-names>G</given-names></string-name></person-group>. <source>Body mass index may overestimate the prevalence of overweight and obesity among the Inuit. Int J Circumpolar Health</source>. <year>2005</year>;<volume>64</volume>(<issue>2</issue>):<fpage>163</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0034"><label>34</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Andersen</surname> <given-names>S</given-names></string-name>, <string-name><surname>Rex</surname> <given-names>K</given-names></string-name>, <string-name><surname>Noahsen</surname> <given-names>P</given-names></string-name>, <string-name><surname>S&#x00F8;rensen</surname> <given-names>H</given-names></string-name>, <string-name><surname>Mulvad</surname> <given-names>G</given-names></string-name>, <string-name><surname>Laurberg</surname> <given-names>P</given-names></string-name></person-group>. <source>Raised BMI cut-off for overweight in Greenland Inuit a review. Int J Circumpolar Health</source>. <year>2013</year>;<volume>72</volume>:<fpage>21086</fpage>.</mixed-citation></ref>
+<ref id="cit0035"><label>35</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rolland-Cachera</surname> <given-names>M</given-names></string-name></person-group>. <source>Childhood obesity: current definitions and recommendations for their use. Int J Pediatr Obes</source>. <year>2011</year>;<volume>6</volume>(<issue>5-6</issue>):<fpage>325</fpage>-<lpage>31</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

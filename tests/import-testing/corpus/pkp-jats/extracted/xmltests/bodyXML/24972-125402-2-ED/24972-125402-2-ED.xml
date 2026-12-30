@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">24972-125402-2-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Trend Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Reduction of Pain via Platelet-Rich Plasma in Split-Thickness Skin Graft Donor Sites: A Series of Matched Pairs</article-title>
+<alt-title>Platelet rich plasma in split-thickness skin graft donor sites</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Miller</surname>
+<given-names initials="J.D.">John D.</given-names>
+</name>
+<degrees>BS</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Rankin</surname>
+<given-names initials="T.M.">Timothy M.</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hua</surname>
+<given-names initials="N.T.">Natalie T.</given-names>
+</name>
+<degrees>DPM</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ontiveros</surname>
+<given-names initials="T.">Tina</given-names>
+</name>
+<degrees>RRT, CPBMT</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Giovinco</surname>
+<given-names initials="N.A.">Nicholas A.</given-names>
+</name>
+<degrees>DPM</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Mills</surname>
+<given-names initials="J.L.">Joseph L.</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Armstrong</surname>
+<given-names initials="D.G.">David G.</given-names>
+</name>
+<degrees>DPM, MD, PhD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><italic>From the Southern Arizona Limb Salvage Alliance (SALSA), Department of Surgery, University of Arizona College of Medicine</italic></aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">David G. Armstrong, DPM, MD, PhD <email>Armstrong@usa.net</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>In the last decade, autologous platelet rich plasma (PRP) therapy has seen increasingly widespread integration into medical specialties. PRP application is known to accelerate wound epithelialization rates, and may also reduce postoperative wound site pain. Recently, we observed an increase in patient satisfaction following PRP gel (Autologel, Cytomedix-Rockville, MD) application to split-thickness skin graft (STSG) donor sites. We assessed all patients known to our university-based hospital service who underwent multiple STSGs up to the year 2014, with at least one treated with topical PRP. Based on these criteria, 5 patients aged 48.4 +/- 17.6 (80% male) were identified who could serve as their own control, with mean time of 4.4 +/- 5.1 years between operations. In both therapies, initial dressing changes occurred on postoperative day (POD) 7, with donor site pain measured by Likert visual pain scale. Paired T-tests compared the size and thickness of harvested skin graft and patient pain level, and STSG thickness and surface area were comparable between control and PRP interventions (p &#x003C; 0.05 for all). Donor site pain was reduced from an average of 7.2 (+/- 2.6) to 3 (+/- 3.7), an average reduction in pain of 4.2 (standard error 1.1, p = 0.0098) following PRP use. Based on these results, the authors suggest PRP as a beneficial adjunct for reducing donor site pain following STSG harvest.</p>
+</abstract>
+<counts>
+<fig-count count="4"/>
+<table-count count="4"/>
+<ref-count count="23"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Over the past three decades, greater understanding into the physiologic pathways involved in wound healing has yielded a number of novel wound treatment products (<xref ref-type="bibr" rid="cit0001">1</xref>). One of these products, autologous platelet-rich plasma (PRP), has seen increasingly widespread use across medical specialties, finding regular application in the fields of chronic neuropathic wounds (<xref ref-type="bibr" rid="cit0002">2</xref>), maxillofacial bone defects (<xref ref-type="bibr" rid="cit0003">3</xref>), cosmetic (<xref ref-type="bibr" rid="cit0004">4</xref>), spinal (<xref ref-type="bibr" rid="cit0005">5</xref>), and reconstructive surgery (<xref ref-type="bibr" rid="cit0006">6</xref>).</p>
+<p>The extraction of PRP begins with any peripheral venous or access. The extraction of platelet</p>
+<p>concentrate from patient blood occurs via plasmapheresis, whereby PRP is concentrated to 300% of normal blood levels (<xref ref-type="bibr" rid="cit0007">7</xref>). This extracted plasma is then activated to a gel-like substance consisting of a fibrin matrix scaffold with platelet releasate contents and multiple growth factors. The degranulation of platelets by proteins such as thrombin initiates the release of different growth factors such as platelet-derived growth factor-AB, transforming growth factor beta-1, and vascular endothelial growth factor (<xref ref-type="bibr" rid="cit0008">8</xref>). These growth factors are thought to be responsible for the observed increased rate of epithelialization and pain reduction at wound sites (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>In the developed and developing nations alike, the treatment of high-risk diabetic wounds remains costly, complicated, and may often require the adjunctive use of STSG to expedite wound healing (<xref ref-type="bibr" rid="cit0009">9</xref>-<xref ref-type="bibr" rid="cit0013">13</xref>). However, graft donor sites, especially those of the dorsal thigh are often a primary source of discomfort postoperatively. Currently, the focus of clinical research in regards to PRP therapy on graft donor sites emphasizes wound healing and epithelialization rates. Pain reduction is typically only mentioned secondarily, pertaining strictly to dressing changes, or in the acute trauma setting (<xref ref-type="bibr" rid="cit0007">7</xref>). In this study, we used autologous PRP gel to treat soft tissue wounds created by STSG harvest. Our aim is to preliminarily assess if treating these wounds with topical PRP gel mitigates patient pain following a split thickness skin graft harvest from the thigh.</p>
+</sec>
+<sec id="s0002">
+<title>Materials and Methods:</title>
+<p>This pilot study reviewed all patients known to our university-based limb salvage service who underwent multiple STSG&#x2019;s up to the year 2014. Inclusion criteria: patients of either sex, aged 18-80, with one STSG donor site treated with PRP, and one without. Five patients aged 48.4 +/- 17.6 and 80% male met inclusion criteria with a mean time between operations of 4.4 +/- 5.1 years. Three out of five patients were positive for longstanding history of type 2 Diabetes Mellitus with diabetic peripheral neuropathy and previous lower extremity amputations in the foot.</p>
+<p>All treatment was highly standardized. Control donor sites were dressed with Xeroform (Medline Industries- Mundelein, IL), Tegaderm (3M- Two Harbors, MN), gauze padding, and light ACE compression bandage (Johnson &#x0026; Johnson- New Brunswick, NJ). Interventional donor sites were treated with intraoperative autologous PRP gel and dressed with Sorbaview (Centurion Medical- Williamston, MI), Tegaderm, gauze padding and light ACE compression bandage in ascending order. In both therapies, initial dressing changes occurred on postoperative day (POD) 7 and donor site pain was measured using a Likert visual pain scale. <bold><xref ref-type="table" rid="t0001">Table 1</xref></bold> further summarizes the patient demographics in this cohort.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Cohort Demographics</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"><bold>Patient</bold></th>
+<th align="left"><bold>Age Gender</bold></th>
+<th align="left"><bold>PMH</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="char" char=".">1</td>
+<td align="char" char=".">33 M</td>
+<td align="left">Diabetes mellitus type 2 with diabetic foot infection and amputation, diabetic peripheral neuropathy, hypertension</td>
+</tr>
+<tr>
+<td align="char" char=".">2</td>
+<td align="char" char=".">38 M</td>
+<td align="left">Pulmonary hypertension and twenty-year history of chronic painful venous stasis ulcers</td>
+</tr>
+<tr>
+<td align="char" char=".">3</td>
+<td align="char" char=".">43 M</td>
+<td align="left">Diabetes mellitus type 2 with diabetic foot infection and amputation, diabetic peripheral neuropathy, hypertension, hyperlipidemia, hypercholesterolemia and alcohol dependency</td>
+</tr>
+<tr>
+<td align="char" char=".">4</td>
+<td align="char" char=".">55 M</td>
+<td align="left">Diabetes mellitus type 2, hypertension, peripheral arterial disease, Fournier&#x2019;s gangrene, depression</td>
+</tr>
+<tr>
+<td align="char" char=".">5</td>
+<td align="char" char=".">70 F</td>
+<td align="left">Ovarian cancer and vasculitis</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0003">
+<title>STSG Extraction and Application Method:</title>
+<p>Our university-based limb salvage service&#x2019;s standard STSG protocol is as follows. Donor sites receive 15-30ml of local anesthesia subdermally, typically either 1% lidocaine with 1:100,000 epinephrine or 0.25% or 0.5% bupivacaine with 1:200,000 epinephrine. Copious mineral oil is applied to the donor site and a Zimmer dermatome (Zimmer Inc. - Warsaw, IN) is used for extraction <bold>(<xref ref-type="fig" rid="f0001">Figure 1</xref>).</bold> All patient grafts were harvested with a thickness of 0.016-0.020 inches. Grafts are meshed with a ratio of 1.5:1 or 2:1. Following preparation, the grafts are applied to the wound site and secured using either chromic gut suture or skin staples.</p>
+<fig id="f0001">
+<label>Figure 1:</label>
+<caption><title>A sample thigh is prepared for skin graft harvesting. The selected area has been cleansed, shaven, and all equipment covered in copious mineral oil. In this picture, the surgeons are preparing for a two person harvest technique using a Zimmer dermatome.</title></caption>
+<graphic xlink:href="24972-125402-2-ED_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0004">
+<title>Preparation and Application of platelet-rich plasma gel</title>
+<p>A variety of extraction and preparation methods exist for PRP gel. In this case series the following procedure was followed. After general anesthesia induction in the operating room, 40-180 mL of blood is drawn from patient&#x2019;s peripheral access per anticipated graft size. This blood is transferred into an Angel (Cytomedix Inc. - Gaithersburg, MD) centrifuge chamber <bold>(<xref ref-type="fig" rid="f0002">Figure 2</xref>)</bold> and spun for 15-30 minutes, concentrating the platelets to 10-12x patient baseline levels. PRP is then extracted from the buffy coat into an empty, sterile syringe, including a 2% dip into the red blood cell layer. This syringe is attached to a rationed dual-liquid tip adapter, the second chamber containing a previously prepared 1:1 mixture of 5000 units thrombin and &#x00BD; gram of calcium chloride. Using this dual applicator device, both syringes may be administered in tandem, creating a PRP gel in a 10:1 ratio of the PRP to Calcium Chloride/Thrombin mixture.</p>
+<fig id="f0002">
+<label>Figure 2:</label>
+<caption><title>The centrifuge machine used to centrifuge the extracted blood samples.</title></caption>
+<graphic xlink:href="24972-125402-2-ED_F0002.jpg"/>
+</fig>
+<p>The resulting mixture is then liberally applied to the harvest site, and covered with Sorbaview dressing <bold>(<xref ref-type="fig" rid="f0003">Figures 3</xref> and <xref ref-type="fig" rid="f0004">4</xref>).</bold> Dressings with non-adhesive backing in the central portion are ideal, keeping the PRP mixture in direct contact with the wound while preventing leakage via a semi-hydrophobic border. The area is then covered with an additional large Tegaderm dressing, 4x4 gauze, and light elastic bandage compression to be removed on POD 7.</p>
+<fig id="f0003">
+<label>Figure 3:</label>
+<caption><title>With the dual-chambered PRP and thrombin syringe mixture prepared, the non-adhesive dressing is applied over the donor site. This is secured on 3 of the 4 sides, windowing the dressing to facilitate the application of PRP directly to the wound</title></caption>
+<graphic xlink:href="24972-125402-2-ED_F0003.jpg"/>
+</fig>
+<fig id="f0004">
+<label>Figure 4:</label>
+<caption><title>PRP is applied through the remaining windowed portion of the dressing. This dressing will then be sealed, covered in a large Tegaderm, gauze padding, and light compression via elastic bandage. First dressing change scheduled on postoperative day 7.</title></caption>
+<graphic xlink:href="24972-125402-2-ED_F0004.jpg"/>
+</fig>
+</sec>
+<sec id="s0005">
+<title>Results</title>
+<p>Information on patients, age, gender, past medical history, graft size, postoperative management and pain scales for both without and with PRP application to the harvest sites are presented in <xref ref-type="table" rid="t0001">Tables 1</xref> and 2. For each patient, STSG thickness and surface area were comparable between control and PRP intervention (P &#x003C; 0.05). Donor site pain was reduced from an average of 7.2 +/- 2.6 to 3 +/- 3.7. The average reduction in pain with PRP is 4.2 with a standard error of 1.1 (p = 0.0098). STSG thickness and surface area were comparable between control and PRP interventions (p &#x003C; 0.05 for all). No adverse reaction, infection or additional complication was observed in those receiving topical PRP.</p>
+</sec>
+<sec id="s0006">
+<title>Discussion</title>
+<p>Previous studies correlate regular application of PRP with pain reduction during gauze changes (<xref ref-type="bibr" rid="cit0014">14</xref>). However, none seem to have evaluated the overall postoperative pain of the donor site. Pain is a subjective finding that can be difficult to objectively quantify across individuals, but the use of each participant as their own control allowed us to eliminate some inter-participant variability. As seen in <xref ref-type="table" rid="t0003">Table 3</xref>, we found patients&#x2019; postoperative pain to be better tolerated both by subjective Likert scale and by reduction in narcotic use following PRP application (<bold><xref ref-type="table" rid="t0002a">Tables 2.1</xref> and <xref ref-type="table" rid="t0002b">2.2</xref>).</bold> These results are similar to a study of PRP use in total knee arthroplasty, which demonstrated a reduction in patient&#x2019;s postoperative intravenous (P=0.024) and oral (P=0.063) narcotic use (<xref ref-type="bibr" rid="cit0015">15</xref>).</p>
+<table-wrap id="t0002a" orientation="portrait">
+<label>Table 2.1</label>
+<caption><title>STSG without PRP therapy</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"><bold>Patient</bold></th>
+<th align="left"><bold>Graft size</bold></th>
+<th align="left"><bold>Local anesthesia</bold></th>
+<th align="left"><bold>Pain</bold></th>
+<th align="left"><bold>Pain Management</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="char" char=".">1</td>
+<td align="char" char=".">40 cm<sup>2</sup> at 0.16&#x201D; in. thick.</td>
+<td align="char" char=".">15 mL bupivacaine 0.25% with 1:200,000 epinephrine</td>
+<td align="char" char=".">9</td>
+<td align="left">Oxycodone 30 mg every 6 hours and MS Contin 200 mg three times a day. His pain was later managed with PCA morphine.</td>
+</tr>
+<tr>
+<td align="char" char=".">2</td>
+<td align="char" char=".">616 cm<sup>2</sup> at 0.20&#x201D; in. thick</td>
+<td align="char" char=".">30 mL lidocaine 1% with 1:100,000 epinephrine</td>
+<td align="char" char=".">10</td>
+<td align="left">Percocet 5/325mg 1-2 tablets every 4 hours, nortriptyline HCL 25 mg once daily, gabapentin 600 mg twice daily.</td>
+</tr>
+<tr>
+<td align="char" char=".">3</td>
+<td align="char" char=".">15 cm<sup>2</sup> at 0.20&#x201D; in. thick</td>
+<td align="char" char=".">15 mL lidocaine 1% with epinephrine 1:100,000</td>
+<td align="char" char=".">5</td>
+<td align="left">Percocet 5/325mg 1-2 tablets every 4 hours</td>
+</tr>
+<tr>
+<td align="char" char=".">4</td>
+<td align="left">About 24 cm<sup>2</sup></td>
+<td align="left">Information not available</td>
+<td align="char" char=".">8</td>
+<td align="left">Information not available</td>
+</tr>
+<tr>
+<td align="char" char=".">5</td>
+<td align="left">About 8 cm<sup>2</sup></td>
+<td align="left">Information not available</td>
+<td align="char" char=".">4</td>
+<td align="left">Information not available</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="t0002b" orientation="portrait">
+<label>Table 2.2</label>
+<caption><title>STSG without PRP therapy</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"><bold>Patient</bold></th>
+<th align="left"><bold>Graft Size</bold></th>
+<th align="left"><bold>Local Anesthesia</bold></th>
+<th align="left"><bold>Pain</bold></th>
+<th align="left"><bold>Pain Management</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="char" char=".">1</td>
+<td align="char" char=".">55 cm<sup>2</sup>at0.16&#x201D; in. thick</td>
+<td align="char" char=".">18 mL bupivacaine 0.25% with 1:200,000 epinephrine</td>
+<td align="char" char=".">1</td>
+<td align="left">Oxycodone 30 mg every 6 hours and MS Contin 200 mg three times a day</td>
+</tr>
+<tr>
+<td align="char" char=".">2</td>
+<td align="char" char=".">500 cm<sup>2</sup> at 0.18&#x201D; in. thick</td>
+<td align="char" char=".">30 mL lidocaine 1% with 1:100,000 epinephrine</td>
+<td align="char" char=".">8</td>
+<td align="left">Continuous epidural catheter of bupivacaine, PCA of hydromorphone 0.2mg q10min, gabapentin 400mg</td>
+</tr>
+<tr>
+<td align="char" char=".">3</td>
+<td align="char" char=".">24 cm<sup>2</sup> at 0.18&#x201D; in. thick</td>
+<td align="char" char=".">15 mL bupivacaine 0.25% with 1:200,000 epinephrine</td>
+<td align="char" char=".">0</td>
+<td align="left">One 500mg acetaminophen</td>
+</tr>
+<tr>
+<td align="char" char=".">4</td>
+<td align="char" char=".">24 cm<sup>2</sup> at 0.18&#x201D; in. thick</td>
+<td align="char" char=".">20 mL bupivacaine 0.25% with 1:200,000 epinephrine.</td>
+<td align="char" char=".">6</td>
+<td align="left">Oxycodone 20mg every 12 hours</td>
+</tr>
+<tr>
+<td align="char" char=".">5</td>
+<td align="char" char=".">8 cm<sup>2</sup> at 0.16&#x201D; in. thick</td>
+<td align="char" char=".">10 mL bupivacaine 0.25% with 1:200,000 epinephrine</td>
+<td align="char" char=".">0</td>
+<td align="left">One Percocet 5/325mg every 4-6 hours</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Extracted STSG pain survey- Likert Pain Scale. Of note, while all patients noted a reduction in pain from the PRP intervention, two patients (patients 3 &#x0026; 5) responded with a pain rating of zero or no pain at all. Additionally, a third patient (patient 1) reportedly went from 9/10 (near maximum) with standard control dressings to 1/10 (near minimum) with PRP therapy.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Patient</th>
+<th align="left">Without PRP</th>
+<th align="left">With PRP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="char" char=".">1</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="char" char=".">2</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">8</td>
+</tr>
+<tr>
+<td align="char" char=".">3</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="char" char=".">4</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">6</td>
+</tr>
+<tr>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">0</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>In addition to pain management, previous attention has been directed towards healing rates and scar reduction in STSG donor sites by various methods (<xref ref-type="bibr" rid="cit0016">16</xref>-<xref ref-type="bibr" rid="cit0020">20</xref>). PRP&#x2019;s acceptance in promoting epithelialization has been a point of contention; however, it seems that regular dressing changes have a synergistic effect with PRP (<xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0021">21</xref>, <xref ref-type="bibr" rid="cit0022">22</xref>). This further elucidates that proper maintenance of wound sites with regular dressing changes is paramount in successful post-operative wound management and aids epithelialization rates, an added benefit to pain and scar reduction.</p>
+<p>Postoperative topical PRP for STSG donor sites is cost effective, safe, and easy to use. Previous works estimate an $18,000 cost reduction per patient over 5 years when comparing topical PRP intervention with a control (saline gel) (<xref ref-type="bibr" rid="cit0023">23</xref>). Additionally, during the course of our study, no adverse reactions, infections, or additional complications were observed in the patients receiving topical PRP; likely the result of its autology. Time required to centrifuge blood in PRP preparation was consistent with other researchers, between 15 minutes for 40 mL of blood to 30 minutes for 180 mL, and requiring little coordination and additional staff to implement (<xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>Several limitations are inherent in this study. This was a retrospective analysis of a small, comorbid cohort. Furthermore, patients who were able to compare their previous standard STSG with this novel interventional approach may have had some memory distortion due to the varying length of time in between operations. It is possible the second occurrence of a similar surgical procedure may seem less painful as an effect of &#x2018;learned experience&#x2019;. Future work should continue with larger, prospective, and randomized control trials.</p>
+</sec>
+<sec id="s0007">
+<title>Conclusion</title>
+<p>These provisional data suggest that PRP may provide some degree of STSG donor site pain relief. By reducing donor site pain, PRP may also have the potential to reduce analgesic usage post-operatively and shorten hospital stay. We look forward to further works that might confirm or refute these initial findings.</p>
+</sec>
+<sec id="s0008">
+<title>Conflict of interest and funding</title>
+<p>The authors declare no conflict of interest or having received any funding or benefits from industry to conduct this study.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Isaac</surname> <given-names>AL</given-names></string-name>, <string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name></person-group>. <article-title>Negative Pressure Wound Therapy and Other New Therapies for Diabetic Foot Ulceration: The Current State of Play</article-title>. <source>Med Clin North Am</source>. <year>2013</year>; <volume>97</volume>: <fpage>899</fpage>&#x2013;<lpage>909</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Margolis</surname> <given-names>DJ</given-names></string-name>, <string-name><surname>Kantor</surname> <given-names>J</given-names></string-name>, <string-name><surname>Santanna</surname> <given-names>J</given-names></string-name>, <string-name><surname>Strom</surname> <given-names>BL</given-names></string-name>, <string-name><surname>Berlin</surname> <given-names>JA</given-names></string-name></person-group>. <article-title>Effectiveness of platelet releasate for the treatment of diabetic neuropathic foot ulcers</article-title>. <source>Diabetes Care</source>. <year>2001</year>; <volume>24</volume>: <fpage>483</fpage>&#x2013;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Marx</surname> <given-names>RE</given-names></string-name>, <string-name><surname>Carlson</surname> <given-names>ER</given-names></string-name>, <string-name><surname>Eichstaedt</surname> <given-names>RM</given-names></string-name>, <string-name><surname>Schimmele</surname> <given-names>SR</given-names></string-name>, <string-name><surname>Strauss</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Georgeff</surname> <given-names>KR</given-names></string-name></person-group>. <article-title>Platelet-rich plasma: Growth factor enhancement for bone grafts</article-title>. <source>Oral Surg Oral Med Oral Pathol Oral Radiol Endod</source>. <year>1998</year>; <volume>85</volume>: <fpage>638</fpage>&#x2013;<lpage>46</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Man</surname> <given-names>D</given-names></string-name>, <string-name><surname>Plosker</surname> <given-names>H</given-names></string-name>, <string-name><surname>Winland-Brown</surname> <given-names>JE</given-names></string-name></person-group>. <article-title>The use of autologous platelet-rich plasma (platelet gel) and autologous platelet-poor plasma (fibrin glue) in cosmetic surgery</article-title>. <source>Plast Reconstr Surg</source>. <year>2001</year>; <volume>107</volume>: <fpage>229</fpage>-<lpage>37</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hee</surname> <given-names>HT</given-names></string-name>, <string-name><surname>Majd</surname> <given-names>ME</given-names></string-name>, <string-name><surname>Holt</surname> <given-names>RT</given-names></string-name>, <string-name><surname>Myers</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Do autologous growth factors enhance transforaminal lumbar interbody fusion?</article-title> <source>Eur Spine J</source>. <year>2003</year>; <volume>12</volume>: <fpage>400</fpage>&#x2013;<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kakudo</surname> <given-names>N</given-names></string-name>, <string-name><surname>Minakata</surname> <given-names>T</given-names></string-name>, <string-name><surname>Mitsui</surname> <given-names>T</given-names></string-name>, <string-name><surname>Kushida</surname> <given-names>S</given-names></string-name>, <string-name><surname>Notodihardjo</surname> <given-names>FZ</given-names></string-name>, <string-name><surname>Kusumoto</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Proliferation-promoting effect of platelet-rich plasma on human adipose-derived stem cells and human dermal fibroblasts</article-title>. <source>Plast Reconstr Surg</source>. <year>2008</year>; <volume>122</volume>: <fpage>1352</fpage>&#x2013;<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kazakos</surname> <given-names>K</given-names></string-name>, <string-name><surname>Lyras</surname> <given-names>DN</given-names></string-name>, <string-name><surname>Verettas</surname> <given-names>D</given-names></string-name>, <string-name><surname>Tilkeridis</surname> <given-names>K</given-names></string-name>, <string-name><surname>Tryfonidis</surname> <given-names>M</given-names></string-name></person-group>. <article-title>The use of autologous PRP gel as an aid in the management of acute trauma wounds</article-title>. <source>Injury</source>. <year>2009</year>; <volume>40</volume>: <fpage>801</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Kushida</surname> <given-names>S</given-names></string-name>, <string-name><surname>Kakudo</surname> <given-names>N</given-names></string-name>, <string-name><surname>Morimoto</surname> <given-names>N</given-names></string-name>, <string-name><surname>Hara</surname> <given-names>T</given-names></string-name>, <string-name><surname>Ogawa</surname> <given-names>T</given-names></string-name>, <string-name><surname>Mitsui</surname> <given-names>T</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Platelet and growth factor concentrations in activated platelet-rich plasma: a comparison of seven commercial separation systems</article-title>. <source>J Artif Organs</source>. <publisher-name>Springer</publisher-name>; <year>2014</year>, <month>Apr</month> <day>20</day>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Lavery</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Harkless</surname> <given-names>LB</given-names></string-name>, <string-name><surname>Van Houtum</surname> <given-names>WH</given-names></string-name></person-group>. <article-title>Amputation and reamputation of the diabetic foot</article-title>. <source>J Am Podiatr Med Assoc</source>. <year>1997</year>; <volume>87</volume>: <fpage>255</fpage>&#x2013;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Harkless</surname> <given-names>LB</given-names></string-name></person-group>. <article-title>Outcomes of preventative care in a diabetic foot specialty clinic</article-title>. <source>J Foot Ankle Surg</source>. <year>1998</year>; <volume>37</volume>: <fpage>460</fpage>&#x2013;<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mills</surname> <suffix>Sr</suffix> <given-names>JL</given-names></string-name>, <string-name><surname>Conte</surname> <given-names>MS</given-names></string-name>, <string-name><surname>Armstrong</surname> <given-names>D</given-names></string-name>, <string-name><surname>Pomposelli</surname> <given-names>F</given-names></string-name>, <string-name><surname>Schanzer</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sidawy</surname> <given-names>AN</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>The Society of Vasulcar Surgery Lower Extremity Threatened Limb Classification System: Risk stratification based on Wound, Ischemia and foot Infection (WIfI)</article-title>. <source>J Vasc Surg</source>. <year>2014</year>; <volume>59</volume>: <fpage>220</fpage>&#x2013;<lpage>34</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rose</surname> <given-names>JF</given-names></string-name>, <string-name><surname>Giovinco</surname> <given-names>N</given-names></string-name>, <string-name><surname>Mills</surname> <given-names>JL</given-names></string-name>, <string-name><surname>Najafi</surname> <given-names>B</given-names></string-name>, <string-name><surname>Pappalardo</surname> <given-names>J</given-names></string-name>, <string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name></person-group>. <article-title>Split-thickness skin grafting the high-risk diabetic foot</article-title>. <source>J Vasc Surg</source>. <year>2014</year>; <volume>59</volume>: <fpage>1657</fpage>-<lpage>63</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ramanujam</surname> <given-names>CL</given-names></string-name>, <string-name><surname>Han</surname> <given-names>D</given-names></string-name>, <string-name><surname>Fowler</surname> <given-names>S</given-names></string-name>, <string-name><surname>Kilpadi</surname> <given-names>K</given-names></string-name>, <string-name><surname>Zgonis</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Impact of diabetes and comorbidities on split-thickness skin grafts for foot wounds</article-title>. <source>J Am Podiatr Med Assoc</source>. <year>2013</year>; <volume>103</volume>: <fpage>223</fpage>&#x2013;<lpage>32</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kakudo</surname> <given-names>N</given-names></string-name>, <string-name><surname>Kushida</surname> <given-names>S</given-names></string-name>, <string-name><surname>Minakata</surname> <given-names>T</given-names></string-name>, <string-name><surname>Suzuki</surname> <given-names>K</given-names></string-name>, <string-name><surname>Kusumoto</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Platelet-rich plasma promotes epithelialization and angiogenesis in a splitthickness skin graft donor site</article-title>. <source>Med Mol Morphol</source>. <year>2011</year>; <volume>44</volume>: <fpage>233</fpage>&#x2013;<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gardner</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Demetrakopoulos</surname> <given-names>D</given-names></string-name>, <string-name><surname>Klepchick</surname> <given-names>PR</given-names></string-name>, <string-name><surname>Mooar</surname> <given-names>PA</given-names></string-name></person-group>. <article-title>The efficacy of autologous platelet gel in pain control and blood loss in total knee arthroplasty. An analysis of the haemoglobin, narcotic requirement and range of motion</article-title>. <source>Int Orthop</source> <year>2007</year>; <volume>31</volume>: <fpage>309</fpage>&#x2013;<lpage>13</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Karlsson</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lindgren</surname> <given-names>M</given-names></string-name>, <string-name><surname>Jarnhed-Andersson</surname> <given-names>I</given-names></string-name>, <string-name><surname>Tarpila</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Dressing the split-thickness skin graft donor site: a randomized clinical trial</article-title>. <source>Adv Skin Wound Care</source>. <year>2014</year>; <volume>27</volume>: <fpage>20</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Uraloglu</surname> <given-names>M</given-names></string-name>, <string-name><surname>Livaoglu</surname> <given-names>M</given-names></string-name>, <string-name><surname>Agdogan</surname> <given-names>O</given-names></string-name>, <string-name><surname>Mungan</surname> <given-names>S</given-names></string-name>, <string-name><surname>Alhan</surname> <given-names>E</given-names></string-name>, <string-name><surname>Karacal</surname> <given-names>N</given-names></string-name></person-group>. <article-title>An evaluation of five different dressing materials on split-thickness skin graft donor site and full-thickness cutaneous wounds: an experimental study</article-title>. <source>Int Wound J</source>. <year>2014</year>; <volume>11</volume>: <fpage>85</fpage>&#x2013;<lpage>92</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chuangsuwanich</surname> <given-names>A</given-names></string-name>, <string-name><surname>Arunakul</surname> <given-names>S</given-names></string-name>, <string-name><surname>Kamnerdnakta</surname> <given-names>S</given-names></string-name></person-group>. <article-title>The efficacy of combined herbal extracts gel in reducing scar development at a split-thickness skin graft donor site</article-title>. <source>Aesthetic Plast Surg</source>. <year>2013</year>; <volume>37</volume>: <fpage>770</fpage>&#x2013;<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lairet</surname> <given-names>KF</given-names></string-name>, <string-name><surname>Baer</surname> <given-names>D</given-names></string-name>, <string-name><surname>Leas</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Renz</surname> <given-names>EM</given-names></string-name>, <string-name><surname>Cancio</surname> <given-names>LC</given-names></string-name></person-group>. <article-title>Evaluation of an Oxygen-Diffusion Dressing for Accelerated Healing of Donor-Site Wounds</article-title>. <source>J Burn Care Res</source>. <year>2014</year>; <volume>35</volume>: <fpage>214</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Blome-Eberwein</surname> <given-names>S</given-names></string-name>, <string-name><surname>Abboud</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lozano</surname> <given-names>DD</given-names></string-name>, <string-name><surname>Sharma</surname> <given-names>R</given-names></string-name>, <string-name><surname>Eid</surname> <given-names>S</given-names></string-name>, <string-name><surname>Gogal</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Effect of subcutaneous epinephrine/saline/local anesthetic versus saline-only injection on split-thickness skin graft donor site perfusion, healing, and pain</article-title>. <source>J Burn Care Res</source>. <year>2013</year>; <volume>34</volume>: <fpage>e80</fpage>&#x2013;<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Danielsen</surname> <given-names>P</given-names></string-name>, <string-name><surname>J&#x00F8;rgensen</surname> <given-names>B</given-names></string-name>, <string-name><surname>Karlsmark</surname> <given-names>T</given-names></string-name>, <string-name><surname>Jorgensen</surname> <given-names>LN</given-names></string-name>, <string-name><surname>&#x00C5;gren</surname> <given-names>MS</given-names></string-name></person-group>. <article-title>Effect of Topical Autologous Platelet-Rich Fibrin versus No Intervention on Epithelialization of Donor Sites and Meshed Split-Thickness Skin Autografts: A Randomized Clinical Trial</article-title>. <source>Plast Reconstr Surg</source>. <year>2008</year>; <volume>122</volume>: <fpage>1431</fpage>-<lpage>40</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Carter</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Fylling</surname> <given-names>CP</given-names></string-name>, <string-name><surname>Parnell</surname> <given-names>LKS</given-names></string-name></person-group>. <article-title>Use of platelet rich plasma gel on wound healing: a systematic review and meta-analysis</article-title>. <source>Eplasty</source>. <year>2011</year>; <volume>11</volume>: <fpage>e38</fpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dougherty</surname> <given-names>EJ</given-names></string-name></person-group>. <article-title>An evidence-based model comparing the cost-effectiveness of platelet-rich plasma gel to alternative therapies for patients with nonhealing diabetic foot ulcers</article-title>. <source>Adv Skin Wound Care</source>. <year>2008</year>; <volume>21</volume>: <fpage>568</fpage>&#x2013;<lpage>75</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

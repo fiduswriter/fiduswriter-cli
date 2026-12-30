@@ -1,0 +1,880 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21465-100043-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Research/Review Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>A Web-based Telemedicine System for Low-Resource Settings Thirteen Years On: insights from referrers and specialists</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Victor</surname>
+<given-names initials="P.">Patterson</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Richard</surname>
+<given-names initials="W.">Wootton</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<aff id="aff0001">1 Synapse Teleneurology Ltd, Belfast, UK</aff>
+<aff id="aff0002">2 Queen&#8217;s University, Belfast, UK</aff>
+<aff id="aff0003">3 Norwegian Centre for Integrated Care and Telemedicine, University Hospital of North Norway, Troms&#248;, Norway</aff>
+<aff id="aff0004">4 Faculty of Health Sciences, University of Troms&#248;, Troms&#248;, Norway</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Summary</title>
+<p>One way to tackle health inequalities in resource-poor countries is to establish links between doctors and health professionals there and specialists elsewhere using web-based telemedicine. One such system run by the Swinfen Charitable Trust has been in existence for 13 years, an unusually long time for such systems. We carried out a survey of referrers and specialists over six months to gain some insights into whether this system might be improved. During the study period, a total of 111 cases were referred from 35 different practitioners, of whom 24&#37; were not doctors. Survey replies were received concerning 67 cases, a response rate of 61&#37;. Eighty-seven per cent of the responding referrers found the telemedicine advice useful, and 78&#37; were able to follow the advice provided. As a result of the advice received, the diagnosis was changed in 22&#37; of cases and confirmed in a further 18&#37;. Patient management was changed in 33&#37;. There was no substantial difference between doctors and non-doctors. During the study period, the 111 cases were responded to by 148 specialists, from whom 108 replies to the questionnaire were received, a response rate of 73&#37;. About half of the specialists (47&#37;) felt that their advice had improved the management of the patient. There were 62 cases where it was possible to match up the opinions of the referrer and the consultants about the value of a specific teleconsultation. In 34 cases (55&#37;) the referrers and specialist agreed about the value. However, in 28 cases (45&#37;) they did not: specialists markedly underestimated the value of a consultation compared to referrers. Both referrers and specialist were extremely positive about the system which appears to be working well. Minor changes such as a clearer referral template and an improved web interface for specialists may improve it.</p>
+</abstract>
+<counts>
+<fig-count count="1"/>
+<table-count count="9"/>
+<ref-count count="10"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Telemedicine systems have been employed in low-resource settings for about 20 years, but those which have stood the test of time are unusual. The system set up by the Swinfen Charitable Trust in 1999 is one such; it provides medical advice to doctors and other health professionals in low-resource countries using a network of specialists from around the world. We have surveyed its referrers and specialists to investigate whether there is scope for improvement.</p>
+<p>Formal evidence supporting the value of such systems is still rather weak.[<xref ref-type="bibr" rid="cit0001">1</xref>] In particular, quantitative data about patient outcomes is limited. This is probably not due to a lack of interest from the research community, but because of the serious practical difficulties surrounding the follow-up of patients in low-resource settings. It is not uncommon, for example, for patients to present at rural facilities, have their treatment initiated (with or without telemedicine advice) and then to simply vanish from the health care system.</p>
+<p>In the context of telemedicine in low-resource settings, there have been few studies of user satisfaction. Indeed, there only appears to have been one study of patient satisfaction[<xref ref-type="bibr" rid="cit0002">2</xref>], which contrasts with the situation in the industrialised world, where patient satisfaction with telemedicine has been much studied.[<xref ref-type="bibr" rid="cit0003">3</xref>] In these latter studies, as in that of Heinzelmann <italic>et al</italic>.[<xref ref-type="bibr" rid="cit0002">2</xref>], the majority of patients report general satisfaction with telemedicine.</p>
+<p>Much of the information about the value of telemedicine in low-resource settings has been obtained from surveys of the referring doctors involved. Zolfo <italic>et al</italic>. surveyed user satisfaction with the HIV/AIDS support network operated by the Institute of Tropical Medicine in Antwerp.[<xref ref-type="bibr" rid="cit0004">4</xref>] Users reported that the telemedicine service had influenced the management of the patients in 90&#37; of the cases and that the advice had been beneficial for several reasons, particularly for establishing the diagnosis (52&#37;).[<xref ref-type="bibr" rid="cit0005">5</xref>]</p>
+<p>Wootton <italic>et al</italic>. surveyed referring doctors using the Swinfen telemedicine network in 2003. The results indicated that the advice provided was used by 93&#37; of the respondents, and 79&#37; found it helpful. Over half (53&#37;) of all respondents indicated that the advice provided changed the management of the patient.[<xref ref-type="bibr" rid="cit0006">6</xref>]</p>
+<p>There appear to have been few other published reports of the opinions of users of telemedicine networks in low-resource settings and almost nothing is known about the views of the specialists who provide advice in these networks. The opinions of a neurologist who dealt with neurology referrals by email were recorded in two separate situations [<xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0008">8</xref>] The present study was therefore conducted to obtain the views of both referrers and specialists in a longstanding telemedicine network.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>We surveyed the doctors and other health professionals who had referred cases through the web-based messaging system during a six-month period starting in June 2012. A short survey was sent by email, asking nine questions about the value of each teleconsultation (see Appendix).</p>
+<p>In addition, the specialists who had responded to each case were sent a similar short survey by email, asking ten questions about the value of the particular teleconsultation (see Appendix).</p>
+<p>The surveys were sent approximately 10 days after the initial referral, to allow time for the referring doctor to consider the advice provided and to implement it if appropriate.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>During the study period, a total of 111 cases were referred from 35 different referrers. The median interval between the initial referral and the surveys being sent to referrers was 11 days. Replies were received concerning 67 cases, a response rate of 61&#37;. The responses were from 25 different referrers who came from 15 different countries (<xref ref-type="fig" rid="f0001">Figure 1</xref>).</p>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title>Referring countries. Black shading &#60;10 referrals; Dark grey 5-9 referrals; Light grey &#60;5 referrals (map courtesy of <ext-link ext-link-type="uri" xlink:href="http://Aneki.com">Aneki.com</ext-link>, see <ext-link ext-link-type="uri" xlink:href="http://www.aneki.com/map.php">http://www.aneki.com/map.php</ext-link>).</title></caption>
+<graphic xlink:href="21465-100043-1-ED_F0001.jpg"/>
+</fig>
+<p>The median interval between the initial referral and the surveys being sent to the specialists was 10 days. The 111 cases were responded to by 148 specialists from whom 108 replies to the questionnaire were received, a response rate of 73&#37;. These responses concerned 88 cases and came from 54 individual specialists from nine different countries (<xref ref-type="table" rid="t0001">Table 1</xref>). The main area of expertise of the responding specialists is shown in <xref ref-type="table" rid="t0002">Table 2</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Country of origin of the specialist replies</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="center"><bold>Number</bold></td>
+</tr>
+<tr>
+<td align="left">Australia</td>
+<td align="center">10</td>
+</tr>
+<tr>
+<td align="left">Austria</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left">Bangladesh</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">Canada</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="left">Germany</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left">Ireland</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left">New Zealand</td>
+<td align="center">6</td>
+</tr>
+<tr>
+<td align="left">UK</td>
+<td align="center">52</td>
+</tr>
+<tr>
+<td align="left">USA</td>
+<td align="center">27</td>
+</tr>
+<tr>
+<td align="left"><italic>Total</italic></td>
+<td align="center"><italic>108</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Main area of expertise of the responding specialists</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="center"><bold>Number</bold></td>
+<td align="center"></td>
+<td align="center"><bold>Number</bold></td>
+</tr>
+<tr>
+<td align="left">Paediatrics</td>
+<td align="center">37</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Cardiology</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Dermatology</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Endocrinology</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Gastroenterology</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">General</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Neonatal</td>
+<td align="center">8</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Neurology</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Neurosurgery</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Oncology</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Orthopaedics</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Radiology</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Renal</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Respiratory</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Surgery</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left">Medical specialties</td>
+<td align="center">35</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Dermatology</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Endocrinology</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Gastroenterology</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Genetics</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Haematology</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Infectious diseases</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Neurology</td>
+<td align="center">8</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Oncology</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Renal</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Respiratory</td>
+<td align="center">6</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Tropical diseases</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">Surgery</td>
+<td align="center">22</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">ENT</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Oncology</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Ophthalmic</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Orthopaedics</td>
+<td align="center">11</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Plastic</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Urology</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left">Radiology</td>
+<td align="center">7</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">General</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Neuroradiology</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="left">Pathology</td>
+<td align="center">4</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Haematology</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td align="left">Obstetrics/gynaecology</td>
+<td align="center">3</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">General</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Oncology</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Ultrasound</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left"><italic>Total</italic></td>
+<td align="center"><italic>108</italic></td>
+<td align="center"></td>
+<td align="center"><italic>108</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<sec id="s0004">
+<title>Referrers</title>
+<p>Eighty-seven per cent of the responding referrers found the telemedicine advice useful, and 78&#37; were able to follow the advice provided, see <xref ref-type="table" rid="t0003">Table 3</xref>. The advice could not be followed in 16&#37; of cases; three-quarters of those who gave a reason said that the necessary tests or procedures were not available locally.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Response to referrers&#39; yes/no questions (67 replies)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="center"><bold>Yes (&#37;)</bold></td>
+<td align="center"><bold>No (&#37;)</bold></td>
+</tr>
+<tr>
+<td align="left">Were you able to follow the advice given?</td>
+<td align="center">78</td>
+<td align="center">16</td>
+</tr>
+<tr>
+<td align="left">Did you find the advice helpful?</td>
+<td align="center">87</td>
+<td align="center">6</td>
+</tr>
+<tr>
+<td align="left">Was there any educational benefit to you in the reply?</td>
+<td align="center">75</td>
+<td align="center">16</td>
+</tr>
+<tr>
+<td align="left">Was there any cost-saving resulting from this consultation?</td>
+<td align="center">46</td>
+<td align="center">30</td>
+</tr>
+<tr>
+<td align="left">Is the patient likely to be available for follow-up in 6 months time?</td>
+<td align="center">60</td>
+<td align="center">10</td>
+</tr>
+<tr>
+<td align="left">Would you be happy to use the service again?</td>
+<td align="center">88</td>
+<td align="center">0</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>As a result of the advice received by email, the diagnosis was changed in 22&#37; of cases and confirmed in a further 18&#37;. Patient management was changed in 33&#37;.</p>
+<p>Most of the referrers who responded were doctors (76&#37;), but some were non-doctors (24&#37;), i.e. nurses or physiotherapists. A separate analysis of the doctors&#8217; and non-doctors&#8217; responses to these questions showed no substantial differences.</p>
+<p>Thirty-six referrers replied to the question, &#8220;What is the outcome for the patient?&#8221;; 44&#37; felt there was improvement, 56&#37; that they were the same and none felt that they were worse.</p>
+<p>The majority of free-text responses about the case specifically or the service generally were positive comments (91&#37;). The free text responses are summarised in <xref ref-type="table" rid="t0004">Table 4</xref>.</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4.</label>
+<caption><title>Referrers&#39; free text comments (total no of replies, 35)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="center"><bold>Number</bold></td>
+</tr>
+<tr>
+<td align="left">Positive comments</td>
+<td align="center">32</td>
+</tr>
+<tr>
+<td align="left">Difficulty in uploading Dicom images</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left">Possibility of another opinion if the first one misses the point</td>
+<td align="center">1</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>According to the referrers, approximately half of the teleconsultations produced cost-savings. The cost-saving resulting from the consultations accrued to the patient and their family in 27 instances (59&#37;), to the hospital or clinic in 10 (22&#37;) and to both in seven (15&#37;). Details are shown in <xref ref-type="table" rid="t0005">Table 5</xref>.</p>
+<table-wrap id="t0005" orientation="portrait">
+<label>Table 5.</label>
+<caption><title>Savings made as a result of consultations (total no of replies, 22)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="center"><bold>Number</bold></td>
+</tr>
+<tr>
+<td align="left">Fewer doctor visits</td>
+<td align="center">8</td>
+</tr>
+<tr>
+<td align="left">Saved in-country travel</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="left">Saved international travel</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td align="left">Avoided investigations</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td align="left">Avoided surgery</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">Fewer drugs needed</td>
+<td align="center">1</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0005">
+<title>Specialists</title>
+<p>About half of the specialists (47&#37;) felt that their advice had improved the management of the patient. (<xref ref-type="table" rid="t0006">Table 6</xref>).</p>
+<table-wrap id="t0006" orientation="portrait">
+<label>Table 6.</label>
+<caption><title>Specialists&#8217; responses to yes/no questions (total no of replies, 108)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="center"><bold>Yes (&#37;)</bold></td>
+<td align="center"><bold>No (&#37;)</bold></td>
+</tr>
+<tr>
+<td align="left">Was the information supplied by the referrer (including any images) adequate?</td>
+<td align="center">70</td>
+<td align="center">30</td>
+</tr>
+<tr>
+<td align="left">Was the question asked by the referrer clear?</td>
+<td align="center">92</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td align="left">Was it difficult to find the time required to answer this case?</td>
+<td align="center">6</td>
+<td align="center">95</td>
+</tr>
+<tr>
+<td align="left">Do you think the advice you provided will improve the management of this patient?</td>
+<td align="center">47</td>
+<td align="center">9</td>
+</tr>
+<tr>
+<td align="left">Would you like to receive follow-up information about this patient?</td>
+<td align="center">83</td>
+<td align="center">16</td>
+</tr>
+<tr>
+<td align="left">Do you have any concerns about the telemedicine process? (e.g. liability, data security)</td>
+<td align="center">19</td>
+<td align="center">81</td>
+</tr>
+<tr>
+<td align="left">Did the consultation have any value for you personally?</td>
+<td align="center">31</td>
+<td align="center">65</td>
+</tr>
+<tr>
+<td align="left">Are you happy to provide more consultations for the SCT in the future?</td>
+<td align="center">95</td>
+<td align="center">0</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>About one-third of responding consultants (30&#37;) thought that the referral information was not adequate, mostly because of a lack of relevant clinical information or imaging results (<xref ref-type="table" rid="t0007">Table 7</xref>). When analysed separately for radiologists (n&#61;10) and clinicians (n&#61;96) there was no difference in the adequacy of the information supplied.</p>
+<table-wrap id="t0007" orientation="portrait">
+<label>Table 7.</label>
+<caption><title>Reasons for the specialists feeling that the referral information was inadequate (total no of replies, 35)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="center"><bold>Number</bold></td>
+</tr>
+<tr>
+<td align="left">Inadequate clinical information</td>
+<td align="center">17</td>
+</tr>
+<tr>
+<td align="left">Inadequate images or test results</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td align="left">Lack of information about referrer&#39;s local circumstances</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td align="left">Difficulty viewing attached images or documents</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left">Case too complicated for the system</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left">Case records mixed-up</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">Uncertainty about referrer&#39;s English</td>
+<td align="center">1</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The majority of free-text responses about the case specifically or the service generally were positive comments (60&#37;). The free text responses are summarised in <xref ref-type="table" rid="t0008">Table 8</xref>.</p>
+<table-wrap id="t0008" orientation="portrait">
+<label>Table 8.</label>
+<caption><title>Specialists&#8217; free text responses (total no of replies, 57)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="center"><bold>Number</bold></td>
+</tr>
+<tr>
+<td align="left">Supportive and complimentary</td>
+<td align="center">34</td>
+</tr>
+<tr>
+<td align="left">More feedback</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="left">Information on local services and specialists</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td align="left">Better referrals</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td align="left">Produce annual report</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left">Liability and disclaimer</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td align="left">Second opinion abuse</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">Develop private practice</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">Concern about misunderstanding due to poor English</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">Referrers should obtain consent to use photos for teaching</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">Develop a chronic illness system</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td align="left">Develop a phone app</td>
+<td align="center">1</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>There were 62 cases where it was possible to match up the opinions of the referrer and the consultants about the value of a specific teleconsultation. In 34 cases (55&#37;) the referrers and specialist agreed about the value. However, in 28 cases (45&#37;) they did not: specialists markedly underestimated the value of a consultation compared to referrers, as shown in <xref ref-type="table" rid="t0009">Table 9</xref>. Also in 17 of these shared cases the specialists judged the information inadequate, yet the referrers found the specialist&#8217;s advice helpful in 76&#37; of them. Furthermore it changed diagnosis in 29&#37; and management in 35&#37; of these cases.</p>
+<table-wrap id="t0009" orientation="portrait">
+<label>Table 9.</label>
+<caption><title>Opinions of the referrers and specialists about the value of individual teleconsultations (responses to the question: Was the advice useful?). The values shown are based on 62 cases for which both referrer and specialist opinions were available</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td colspan="2"><bold>Referrers</bold></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center"><bold>yes</bold></td>
+<td align="center"><bold>no</bold></td>
+</tr>
+<tr>
+<td align="left"><bold>Specialists</bold></td>
+<td align="center"><bold>yes</bold></td>
+<td align="center">29</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"><bold>no</bold></td>
+<td align="center">28</td>
+<td align="center">5</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+</sec>
+<sec id="s0006">
+<title>Discussion</title>
+<p>The tone of the responses from both the referrers to the system and the replying specialists was overwhelmingly positive and supportive to this telemedicine network. Responders were unanimous in wishing to use the system again (referrers) or continuing to provide expert advice (specialists). The free text comments were also very supportive - many specialists were pleased to have this opportunity to assist colleagues in resource-constrained settings and referrers felt supported by having someone to call on easily for advice. There is therefore a mutual beneficence in the system. This confirms the findings the of previous survey[<xref ref-type="bibr" rid="cit0006">6</xref>] and the reports of others.[<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0005">5</xref>]</p>
+<p>Over the last few years the system has begun to take referrals from other health professionals who are responsible for patients in remote areas, e.g. nurses, physiotherapists and health workers. A separate analysis of the responses from the latter did not show much difference from the responses of the doctors. This is important, because if the medical needs of people in the developing world are to be improved then health professionals other than doctors will have to play a major role.</p>
+<p>There is clear evidence of perceived benefit to patients as a result of this telemedicine system. Referrers thought that about a quarter of patients were better after the consultation and that the consultation helped over 90&#37;. This accords with the rather limited information available from patient follow-up in Papua New Guinea.[<xref ref-type="bibr" rid="cit0009">9</xref>] Diagnosis was changed in 22&#37; of referred cases and patient management in 33&#37;, which would be considered as excellent outcomes for face-to-face consultations in the industrialised world. Even where the consultation did not change diagnosis or management, referrers felt that it was beneficial to them in 31 of 36 cases (86&#37;). Interestingly specialists markedly underestimated the benefit of their consultations as shown in <xref ref-type="table" rid="t0009">Table 9</xref>. This has been noted previously in a study of email teleneurology.[<xref ref-type="bibr" rid="cit0007">7</xref>] The likely explanation is that referrers feel considerably empowered by specialist advice even though the specialists do not think that they offered anything new.</p>
+<p>There was little change in these figures from the previous study of this network in 2004 [<xref ref-type="bibr" rid="cit0006">6</xref>] when 79&#37; of referrers thought that the advice was helpful and it changed management in 53&#37;.</p>
+<p>The responders also reported clear benefits in terms of cost savings, particularly to the patients. Reduced need for travel, further medical consultations and investigations implies good diagnosis and clear management, which can be done using telemedicine.</p>
+<p>Educational benefits accrued to 82&#37; of referrers and 33&#37; of specialists. One surprising finding concerned the potential for follow-up: while it had been assumed that follow-up of patients referred to this network would be difficult, 60&#37; of referrers felt the patient would be available for review in six months time. This is particularly relevant as it was the overwhelming wish of specialists to have more follow-up information on the patients they gave an opinion on.</p>
+<p>The main problem highlighted in the survey of specialists was that the information provided by the referrer was inadequate to provide an opinion in 30&#37; of referrals due to a lack of either proper clinical information or test results. At present the referrer enters the referral details in free text, and it may be that a more structured clinical proforma might improve this. Poor quality images were identified as a problem in 7 of the 35 cases where the referral information was inadequate. The quality of the photographs taken by doctors in the field remains a problem for telemedicine networks.[<xref ref-type="bibr" rid="cit0010">10</xref>] Otherwise, there were relatively few technical difficulties with the use of the secure web platform. Information about the local circumstances of each referrer was available on the system, but perhaps not displayed prominently enough.</p>
+<p>The other issue raised by about one-fifth of the specialists was concern about their legal liability in providing these remote consultations. In general the bulk of the liability will rest with the referrer, but this is not an area of certainty and there will be variations both between and within countries in how liability for specialists dealing with remote consultations is handled by the providers of medical insurance. Happily there continues to be an absence of case law on this topic.</p>
+<p>The present study had certain limitations. Although the response rate to the survey was high, as judged by response rates in postal surveys, it was not 100&#37;, and we have no information about the views of non-responders. A central weakness is that referring doctors who have used the service are almost bound to say positive things about it. In future, we would be interested in knowing the opinions of potential referring doctors who have not used the service.</p>
+<p>The Swinfen telemedicine system is one of the longest running of such systems[<xref ref-type="bibr" rid="cit0001">1</xref>] and is clearly working well. Two factors emerge from this study which might explain this. One is the clear benefit to patients and another is the mutual beneficence to referrers and specialists, where the former have easy access to expert medical advice and the latter have the opportunity to help colleagues in the developing world without leaving their offices. Another feature is the distinctly light touch with which the telemedicine work is coordinated; this makes using the system remarkably simple for referrers and specialists, and for the latter offers a stark contrast to their often bureaucratic day-to-day work in hospitals and universities. This study highlights some minor areas which are potentially remediable: a better information template, a clearer web interface for specialists and the opportunity for follow-up information.</p>
+<p>When systems are not broken they do not need to be fixed. The small changes suggested by the present study should not affect this system&#8217;s continued operation.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>We are grateful to Lord and Lady Swinfen, who run the charity responsible for the telemedicine network on a day-to-day basis, for permission to conduct the survey, and to all the referrers and specialists who responded to our questionnaires.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>[1]</label><mixed-citation publication-type="journal"><string-name><surname>Wootton</surname> <given-names>R</given-names></string-name>, <string-name><surname>Geissbuhler</surname> <given-names>A</given-names></string-name>, <string-name><surname>Jethwani</surname> <given-names>K</given-names></string-name>, <string-name><surname>Kovarik</surname> <given-names>C</given-names></string-name>, <string-name><surname>Person</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Vladzymyrskyy</surname> <given-names>A</given-names></string-name>, <string-name><surname>Zanaboni</surname> <given-names>P</given-names></string-name>, <string-name><surname>Zolfo</surname> <given-names>M</given-names></string-name>. <article-title>Long-running telemedicine networks delivering humanitarian services: experience, performance and scientific output</article-title>. <source>Bull World Health Organ</source> <year>2012</year>; <volume>90</volume>(<issue>5</issue>): <fpage>341</fpage>&#8211;<lpage>347D</lpage></mixed-citation></ref>
+<ref id="cit0002"><label>[2]</label><mixed-citation publication-type="journal"><string-name><surname>Heinzelman</surname> <given-names>PJ</given-names></string-name>, <string-name><surname>Jacques</surname> <given-names>G</given-names></string-name>, <string-name><surname>Kvedar</surname> <given-names>JC</given-names></string-name>. <article-title>Telemedicine by email in remote Cambodia</article-title>. <source>J Telemed Telecare</source> <year>2005</year>; <volume>11</volume> (<supplement>Suppl. 2</supplement>): <fpage>44</fpage>&#8211;<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0003"><label>[3]</label><mixed-citation publication-type="journal"><string-name><surname>Whitten</surname> <given-names>P</given-names></string-name>, <string-name><surname>Love</surname> <given-names>B</given-names></string-name>. <article-title>Patient and provider satisfaction with the use of telemedicine: overview and rationale for cautious enthusiasm</article-title>. <source>J Postgrad Med</source>. <year>2005</year> <month>Oct-Dec</month>;<volume>51</volume>(<issue>4</issue>):<fpage>294</fpage>&#8211;<lpage>300</lpage></mixed-citation></ref>
+<ref id="cit0004"><label>[4]</label><mixed-citation publication-type="journal"><string-name><surname>Zolfo</surname> <given-names>M</given-names></string-name>, <string-name><surname>Bateganya</surname> <given-names>MH</given-names></string-name>, <string-name><surname>Adetifa</surname> <given-names>IM</given-names></string-name>, <string-name><surname>Colebunders</surname> <given-names>R</given-names></string-name>, <string-name><surname>Lynen</surname> <given-names>L</given-names></string-name>. <article-title>A telemedicine service for HIV/AIDS physicians working in developing countries</article-title>. <source>J Telemed Telecare</source>. <year>2011</year>;<volume>17</volume>(<issue>2</issue>):<fpage>65</fpage>&#8211;<lpage>70</lpage></mixed-citation></ref>
+<ref id="cit0005"><label>[5]</label><mixed-citation publication-type="journal"><string-name><surname>Zolfo</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lorent</surname> <given-names>N</given-names></string-name>, <string-name><surname>Bateganya</surname> <given-names>M</given-names></string-name>, <string-name><surname>Kiyan</surname> <given-names>C</given-names></string-name>, <string-name><surname>Lequarr&#233;</surname> <given-names>F</given-names></string-name>, <string-name><surname>Koole</surname> <given-names>O</given-names></string-name>, <string-name><surname>Lynen</surname> <given-names>L</given-names></string-name>. <article-title>Telemedicine in HIV/AIDS care: a users&#39; satisfaction survey</article-title>. <source>Proceedings of Med-e-tel</source> <source>2011</source>, <fpage>6</fpage>&#8211;<lpage>8</lpage> April 2011 Luxembourg</mixed-citation></ref>
+<ref id="cit0006"><label>[6]</label><mixed-citation publication-type="journal"><string-name><surname>Wootton</surname> <given-names>R</given-names></string-name>, <string-name><surname>Youngberry</surname> <given-names>K</given-names></string-name>, <string-name><surname>Swinfen</surname> <given-names>P</given-names></string-name>, <string-name><surname>Swinfen</surname> <given-names>R</given-names></string-name>. <article-title>Prospective case review of a global e-health system for doctors in developing countries</article-title>. <source>J Telemed Telecare</source> <year>2004</year>; <volume>10</volume> (<supplement>Suppl. 1</supplement>): <fpage>94</fpage>&#8211;<lpage>6</lpage></mixed-citation></ref>
+<ref id="cit0007"><label>[7]</label><mixed-citation publication-type="journal"><string-name><surname>Patterson</surname> <given-names>V</given-names></string-name>, <string-name><surname>Hoque</surname> <given-names>F</given-names></string-name>, <string-name><surname>Vassallo</surname> <given-names>D</given-names></string-name>, <string-name><surname>Farquharson Roberts</surname> <given-names>M</given-names></string-name>, <string-name><surname>Swinfen</surname> <given-names>P</given-names></string-name>, <string-name><surname>Swinfen</surname> <given-names>R</given-names></string-name>. <article-title>Store-and-forward teleneurology in developing countries</article-title>. <source>J Telemed Telecare</source>. <year>2001</year>;<volume>7</volume>(<issue>Suppl 1</issue>):<fpage>52</fpage>&#8211;<lpage>3</lpage>. doi: 10.1258/1357633011936714.</mixed-citation></ref>
+<ref id="cit0008"><label>[8]</label><mixed-citation publication-type="journal"><string-name><surname>Patterson</surname> <given-names>V</given-names></string-name>, <string-name><surname>Swinfen</surname> <given-names>P</given-names></string-name>, <string-name><surname>Swinfen</surname> <given-names>R</given-names></string-name>, <string-name><surname>Azzo</surname> <given-names>E</given-names></string-name>, <string-name><surname>Taha</surname> <given-names>H</given-names></string-name>, <string-name><surname>Wootton</surname> <given-names>R</given-names></string-name>. <article-title>Supporting hospital doctors in the Middle East by email telemedicine: something the industrialized world can do to help</article-title>. <source>J Med Internet Res</source> <year>2007</year>; <volume>9</volume>(<issue>4</issue>): <fpage>e30</fpage></mixed-citation></ref>
+<ref id="cit0009"><label>[9]</label><mixed-citation publication-type="journal"><string-name><surname>Wootton</surname> <given-names>R</given-names></string-name>, <string-name><surname>Menzies</surname> <given-names>J</given-names></string-name>, <string-name><surname>Ferguson</surname> <given-names>P</given-names></string-name>. <article-title>Follow-up data for patients managed by store and forward telemedicine in developing countries</article-title>. <source>J Telemed Telecare</source>. <year>2009</year>; <volume>15</volume>(<issue>2</issue>): <fpage>83</fpage>&#8211;<lpage>8</lpage></mixed-citation></ref>
+<ref id="cit0010"><label>[10]</label><mixed-citation publication-type="journal"><string-name><surname>Jakowenko</surname> <given-names>J</given-names></string-name>, <string-name><surname>Wootton</surname> <given-names>R</given-names></string-name>. <article-title>An analysis of the images attached to referral messages in an email-based telemedicine system for developing countries</article-title>. <source>J Telemed Telecare</source> <year>2006</year>; <volume>12</volume> (<supplement>Suppl. 3</supplement>): <fpage>49</fpage>&#8211;<lpage>53</lpage></mixed-citation></ref>
+</ref-list>
+<app-group>
+<app>
+<label>Appendix. Questionnaires</label>
+<sec>
+<label>Referrers&#39; survey</label>
+<list id="l0001" list-type="order">
+<list-item><p>Were you able to follow the advice given?</p>
+<list id="l0002" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item>
+</list>
+<p>If NO, could you explain briefly why not ..........</p></list-item>
+<list-item><p>Did you find the advice helpful?</p>
+<list id="l0003" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item>
+</list>
+<p>If YES, did it- (tick any that apply)</p>
+<list id="l0004" list-type="bullet">
+<list-item><p>-Change your diagnosis</p></list-item>
+<list-item><p>-Change your management</p></list-item>
+<list-item><p>-Improve the patient&#39;s symptoms</p></list-item>
+<list-item><p>-Improve function</p></list-item>
+<list-item><p>-Any other reason? Please specify ..........</p></list-item>
+</list></list-item>
+<list-item><p>What is the outcome for the patient?</p>
+<list id="l0005" list-type="bullet">
+<list-item><p>-Better</p></list-item>
+<list-item><p>-Worse</p></list-item>
+<list-item><p>-The same</p></list-item>
+<list-item><p>-Don&#39;t know</p></list-item>
+</list></list-item>
+<list-item><p>Was there any educational benefit to you in the reply?</p>
+<list id="l0006" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item>
+</list></list-item>
+<list-item><p>Was there any cost-saving resulting from this consultation? (tick any that apply)</p>
+<list id="l0007" list-type="bullet">
+<list-item><p>-Yes -- saving for the patient/family</p></list-item>
+<list-item><p>-Yes -- saving for the hospital/clinic</p></list-item>
+<list-item><p>-No</p></list-item>
+<list-item><p>-Don&#39;t know</p></list-item>
+</list>
+<p>If YES, please explain briefly ..........</p></list-item>
+<list-item><p>Is the patient likely to be available for follow-up in 6 months time?</p>
+<list id="l0008" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item>
+<list-item><p>-Don&#39;t know</p></list-item>
+</list></list-item>
+<list-item><p>Please add any other comments about this case specifically ..........</p></list-item>
+<list-item><p>Would you be happy to use the service again?</p>
+<list id="l0009" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item>
+</list></list-item>
+<list-item><p>Please add any other comments about the service generally ..........</p></list-item>
+</list>
+</sec>
+<sec>
+<label>Specialists&#39; survey</label>
+<list id="l0010" list-type="order">
+<list-item><p>Was the information supplied by the referrer (including any images) adequate?</p>
+<list id="l0011" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item></list>
+<p>If NO, could you explain briefly why not ..........</p></list-item>
+<list-item><p>Was the question asked by the referrer clear?</p>
+<list id="l0012" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item>
+</list></list-item>
+<list-item><p>Was it difficult to find the time required to answer this case?</p>
+<list id="l0013" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item>
+</list></list-item>
+<list-item><p>Do you think the advice you provided will improve the management of this patient?</p>
+<list id="l0014" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item>
+<list-item><p>-Don&#39;t know</p></list-item>
+</list></list-item>
+<list-item><p>Would you like to receive follow-up information about this patient?</p>
+<list id="l0015" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item>
+</list></list-item>
+<list-item><p>Do you have any concerns about the telemedicine process? (e.g. liability, data security)</p>
+<list id="l0016" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item>
+</list>
+<p>If YES, could you explain briefly ..........</p></list-item>
+<list-item><p>Did the consultation have any value for you personally? (e.g. images that can be used for teaching [with the permission of the referrer])</p>
+<list id="l0017" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item>
+</list>
+<p>If YES, could you explain briefly ..........</p></list-item>
+<list-item><p>Please add any other comments about this case specifically ..........</p></list-item>
+<list-item><p>Are you happy to provide more consultations for the SCT in the future?</p>
+<list id="l0018" list-type="bullet">
+<list-item><p>-Yes</p></list-item>
+<list-item><p>-No</p></list-item></list>
+</list-item>
+<list-item><p>Please add any other comments about the service generally ..........</p></list-item>
+</list>
+</sec>
+</app>
+</app-group>
+</back>
+</article>

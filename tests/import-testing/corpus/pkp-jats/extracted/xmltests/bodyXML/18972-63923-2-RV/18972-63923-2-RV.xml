@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">18972-63923-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>New At-Sea Records of Pelagic Seabirds in the South Atlantic Ocean and Antarctica.</article-title>
+<alt-title>New at-sea records of pelagic seabirds.</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Orgeira</surname>
+<given-names initials="J.L">Jos&#x00E9; Luis</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Scioscia</surname>
+<given-names initials="G.">Gabriela</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004">4</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Torres</surname>
+<given-names initials="M.A.">M&#x00F3;nica Anal&#x00ED;a</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002">2</xref>
+<xref ref-type="aff" rid="aff0003">3</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dellabianca</surname>
+<given-names initials="N.A.">Natalia Andrea</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003">3</xref>
+<xref ref-type="aff" rid="aff0004">4</xref>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Departamento Biolog&#x00ED;a de Predadores Tope, Instituto Ant&#x00E1;rtico Argentino. Cerrito 1248 (1010AAZ), Capital Federal. Argentina. <email>joseluisorgeira@yahoo.com.ar</email></aff>
+<aff id="aff0002"><sup>2</sup>Universidad Nacional de la Patagonia San Juan Bosco. Puerto Madryn, Chubut. Argentina.</aff>
+<aff id="aff0003"><sup>3</sup>Museo Acatush&#x00FA;n de Aves y Mam&#x00ED;feros Marinos Australes (AMMA), Sarmiento 44, (9410) Ushuaia, Tierra del Fuego, Argentina.</aff>
+<aff id="aff0004"><sup>4</sup>Centro Austral de Investigaciones Cient&#x00ED;ficas (CADIC-CONICET), Bernardo Houssay 200, (9410) Ushuaia, Tierra del Fuego, Argentina.</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2016-02-29"><day>29</day><month>02</month><year>2016</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>In austral summer 1994-95, 2009, 2010, 2011 and 2012 during a ship-based seabird survey in the south Atlantic and Antarctica we documented at-sea distributions of Buller&#x2019;s albatross (<italic>Thalassarche bulleri</italic>), Atlantic petrel (<italic>Pterodroma incerta</italic>), Soft-plumaged petrel (<italic>P. mollis</italic>), Kerguelen petrel (<italic>Lugensa brevirostris</italic>), and Great-winged petrel (<italic>P. macroptera</italic>). In some cases, sightings were considered as extralimital but for other species, their distributions need updating. Atlantic Petrel, for example, has been regularly observed in the Drake Passage and north of the Antarctic Peninsula for about 30 years, but the species distribution has not been updated in the literature. Our results will contribute to update the at sea species` distributions and their changes.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>seabirds</kwd>
+<kwd>Antarctica</kwd>
+<kwd>South Atlantic Ocean</kwd>
+<kwd>distribution</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="17"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The Argentine Navy icebreaker Almirante Ir&#x00ED;zar and CONICET&#x2019;s research vessel R/V Puerto Deseado conduct cruises in the Antarctic Peninsula and South Orkney Island as part of a marine ecosystem monitoring program. As these cruises are due every year in the same areas, they constitute an opportunity to update the species distributions, especially those which are rarely observed. During these cruises some seabird species were registered outside their known distribution ranges, but their distributions have not been updated in the mainstream literature. The aim of this paper is to report new records with the presence of these species to confirm and update their pelagic ranges and to contribute to a better understanding of their at-sea distributions.</p>
+</sec>
+<sec id="s0002">
+<title>Materials and methods</title>
+<p>The study was carried out in austral summer seasons 2009, 2010, 2011 and 2012 (<xref ref-type="table" rid="t0001">Table 1</xref>) in the Drake Passage and west of the Antarctic Peninsula to 65&#x00B0;S, and Scotia Sea and adjacent waters to the South Orkney Islands (an area limited by latitudes 57&#x00B0; to 64&#x00B0;S and longitudes 38&#x00BA; to 50&#x00B0; W; <xref ref-type="fig" rid="f0001">Fig. 1</xref>). In addition, unpublished data from summer 1994-95 have been added to complete the information obtained in the 1990s. The observations resulted from 10 min strip transect censuses during daylight (SCAR 1981; SCAR 1985). Each 10 min count was followed by a 10 min break giving a frequency of three 10 min counts per hour. Surveys were made from the ships icebreaker Almirante Ir&#x00ED;zar (for summer season 1994-95) and RV Puerto Deseado (summer season 2009, 2010, 2011, and 2012) by 2 experienced observers who worked individually in staggered shifts of 4 hours. Binoculars 10 x 50 were used to cover a scope about 180&#x00BA; ahead and 500 m from both side of the ship. Only counts made when the ships were moving at least 6 knots were included. For each 10 minute count, species, group size, composition and activity were recorded. Environmental variables such as the sea state (Beaufort scale), speed and wind direction, air temperature and sea surface temperature, among others, were reported during the surveys by the ship&#x2019;s meteorological equipment (<xref ref-type="table" rid="t0001">Table 1</xref>). Ice cover was calculated as percentages of the study area obtained by observer estimation. Geographical position of all 10 min counts where species were recorded in this work and other published studies are summarized in <xref ref-type="fig" rid="f0001">Fig. 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Species recorded in summer seasons 1994-95, 2009, 2010, 2011 and 2012. TBUL, Buller&#x2019;s Albatros ( <italic>Thalassarche bulleri);</italic>PINC, Atlantic Petrel (<italic>Pterodroma incerta</italic><italic>)</italic>; PMOL, soft-plumaged Petrel (<italic>Pterodroma mollis)</italic>; LBRE, Kerguelen Petrel (<italic>Lugensa brevirostris)</italic>; PMAC, great-winged Petrel ( <italic>Pterodroma macroptera).</italic> SCO: Scotia Sea; NSS, north of South Shetland Islands; DRA, Drake Passage. LS, South latitude; LW, West longitude; N, number of individuals recorded; WD, wind direction; WS, wind speed (in knots, Beaufort scale); SST, sea surface temperature (&#x00BA;C); SS, Sea state (Beaufort scale); IC, ice cover (percentages); DC, distance to nearest coast. Parentheses indicate the number of 10 min counts done for the indicate date in which species were recorded. In these cases, the LS-LW given corresponds to the first of these 10 min counts. Environmental variables were averaged.</title></caption>
+<table>
+<thead>
+<tr>
+<td align="left">Species</td>
+<td align="left">Area</td>
+<td align="left">Date</td>
+<td align="center">LS, LW</td>
+<td align="center">N</td>
+<td align="center">WD</td>
+<td align="center">WS</td>
+<td align="center">SST</td>
+<td align="center">SS</td>
+<td align="center">IC</td>
+<td align="right">DC</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">TBUL</td>
+<td align="center">SCO</td>
+<td align="left">05/03/12</td>
+<td align="center">59&#x00BA;39&#x2019;,45&#x00BA;49&#x2019;</td>
+<td align="right">1</td>
+<td align="center">WSW</td>
+<td align="right">6</td>
+<td align="right">2.90</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">49</td>
+</tr>
+<tr>
+<td rowspan="9" valign="top" align="center">PINC</td>
+<td align="center">SCO</td>
+<td align="left">11/03/09 (<xref ref-type="bibr" rid="cit0002">2</xref>)</td>
+<td align="center">57&#x00BA;32&#x2019;,63&#x00BA;11&#x2019;</td>
+<td align="right">2</td>
+<td align="center">W</td>
+<td align="right">5</td>
+<td align="right">5</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">140</td>
+</tr>
+<tr>
+<td align="center">NSS</td>
+<td align="left">05/03/09 (<xref ref-type="bibr" rid="cit0002">2</xref>)</td>
+<td align="left">60&#x00BA;15, 55&#x00BA;19&#x2019;</td>
+<td align="right">3</td>
+<td align="center">NW</td>
+<td align="right">7.5</td>
+<td align="right">2.00</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">51</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">10/03/09 (<xref ref-type="bibr" rid="cit0004">4</xref>)</td>
+<td align="left">61&#x00BA;06, 56&#x00BA;19&#x2019;</td>
+<td align="right">5</td>
+<td align="center">W</td>
+<td align="right">5</td>
+<td align="right">2.20</td>
+<td align="right">4.5</td>
+<td align="right">0</td>
+<td align="right">46</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">13/02/11 (<xref ref-type="bibr" rid="cit0008">8</xref>)</td>
+<td align="left">60&#x00BA;38, 53&#x00BA;12&#x2019;</td>
+<td align="right">11</td>
+<td align="center">N</td>
+<td align="right">6</td>
+<td align="right">2.80</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">131</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">02/03/11 (<xref ref-type="bibr" rid="cit0004">4</xref>)</td>
+<td align="left">61&#x00BA;33, 56&#x00BA;12&#x2019;</td>
+<td align="right">5</td>
+<td align="center">NW</td>
+<td align="right">5</td>
+<td align="right">3.00</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">7.40</td>
+</tr>
+<tr>
+<td align="center">DRA</td>
+<td align="left">11/03/09 (<xref ref-type="bibr" rid="cit0003">3</xref>)</td>
+<td align="left">58&#x00BA;26, 61&#x00BA;21&#x2019;</td>
+<td align="right">3</td>
+<td align="center">NW</td>
+<td align="right">6</td>
+<td align="right">5.30</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">200</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">12/02/11 (<xref ref-type="bibr" rid="cit0003">3</xref>)</td>
+<td align="left">58&#x00BA;25, 64&#x00BA;40&#x2019;</td>
+<td align="right">3</td>
+<td align="center">NNE</td>
+<td align="right">5</td>
+<td align="right">4.70</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">179</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">20/01/11 (<xref ref-type="bibr" rid="cit0004">4</xref>)</td>
+<td align="left">58&#x00BA;28, 48&#x00BA;27&#x2019;</td>
+<td align="right">4</td>
+<td align="center">S</td>
+<td align="right">4</td>
+<td align="right">3.10</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">162</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">18/02/12 (<xref ref-type="bibr" rid="cit0009">9</xref>)</td>
+<td align="left">58&#x00BA;38, 52&#x00BA;27&#x2019;</td>
+<td align="right">9</td>
+<td align="center">WSW</td>
+<td align="right">6</td>
+<td align="right">3.60</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">234</td>
+</tr>
+<tr>
+<td valign="top" align="left" rowspan="5">LBRE</td>
+<td align="center">SCO</td>
+<td align="left">22/12/94 (<xref ref-type="bibr" rid="cit0012">12</xref>)</td>
+<td align="center">61&#x00BA;02, 38&#x00BA;05&#x2019;</td>
+<td align="right">14</td>
+<td align="center">W</td>
+<td align="right">5</td>
+<td align="right">1.00</td>
+<td align="right">4</td>
+<td align="right">30</td>
+<td align="right">211</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">08/01/95 (<xref ref-type="bibr" rid="cit0014">14</xref>)</td>
+<td align="left">60&#x00BA;46, 27&#x00BA;26&#x2019;</td>
+<td align="right">52</td>
+<td align="center">S</td>
+<td align="right">4</td>
+<td align="right">-1.80</td>
+<td align="right">5</td>
+<td align="right">60</td>
+<td align="right">76</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">09/03/12</td>
+<td align="left">61&#x00BA;03, 46&#x00BA;05&#x2019;</td>
+<td align="right">1</td>
+<td align="center">WNW</td>
+<td align="right">6</td>
+<td align="right">3.10</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">19</td>
+</tr>
+<tr>
+<td align="center">DRA</td>
+<td align="left">13/02/10</td>
+<td align="left">61&#x00BA;33, 63&#x00BA;14&#x2019;</td>
+<td align="right">1</td>
+<td align="center">N</td>
+<td align="right">0</td>
+<td align="right">0.0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">82</td>
+</tr>
+<tr>
+<td align="center">NSS</td>
+<td align="left">27/02/12</td>
+<td align="left">61&#x00BA;24, 62&#x00BA;13&#x2019;</td>
+<td align="right">1</td>
+<td align="center">WNW</td>
+<td align="right">4</td>
+<td align="right">1.0</td>
+<td align="right">3</td>
+<td align="right">25</td>
+<td align="right">185</td>
+</tr>
+<tr>
+<td valign="top" rowspan="18" align="left">PMOL</td>
+<td align="center">DRA</td>
+<td align="left">02/02/10</td>
+<td align="center">58&#x00BA;03, 62&#x00BA;46&#x2019;</td>
+<td align="right">1</td>
+<td align="center">NNW</td>
+<td align="right">3</td>
+<td align="right">4.00</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">192</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">14/02/10 (<xref ref-type="bibr" rid="cit0007">7</xref>)</td>
+<td align="left">58&#x00BA;50, 64&#x00BA;38&#x2019;</td>
+<td align="right">9</td>
+<td align="center">S</td>
+<td align="right">4</td>
+<td align="right">1.00</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">193</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">15/02/10 (<xref ref-type="bibr" rid="cit0002">2</xref>)</td>
+<td align="left">55&#x00BA;39, 66&#x00BA;04&#x2019;</td>
+<td align="right">2</td>
+<td align="center">NNW</td>
+<td align="right">7</td>
+<td align="right">1.00</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">27</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">19/02/10 (<xref ref-type="bibr" rid="cit0002">2</xref>)</td>
+<td align="left">58&#x00BA;03, 62&#x00BA;43&#x2019;</td>
+<td align="right">5</td>
+<td align="center">SW</td>
+<td align="right">7</td>
+<td align="right">2.00</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">192</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">11/03/10 (<xref ref-type="bibr" rid="cit0004">4</xref>)</td>
+<td align="left">59&#x00BA;53, 60&#x00BA;00&#x2019;</td>
+<td align="right">7</td>
+<td align="center">NNW</td>
+<td align="right">7</td>
+<td align="right">1.00</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">131</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">20/01/11</td>
+<td align="left">58&#x00BA;34, 48&#x00BA;21&#x2019;</td>
+<td align="right">1</td>
+<td align="center">WNW</td>
+<td align="right">4</td>
+<td align="right">2.90</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">145</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">01/02/11</td>
+<td align="left">58&#x00BA;11, 52&#x00BA;16&#x2019;</td>
+<td align="right">1</td>
+<td align="center">WNW</td>
+<td align="right">4</td>
+<td align="right">3.37</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">184</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">01/02/11 (<xref ref-type="bibr" rid="cit0006">6</xref>)</td>
+<td align="left">59&#x00BA;00, 50&#x00BA;23&#x2019;</td>
+<td align="right">13</td>
+<td align="center">WNW</td>
+<td align="right">4</td>
+<td align="right">1.90</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">163</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">02/02/11 (<xref ref-type="bibr" rid="cit0008">8</xref>)</td>
+<td align="left">57&#x00BA;42, 55&#x00BA;37&#x2019;</td>
+<td align="right">8</td>
+<td align="center">WNW</td>
+<td align="right">4</td>
+<td align="right">4.20</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">201</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">09/03/11</td>
+<td align="left">57&#x00BA;30, 59&#x00BA;23&#x2019;</td>
+<td align="right">1</td>
+<td align="center">N</td>
+<td align="right">5</td>
+<td align="right">5.11</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">230</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">13/02/11 (<xref ref-type="bibr" rid="cit0002">2</xref>)</td>
+<td align="left">61&#x00BA;09, 63&#x00BA;26&#x2019;</td>
+<td align="right">2</td>
+<td align="center">N</td>
+<td align="right">6</td>
+<td align="right">2.70</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">100</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">02/03/11</td>
+<td align="left">61&#x00BA;01, 53&#x00BA;25&#x2019;</td>
+<td align="right">1</td>
+<td align="center">WNW</td>
+<td align="right">6</td>
+<td align="right">2.50</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">08/03/11 (<xref ref-type="bibr" rid="cit0009">9</xref>)</td>
+<td align="left">59&#x00BA;40, 52&#x00BA;04&#x2019;</td>
+<td align="right">9</td>
+<td align="center">WNW</td>
+<td align="right">5</td>
+<td align="right">2.40</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">104</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">09/03/11 (<xref ref-type="bibr" rid="cit0006">6</xref>)</td>
+<td align="left">58&#x00BA;11, 57&#x00BA;07&#x2019;</td>
+<td align="right">8</td>
+<td align="center">N</td>
+<td align="right">4</td>
+<td align="right">4.50</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">203</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">18/02/12 (<xref ref-type="bibr" rid="cit0002">2</xref>)</td>
+<td align="left">58&#x00BA;14, 62&#x00BA;39&#x2019;</td>
+<td align="right">2</td>
+<td align="center">W</td>
+<td align="right">5</td>
+<td align="right">3.60</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">250</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">04/03/12</td>
+<td align="left">58&#x00BA;06, 41&#x00BA;25&#x2019;</td>
+<td align="right">1</td>
+<td align="center">W</td>
+<td align="right">2</td>
+<td align="right">3.30</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">180</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">22/03/12</td>
+<td align="left">57&#x00BA;23, 60&#x00BA;05&#x2019;</td>
+<td align="right">1</td>
+<td align="center">S</td>
+<td align="right">3</td>
+<td align="right">5.70</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">247</td>
+</tr>
+<tr>
+<td align="center">SCO</td>
+<td align="left">09/03/12</td>
+<td align="left">61&#x00BA;03, 46&#x00BA;05&#x2019;</td>
+<td align="right">1</td>
+<td align="center">WNW</td>
+<td align="right">6</td>
+<td align="right">3.10</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">19</td>
+</tr>
+<tr>
+<td align="center">PMAC</td>
+<td align="left">NSS</td>
+<td align="left">21/03/12</td>
+<td align="center">60&#x00BA;21, 62&#x00BA;07&#x2019;</td>
+<td align="right">1</td>
+<td align="center">WSW</td>
+<td align="right">6</td>
+<td align="right">2.50</td>
+<td align="right">5</td>
+<td align="right">0</td>
+<td align="right">141</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="center">SCO</td>
+<td align="left">15/03/12 (<xref ref-type="bibr" rid="cit0002">2</xref>)</td>
+<td align="center">60&#x00BA;26, 49&#x00BA;55&#x2019;</td>
+<td align="right">2</td>
+<td align="center">NNW</td>
+<td align="right">8</td>
+<td align="right">1.50</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">113</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<fig id="f0001">
+<label>Figure: 1</label>
+<caption><title>Records of the studied species&#x2019; distribution (except Buller&#x2019;s Albatros). New sightings reported in this paper (summer seasons 1994-95, 2009, 2010, 2011 and 2012) are represented as crosses. Black dots: historical sightings (summer seasons 1990, 1992, 1993 and 1996 according to Montalti et al. 1999, Orgeira 1997, 2001, and Orgeira (in press). Each cross/dot is a 10 min count which indicates where species were recorded. Number of individuals was not represented. Vessels tracks have been omitted for readability. A, Atlantic Petrel; B, Kerguelen Petrel; C, soft-plumaged Petrel; D, great-winged Petrel.</title></caption>
+<graphic xlink:href="18972-63923-2-RV_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0003">
+<title>Results and Discussion</title>
+<p>Species observed.</p>
+<sec id="s0004">
+<title>Buller&#x2019;s albatross (<italic>Thalassarche bulleri)</italic>.</title>
+<p>A single individual was recorded north of Orkney Island There is no photographic record but diagnostic features were noted, as its remarkable whitish forehead and crown and upper and lower yellow bill, sharper than in a Grey-headed albatrosses (<italic>T. chrysostoma</italic>) or in an Atlantic yellow-nosed albatross (<italic>T. chlororhynchos</italic>). Buller&#x2019;s albatross is endemic in New Zealand (Stahl et al. 1998) and is distributed in subtropical and subantarctic waters of the South Pacific Ocean (Onley &#x0026; Scofield 2007), reaching the west coast of Chile. There are two subspecies: the Southern Buller&#x2019;s albatross: <italic>T. b. bulleri</italic> and Northern Buller&#x2019;s albatross (<italic>T. b. platei</italic>). We were not able to distinguish between the two subspecies, but according to the known distribution and migratory habits, it is possible that the individual recorded was <italic>T. b. platei</italic>. This is the first record of the Buller&#x2019;s albatross for the Atlantic region of the Southern Ocean.</p></sec>
+<sec id="s0005">
+<title>Atlantic petrel (<italic>Pterodroma incerta)</italic>.</title>
+<p>A total of 45 individuals of Atlantic petrel were recorded, most of them in the Drake Passage and north of South Shetland Islands. These were not the only records of Atlantic petrel obtained in South Atlantic Ocean and Antarctica. In summer 1990, a flock of five individuals were recorded in Weddell Sea, at 65&#x00B0;12&#x2019;S, 41&#x00B0;05&#x2019;W (Orgeira 1997, 2001), being the southernmost record obtained for this species (<xref ref-type="fig" rid="f0001">Fig. 1A</xref>). In summer 2001, were recorded 24 individuals in the Drake Passage between 56&#x00BA; to 59&#x00BA;S and seven near South Shetland Islands, Antarctica (Orgeira 2001). During the austral summer 2009/2010, another 17 individuals were recorded, eight in Antarctica and the rest in the Drake Passage and south of Tierra del Fuego and Isla de los Estados (Orgeira in press). According to our records, most of Atlantic petrel occurred when winds were blowing from NW which would be utilized for dispersal to higher latitudes, so it is possible that these individuals belong to the South Atlantic Ocean population. Atlantic petrel is distributed in the South Atlantic Ocean north of 55&#x00B0;S (Watson 1975; Clark 1986; Harrison 1987; del Hoyo et al. 1992; Narosky &#x0026; Izurieta 2003; Narosky &#x0026; Izurieta 2004; Chebez 2006; Mata et al. 2006; Onley &#x0026; Scofield 2007), so all individuals reported in this paper and those reported by Orgeira (1997, 2001), Montalti et al. 1999 and Orgeira (in press) were observed outside the accepted pelagic range of this species in the mentioned literature.</p></sec>
+<sec id="s0006">
+<title>Soft-plumaged petrel (<italic>Pterodroma mollis)</italic>.</title>
+<p>A total of 73 pale phase soft-plumaged petrel were observed, most of them in Drake Passage (<xref ref-type="fig" rid="f0001">Fig. 1B</xref>). In all cases they were seen flying about 10 to 15 m above sea level. In March 1990, 45 individuals were recorded near South Shetland Islands (Montalti et al. 1999). According to the literature, soft-plumaged petrel is normally distributed in the Southwest Pacific, South Atlantic Ocean and Indian Ocean to the north of 55&#x00B0;S (del Hoyo et al. 1992; Rodr&#x00ED;guez Mata et al. 2006; Onley &#x0026; Scofield 2007). However, our observations match those reported by Woods (1988) and Montalti et al. (1999), who have reported them up to 60&#x00B0;S.</p></sec>
+<sec id="s0007">
+<title>Kerguelen petrel (<italic>Lugensa brevirostris)</italic>.</title>
+<p>One individual was recorded in the austral summer 2010 in the Drake Passage and two were recorded in the Antarctic, in the austral summer 2012, one east of Clarence Island, South Shetland Islands, and the other south of South Orkney Islands (<xref ref-type="fig" rid="f0001">Fig. 1C</xref>). The first one individual recorded in Antarctic was in presence of ice cover estimated at 25%. In addition, in the austral summer 1994/95 a total of 66 Kerguelen petrels was observed when ice was present, most of them more than 100 nautical miles south of South Orkney Islands (<xref ref-type="table" rid="t0001">Table 1</xref>). The southernmost record obtained for the Kerguelen Petrel was on 8 March 1993, at 62&#x00BA; 43&#x2019;S, 57&#x00BA; 57&#x2019;W also in presence of ice (Orgeira, unpublished data). Kerguelen petrel has a circumpolar distribution in the Southern Ocean, usually at the ice edge (Onley &#x0026; Scofield 2007). In fact, all records mentioned in our surveys were done where ice was present. The records of this species south of 60&#x00B0; S are extremely scarce; however, our observations confirm its distribution in Antarctic waters. Kerguelen petrel nests on Gough, Tristan da Cunha Group, Prince Edward, Kerguelen and other islands east of our study area. Given that we made our observations in late austral summer, it is likely the birds were post-reproductive individuals.</p></sec>
+<sec id="s0008">
+<title>Great-winged petrel (<italic>Pterodorma macroptera).</italic></title>
+<p>We recorded three individuals, all in Antarctica, in presence of strong winds and cold free-ice water (<xref ref-type="table" rid="t0001">Table 1</xref>). One of the birds flew about 15 m above sea level and followed the ship for a few seconds. This species has been previously recorded in Antarctic waters: in February 1994, 64 individuals in flocks of one to five were observed in the eastern Weddell Sea between 64&#x00B0; and 69&#x00B0;S, being the southernmost record at 69&#x00B0; 05&#x2019;S and 21&#x00B0; 24&#x2019;W (Montalti et al. 1999, <xref ref-type="fig" rid="f0001">Fig. 1D</xref>). According to del Hoyo et al. (1992), great-winged petrel is highly pelagic, widespread, but sparsely distributed at sea and occasionally strays into sub-Antarctic and Antarctic zones. Records from Montalti et al. (1999) and our observations are the only ones known for the Antarctic Peninsula and South Orkney Islands.</p></sec></sec>
+<sec id="s0009">
+<title>Conclusions</title>
+<p>Buller&#x2019;s albatross sight can be considered an extralimital record. In our opinion, their presence in the study area might be due to the direction and intensity of prevailing westerly winds at the time of observation. For the other species, however, their presence seems to be not accidental as they have been previously recorded in the study area.</p>
+<p>Flocks of soft-plumaged petrel, Kerguelen petrel and great-winged petrel reported in the 1990s in the same area, in the same month and under the same environmental conditions where they were observed in recent years (Montalti et al. 1999) suggest a normal distribution for the species rather than a vagrant occurrence. One of the most interesting cases is the Atlantic petrel since it has been recorded in areas which, according to the literature (Onley &#x0026; Scofield 2007), are not part of their usual pelagic ranges. The number of individuals registered has never been high, but the historical records shows that for over 30 years Atlantic petrel regularly occurs in the Drake Passage and north of the Antarctic Peninsula (Orgeira in press; <xref ref-type="fig" rid="f0001">Fig. 1</xref>). The specimens recorded in the Weddell Sea in summer 1990 suggest that this species has a great capacity to adapt to extreme environments, favoring its dispersion. The main contribution of at-sea surveys is to establish and update the at-sea species distributions. Our at-sea observations contribute to this endeavor.</p></sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>The authors are grateful to the Argentina Navy and Almirante Ir&#x00ED;zar and Puerto Deseado vessels&#x2019; crew for the valuable assistance provided in navigation. This work was carried out with logistic and financial support of CONICET and the Instituto Ant&#x00E1;rtico Argentino.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bourne</surname> <given-names>W.R.P.</given-names></string-name> &#x0026; <string-name><surname>Warham</surname> <given-names>J</given-names></string-name></person-group>. <year>1966</year>. <article-title>Geographical variation in the giant petrels of the genus Macronectes</article-title>. <source><italic>Ardea</italic></source> <volume>54</volume>, <fpage>45</fpage>&#x2013;<lpage>67</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Chebez</surname> <given-names>J.C</given-names></string-name></person-group>. <year>2008</year>. <source><italic>Los que se van. Fauna argentina amenazada</italic></source>.(<trans-source xml:lang="en"><italic>Those who leave. Argentine threatened fauna</italic></trans-source>). <publisher-loc>Buenos Aires</publisher-loc>: <publisher-name>Albatrosses (Albatros)</publisher-name>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Clark</surname> <given-names>R</given-names></string-name></person-group>. <year>1986</year>. <source><italic>Aves de Tierra del Fuego y Cabo de Hornos. Gu&#x00ED;a de campo</italic></source>. (<trans-source xml:lang="en"><italic>Birds of Tierra del Fuego and Cape Horn. Field guide</italic></trans-source>). <publisher-loc>Buenos Aires</publisher-loc>: <publisher-name>Literature of Latin American</publisher-name>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>del Hoyo</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Elliott</surname>, <given-names>A.</given-names></string-name> &#x0026; <string-name><surname>Sargatal</surname> <given-names>J</given-names></string-name></person-group>. <year>1992</year>. <article-title>Handbook of the birds of the World</article-title>. Vol.<volume>1</volume>. (Ostrich to ducks). <publisher-loc>Barcelona</publisher-loc>: <publisher-name>Linx Editions</publisher-name>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Harrison</surname> <given-names>P.T</given-names></string-name></person-group>. <year>1987</year>. <source><italic>A field guide to Seabirds of the world</italic></source>. <publisher-loc>Lexington</publisher-loc>: <publisher-name>Stephen Green Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Montalti</surname> <given-names>D.</given-names></string-name>, <string-name><surname>Orgeira</surname> <given-names>J.L.</given-names></string-name> &#x0026; <string-name><surname>Di Martino</surname> <given-names>S</given-names></string-name></person-group>. <year>1999</year>. <article-title>New records of vagrant birds in the South Atlantic and in Antarctic</article-title>. <source><italic>Polish Polar Research</italic></source> <volume>20</volume>, <fpage>347</fpage>&#x2013;<lpage>354</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Narosky</surname> <given-names>T.</given-names></string-name> &#x0026; <string-name><surname>Izurieta</surname> <given-names>D</given-names></string-name></person-group>. <year>2003</year>. <source><italic>Gu&#x00ED;a para la identificaci&#x00F3;n de las aves de Argentina y Uruguay</italic></source>. (<trans-source xml:lang="en"><italic>Guide to identification of birds of Argentina and Uruguay</italic></trans-source>). <publisher-loc>Buenos Aires</publisher-loc>: <publisher-name>Vazquez Mazzini</publisher-name>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Narosky</surname> <given-names>T.</given-names></string-name> &#x0026; <string-name><surname>Izurieta</surname> <given-names>D</given-names></string-name></person-group>. <year>2004</year>. <source><italic>Aves de Patagonia y Ant&#x00E1;rtida</italic></source>. (<trans-source xml:lang="en"><italic>Birds of Patagonia and Antarctica</italic></trans-source>). <publisher-loc>Buenos Aires</publisher-loc>: <publisher-name>Vazquez Mazzini</publisher-name>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Onley</surname> <given-names>D.</given-names></string-name> &#x0026; <string-name><surname>Scofield</surname> <given-names>P</given-names></string-name></person-group>. <year>2007</year>. <source><italic>Albatrosses, Petrels &#x0026; Shearwaters of the world</italic></source>. <publisher-loc>Princeton</publisher-loc>: <publisher-name>Princeton University Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Orgeira</surname>, <given-names>J. L</given-names></string-name></person-group>. <year>1997</year>. <article-title>Programa de censos en el mar de aves ant&#x00E1;rticas y subant&#x00E1;rticas: resultados del periodo 1987-1995</article-title>. <source>Hornero</source> <volume>14</volume>: <fpage>184</fpage>-<lpage>192</lpage>. <publisher-loc>Buenos Aires</publisher-loc>. <comment>ISSN 0073-3407</comment>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Orgeira</surname>, <given-names>J. L</given-names></string-name></person-group>. <year>2001</year>. <article-title>Nuevos registros del Petrel atl&#x00E1;ntico</article-title> <article-title><italic>Pterodroma incerta</italic> en el Oc&#x00E9;ano Atl&#x00E1;ntico Sur y Ant&#x00E1;rtida</article-title>. <source>Ornitolog&#x00ED;a Neotropical</source> <volume>12</volume>: <fpage>165</fpage>-<lpage>171</lpage>. <comment>Montr&#x00E9;al. ISSN 1075-4377</comment>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Orgeira</surname>, <given-names>J. L</given-names></string-name></person-group>. In press. <article-title>Recent records of Atlantic Petrel <italic>Pterodroma incerta</italic> for the Atlantic region of the Southern Ocean and Antarctica</article-title>. <source><italic>El Hornero</italic></source> <volume>26</volume>(<issue>2</issue>).</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Rodr&#x00ED;guez Mata</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Erize</surname> <given-names>F.</given-names></string-name> &#x0026; <string-name><surname>Rumboll</surname> <given-names>M</given-names></string-name></person-group>. <year>2006</year>. <source><italic>Aves de Sudam&#x00E9;rica. Gu&#x00ED;a de Campo Collins</italic></source>. (<trans-source xml:lang="en"><italic>Birds of South America. Collins Field Guide</italic></trans-source>). <publisher-loc>Buenos Aires</publisher-loc>: <publisher-name>Editorial Letemend&#x00ED;a, Harper Collins Publisher</publisher-name>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><collab>S.C.A.R</collab>. <year>1981</year>. <article-title>BIOMASS Seabird Ecology. Post FIBEX Data Workshop</article-title>. <source><italic>BIOMASS Report Series</italic></source>, <volume>22</volume>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><collab>S.C.A.R</collab>. <year>1985</year>. <article-title>BIOMASS Working party on bird ecology. Recording observations of birds at sea</article-title>. <source><italic>BIOMASS Handbook</italic></source> <volume>18</volume>, <fpage>1</fpage>&#x2013;<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stahl</surname> <given-names>J.C.</given-names></string-name>, <string-name><surname>Bartle</surname> <given-names>J.A.</given-names></string-name>, <string-name><surname>Cheshire</surname> <given-names>N.G.</given-names></string-name>, <string-name><surname>Petyt</surname> <given-names>C.</given-names></string-name> &#x0026; <string-name><surname>Sagar</surname> <given-names>P.M</given-names></string-name></person-group>. <year>1998</year>. <article-title>Distribution and movements of Buller&#x2019;s albatross (<italic>Diomedea bulleri</italic>) in Australasian seas</article-title>. <source><italic>New Zealand Journal of Zoology</italic></source> <volume>25</volume>, <fpage>109</fpage>&#x2013;<lpage>137</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Watson</surname> <given-names>G.E</given-names></string-name></person-group>. <year>1975</year>. <source><italic>Birds of the Antarctic and Sub-Antarctic</italic></source>. <publisher-loc>Washington</publisher-loc>: <publisher-name>American</publisher-name>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

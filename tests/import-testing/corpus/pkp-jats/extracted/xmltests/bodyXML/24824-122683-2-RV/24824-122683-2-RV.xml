@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">24824-122683-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>An immunohistochemical approach for monitoring effects of exercise on tumor stromal cells in old mice</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Pettan-Brewer</surname>
+<given-names initials="C.">Christina</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Goh</surname>
+<given-names initials="J.">Jorming</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001 aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ladiges</surname>
+<given-names initials="W.C.">Warren C.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0002"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Interdisciplinary Program in Nutritional Sciences</aff>
+<aff id="aff0002"><sup>2</sup>Department of Comparative Medicine, University of Washington, Seattle WA, USA.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0002"><sup>#</sup> Corresponding author, Warren Ladiges, e-mail <email>wladiges@u.washington.edu</email></corresp>
+<corresp id="an0001">* Presently at Defense Medical &#x0026; Environmental Research Institute, DSO National Laboratories, Republic of Singapore.</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Epidemiological evidence supports a protective effect of physical activity for breast cancer in older women but the mechanisms are not well understood. We utilized 18-month old BALB/c mice injected in the mammary fat pad with syngeneic 4T1 tumor cells as a model of invasive breast cancer. During the tumor progression phase, there was a significant decrease in labeling for F4/80, a marker for mouse macrophages, and CD34, a marker for vascular endothelial cells, in primary tumors from mice that ran higher average distances compared to mice that ran lower average distances (<italic>p &#x2264; 0.05</italic>). These observations suggest that immunohistochemistry can be used to monitor stromal cell populations in tumors from old mice under exercise conditions.</p>
+</abstract>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="4"/>
+<page-count count="5"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Technical Note</title>
+<p>Stromal cells are important systems that support tumor cell growth and metastasis [<xref ref-type="bibr" rid="cit0001">1</xref>]. We utilized 18-month-old BALB/cBy mice (obtained from the National Institute on Aging) orthotopically implanted with 4T1 breast cancer cells as a model of to study the effect of exercise on stromal cell populations. The 4T1 breast cancer cell line in mice is highly invasive, with the ability to metastasize to lungs, brain, liver, bone, lymph nodes and blood, similar to triple negative invasive breast cancer in women [<xref ref-type="bibr" rid="cit0002">2</xref>].</p>
+<p>Mice were randomly selected, with 15 mice in the running group. Runners were given access to free running wheels in individual cages as previously described [<xref ref-type="bibr" rid="cit0003">3</xref>]. We monitored the running activity continuously for 60 days. 4T1 cells (ATCC, <italic>Manassas, VA</italic>), cultured under standard laboratory conditions, were injected at a concentration of 1 x 10<sup>4</sup> cells into the 4th mammary fat pad of each mouse. Mice were allowed to run another 30 days when the experiment ended. Running wheels (measuring 15.5 cm by diameter) transmitted electronic signals wirelessly to a monitoring hub (<italic>Med Associates</italic> ENV-044, Vermont) and raw data was exported to Microsoft Excel for processing. The distance ran by each mouse was calculated as (3.14 x 15.5 cm x number of revolutions) / (100 cm per m x 1000 m per km). Mice were housed in a standard rodent room within a specific pathogen free (SPF) barrier facility with 12-hour light and dark cycles. Ambient temperature in the room was kept at 70-74 degrees F. Mice were fed standard rodent chow (5053; Picolab, Richmond, IN) and water <italic>ad libitum</italic>. The experimental protocol was reviewed and approved by the Institutional Animal Care and Use Committee at the University of Washington, Seattle.</p>
+<p>At 30 days post-tumor cell injection, mice were euthanized by CO<sub>2</sub> asphyxiation. Carcasses and mammary tumors were weighed to obtain tumor burden, defined as tumor weight normalized to carcass weight. The breast tumor from each mouse was fixed in 10&#x0025; neutral buffered formalin. Immunohistochemistry was performed as previously described using paraffin-embedded tumor sections [<xref ref-type="bibr" rid="cit0004">4</xref>]. Primary antibodies to specific markers were incubated at 1:50 for 1 hour. Sections were blocked in 15&#x0025; goat/ 5&#x0025; mouse serum. BGA rat secondary antibodies (<italic>Jackson ImmunoResearch Labs Inc</italic>, West Grove, PA, USA) were used and incubated at 1:200 for 30 minutes and slides then counterstained with hematoxylin. Digital images were captured using a Nikon Eclipse E400 bright field microscope (<italic>Nikon Corporation</italic>, Tokyo, Japan) attached with a Nikon Coolpix 995, digital camera (<italic>Nikon Corporation</italic>, Tokyo, Japan; 3.3 megapixels, resolution 2048 x 1536 pixels). Five random images at 60X magnification were captured per tumor sample under blinded conditions and saved in JPG (Joint Photographic Experts Group) format.&#x00A0;The number of labeled cells was also determined blindly and independently by two co-authors of this paper (CPB and WL) by counting positive cells in a grid of eight squares encompassing the entire plane of view at 20X magnification per slide using five random field views. The labeling index was calculated as the average percentage of stained cells relative to unstained cells. Student&#x2019;s t-test was used to detect significant differences between groups.</p>
+<p>During the tumor progression phase of 4T1 breast cancer in old BALB/c mice, we observed significant differences in labeling for F4/80, a marker for mouse macrophages, and CD34, a marker for vascular endothelial cells, in primary tumors from mice that ran higher average distances compared to mice that ran lower average distances, <italic>p &#x2264; 0.05</italic>, N &#x003D; 2, from 4 mice (<xref ref-type="fig" rid="t0001">Table 1</xref>). It can be seen that macrophages are much less frequent in a tumor from a long distance runner (<xref ref-type="fig" rid="f0001">Figure 1A</xref>) compared to a tumor from a short distance runner (<xref ref-type="fig" rid="f0001">Figure 1B</xref>). The decrease in CD34 labeling in a long distance runner (<xref ref-type="fig" rid="f0001">Figure 1C</xref>) compared to a short distance runner (<xref ref-type="fig" rid="f0001">Figure 1D</xref>) suggests that increased running distance was also associated with decreased vascularization. There were no significant correlations between running distance and labeling for cell proliferation (Ki-67) or apoptosis (Caspase 3) in primary tumors (<xref ref-type="fig" rid="t0001">Table 1</xref>), suggesting that exercise training might be targeting stromal cell populations. Even though pre-tumor running was associated with an anti-tumor effect in a distance dependent manner (Goh et al., manuscript submitted), no correlation was seen between tumor burden and running distance during the tumor progression period. It is possible that the rapid and aggressive tumor growth may have overwhelmed any anti-tumor effects by suppressed stromal cells. However, there were no significant correlations between distance ran before tumor injection and labeling for F4/80 and CD34 as well as for Ki67 and Caspase 3 in primary tumors collected at the termination of the study (data not shown) suggesting other unknown mechanisms are likely responsible for the antitumor effects of pre-tumor running.</p>
+<fig id="t0001">
+<label>Table 1.</label>
+<caption><title><bold>Stromal cell populations are decreased in tumors from mice that ran further distances after 4T1 tumor cell injection, ie. during the tumor progression phase</bold>. During this time, short distance runners ran an average of 1.6 km/day while long distance runners ran an average of 4.7 km/day. Labeling for F4/80, a marker for macrophages, and CD34, a marker for vascular endothelial cells, was decreased in primary tumors from long distance runners compared to short distance runners (N &#x003D; 4, *<italic>p&#x2264;0.05</italic>). The number of labeled cells was determined in a blinded manner, and independently by two co-authors of this paper (CPB and WL). Positive cells were counted in a grid of eight squares that encompassed the entire plane of view, at 20X magnification per slide using five different field views. Labeling was calculated as the average percentage of positive cells, relative to non-stained cells. No statistical differences between groups were observed for Caspase 3, a marker for apoptosis, or Ki67, a marker for cell proliferation.</title></caption>
+<graphic xlink:href="24824-122683-2-RV_T0001.jpg"/>
+</fig>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title><bold>Tumors from long distance runners had decreased labeling for macrophages and vascular endothelial cells compared to short distance runners. A and B.</bold> Reddish brown stains show greatly reduced F4/80 positive macrophages in tumor tissue from a long distance runner, but increased cell numbers in tumor tissue from a short distance runner, respectively. <bold>C and D.</bold> Reddish brown stain shows greatly reduced CD34 positive vascular endothelial cells in tumor tissue from a long distance runner, but an extensive increase in these cells in tumor tissue from a short distance runner, respectively.</title></caption>
+<graphic xlink:href="24824-122683-2-RV_F0001.jpg"/>
+</fig>
+<p>These observations suggest that immunohistochemistry can be used to monitor stromal cell populations in tumors from old mice under exercise conditions, and further support the concept of using old mice for modeling in preclinical cancer studies.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>This work was supported by R21 CA 140916, NIH/NCI and P01 AG01751 and P30 AG013280, NIH/NIA.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Montel</surname> <given-names>V</given-names></string-name>, <string-name><surname>Mose</surname> <given-names>ES</given-names></string-name>, <string-name><surname>Tarin</surname> <given-names>D.</given-names></string-name></person-group> <article-title>Tumor-stromal interactions reciprocally modulate gene expression patterns during carcinogenesis and metastasis</article-title>. <source>Int J Cancer</source> <year>2006</year>;<volume>119</volume>: <fpage>251</fpage>-<lpage>263</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="other"><person-group person-group-type="author"><string-name><surname>Pulaski</surname> <given-names>BA</given-names></string-name>, <string-name><surname>Ostrand-Rosenberg</surname> <given-names>S.</given-names></string-name></person-group> <article-title>Mouse 4T1 breast tumor model</article-title>. <source>Curr Protocol Immunol</source> <year>2000</year>; <comment>20.2.1-20.2.16</comment>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Goh</surname> <given-names>J</given-names></string-name>, <string-name><surname>Tsai</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Bammler</surname> <given-names>TK</given-names></string-name>, <string-name><surname>Farin</surname> <given-names>FM</given-names></string-name>, <string-name><surname>Endicott</surname> <given-names>E</given-names></string-name>, <string-name><surname>Ladiges</surname> <given-names>WC.</given-names></string-name></person-group> <article-title>Exercise training in transgenic mice is associated with an early attenuation of mammary tumor growth in a dose-dependent manner</article-title>. <source>PLoSOne</source> <year>2013</year><volume>27</volume>;<volume>8</volume>(<issue>11</issue>):<comment>e80123</comment>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fatemie</surname> <given-names>S</given-names></string-name>, <string-name><surname>Goh</surname> <given-names>J</given-names></string-name>, <string-name><surname>Pettan-Brewer</surname> <given-names>C</given-names></string-name>, <string-name><surname>Ladiges</surname> <given-names>W.</given-names></string-name></person-group> <article-title>Breast tumors in PyMT transgenic mice expressing mitochondrial catalase have decreased labeling for macrophages and endothelial cells</article-title>. <source>Pathobiology of Aging and Age-related Diseases</source>. <comment>E-pub April 2012</comment>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

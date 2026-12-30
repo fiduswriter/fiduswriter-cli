@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">4276-7570-2-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Feature articles</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The implementation of a mobile problem specific electronic CEX for assessing directly observed student-patient encounters</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Ferenchick</surname>
+<given-names initials="G.S.">Gary S</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001">1</xref>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Foreback</surname>
+<given-names initials="J.">Jami</given-names>
+</name>
+<degrees>MD PhD</degrees>
+<xref ref-type="aff" rid="aff0002">2</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Towfiq</surname>
+<given-names initials="B.">Basim</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0003">3</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Kavanaugh</surname>
+<given-names initials="K.">Kevin</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0004">4</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Solomon</surname>
+<given-names initials="D.">David</given-names>
+</name>
+<degrees>PhD</degrees>
+<xref ref-type="aff" rid="aff0001">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Mohmand</surname>
+<given-names initials="A.">Asad</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001">1</xref>
+</contrib>
+<aff id="aff0001">1 Department of Medicine Division of General Internal Medicine College of Human Medicine Michigan State University East Lansing, Michigan USA</aff>
+<aff id="aff0002">2 Department of Internal Medicine McLaren Regional Medical Center Flint, Michigan USA</aff>
+<aff id="aff0003">3 Department of Internal Medicine Hurley Medical Center Flint, Michigan USA</aff>
+<aff id="aff0004">4 Department of Internal Medicine Kalamazoo Center for Medical Studies Kalamazoo, Michigan USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">B 344 Clinical Center Michigan State University East Lansing, Mi 48824 517 432 3390 (phone) 517 432 1326 (fax) <email>Gary.ferenchick@ht.msu.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background:</bold> Facilitating direct observation of medical students&#8217; clinical competencies is a pressing need.</p>
+<p><bold>Methods:</bold> We developed an electronic problem-specific Clinical Evaluation Exercise (eCEX) based on a national curriculum. We assessed its feasibility in monitoring and recording student competencies, and the impact of a grading incentive on the frequency of direct observations in an internal medicine clerkship. Students (n&#61;56) at three clinical sites used the eCEX and comparison students (n&#61;56) at three other clinical sites did not. Students in the eCEX group were required to arrange 10 evaluations with faculty preceptors. The second group was required to complete a single observed complete history and physical. Students and preceptors were surveyed at the end of each rotation.</p>
+<p><bold>Results:</bold> eCEX increased students&#8217; and evaluators&#8217; understanding of direct-observation objectives, and had a positive impact on the evaluators&#8217; ability to provide feedback and assessments. The grading incentive increased the number of times a student reported direct observation by a resident preceptor.</p>
+<p><bold>Conclusions:</bold> eCEX appears to be an effective means of enhancing student evaluation.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>Students, Medical</kwd>
+<kwd>Clinical Competence/standards</kwd>
+<kwd>Observation</kwd>
+<kwd>Quality Assurance, Health Care</kwd>
+<kwd>Computers, Handheld</kwd>
+<kwd>Clinical Clerkship</kwd>
+<kwd>Internal Medicine</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="3"/>
+<ref-count count="13"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>According to the Liaison Committee on Medical Education (LCME), the nationally recognized accrediting authority for allopathic medical schools in USA and Canada, &#8220;there must be ongoing assessment that assures students have acquired and can demonstrate on direct observation the core clinical skills, behaviors, and attitudes that have been specified in the school&#39;s educational objectives.&#8221; In this context, the LCME considers meeting this standard to be absolutely necessary for accreditation.[<xref ref-type="bibr" rid="cit0001">1</xref>] Therefore, effective methods for accomplishing direct observation and assessment linked to educational objectives are vital for training medical students. However, several challenges exist in the direct observation and assessment of a medical student&#8217;s clinical skills. A major challenge to overcome is that such skills are rarely observed. According to Howley, up to 81&#37; of students reported never being observed interviewing or examining a patient during core third year clerkships. [<xref ref-type="bibr" rid="cit0002">2</xref>] Pulito reported that over of the 1056 comments generated by faculty on clinical evaluation forms, not a single one commented on the history-taking or physical examination skills of medical students. He determined that evaluation of a student&#8217;s clinical skills by faculty is commonly inferred from other factors, such as case presentations, or derived from information received from residents. [<xref ref-type="bibr" rid="cit0003">3</xref>]</p>
+<p>When direct observation does occur, standards for judging clinical performance are commonly not made explicit to the evaluator. [<xref ref-type="bibr" rid="cit0004">4</xref>] The lack of explicit performance standards affects the reliability and validity of competency assessments. For example, in a study of 326 British medical students, Hill noted that up to 29&#37; of a student&#8217;s score on a mini-CEX evaluation could be explained by faculty specific variables (i.e. the examiner&#8217;s stringency, subjectivity or satisfaction) - a higher percentage than that attributable to the student&#8217;s actual ability. [<xref ref-type="bibr" rid="cit0005">5</xref>]</p>
+<p>Although standardized patient examinations are commonly employed in the assessment of clinical skills, Holmboe has persuasively argued for continued importance of the role of faculty in assessing a trainee&#8217;s performance when caring for actual patients in a clinical setting. [<xref ref-type="bibr" rid="cit0006">6</xref>]</p>
+<p>The lack of effective strategies for making direct observation feasible in a real life clinical setting is the most frequently cited barrier to allowing direct observation to occur. [<xref ref-type="bibr" rid="cit0007">7</xref>] [<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0008">8</xref>] Assessment tools that are flexible enough to be used in dynamic clinical environments, and which have the capability to reliably monitor and record a student&#8217;s competencies as part of routine clinical workflow, have become key educational needs. To address some of these prevailing concerns and shortcomings, we set out to assess the feasibility of an electronic problem specific assessment tool (eCEX) in monitoring and recording student-competencies in our internal medicine clerkship. In addition, we wanted to assess the impact of a grading incentive on the number of directly observed student-patient encounters. We hypothesized that the eCEX would be useful in recording a student&#8217;s clinical performance and that students and evaluators would identify it as educationally valuable. Our secondary hypothesis was that a grading incentive (defined below) would be associated with an increase in the number of directly observed student-patient interactions.</p>
+<sec id="s0001">
+<title>Methods</title>
+<p><bold>Description of the technology -</bold> We developed a web-based content management system enabling the delivery of content to mobile devices. The main purpose of creating this system was to enable users with average computing skills to build flexible and customizable computer-based learning packages for distribution to mobile devices via direct internet links or as a downloaded program. Users of the system can create and manage the structure and layout of the content, links to other content within the program, and links to multimedia and external programs. This content management system differs from computer programming languages in that extensive technical expertise is not a prerequisite to producing web content. It is designed to make content distribution easy, so that it can be viewed and interacted with using Microsoft Windows-based mobile devices and, more recently, the iPhone and iPod Touch. Because the system has all its data stored in a central location, updating and viewing content in real-time is possible. The system was built on the Microsoft.netTM framework, and because it is Web-based, it is widely accessible. We have previously reported on our experience using this tool in distributing 19 of the core training problems from the Clerkship Directors in Internal Medicine (CDIM) Curriculum Guide and on our experience with using this tool as a patient-encounter log. [<xref ref-type="bibr" rid="cit0008">9</xref>, <xref ref-type="bibr" rid="cit0010">10</xref>]</p>
+<p>We recently equipped this software with a tool for the development of real-time assessment of student-competencies related to these 19 CDIM training problems. We built the assessment instrument using a cascading tree structure. After adding the training problem (e.g. abdominal pain) in the root directory, we added the competencies to be assessed (e.g. communication skills, history taking and physical exam skills) in subdirectories. Within each of the specific competency directories, we added line items (e.g. for abdominal pain history taking we added lines for pain characteristics, associated symptoms, past history of GI disease, family history of GI disease, medications, social history). Within each line, using an HTML editor, we added the specific items to be assessed (e.g. for abdominal pain &#8594; history taking &#8594; associated symptoms, added items included weight change, fever, dysuria and GI related symptoms such as diarrhea, melena, etc, mostly derived from the CDIM Curriculum). When displayed on a mobile device, these items appear as checkboxes. The authoring tool allows the user to define the minimum number of checked items that constitutes a &#8220;well done&#8221; versus &#8220;needs improvement&#8221; performance. Additionally, the tool allows the user to define the minimum number of &#8220;well done&#8221; lines required to receive a &#8220;well done&#8221; as opposed to &#8220;needs improvement&#8221;. This allows the grade to be rendered automatically. The faculty evaluators, however, have the option to override the grade at their discretion.</p>
+<p>We allowed the students to choose the problem-specific performance objectives on which they wished to be assessed (e.g. the physical exam objectives in a patient with abdominal pain). They, then, displayed the line items for that objective on their device and handed it to a faculty member (including residents). The faculty preceptors subsequently used the checklist to assess the students interacting with a real patient. We have termed this electronic problem-specific clinical evaluation tool the eCEX.</p>
+<fig id="f0001">
+<label>Figure 1</label>
+<caption><title>Some screen shots of the eCEX evaluation tool</title></caption>
+<graphic xlink:href="4276-7570-2-LE_F0001.jpg"/>
+</fig>
+<p>After the evaluation, the faculty member electronically signs the assessment record and this record of the student&#8217;s performance is then stored to a central server for tracking purposes.</p>
+<p><bold>Setting -</bold> The College of Human Medicine at Michigan State University trains third-year medical students in 6 communities throughout Michigan. During the academic year 2008 &#8211; 2009, we implemented the eCEX as a required element of the internal medicine clerkship in a convenience sample of 3 of our 6 community training sites. (student (n &#61; 56) with the remaining 3 training sites serving as controls and not using the eCEX (student n &#61; 56).</p>
+<p>For the grading incentive, students using the eCEX were to arrange 10 eCEX evaluations with their clinical preceptors as part of the requirements to pass the clerkship. Students chose both the specific competency (e.g. abdominal exam in a patient with abdominal pain) and the specific resident or attending evaluator at their discretion. They were also responsible for orienting and assisting the evaluator in the use of the eCEX software. Students at the control sites were required to complete a single observed complete history and physical exam, on a patient chosen for them by the evaluator, to pass the clerkship. All additional direct observations in the clerkship were discretionary.</p>
+<p>At the end of each 8-week clerkship rotation, all students and faculty were surveyed at the eCEX sites on the educational utility and technical aspects of the eCEX.</p>
+<p>(Appendix 1 and 2 here).</p>
+<p>Additionally, students in both study groups were surveyed on the number of times they were directly observed by either faculty or residents during their 8 weeks on the clerkship. All data were obtained using the online survey service &#8220;Survey Monkey&#8221; (<ext-link ext-link-type="uri" xlink:href="http://www.survemonkey.com">www.survemonkey.com</ext-link>).</p>
+<p>The data were downloaded into a spreadsheet and imported into SPSS for statistical analysis. The number of directly observed encounters was analyzed with a one-tailed t-test between the communities using the eCEX and those not using the eCEX, with significance set at &#60; .05. All other data were analyzed with descriptive statistics.</p>
+<p>The local Institutional Review Board approved this study.</p>
+</sec>
+<sec id="s0002">
+<title>Results</title>
+<p><bold>Student and Evaluator eCEX use -</bold> All 56 students in the eCEX group successfully uploaded 10 or more completed directly observed encounters. One hundred and twenty-nine faculty evaluators completed at least one eCEX. The average number of eCEX evaluations per faculty evaluator was 4.6 (range &#61; 1 to 19). Twenty-seven faculty evaluators (20.9&#37;) participated in a single eCEX whereas the remainder performed two or more eCEX evaluations.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Student and faculty eCEX use data</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="center"></td>
+<td align="center"><bold>Site 1</bold></td>
+<td align="center"><bold>Site 2</bold></td>
+<td align="center"><bold>Site 3</bold></td>
+</tr>
+<tr>
+<td align="center">Average number of evaluators per student per clerkship</td>
+<td align="center">3.7 (1 &#8211; 6)</td>
+<td align="center">3.6 (2 &#8211; 7)</td>
+<td align="center">4 (1 &#8211; 7)</td>
+</tr>
+<tr>
+<td align="center">Total number of evaluators per community</td>
+<td align="center">46</td>
+<td align="center">47</td>
+<td align="center">36</td>
+</tr>
+<tr>
+<td align="center">Average number of evaluations per evaluator</td>
+<td align="center">3.5 (&#43; 3.6) Range (1 &#8211; 19)</td>
+<td align="center">4.9 (&#43;) 3.7 Range (1- 14)</td>
+<td align="center">5.6 (&#43;) 5.2 Range (1-19)</td>
+</tr>
+<tr>
+<td align="center">&#37; Faculty doing 1 CEX</td>
+<td align="center">25&#37;</td>
+<td align="center">17&#37;</td>
+<td align="center">19.4&#37;</td>
+</tr>
+<tr>
+<td align="center">&#37; Faculty doing &#62; 2 CEX</td>
+<td align="center">46&#37;</td>
+<td align="center">62&#37;</td>
+<td align="center">66&#37;</td>
+</tr>
+<tr>
+<td align="center">50<sup>th</sup> percentile</td>
+<td align="center">2</td>
+<td align="center">4</td>
+<td align="center">3</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Each student was observed by an average of 3.6 to 4 separate faculty evaluators depending on the community (range &#61; 1 to 7 evaluators per student).</p>
+<p><bold>Survey Data on the educational utility and technical aspects of eCEX</bold> -Fifty-three of 56 (91&#37;) eCEX students and 71 of 125 faculty evaluators (55&#37;) responded to an online survey of their perceptions about the educational utility and technical aspects of the eCEX</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Faculty and student survey on the utility of eCEX</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="center"></td>
+<td align="center" colspan="2"><bold>Faculty (n&#61;72)</bold></td>
+<td align="center" colspan="2"><bold>Students (n&#61;53)</bold></td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center">Strongly agree or agree (&#37;)</td>
+<td align="center">Disagree or strongly disagree (&#37;)</td>
+<td align="center">Strongly agree or agree (&#37;)</td>
+<td align="center">Disagree or strongly disagree (&#37;)</td>
+</tr>
+<tr>
+<td align="center">Understand specific PE and HX competencies*</td>
+<td align="center">88.4</td>
+<td align="center">2.9</td>
+<td align="center">73.6</td>
+<td align="center">17.0</td>
+</tr>
+<tr>
+<td align="center">Technical Problems</td>
+<td align="center">1.5</td>
+<td align="center">88.2</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Difficulty fitting into work day</td>
+<td align="center">8.6</td>
+<td align="center">84.2</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">It was easy getting resident to observe</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">20.7</td>
+<td align="center">52.8</td>
+</tr>
+<tr>
+<td align="center">It was easy getting faculty to observe</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">11.6</td>
+<td align="center">69.8</td>
+</tr>
+<tr>
+<td align="center">Improved my assessments</td>
+<td align="center">74.7</td>
+<td align="center">5.6</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Improved my ability to give feedback</td>
+<td align="center">88.7</td>
+<td align="center">9.9</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Time it took me to learn to use the program (min)</td>
+<td align="center">6.3</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Time evaluating student (min)</td>
+<td align="center">13.3</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center"><italic>Overall Usefulness</italic></td>
+<td align="center">95.3</td>
+<td align="center">1.5</td>
+<td align="center">43.4</td>
+<td align="center">28.3</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Students and faculty both agreed that the eCEX helped them understand the specific history and physical exam competencies being assessed during the encounters (75.5 &#8211; 88.4&#37; agree/strongly agree). Faculty felt that the eCEX improved their assessments (74.7&#37;) and their ability to give feedback (88.7&#37;). The average time spent by faculty in evaluating a student was 13.3 minutes. Faculty spent an average of 6.3 minutes on learning to use the electronic checklist. They did not perceive accommodating the eCEX into their workday as difficult (84.2&#37;). However, only 11.6 &#8211; 20.7&#37; of the students agreed or strongly agreed that arranging for either residents or faculty to observe them was easy.</p>
+<p><bold>Number of directly observed encounters</bold> - All 112 students (100&#37;) reported the number of times they were directly observed by a resident or attending. Students in the eCEX group identified residents as observers of their focused history and focused physical examinations an average of 7.7 (&#43;/- 8.3) and 11.5 (&#43;/- 11.3) times respectively. Corresponding numbers for the control group were 4.6 &#43;/- 3.9 (p&#60;0.05) and 6.9 &#43;/- 7.4 (p&#60;0.05). Remainder of the various measures between the two groups was not statistically significant.</p>
+<p><bold>Evaluation of competencies chosen by students -</bold> Students were free to choose the specific training problem from our pre- specified list of problems and the competency in which they would be evaluated. All the students chose at least one physical exam competency on which to be evaluated, whereas 20&#37; of the students chose not to be evaluated on communication skills or history taking.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>eCEX student data</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="left"><bold>Communication Skills</bold></td>
+<td align="left"><bold>History taking</bold></td>
+<td align="left"><bold>Physical examination</bold></td>
+</tr>
+<tr>
+<td align="left">Average Number CEX&#8217;s per competency domain</td>
+<td align="left">2.1 (&#43;/- 1.8)</td>
+<td align="left">3.4 (&#43;/- 2.1)</td>
+<td align="left">5.6 (&#43;/- 2.7)</td>
+</tr>
+<tr>
+<td align="left">&#37; Students having NO evaluations in the domain</td>
+<td align="left">20.7</td>
+<td align="left">21.1</td>
+<td align="left">0</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0003">
+<title>Discussion</title>
+<p>There are several unique aspects to our study. To our knowledge, this is the first electronic mobile assessment tool linked to problem-specific performance objectives tied to a nationally recognized curriculum. Additionally, we believe this is the first comparative study assessing an intervention aimed at increasing the number of directly observed student-patient encounters.</p>
+<p>A number of studies have noted the difficulty encountered by faculty members in identifying the specific performance criteria upon which medical students should be evaluated. In a study of the implementation of a mini-CEX with 326 medical students, Hill commented that some examiners in the study were unsure of what standard to expect from medical students and problems existed &#8220;in trying to ensure that everyone was working to the same or similar standards.&#8221;[<xref ref-type="bibr" rid="cit0005">5</xref>] In another study of 396 mini-CEX assessments on 176 students, Fernando concluded that faculty evaluators were unsure of the level of performance expected of the learners. [<xref ref-type="bibr" rid="cit0011">11</xref>] In a study of 172 family medicine clerks, on the role of direct observation in clerkship ratings, Hasnain suggested that the high level of faculty-rater disagreement concerning clinical performance of students might have been due &#8220;to the fact that standards for judging clinical competence were not explicit&#8221;. [<xref ref-type="bibr" rid="cit0004">4</xref>]</p>
+<p>These findings should not be surprising given the nature of nationally recognized medical curricula. For example, the CDIM curriculum used in this study specifies that students should be able to demonstrate the ability to obtain at least 17 specific historical items, demonstrate at least 10 separate physical exam steps, and be able to counsel and encourage patients about smoking cessation, peak flow monitoring, environmental issues and asthma action plans when indicated. This volume of information makes knowing and remembering what a medical student should be able to do at a particular point in time and with a particular patient in a specific clinical situation very difficult. Therefore, assessment for attainment of the specific curricular objectives is difficult, if not impossible.</p>
+<p>Our results demonstrate that delivery of expected performance criteria just before planned assessments using the eCEX fostered an understanding among faculty evaluators and students of what to expect during the evaluation; specifically 88&#37; of faculty agreed that the eCEX helped them understand the physical exam and history competencies that they needed to evaluate, and 74&#37; of students agreed that the eCEX helped understand the specific history and physical exam competencies that they needed to know and demonstrate. In addition, 75&#37; to 89&#37; of the faculty respondents felt that the eCEX improved their assessments and their ability to give feedback.</p>
+<p>Our second objective was to test whether or not a grading incentive increased the number of directly observed patient. The use of a grading incentive to accomplish CEX evaluations is not a new concept. Kogan used it as an incentive for students to return their paper based mini-CEX booklets that were handed out at the beginning of their internal medicine clerkship. However, the incentive was not tied to the number of forms completed, unlike in our study where a grade was given only if the student completed 10 evaluations [<xref ref-type="bibr" rid="cit0008">8</xref>]. As in our study, the actual results of the mini-CEX evaluations in Kogan&#8217;s study were not tied to the final grade.</p>
+<p>Using a handheld device-based mini-CEX, Torre required students to complete 2 electronic mini-CEX evaluations during a 2-month clerkship and attained 100&#37; compliance. The presence or absence of a specific grading incentive was not mentioned in this study. Again, the results of the actual CEX evaluations did not impact a student&#8217;s final clerkship evaluation in Torre&#8217;s study. Neither Kogan&#8217;s, nor Torre&#8217;s study used a comparison group to assess the effect of their mini-CEX intervention on the number of directly observed encounters.</p>
+<p>In a study of 173 medical students, Fernando noted that only 41&#37; of students met the requirement of 3 mini-CEX evaluations in their final year of medical school. Fernando speculated that since these assessments were formative and did not count toward the students&#8217; final grade, the perceived importance of the mini-CEX may have been diminished [<xref ref-type="bibr" rid="cit0011">11</xref>].</p>
+<p>It has been estimated that adequate reliability of the mini-CEX can be achieved with 8 to 15 encounters [<xref ref-type="bibr" rid="cit0005">5</xref>]. Therefore, it is educationally important to ensure that a minimum number of CEX encounters occur. We have previously demonstrated that a grading incentive was associated with a very high rate of compliance with students meeting patient-log requirements. [<xref ref-type="bibr" rid="cit0010">10</xref>] In this study, we also demonstrated that a grading incentive was associated with 100&#37; compliance in all 56 students completing 10 eCEX evaluations.</p>
+<p>In their study, Fernando, et al commented: &#8220;Providing formal training (on the use of the mini-CEX) to all clinical staff who are likely to encounter students, or who may be approached by students for assessment, is probably unrealistic&#8221;. [<xref ref-type="bibr" rid="cit0011">11</xref>] The results of our study strongly suggest that at least when it comes to the faculty&#8217;s understanding of what to assess, formal training may not be necessary. Giving students the responsibility to orient faculty to the process, and to provide faculty with a detailed electronic checklist just prior to the assessment, may be an answer to the dilemma posed by Fernando.</p>
+<p>Several limitations, however, need to be kept in mind when interpreting the findings of our study. First, this is a single institution study and the results may not be generalized to other institutions. Second, the three intervention sites in the study were assigned based upon convenience and not via randomization. It is possible that site-specific characteristics, and not our intervention, may have explained the results. Third, we did not require our students to compete a full CEX, just a focused history or focused aspect of the physical examination. Thus our results may not be applied to situations in which a full CEX is required. Fourth, although we had an excellent survey response from the students, only 55&#37; of the faculty responded, and those who did not respond may have been less enthusiastic about the value of the eCEX. Fifth, we did not study the reliability of faculty assessments using the eCEX. The use of structured checklists in the assessment of clinical performance is known to at least double the accuracy of trainee assessment by identifying more performance errors.[<xref ref-type="bibr" rid="cit0012">12</xref>] However, this improved accuracy did not translate into more negative global assessments. The global assessments in our study were generated automatically, and several of the faculty commented that they appreciated this aspect of the eCEX. We aim to study the inter-rater reliability of the eCEX over the next academic year. Sixth, perhaps our study confirms a self-evident outcome; that a grading incentive provides a strong stimulus for students. Although the expectations were quite different for the 2 groups, students in each group met their respective requirement for directly observed encounters. Given that we assessed 2 separate interventions - a grading incentive and the eCEX tool - we cannot say with certainty which intervention increased the number of directly observed encounters. It is quite possible that the use of the eCEX, and not the grading incentive, stimulated more frequent direct observation. Finally, we do not know how allowing students to select the patient and specific competency assessment in the eCEX group influenced the studies outcome.</p>
+<p>We conclude that the use of a problem-specific electronic mobile checklist increased the students&#8217; and evaluators&#8217; understanding of the specific objectives of the observation, and the evaluators&#8217; self-reported ability to give feedback and provide assessments. We further conclude that a grading incentive increased the number of times a student reported being observed by a resident physician while performing a focused history and physical examination. Future studies on the inter-rater reliability of the eCEX are planned.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="web"><source>LCME Accreditation Standards [Internet] Washington: Liaison Committee on Medical Education c2009</source> [updated 30 October 2009; cited 2009 Dec 7] Available from <ext-link ext-link-type="uri" xlink:href="http://www.lcme.org/functionslist.htm">http://www.lcme.org/functionslist.htm</ext-link>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Howley</surname>, <given-names>LD</given-names></string-name>, <string-name><surname>Wilson</surname> <given-names>WG</given-names></string-name></person-group>. <article-title>Direct observation of students during clerkship rotations: a multiyear descriptive study</article-title>. <source>Acad Med</source>. <year>2004</year>;<volume>79</volume>(<issue>3</issue>):<fpage>276</fpage>-<lpage>80</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pulito</surname>, <given-names>AR</given-names></string-name>, <string-name><surname>Donnelly</surname> <given-names>MB</given-names></string-name>, <string-name><surname>Plymatle</surname> <given-names>M</given-names></string-name>, <string-name><surname>Mentzer</surname> <given-names>RM</given-names> <suffix>Jr</suffix></string-name></person-group>. <article-title>What do faculty observe of medical students&#8217; clinical performance?</article-title> <source>Teach Learn Med</source>. <year>2006</year> Spring;<volume>18</volume>(<issue>2</issue>):<fpage>99</fpage>-<lpage>104</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hasnain</surname> <given-names>M</given-names></string-name>, <string-name><surname>Connell</surname> <given-names>KJ</given-names></string-name>, <string-name><surname>Downing</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Olthoff</surname> <given-names>A</given-names></string-name>, <string-name><surname>Yudkowsky</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Toward meaningful evaluation of clinical competence: the role of direct observation in clerkship ratings</article-title>. <source>Acad Med</source>. <year>2004</year>;<volume>79</volume>(<supplement>10 Suppl</supplement>):<fpage>S21</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hill</surname> <given-names>F</given-names></string-name>, <string-name><surname>Kendall</surname> <given-names>K</given-names></string-name>, <string-name><surname>Galbraith</surname> <given-names>K</given-names></string-name>, <string-name><surname>Crossley</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Implementing the undergraduate mini-CEX: a tailored approach at Southampton University</article-title>. <source>Med Educ</source>. <year>2009</year>;<volume>43</volume>(<issue>4</issue>):<fpage>326</fpage>-<lpage>34</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Holmboe</surname> <given-names>ES</given-names></string-name></person-group>. <article-title>Faculty and the observation of trainees&#8217; clinical skills: problems and opportunities</article-title>. <source>Acad Med</source>. <year>2004</year> <month>Jan</month>;<volume>79</volume>(<issue>1</issue>):<fpage>16</fpage>-<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Torre</surname> <given-names>DM</given-names></string-name>, <string-name><surname>Simpson</surname> <given-names>DE</given-names></string-name>, <string-name><surname>Elnicki</surname> <given-names>DM</given-names></string-name>, <string-name><surname>Sebastian</surname> <given-names>JL</given-names></string-name>, <string-name><surname>Holmboe</surname> <given-names>ES</given-names></string-name></person-group>. <article-title>Feasibility, reliability and user satisfaction with a PDA-based mini-CEX to evaluate the clinical skills of third-year medical students</article-title>. <source>Teach Learn Med</source>. <year>2007</year>;<volume>19</volume>(<issue>3</issue>):<fpage>271</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kogan</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Bellini</surname> <given-names>LM</given-names></string-name>, <string-name><surname>Shea</surname> <given-names>JA</given-names></string-name></person-group>. <article-title>Feasibility, reliability, and validity of the mini-clinical evaluation exercise (mCEX) in a medicine core clerkship</article-title>. <source>Acad Med</source>. <year>2003</year> <month>Oct</month>;<volume>78</volume>(<supplement>10 Suppl</supplement>):<fpage>S33</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ferenchick</surname> <given-names>G</given-names></string-name>, <string-name><surname>Fetters</surname> <given-names>GM</given-names></string-name>, <string-name><surname>Carse</surname> <given-names>AM</given-names></string-name></person-group>. <article-title>Just in time: technology to disseminate curriculum and manage educational requirements with mobile technology</article-title>. <source>Teach Learn Med</source>. <year>2008</year>;<volume>20</volume>(<issue>1</issue>):<fpage>44</fpage>-<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ferenchick</surname> <given-names>G</given-names></string-name>, <string-name><surname>Mohamand</surname> <given-names>A</given-names></string-name>, <string-name><surname>Mireles</surname> <given-names>J</given-names></string-name>, <string-name><surname>Solomon</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Using patient encounter logs for mandated clinical encounters in an internal medicine clerkship</article-title>. <source>Teach Learn Med</source>. <year>2009</year>;<volume>21</volume>(<issue>4</issue>):<fpage>299</fpage>-<lpage>304</lpage></mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fernando</surname> <given-names>N</given-names></string-name>, <string-name><surname>Cleland</surname> <given-names>J</given-names></string-name>, <string-name><surname>McKenzie</surname> <given-names>H</given-names></string-name>, <string-name><surname>Cassar</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Identifying the factors that determine feedback given to undergraduate medical students following formative mini-CEX assessments</article-title>. <source>Med Educ</source>. <year>2008</year>;<volume>42</volume>(<issue>1</issue>):<fpage>89</fpage>-<lpage>95</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Noel</surname> <given-names>GL</given-names></string-name>, <string-name><surname>Herbers</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Caplow</surname> <given-names>MP</given-names></string-name>, <string-name><surname>Cooper</surname> <given-names>GS</given-names></string-name>, <string-name><surname>Pangaro</surname> <given-names>LN</given-names></string-name>, <string-name><surname>Harvey</surname> <given-names>J</given-names></string-name></person-group>. <article-title>How well do internal medicine faculty members evaluate the clinical skills of residents?</article-title> <source>Ann Intern Med</source>. <year>1992</year>;<volume>117</volume>(<issue>9</issue>):<fpage>757</fpage>-<lpage>65</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Whitcomb</surname> <given-names>ME</given-names></string-name></person-group>. <article-title>More on competency-based education</article-title>. <source>Acad Med</source>. <year>2004</year>;<volume>79</volume>(<issue>6</issue>):<fpage>493</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

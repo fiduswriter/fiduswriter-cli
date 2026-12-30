@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5458-11842-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Images in clinical medicine: Common iliac artery aneurysm with arteriovenous fistula</article-title>
+</title-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-09"><day>09</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="3"/>
+<table-count count="0"/>
+<ref-count count="1"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec>
+<title/><p>A 75 year old male was admitted with sudden onset unilateral left lower limb swelling and pain. He was a hypertensive on treatment for the last 10 years. He is a chronic smoker. On examination, the patient&#x2019;s blood pressure was 220/130 mm Hg and he had palpable abdominal pulsations. A bruit was audible over the patient&#x2019;s lower abdomen. An ultrasound showed a retroperitoneal cystic mass and CT scan confirm the presence of large aneurysm involving the left common iliac artery (<xref ref-type="fig" rid="f0001">Figure 1</xref>) which was compressing upon the ipsilateral common iliac vein (<xref ref-type="fig" rid="f0002">Figure 2</xref>, white arrow). A fistulous communication was found between the left common iliac artery and the vein (<xref ref-type="fig" rid="f0002">Figure 2</xref>, black arrow) with early contrast opacification of the common iliac vein and the inferior vena cava in the arterial phase (<xref ref-type="fig" rid="f0003">Figure 3</xref>). The patient developed chest pain and breathlessness and died due to cardiorespiratory arrest.</p>
+<fig id="f0001"><label>Figure 1:</label>
+<graphic xlink:href="CESW_A_1022712_F0001_B.jpg"/>
+</fig>
+<fig id="f0002"><label>Figure 2:</label>
+<graphic xlink:href="CESW_A_1022712_F0002_B.jpg"/>
+</fig>
+<fig id="f0003"><label>Figure 3:</label>
+<graphic xlink:href="CESW_A_1022712_F0003_B.jpg"/>
+</fig>
+<p>Isolated iliac artery aneurysm is a rare entity with reported incidence of 0.03 %. They tend to occur predominantly in male patients (5: 1) with a mean age of presentation of 75 years. Iliac artery aneurysms often go undetected for years because the patients usually remain asymptomatic unless complications supervene. Also the relative rarity of these aneurysms lead to low index of suspicion in patients with chronic pelvic pain or an overt vascular emergency. The rate of rupture of common iliac artery aneurysms varies from 14&#x2013;75 %. The aneurysm can rupture into any of the adjacent organs including the bowel, bladder, ureter or very rarely into the adjacent common iliac vein resulting in an arteriovenous fistula. Patients with arteriovenous fistula present with a distinct triad of findings described by McAuley et a<xref ref-type="bibr" rid="cit0001">l <sup>(1</sup></xref><sup>)</sup>: high-output cardiac failure of precipitous onset, a pulsatile abdominal mass accompanied by a thrill and bruit, and unilateral lower-extremity ischemia or venous engorgement. This triad of clinical findings should raise a suspicion of arteriovenous fistula and guide the further investigations.</p>
+<p>Learning Points</p>
+<list id="l0001" list-type="order">
+<list-item><p>In a patient presenting with sudden onset lower limb edema, abdominal bruit and high output cardiac failure, a possibility of an arteriovenous fistula should be considered in the differential diagnosis.</p></list-item>
+<list-item><p>CT scan is the modality of choice for investigation as it can exquisitely demonstrate the site of the fistula and can provide a further roadmap for endovascular treatment.</p></list-item></list>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McAuley</surname> <given-names>CE</given-names></string-name>, <string-name><surname>Peitzman</surname> <given-names>AB</given-names></string-name>, <string-name><surname>deVries</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Silver</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Steed</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Webster</surname> <given-names>MW.</given-names></string-name></person-group> <article-title>The syndrome of spontaneous iliac arteriovenous fistula: a distinct clinical and pathophysiologic entity</article-title>. <source>Surgery</source> <year>1986</year> <month>Mar</month>;<volume>99</volume>(<issue>3</issue>):<fpage>373</fpage>&#x2013;<lpage>7</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

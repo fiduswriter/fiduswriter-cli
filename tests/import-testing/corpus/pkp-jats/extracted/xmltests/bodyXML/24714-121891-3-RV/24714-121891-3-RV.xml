@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">24714-121891-3-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>MOLECULAR CHARACTERIZATION AND ANTIBIOTIC RESISTANCE OF <italic>Enterococcus</italic> SPECIES FROM GUT MICROBIOTA OF CHILEAN ALTIPLANO CAMELIDS</article-title>
+<alt-title>Gut Microbiota of Chilean Camelids</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<p><bold>Introduction</bold>. <italic>Enterococcus</italic> is one of the major human pathogens able to acquire multiple antibiotic resistant markers as well as virulence factors which also colonize remote ecosystems including wild animals. In this work we characterized the <italic>Enterococcus</italic> population colonizing the gut of Chilean Altilplano camelids without foreign human contact.</p>
+<p><bold>Material and Methods</bold>. Rectal swabs from 40 llamas and 10 alpacas were seeded in M-<italic>Enterococcus</italic> agar, selecting a total of 57 isolates. Species identification was performed by biochemical classical tests, semi-automated WIDER system, mass spectrometry analysis by MALDI-TOF, and finally after nucleotide sequence of internal fragments of the 16S rRNA, <italic>rpo</italic>B, <italic>phe</italic>S, and <italic>aac</italic>(6)- <italic>I</italic>genes. Genetic diversity was measured by PFGE-<italic>Sma</italic>I, whereas the antibiotic susceptibility was determined by the WIDER system. Carriage of virulence factors was explored by PCR.</p>
+<p><bold>Results.</bold> Our results demonstrated that the most prevalent specie was <italic>Enterococcus hirae</italic> (82%), followed by other non-<italic>Enterococcus faecalis</italic> non- <italic>Enterococcus faecium</italic>species. Some discrepancies were detected among the identification methods used, and the most reliable were the <italic>rpo</italic>B, <italic>phe</italic>S, and <italic>aac</italic>(6)- <italic>I</italic>nucleotide sequenciation. Selected isolates exhibited susceptibility to almost all studied antibiotics, and virulence factors were not detected by PCR. Finally, some predominant clones were characterized by PFGE into a diverse genetic background.</p>
+<p><bold>Conclusion</bold>. <italic>Enterococcus</italic> species from the Chilean camelids gut microbiota were different to those adapted to humans, and remained free of antibiotic resistance mechanisms as well as virulence factors.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>Enterococcus</kwd>
+<kwd>Molecular</kwd>
+<kwd>Identification</kwd>
+<kwd>Antibiotic</kwd>
+<kwd>Resistance</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="2"/>
+<ref-count count="28"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>Latin American camelids are genetically related to those living in Asia or Africa, although they are much smaller, have no hump and have adaptations that allow them to thrive at high elevations (<xref ref-type="bibr" rid="cit0001">1</xref>). Nowadays they are divided into four species, two of them free-living (<italic>Lama guanicoe</italic> and <italic>Vicugna vicugna</italic>) and the other two domestic (<italic>Lama glama</italic> and <italic>Lama pacos</italic>) (<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0003">3</xref>). The natural habitat of South-American camelids is the Altiplano, the high Andean plateau extending through the countries of Bolivia, Peru, Argentina and Chile. The Altiplano is a special ecosystem characterized by its high altitude and the scarcity of oxygen.</p>
+<p>The main occupation of Altiplano natives is camelid stockbreeding and they exploit both their meat and their fleece. The highest mortality and morbidity period of these animals is among the newborn, which in industrial countries only affects 2-3% (<xref ref-type="bibr" rid="cit0004">4</xref>-<xref ref-type="bibr" rid="cit0007">7</xref>), whereas in the Altiplano the mortality is higher (<xref ref-type="bibr" rid="cit0008">8</xref>). In Chile, camelids inhabit the regions of Arica and Parinacota (about 3,800 meters above sea level) and consist of a population of 19,066 alpacas and 17,392 llamas (<xref ref-type="bibr" rid="cit0009">9</xref>).</p>
+<p>The major health diseases affecting camelids are the infectious diseases, including newborn diarrhea, acute respiratory processes, and bacteremia (<xref ref-type="bibr" rid="cit0010">10</xref>). Moreover, they have no access to veterinary control, and infrequent contact with foreign humans and antimicrobial drugs. In 1993, the first report of bacteremia in a llama by <italic>Enterococcus</italic> sp. (<xref ref-type="bibr" rid="cit0011">11</xref>) was described, and more recently neonatal sepsis was characterized by Dolente <italic>et al</italic>. (<xref ref-type="bibr" rid="cit0012">12</xref>). The aim of this work was to characterize the <italic>Enterococcus</italic> species of the gut microbiota of Chilean Altiplano camelids, focusing on their identification by phenotypic and molecular methods.</p>
+</sec>
+<sec id="s0002">
+<title>MATERIAL AND METHODS</title>
+<p><bold>Samples Collection.</bold> A total of 50 rectal swabs were collected from 40 alpacas and 10 llamas in different farms of Putre (Parinacota). Samples were collected during two different days, maintained at room temperature using Copan Transystem swabs (Copan, Brescia, Italy) and transported to the Antofagasta University. Samples were pre-enriched on BHI broth at 37&#x00BA;C during 18 hours, and then seeded on M-<italic>Enterococcus</italic> and incubated at 37&#x00BA;C during 48 hours. All media were purchased from Difco (Detroit, MI).</p>
+<p><bold>Bacterial Identification and Antibiotic Susceptibility</bold>. From each plate, at least 5 different colonies were re-seeded and identified to the species level by MALDI-TOF MS. Complementary phenotypic analysis as well as antibiotic susceptibility were performed by WIDER semiautomatic system (Fco. Soria Melguizo, Madrid, Spain). Clinical and Laboratory Standards Institute (CLSI) criteria for antibiotic susceptibility breakpoints were applied (<xref ref-type="bibr" rid="cit0013">13</xref>). Whole DNA of all enterococci strains was obtained by re-suspending one colony in 200 &#x00B5;l of distilled water, heating at 95&#x00B0;C for 10 minutes, centrifuging for 5 minutes at 13000 rpm, and collecting the supernatant. Five &#x00B5;l of the supernatant was used as template in the PCR reaction. Enterococcal species were assigned after PCR amplification of 16S rRNA, <italic>rpo</italic>B, <italic>rpo</italic>A, <italic>aac</italic>(6&#x2019;)-<italic>I</italic>, and <italic>phe</italic>S genes genes, the subsequent nucleotide sequenciation in a ABI PRISM 3130 Genetic Analyzer (Applied Biosystems) and the comparison with BLAST database tool (<ext-link ext-link-type="uri" xlink:href="http://blast.ncbi.nlm.nih.gov/Blast.cgi">http://blast.ncbi.nlm.nih.gov/Blast.cgi</ext-link>). Primers and conditions are shown in <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Primers and conditions used in this study.</title></caption>
+<table>
+<tr>
+<th align="left">Primer</th>
+<th align="left">Sequence (5&#x2019;&#x2192;3&#x2019;)</th>
+<th align="left">Size</th>
+<th align="left">Reference</th>
+</tr>
+<tr>
+<td align="left"><italic>BAc08F</italic></td>
+<td align="left">AGAGTTTGATCCTGGCTCAG</td>
+<td align="left">1398</td>
+<td align="left">&#160;</td>
+</tr>
+<tr>
+<td align="left"><italic>Uni 1390R</italic></td>
+<td align="left">GACGGGCGGTGTGTACAA</td>
+</tr>
+<tr>
+<td align="left"><italic>rpoA-21-F</italic></td>
+<td align="left">GACAGACCCTCACGAATA</td>
+<td align="left">533</td>
+<td align="left">Naser <italic>et al</italic>., 2005</td>
+</tr>
+<tr>
+<td align="left"><italic>rpoA-23-R</italic></td>
+<td align="left">AGTTCATCATGCTGTAGTA</td>
+</tr>
+<tr>
+<td align="left"><italic>aac-1</italic></td>
+<td align="left">GGATAGCGGATGATTATCA</td>
+<td align="left">840</td>
+<td align="left">Del Campo <italic>et al</italic>., 2005</td>
+</tr>
+<tr>
+<td align="left"><italic>aac-2</italic></td>
+<td align="left">TAAGAGTTTAATGAATAATTA</td>
+</tr>
+<tr>
+<td align="left"><italic>pheS-21-F</italic></td>
+<td align="left">CAYCCNGCHCGYGAYATGC</td>
+<td align="left">455</td>
+<td align="left">Naser <italic>et al.</italic>, 2005</td>
+</tr>
+<tr>
+<td align="left"><italic>pheS-22-R</italic></td>
+<td align="left">CCWARVCCRAARGCAAARCC</td>
+</tr>
+<tr>
+<td align="left"><italic>ace-F</italic></td>
+<td align="left">GTCTGTCTTTTCACTTGTTTCT</td>
+<td align="left">1003</td>
+<td align="left">Rich <italic>et al.</italic>, 1999</td>
+</tr>
+<tr>
+<td align="left"><italic>ace-R</italic></td>
+<td align="left">GAGCAAAAGTTCAATCGTTGAC</td>
+</tr>
+<tr>
+<td align="left"><italic>efaA-F</italic></td>
+<td align="left">GACAGACCCTCACGAATA</td>
+<td align="left">705</td>
+<td align="left">Eaton and Gasson, 2001</td>
+</tr>
+<tr>
+<td align="left"><italic>efaA-R</italic></td>
+<td align="left">AGTTCATCATGCTGTAGTA</td>
+</tr>
+<tr>
+<td align="left"><italic>cylA-F</italic></td>
+<td align="left">TGGATGATAGTGATAGGAAGT</td>
+<td align="left">517</td>
+<td align="left">Eaton and Gasson, 2001</td>
+</tr>
+<tr>
+<td align="left"><italic>cylA-R</italic></td>
+<td align="left">TCTACAGTAAATCTTTCGTCA</td>
+</tr>
+<tr>
+<td align="left"><italic>agg-F</italic></td>
+<td align="left">AAGAAAAAGAAGTAGACCAAC</td>
+<td align="left">1553</td>
+<td align="left">Eaton and Gasson, 2001</td>
+</tr>
+<tr>
+<td align="left"><italic>agg-R</italic></td>
+<td align="left">AAACGGCAAGACAAGTAAATA</td>
+</tr>
+<tr>
+<td align="left"><italic>esp-F</italic></td>
+<td align="left">TTGCTAATGCTAGTCCACGACC</td>
+<td align="left">933</td>
+<td align="left">Eaton and Gasson, 2001</td>
+</tr>
+<tr>
+<td align="left"><italic>esp-R</italic></td>
+<td align="left">GCGTCAACACTTGCATTGCCGA</td>
+</tr>
+<tr>
+<td align="left"><italic>gelE-F</italic></td>
+<td align="left">ACGCATTGCTTTTCCATC</td>
+<td align="left">419</td>
+<td align="left">Eaton and Gasson, 2001</td>
+</tr>
+<tr>
+<td align="left"><italic>gelE-R</italic></td>
+<td align="left">ACCCCGTATCATTGGTTT</td>
+</tr>
+</table>
+</table-wrap>
+<p><bold>Virulence Genes Detection</bold>. Presence of <italic>efa</italic>A, <italic>agg</italic>, <italic>gel</italic>E, <italic>esp</italic>, <italic>cyl</italic>A and <italic>ace</italic> genes were investigated by PCR using specific primers and consitions previously described (<xref ref-type="table" rid="t0001">Table 1</xref>). Positive and negative control strains were included in each experiment.</p>
+<p><bold>Genetic Relationship</bold>. Pulsed Field Gel Electrophoresis (PFGE) Genomic DNA was prepared in agarose plugs, digested with SmaI (New England BioLabs, Beverly, MA), and run on a CHEF-DR III (Bio-Rad Laboratories, Hercules, CA), as described previously (<xref ref-type="bibr" rid="cit0014">14</xref>). Electrophoresis conditions were 6 V/cm<sup>2</sup>, 14&#x00BA;C and 22 hours for all species and <italic>Sma</italic>I digestion and 5-35s. Band pattern analysis was performed constructing a UPGMA dendrograme based on Dice&#x2019;s coefficient by the Phoretrix 5.0 software. Isolates were considered related if their PFGE banding patterns were &#x2265;80% similar.</p>
+</sec>
+<sec id="s0003">
+<title>RESULTS AND DISCUSION</title>
+<p>After selective culture of the 50 rectal swabs from 40 llamas and 10 alpacas, a total of 57 unrelated colonies presenting compatible morphology with <italic>Enterococcus</italic> were finally selected. Initially, up to 5 morphological different colonies were analyzed from each sample, but finally only one colony by specie and pulsotype was further selected. The most frequent human related species <italic>Enterococcus faecalis</italic> and <italic>Enterococcus faecium</italic> was not found, and some discrepancies were detected in their identification (<xref ref-type="table" rid="t0002">Table 2</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Bacterial identification obtained by the different systems used in the 57 isolates.</title></caption>
+<table>
+<tr>
+<th align="left">&#160;</th>
+<th align="left">Identification System</th>
+</tr>
+<tr>
+<th align="left">WIDER</th>
+<th align="left">MALDI-TOF</th>
+<th align="left">16S rRNA</th>
+<th align="left">rpoB</th>
+<th align="left">pheS</th>
+<th align="left">aac(6&#x2019;)-I</th>
+</tr>
+<tr>
+<td align="left"><italic>E. hirae</italic></td>
+<td align="left">41</td>
+<td align="left">46</td>
+<td align="left">47</td>
+<td align="left">47</td>
+<td align="left">47</td>
+<td align="left">47</td>
+</tr>
+<tr>
+<td align="left"><italic>E. mundtii</italic></td>
+<td align="left">12</td>
+<td align="left">7</td>
+<td align="left">6</td>
+<td align="left">6</td>
+<td align="left">6</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left"><italic>E. casseliflavus</italic></td>
+<td align="left">3</td>
+<td align="left">3</td>
+<td align="left">3</td>
+<td align="left">3</td>
+<td align="left">3</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left"><italic>E. gallinarum</italic></td>
+<td align="left">1</td>
+<td align="left">1</td>
+<td align="left">1</td>
+<td align="left">1</td>
+<td align="left">1</td>
+<td align="left">-</td>
+</tr>
+</table>
+</table-wrap>
+<p>According to that previously described (<xref ref-type="bibr" rid="cit0015">15</xref>), the specie was finally assigned by the 16S rRNA, <italic>rpo</italic>B, <italic>phe</italic>S and <italic>aac</italic>(6&#x2019;)-I genes which were concordant in all of them. The worst result was obtained with the semiautomated WIDER system, based on phenotypical and biochemical tests. MALDI-TOF technology only misidentified the <italic>Enterococcus hirae</italic> isolates which were assigned to <italic>Enterococcus mundtii</italic>. Nevertheless, MALDI-TOF could be actually considered as a reliable method for enterococcal identification (<xref ref-type="bibr" rid="cit0016">16</xref>-<xref ref-type="bibr" rid="cit0019">19</xref>).</p>
+<p><italic>E. hirae</italic> was the most frequent species detected (82.5%) followed by <italic>E. mundtii</italic>(10.5%), <italic>Enterococcus casseliflavus</italic> (5.2%) and finally <italic>Enterococcus gallinarum</italic>(1.7%). Previous reports of gut microbiota from wild animals, including geese, free-living raptors, and other animals, confirmed the presence of these species (<xref ref-type="bibr" rid="cit0020">20</xref>-<xref ref-type="bibr" rid="cit0022">22</xref>).</p>
+<p>Antibiotic resistance for penicillin, ampicillin, amoxicillin/clavulanate, daptomycin, levofloxacin, erythromycin, linezolid, minocycline and nitrofurantoin was not detected in any enterococcal isolate, and glycopeptide resistance was confirmed in 3 <italic>E. casseliflavus</italic> isolates (CMI=8 &#x00B5;g/ml for vancomycin and susceptibility to teicoplanin). Five <italic>E. hirae</italic>isolates and one <italic>E. casseliflavus</italic> isolate exhibited resistance to quinupristin/dalfopristin. The <italic>E. gallinarum</italic> isolate exhibited resistance to fosfomycin and rifampin. Virulence genes were not amplified in any enterococcal strains. Dissemination of antibiotic resistance mechanisms and virulence genes have been demonstrated in enterococcal isolates from wild animals (<xref ref-type="bibr" rid="cit0022">22</xref>-<xref ref-type="bibr" rid="cit0025">25</xref>), although in our case the Altiplano remains as a remote region with scarce antibiotic exposition.</p>
+<p>As to the genetic variability of these isolates by the PFGE analysis, 8 unrelated band patterns for the <italic>E. hirae</italic> isolates and 3 for the <italic>E. mundtii</italic> isolates were identified (<xref ref-type="fig" rid="f0001">Fig. 1</xref>). Pulsotype F was the most frequent, representing 57% of all <italic>E. hirae</italic> isolates, suggesting a common source of this clone, or animal to animal transmission. Although the animals belonged to different farms and are separated in the night, during the day, they grace free during and can have contact.</p>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title>Dendrograme of genetic relationship of the most frequent <italic>E. hirae</italic> and <italic>E. mundtii</italic> pulsotypes.</title></caption>
+<graphic xlink:href="24714-121891-3-RV_F0001.jpg"/>
+</fig>
+<p>In conclusion, <italic>Enterococcus</italic> from the Chilean camelids gut microbiota were different to those adapted to humans ( <italic>E. faecalis</italic>and<italic>E. faecium</italic> ), and remained free of antibiotic resistance mechanisms as well as virulence factors. Genetic studies demonstrated the existence of several lineages in each species, suggesting a non-clonal situation. Although <italic>Enterococcus</italic> might be a major cause of bacteremia in the newborn animals (<xref ref-type="bibr" rid="cit0011">11</xref>,<xref ref-type="bibr" rid="cit0012">12</xref>), our results pointed to that isolates potentially pathogenic are not present in the gut of these animals.</p>
+</sec>
+<sec id="s0004">
+<title>ACKNOWLEDGEMENTS</title>
+</sec>
+<sec id="s0005">
+<title>CONFLICT OF INTEREST</title>
+<p>Nothing to declare</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wheeler</surname> <given-names>JC</given-names></string-name></person-group>. <article-title>Evolution and present situation of the South-American Camelidae</article-title>. <source>Biol J Linn Soc</source> <year>1995</year>;<volume>54</volume>:<fpage>271</fpage>-<lpage>95</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kadwell</surname> <given-names>M</given-names></string-name>, <string-name><surname>Fernandez</surname> <given-names>M</given-names></string-name>, <string-name><surname>Stanley</surname> <given-names>HF</given-names></string-name>, <string-name><surname>Baldi</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Genetic analysis reveals the wild ancestors of the llama and the alpaca</article-title>. <source>Proc R Soc Lond</source> <year>2001</year>;<volume>268</volume>:<fpage>2575</fpage>-<lpage>84</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mar&#x00ED;n</surname> <given-names>J</given-names></string-name>, <string-name><surname>Zapata</surname> <given-names>B</given-names></string-name>, <string-name><surname>Gonz&#x00E1;lez</surname> <given-names>B</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Sistem&#x00E1;tica, taxonom&#x00ED;a y domesticaci&#x00F3;n de alpacas y llamas: nueva evidencia cromos&#x00F3;mica y molecular</article-title>. <source>Rev Chil Hist Nat</source> <year>2007</year>;<volume>80</volume>:<fpage>121</fpage>-<lpage>40</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>D&#x2019;Alterio</surname> <given-names>GL</given-names></string-name>, <string-name><surname>Knowles</surname> <given-names>TG</given-names></string-name>, <string-name><surname>Eknaes</surname> <given-names>EI</given-names></string-name>, <string-name><surname>Loevland</surname> <given-names>IE</given-names></string-name>, <string-name><surname>Foster</surname> <given-names>AP</given-names></string-name></person-group>. <article-title>Postal survey of the population of South American camelids in the United Kingdom in 2000/01</article-title>. <source>Vet Rec</source> <year>2006</year>;<volume>158</volume>:<fpage>86</fpage>-<lpage>90</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Davis</surname> <given-names>R</given-names></string-name>, <string-name><surname>Keeble</surname> <given-names>E</given-names></string-name>, <string-name><surname>Wright</surname> <given-names>A</given-names></string-name>, <string-name><surname>Morgan</surname> <given-names>KL</given-names></string-name></person-group>. <article-title>South American camelids in the United Kingdom: population statistics, mortality rates and causes of death</article-title>. <source>Vet Rec</source> <year>1998</year>;<volume>142</volume>:<fpage>162</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sharpe</surname> <given-names>MS</given-names></string-name>, <string-name><surname>Lord</surname> <given-names>LK</given-names></string-name>, <string-name><surname>Wittum</surname> <given-names>TE</given-names></string-name>, <string-name><surname>Anderson</surname> <given-names>DE</given-names></string-name></person-group>. <article-title>Pre-weaning morbidity and mortality of llamas and alpacas</article-title>. <source>Aust Vet J</source> <year>2009</year>;<volume>87</volume>:<fpage>56</fpage>-<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wright</surname> <given-names>A</given-names></string-name>, <string-name><surname>Davis</surname> <given-names>R</given-names></string-name>, <string-name><surname>Keeble</surname> <given-names>E</given-names></string-name>, <string-name><surname>Morgan</surname> <given-names>KL</given-names></string-name></person-group>. <article-title>South American camelids in the United Kingdom: reproductive failure, pregnancy diagnosis and neonatal care</article-title>. <source>Vet Rec</source> <year>1998</year>;<volume>142</volume>:<fpage>214</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Ameghino</surname> <given-names>E</given-names></string-name>, <string-name><surname>De Martini</surname> <given-names>J</given-names></string-name></person-group>. <source>Mortalidad de cr&#x00ED;as de alpacas. Bolet&#x00ED;n de divulgaci&#x00F3;n del Instituto Veterinario de Investigaciones Tropicales y de Altura (IVITA)</source>. <publisher-name>Universidad de San Marcos</publisher-name>, <publisher-loc>Lima, Per&#x00FA;</publisher-loc>, <year>1991</year>; pages <fpage>71</fpage>-<lpage>80</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="book"><collab>Instituto Nacional de Estad&#x00ED;stica (INE)</collab> (<year>2007</year>) <source>VII Censo Nacional Agropecuario y Forestal</source>. <publisher-loc>Santiago, Chile</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mart&#x00ED;n</surname> <given-names>C</given-names></string-name>, <string-name><surname>Pinto</surname> <given-names>J</given-names></string-name>, <string-name><surname>Chris</surname> <given-names>E</given-names></string-name>, <string-name><surname>V&#x00E1;zquez</surname> <given-names>C</given-names></string-name>, <string-name><surname>Dolores</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Cam&#x00E9;lidos Sudamericanos: estado sanitario de sus cr&#x00ED;as</article-title>. <source>RCCV</source> <year>2010</year>;<volume>4</volume>:<fpage>37</fpage>-<lpage>50</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Burkhardt</surname> <given-names>J</given-names></string-name>, <string-name><surname>Janovitz</surname> <given-names>E</given-names></string-name>, <string-name><surname>Bowersock</surname> <given-names>T</given-names></string-name>, <string-name><surname>Higgins</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Septicemic <italic>Enterococcus</italic> infection in an adult llama</article-title>. <source>J Vet Diagn Invest</source> <year>1993</year>;<volume>5</volume>:<fpage>106</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dolente</surname> <given-names>BA</given-names></string-name>, <string-name><surname>Lindborg</surname> <given-names>S</given-names></string-name>, <string-name><surname>Palmer</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Wilkins</surname> <given-names>PA</given-names></string-name></person-group>. <article-title>Culture-positive sepsis in neonatal camelids: 21 cases</article-title>. <source>J Vet Intern Med</source> <year>2007</year>;<volume>21</volume>:<fpage>519</fpage>-<lpage>25</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="book"><collab>Clinical Laboratory Standards Institute</collab>. <source>Performance standards for antimicrobial susceptibility testing: twenty-second Informational</source>. <comment>Supplement M100&#x2013;S22</comment>, <year>2012</year>. <publisher-name>CLSI</publisher-name>, <publisher-loc>Wayne, PA</publisher-loc></mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Murray</surname> <given-names>BE</given-names></string-name>, <string-name><surname>Singh</surname> <given-names>KV</given-names></string-name>, <string-name><surname>Heath</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Sharma</surname> <given-names>BR</given-names></string-name>, <string-name><surname>Weinstock</surname> <given-names>GM</given-names></string-name></person-group>. <article-title>Comparison of genomic DNAs of different enterococcal isolates using restriction endonucleases with infrequent recognition sites</article-title>. <source>J Clin Microbiol</source> <year>1990</year>; <volume>28</volume>:<fpage>2059</fpage>&#x2013;<lpage>63</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Naser</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Dawyndt</surname> <given-names>P</given-names></string-name>, <string-name><surname>Hoste</surname> <given-names>B</given-names></string-name>, <string-name><surname>Gevers</surname> <given-names>D</given-names></string-name>, <string-name><surname>Vandemeulebroecke</surname> <given-names>K</given-names></string-name>, <string-name><surname>Cleenwerck</surname> <given-names>I</given-names></string-name>, <string-name><surname>Vancanneyt</surname> <given-names>M</given-names></string-name>, <string-name><surname>Swings</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Identification of lactobacilli by <italic>phe</italic>S and <italic>rpo</italic>A gene sequence analyses</article-title>. <source>Int J Syst Evol Microbiol</source> <year>2005</year>;<volume>57</volume>:<fpage>2777</fpage>-<lpage>89</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Facklam</surname> <given-names>RR</given-names></string-name>, <string-name><surname>Collins</surname> <given-names>MD</given-names></string-name></person-group>. <article-title>Identification of <italic>Enterococcus</italic> species isolated from human infections by a conventional test scheme</article-title>. <source>J Clin Microbiol</source> <year>1989</year>; <volume>27</volume>:<fpage>731</fpage>&#x2013;<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Goh</surname> <given-names>SH</given-names></string-name>, <string-name><surname>Facklam</surname> <given-names>RR</given-names></string-name>, <string-name><surname>Chang</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Identification of <italic>Enterococcus</italic> species and phenotypically similar <italic>Lactococcus</italic> and <italic>Vagococcus</italic> species by reverse checkerboard hybridization to chaperonin 60 gene sequences</article-title>. <source>J Clin Microbiol</source> <year>2000</year>;<volume>38</volume>:<fpage>3953</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Benagli</surname> <given-names>C</given-names></string-name>, <string-name><surname>Rossi</surname> <given-names>V</given-names></string-name>, <string-name><surname>Dolina</surname> <given-names>M</given-names></string-name>, <string-name><surname>Tonolla</surname> <given-names>M</given-names></string-name>, <string-name><surname>Petrini</surname> <given-names>O</given-names></string-name></person-group>. <article-title>Matrix-assisted laser desorption ionization-time of flight mass spectrometry for the identification of clinically relevant bacteria</article-title>. <source>PLoS One</source> <year>2011</year>; <volume>6</volume>:<fpage>e16424</fpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fang</surname> <given-names>H</given-names></string-name>, <string-name><surname>Ohlsson</surname> <given-names>AK</given-names></string-name>, <string-name><surname>Ullberg</surname> <given-names>M</given-names></string-name>, <string-name><surname>Ozenci</surname> <given-names>V</given-names></string-name></person-group>. <article-title>Evaluation of species-specific PCR, Bruker MS, VITEK MS and the VITEK 2 system for the identification of clinical <italic>Enterococcus</italic> isolates</article-title>. <source>Eur J Clin Microbiol Infect Dis</source> <year>2012</year>;<volume>31</volume>:<fpage>3073</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Han</surname> <given-names>D</given-names></string-name>, <string-name><surname>Unno</surname> <given-names>T</given-names></string-name>, <string-name><surname>Jang</surname> <given-names>J</given-names></string-name>, <string-name><surname>Lim</surname> <given-names>K</given-names></string-name>, <string-name><surname>Lee</surname> <given-names>SN</given-names></string-name>, <string-name><surname>Ko</surname> <given-names>G</given-names></string-name>, <string-name><surname>Sadowsky</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Hur</surname> <given-names>HG</given-names></string-name></person-group>. <article-title>The occurrence of virulence traits among high-level aminoglycosides resistant <italic>Enterococcus</italic> isolates obtained from feces of humans, animals, and birds in South Korea</article-title>. <source>Int J Food Microbiol</source> <year>2011</year>;<volume>144</volume>:<fpage>387</fpage>-<lpage>92</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Marrow</surname> <given-names>J</given-names></string-name>, <string-name><surname>Whittington</surname> <given-names>JK</given-names></string-name>, <string-name><surname>Mitchell</surname> <given-names>M</given-names></string-name>, <string-name><surname>Hoyer</surname> <given-names>LL</given-names></string-name>, <string-name><surname>Maddox</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Prevalence and antibiotic-resistance characteristics of Enterococcus spp. isolated from free-living and captive raptors in Central Illinois</article-title>. <source>J Wildl Dis</source> <year>2009</year>;<volume>45</volume>:<fpage>302</fpage>-<lpage>13</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Radhouani</surname> <given-names>H</given-names></string-name>, <string-name><surname>Silva</surname> <given-names>N</given-names></string-name>, <string-name><surname>Poeta</surname> <given-names>P</given-names></string-name>, <string-name><surname>Torres</surname> <given-names>C</given-names></string-name>, <string-name><surname>Correia</surname> <given-names>S</given-names></string-name>, <string-name><surname>Igrejas</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Potential impact of antimicrobial resistance in wildlife, environment and human health</article-title>. <source>Front Microbiol</source> <year>2014</year>; <volume>5</volume>:<fpage>23</fpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lanthier</surname> <given-names>M</given-names></string-name>, <string-name><surname>Scott</surname> <given-names>A</given-names></string-name>, <string-name><surname>Lapen</surname> <given-names>DR</given-names></string-name>, <string-name><surname>Zhang</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Topp</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Frequency of virulence genes and antibiotic resistances in <italic>Enterococcus</italic> spp. isolates from wastewater and feces of domesticated mammals and birds, and wildlife</article-title>. <source>Can J Microbiol</source> <year>2010</year>;<volume>56</volume>:<fpage>715</fpage>-<lpage>29</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Poeta</surname> <given-names>P</given-names></string-name>, <string-name><surname>Costa</surname> <given-names>D</given-names></string-name>, <string-name><surname>Igrejas</surname> <given-names>G</given-names></string-name>, <string-name><surname>Rodrigues</surname> <given-names>J</given-names></string-name>, <string-name><surname>Torres</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Phenotypic and genotypic characterization of antimicrobial resistance in faecal enterococci from wild boars (<italic>Sus scrofa</italic>)</article-title>. <source>Vet Microbiol</source> <year>2007</year>;<volume>125</volume>:<fpage>368</fpage>-<lpage>74</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Radhouani</surname> <given-names>H</given-names></string-name>, <string-name><surname>Igrejas</surname> <given-names>G</given-names></string-name>, <string-name><surname>Carvalho</surname> <given-names>C</given-names></string-name>, <string-name><surname>Pinto</surname> <given-names>L</given-names></string-name>, <string-name><surname>Gon&#x00E7;alves</surname> <given-names>A</given-names></string-name>, <string-name><surname>Lopez</surname> <given-names>M</given-names></string-name>, <string-name><surname>Sargo</surname> <given-names>R</given-names></string-name>, <string-name><surname>Cardoso</surname> <given-names>L</given-names></string-name>, <string-name><surname>Martinho</surname> <given-names>A</given-names></string-name>, <string-name><surname>Rego</surname> <given-names>V</given-names></string-name>, <string-name><surname>Rodrigues</surname> <given-names>R</given-names></string-name>, <string-name><surname>Torres</surname> <given-names>C</given-names></string-name>, <string-name><surname>Poeta</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Clonal lineages, antibiotic resistance and virulence factors in vancomycin-resistant enterococci isolated from fecal samples of red foxes (<italic>Vulpes vulpes</italic>)</article-title>. <source>J Wildl Dis</source> <year>2011</year>;<volume>47</volume>:<fpage>769</fpage>-<lpage>73</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Del Campo</surname> <given-names>R</given-names></string-name>, <string-name><surname>Gal&#x00E1;n</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Tenorio</surname> <given-names>C</given-names></string-name>, <string-name><surname>Ruiz-Garbajosa</surname> <given-names>P</given-names></string-name>, <string-name><surname>Zarazaga</surname> <given-names>M</given-names></string-name>, <string-name><surname>Torres</surname> <given-names>C</given-names></string-name>, <string-name><surname>Baquero</surname> <given-names>F</given-names></string-name></person-group>. <article-title>New <italic>aac</italic>(6&#x2019;)-<italic>I</italic> genes in <italic>Enterococcus hirae</italic> and <italic>Enterococcus durans</italic>: effect on {beta}-lactam/aminoglycoside synergy</article-title>. <source>J Antimicrob Chemother</source> <year>2005</year>;<volume>55</volume>:<fpage>1053</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><label>27.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eaton</surname> <given-names>TJ</given-names></string-name>, <string-name><surname>Gasson</surname> <given-names>MJ</given-names></string-name></person-group>. <article-title>Molecular screening of <italic>Enterococcus</italic> virulence determinants and potential for genetic exchange between food and medical isolates</article-title>. <source>Appl Environ Microbiol</source> <year>2001</year>;<volume>67</volume>:<fpage>1628</fpage>-<lpage>35</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><label>28.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rich</surname> <given-names>RL</given-names></string-name>, <string-name><surname>Kreikemeyer</surname> <given-names>B</given-names></string-name>, <string-name><surname>Owens</surname> <given-names>RT</given-names></string-name>, <string-name><surname>LaBrenz</surname> <given-names>S</given-names></string-name>, <string-name><surname>Narayana</surname> <given-names>SV</given-names></string-name>, <string-name><surname>Weinstock</surname> <given-names>GM</given-names></string-name>, <string-name><surname>Murray</surname> <given-names>BE</given-names></string-name>, <string-name><surname>H&#x00F6;&#x00F6;k</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Ace is a collagen-binding MSCRAMM from <italic>Enterococcus faecalis</italic></article-title>. <source>J Biol Chem</source> <year>1999</year>;<volume>274</volume>:<fpage>26939</fpage>-<lpage>45</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">25151-143850-1-SP</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Convection and waves on small Earth and deep Atmosphere</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Semane</surname>
+</name>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bechtold</surname>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-12-21"><day>21</day><month>12</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="0"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>Tellus A, MS ID:25151, Revision 1</p>
+<p>We thank the reviewer for his/her thorough review and highly appreciate the valuable comments and suggestions, which significantly contributed to improving our mansuscript. Please find a detailed response to each questions/comments point by point below in bold italics.</p>
+<p>Recommendation: Minor Revisions</p>
+<p>The authors have addressed my concerns, so that the paper should be acceptable for publication if the minor concerns raised below.</p>
+<p>Mainly, I would suggest that two points that come out in the responses to the referees be emphasized more explicitly in the text:</p>
+<p>- The invariance of the velocity scale U if the Rossby number is preserved under the scaling.</p>
+<p>We have added the following sentences in L85 and L95:</p>
+<p>L85: $U$ is invariant under rescalings that have $\gamma_{\rm R}= \gamma_{\rm \Omega}$.</p>
+<p>L95: $U$ is only conserved when both $La$ and one of $Ro$</p>
+<p>or $Ri$ are conserved.</p>
+<p>- The equivalence of the DARE, RAVE/hypohydrostatic and DASY systems is not necessarily preserved once the model&apos;s physical parameterizations are included. Quoting from Pauluis et al (2006, sec. 2.5, p. 491): &#x201C;While the three rescalings in Sect. 2.2 are mathematically equivalent for the compressible Navier-Stokes equation with prescribed forcings, they do differ as far as the implementation of the physical processes is concerned.&#x201D;</p>
+<p>It might be worth including that quote in the paper itself. Either way, I would suggesting mentioning the issues with rescaling the physical parameterizations after talking about mathematical equivalence on line 56.</p>
+<p><italic>We have added the following sentence in L55-59:</italic></p>
+<p><italic>The equivalence of the DARE, RAVE/hypohydrostatic and DASY systems</italic></p>
+<p><italic>is not necessarily preserved once the model&apos;s physical parameterizations are included as noted by &#x007E;\cite{Paul06} in sec. 2.5, p. 491: &#x201C;While the three rescalings in Sect. 2.2 are mathematically equivalent for the compressible Navier-Stokes equation with prescribed forcings, they do differ as far as the implementation of the physical processes is concerned.&#x201D;</italic></p>
+<p>Minor comments (l73 means line 73):</p>
+<p>l5: Remove &#x201C;the&#x201D; before &#x201C;Kuang et al&apos;s&#x201D;</p>
+<p><italic>done in L5,</italic></p>
+<p>l70: I would suggest giving more information in the first sentence here. Replace &#x201C;as follows&#x201D; with &#x201C;the Rossby and Richardson numbers, $Ro$ and $Ri$, respectively.&#x201D;</p>
+<p><italic>done in L76.</italic></p>
+<p>l82: Mention explicitly that U is invariant under rescalings that have gamma_R=gamma_Omega.</p>
+<p><bold>done in L85.</bold></p>
+<p>l89: Mention explicitly that the Richardson number is invariant under the scalings in (1)-(3).</p>
+<p><bold><italic>done in L81-82.</italic></bold></p>
+<p>l125-128: The phrasing here is confusing. First, the paper asserts that the forcing is unchanged and then describes how the forcing is changed. I understand that the divergence of the radiative flux is unchanged after g and the fluxes are re-scaled, but it could be more clearly expressed. Either leave out the sentence starting &#x201C;Indeed, &#x2026;&#x201D;, or move it to the end of the paragraph and explain that the divergence of the radiative flux is unchanged after the combined rescalings.</p>
+<p><bold><italic>Done in L127-130.</italic></bold></p>
+<p>l159: Suggested rewording: &#x201C;An ideal prototype for exploring the effects of these rescalings on moist convection and its interactions with the large-scale flow is the Aqua planet.&#x201D;</p>
+<p><bold><italic>Done in L161-162.</italic></bold></p>
+<p>l201: Could you comment on whether the precipitation in the midlatitudes is captured by the rescalings? It appears so in the lat-lon plots, but I&apos;m not sure. While it&apos;s not necessary to add a figure with zonal-mean profiles of precipitation, a note could be added to say how the mid-latitude precipitation changes (or not) under the different scalings.</p>
+<p><bold><italic>We have added the followwing sentences:</italic></bold></p>
+<p><bold><italic>Furthermore, the realism of the midlatitude (precipitation) scaling for DARE and DASY can be conveniently verified by comparing the zonal mean temperature and moisture biases with respect to the reference. The results (not shown) show a very good agreement for DASY while for DARE the zonal mean temperature and moisture field correspond to the reference for latitudes beyond 30$^\circ$.</italic></bold></p>
+<p>figs 2 and 4: While I am reluctant to ask that the figures be remade, might it be possible to label the subpanels (as in figures 1 and 3), so that one can tell the panels apart without the caption?</p>
+<p><bold><italic>Done.</italic></bold></p>
+<p>fig 3: Replace &#x201C;DASE&#x201D; with &#x201C;DASY&#x201D; in the label to panel d).</p>
+<p><bold><italic>Done.</italic></bold></p>
+<p>fig 5: Thanks for adding this figure, I appreciate it.</p>
+<p><bold><italic>Thank you very much.</italic></bold></p>
+</body></article>

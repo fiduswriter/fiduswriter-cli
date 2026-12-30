@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">7342-21743-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Research Note</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Greenland sharks (Somniosus microcephalus) scavenge offal from minke (Balaenoptera acutorostrata) whaling operations in Svalbard (Norway)</article-title>
+<alt-title>Greenland sharks scavenge whaling offal</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Leclerc</surname>
+<given-names initials="L.M.">Lisa-Marie</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Lydersen</surname>
+<given-names initials="C.">Christian</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Haug</surname>
+<given-names initials="T.">Tore</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Glover</surname>
+<given-names initials="K.A.">Kevin A.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Fisk</surname>
+<given-names initials="A.T.">Aaron T.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Kovacs</surname>
+<given-names initials="K.M.">Kit M.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001">1 Norwegian Polar Institute, Fram Centre, NO-9296 Troms&#x00F8;, Norway</aff>
+<aff id="aff0002">2 Institute of Marine Research, P.O. Box 6404, NO- 9294 Troms&#x00F8;, Norway</aff>
+<aff id="aff0003">3 Institute of Marine Research, P.O. Box 1870 Nordnes, NO-5817 Bergen, Norway</aff>
+<aff id="aff0004">4 Great Lakes Institute for Environmental Reserach, University of Windsor, 401 Sunset Avenue, N9B 3P4 Windsor, Ontario, Canada</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Correspondence: Kit M. Kovacs, Norwegian Polar Institute, NO-9296 Troms&#x00F8;, Norway. E-mail: <email>kit.kovacs@npolar.no</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Minke whale (<italic>Balaenoptera acutorostrata</italic>) tissue (mainly blubber) was found in the gastrointestinal tracks of Greenland sharks (<italic>Somniosus microcephalus</italic>) collected in Kongsfjorden, Svalbard, Norway. In order to determine whether the sharks were actively hunting the whales, finding naturally dead whales, or consuming offal from whaling, we checked the genetic identity of the whale tissue found in the sharks against the DNA register for minke whales taken in Norwegian whaling operations. All of the minke whale samples from the sharks that had DNA of sufficient quality to perform individual identifications were traceable to the whaling DNA register. During whaling operations, the blubber is stripped from the carcass and thrown overboard. The blubber strips float on the surface and are available for surface-feeding predators. This study revealed that Greenland sharks are scavenging this material; additionally, it demonstrates the capacity of this &#x201C;benthic-feeding&#x201D; shark to utilize the whole water column for foraging.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>Carrion</kwd>
+<kwd>diet</kwd>
+<kwd>DNA register</kwd>
+<kwd>Greenland shark</kwd>
+<kwd>minke whale</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="19"/>
+<page-count count="10"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>Cold-water adapted sharks that inhabit the High Arctic belong to the genus <italic>Somniosus</italic>, and include the Pacific sleeper shark (<italic>Somniosus pacificus</italic>) in the North Pacific and the Greenland shark (<italic>Somniosus microcephalus</italic>) in the North Atlantic (Benz et al. <xref ref-type="bibr" rid="cit0002">2004</xref>). These slow-swimming sharks feed on a wide variety of prey, but their diet is primarily comprised of fish and seals (Yano et al. <xref ref-type="bibr" rid="cit0019">2007</xref>). However, they have also been reported to occasionally feed on cetaceans, such as common porpoises (<italic>Phocoena phocoena</italic>) and grey whales (<italic>Eschrichitus robustus</italic>) (Williamson <xref ref-type="bibr" rid="cit0018">1963</xref>; Sigler et al. <xref ref-type="bibr" rid="cit0007">2006</xref>). It is generally assumed that much of the cetacean tissue in these sharks&#x2019; stomachs is derived from carrion from natural mortalities of large cetacean species (Smith &#x0026; Baco <xref ref-type="bibr" rid="cit0016">2003</xref>) or offal from whaling operations (Compagno <xref ref-type="bibr" rid="cit0004">1984</xref>).</p>
+<p>In 2008, we collected 32 Greenland sharks in Kongsfjorden, on the west coast of Spitsbergen, Norway (<xref ref-type="fig" rid="f0001">Fig. 1</xref>) as part of a harbour seal (<italic>Phoca vitulina</italic>) ecology study. Six of the Greenland sharks&#x2019; gastrointestinal tracts (GITs) contained cetacean tissue. Chunks of whale blubber with the skin attached and in one case some muscle tissue (ranging from 210 to 750 g) were found in the stomachs of the sharks, while small skin pieces (0.5 &#x2013; 1 cm in length) were found in the pyloric cecum, proximal intestine and the spiral intestine in a few individuals. In total, ten samples, thought to be minke whale tissue, were taken from the six sharks and placed in 70&#x0025; ethanol for genetic analysis (<xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<fig id="f0001"><label>Fig. 1</label> <caption><title>Locations where the minke whales (&#x2584;) and the Greenland sharks (&#x25A1;) were collected between 18 May and 12 June 2008. The numbers refer to the whale numbers from the DNA registry and the shark numbers refer to individuals described in <xref ref-type="table" rid="t0001">Table 1</xref>.</title></caption>
+<graphic xlink:href="7342-21743-1-LE_F0001.jpg"/>
+</fig>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Information on cetacean tissue collected in the gastrointestinal tracts (GITs) of Greenland sharks in 2008 on the west coast of Spitsbergen, Svalbard (Norway) for genetic investigations of shark diet.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Whale sample number</th>
+<th align="center">Shark number</th>
+<th align="center">Tissue type found in the shark&#x2019;s GIT</th>
+<th align="center">Total number of loci successfully genotyped (of 11 possible)</th>
+<th align="center">Whale number from the DNA register</th>
+<th align="center">Harvest date (whale)</th>
+<th align="center">Harvest date (shark)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td align="center">1</td>
+<td align="center">skin</td>
+<td align="center">10</td>
+<td align="center">200</td>
+<td align="center" rowspan="2">24 May</td>
+<td align="center" rowspan="2">7 June</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">1</td>
+<td align="center">skin</td>
+<td align="center">4</td>
+<td align="center">200</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">2</td>
+<td align="center">blubber &#x002B; skin</td>
+<td align="center">3</td>
+<td align="center">71</td>
+<td align="center">18 May</td>
+<td align="center">8 June</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">3</td>
+<td align="center">blubber &#x002B; skin</td>
+<td align="center">&#x2014;</td>
+<td align="center">&#x2014;</td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">3</td>
+<td align="center">skin</td>
+<td align="center">&#x2014;</td>
+<td align="center"></td>
+<td align="center">&#x2014;</td>
+<td align="center">8 June</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">3</td>
+<td align="center">skin</td>
+<td align="center">&#x2014;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">4</td>
+<td align="center">muscle</td>
+<td align="center">11</td>
+<td align="center">265</td>
+<td align="center">26 May</td>
+<td align="center">8 June</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">4</td>
+<td align="center">skin</td>
+<td align="center">11</td>
+<td align="center">141</td>
+<td align="center">25 May</td>
+<td align="center">8 June</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center">5</td>
+<td align="center">skin</td>
+<td align="center">3</td>
+<td align="center">&#x2014;</td>
+<td align="center">&#x2014;</td>
+<td align="center">9 June</td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center">6</td>
+<td align="center">blubber &#x002B; skin</td>
+<td align="center">11</td>
+<td align="center">206</td>
+<td align="center">1 June</td>
+<td align="center">12 June</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The Norwegian authorities established a DNA register for all minke whales harvested in commercial whaling operations in 1996. The register contains individual DNA profiles for all whales hunted since that time (Olaisen <xref ref-type="bibr" rid="cit0011">1997</xref>; Haaland &#x0026; Skaug <xref ref-type="bibr" rid="cit0006">2007</xref>). This provided us with the opportunity to examine whether the tentatively identified tissues consumed by the Greenland sharks captured in Svalbard were from minke whales and whether the material originated from whaling offal or alternative sources.</p>
+<p>Genetic identification of species is usually conducted by sequencing mitochondrial DNA genes and matching the sequence to databases such as the Barcode of Life initiative (e.g., Hebert et al. <xref ref-type="bibr" rid="cit0008">2003</xref>). However, due to potential contamination from the sharks themselves and other prey items present in the stomachs, this study screened for microsatellite markers that are used in the Norwegian minke whale DNA register (Glover et al. <xref ref-type="bibr" rid="cit0005">2010</xref>). If amplifiable, these markers identify the samples to individual whales in the DNA register, thus automatically providing species identification. Alternatively, if a given sample does not match a single whale in the DNA register directly, but the alleles fit with the calibrated allele sizing system established for minke whales (Glover et al. <xref ref-type="bibr" rid="cit0005">2010</xref>), a tentative or robust species identification is made, depending on the number of markers amplified. An earlier study demonstrated that seven microsatellite loci give a probability of false individual match of 0.0054 for a sub-set of 2676 individual minke whales in the DNA register (Palsb&#x00F8;ll et al. <xref ref-type="bibr" rid="cit0013">2006</xref>).</p>
+<p>DNA for each of the ten samples was isolated twice using the DNeasy blood and tissue kit in 96-well format (Qiagen, Venlo, Netherlands). Following DNA isolation, ten microsatellite loci and a single sex determinant locus were analysed in three polymerase chain reactions (PCR): multiplex 1 &#x003D; <italic>GT509</italic> (Berube et al. <xref ref-type="bibr" rid="cit0003">2000</xref>), <italic>GATA098</italic> (Palsb&#x00F8;ll et al. <xref ref-type="bibr" rid="cit0012">1997</xref>), <italic>EV001PmG09074</italic> (Valsecchi &#x0026; Amos <xref ref-type="bibr" rid="cit0017">1996</xref>), <italic>EV037MnG09081</italic> (Valsecchi &#x0026; Amos <xref ref-type="bibr" rid="cit0017">1996</xref>), <italic>GT310</italic> (Berube et al. <xref ref-type="bibr" rid="cit0003">2000</xref>); multiplex 2 &#x003D; <italic>GT211</italic> (Berube et al. <xref ref-type="bibr" rid="cit0003">2000</xref>), <italic>GT575</italic> (Berube et al. <xref ref-type="bibr" rid="cit0003">2000</xref>); multiplex 3 &#x003D; <italic>GATA417</italic> (Palsb&#x00F8;ll et al. <xref ref-type="bibr" rid="cit0012">1997</xref>), <italic>GATA028</italic> (Palsb&#x00F8;ll et al. <xref ref-type="bibr" rid="cit0012">1997</xref>), <italic>GT023</italic> (Berube et al. <xref ref-type="bibr" rid="cit0003">2000</xref>); and a sex determining marker (Palsb&#x00F8;ll et al. <xref ref-type="bibr" rid="cit0014">1998</xref>). Amplification conditions for these markers are described in Glover et al. (<xref ref-type="bibr" rid="cit0005">2010</xref>). All DNA isolates were genotyped twice, giving four independent genotyping attempts per sample. PCR fragments were identified and sized in a capillary-based DNA analyser (ABI 3730xl, Life Technologies Corporation, Carlsbad, CA, USA). Genotypes were first automatically determined and then manually checked by two independent observers before exporting the data. To check for potential genotyping errors, cross-validation of up to four runs per sample were performed, but no errors were found. For samples where genotypic data could be resolved, available data were then compared to the Norwegian DNA register for minke whales in order to attempt to identify them.</p>
+<p>Because of tissue degradation genotyping failed to resolve genetic data for three of the samples, all of which were from shark 3 (<xref ref-type="table" rid="t0001">Table 1</xref>). Consequently, species identification was not confirmed for any of these samples, although the thickness and colour of these bits of skin were consistent with that of minke whales. Sample 5 displayed genetic data at three of the 11 microsatellite loci. The resultant genetic profile of this sample was not sufficient to provide an unambiguous identification to a specific whale in the DNA register. But the alleles for this sample were in the size bins calibrated for this species, and the profile closely matched six whales (of the 525 profiles from the 2008 catch) in the register, which strongly suggests that it was minke whale tissue. Based upon successfully genotyping 3 to 11 loci, the remaining six samples collected from four sharks (1, 2, 4 and 6) were all unambiguously identified (i.e., unique match) to individual animals in the DNA register for minke whales caught in 2008 (DNA register numbers 71, 141, 200, 206 and 265). Shark 4 had consumed tissues from two different whales (<xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<p>The five minke whales identified within the shark GITs had all been killed in Svalbard between 18 May and 1 June 2008 in the vicinity of Kongsfjorden. Whales 200 and 206 were both taken within this fjord, while whales 71, 141 and 265 were taken south of Prins Karls Forland (<xref ref-type="fig" rid="f0001">Fig. 1</xref>). The sharks containing the whale tissues were collected 12-22 days after the whales had been killed. Although it is not known precisely where the sharks consumed the blubber, the shortest straight-line distance between the whale harvesting points and the shark collection points varied between 8 and 108 km (<xref ref-type="fig" rid="f0001">Fig. 1</xref>).</p>
+<p>During Norwegian minke whaling operations, the blubber is stripped from the carcass and thrown overboard, the entrails are removed and then the meat (muscle) is taken from the whale, and finally the rest of the carcass, which is mostly bones, is discarded into the ocean. These whale carcasses, which sink to the bottom, represent relatively little potential food for sharks. But, the floating blubber strips are high energy food for Greenland sharks and other animals. The sharks must swim quickly to the surface to access this potential food source because the blubber strips are immediately attacked upon their release from the boats by large flocks of birds, mainly fulmars (<italic>Fulmarus glacialis</italic>). Observations of Greenland sharks attracted to the surface by whaling and sealing operations have previously been described in the literature (Jensen <xref ref-type="bibr" rid="cit0009">1914</xref>; Nansen <xref ref-type="bibr" rid="cit0010">1924</xref>; Beck &#x0026; Mansfield <xref ref-type="bibr" rid="cit0001">1969</xref>; Compagno <xref ref-type="bibr" rid="cit0004">1984</xref>). Greenland sharks from the study area equipped with pop-up satellite tags that record swimming depths of these fish show a depth range from deeper than 1500 m up to the surface (Fisk, Kovacs &#x0026; Lydersen, unpubl. data) with some sharks routinely showing vertical movements up through the water column. Such movements have been associated with prey searching in other shark species (e.g., Hulbert et al. <xref ref-type="bibr" rid="cit0007">2006</xref>). Given the relatively limited number of whales taken in current whaling operations, the broad geographic spread of the catch, and the competition for this food from birds, it is unlikely that this potential food source has much impact on Greenland sharks at the population level.</p>
+<p>In conclusion, all minke whale samples found in Greenland shark GITs that had sufficient DNA quality to perform individual identifications were traceable to the Norwegian minke whale DNA harvest registry. This demonstrated that the sharks were surface-feeding on offal from the whaling operation that took place near Kongsfjorden at the end of May, 2008.</p>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>This project was financed by the Norwegian Polar Institute and the Research Council of Norway. Special thanks are given to Bj&#x00F8;rghild B. Seliussen for conducting laboratory work and Bernt Bye for help with the map in this paper. The Institute of Marine Research provided laboratory facilities for the analyses of both the GITs and the genetic material.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Beck</surname> <given-names>B.</given-names></string-name> &#x0026; <string-name><surname>Mansfield</surname> <given-names>A</given-names></string-name></person-group>. <year>1969</year>. <article-title>Observations on the Greenland shark, <italic>Somniosus microcephalus</italic>, in northern Baffin Island</article-title>. <source><italic>Journal of Fisheries Research Board of Canada</italic></source> <volume>26</volume>, <fpage>143</fpage>-<lpage>145</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Benz</surname> <given-names>G.</given-names></string-name>, <string-name><surname>Hocking</surname> <given-names>R.</given-names></string-name>, <string-name><surname>Kowunna</surname> <given-names>A.</given-names></string-name>, <string-name><surname>Stephen</surname> <given-names>A.</given-names></string-name>, <string-name><surname>Bullard</surname> <given-names>S.</given-names></string-name> &#x0026; <string-name><surname>George</surname> <given-names>J</given-names></string-name></person-group>. <year>2004</year>. <article-title>A second species of Arctic shark: Pacific sleeper shark <italic>Somniosus pacificus</italic> from Point Hope, Alaska</article-title>. <source><italic>Polar Biology</italic></source> <volume>27</volume>, <fpage>250</fpage>-<lpage>252</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Berube</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Jorgensen</surname> <given-names>H.</given-names></string-name>, <string-name><surname>McEwing</surname> <given-names>R.</given-names></string-name> &#x0026; <string-name><surname>Palsboll</surname> <given-names>P</given-names></string-name></person-group>. <year>2000</year>. <article-title>Polymorphic di-nucleotide microsatellite loci isolated from the humpback whale, <italic>Megaptera novaeangliae</italic></article-title>. <source><italic>Molecular Ecology</italic></source> <volume>9</volume>, <fpage>2181</fpage>-<lpage>2183</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Compagno</surname> <given-names>L</given-names></string-name></person-group>. <year>1984</year>. <source><italic>An annotated and illustrated catalogue of shark species known to date, pt1: Hexanchiformes to Lamniformes. FAO species catalogue. Vol. 4, part 1 sharks of the world</italic></source>. <publisher-loc>Rome</publisher-loc>: <publisher-name>United Nations Development Programme / Food and Agriculture Organization of the United Nations</publisher-name>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Glover</surname> <given-names>K.A.</given-names></string-name>, <string-name><surname>Kanda</surname> <given-names>N.</given-names></string-name>, <string-name><surname>Haug</surname> <given-names>T.</given-names></string-name>, <string-name><surname>Pastene</surname> <given-names>L.A</given-names></string-name>, <string-name><surname>&#x00D8;ien</surname> <given-names>N.</given-names></string-name>, <string-name><surname>Goto</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Seliussen</surname> <given-names>B.B.</given-names></string-name> &#x0026; <string-name><surname>Skaug</surname> <given-names>H.J</given-names></string-name></person-group>. <year>2010</year>. <article-title>Migration of Antarctic minke whales to the Arctic</article-title>. <source><italic>PLoS ONE</italic></source> <volume>5</volume>, <fpage>e15197</fpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Haaland</surname> <given-names>&#x00D8;</given-names></string-name>. &#x0026; <string-name><surname>Skaug</surname> <given-names>H</given-names></string-name></person-group>. <year>2007</year>. <article-title>Preliminary estimates of error rates in the Norwegian minke whale DNA-register based on mother&#x2013;fetus pairs</article-title>. <conf-name>Paper SC/59/SD2 presented to the Scientific Committee of the International Whaling Commission</conf-name>, <conf-date>June 2007</conf-date>, <conf-loc>Anchorage, AK, USA</conf-loc>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hulbert</surname> <given-names>L.B.</given-names></string-name>, <string-name><surname>Sigler</surname> <given-names>M.F.</given-names></string-name> &#x0026; <string-name><surname>Lunsford</surname> <given-names>C.R</given-names></string-name></person-group>. <year>2006</year>. <article-title>Depth and movement behaviour of the Pacific sleeper shark in the north-east Pacific Ocean</article-title>. <source><italic>Journal of Fish Biology</italic></source> <volume>69</volume>, <fpage>406</fpage>-<lpage>425</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hebert</surname> <given-names>P.D.N.</given-names></string-name>, <string-name><surname>Cywinska</surname> <given-names>A.</given-names></string-name>, <string-name><surname>Ball</surname> <given-names>S.L.</given-names></string-name> &#x0026; <string-name><surname>deWaard</surname> <given-names>J.R</given-names></string-name></person-group>. <year>2003</year>. <article-title>Biological identifications through DNA barcodes</article-title>. <source><italic>Proceedings of the Royal Society of London, Series B</italic></source> <volume>270</volume>, <fpage>313</fpage>-<lpage>321</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Jensen</surname> <given-names>A. S</given-names></string-name></person-group>. <year>1914</year>. <source><italic>The selachians of Greenland</italic></source>. <publisher-loc>Copenhagen</publisher-loc>: <publisher-name>Bianco Lunos Bogtrykkeri</publisher-name>.</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Nansen</surname> <given-names>F</given-names></string-name></person-group>. <year>1924</year>. <source><italic>Blandt sel og bj&#x00F8;rn. (Among seals and bears.)</italic></source> <publisher-loc>Kristiania (Oslo)</publisher-loc>: <publisher-name>Jacob Dybwads Forlag</publisher-name>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Olaisen</surname> <given-names>B</given-names></string-name></person-group>. <year>1997</year>. <article-title>Proposed specification for a Norwegian DNA database register for minke whales</article-title>. <conf-name>Paper SC/49/NA1 presented to the Scientific Committee of the International Whaling Commission</conf-name>, <conf-date>September 1997</conf-date>, <conf-loc>Bournemouth, UK</conf-loc>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Palsb&#x00F8;ll</surname> <given-names>P.J.</given-names></string-name>, <string-name><surname>B&#x00E9;rub&#x00E9;</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Larsen</surname> <given-names>A.H.</given-names></string-name> &#x0026; <string-name><surname>J&#x00F8;rgensen</surname> <given-names>H</given-names></string-name></person-group>. <year>1997</year>. <article-title>Primers for the amplification of tri- and tetramer microsatellite loci in baleen whales</article-title>. <source><italic>Molecular Ecology</italic></source> <volume>6</volume>, <fpage>893</fpage>-<lpage>895</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Palsb&#x00F8;ll</surname> <given-names>P.J.</given-names></string-name>, <string-name><surname>B&#x00E9;rub&#x00E9;</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Skaug</surname> <given-names>H.J.</given-names></string-name> &#x0026; <string-name><surname>Raymakers</surname> <given-names>C</given-names></string-name></person-group>. <year>2006</year>. <article-title>DNA registers of legally obtained wildlife and derived products as means to identify illegal takes</article-title>. <source><italic>Conservation Biology</italic></source> <volume>20</volume>, <fpage>1284</fpage>-<lpage>1293</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Palsb&#x00F8;ll</surname> <given-names>P.J.</given-names></string-name>, <string-name><surname>Clapham</surname> <given-names>P.J.</given-names></string-name>, <string-name><surname>J&#x00F8;rgensen</surname> <given-names>H.</given-names></string-name>, <string-name><surname>Larsen</surname> <given-names>F.</given-names></string-name>, <string-name><surname>Mattila</surname> <given-names>D.</given-names></string-name>, <string-name><surname>Sears</surname> <given-names>R.</given-names></string-name>, <string-name><surname>Sigurjonsson</surname> <given-names>J.</given-names></string-name> &#x0026; <string-name><surname>Vasquez</surname> <given-names>O</given-names></string-name></person-group>. <year>1998</year>. <chapter-title>The value of parallel analysis of uni- and bi-parental inherited loci: the North Atlantic humpback whale (<italic>Megaptera novaeangliae</italic>)</chapter-title>. In <person-group person-group-type="editor"><string-name><given-names>A.</given-names> <surname>Karp</surname></string-name> <etal>et al</etal></person-group>. (eds.): <source><italic>Molecular tools for screening biodiversity: plants and animals</italic></source>. Pp. <fpage>426</fpage>-<lpage>430</lpage>. <publisher-loc>London</publisher-loc>: <publisher-name>Chapman and Hall</publisher-name>.</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sigler</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Hulbert</surname> <given-names>L.</given-names></string-name>, <string-name><surname>Lunsford</surname> <given-names>C.</given-names></string-name>, <string-name><surname>Thompson</surname> <given-names>N.</given-names></string-name>, <string-name><surname>Burek</surname> <given-names>K.</given-names></string-name>, <string-name><surname>O&#x2019;Corry-Crowe</surname> <given-names>G.</given-names></string-name> &#x0026; <string-name><surname>Hirons</surname> <given-names>A</given-names></string-name></person-group>. <year>2006</year>. <article-title>Diet of Pacific sleeper shark, a potential Steller sea lion predator, in the north-east Pacific Ocean</article-title>. <source><italic>Journal of Fish Biology</italic></source> <volume>69</volume>, <fpage>392</fpage>-<lpage>405</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Smith</surname>, <given-names>C.</given-names></string-name> &#x0026; <string-name><surname>Baco</surname> <given-names>A</given-names></string-name></person-group>. <year>2003</year>. <article-title>Ecology of whale falls at the deep-sea floor</article-title>. <source><italic>Oceanography and Marine Biology: an Annual Review</italic></source> <volume>41</volume>, <fpage>311</fpage>-<lpage>354</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Valsecchi</surname> <given-names>E.</given-names></string-name> &#x0026; <string-name><surname>Amos</surname> <given-names>W</given-names></string-name></person-group>. <year>1996</year>. <article-title>Microsatellite markers for the study of cetacean populations</article-title>. <source><italic>Molecular Ecology</italic></source> <volume>5</volume>, <fpage>151</fpage>-<lpage>156</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Williamson</surname> <given-names>G</given-names></string-name></person-group>. <year>1963</year>. <article-title>Common porpoise from the stomach of a Greenland shark</article-title>. <source><italic>Journal of the Fisheries Research Board of Canada</italic></source> <volume>20</volume>, <fpage>1085</fpage>-<lpage>1086</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yano</surname> <given-names>K.</given-names></string-name>, <string-name><surname>Stevens</surname> <given-names>D.</given-names></string-name> &#x0026; <string-name><surname>Compagno</surname> <given-names>L</given-names></string-name></person-group>. <year>2007</year>. <article-title>Distribution, reproduction and feeding of the Greenland shark <italic>Somniosus</italic> (<italic>Somniosus</italic>) <italic>microcephalus</italic>, with notes on two other sleeper sharks, <italic>Somniosus</italic> (<italic>Somniosus</italic>) <italic>pacificus</italic> and <italic>Somniosus</italic> (<italic>Somniosus</italic>) <italic>antarcticus</italic></article-title>. <source><italic>Journal of Fish Biology</italic></source> <volume>70</volume>, <fpage>374</fpage>-<lpage>390</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

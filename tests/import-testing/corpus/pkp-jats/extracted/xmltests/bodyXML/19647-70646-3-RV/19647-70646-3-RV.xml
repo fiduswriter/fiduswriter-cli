@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">19647-70646-3-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Tackling the Readmission Epidemic: A Resident Teaching Service Perspective</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Sharma</surname>
+<given-names initials="R.K.">Ravi K</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dhakarwal</surname>
+<given-names initials="P.">Pradeep</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Violago</surname>
+<given-names initials="J.">Janelle</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bhasin</surname>
+<given-names initials="R.">Robin</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ghobrial</surname>
+<given-names initials="I.">Ibrahim</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0005"/>
+</contrib>
+<aff id="aff0001">1. Ravi Sharma, MD, Resident, University of Pittsburgh Medical Center</aff>
+<aff id="aff0002">2. Pradeep Dhakarwal</aff>
+<aff id="aff0003">3. Janelle Violago</aff>
+<aff id="aff0004">4. Robin Bhasin</aff>
+<aff id="aff0005">5. Ibrahim Ghobrial, MD, Program Director, UPMC- Mckeesport</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Ravi Sharma, MD E-mail: <email>sharmarc@upmc.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<p><bold>Background:</bold> Readmission rates are projected to serve as quality measures which have the potential to negatively impact hospital and physician reimbursement. Individual physicians and hospitals are developing plans to reduce readmission rates. Successful plans should be based on specific data obtained from each individual type of practice.</p>
+<p><bold>Objective:</bold> To analyze the etiological factors responsible for readmissions to various teaching services in a community hospital. This will serve to identify potentially correctable factors which will be the basis for developing practice-specific plans to reduce readmissions.</p>
+<p><bold>Design:</bold> Retrospective detailed chart review.</p>
+<p><bold>Setting:</bold> Community teaching hospital affiliated with a large academic health care system.</p>
+<p><bold>Participants:</bold> Patients admitted to teaching services at a community hospital.</p>
+<p><bold>Measurements:</bold> Data are presented as descriptive analysis.</p>
+<p><bold>Results:</bold> Advanced chronic medical conditions (31&#x0025;), patient-lifestyle choices (28&#x0025;), and new unrelated diagnoses (21&#x0025;) are the major causes of readmissions. The remaining small percentage of readmissions are attributed to premature discharge, poor discharge planning, poor post-discharge follow up, medication errors, and failure to implement medical care guidelines.</p>
+<p><bold>Limitations:</bold> Retrospective study from a single center.</p>
+<p><bold>Conclusion:</bold> Causes of readmission are diverse. While most are universal, the relative contribution of each factor is unique to each population. Institutions should generate their own data in order to direct their resources towards &#x201C;high return&#x201D; areas. Current studies emphasize the role of physicians and health systems in reducing readmission rates. However, the area of readmissions related to patients&#x2019; behaviors is not well explored. Our study identified the role of patient-lifestyle choices as a major cause of readmission.</p>
+<p>Primary Funding Source: No external funding</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>hospital readmission</kwd>
+<kwd>hospital quality</kwd>
+<kwd>discharge planning</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="17"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>A readmission is defined by the Centers for Medicare &#x0026; Medicaid Services (CMS) as a return hospitalization that follows an acute care admission within 30 days. Readmissions are common and add to the cost of health care. Soon, hospitals and physicians may receive reduced payments for care rendered for readmission in cases of congestive heart failure (CHF), myocardial infarction and pneumonia.<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> In 2007, 18 &#x0025; of Medicare patients discharged from hospitals were readmitted within 30 days, accounting for &#x0024;15 billion in spending.<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup> Previous studies do not highlight the unique pattern related to teaching services. Interventions have been suggested and implemented but detailed analysis of the causes of readmission is lacking. Hence, despite several efforts, the impact on readmission rates remains poor <sup><xref ref-type="bibr" rid="cit0003">3</xref>-<xref ref-type="bibr" rid="cit0006">6</xref></sup> with exceptions of few positive results at single centers. <sup><xref ref-type="bibr" rid="cit0007">7</xref>-<xref ref-type="bibr" rid="cit0011">11</xref></sup></p>
+<p>We initiated this multiphase project to: (a) identify the exact causes for readmissions in our patient population, (b) develop a risk assessment tool to identify high risk patients at the time of admission, thereby directing our resources to the areas of highest yield, and (c) develop specific and practical interventions based on our population needs.</p>
+<p>The objective of this first phase of the study is to analyze the etiological factors responsible for readmission in the patient population served by teaching services at our hospital.</p>
+</sec>
+<sec id="s0002">
+<title>Material and Methods</title>
+<sec id="s0002-0001">
+<title>Data source, abstraction and quality assessment:</title>
+<p>Patients were eligible for the study if they were readmitted within 30 days of discharge to a teaching team at our institution between September 2010 and May 2011. Data were obtained from the quality office that monitors readmissions data. The study was approved by the quality improvement arm of the Institutional Review Board (IRB) of the health system.</p>
+<p>For each readmission episode, health records were reviewed. This included: admission history and physical documents, daily progress notes, discharge summaries, emergency department notes, nursing and physical therapist documents of index admission and readmission as well as post discharge office notes. Data extraction was event based, i.e. multiple readmissions for one patient were evaluated separately. In total, 201 readmission events were analyzed.</p>
+<p>Causes of readmission were categorized into nine classes as listed below. The authors designed and finalized the protocol for chart review. Consistency of methodology was confirmed. Sample cases were discussed as a group and feedback was provided. The same method of chart review was adopted by all authors to ensure consistency in data collection.&#x00A0; Random cross reviews were done by the supervising reviewers and no discrepancy was identified.</p>
+</sec>
+<sec id="s0002-0002">
+<title>Data synthesis and analysis:</title>
+<p>Readmission causes were categorized into nine different classes: (<xref ref-type="bibr" rid="cit0001">1</xref>) patients&#x2019; behavior related factors, which include non- compliance with medications, treatments (including dialysis), or dietary recommendation, lifestyle choices e.g. continuing recreational drug or alcohol use, (<xref ref-type="bibr" rid="cit0002">2</xref>) end stage diseases e.g. severe COPD, refractory heart failure, metastatic cancer etc. (<xref ref-type="bibr" rid="cit0003">3</xref>) medication-associated factors which include both financial reasons (cost and insurance coverage) as well as prescription errors, (<xref ref-type="bibr" rid="cit0004">4</xref>) premature discharges which include patients who were unstable at discharge, (<xref ref-type="bibr" rid="cit0005">5</xref>) inadequate discharge instructions about diet, medications, follow up etc. (<xref ref-type="bibr" rid="cit0006">6</xref>) failure of the discharging physician to provide the patient with a post-discharge office follow up appointment within 1 week, (<xref ref-type="bibr" rid="cit0007">7</xref>) discharge to inappropriate level of care, (<xref ref-type="bibr" rid="cit0008">8</xref>) inappropriate return from nursing or personal care homes due to failure of timely evaluation by receiving physician, and (<xref ref-type="bibr" rid="cit0009">9</xref>) new medical diagnosis unrelated to the index admission.</p>
+<p>Readmission data were organized in descriptive statistics. Patient demographics are tabulated in <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Pertinent patient demographics</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Patient demographics</th>
+<th align="left">&#x00A0;</th>
+<th align="left">&#x00A0;</th>
+<th align="left">&#x00A0;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Gender</td>
+<td align="center">&#x00A0;</td>
+<td colspan="2" align="center">Mean age</td>
+</tr>
+<tr>
+<td align="left">Female</td>
+<td align="char" char=".">110 (54.7%)</td>
+<td colspan="2" align="center">71.51 +/-15.7</td>
+</tr>
+<tr>
+<td align="left">Male</td>
+<td align="char" char=".">91 (45.3%)</td>
+<td colspan="2" align="center">61.51+/-14.8</td>
+</tr>
+<tr>
+<td align="left">Race</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">White</td>
+<td align="char" char=".">152 (75.6%)</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">African American</td>
+<td align="char" char=".">49 (24.4%)</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">BMI</td>
+<td align="center">&#x003C;25</td>
+<td align="center">&#x003E;=25&#x003C;=35</td>
+<td align="center">&#x003E;35</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="char" char=".">73(36.3%)</td>
+<td align="char" char=".">85(42.3%)</td>
+<td align="char" char=".">43(18.7%)</td>
+</tr>
+<tr>
+<td align="left">Disposition</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Home</td>
+<td align="char" char=".">116(57.7%)</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">SNF*/PCH&#x0023;/LTAC**</td>
+<td align="char" char=".">85(42.3%)</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><label>*</label><p>Skilled nursing facility,</p></fn>
+<fn id="tfn0001b"><label>#</label><p>Personal care home,</p></fn>
+<fn id="tfn0001c"><label>**</label><p>Long term acute care facility</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>For a period of nine months from September 2010 to May 2011, 201 readmission events were analyzed. Causes of readmissions were diverse (<xref ref-type="table" rid="t0002">Table 2</xref>). Severe end stage illnesses, patient&#x2019;s behavior-related choices, and unrelated new diagnoses were the leading factors contributing to 31&#x0025;, 28&#x0025;, and 21&#x0025; of readmissions respectively. System-related modifiable causes include: medication-related problems e.g. cost, formulary coverage and prescription errors (4&#x0025;), premature discharge (3&#x0025;), and early return from nursing home (2.5&#x0025;). A small percentage of readmissions were attributed to inadequate discharge instructions (2.5&#x0025;), physician-related poor follow up post-discharge (6&#x0025;), and discharge to inappropriate level of care (2&#x0025;).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Common conditions that led to readmissions</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Factors</th>
+<th align="left">Frequency</th>
+<th align="left">Percent distribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Chronic medical condition</td>
+<td align="char" char=".">90</td>
+<td align="char" char=".">31%</td>
+</tr>
+<tr>
+<td align="left">Patient&#x2019;s behavior related factor</td>
+<td align="char" char=".">79</td>
+<td align="char" char=".">28%</td>
+</tr>
+<tr>
+<td align="left">New diagnoses (unrelated to the index admission)</td>
+<td align="char" char=".">59</td>
+<td align="char" char=".">21%</td>
+</tr>
+<tr>
+<td align="left">Poor follow up: home care, office visit</td>
+<td align="char" char=".">17</td>
+<td align="char" char=".">6%</td>
+</tr>
+<tr>
+<td align="left">Medication Problem(no coverage, reconciliation)</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">4%</td>
+</tr>
+<tr>
+<td align="left">Unstable at discharge, Inadequate treatment</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">3%</td>
+</tr>
+<tr>
+<td align="left">Inadequate discharge instructions</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">2.5%</td>
+</tr>
+<tr>
+<td align="left">Inappropriate discharge level of care</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">2%</td>
+</tr>
+<tr>
+<td align="left">Nursing home premature return</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">2.5%</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Total frequency</td>
+<td align="char" char=".">286*</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Total chart reviewed</td>
+<td align="char" char=".">201</td>
+<td align="center">&#x00A0;</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001d"><label>*</label><p>Total frequency of 286 in 201 readmission events suggest multiple factors contributed to each readmission event.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Major co-morbid conditions influence hospital courses and complicate post discharge outcomes. These include cardiovascular disease (congestive cardiac failure, coronary artery disease, peripheral arterial disease, arrhythmia, and venous thromboembolism)&#x00A0;, cerebrovascular events, chronic obstructive pulmonary disease, chronic renal insufficiency including end stage renal disease (ESRD), cirrhosis, connective tissue diseases, dementia, diabetes mellitus, hypertension, chronic ulcers and malignancy. We observed that 37.3&#x0025; (n&#x003D;75) of readmission episodes occurred when patients had 0-2 comorbidities while 62.7&#x0025; (n&#x003D;126) readmissions occurred when patients had 3 or more comorbid conditions. In accordance with prior studies, comorbid conditions were associated with high readmission rate even if compensated at the time of the index admission. Detailed specification of comorbid conditions and their distribution in the study population is demonstrated in <xref ref-type="table" rid="t0003">Table 3</xref>.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3:</label>
+<caption><title>Table 3: Prevalence of comorbid conditions:</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Comorbid condition</th>
+<th align="left">&#x00A0;</th>
+<th align="center">Percent</th>
+</tr>
+<tr>
+<th align="left">&#x00A0;</th>
+<th align="left">&#x00A0;</th>
+<th align="left">Distribution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Cardiovascular</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="right">Coronary artery disease(CAD)</td>
+<td align="char" char=".">50</td>
+<td align="char" char=".">24.87</td>
+</tr>
+<tr>
+<td align="right">Congestive heart failure(CHF)</td>
+<td align="char" char=".">60</td>
+<td align="char" char=".">29.85</td>
+</tr>
+<tr>
+<td align="right">Arrhythmias</td>
+<td align="char" char=".">53</td>
+<td align="char" char=".">26.36</td>
+</tr>
+<tr>
+<td align="right">DVT*/PE&#x0023;</td>
+<td align="char" char=".">21</td>
+<td align="char" char=".">10.44</td>
+</tr>
+<tr>
+<td align="right">Peripheral arterial disease(PAD)</td>
+<td align="char" char=".">14</td>
+<td align="char" char=".">6.96</td>
+</tr>
+<tr>
+<td align="right">Chronic obstructive pulmonary disease</td>
+<td align="char" char=".">67</td>
+<td align="char" char=".">33.33</td>
+</tr>
+<tr>
+<td align="right">Cerebrovascular events</td>
+<td align="char" char=".">38</td>
+<td align="char" char=".">18.90</td>
+</tr>
+<tr>
+<td align="right">Connective tissue</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">3.98</td>
+</tr>
+<tr>
+<td align="right">Chronic renal insufficiency(including ESRD**)</td>
+<td align="char" char=".">38</td>
+<td align="char" char=".">18.90</td>
+</tr>
+<tr>
+<td align="right">Cirrhosis</td>
+<td align="char" char=".">16</td>
+<td align="char" char=".">7.96</td>
+</tr>
+<tr>
+<td align="right">Diabetes mellitus</td>
+<td align="char" char=".">65</td>
+<td align="char" char=".">32.33</td>
+</tr>
+<tr>
+<td align="right">Dementia</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">5.97</td>
+</tr>
+<tr>
+<td align="right">Malignancy(active and treated)</td>
+<td align="char" char=".">38</td>
+<td align="char" char=".">18.90</td>
+</tr>
+<tr>
+<td align="right">Chronic ulcer</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">4.47</td>
+</tr>
+<tr>
+<td align="right">Hypertension</td>
+<td align="char" char=".">122</td>
+<td align="char" char=".">60.69</td>
+</tr>
+<tr>
+<td align="right">Drug/Alcohol abuse</td>
+<td align="char" char=".">22</td>
+<td align="char" char=".">10.94</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001e"><label>*</label><p>Deep vein thrombosis,</p></fn>
+<fn id="tfn0001f"><label>#</label><p>pulmonary embolism,</p></fn>
+<fn id="tfn0001g"><label>**</label><p>End stage renal disease</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>While our findings confirm the known risk factors for readmission, they shed more light on the proportional contribution by each factor, and the potential for prevention and modification.</p>
+<p>The finding that 28&#x0025; of our readmissions are due to patient-behavioral factors is very significant. Patient behavioral factors are related to lifestyle choices despite physicians&#x2019; advice. Examples include continuing drug misuse e.g. repeated admissions for alcohol related conditions, cocaine related chest pains, frequent asthma and COPD exacerbations related to smoking, missing dialysis and subsequent fluid and electrolyte problems. Policy makers need be aware of the obvious finding that readmissions do not always reflect poor quality of care <sup><xref ref-type="bibr" rid="cit0012">12</xref></sup>, hence placing the entire burden on health care providers is inappropriate. Policy makers and insurers should introduce patient incentives to reduce readmission. Suggestions include reducing insurance premiums or waiving co-payments for those who follow recommendations. Excluding patent related behavioral factors, 20&#x0025; of the readmissions are probably preventable</p>
+<p>In our study, 21&#x0025; percent of the events were due to unrelated diagnoses. With this in mind punitive measures against hospitals and physicians are unwarranted. Extensive review of the causes and circumstances of each readmission should be carried out before imposing such punitive measures. Due to the retrospective nature of the study, it is not possible to identify whether such &#x201C;new readmission diagnoses&#x201D; were present and missed at the index admission. This is very unlikely as we studied patients in the teaching services where patients&#x2019; information is available in an extensive electronic health record system and patients receive comprehensive exams by multiple providers.</p>
+<p>According to earlier studies, readmission rates are affected by the disease severity and comorbid conditions.<sup><xref ref-type="bibr" rid="cit0013">13</xref></sup> Our study has similar results in that about 63&#x0025; readmission events had three or more co-morbid conditions. Co-morbid conditions not only complicate hospital course but also play significant role in recuperation from an illness. Adequate attention should be directed to comprehensive management of comorbid conditions.</p>
+<p>Teaching teams are more likely to deal with difficult patients than private physicians, as the latter are more likely to dismiss such patients who drain their resources and negatively impact their performance metrics. These patients usually end up on the teaching teams, and should payments be reduced or withheld for such readmissions, teaching services will be disproportionately impacted. Senior managers of hospitals, health care systems, and integrated delivery and finance systems (IDFS) also need to be aware of these results to develop integrated systems for dealing with such patients, e.g. develop drug rehabilitation programs in proximity to hospitals with high prevalence of drug and alcohol related illnesses. Currently, there is a significant shortage of drug and alcohol rehabilitation facilities and patients must often wait months for an appointment. We commonly observe patients relapsing into recurrent drug use before being seen at rehabilitation facilities. Resources should be directed into training and hiring more physicians with interest in addiction medicine. It is very notable that only a small fraction of the tobacco settlement payments were invested into smoking cessation programs.</p>
+<p>Rosenow reported that up to 45&#x0025; of elderly patients may be non-compliant with medications because of inability to read or understand the labels<sup><xref ref-type="bibr" rid="cit0014">14</xref></sup>. We observed that a significant portion of medication-related readmissions is preventable. Attention to cost and affordability, review of formulary status of discharge prescriptions, appropriate communication with pharmacies, arranging home delivery of medications, providing free short supply of medications for uninsured patients, providing adequate discharge instruction to patients and caregivers, planning home care visiting nurse and early phone or office follow up will likely help enhance compliance. Although time consuming, such detailed interventions are feasible with the help of a discharge nurse and a hospital pharmacist.</p>
+<p>Poor discharge planning played a small role in readmissions in our study population: only 2.5&#x0025; of readmissions were due to inadequate discharge instructions, 6&#x0025; were due to sub-optimal follow up and another 4&#x0025; were due to problems with medication coverage and reconciliation. Comprehensive discharge planning and longitudinal care provided by the teaching teams have kept these rates relatively low. These findings support the notion that improved discharge planning and follow up care reduce the readmission rates at dedicated centers. <sup><xref ref-type="bibr" rid="cit0015">15</xref>,<xref ref-type="bibr" rid="cit0016">16</xref></sup>.&#x00A0;Other factors like premature discharge (3&#x0025;), premature return from nursing homes (2.5&#x0025;) and inappropriate level of discharge (2&#x0025;) played a small role, making a total of 20&#x0025; readmissions due to preventable factors. This is consistent with the study by Van Walraven et al., that attributed 27&#x0025; readmissions to preventable causes.<sup><xref ref-type="bibr" rid="cit0017">17</xref></sup></p>
+<p>Patients with advanced medical conditions receiving end of life care constitute another major section of the readmission pool. Disease-specific comprehensive management programs and early input from palliative care teams are logical approaches. Despite recent publicity of end of life discussions, the message did not seem to change either patients&#x2019; or physicians&#x2019; behaviors. Identifying appropriate candidates and early discussion and implementation of end of life care will not only reduce readmission rates, but will also improve symptom control and patient comfort towards end of life.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>Readmission rates will serve as quality measures influencing hospital and physician reimbursement. Patients, health care providers, and hospital systems share the responsible for early revisits to hospitals. Patient&#x2019;s behavioral lifestyle choices, co-morbid conditions, new unrelated diagnoses and end stage illnesses contribute to the majority of causes for readmission. While most etiological factors for readmissions are universal to all hospitals, the relative contribution of each factor will be different in different settings. We therefore encourage medical centers to review individual institution data and develop specific plans to get the best return on their investments.</p>
+</sec>
+<sec id="s0006">
+<title>Limitations</title>
+<p>The study is retrospective in nature; however, with the comprehensive electronic medical record system and consistency in the methods of documentation at teaching services we believe the data were adequate to produce valid results. By design, our study was limited to the patient on teaching services and may not be applicable to the general population.</p>
+<p>Data extraction by individual reviewers serves as a potential for error. That said, efforts to minimize error and maintain consistency in data extraction included: (a) use of standardized categories of etiological factors, (b) restricting data analysis to teaching services which in turn represents uniformity in documentation, and (c) adequately training individual reviewers and adopting similar methods for chart review, (d) In addition, random reviews by supervising reviewers ensured accuracy of the extracted data.</p>
+<p>Role of Funding Source:</p>
+<p>This study received no external funding.</p>
+<p>Acknowledgement:</p>
+<p>Jan Veltre, RN, Quality Officer, and Karen Zundel, MLS, Medical Librarian.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References:</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="web"><comment><ext-link ext-link-type="uri" xlink:href="https://www.cms.gov/HospitalQualityInits/20&#x005F;OutcomeMeasures.asp">https://www.cms.gov/HospitalQualityInits/20&#x005F;OutcomeMeasures.asp</ext-link></comment></mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><collab>Medicare Payment Advisory Commission</collab>. <year>2007</year>. <article-title>Report to the Congress: Promoting Greater Efficiency in Medicare</article-title>. <publisher-loc>Washington, DC</publisher-loc>: <publisher-name>Medicare Payment Advisory Commission</publisher-name>, p. <fpage>103</fpage></mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Peikes</surname> <given-names>D</given-names></string-name>, <string-name><surname>Chen</surname> <given-names>A</given-names></string-name>, <string-name><surname>Schore</surname> <given-names>J</given-names></string-name>, <string-name><surname>Brown</surname> <given-names>R.</given-names></string-name></person-group>; <article-title>Effects of care coordination on hospitalization, quality of care, and health care expenditures among Medicare beneficiaries: 15 randomized trials</article-title>. <source>JAMA</source> <year>2009</year>; <volume>301</volume>:<fpage>603</fpage>-<lpage>18</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="book"><article-title>An analysis of the literature on disease management programs</article-title>. In: <person-group person-group-type="author"><string-name><surname>Holtz- Eakin</surname> <given-names>D</given-names></string-name></person-group>. <source>Letter to the Honorable Don Nickels</source>. <publisher-loc>Washington, DC</publisher-loc>: <publisher-name>Congressional Budget Office</publisher-name>, <month>October</month> <day>13</day>, <year>2004</year> (<ext-link ext-link-type="uri" xlink:href="http://www.cbo.gov/ftpdocs/59xx/doc5909/10-13-DiseaseMngmnt.pdf">http://www.cbo.gov/ftpdocs/59xx/doc5909/10-13-DiseaseMngmnt.pdf</ext-link>).</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McAlister</surname> <given-names>FA</given-names></string-name>, <string-name><surname>Lawson</surname> <given-names>FM</given-names></string-name>, <string-name><surname>Teo</surname> <given-names>KK</given-names></string-name>, <string-name><surname>Armstrong</surname> <given-names>PW</given-names></string-name></person-group>. <article-title>A systematic review of randomized trials of disease management programs in heart failure</article-title>. <source>Am J Med</source> <year>2001</year>; <volume>110</volume>:<fpage>378</fpage>-<lpage>84</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jha</surname> <given-names>AK</given-names></string-name>, <string-name><surname>Orav</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Epstein</surname> <given-names>AM</given-names></string-name></person-group>. <article-title>Public reporting of discharge planning and rates of readmissions</article-title>. <source>N Engl J Med</source> <year>2009</year>; <volume>361</volume>:<fpage>2637</fpage>-<lpage>45</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lorig</surname> <given-names>KR</given-names></string-name>, <string-name><surname>Sobel</surname> <given-names>DS</given-names></string-name>, <string-name><surname>Stewart</surname> <given-names>AL</given-names></string-name>, <etal>et al</etal></person-group>.; <article-title>Evidence suggesting that a chronic disease self-management program can improve health status while reducing hospitalization: a randomized trial</article-title>. <source>Med Care</source> <year>1999</year>; <volume>37</volume>:<fpage>5</fpage>-<lpage>14</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Naylor</surname> <given-names>MD</given-names></string-name>, <string-name><surname>Brooten</surname> <given-names>D</given-names></string-name>, <string-name><surname>Campbell</surname> <given-names>R</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Comprehensive discharge planning and home follow-up of hospitalized elders: a randomized clinical trial</article-title>. <source>JAMA</source> <year>1999</year>; <volume>281</volume>:<fpage>613</fpage>-<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Naylor</surname> <given-names>MD</given-names></string-name>, <string-name><surname>Brooten</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Campbell</surname> <given-names>RL</given-names></string-name>, <string-name><surname>Maislin</surname> <given-names>G</given-names></string-name>, <string-name><surname>McCauley</surname> <given-names>KM</given-names></string-name>, <string-name><surname>Schwartz</surname> <given-names>JS.</given-names></string-name></person-group>; <article-title>Transitional care of older adults hospitalized with heart failure: a randomized, controlled trial</article-title>. <source>J Am Geriatr Soc</source> <year>2004</year>; <volume>52</volume>:<fpage>675</fpage>-<lpage>84</lpage>. <comment>[Erratum, J Am Geriatr Soc 2004; 52:1228.]</comment></mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rich</surname> <given-names>MW</given-names></string-name>, <string-name><surname>Beckham</surname> <given-names>V</given-names></string-name>, <string-name><surname>Wittenberg</surname> <given-names>C</given-names></string-name>, <string-name><surname>Leven</surname> <given-names>CL</given-names></string-name>, <string-name><surname>Freedland</surname> <given-names>KE</given-names></string-name>, <string-name><surname>Carney</surname> <given-names>RM.A</given-names></string-name></person-group>. <article-title>multidisciplinary intervention to prevent the readmission of elderly patients with congestive heart failure</article-title>. <source>N Engl J Med</source> <year>1995</year>;<volume>333</volume>:<fpage>1190</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Phillips</surname> <given-names>CO</given-names></string-name>, <string-name><surname>Wright</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Kern</surname> <given-names>DE</given-names></string-name>, <string-name><surname>Singa</surname> <given-names>RM</given-names></string-name>, <string-name><surname>Shepperd</surname> <given-names>S</given-names></string-name>, <string-name><surname>Rubin</surname> <given-names>HR</given-names></string-name></person-group>. <article-title>Comprehensive discharge planning with postdischarge support for older patients with congestive heart failure: a meta-analysis</article-title>. <source>JAMA</source> <year>2004</year>; <volume>291</volume>:<fpage>1358</fpage>-<lpage>67</lpage>. <comment>[Erratum, JAMA 2004; 292:1022.]</comment></mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Karen E.</given-names> <surname>Joynt</surname>, <degrees>M.D., M.P.H.</degrees>,</string-name> and <string-name><given-names>Ashish K.</given-names> <surname>Jha</surname>, <degrees>M.D., M.P.H.</degrees></string-name></person-group> <article-title>Thirty-Day Readmissions &#x2014; Truth and Consequences</article-title>. <source>N Eng J Med</source>, <year>2012</year>; <volume>366</volume>: <fpage>1366</fpage>-<lpage>1369</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Smith</surname> <given-names>DM</given-names></string-name>, <string-name><surname>Giobbie-Hurder</surname> <given-names>A</given-names></string-name>, <string-name><surname>Weinberger</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Predicting non-elective hospital readmissions: a multi-site study</article-title>. <source>J Clin Epidemiol</source> <year>2000</year>; <volume>53</volume>:<fpage>1113</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rosenow</surname> <given-names>EC</given-names> <suffix>3rd</suffix></string-name></person-group>. <article-title>Patients&#x0027; understanding of and compliance with medications: the sixth vital sign</article-title>? <source>Mayo Clin Proc</source>. <year>2005</year> <comment>Aug</comment>; <volume>80</volume>(<issue>8</issue>):<fpage>983</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Coleman</surname> <given-names>EA</given-names></string-name>, <string-name><surname>Berenson</surname> <given-names>RA</given-names></string-name></person-group>. <article-title>Lost in transition: challenges and opportunities for improving the quality of transitional care</article-title>. <source><italic>Ann Intern Med</italic></source> <year>2004</year>;<volume>141</volume>:<fpage>533</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Van Walraven</surname> <given-names>C</given-names></string-name>, <string-name><surname>Taljaard</surname> <given-names>M</given-names></string-name>, <string-name><surname>Bell</surname> <given-names>CM</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Information exchange among physicians caring for the same patient in the community</article-title>. <source><italic>CMAJ</italic></source> <year>2008</year>; <volume>179</volume>:<fpage>1013</fpage>-<lpage>8</lpage></mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Van Walraven</surname> <given-names>C</given-names></string-name>, <string-name><surname>Bennett</surname> <given-names>C</given-names></string-name>, <string-name><surname>Jennings</surname> <given-names>A</given-names></string-name>, <string-name><surname>Austin</surname> <given-names>PC</given-names></string-name>, <string-name><surname>Forster</surname> <given-names>AJ</given-names></string-name></person-group>. <article-title>Proportion of hospital readmissions deemed avoidable: a systematic review</article-title>. <source>CMAJ</source> <year>2011</year>; <volume>183</volume>(<issue>7</issue>): <fpage>E391</fpage>-<lpage>E402</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

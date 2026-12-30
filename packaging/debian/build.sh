@@ -1,33 +1,25 @@
-#!/bin/bash
-set -e
+#!/usr/bin/env bash
+# Minimal Debian package builder producing a binary package with NO Node.js
+# runtime dependency. Requires dpkg-deb and a built release binary.
+set -euo pipefail
 
-PKG_NAME="fidusconvert"
-PKG_VERSION="${1:-0.1.0}"
-PKG_DIR="${PKG_NAME}_${PKG_VERSION}_all"
-SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-SRC_DIR="$(dirname "$SCRIPT_DIR")"
+cd "$(dirname "$0")/../.."
+VERSION=$(grep -m1 '^version =' Cargo.toml | sed 's/.*"\(.*\)"/\1/')
+ARCH=$(dpkg --print-architecture 2>/dev/null || echo amd64)
+PKG_DIR="target/debian/fidusconvert_${VERSION}_${ARCH}"
+
+./scripts/build.sh
 
 rm -rf "$PKG_DIR"
-mkdir -p "$PKG_DIR/DEBIAN"
-mkdir -p "$PKG_DIR/usr/bin"
-mkdir -p "$PKG_DIR/usr/lib/node_modules/@fiduswriter/cli"
+mkdir -p "$PKG_DIR/DEBIAN" "$PKG_DIR/usr/bin" "$PKG_DIR/usr/share/doc/fidusconvert"
+install -Dm755 target/release/fidusconvert "$PKG_DIR/usr/bin/fidusconvert"
+install -m644 LICENSE "$PKG_DIR/usr/share/doc/fidusconvert/copyright"
+install -m644 README.md "$PKG_DIR/usr/share/doc/fidusconvert/README.md"
 
-cp "$SCRIPT_DIR/control" "$PKG_DIR/DEBIAN/control"
-sed -i "s/Version:.*/Version: $PKG_VERSION/" "$PKG_DIR/DEBIAN/control"
-
-cp "$SRC_DIR/package.json" "$PKG_DIR/usr/lib/node_modules/@fiduswriter/cli/"
-cp -r "$SRC_DIR/dist" "$PKG_DIR/usr/lib/node_modules/@fiduswriter/cli/" 2>/dev/null || true
-cp -r "$SRC_DIR/templates" "$PKG_DIR/usr/lib/node_modules/@fiduswriter/cli/"
-
-if [ -d "$SRC_DIR/dist" ]; then
-    ln -sf "/usr/lib/node_modules/@fiduswriter/cli/dist/bin/fidusconvert.js" "$PKG_DIR/usr/bin/fidusconvert"
-else
-    echo "Error: dist/ directory not found. Run 'npm run build' first."
-    rm -rf "$PKG_DIR"
-    exit 1
-fi
+SIZE=$(du -sk "$PKG_DIR" | cut -f1)
+sed -e '1,/^$/d' packaging/debian/control \
+    | sed "s/^Package: fidusconvert/Package: fidusconvert\nInstalled-Size: $SIZE\nArchitecture: $ARCH/" \
+    > "$PKG_DIR/DEBIAN/control"
 
 dpkg-deb --build "$PKG_DIR"
-rm -rf "$PKG_DIR"
-
 echo "Built ${PKG_DIR}.deb"

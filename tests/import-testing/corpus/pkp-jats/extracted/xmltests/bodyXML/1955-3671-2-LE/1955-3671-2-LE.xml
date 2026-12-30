@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">1955-3671-2-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>&#x201C;Dying to count: mortality surveillance in resource-poor countries&#x201D; by Edward Fottrell</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Becher</surname>
+<given-names initials="H.">Heiko</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">Dept. of Tropical Hygiene and Public Health University of Heidelberg, Heidelberg, Germany <email>heiko.becher@urz.uni-heidelberg.de</email></aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-12-08"><day>08</day><month>12</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="8"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>Having participated in the formal process of his PhD defence, it was a real pleasure to read the paper by Ed Fottrell discussing challenges, limitations, possibilities, and research areas related to mortality data in developing countries (<xref ref-type="bibr" rid="cit0001">1</xref>). In a few pages he has managed to highlight the most important aspects around that topic. A quotation from J.W. Lee, former Director General of the World Health Organisation, &#x201C;To make people count, we first need to be able to count people&#x201D; is filled with life here. Fottrell lucidly constructs a bridge from describing the data we want to describing the data we have, and it is most interesting to read about ongoing research activities leading towards making the best use of the data at hand, with their undoubted limitations, to get information, for example on cause-of-death distributions, to a precision and certainty which allow them to be the basis for public health action. His paper, as well his recent PhD thesis (<xref ref-type="bibr" rid="cit0002">2</xref>), shows nicely that being a good statistician who understands sampling surveys and theory of measurement error analysis is necessary but not sufficient in order to make significant contributions to improving mortality surveillance in resource-poor countries. Personal experience in developing countries, the ability to see what can be done and what cannot be done, and to simplify things as much as necessary, but not too much, are just as important.</p>
+<p>For public health purposes information on mortality is necessary. But what degree of precision is needed? What is &#x201C;sufficiently accurate&#x201D;? How can it be concluded that quality is &#x201C;sufficient&#x201D;? Fottrell&#x0026; #x2019;s supervisor wrote in another recent publication: &#x201C;Realistically, there will not be universal vital registration and individually based cause-of-death data on a worldwide basis anytime soon, no matter how useful such information might be in public health terms. Therefore a mixed-methods approach will continue to be used, combining data sources that are most appropriate to their particular settings, and meeting needs at different levels.&#x0026; &#x201D; (<xref ref-type="bibr" rid="cit0003">3</xref>). The approaches that have been developed and used in the past to obtain the previously mentioned parameters require: (i) refinement &#x0026; #x2013; meaning that existing methods may not be fully satisfactory and need updating; and (ii) evaluation &#x0026; #x2013; the performance of existing methods must be investigated. Another important point, also mentioned in the paper, lies in the fact that insufficient use has been made of the huge amount of data that has been collected. There are many reasons for this. First, in order to analyse health and demographic surveillance system (HDSS) data effectively, efficient working groups must exist, consisting of biostatisticians, database managers and computer scientists, and epidemiologists &#x0026; #x2013; the first, to decide on statistical methods and correctly apply them; the second, to efficiently and accurately organise the databases, and the third, to identify questions of interest and to interpret the findings.</p>
+<p>In that respect, I may add some personal experiences with data from one particular HDSS, in Nouna, Burkina Faso. This HDSS has existed since 1992 and fully-functioned since 1993, and it has grown from covering a population of about 30,000 individuals to a current population under surveillance of about 70,000. More villages have been included, and methods for collecting and organising the data have become more sophisticated over the years. How was that done, who was financially involved and have the data been used appropriately? Regarding the latter, Fottrell comments &#x201C;That the value of data lies in their use, not in their collection, does not always seem to be appreciated by surveillance systems&#x201D;. However, I think it is not so much a lack of appreciation, but more of a lack of availability of trained personnel. There is also a direct correlation with lack of funding, as noted below, but in the case of the Nouna DSS it proved difficult to attract good local statisticians to a working place in the periphery of the country when they could get better paid jobs in the capital city. So in our case the funding of a large collaborative research programme by the German Research Foundation since 1999 has allowed us to be more active in collaboratively analysing HDSS data collected over the years, and a number of scientific publications have emerged, as summarized in a monograph (<xref ref-type="bibr" rid="cit0004">4</xref>).</p>
+<p>Financing mechanisms for HDSSs is an important point that was not covered in Fottrell&#x0026; #x2019;s paper. In the case of the Nouna HDSS, financing has always been a critical issue, as described by Diesfeld (<xref ref-type="bibr" rid="cit0005">5</xref>). Data quality and financial support are highly correlated, as can be seen in the data of the Nouna HDSS during the 1990s, when percentages of missing values increased at times when sufficient financial support was lacking. The situation improved after the research grant from the German Research Foundation in 1999 facilitated better surveillance procedures. Thus the Nouna HDSS, and most others, are constantly working to find sustainable means of guaranteeing uninterrupted, high-quality surveillance of their respective populations, and the INDEPTH network has contributed greatly to achieving high quality standards in the sites linked to the network. Funding agencies are increasingly acknowledging this fact, but still it is an on-going challenge to get long-term funding for the basic maintenance of the surveillance process.</p>
+<p>In the early days of most HDSS sites, overall mortality was the main outcome of interest, and only over time has more effort been put into assessing causes of death. The first INDEPTH monograph reported total mortality, mortality by age and life expectancy only. Verbal autopsy has developed in the meantime and became the method of choice for cause-of-death statistics in developing countries. Limitations of the verbal autopsy method are obvious, although refinement of the method over the years has led to increases in sensitivity and specificity. Further developments, for example using the InterVA method, have yielded further improvements (<xref ref-type="bibr" rid="cit0006">6</xref>-<xref ref-type="bibr" rid="cit0008">8</xref>).</p>
+<p>The recent advances in cause of death statistics, however, appear to have been focussed more towards communicable diseases. Given recent projections on cause of death distributions in Africa, deaths due to non-communicable diseases will become more frequent, and verbal autopsy based methods may have serious limitations here. More research is needed here &#x0026; #x2013; a frequently used but still correct phrase. The author of the paper to which this Commentary pertains, and his collaborators, certainly have sufficient fields for future investigations.</p>
+</body>
+<back>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Dying to count: mortality surveillance in resource-poor settings</article-title>. <source><italic>Global Health Action</italic></source> <year>2009</year>, <comment>(add information please - this issue)</comment></mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="thesis"><person-group person-group-type="author"><string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Dying to count: mortality surveillance in resource-poor settings</article-title>. <comment>PhD Thesis</comment>, <publisher-name>Ume&#x0026; #x00E5; University</publisher-name>, <year>2008</year>. <ext-link ext-link-type="uri" xlink:href="http://http:\\www.diva-portal.org/diva/getDocument?urn_nbn_se_umu_diva-1544-2__fulltext.pdf">http://www.diva-portal.org/diva/getDocument?urn_nbn_se_umu_diva-1544-2__fulltext.pdf</ext-link></mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Who needs cause-of-death data?</article-title> <source><italic>PLoS Medicine</italic></source> <year>2007</year>, <volume>4</volume>(<issue>11</issue>):<fpage>e333</fpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="other"><person-group person-group-type="author"><string-name><surname>Becher</surname> <given-names>H</given-names></string-name> and <string-name><surname>Kouyat&#x0026; #x00E9;</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Health research in developing countries</article-title>. <publisher-name>Springer Heidelberg</publisher-name>, <year>2005</year>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Diesfeld</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Twenty years of collaboration Heidelberg-Nouna</article-title>. In: <person-group person-group-type="editor"><string-name><surname>Becher</surname> <given-names>H</given-names></string-name> and <string-name><surname>Kouyat&#x0026; #x00E9;</surname> <given-names>B</given-names></string-name></person-group>. <chapter-title>Health research in developing countries</chapter-title>. <publisher-name>Springer Heidelberg</publisher-name>, <year>2005</year> p. <fpage>1&#x0026; #x2013;6</fpage></mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Ou&#x0026; #x00E9;draogo</surname> <given-names>TW</given-names></string-name>, <string-name><surname>Tamini</surname> <given-names>C</given-names></string-name>, <string-name><surname>Gbangou</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sombi&#x0026; #x00E9;</surname> <given-names>I, et al</given-names></string-name></person-group>. <article-title>Revealing the burden of maternal mortality: a probabilistic model for determining pregnancy-related causes of death from verbal autopsies</article-title>. <source><italic>Population Health Metrics</italic></source> <year>2007</year>, <fpage>5</fpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Huong</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Berhane</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Corrah</surname> <given-names>PT</given-names></string-name>, <string-name><surname>Kahn</surname> <given-names>K</given-names></string-name>, <string-name><surname>Muhe</surname> <given-names>L</given-names></string-name>, <string-name><surname>Van</surname> <given-names>DD</given-names></string-name></person-group>. <article-title>Refining a probabilistic model for interpreting verbal autopsy data</article-title>. <source><italic>Scandinavian Journal of Public Health</italic></source> <year>2006</year>, <volume>34</volume>:<year>26&#x0026; #x2013;31</year>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>King</surname> <given-names>G</given-names></string-name>, <string-name><surname>Lu</surname> <given-names>Y</given-names></string-name></person-group>. <article-title>Verbal autopsy methods with multiple causes of death</article-title>. <source><italic>Statistical Science</italic></source> <year>2008</year>, <volume>23</volume>:<fpage>78&#x0026; #x2013;91</fpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

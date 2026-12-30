@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">18436-57930-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>SHORT COMMUNICATION</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Against the stream: relevance of gluconeogenesis from fatty acids for natives of the arctic regions</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Kaleta</surname>
+<given-names initials="C.">Christoph</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>de Figueiredo</surname>
+<given-names initials="L.F.">Lu&#x00ED;s F.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Schuster</surname>
+<given-names initials="S.">Stefan</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Dept. of Bioinformatics, School of Biology and Pharmaceutics, Friedrich Schiller University of Jena, Jena, Germany</aff>
+<aff id="aff0002"><label>2</label>Research Group Theoretical Systems Biology, University of Jena, Jena, Germany</aff>
+<aff id="aff0003"><label>3</label>Cheminformatics and Metabolism, European Bioinformatics Institute (EBI), Wellcome Trust Genome Campus, Hinxton, Cambridge, UK</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-12-21"><day>21</day><month>12</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2011-08-15"><day>15</day><month>08</month><year>2011</year></date>
+<date date-type="rev-recd" iso-8601-date="2012-03-15"><day>15</day><month>03</month><year>2012</year></date>
+<date date-type="accepted" iso-8601-date="2012-03-19"><day>19</day><month>03</month><year>2012</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="1"/>
+<table-count count="0"/>
+<ref-count count="3"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>While glucose can readily be converted into fatty acids in humas, the question whether the reverse conversion, gluconeogenesis from fatty acids, is also feasible has been a topic of intense debate at the beginning of the 20th century. With the discovery of the glyoxylate shunt, which allows this conversion and is present in plants, fungi, nematodes and some bacteria but not in mammals, the conclusion had been that gluconeogenesis from fatty acids is impossible at a metabolic steady state in humans. This statement can be found in most prominent biochemistry textbooks. However, it is ignored in this reasoning that there might exist other routes than the glyoxylate shunt that could allow this conversion. In a previous study, we set out to investigate whether there exist such alternative routes that would allow to convert fatty acids into carbohydrates in humans using a compendium of all metabolic reactions known to take place in humans, which had become available due to the advent of genome-scale networks (<xref ref-type="bibr" rid="cit0001">1</xref>). The above-mentioned question is of particular relevance for natives of the arctic regions, as their traditional diet contains only negligible amounts of carbohydrates, with 2% of energy coming from carbohydrates, 42% from fat and 32% from proteins (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+</sec>
+<sec id="s0002">
+<title>RESULTS &#x0026; DISCUSSION</title>
+<p>Our analysis was based on a genome-scale metabolic network, which represents a compendium of all metabolic reactions known to take place in humans and hence also provides the basis to identify hitherto unknown routes in metabolism. An in-silico search for possible routes for gluconeogenesis from even-chain fatty acids revealed a large number of possible pathways (<xref ref-type="bibr" rid="cit0001">1</xref>). An important finding is that this pathway list is exhaustive; no other routes are feasible. A common denominator of these routes is that they cross the mitochondrial membrane several times, convert the product of &#x03B2;-oxidation of fatty acids, acetyl-CoA, into acetone (a ketone body) and subsequently degrade acetone to pyruvate (<xref ref-type="fig" rid="f0001">Fig. 1</xref>). The formation of acetone as well as its degradation can occur on several routes that differ in their energetic requirements. In particular reducing equivalents in form of NADPH required for metabolizing acetone potentially limit the capacity of gluconeogenesis from fatty acids. As discussed in (<xref ref-type="bibr" rid="cit0001">1</xref>), several lines of experimental evidence support the utilization of the detected pathways, in particular during times of ketosis as it occurs during starvation, fasting, in hibernating animals and in humans on a low-carbohydrate and ketogenic diet. In these situations the detected pathways allow to reduce the degradation of proteins for gluconeogenesis since there is a continued need for glucose by several physiological processes, for example, in the brain, even in situations where carbohydrates are scarce.</p>
+<fig id="f0001"><label>Figure 1.</label><caption><title>Scheme of the pathway for gluconeogenesis from fatty acids. For a more detailed scheme, see Kaleta C et al. 2011 (<xref ref-type="bibr" rid="cit0001">1</xref>).</title></caption>
+<graphic xlink:href="18436-57930-1-LE_F0001.jpg"/></fig>
+<p>These findings are of a particular relevance for understanding the metabolic state of Inuit and other native people of the arctic regions on a traditional diet. This diet is practically free of carbohydrates and energy is provided by 66% from lipids and 32% from protein&#x00A0;(<xref ref-type="bibr" rid="cit0002">2</xref>). Our results imply that, if on a traditional diet, natives of the arctic can meet their glucose requirements not only from the glycerol component of lipids and from glucogenic amino acids, but additionally from fatty acids. Additional relevance comes from the recommendation that a maximum of 37% of daily energy intake should be provided from protein (<xref ref-type="bibr" rid="cit0003">3</xref>) (at a daily energy consumption of 2500 kcal for an individual of 65 kg). The observed figure of 32% (see above) is close to this value and in particular during times of increased protein intake, for instance in late winter when the hunted animals only have reduced lipid stores, symptoms associated with protein poisoning have been observed (<xref ref-type="bibr" rid="cit0003">3</xref>). Although glucogenic amino acids can, obviously, be converted into glucose, these symptoms occur when protein degradation for gluconeogenesis and energy production exceeds the body&#x2019;s capacity to dispose of ammonia and uric acid (<xref ref-type="bibr" rid="cit0003">3</xref>). In this context, the pathways for gluconeogenesis from fatty acids we found, allow the body to decrease the amount of protein that needs to be degraded for gluconeogenesis from proteins and thus reduces the danger of protein poisoning.</p>
+<p>In summary our findings show that, in contrast to text-book knowledge, there do exist gluconeogenic routes from fatty acids and that these pathways can be used during times, or at places, of scarcity of carbohydrate sources. These pathways are likely to be of particular relevance for the natives of arctic regions. The conversion of part of the fatty acid components of lipids into glucose allows them to reduce the potentially toxic overstrain of the body&#x2019;s capacity for degradation of proteins for gluconeogenesis and energy production. In particular, the analysis of mutations in the enzymes of these pathways as well as their regulators in genome sequences from people of the arctic regions could underline this relevance.</p>
+</sec>
+</body>
+<back>
+<sec>
+<title>Conflict of interest statement</title>
+<p>The authors declare that they have no conflict of interest.</p>
+</sec>
+<ref-list id="references"><title>REFERENCES</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kaleta</surname> <given-names>C</given-names></string-name>, <string-name><surname>de Figueiredo</surname> <given-names>LF</given-names></string-name>, <string-name><surname>Werner</surname> <given-names>S</given-names></string-name>, <string-name><surname>Guthke</surname> <given-names>R</given-names></string-name>, <string-name><surname>Ristow</surname> <given-names>M</given-names></string-name>, <string-name><surname>Schuster</surname> <given-names>S</given-names></string-name></person-group>. <article-title>In silico evidence for gluconeogenesis from fatty acids in humans</article-title>. <source>PLoS Computl Biol</source> <year>2011</year>;<volume>7</volume>(<issue>7</issue>):<fpage>e1002116</fpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Draper</surname> <given-names>HH</given-names></string-name></person-group>. <article-title>The Aboriginal Eskimo Diet in Modern Perspective</article-title>. <source>American Anthropologist</source> <year>1977</year>;<volume>79</volume>(<issue>2</issue>):<fpage>309</fpage>-<lpage>316</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bilsborough</surname> <given-names>S</given-names></string-name>, <string-name><surname>Mann</surname> <given-names>N</given-names></string-name></person-group>. <article-title>A review of issues of dietary protein intake in humans</article-title>. <source>Int J Sport Nutr Exerc Metab</source> <year>2006</year>;<volume>16</volume>(<issue>2</issue>):<fpage>129</fpage>-<lpage>152</lpage>.</mixed-citation></ref></ref-list>
+</back>
+</article>

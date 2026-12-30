@@ -1,0 +1,462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">22936-103735-2-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Prior adversities predict posttraumatic stress reactions in adolescents following the Oslo Terror events 2011</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Former studies suggest that prior exposure to adverse experiences such as violence or sexual abuse increase vulnerability to posttraumatic stress reactions in victims of subsequent trauma. However, little is known about how such a history affects responses to terror in the general adolescent population. We used data from 10,220 high school students in a large cross-sectional survey of adolescents in Norway to explore the role of prior exposure to violence, witnessing of violence and unwanted sexual acts as risk factors for posttraumatic stress reactions 7 months after the Oslo Terror events. We explored how these prior adversities interact with well-established risk factors such as proximity to the events, perceived life threat during the terror events and gender. All variables were associated with terror related posttraumatic stress reactions, but there were few interaction effects between prior adversities and the other risk factors. The effects of prior adversities were independent of adolescents&#x2019; proximity to the events, whereas the effect of prior exposure to violence was moderated by perceived life threat. Exposure to prior adversities increased the risk of posttraumatic stress reactions equally much for both genders, but proximity to the terror events and perceived life threat increased the risk more in females. Services should be aware that terror events can have a destabilising impact on victims of prior adversities independent of their level of exposure.</p>
+</abstract>
+<counts>
+<fig-count count="1"/>
+<table-count count="2"/>
+<ref-count count="0"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background</title>
+<p>It has been well documented that terror and mass shootings not only causes posttraumatic problems in directly exposed individuals but affect the surrounding population as well (Galea et al., <xref ref-type="bibr" rid="cit0008">2003</xref>; Miguel-Tobal et al., <xref ref-type="bibr" rid="cit00011">2006</xref>; North et al., <xref ref-type="bibr" rid="cit00013">1999</xref>; Rubin et al., <xref ref-type="bibr" rid="cit00022">2007</xref>; Schlenger et al., <xref ref-type="bibr" rid="cit00025">2002</xref>). Some studies have also found markedly elevated levels of Posttraumatic Stress Disorder (PTSD) in children and adolescents living in the surrounding areas of major critical events, such as after the Oklahoma Bombings (Pfefferbaum et al., <xref ref-type="bibr" rid="cit00019">1999</xref>) and after 9/11 (Schuster et al, <xref ref-type="bibr" rid="cit00027">2001</xref>).</p>
+<p>Physical or psychological proximity to critical incidents such as terror or disaster, and perceived life threat at the time of the events, are known risk factors for PTSD both in adults (Brewin, Andrews &#x0026; Valentine, <xref ref-type="bibr" rid="cit0004">2000</xref>; Ozer et al., <xref ref-type="bibr" rid="cit00016">2003</xref>) and in children and adolescents (Trickey et al., <xref ref-type="bibr" rid="cit00033">2012</xref>). Also, females are commonly found to be more susceptible to PTSD than males (Olff et al., <xref ref-type="bibr" rid="cit00015">2007</xref>; Ozer et al., <xref ref-type="bibr" rid="cit00016">2003</xref>; Trickey et al., <xref ref-type="bibr" rid="cit00033">2012</xref>). However, factors related to the exposure do not alone explain the course of post trauma adjustment. Most people exposed to terror and disaster recover over time (McNally, Bryant, &#x0026; Ehlers, <xref ref-type="bibr" rid="cit00010">2003</xref>), in particular if they have access to social support (Bonanno et al., <xref ref-type="bibr" rid="cit0002">2010</xref>; Brewin, Andrews &#x0026; Valentine, <xref ref-type="bibr" rid="cit0004">2000</xref>). In children and adolescents, post-event risk factors have been found to be more strongly correlated with PTSD than pre-event factors (Trickey et al., <xref ref-type="bibr" rid="cit00033">2012</xref>).</p>
+<p>Still, among those who develop a chronic PTSD there may be an overrepresentation of victims of prior trauma (Breslau, Peterson &#x0026; Schultz, <xref ref-type="bibr" rid="cit0003">2008</xref>). In the domain of terror, Bonanno and colleagues (<xref ref-type="bibr" rid="cit0001">2007</xref>) found that two or three prior traumas increased the risk of PTSD after 9/11 among residents of inner New York. In a study from the same area focusing on effects of childhood experiences of physical and sexual abuse, Twaite and Rodriguez-Srednicki (<xref ref-type="bibr" rid="cit00034">2004</xref>) found strong associations between these exposure types and PTSD and dissociative symptoms after 9/11. However, studies investigating such phenomena in the general population are few, and, in particular, there is a lack of studies exploring how prior exposure to adversities affects responses to terror and disaster in adolescents.</p>
+<p>In their meta-analyses of studies of risk factors for PTSD, Brewin and co-workers (<xref ref-type="bibr" rid="cit0004">2000</xref>) concluded that more research is needed as the association between prior trauma and vulnerability to subsequent traumatic exposure seem to vary among groups and populations. Therefore, the role of prior trauma needs to be explored in different populations, and prevalence figures for the studied types of prior the traumas should be taken into account. In Norway, an earlier national survey among adolescents investigated exposure to and witnessing of domestic violence, and sexual assaults both within and outside the family (Mossige &#x0026; Stefansen, <xref ref-type="bibr" rid="cit00012">2007</xref>). Seventeen percent had once or more been hit by a caregiver, 10% had once or more witnessed violence between caregivers, and 11% had once or more been exposed to severe sexual assault. All exposure types were more frequently reported by girls.</p>
+<p>The two waves of the Oslo Terror on July 22, 2011 killed 77, of whom 8 were killed by the bomb in the Governmental Quarter and 69 in the mass shootings at the Youth Wing of the Labour Party&#x2019;s summer camp at Ut&#x00F8;ya, an inland island 40 kilometres west of Oslo. The terror was defined as a national disaster and made a deep impression on the entire Norwegian population (Nordanger et al., <xref ref-type="bibr" rid="cit00014">2013</xref>; Thoresen et al., <xref ref-type="bibr" rid="cit00032">2012</xref>).</p>
+<p>In an earlier study (Nordanger et al., <xref ref-type="bibr" rid="cit00014">2013</xref>) we showed that one out of five of Norwegian high school students reported physical or psychological proximity to the Oslo Terror events. Around 11% experienced substantial life threat at the time of the events, while 5% reported substantial posttraumatic stress reactions 7 months after the events. Female gender, proximity, and perceived life threat were salient predictors of posttraumatic stress reactions (Ibid.).</p>
+<p>The main objectives of the present study were; a) To examine the prevalence of prior exposure to violence, witnessing of violence and unwanted sexual acts in a representative sample of Norwegian adolescents; b) Explore the role of these three types of prior adverse experiences as predictors for posttraumatic stress reactions related to the Oslo Terror, and; c) Investigate the relationship between the three types of prior adverse experiences, proximity to the terror events, perceived life threat at the time of the events and gender as risk factors for posttraumatic stress reaction related to the Oslo Terror. Since PTSD is more prevalent among females we also wanted to explore how gender affected the investigated associations.</p>
+<p>Based on previous research, we hypothesised that prior experiences of violence, witnessing of violence and unwanted sexual acts would predict higher levels of posttraumatic stress reactions. We also hypothesised that such effects would be moderated by proximity to the terror events and perceived life threat, meaning that adolescents with a history of adverse experiences would display more posttraumatic stress reactions the higher they scored on proximity and perceived life threat.</p>
+</sec>
+<sec id="s0002">
+<title>Method</title>
+<sec id="s0003">
+<title>Participants and procedure</title>
+<p>The study was based on data from the &#x201C;ung@hordaland study&#x201D;, a large cross-sectional survey of adolescents&#x2019; mental health comprising adolescents attending high school in Hordaland County in the spring of 2012. Hordaland County is situated on the western coast of Norway around 500 km west of Oslo, with its almost 500,000 inhabitants distributed between socioeconomic groups and between urban and rural areas in a way which mirrors Norway as a whole. Data were collected 7 months after the Oslo Terror, using a web-based questionnaire covering a broad range of mental health and daily life functioning issues, known risk and protective factors, and demographic background variables. UNI Health and Hordaland County Council collaborated in conducting the study.</p>
+<p>The present study was limited to the core group of high school students born between 1993 and 1995, comprising a total invited sample of 19,121. Of these, 10,220 completed the questionnaire (or parts of it), implying a response rate of 54%. Mean age was 16.9 years (<italic>SD</italic>: 0.87). Fifty-three percent of the respondents were females, and 5.9% were defined as immigrants as both parents were born outside Norway. For more details about the sample and procedures, see Nordanger et al. (<xref ref-type="bibr" rid="cit00014">2013</xref>).</p>
+<p>The research protocol for the study was approved by The Regional Committee for Medical Research Ethics in Western Norway.</p>
+</sec>
+<sec id="s0004">
+<title>Measures</title>
+<p>The current study was based on two sections of the questionnaire; one addressing <italic>adverse life experiences</italic> and the other addressing <italic>exposure and reactions to the Oslo Terror</italic>.</p>
+<p>The adverse life experiences section was introduced by the question &#x201C;Have you ever experienced any of the following?&#x201D;, and included the following three items:</p>
+<disp-quote>
+<p>1) &#x201C;Violence from an adult person (you were beaten, pulled by your hair or the like)&#x201D;</p>
+<p>2) &#x201C;Witnessed someone you know being subjected to violence&#x201D;</p>
+<p>3) &#x201C;Unwanted sexual acts&#x201D;</p>
+<p>Response categories for all three times were: &#x201C;No, never&#x201D;(0); &#x201C;Yes, once&#x201D;(1); &#x201C;Yes, a few times&#x201D;(2), and; &#x201C;Yes, a series of times&#x201D;(3).</p>
+</disp-quote>
+<p>From the Oslo Terror section the following two items addressed exposure, in terms of physical or psychological proximity to the events and perceived life threat:</p>
+<disp-quote>
+<p>1) Proximity: &#x201C;Were you, or anyone you know, at Ut&#x00F8;ya or in the Governmental Quarter at the time of the attack?<italic>&#x201D;</italic> If yes, the site was specified, and the following response categories appeared; &#x201C;I was there myself&#x201D;; &#x201C;A family member died&#x201D;; &#x201C;A family member survived&#x201D;; &#x201C;A friend or girl-/boyfriend died&#x201D;; &#x201C;A friend or girl-/ boyfriend survived&#x201D;; &#x201C;An acquaintance survived&#x201D;.</p>
+<p>In this study only the dichotomous entry question was applied (&#x201C;No&#x201C;(0); &#x201C;Yes&#x201D;(1)).</p>
+<p>2) Perceived life threat: &#x201C;To what extent did you perceive the terror events as a threat to your own life or the lives of someone close to you?&#x201D;</p>
+<p>Response categories were: &#x201C;Not at all&#x201D;(0); &#x201C;A little&#x201D;(1); &#x201C;Some&#x201D;(2); &#x201C;Quite a lot&#x201D;(3); &#x201C;To a large extent&#x201D;(4). Similar questioning was applied by Rubin and co-workers (<xref ref-type="bibr" rid="cit00022">2007</xref>) after the London Bombings.</p>
+</disp-quote>
+<p>The Oslo Terror section also included three items, derived from the UCLA PTSD Reaction Index for DSM-IV (Steinberg et al., <xref ref-type="bibr" rid="cit00030">2004</xref>), which addressed posttraumatic stress reactions of reexperiencing, avoidance and hyperarousal, respectively:</p>
+<disp-quote>
+<p>1) &#x201C;Frightening thoughts, images or sounds from the terror events pop up in my mind even if I don&#x2019;t want to&#x201D;</p>
+<p>2) &#x201C;I try to avoid to talk about the terror events, or to have thoughts or feelings related to them&#x201D;</p>
+<p>3) &#x201C;When something reminds me of the terror events, I get very upset, scared or sad&#x201D;. Response categories for all three items were: &#x201C;Never&#x201D;(0); &#x201C;1-2 times per month&#x201D;(1); &#x201C;1-2 times per week&#x201D;(2); &#x201C;3-4 times per week&#x201D;(3); &#x201C;Every day or almost every day&#x201D;(4).</p>
+<p>The simple sum score of the three items were used as the dependent variable in the present study and the Cronbach&#x2019;s &#xF061; was .65. The full scale has been widely applied in adolescents (e.g., Roussos et al., <xref ref-type="bibr" rid="cit00021">2005</xref>). The approved Norwegian version was translated by the Norwegian Centre for Violence and Traumatic Stress Studies. The short version is also used in a large public health survey among adolescents in Mid-Norway (Ung-HUNT; NTNU, <xref ref-type="bibr" rid="cit00017">2012</xref>)</p>
+</disp-quote>
+</sec>
+<sec id="s0005">
+<title>Data Analyses</title>
+<p>Data were analysed with the IBM SPSS 19 for Windows using the linear regression module (SPSS Inc., Chicago, USA). A sequential regression analysis was performed to assess prediction of posttraumatic stress reactions. Since the dependent variable had a rather high skewness (3.21) and kurtosis (13.28) it was logarithmic transformed (LG10(x+1)) in order to produce a more normalized distribution (skewness = 1.60; kurtosis = 1.58). Variables representing the well-established risk factors of proximity, perceived life threat and gender were entered in the first block. Variables representing prior exposure to violence, witnessing of violence and unwanted sexual acts were entered in second block. In the third block a total of twelve two way interaction effects were entered representing the two way interaction effects of gender with all the remaining variables, proximity to the terror events with all the remaining variables and perceived life threat with all the remaining variables. The amount of missing data was rather low for the variables included in the present analyses, ranging from 0.9% (gender) to 6.6% (witnessing of violence).</p>
+<p>As the study investigated effects of adversities experienced <italic>prior</italic> to the Oslo Terror we checked the overlap between those who reported being present at a terror site (n=34) and those who reported prior exposure to and witnessing of violence once or more, and, as a test, run the same analyses with the group reporting presence excluded. The overlap was limited, and analyses with and without the filter showed the same results.</p>
+</sec>
+</sec>
+<sec id="s0006">
+<title>Results</title>
+<sec id="s0007">
+<title>Prevalence of exposure to prior adversities</title>
+<p>Totally, 10.1% of the sample reported some (once or more) prior exposure to violence, 17.0% to witnessing of violence, and 6.0% to unwanted sexual acts. All exposure types were more frequently reported by females (Exposure to violence:&#xF020;&#xF030;&#xF02E;&#xF032;&#xF031; vs. 0.14, F=34.86, p&#x003C;0.001; Witnessing violence: &#xF030;&#xF02E;3&#xF031; vs. 0.21, F=46.00, <italic>p</italic> &#x003C;.001; Unwanted sexual acts: &#xF030;&#xF02E;&#xF031;&#xF033; vs. 0.03, F=167,29, <italic>p</italic> &#x003C;.001).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Prior exposure to violence, witnessing of violence and unwanted sexual acts</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"></th>
+<th align="center" colspan="2">Never</th>
+<th align="center" colspan="2">Once</th>
+<th align="center" colspan="2">A few times</th>
+<th align="center" colspan="2">A series of times</th>
+</tr>
+<tr>
+<th align="center"></th>
+<th align="center"><italic>n</italic></th>
+<th align="center">%</th>
+<th align="center"><italic>n</italic></th>
+<th align="center">%</th>
+<th align="center"><italic>n</italic></th>
+<th align="center">%</th>
+<th align="center"><italic>n</italic></th>
+<th align="center">%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Exposure to violence (all)</td>
+<td align="char" char=".">8,534</td>
+<td align="char" char=".">89.9</td>
+<td align="char" char=".">405</td>
+<td align="char" char=".">4.3</td>
+<td align="char" char=".">402</td>
+<td align="char" char=".">4.2</td>
+<td align="char" char=".">153</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="center">Females</td>
+<td align="char" char=".">4,516</td>
+<td align="char" char=".">88.3</td>
+<td align="char" char=".">238</td>
+<td align="char" char=".">4.7</td>
+<td align="char" char=".">256</td>
+<td align="char" char=".">5.0</td>
+<td align="char" char=".">104</td>
+<td align="char" char=".">2.0</td>
+</tr>
+<tr>
+<td align="center">Males</td>
+<td align="char" char=".">4,018</td>
+<td align="char" char=".">91.7</td>
+<td align="char" char=".">167</td>
+<td align="char" char=".">3.8</td>
+<td align="char" char=".">146</td>
+<td align="char" char=".">3.3</td>
+<td align="char" char=".">49</td>
+<td align="char" char=".">1.1</td>
+</tr>
+<tr>
+<td align="center">Witnessing of violence (all)</td>
+<td align="char" char=".">7,871</td>
+<td align="char" char=".">83.0</td>
+<td align="char" char=".">875</td>
+<td align="char" char=".">9.2</td>
+<td align="char" char=".">538</td>
+<td align="char" char=".">5.7</td>
+<td align="char" char=".">200</td>
+<td align="char" char=".">2.1</td>
+</tr>
+<tr>
+<td align="center">Females</td>
+<td align="char" char=".">4,106</td>
+<td align="char" char=".">80.4</td>
+<td align="char" char=".">543</td>
+<td align="char" char=".">10.6</td>
+<td align="char" char=".">329</td>
+<td align="char" char=".">6.4</td>
+<td align="char" char=".">130</td>
+<td align="char" char=".">2.5</td>
+</tr>
+<tr>
+<td align="center">Males</td>
+<td align="char" char=".">3,765</td>
+<td align="char" char=".">86.0</td>
+<td align="char" char=".">332</td>
+<td align="char" char=".">7.6</td>
+<td align="char" char=".">209</td>
+<td align="char" char=".">4.8</td>
+<td align="char" char=".">70</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="center">Unwanted sexual acts (all)</td>
+<td align="char" char=".">8,926</td>
+<td align="char" char=".">94.0</td>
+<td align="char" char=".">405</td>
+<td align="char" char=".">4.3</td>
+<td align="char" char=".">118</td>
+<td align="char" char=".">1.2</td>
+<td align="char" char=".">47</td>
+<td align="char" char=".">0.5</td>
+</tr>
+<tr>
+<td align="center">Females</td>
+<td align="char" char=".">4,636</td>
+<td align="char" char=".">90.6</td>
+<td align="char" char=".">345</td>
+<td align="char" char=".">6.7</td>
+<td align="char" char=".">104</td>
+<td align="char" char=".">2.0</td>
+<td align="char" char=".">31</td>
+<td align="char" char=".">.6</td>
+</tr>
+<tr>
+<td align="center">Males</td>
+<td align="char" char=".">4,290</td>
+<td align="char" char=".">97.9</td>
+<td align="char" char=".">60</td>
+<td align="char" char=".">1.4</td>
+<td align="char" char=".">14</td>
+<td align="char" char=".">.3</td>
+<td align="char" char=".">16</td>
+<td align="char" char=".">.4</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0008">
+<title>The relative effects of risk factors</title>
+<p><xref ref-type="table" rid="t0002">Table 2</xref> displays the unstandardized regression coefficients, associated standard errors, standardized regression coefficients (Stand. Beta) and t-tests for the sequential regression analyses. In Block 1, gender, proximity to the Oslo Terror and perceived life threat had a significant and independent association with posttraumatic stress reactions. In Block 2, prior exposure to violence, witnessing of violence and unwanted sexual acts contributed significantly to the prediction of level of posttraumatic stress reactions up and above the variables entered in Block 1. The effect sizes were however small, with Standardised Betas in the .02 to .04 range (They were approximately twice as high if entered before the variables now included in Block 1). The effects of gender, proximity to the terror events and perceived life threat remained almost unchanged by the inclusion of the prior exposure variables, with perceived life threat as the strongest predictor. Only three of the twelve interaction effects tested in the third block were significant (the remaining nine interaction effects were removed from the analyses). One of these involved prior exposure to adversities, showing the relationship between perceived life threat and level of posttraumatic stress reactions to be stronger the more violence the adolescents had previously been exposed to (see <xref ref-type="fig" rid="f0001">Figure 1</xref>). In addition, both proximity to the terror events and perceived life threat had a stronger association with level of posttraumatic stress reactions among females compared to males.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Effects of gender, proximity, perceived life threat and prior exposure to adversities on posttraumatic stress reactions related to the Oslo Terror (<italic>N</italic>=9186)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"></th>
+<th align="center">B</th>
+<th align="center">S.E.</th>
+<th align="center">Stand. Beta</th>
+<th align="center">t</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left" colspan="5">Block 1</td>
+</tr>
+<tr>
+<td align="left">Gender</td>
+<td align="char" char=".">-.059</td>
+<td align="char" char=".">.005</td>
+<td align="char" char=".">-.119</td>
+<td align="char" char=".">-12.232***</td>
+</tr>
+<tr>
+<td align="left">Proximity to terror events</td>
+<td align="char" char=".">.061</td>
+<td align="char" char=".">.006</td>
+<td align="char" char=".">.098</td>
+<td align="char" char=".">9.845***</td>
+</tr>
+<tr>
+<td align="left">Perceived life threat</td>
+<td align="char" char=".">.075</td>
+<td align="char" char=".">.002</td>
+<td align="char" char=".">.333</td>
+<td align="char" char=".">32.990***</td>
+</tr>
+<tr>
+<td align="left" colspan="5">Block 2</td>
+</tr>
+<tr>
+<td align="left">Gender</td>
+<td align="char" char=".">-.055</td>
+<td align="char" char=".">.005</td>
+<td align="char" char=".">-.112</td>
+<td align="char" char=".">-11.475***</td>
+</tr>
+<tr>
+<td align="left">Proximity to terror events</td>
+<td align="char" char=".">.057</td>
+<td align="char" char=".">.006</td>
+<td align="char" char=".">.092</td>
+<td align="char" char=".">9.252***</td>
+</tr>
+<tr>
+<td align="left">Perceived life threat</td>
+<td align="char" char=".">.074</td>
+<td align="char" char=".">.002</td>
+<td align="char" char=".">.327</td>
+<td align="char" char=".">32.412***</td>
+</tr>
+<tr>
+<td align="left">Exposure to violence</td>
+<td align="char" char=".">.018</td>
+<td align="char" char=".">.004</td>
+<td align="char" char=".">.040</td>
+<td align="char" char=".">3.999***</td>
+</tr>
+<tr>
+<td align="left">Unwanted sexual acts</td>
+<td align="char" char=".">.023</td>
+<td align="char" char=".">.007</td>
+<td align="char" char=".">.034</td>
+<td align="char" char=".">3.419**</td>
+</tr>
+<tr>
+<td align="left">Witnessing of violence</td>
+<td align="char" char=".">.008</td>
+<td align="char" char=".">.004</td>
+<td align="char" char=".">.022</td>
+<td align="char" char=".">2.232*</td>
+</tr>
+<tr>
+<td align="left" colspan="5">Block 3</td>
+</tr>
+<tr>
+<td align="left">Gender</td>
+<td align="char" char=".">-.028</td>
+<td align="char" char=".">.006</td>
+<td align="char" char=".">-.057</td>
+<td align="char" char=".">-4.383***</td>
+</tr>
+<tr>
+<td align="left">Proximity to terror events</td>
+<td align="char" char=".">.066</td>
+<td align="char" char=".">.008</td>
+<td align="char" char=".">.106</td>
+<td align="char" char=".">8.288***</td>
+</tr>
+<tr>
+<td align="left">Perceived life threat</td>
+<td align="char" char=".">.082</td>
+<td align="char" char=".">.003</td>
+<td align="char" char=".">.365</td>
+<td align="char" char=".">26.727***</td>
+</tr>
+<tr>
+<td align="left">Exposure to violence</td>
+<td align="char" char=".">.008</td>
+<td align="char" char=".">.006</td>
+<td align="char" char=".">.018</td>
+<td align="char" char=".">1.346</td>
+</tr>
+<tr>
+<td align="left">Unwanted sexual acts</td>
+<td align="char" char=".">.021</td>
+<td align="char" char=".">.007</td>
+<td align="char" char=".">.031</td>
+<td align="char" char=".">3.126**</td>
+</tr>
+<tr>
+<td align="left">Witnessing of violence</td>
+<td align="char" char=".">.008</td>
+<td align="char" char=".">.004</td>
+<td align="char" char=".">.022</td>
+<td align="char" char=".">2.235*</td>
+</tr>
+<tr>
+<td align="left">Gender x Proximity</td>
+<td align="char" char=".">-.026</td>
+<td align="char" char=".">.013</td>
+<td align="char" char=".">-.027</td>
+<td align="char" char=".">-2.068*</td>
+</tr>
+<tr>
+<td align="left">Gender x Perceived life threat</td>
+<td align="char" char=".">-.025</td>
+<td align="char" char=".">.005</td>
+<td align="char" char=".">-.079</td>
+<td align="char" char=".">-5.523***</td>
+</tr>
+<tr>
+<td align="left">Exposure to violence x Perceived life threat</td>
+<td align="char" char=".">.008</td>
+<td align="char" char=".">.003</td>
+<td align="char" char=".">.033</td>
+<td align="char" char=".">2.356*</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>*</label><p>= p&#x003C; 0,05;</p></fn>
+<fn id="tfn0002"><label>**</label><p>= p&#x003C;0,01;</p></fn>
+<fn id="tfn0003"><label>***</label><p>= p&#x003C;0,001</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<fig id="f0001">
+<label>Figure. 1.</label>
+<caption><title>The relationship between perceived life threat and level of posttraumatic stress reactions related to the Oslo Terror, moderated by level of prior exposure to violence</title></caption>
+<graphic xlink:href="23159-111883-4-ED_F0001.jpg"/>
+</fig>
+</sec>
+</sec>
+<sec id="s0009">
+<title>Discussion</title>
+<p>The strongest predictors for posttraumatic stress reactions in adolescents following the 2011 Oslo Terror events were the known risk factors of perceived life threat, female gender and proximity to the events. A considerable number of adolescents reported prior exposure to violence, witnessing of violence and unwanted sexual acts. Interestingly, though the effects sizes were small, all the prior adversities had effects on posttraumatic stress reactions that were independent of the well-established risk factors. An exception was that perceived life threat moderated the effect of prior exposure to violence. Interestingly also, exposure to prior adversities did not increase the risk of posttraumatic stress reactions more in females than in men, but proximity and perceived life threat increased the risk more in females.</p>
+<p>In line with the previous population survey among Norwegian adolescents (Mossige and Stefansen, <xref ref-type="bibr" rid="cit00012">2007</xref>, see introduction), we found all prior adversities to be more frequently reported by females. However, compared to the previous study, the prevalence of prior exposure to violence and unwanted sexual acts were lower. Particularly when it comes to exposure to violence a higher prevalence could be expected, since our study did not exclusively focus on domestic violence. Findings may reflect the substantial measures that have been taken by Norwegian authorities to prevent child abuse (for an overview, see Saur, Hustad &#x0026; Heir, <xref ref-type="bibr" rid="cit00023">2011</xref>), but can also be due to regional differences. The higher prevalence of prior witnessing of violence was as expected; by not specifying relation to perpetrators, our study may also have included the more common experience of witnessing fighting between peers.</p>
+<p>Our study confirms former research which suggests increased vulnerability among prior trauma victims to posttraumatic stress reactions after subsequent trauma in general (Breslau, Peterson &#x0026; Schultz, <xref ref-type="bibr" rid="cit0003">2008</xref>) and terror in particular (Bonanno et al., <xref ref-type="bibr" rid="cit0001">2007</xref>; Twaite &#x0026; Rodriguez-Srednicki, <xref ref-type="bibr" rid="cit00034">2004</xref>). We expected that the vulnerability connected to prior adversities would mainly be triggered by subsequent personal proximity to the terror. As no such interaction effects were found, this hypothesis was not confirmed. However, threat and stress responses may be unrelated to actual proximity. Therefore, increased vulnerability among prior trauma victims could still be due to a sensitised stress-response (including an over activation in the amygdala) in combination with weakened abilities to down-regulate affect (McFarlane, <xref ref-type="bibr" rid="cit0009">2010</xref>; Rauch et al., <xref ref-type="bibr" rid="cit00020">2006</xref>; Shin et al., <xref ref-type="bibr" rid="cit00029">2006</xref>). In this perspective, the interaction effect between prior exposure to violence and perceived life threat makes sense; when violence has been experienced before one may become alarmed by stimuli of lower levels of intensity than actual personal proximity to the threatening event. Why the effects of prior witnessing of violence and exposure to unwanted sexual acts were more direct and less moderated by perceived life threat is left to explain. For prior victims of violence, the violent nature of the Oslo Terror may have been a stronger reminder of own traumas history and may therefore have been experienced as more threatening. However, this could imply that the three prior adversities increase risk for posttraumatic stress reactions through different mechanisms.</p>
+<p>It has been hypothesized that females&#x2019; susceptibility to PTSD could be due to more childhood interpersonal traumatic experiences or a greater appraisal of threat (for an overview, see Olff et al., <xref ref-type="bibr" rid="cit00015">2007</xref>). Our data indicate support for the first hypothesis in the sense that prior exposure to unwanted sexual acts and witnessing of violence (which both had independent effects on level of posttraumatic stress reactions) were more frequently reported by females. At the same time, our data suggest that, when exposed, such prior adversities increase vulnerability to the same degree regardless of gender. However, in line with conclusions from Olff and colleagues&#x2019; review (Ibid.), our study directly supports the view that appraisal of threat moderates vulnerability to posttraumatic stress reactions in females.</p>
+<p>Based on former literature, one would expect that prior adversities increase vulnerability more the earlier in life they take place and the closer the relation is to the perpetrator. In the case of domestic violence and sexual abuse from a caregiver at early ages when the child depends on other-regulation for handling stress, underdeveloped self- and affect regulation capacities as well as hypersensitivity to stress are commonly described consequences (Cloitre et al., <xref ref-type="bibr" rid="cit0005">2009</xref>; Ford, <xref ref-type="bibr" rid="cit0007">2009</xref>; Schore, <xref ref-type="bibr" rid="cit00026">2009</xref>; van der Kolk, <xref ref-type="bibr" rid="cit00035">2005</xref>). To this discussion, our data provide only indicative information through the association between number of prior exposures and level of posttraumatic stress reactions; when a series of prior exposures is reported, the more likely is an earlier age of debut.</p>
+<p>The scope of a broad population survey limits access to a more detailed illumination of the effects of age and relation to the perpetrator. Also, relevant aspects of and nuances with regard to <italic>exposure</italic> may have been missed. For example was media coverage of the Oslo Terror in the months leading up to the data collection massive (ScienceNordic, <xref ref-type="bibr" rid="cit00028">2012</xref>). This exposure type has been found to increase the risk of PTSD (Saylor et al., <xref ref-type="bibr" rid="cit00024">2003</xref>), and may well be more destabilising for people with prior adverse experiences. Moreover, other confounders such as social support, socioeconomic status and parental psychopathology were not included in the model. In their meta-analyses of risk factors for PTSD among children and adolescents, Trickey et al. (<xref ref-type="bibr" rid="cit00033">2012</xref>) find post-event factors to be strong predictors. Adolescents with a history of adverse experiences may more often come from families with additional life stress and less social support (Felitti et al., <xref ref-type="bibr" rid="cit0006">1998</xref>), and may therefore have had less access to factors contributing to post trauma adjustment and recovery.</p>
+<p>It should also be noted that the study design only allowed for a 3-item questionnaire on posttraumatic stress reactions. Results should therefore be interpreted with caution, as this only leaves us with an indication of the level of PTSD in the sample. Despite being applied in other relevant contexts (see above), the few items included as well as the adaption of these to the context of the Oslo Terror may have affected the properties of the scale. Further, the reports of prior adverse experiences are based on retrospective reports and the result should be further corroborated in prospective studies. Also, the exclusive reliance on self-report in the present study could mean that the associations between the variables could, at least partly, be due to shared method variance. Finally, with a response rate of about 53% comprising mainly adolescents in school, this could limit the generalizability to adolescents who have dropped out of school. Although no data on non-responders were available in the study, research from former waves of the ung@hordaland study suggest that non-participants may have more psychological problems than participants (Stormark et al., <xref ref-type="bibr" rid="cit00031">2008</xref>).</p>
+<sec id="s0010">
+<title>Implications</title>
+<p>It is common knowledge that terror negatively affects the health of those being directly exposed. Our study suggests that a history of adverse experiences may increase vulnerability to posttraumatic stress reactions in adolescents regardless of whether they have been directly exposed to the terror events or not. The increased risk should be communicated to mental health workers, caretakers, teachers, the youth themselves, as well as to the general public &#x2013; to better understand, support and help the groups in question.</p>
+<p>More research is needed for more in-depth knowledge of how age when prior traumas took place and victims&#x2019; relation to perpetrators affects vulnerability to posttraumatic stress reactions following subsequent trauma such as exposure to terror. To ensure clinical relevance, future population based research on the issue should also include a more comprehensive measure of PTSD.</p>
+</sec>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bonanno</surname>, <given-names>G. A.</given-names></string-name>, <string-name><surname>Galea</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Bucciareli</surname>, <given-names>A.</given-names></string-name>, &#x0026; <string-name><surname>Vlahov</surname>, <given-names>D.</given-names></string-name></person-group> (<year>2007</year>). <article-title>What predicts psychological resilience after disaster? The role of demographics, resources, and life stress</article-title>. <source><italic>Journal of Consulting and Clinical Psychology</italic></source>, <volume>75</volume>(<issue>5</issue>), <fpage>671</fpage>-<lpage>682</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bonanno</surname>, <given-names>G. A.</given-names></string-name>, <string-name><surname>Brewin</surname>, <given-names>C. R.</given-names></string-name>, <string-name><surname>Kaniasty</surname>, <given-names>K.</given-names></string-name>, &#x0026; <string-name><surname>La Greca</surname>, <given-names>A. M.</given-names></string-name></person-group> (<year>2010</year>). <article-title>Weighing the Costs of Disaster: Consequences, Risks, and Resilience in Individuals, Families, and Communities</article-title>. <source><italic>Psychological Science in the Public Interest</italic></source>, <volume>11</volume>(<issue>1</issue>), <fpage>1</fpage>-<lpage>49</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Breslau</surname>, <given-names>N.</given-names></string-name>, <string-name><surname>Peterson</surname>, <given-names>E. L.</given-names></string-name>, &#x0026; <string-name><surname>Schultz</surname>, <given-names>L. R.</given-names></string-name></person-group> (<year>2008</year>). <article-title>A second look at prior trauma and the posttraumatic stress disorder effects of subsequent trauma: A prospective epidemiological study</article-title>. <source><italic>Archives of General Psychiatry</italic></source>, <volume>65</volume>, <fpage>431</fpage>-<lpage>437</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brewin</surname>, <given-names>C. R.</given-names></string-name>, <string-name><surname>Andrews</surname>, <given-names>B.</given-names></string-name>, &#x0026; <string-name><surname>Valentine</surname>, <given-names>J. D.</given-names></string-name></person-group> (<year>2000</year>). <article-title>Meta-analysis of risk factors for posttraumatic stress disorder in trauma-exposed adults</article-title>. <source><italic>Journal of Consulting and Clinical Psychology</italic></source>, <volume>68</volume>, <fpage>748</fpage>-<lpage>766</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cloitre</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Stolbach</surname>, <given-names>B. C.</given-names></string-name>, <string-name><surname>Herman</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>van der Kolk</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>Pynoos</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Wang</surname>, <given-names>J.</given-names></string-name>, <etal>et al</etal></person-group>. (<year>2009</year>). <article-title>A developmental approach to complex PTSD: Childhood and adult cumulative trauma as predictors of symptom complexity</article-title>. <source><italic>Journal of Traumatic Stress</italic></source>, <volume>22</volume>, <fpage>399</fpage>-<lpage>408</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Felitti</surname>, <given-names>V. J.</given-names></string-name>, <string-name><surname>Anda</surname>, <given-names>R. F.</given-names></string-name>, <string-name><surname>Nordenberg</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Williamson</surname>, <given-names>D. F.</given-names></string-name>, <string-name><surname>Spitz</surname>, <given-names>A. M.</given-names></string-name>, <string-name><surname>Edwards</surname>, <given-names>V.</given-names></string-name>, <etal>et al</etal></person-group>. (<year>1998</year>). <article-title>Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults: The adverse childhood experiences (ACE) study</article-title>. <source><italic>American Journal of Preventive Medicine</italic></source>, <volume>14</volume>(<issue>4</issue>), <fpage>245</fpage>-<lpage>258</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Ford</surname>, <given-names>J.</given-names></string-name></person-group> (<year>2009</year>). <article-title>Neurobiological and Developmental Research, Clinical Implications</article-title>. In <person-group person-group-type="author"><string-name><surname>Courtois</surname> <given-names>C.</given-names></string-name>, <string-name><surname>Ford</surname>, <given-names>J.</given-names></string-name></person-group> (Ed.), <source><italic>Treating Complex Traumatic Stress Disorders, An Evidence-Based Guide</italic></source> (pp. <fpage>31</fpage>-<lpage>58</lpage>). <publisher-loc>New York</publisher-loc>: <publisher-name>The Guilford Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Galea</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Vlahov</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Resnick</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Ahern</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Susser</surname>, <given-names>E.</given-names></string-name>, <string-name><surname>Gold</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Bucuvalas</surname>, <given-names>M.</given-names></string-name>, &#x0026; <string-name><surname>Kilpatrick</surname>, <given-names>D.</given-names></string-name></person-group> (<year>2003</year>). <article-title>Trends of probable post-traumatic stress disorder in New York City after the September 11 terrorist attacks</article-title>. <source><italic>American Journal of Epidemiology</italic></source>, <volume>158</volume>(<issue>6</issue>), <fpage>514</fpage>-<lpage>524</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McFarlane</surname>, <given-names>A.</given-names></string-name></person-group> (<year>2010</year>). <article-title>The long-term costs of traumatic stress: intertwined physical and psychological consequences</article-title>. <source><italic>World Psychiatry</italic></source>, <volume>9</volume>(<issue>1</issue>), <fpage>3</fpage>-<lpage>10</lpage>.</mixed-citation></ref>
+<ref id="cit00010"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McNally</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Bryant</surname>, <given-names>R.</given-names></string-name>, &#x0026; <string-name><surname>Ehlers</surname>, <given-names>A.</given-names></string-name></person-group> (<year>2003</year>). <article-title>Does early psychological intervention promote recovery from posttraumatic stress?</article-title> <source><italic>Psychological Science in the Public Interest</italic></source>, <volume>4</volume>(<issue>2</issue>), <fpage>45</fpage>-<lpage>79</lpage>.</mixed-citation></ref>
+<ref id="cit00011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Miguel-Tobal</surname>, <given-names>J. J.</given-names></string-name>, <string-name><surname>Cano-Vindel</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Gonzalez-Ordi</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Iruarrizaga</surname>, <given-names>I.</given-names></string-name>, <string-name><surname>Rudenstine</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Vlahov</surname>, <given-names>D.</given-names></string-name>, &#x0026; <string-name><surname>Galea</surname>, <given-names>S.</given-names></string-name></person-group> (<year>2006</year>). <article-title>PTSD and Depression After the Madrid March 11 Train Bombings</article-title>. <source><italic>Journal of Traumatic Stress</italic></source>, <volume>19</volume>(<issue>1</issue>), <fpage>69</fpage>-<lpage>80</lpage>.</mixed-citation></ref>
+<ref id="cit00012"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Mossige</surname>, <given-names>S.</given-names></string-name>, &#x0026; <string-name><surname>Stefansen</surname>, <given-names>K.</given-names></string-name></person-group> (<year>2007</year>). <source><italic>Vold og overgrep mot barn og unge</italic></source>. <publisher-loc>Oslo</publisher-loc>: <publisher-name>NOVA</publisher-name>, pp. <fpage>235</fpage>.</mixed-citation></ref>
+<ref id="cit00013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>North</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Nixon</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Shariat</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Mallonee</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>McMillen</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Spitzanagel</surname>, <given-names>E.</given-names></string-name>, &#x0026; <string-name><surname>Smith</surname>, <given-names>E.</given-names></string-name></person-group> (<year>1999</year>). <article-title>Psychiatric disorders among survivors of the Oklahoma City bombing</article-title>. <source><italic>Journal of the American Medical Association</italic></source>, <volume>282</volume>, <fpage>755</fpage>-<lpage>762</lpage>.</mixed-citation></ref>
+<ref id="cit00014"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nordanger</surname>, <given-names>D.</given-names></string-name> &#x00D8;., <string-name><surname>Hysing</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Posserud</surname>, <given-names>M-B</given-names></string-name>., <string-name><surname>Lundervold</surname>, <given-names>A. J.</given-names></string-name>, <string-name><surname>Jakobsen</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Olff</surname>, <given-names>M.</given-names></string-name>, &#x0026; <string-name><surname>Stormark</surname>, <given-names>K. M.</given-names></string-name></person-group> (<year>2013</year>). <article-title>Posttraumatic responses to the 22<sup>nd</sup> of July 2011 Oslo Terror among Norwegian high school students</article-title>. <source><italic>Journal of Traumatic Stress</italic></source>, <volume>26</volume>(<issue>6</issue>), <fpage>679</fpage>-<lpage>685</lpage>.</mixed-citation></ref>
+<ref id="cit00015"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Olff</surname>, <given-names>.M</given-names></string-name>, <string-name><surname>Langeland</surname>, <given-names>W.</given-names></string-name>, <string-name><surname>Draijer</surname>, <given-names>N.</given-names></string-name>, <string-name><surname>Gersons</surname>, <given-names>B. P</given-names></string-name></person-group> (<year>2007</year>). <article-title>Gender differences in posttraumatic stress disorder</article-title>. <source><italic>Psychological Bulletin</italic></source>, <volume>133</volume>(<issue>2</issue>),<fpage>183</fpage>-<lpage>204</lpage>.</mixed-citation></ref>
+<ref id="cit00016"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ozer</surname>, <given-names>E. J.</given-names></string-name>, <string-name><surname>Best</surname>, <given-names>S. R.</given-names></string-name>, <string-name><surname>Lipsey</surname>, <given-names>T. L.</given-names></string-name>, &#x0026; <string-name><surname>Weiss</surname>, <given-names>D. S.</given-names></string-name></person-group> (<year>2003</year>). <article-title>Predictors of posttraumatic stress disorder and symptoms in adults: a meta-analysis</article-title>. <source><italic>Psychol Bull</italic></source>, <volume>129</volume>, <fpage>52</fpage>-<lpage>73</lpage>.</mixed-citation></ref>
+<ref id="cit00017"><mixed-citation publication-type="web"><collab>NTNU</collab> (<year>2013</year>). <source><italic>Ung-HUNT</italic></source>. <comment>Downloaded 21.03.2012 from <ext-link ext-link-type="uri" xlink:href="http://www.ntnu.no/hunt/skjema">http://www.ntnu.no/hunt/skjema</ext-link></comment></mixed-citation></ref>
+<ref id="cit00018"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Perry</surname>, <given-names>B. D.</given-names></string-name>, <string-name><surname>Pollard</surname>, <given-names>R. A.</given-names></string-name>, <string-name><surname>Blakley</surname>, <given-names>T. L.</given-names></string-name>, <string-name><surname>Baker</surname>, <given-names>W. L.</given-names></string-name>, &#x0026; <string-name><surname>Vigilante</surname>, <given-names>D.</given-names></string-name></person-group> (<year>1995</year>). <article-title>Childhood trauma, the neurobiology of adaptation, and &#x201C;use-dependent&#x201D; development of the brain: How &#x201C;states&#x201D; become &#x201C;traits&#x201D;</article-title>. <source><italic>Infant Mental Health Journal</italic></source>, <volume>16</volume>, <fpage>271</fpage>-<lpage>291</lpage>.</mixed-citation></ref>
+<ref id="cit00019"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pfefferbaum</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>Nixon</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Tucker</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Tivis</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Moore</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>Gurwitch</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Pynoos</surname>, <given-names>R.</given-names></string-name>, &#x0026; <string-name><surname>Geis</surname>, <given-names>H.</given-names></string-name></person-group> (<year>1999</year>). <article-title>Posttraumatic stress responses in bereaved children after the Oklahoma City bombing</article-title>. <source><italic>Journal of the American Academy of Child and Adolescent Psychiatry</italic></source>, <volume>38</volume>, <fpage>1372</fpage>-<lpage>1379</lpage>.</mixed-citation></ref>
+<ref id="cit00020"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rauch</surname>, <given-names>S. L.</given-names></string-name>, <string-name><surname>Shin</surname>, <given-names>L. M.</given-names></string-name>, &#x0026; <string-name><surname>Phelps</surname>, <given-names>E. A.</given-names></string-name></person-group> (<year>2006</year>). <article-title>Neurocircuitry models of posttraumatic stress disorder and extinction: Human neuroimaging research-past, present and future</article-title>. <source><italic>Biol Psychiatry</italic></source>, <volume>60</volume>(<issue>3</issue>), <fpage>76</fpage>-<lpage>382</lpage>.</mixed-citation></ref>
+<ref id="cit00021"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Roussos</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Goenjian</surname>, <given-names>A. K.</given-names></string-name>, <string-name><surname>Steinberg</surname>, <given-names>A. M.</given-names></string-name>, <string-name><surname>Sotiropoulou</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Kakaki</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Kabakos</surname>, <given-names>C.</given-names></string-name>, <etal>et al</etal></person-group>. (<year>2005</year>). <article-title>Posttraumatic stress and depressive reactions among children and adolescents after the 1999 earthquake in Ano Liosia, Greece</article-title>. <source><italic>American Journal of Psychiatry</italic></source>,<volume>162</volume>, <fpage>530</fpage>-<lpage>537</lpage></mixed-citation></ref>
+<ref id="cit00022"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rubin</surname> <given-names>G. J.</given-names></string-name>, <string-name><surname>Brewin</surname> <given-names>C. R.</given-names></string-name>, <string-name><surname>Greenberg</surname> <given-names>N.</given-names></string-name>, <string-name><surname>Hughes</surname> <given-names>J. H.</given-names></string-name>, <string-name><surname>Simpson</surname> <given-names>J.</given-names></string-name>, &#x0026; <string-name><surname>Wessely</surname>, <given-names>S.</given-names></string-name></person-group> (<year>2007</year>). <article-title>Enduring consequences of terrorism: 7-month follow-up survey of reactions to the bombings in London on July 7, 2005</article-title>. <source><italic>British Journal of Psychiatry</italic></source>, <volume>190</volume>, <fpage>350</fpage>-<lpage>356</lpage>.</mixed-citation></ref>
+<ref id="cit00023"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Saur</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Hustad</surname>, <given-names>A. E.</given-names></string-name>, &#x0026; <string-name><surname>Heir</surname>, <given-names>T.</given-names></string-name></person-group> (<year>2011</year>). <source><italic>Violence prevention in Norway: Activities and measures to prevent violence in close relationships</italic></source>. <comment>Report nr. 4</comment>. <publisher-loc>Oslo</publisher-loc>: <publisher-name>Norwegian Centre for Violence and Traumatic Stress Studies</publisher-name>, pp. <fpage>78</fpage></mixed-citation></ref>
+<ref id="cit00024"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Saylor</surname>, <given-names>C. F.</given-names></string-name>, <string-name><surname>Cowart</surname>, <given-names>B. L.</given-names></string-name>, <string-name><surname>Lipovsky</surname>, <given-names>J. A.</given-names></string-name>, <string-name><surname>Jackson</surname>, <given-names>C.</given-names></string-name>, &#x0026; <string-name><surname>Finch</surname>, <given-names>A. J.</given-names></string-name></person-group> (<year>2003</year>). <article-title>Media Exposure to September 11: Elementary School Students&#x2019; Experiences and Posttraumatic Symptoms</article-title>. <source><italic>American Behavioural Scientist</italic></source>, <volume>46</volume>(<issue>12</issue>), <fpage>1622</fpage>-<lpage>1642</lpage>.</mixed-citation></ref>
+<ref id="cit00025"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schlenger</surname>, <given-names>W.</given-names></string-name>, <string-name><surname>Caddell</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Ebert</surname>, <given-names>L.</given-names></string-name>, <string-name><surname>Jordan</surname>, <given-names>B.K.</given-names></string-name>, <string-name><surname>Rourke</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Wilson</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Thalji</surname>, <given-names>L.</given-names></string-name>, <string-name><surname>Dennis</surname>, <given-names>J.M.</given-names></string-name>, <string-name><surname>Fairbank</surname>, <given-names>J.</given-names></string-name>, &#x0026; <string-name><surname>Kulka</surname>, <given-names>R.</given-names></string-name></person-group> (<year>2002</year>). <article-title>Psychological reactions to terrorist attacks: findings from the National Study of Americans&#x2019; Reactions to September 11</article-title>. <source><italic>Journal of the American Medical Association</italic></source>, <volume>288</volume>(<issue>5</issue>), <fpage>581</fpage>-<lpage>588</lpage>.</mixed-citation></ref>
+<ref id="cit00026"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schore</surname>, <given-names>A. N.</given-names></string-name></person-group> (<year>2009</year>). <article-title>Relational trauma and the developing right brain. An interface of psychoanalytic self psychology and neuroscience</article-title>. <source><italic>Self and Systems: Explorations in Contemporary Self Psychology</italic></source>, <volume>1159</volume>, <fpage>189</fpage>-<lpage>906</lpage>.</mixed-citation></ref>
+<ref id="cit00027"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schuster</surname>, <given-names>M. A.</given-names></string-name>, <string-name><surname>Stein</surname>, <given-names>B. D.</given-names></string-name>, <string-name><surname>Jaycox</surname>, <given-names>L H.</given-names></string-name>, <string-name><surname>Collins</surname>, <given-names>R. L.</given-names></string-name>, <string-name><surname>Marshall</surname>, <given-names>G. N.</given-names></string-name>, <string-name><surname>Elliot</surname>, <given-names>M. N.</given-names></string-name>, <string-name><surname>Shou</surname>, <given-names>A. J.</given-names></string-name>, <string-name><surname>Kanouse</surname>, <given-names>D. E.</given-names></string-name>, <string-name><surname>Morrison</surname>, <given-names>J. L.</given-names></string-name>, &#x0026; <string-name><surname>Berry</surname>, <given-names>S. H.</given-names></string-name></person-group> (<year>2001</year>). <article-title>A national survey of stress reactions after the September 11, 2001, terrorist attacks</article-title>. <source><italic>New England Journal of Medicine</italic></source>, <volume>345</volume>(<issue>20</issue>), <fpage>1507</fpage>-<lpage>1512</lpage>.</mixed-citation></ref>
+<ref id="cit00028"><mixed-citation publication-type="web"><collab>ScienceNordic</collab> (<year>2012</year>). <source><italic>Coverage of Norwegian terrorist trial can be fatiguing</italic></source>. <comment>Downloaded 02.10.2013 from: <ext-link ext-link-type="uri" xlink:href="http://sciencenordic.com/coverage-norwegian-terrorist-trial-can-be-fatiguing">http://sciencenordic.com/coverage-norwegian-terrorist-trial-can-be-fatiguing</ext-link></comment></mixed-citation></ref>
+<ref id="cit00029"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shin</surname>, <given-names>L. M.</given-names></string-name>, <string-name><surname>Rauch</surname>, <given-names>S. L.</given-names></string-name>, &#x0026; <string-name><surname>Pitman</surname>, <given-names>R. K.</given-names></string-name></person-group> (<year>2006</year>). <article-title>Amygdala, medial frontal cortex and hippocampal function in PTSD</article-title>. <source><italic>Ann N Y Acad Sci</italic></source>, <volume>1071</volume>, <fpage>67</fpage>-<lpage>79</lpage>.</mixed-citation></ref>
+<ref id="cit00030"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Steinberg</surname>, <given-names>A. M.</given-names></string-name>, <string-name><surname>Brymer</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Decker</surname>, <given-names>K.</given-names></string-name>, &#x0026; <string-name><surname>Pynoos</surname>, <given-names>R. S.</given-names></string-name></person-group> (<year>2004</year>). <article-title>The UCLA PTSD Reaction Index</article-title>. <source><italic>Current Psychiatry Reports</italic></source>, <volume>6</volume>, <fpage>96</fpage>-<lpage>100</lpage>.</mixed-citation></ref>
+<ref id="cit00031"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stormark</surname>, <given-names>K. M.</given-names></string-name>, <string-name><surname>Heiervang</surname>, <given-names>E.</given-names></string-name>, <string-name><surname>Heimann</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Lundervold</surname>, <given-names>A.</given-names></string-name>, &#x0026; <string-name><surname>Gillberg</surname>, <given-names>C.</given-names></string-name></person-group> (<year>2008</year>). <article-title>Predicting nonresponse bias from teacher ratings of mental health problems in primary school children</article-title>. <source><italic>Journal of abnormal child psychology</italic></source>, <volume>36</volume>(<issue>3</issue>), <fpage>411</fpage>-<lpage>419</lpage>.</mixed-citation></ref>
+<ref id="cit00032"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Thoresen</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Aakvaag</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Wentzel-Larsen</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Dyb</surname>, <given-names>G.</given-names></string-name>, &#x0026; <string-name><surname>Hjemdal</surname>, <given-names>O.</given-names></string-name></person-group> (<year>2012</year>). <article-title>The day Norway cried: Proximity and distress in Norwegian citizens following the 22nd July 2011 terrorist attacks in Oslo and on Ut&#x00F8;ya Island</article-title>. <source><italic>European Journal of Psychotraumatology</italic></source>, <volume>3</volume>, <ext-link ext-link-type="uri" xlink:href="http://www.eurojnlofpsychotraumatol.net/">http://www.eurojnlofpsychotraumatol.net/</ext-link></mixed-citation></ref>
+<ref id="cit00033"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Trickey</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Siddaway</surname>, <given-names>A. P.</given-names></string-name>, <string-name><surname>Meiser-Stedman</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Serpell</surname>, <given-names>L.</given-names></string-name>, &#x0026; <string-name><surname>Field</surname>, <given-names>A. P.</given-names></string-name></person-group> (<year>2012</year>). <article-title>A meta-analysis of risk factors for post-traumatic stress disorder in children and adolescents</article-title>. <source><italic>Clin Psychol Rev</italic></source>, <volume>32</volume>(<issue>2</issue>), <fpage>122</fpage>-<lpage>138</lpage>.</mixed-citation></ref>
+<ref id="cit00034"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Twaite</surname>, <given-names>J. A.</given-names></string-name>, &#x0026; <string-name><surname>Rodriguez-Srednicki</surname>, <given-names>O.</given-names></string-name></person-group> (<year>2004</year>). <article-title>Childhood sexual and physical abuse and adult vulnerability to PTSD: The mediating effects of attachment and dissociation</article-title>. <source><italic>Journal of Child Sexual Abuse</italic></source>, <volume>13</volume>(<issue>1</issue>), <fpage>17</fpage>-<lpage>38</lpage>.</mixed-citation></ref>
+<ref id="cit00035"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>van der Kolk</surname>, <given-names>B. A.</given-names></string-name></person-group> (<year>2005</year>). <article-title>Developmental trauma disorder</article-title>. <source><italic>Psychiatric Annals</italic></source>, <volume>35</volume>, <fpage>401</fpage>-<lpage>408</lpage></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

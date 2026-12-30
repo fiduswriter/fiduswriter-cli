@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">23438-135482-1-AT</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Validation of four questions on food habits from the Swedish board of health and social welfare by three day food records in medical and nursing students</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Fredriksson</surname>
+<given-names initials="E.">Ellinor</given-names>
+</name>
+<xref ref-type="aff" rid="aff1"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Brekke</surname>
+<given-names initials="H.K.">Hilde Kristin</given-names>
+</name>
+<xref ref-type="aff" rid="aff1"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Elleg&#x00E5;rd</surname>
+<given-names initials="L.">Lars</given-names>
+</name>
+<xref ref-type="aff" rid="aff1"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff1">Department of Internal Medicine and Clinical Nutrition, Institute of Medicine at the Sahlgrenska Academy, University of Gothenburg</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><label>*</label>corresponding author and guarantor Lars Elleg&#x00E5;rd, Department of Internal Medicine and Clinical Nutrition, Institute of Medicine at the Sahlgrenska Academy, University of Gothenburg, Post Box 459, SE 40530 SWEDEN, Telephone: +46 31 7863725, Fax: +46 31 7863101, Cellular: +46 730 797181, email: <email>lasse.ellegard@nutrition.gu.se</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-27"><day>27</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<p><bold><italic>Background:</italic></bold> The Swedish board for health and social welfare (SoS) has presented four questions on dietary habits as indicators of adherence to dietary recommendations. However, these questions have not been evaluated.</p>
+<p><bold><italic>Objective:</italic></bold> To evaluate if four questions on dietary habits correlate with dietary intake assessed by food records.</p>
+<p><bold><italic>Design:</italic></bold> 279 medical and nursing students, 170 women and 109 men completed four questions on usual intake frequency of vegetables, fruits, fish and sweets. Depending on scoring from 0 to 12 points, subjects were classified as having low (0-4 points), average (5-8 points) or high (9-12 points) adherence to dietary recommendations as proposed by SoS. Nutrient intake was calculated from 3-day food records. Mean dietary intake, expressed per 10 MJ/d, of dietary fibre, ascorbic acid, folate, vitamin D, sucrose, fish, and fruits &#x0026; vegetables were analyzed for each group and differences assessed by ANOVA.</p>
+<p><bold><italic>Results:</italic></bold> Most students, 64% were classified as average adherers to dietary recommendations, whereas only 6% were classified as low, and 30% as high. Dietary intake of fibre, ascorbic acid, and folate were all significantly higher in the high adherence group compared to both the other groups (p&#x003C;0.01), vitamin D significantly so only compared to the average group (p=0.002). Intake of fruits &#x0026; vegetables were significantly different between all groups (p&#x003C;0.003), with increasing amounts with increasing adherence. The low adherence group had higher intake of sucrose than other groups (p&#x003C;0.005). Median fish intake was nil in the low and average adherence groups, with significant difference between high and average adherence groups (p=0.001).</p>
+<p><bold><italic>Conclusions:</italic></bold>  Four questions on the consumption frequency of vegetables, fruits, fish and sweets correlate well with the dietary intake of  dietary fiber, ascorbic acid, folate, vitamin D, fish, sucrose and fruits &#x0026; vegetables as assessed by three-day food records in health conscious medical and nursing students.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords</title><kwd>food habits</kwd><kwd>food questionnaire</kwd><kwd>food record</kwd><kwd>nutrition recommendations</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="3"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>Nutrition recommendations are issued by both national and international agencies, in order to inform the public on how to make healthy dietary choices. The compliance to these recommendations is mostly unknown, partly because it is cumbersome to perform dietary surveys. In order to simplify the assessment of the compliance to contemporary nutrition recommendation, the Swedish Board of Health and Social Welfare (SoS) has introduced four self-instructed questions [<xref ref-type="bibr" rid="cit0001">1</xref>]. If these questions actually will reflect such compliance is unsubstantiated at the moment.</p>
+<p>We have addressed this topic by combining the results of these questions with food records completed by medical and nursing students. The dietary assessment exercise has been performed since 1983 in the early, preclinical stage of the medical programme at the Sahlgrenska Academy in Gothenburg, and in later years also among nursing students [<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0003">3</xref>]. It is a pedagogic exercise, not primarily focused on the result in dietary intake, but rather to experience different methods to investigate it. Each student completes a three day food record, from which their dietary intake is calculated. The method has previously been validated using the excretion of nitrogen in urine as a biomarker for protein intake [<xref ref-type="bibr" rid="cit0002">2</xref>].</p>
+<p>The aim of this study was to investigate if four simple questions would correlate to the dietary intake of relevant nutrients or food items as assessed from food records in medical and nursing students.</p>
+</sec>
+<sec id="s0002">
+<title>SUBJECTS</title>
+<p>The dietary assessment exercise was performed at the Sahlgrenska Academy by 204 medical students (109 women and 95 men)  and 75 nursing students (61 women and 14 men) during 2011- 2013. In addition, 65 medical students were given the four questions on two different occasions to check the reproducibility.</p>
+</sec>
+<sec id="s0003">
+<title>METHOD AND MATERIALS</title>
+<sec id="s0003a">
+<title>Statistical methods</title>
+<p>Mean values of dietary intake were calculated in Microsoft&#x00AE; Office Excel 2010 Pro for all the selected nutrients for both genders. Statistical analyses were made using SPSS&#x00AE; software version 20.0 (SPSS Inc, Chicago, IL, USA). A p-value of &#x003C;0.05 was considered statistically significant. Medians were used for non-normally distributed variables. In comparisons, nutrient density per 10 MJ was used, and differences assessed by ANOVA with Bonferoni post hoc test. Non-normally distributed variables were log-transformed before statistical testing. Correlations between adherence groups and dietary intake of nutrients and food items were assessed by Spearman&#x00B4;s correlation coefficient.</p>
+</sec>
+</sec>
+<sec id="s0004">
+<title>RESULTS</title>
+<p>Reproducibility between assessments tested in 65 medical students showed no significant difference in mean score, 6.92 vs 7.05 (p=0.63). Fifty-five per cent had the same number of points on both occasions, whereas 20% increased their scores and 25% decreased their scores. Four individuals changed from lowest to middle adherence group, and three from middle to highest group, whereas two changed in the opposite direction for each cut off point. No significant differences in scores were found between men and women nor between medical and nursing students for each gender. Most students, 63% were classified as having average adherence to dietary recommendations, whereas only 6% were classified into low adherence, and 31% into high adherence. Dietary intake of fibre, ascorbic acid and folate were all significantly higher in the high adherence group compared to both the other groups (p&#x003C;0.01).</p>
+<p>Intake of fiber, ascorbic acid and folate were all fairly well correlated to the adherence groups, with increasing intake from low to high adherence, r<sub>Spearman</sub>= 0.37,  0.35, 0.39 respectively (p=0.01 for all). Intake of vitamin D was less well correlated, with r<sub>Spearman</sub>= 0.15 (p&#x003C;0.05).</p>
+<p>Intake of sucrose was negatively correlated to adherence group, r<sub>Spearman</sub>= -0.22 (p&#x003C;0.05), whereas intake of fish and  fruits &#x0026; vegetables were positively correlated to adherence groups, r<sub>Spearman</sub>= 0.32 and 0.52 respectively (both p=0.01). The original score (0-12points) were slightly higher correlated with the intake of fish and fruits and vegetables, r<sub>Spearman</sub>= 0.34 and 0.58 respectively (p&#x003C;0.0001).</p>
+<p>Intake of fruits &#x0026; vegetables were all significantly different between groups, with increasing amounts with increasing adherence. The group with high adherence had higher intake of fish and vitamin D than the average group (p&#x003C;0.018), whereas the low adherence group had higher intake of sucrose than the other groups (p &#x003C;0.005).</p>
+</sec>
+<sec id="s0005">
+<title>DISCUSSION</title>
+<p>This is the first attempt to validate the four questions from SoS. We found the questions to be reproducible, and to correspond well to the dietary intake of fibre, ascorbic acid, folate, and the intake of sucrose, fish, as well as fruit and vegetables reported in the food diaries. The questions on fish and sweets regard weekly consumption, which a 3-day-food record cannot be expected to cover fully. Still, we found significant differences in sucrose intake between the low and average adherence groups, and also significant differences in fish intake between the low adherence group and the other groups. In this health conscious population, the numbers of low adherence subjects were very low, thus reducing the statistical power to detect any differences.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Mean dietary intake expressed per MJ divided between groups with low, average and high adherence to contemporary dietary recommendations in 279 medical and nursing students, 170 women and 109 men, as assessed by four questions from the Swedish Board of Health and Social Welfare (REF)</title></caption>
+<table>
+<thead>
+<tr><th align="left"></th>
+<th colspan="3" align="center">Adherence groups</th>
+<th colspan="3" align="center">P-values for differences between groups</th>
+</tr>
+<tr><th align="left"></th>
+<th align="center">Low (0-4p)</th>
+<th align="center">Average (5-8p)</th>
+<th align="center">High (9-12p)</th>
+<th align="center">Low vs Average</th>
+<th align="center">Low vs High</th>
+<th align="center">Average vs High</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left">n (%) Fiber (g/MJ)</td>
+<td align="char" char=".">16 (6)</td>
+<td align="char" char=".">178 (64)</td>
+<td align="char" char=".">85(30)</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr><td align="left"></td>
+<td align="char" char=".">2.0</td>
+<td align="char" char=".">2.6</td>
+<td align="char" char=".">3.2</td>
+<td align="char" char=".">p&#x003C;0.01</td>
+<td align="char" char=".">p&#x003C;0.001</td>
+<td align="char" char=".">p&#x003C;0.001</td>
+</tr>
+<tr><td align="left">Vitamin C (mg/MJ)<sup>nnd</sup></td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">p&#x003C;0.04</td>
+<td align="char" char=".">p&#x003C;0.001</td>
+<td align="char" char=".">p&#x003C;0.001</td>
+</tr>
+<tr><td align="left">Folate (&#x00B5;g/MJ)</td>
+<td align="char" char=".">26</td>
+<td align="char" char=".">35</td>
+<td align="char" char=".">43</td>
+<td align="char" char=".">ns</td>
+<td align="char" char=".">p&#x003C;0.001</td>
+<td align="char" char=".">p&#x003C;0.001</td>
+</tr>
+<tr><td align="left">Vitamin D (&#x00B5;g/MJ)<sup>nnd</sup></td>
+<td align="char" char=".">0.5</td>
+<td align="char" char=".">0.5</td>
+<td align="char" char=".">0.7</td>
+<td align="char" char=".">ns</td>
+<td align="char" char=".">ns</td>
+<td align="char" char=".">p=0.002</td>
+</tr>
+<tr><td align="left">Sucrose (g/MJ)<sup>nnd, b</sup></td>
+<td align="char" char=".">6.2</td>
+<td align="char" char=".">3.8</td>
+<td align="char" char=".">3.3</td>
+<td align="char" char=".">p=0.04</td>
+<td align="char" char=".">ns</td>
+<td align="char" char=".">ns</td>
+</tr>
+<tr><td align="left">Fruits &#x0026; vegetables (g/MJ)<sup>nnd, b</sup></td>
+<td align="char" char=".">26</td>
+<td align="char" char=".">43</td>
+<td align="char" char=".">67</td>
+<td align="char" char=".">p=0.01</td>
+<td align="char" char=".">p&#x003C;0.001</td>
+<td align="char" char=".">p&#x003C;0.001</td>
+</tr>
+<tr><td align="left">Fish (g/MJ)<sup>nnd, b</sup></td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">5.0</td>
+<td align="char" char=".">p=0.004</td>
+<td align="char" char=".">ns</td>
+<td align="char" char=".">p=0.001</td>
+</tr></tbody></table>
+<table-wrap-foot>
+<fn id="tfn0001a"><p>P-values from pair wise comparison of the groups by ANOVA with Bonferoni post hoc test.</p></fn>
+<fn id="tfn0002a"><p><bold><sup>nnd</sup></bold> Not normally distributed parameter, presented as median value and log-transformed before testing.</p></fn>
+<fn id="tfn0003a"><p>ns= not significant</p></fn>
+<fn id="tfn0004a"><p>b) Only students from autumn semester 2012 (n=114), divided into low adherence group n=7, average adherence group  n=69, and high adherence group  n=38</p></fn>
+</table-wrap-foot></table-wrap></sec>
+<sec id="s0006">
+<title>CONCLUSION</title>
+<p>Four questions on the consumption frequency of vegetables, fruits, fish and sweets are reproducible and correlate well with the dietary intake of  dietary fiber, ascorbic acid, folate, vitamin D, fish, sucrose and fruits &#x0026; vegetables as assessed by three-day food records in health conscious medical and nursing students.</p>
+</sec>
+</body><back>
+<ref-list id="references"><title>REFERENCES</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="other"><collab>Socialstyrelsen</collab>. <ext-link ext-link-type="uri" xlink:href="http://http:\\www.socialstyrelsen.se/publikationer2011/2011-11-11/Documents/indikatorbilaga-sjukdomsf&#x00F6;rebyggande">http://www.socialstyrelsen.se/publikationer2011/2011-11-11/Documents/indikatorbilaga-sjukdomsf&#x00F6;rebyggande</ext-link> (pdf). <publisher-loc>Stockholm</publisher-loc>, <publisher-name>Socialstyrelsen</publisher-name> <year>2011</year>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Elleg&#x00E5;rd</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Food habits in medical students. A survey of food records 1983-1993</article-title>. <source><italic>Scandinavian Journal of Nutrition</italic></source> <year>1994</year>;<volume>38</volume>:<fpage>134</fpage>-<lpage>40</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tengvall</surname> <given-names>M</given-names></string-name>, <string-name><surname>Elleg&#x00E5;rd</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Dietary intake in Swedish medical students</article-title>. <source><italic>Scandinavian Journal of Food and Nutrition</italic></source> <year>2007</year>;<volume>51</volume>:<fpage>79</fpage>-<lpage>84</lpage>. doi:<pub-id pub-id-type="doi">10.1080/17482970701440278</pub-id>, <comment>PMCID: PMC2606999</comment></mixed-citation></ref>
+</ref-list></back></article>

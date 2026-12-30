@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20960-85609-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>ICCH15 Proceedings</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Tribal Implementation of Patient-Centered Medical Home Model in Alaska Accompanied by Decreased Hospital Use</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Johnston</surname>
+<given-names initials="J.M.">Janet M.</given-names>
+</name>
+<degrees>Ph.D., M.P.H.</degrees>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Smith</surname>
+<given-names initials="J.J.">Julia J.</given-names>
+</name>
+<degrees>M.S.</degrees>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hiratsuka</surname>
+<given-names initials="V.Y.">Vanessa Y.</given-names>
+</name>
+<degrees>M.P.H.</degrees>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dillard</surname>
+<given-names initials="D.A.">Denise A.</given-names>
+</name>
+<degrees>Ph.D.</degrees>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Szafran</surname>
+<given-names initials="Q.N.">Quenna N.</given-names>
+</name>
+<degrees>B.A.</degrees>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Driscoll</surname>
+<given-names initials="D.L.">David L.</given-names>
+</name>
+<degrees>Ph.D., M.P.H., M.A.</degrees>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract:</title>
+<p>Background: Between 1995 and 1998, tribally owned Southcentral Foundation (SCF) incrementally assumed responsibility from the Indian Health Service for primary care services on the Alaska Native Medical Center (ANMC) campus in Anchorage Alaska. In 1999 SCF began implementing components of a Patient-Centered Medical Home (PCMH) model to improve access and continuity of care.</p>
+<p>Objective: To evaluate hospitalization trends before, during and after PCMH implementation.</p>
+<p>Design: Time series analysis of aggregated medical record data.</p>
+<p>Methods: Regression analysis with correlated errors was used to estimate trends over time for the percent of customer-owners hospitalized overall and for specific conditions during four time periods (March 1996 &#x2013; July 1999: SCF assumes responsibility for primary care; August 1999- July 2000: PCMH implementation starts; August 2000 &#x2013; April 2005: early post-PCMH implementation; May 2005- December 2009: later post-PCMH implementation). Analysis was restricted to individuals residing in Southcentral Alaska and receiving health care at ANMC.</p>
+<p>Results: The percent of SCF customer-owners hospitalized per month for any reason was steady before and during PCMH implementation, declined steadily immediately following implementation and subsequently stabilized. The percent hospitalized per month for unintentional injury or poisoning also declined during and after the PCMH implementation.</p>
+<p>Among adult asthma patients, the percent hospitalized annually for asthma declined prior to and during implementation and remained lower thereafter. The percent of heart failure patients hospitalized annually for heart failure remained relatively constant throughout the study period while the percent of hypertension patients hospitalized for hypertension shifted higher between 1999 and 2002 compared to earlier and later years.</p>
+<p>Conclusion: Implementation of PCMH at SCF was accompanied by decreases in the percent of customer-owners hospitalized monthly for any reason and for unintentional injury and in the percent of asthma patients hospitalized annually for asthma. Increased accessibility to empanelled care teams may have contributed to decreased need for hospitalization.</p>
+</abstract>
+<counts>
+<fig-count count="3"/>
+<table-count count="1"/>
+<ref-count count="12"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background</title>
+<p>The tribally owned and operated Southcentral Foundation (SCF) provides health care to Alaska Native and American Indian (AN/AI) people in Southcentral Alaska. Between 1995 and 1998, SCF incrementally assumed responsibility from the Indian Health Service for primary care services on the Alaska Native Medical Center (ANMC) campus in Anchorage, Alaska. In January 1999 SCF became co-owner of ANMC, along with the Alaska Native Tribal Health Consortium. In August 1999 SCF began to implement a new model of care which included components of the Patient-Centered Medical Home (PCMH). This new model, referred to as the Nuka model, focuses on relationships with the aim of improving access and continuity of care.(<xref ref-type="bibr" rid="cit0001">1</xref>) SCF now refers to their patients as customer-owners because they are both consumers of health care and, as tribal members, they are also owners of the health care system.</p>
+<p>According to the Agency for Healthcare Research and Quality (AHRQ), the medical home model provides the possibility to improve health care by transforming how primary care is organized and delivered. Building on the work of a large community of physicians, researchers, and policymakers, AHRQ defines a medical home as a model of the organization of primary care that delivers the core functions of primary health care.(<xref ref-type="bibr" rid="cit0002">2</xref>) The medical home encompasses five functions and attributes:</p>
+<list id="l0001" list-type="bullet">
+<list-item><p>&#x2013; Comprehensive care</p></list-item>
+<list-item><p>&#x2013; Patient-centered</p></list-item>
+<list-item><p>&#x2013; Coordinated care</p></list-item>
+<list-item><p>&#x2013; Accessible services</p></list-item>
+<list-item><p>&#x2013; Quality and safety</p></list-item>
+</list>
+<p>Major features of the Nuka model include:</p>
+<list id="l0002" list-type="bullet">
+<list-item><p>&#x2013; Empanelment with patients matched by self-selection or assignment to an integrated care team (ICT).</p></list-item>
+<list-item><p>&#x2013; Open access providing increased access to services through open scheduling, expanded office hours and increased availability of electronic communication between patients and ICT members.</p></list-item>
+<list-item><p>&#x2013; Team based care whereby care is delivered by multidisciplinary teams rather than by an individual provider.</p></list-item>
+</list>
+<p>In 2010 SCF attained Level 3 Patient Centered Medical Home<sup>TM</sup> recognition status by the National Committee for Quality Assurance for the Nuka model.</p>
+<p>The purpose of this report is to describe changes in health care utilization that occurred before, during, and after the SCF PCMH implementation. Specifically, we report on changes in the overall use of inpatient services as well as in hospitalizations for certain chronic conditions sensitive to ambulatory care. We also look in more detail at the effects on adult asthma care because adult asthma has been identified by AHRQ as an ambulatory care-sensitive condition, meaning that good outpatient care can potentially prevent the need for hospitalization,(<xref ref-type="bibr" rid="cit0003">3</xref>) and because diseases of the respiratory system are the second leading cause of hospitalization in the Alaska Tribal Health System.(<xref ref-type="bibr" rid="cit0004">4</xref>)</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>The results reported here are from our previously described mixed methods study to assess the impact of a Patient-Centered Medical Home (PCMH) model of care on the nature and quality of health care delivery at the Southcentral Foundation (SCF) in Anchorage, Alaska.(<xref ref-type="bibr" rid="cit0005">5</xref>) The study included quantitative data analysis of aggregate medical record data and qualitative analysis of primary data collected through semi-structured, individual interviews with patients, health care providers, other employees and tribal leaders. This report is based on time series analysis of the quantitative data, focusing on changes in hospitalizations before, during and after initiation of the PCMH implementation. We also delve into more detail related to adult asthma, reporting on changes in percent of adult customer-owners with any visit for asthma. We have previously reported on changes in EC use overall and separately for adult asthma and unintentional injury.(<xref ref-type="bibr" rid="cit0005">5</xref>)</p>
+<p>In order to evaluate changes in health care utilization related to the PCMH implementation that started in 1999, we analyzed monthly and annual data starting in 1996, the earliest year for which complete data were available. Rates were calculated using monthly and yearly event counts and patient counts extracted from the Resource and Patient Management System (RPMS), SCF&#x2019;s electronic medical record system. Data were only available as counts at the group level with no individual level data provided.</p>
+<sec id="s0002-0001">
+<title>Study Population</title>
+<p>The study population included those individuals residing in the Anchorage area who sought care at the Alaska Native Medical Center (ANMC) or at SCF clinics on the ANMC campus during the study period - March 1996 through December 2009. ANMC and SCF provide services to all Indian Health Service (IHS) beneficiaries including AN/AI people who live in the Anchorage area and receive primary care services from SCF and those who live in other areas of the state who may be transported to ANMC for tertiary care. A small number of non-IHS beneficiaries, such as Commissioned Corp officers and local residents in need of time critical emergency treatment, also receive care at ANMC.</p>
+<p>In order to limit the analysis to patients who receive primary care from SCF, the sampling population was limited to individuals with a city of residence in the Anchorage area who sought care at least once on the ANMC campus during the three years prior to the time period for which data was being extracted. For example, data extracted for March 2002 is based on all patients with a visit to the ANMC campus from March1999 through February 2002. Annual data for 2003 is based on patients with a visit to the ANMC campus in 2000, 2001, or 2002. Visits coded as pharmacy, telephone, or administrative were excluded. RPMS retains the most recent city of residence, therefore residence was based on the city of residence at the time of data extraction.</p>
+</sec>
+<sec id="s0002-0002">
+<title>Ethics Review</title>
+<p>All study protocols were approved by the IHS Alaska Area and University of Alaska Anchorage Institutional Review Boards, and tribal leadership of SCF and the Alaska Native Tribal Health Consortium.</p>
+</sec>
+<sec id="s0002-0003">
+<title>Outcome Measures</title>
+<p>For this report we analyzed data on hospitalizations for:</p>
+<list id="l0003" list-type="bullet">
+<list-item><p>Any reason among all customer-owners</p></list-item>
+<list-item><p>Unintentional injury, such as from a car accident or fall, or accidental poisoning among all customer-owners</p></list-item>
+<list-item><p>Asthma among adult asthma patients</p></list-item>
+<list-item><p>Heart failure among adult heart failure patients</p></list-item>
+<list-item><p>Hypertension among adult hypertension patients</p></list-item>
+<list-item><p>Chronic liver disease among all adult customer-owners</p></list-item>
+</list>
+<p>For asthma we also analyzed monthly percentages of all adult customer-owners with any medical encounter for asthma - including clinic visits, Emergency Care visits and hospitalizations</p>
+<p>Asthma was defined using ICD-9 codes 493.xx, excluding customer-owners with certain previous ICD-9 codes indicating cystic fibrosis, lung anomalies, perinatal chronic respiratory disease and related conditions. Heart failure was defined as ICD-9 codes 428.xx. Hypertension was defined as ICD-9 codes 401.xx &#x2013; 404.xx, excluding those with cardiac procedure or kidney disease ICD-9 codes. Chronic liver disease was defined as ICD-9 codes 571.xx. Unintentional injury or poisoning was defined using ICD-9 injury and poisoning codes (800 &#x2013; 995.7x) excluding complications of medical and surgical care, self-inflicted injury or poisoning and intentional abuse.</p>
+</sec>
+<sec id="s0002-0004">
+<title>Analytic methods</title>
+<p>As described previously, levels and trends were estimated using segmented regression analysis with autocorrelation. Candidate variables for the regression models included a monthly counter for the entire study period (March 1996 &#x2013; December 2009) to estimate the baseline study-wide trend as well as monthly counters for each of three discrete later study segments to estimate changes from the baseline trend (Segment 1: August 1999 &#x2013; July 2000 [PCMH implementation starts]; Segment 2: August 2000 &#x2013; April 2005 [Early post-PCMH implementation]; Segment 3: May 2005- December 2009 [Later post-PCMH implementation]).(<xref ref-type="bibr" rid="cit0006">6</xref>) Candidate variables also included dichotomous variables to estimate level changes for each of the study segments. Final models were fit based on the significance of the candidate variables in the multivariate models, the Akaike Information Criterion (AIC) and diagnostics including plots of residuals and white noise probabilities.</p>
+<p>Regression analyses were conducted using SAS software using PROC AUTOREG.(<xref ref-type="bibr" rid="cit0007">7</xref>) Figures 1 through 3 indicate the observed percentage (Percent) for each month; the series of structural predicted values (XBeta), accounting for estimated changes in trend and level; and the series of predicted values (Pred) from the full model, including both the structural part and the predicted values of the error process.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results:</title>
+<p>As shown in <xref ref-type="table" rid="t0001">Table 1</xref>, the SCF customer-owner population residing in the Anchorage area increased 69&#x0025; from 28,100 in 1996 to 47,464 in 2009. The mean number of SCF customer-owners with one or more EC visits in a month rose from 2,123 in 1996 to 2,772 in 2009 while the mean percentage of customer-owners with one or more EC visits in the month dropped from 7.6&#x0025; in 1996 to 5.8&#x0025; in 2009. Similarly, the mean number of SCF customer-owners with one or more hospital admissions in a month rose from 255 in 1996 to 352 in 2009 while the mean percentage of customer-owners with one or more hospital admission in a month dropped from 0.9&#x0025; to 0.7&#x0025;.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Mean monthly population, patients with at least one Emergency Care visit, and patients with at least one hospital admission (Anchorage area patients). 1996 &#x2013; 2009</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="center">Year</td>
+<td></td>
+<td align="center" colspan="2">SCF Patient Population</td>
+<td align="center" colspan="2">EC Visits</td>
+<td align="center" colspan="2">Hospital Admissions</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td></td>
+<td></td>
+<td></td>
+<td colspan="2"></td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">N</td>
+<td align="center">&#x0025; increase from previous year</td>
+<td align="center">N</td>
+<td align="center">&#x0025;</td>
+<td align="center">N</td>
+<td align="center">&#x0025;</td>
+</tr>
+<tr>
+<td align="char" char=".">1996</td>
+<td align="char" char="."></td>
+<td align="char" char=".">28,100</td>
+<td align="char" char=".">N/A</td>
+<td align="char" char=".">2,123</td>
+<td align="char" char=".">7.56</td>
+<td align="char" char=".">255</td>
+<td align="char" char=".">0.91</td>
+</tr>
+<tr>
+<td align="char" char=".">1997</td>
+<td align="char" char="."></td>
+<td align="char" char=".">29,545</td>
+<td align="char" char=".">5.14</td>
+<td align="char" char=".">2,622</td>
+<td align="char" char=".">8.87</td>
+<td align="char" char=".">271</td>
+<td align="char" char=".">0.92</td>
+</tr>
+<tr>
+<td align="char" char=".">1998</td>
+<td align="char" char="."></td>
+<td align="char" char=".">31,768</td>
+<td align="char" char=".">7.52</td>
+<td align="char" char=".">2,941</td>
+<td align="char" char=".">9.26</td>
+<td align="char" char=".">295</td>
+<td align="char" char=".">0.93</td>
+</tr>
+<tr>
+<td align="char" char=".">1999*</td>
+<td align="char" char="."></td>
+<td align="char" char=".">33,650</td>
+<td align="char" char=".">5.92</td>
+<td align="char" char=".">2,051</td>
+<td align="char" char=".">6.10</td>
+<td align="char" char=".">307</td>
+<td align="char" char=".">0.91</td>
+</tr>
+<tr>
+<td align="char" char=".">2000</td>
+<td align="char" char="."></td>
+<td align="char" char=".">35,524</td>
+<td align="char" char=".">5.57</td>
+<td align="char" char=".">2,843</td>
+<td align="char" char=".">8.00</td>
+<td align="char" char=".">318</td>
+<td align="char" char=".">0.90</td>
+</tr>
+<tr>
+<td align="char" char=".">2001</td>
+<td align="char" char="."></td>
+<td align="char" char=".">37,610</td>
+<td align="char" char=".">5.87</td>
+<td align="char" char=".">2,764</td>
+<td align="char" char=".">7.35</td>
+<td align="char" char=".">320</td>
+<td align="char" char=".">0.85</td>
+</tr>
+<tr>
+<td align="char" char=".">2002</td>
+<td align="char" char="."></td>
+<td align="char" char=".">39,446</td>
+<td align="char" char=".">4.88</td>
+<td align="char" char=".">2,690</td>
+<td align="char" char=".">6.82</td>
+<td align="char" char=".">316</td>
+<td align="char" char=".">0.80</td>
+</tr>
+<tr>
+<td align="char" char=".">2003</td>
+<td align="char" char="."></td>
+<td align="char" char=".">41,101</td>
+<td align="char" char=".">4.20</td>
+<td align="char" char=".">2,851</td>
+<td align="char" char=".">6.94</td>
+<td align="char" char=".">329</td>
+<td align="char" char=".">0.80</td>
+</tr>
+<tr>
+<td align="char" char=".">2004</td>
+<td align="char" char="."></td>
+<td align="char" char=".">42,122</td>
+<td align="char" char=".">2.48</td>
+<td align="char" char=".">2,766</td>
+<td align="char" char=".">6.57</td>
+<td align="char" char=".">275</td>
+<td align="char" char=".">0.65</td>
+</tr>
+<tr>
+<td align="char" char=".">2005</td>
+<td align="char" char="."></td>
+<td align="char" char=".">42,928</td>
+<td align="char" char=".">1.91</td>
+<td align="char" char=".">2,737</td>
+<td align="char" char=".">6.38</td>
+<td align="char" char=".">280</td>
+<td align="char" char=".">0.65</td>
+</tr>
+<tr>
+<td align="char" char=".">2006</td>
+<td align="char" char="."></td>
+<td align="char" char=".">44,017</td>
+<td align="char" char=".">2.54</td>
+<td align="char" char=".">2,533</td>
+<td align="char" char=".">5.75</td>
+<td align="char" char=".">335</td>
+<td align="char" char=".">0.76</td>
+</tr>
+<tr>
+<td align="char" char=".">2007</td>
+<td align="char" char="."></td>
+<td align="char" char=".">45,259</td>
+<td align="char" char=".">2.82</td>
+<td align="char" char=".">2,599</td>
+<td align="char" char=".">5.74</td>
+<td align="char" char=".">341</td>
+<td align="char" char=".">0.75</td>
+</tr>
+<tr>
+<td align="char" char=".">2008</td>
+<td align="char" char="."></td>
+<td align="char" char=".">46,350</td>
+<td align="char" char=".">2.41</td>
+<td align="char" char=".">2,736</td>
+<td align="char" char=".">5.90</td>
+<td align="char" char=".">336</td>
+<td align="char" char=".">0.72</td>
+</tr>
+<tr>
+<td align="char" char=".">2009</td>
+<td align="char" char="."></td>
+<td align="char" char=".">47,464</td>
+<td align="char" char=".">2.40</td>
+<td align="char" char=".">2,772</td>
+<td align="char" char=".">5.84</td>
+<td align="char" char=".">352</td>
+<td align="char" char=".">0.74</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>*</label><p>Some EC visits were coded for others clinics during 4 months in 1999 resulting in lower EC visit counts.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<sec id="s0003-0001">
+<title>Inpatient Hospitalizations</title>
+<p>The percentage of customer-owners with one or more hospitalizations in each calendar month fluctuated at a level around 0.91&#x0025; prior to and during the PCMH implementation (<xref ref-type="fig" rid="f0001">Figure 1</xref>). During the early post-PCMH implementation period, the percentage decreased by 0.005&#x0025; per month, before flattening out during the later post-PCMH implementation period to a level of approximately 0.73&#x0025;. (p &#x003C; 0.001 for model intercept and regression coefficients) This model has a regression R-square of 0.57 and a total R-square of 0.66.</p>
+<fig id="f0001">
+<label>Figure 1:</label>
+<caption><title>Percent of customer-owners with one or more hospitalizations per month for any reason.</title></caption>
+<graphic xlink:href="20960-85609-1-LE_F0001.jpg"/>
+</fig>
+<p>The percentage of customer-owners with one or more hospitalizations for unintentional injury in each calendar month was increasing slowly prior to the PCMH implementation (beta &#x003D; 0.0002&#x0025;, p &#x003D; 0.067) and then decreased during both the first year of implementation (beta &#x003D; -0.0015&#x0025;, p &#x003D; 0.035) and the early post-implementation period (beta &#x003D; -0.0011&#x0025;, p &#x003C; 0.001). The later post-implementation saw a return to the slow rate of increase seen during the pre-implementation period (beta &#x003D; 0.0002&#x0025;, p &#x003D; 0.067). (<xref ref-type="fig" rid="f0002">Figure 2</xref>) This model has a regression R-square of 0.29 and a total R-square of 0.42.</p>
+<fig id="f0002">
+<label>Figure 2:</label>
+<caption><title>Percent of customer-owners with one or more hospitalizations per month for unintentional injury or poisoning.</title></caption>
+<graphic xlink:href="20960-85609-1-LE_F0002.jpg"/>
+</fig>
+</sec>
+<sec id="s0003-0002">
+<title>Asthma Care</title>
+<p>In order to better understand the effects on the PCMH implementation on chronic conditions considered sensitive to primary care, we examined changes over time in percent of customer-owners with asthma-related medical encounters. The percentage of customer-owners with any medical encounter with an asthma diagnosis &#x2013; including clinic visits, EC visits and hospitalizations &#x2013; remained relatively stable with a mean level of approximately 0.4&#x0025; prior to the PCMH implementation. During the initial implementation, the mean level rose to approximately 0.7&#x0025; but then declined to approximately 0.6&#x0025; during the early and late post-PCMH implementation periods. (p &#x003C; 0.001 for all) This model has a regression R-square of 0.45 and a total R-square of 0.53.</p>
+<p>The percentage of adult asthma patients hospitalized each year declined from a high of 14.7&#x0025; in 1996 to 6.1&#x0025; in 2001. (<xref ref-type="fig" rid="f0003">Figure 3</xref>) This percentage remained under 7.0&#x0025; through 2004 and then stayed between 7.0&#x0025; and 9.0&#x0025; from 2005 through 2009.</p>
+<fig id="f0003">
+<label>Figure 3:</label>
+<caption><title>Figure 3: Percent adult asthma patients with one or more hospitalizations per year.</title></caption>
+<graphic xlink:href="20960-85609-1-LE_F0003.jpg"/>
+</fig>
+</sec>
+<sec id="s0003-0003">
+<title>Hospitalizations for other chronic conditions</title>
+<p>In order to further evaluate the effect of the PCMH implementation on hospital use, hospitalization data for three other chronic conditions sensitive to ambulatory care &#x2013; heart failure, hypertension, and chronic liver disease - were also extracted and analyzed. While there were insufficient numbers of events to analyze hospitalizations for these conditions using monthly data, some trends emerged based on purely visual examination of graphical representations of the point estimates and 95 &#x0025; Confidence Intervals (CI) for the percentage of patients hospitalized annually for these conditions. Specifically, the percent of adult heart failure patients hospitalized for heart failure remained relatively constant for the majority of the study period from 1996 to 2009. The percent of adult hypertension patients hospitalized for hypertension exhibited level shifts with percentages near 15&#x0025; during 1996 and 1997, rising closer to 20&#x0025; for 1998 through 2002 and then settling back below 15&#x0025; from 2004 through 2009. The percent of all customer-owners hospitalized for chronic liver disease showed a sine wave pattern with a low of 0.26&#x0025; in 1997, rising to a high of 0.40&#x0025; in 2001 and then falling back to 0.22&#x0025; in 2004 and then rising to 0.34&#x0025; in 2008. (Data available on request)</p>
+</sec>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Inpatient hospitalizations among all patients for any reason were steady before and during initial PCMH implementation, declined steadily immediately following implementation and subsequently stabilized. Hospitalizations for unintentional injury or poisoning also declined during and after the PCMH implementation; however, they showed a slight upward trend before the implementation and then again in the later post-implementation phase of the study.</p>
+<p>The percentage of adult SCF customer-owners with one or more medical encounters for asthma was level before the PCMH implementation, then increased during the implementation and remained steady, at a significantly higher level, after the implementation through the end of the study period. Among adult asthma patients, however, the percentage with one or more hospitalizations per year declined prior to and during the implementation and remained lower after the implementation. As reported previously, the percentage of adult asthma patients with one or more EC visits during each two month period also declined prior to, during and immediately after the PCMH implementation, with a slight rise in the later post-implementation phase.(<xref ref-type="bibr" rid="cit0005">5</xref>)</p>
+<p>Major features of the SCF PCMH implementation included empanelment of patients to an integrated care team (ICT); increased access to services and ICT members; and multidisciplinary team based care. Improved access to outpatient care from a team of providers who are able to address medical concerns earlier before they become serious or life threatening may be one reason for reductions shown here in the percent of SCF customer-owners in need of hospital-based care. The asthma findings &#x2013; with increases in the percentage of adult asthma patients seeking any care for asthma accompanied by decreases in the percentage of adult asthma patients requiring hospitalization - also support this hypothesis.</p>
+<p>To date there are few published peer-reviewed evaluations of the PCMH model using health outcomes such as hospitalizations. This may not be surprising, given that in 2010 a majority of PCMH pilot projects did not have well-developed implementation plans.(<xref ref-type="bibr" rid="cit0008">8</xref>) However, a 2009 national study of 7 health plans in 5 states did find that the more a practice implemented medical home concepts, the lower the rates of hospitalization for children with chronic conditions in that practice.(<xref ref-type="bibr" rid="cit0009">9</xref>)</p>
+<p>We hypothesized that hospital use among all SCF customer-owners for unintentional injury or poisoning would be less affected by PCMH implementation than hospital use for all SCF customer-owners for any cause; however, we found a similar decrease in both measures following the implementation. The decrease in hospitalization for unintentional injury may be related to a decrease in serious injuries. According to the Alaska Native Epidemiology Center, there was a 17&#x0025; decrease from 1999 to 2005 in unintentional injury deaths among Alaska Native people. They also reported a decrease in motor-vehicle related injury hospitalizations from 1999 to 2003.(<xref ref-type="bibr" rid="cit0010">10</xref>)</p>
+<sec id="s0004-0001">
+<title>Limitations</title>
+<p>It is impossible to determine causality from time series data alone. The purpose of this report is to describe changes in health care utilization before, during and after the PCMH implementation. Additional manuscripts that include findings from the qualitative data will shed more light on the various features of the implementation that may be related to the changes reported here.</p>
+<p>These analyses are based on data that was originally collected for health care and administrative purposes, not for research. While we worked closely with the SCF Data Services department to ensure the accuracy of the data, it is possible that some errors still remain. Also, because only group data were available &#x2013; event counts and patient counts &#x2013; we were not able to adjust for changes in age and sex distributions during the course of the study.</p>
+<p>IHS beneficiaries with additional health insurance, either private or government provided such as Medicare or Medicaid, have choices available to them when seeking health care. With other hospitals and health care facilities in the Anchorage area, it is unknown how many IHS beneficiaries seek some or all of their health care outside of the ANMC campus and whether PCMH had an effect on rates of such use. Therefore, we are not able to estimate the effect that access to alternate health care facilities has on these results.</p>
+<p>In addition to the PCMH implementation, there were many changes during the study period that may have affected hospitalization rates and other use of health care services. These changes include transfer of statewide tertiary care from IHS to SCF and the Alaska Native Tribal Health Consortium, a consortium of statewide non-profit Alaska Native tribal health organizations including SCF; evolving treatment practices for asthma and other health conditions(<xref ref-type="bibr" rid="cit0011">11</xref>); and continued movement of AN/AI people to and from Anchorage and other areas of the state due to economic, social services, and health care reasons.(<xref ref-type="bibr" rid="cit0012">12</xref>)</p>
+</sec>
+</sec>
+<sec id="s0005">
+<title>Conclusions</title>
+<p>Implementation of a PCMH model at SCF was accompanied by decreases in the percent of customer-owners hospitalized monthly for any reason and for unintentional injury, and in the percent of asthma patients hospitalized annually for asthma. Increased accessibility to empanelled care teams may have contributed to decreased need for hospitalization.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>This project was made possible with funding from the Agency for Healthcare Research and Quality (R18 HS01954-01). Thank you to Mike Mosely at SCF for all his help in extracting data from RPMS for this analysis.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eby</surname> <given-names>DK.</given-names></string-name></person-group> <article-title>Primary care at the Alaska Native Medical Center: a fully deployed &#x0022;new model&#x0022; of primary care</article-title>. <source>Int J Circumpolar Health</source> <year>2007</year>;<volume>66</volume> <issue>Suppl 1</issue>:<fpage>4</fpage>-<lpage>13</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="book"><collab>Patient Centered Medical Home Resource Center</collab>. <publisher-loc>Rockville, MD</publisher-loc>: <publisher-name>Agency for Healthcare Research and Quality</publisher-name>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="book"><collab>Agency for Healthcare Research and Quality</collab>. <chapter-title>Prevention Quality Indicators</chapter-title>. <publisher-loc>Rockville, Maryland</publisher-loc>; <year>2010</year>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="book"><collab>Alaska Native Epidemiology Center</collab>. <chapter-title>Alaska Native Health Status Report</chapter-title>. <publisher-name>Alaska Native Tribal Health Consortium</publisher-name>, <publisher-loc>Anchorage, AK</publisher-loc>; <year>2009</year>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Driscoll</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Hiratsuka</surname> <given-names>V</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>J</given-names></string-name>, <string-name><surname>Shaw</surname> <given-names>J</given-names></string-name>, <string-name><surname>Norman</surname> <given-names>S</given-names></string-name>, <string-name><surname>Reilly</surname> <given-names>K</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Process and outcomes of patient-centered medical care with Alaska Native people at Southcentral Foundation: findings from a mixed methods evaluation</article-title>. <source>Annals of Family Medicine In press</source>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wagner</surname> <given-names>AK</given-names></string-name>, <string-name><surname>Soumerai</surname> <given-names>SB</given-names></string-name>, <string-name><surname>Zhang</surname> <given-names>F</given-names></string-name>, <string-name><surname>Ross-Degnan</surname> <given-names>D.</given-names></string-name></person-group> <article-title>Segmented regression analysis of interrupted time series studies in medication use research</article-title>. <source>J Clin Pharm Ther</source> <year>2002</year>;<volume>27</volume>(<issue>4</issue>):<fpage>299</fpage>-<lpage>309</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="book"><collab>SAS 9.2.</collab> <publisher-loc>Cary, NC</publisher-loc>: <publisher-name>SAS Institute</publisher-name>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bitton</surname> <given-names>A</given-names></string-name>, <string-name><surname>Martin</surname> <given-names>C</given-names></string-name>, <string-name><surname>Landon</surname> <given-names>BE.</given-names></string-name></person-group> <article-title>A nationwide survey of patient centered medical home demonstration projects</article-title>. <source>J Gen Intern Med</source> <year>2010</year>;<volume>25</volume>(<issue>6</issue>):<fpage>584</fpage>-<lpage>92</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cooley</surname> <given-names>WC</given-names></string-name>, <string-name><surname>McAllister</surname> <given-names>JW</given-names></string-name>, <string-name><surname>Sherrieb</surname> <given-names>K</given-names></string-name>, <string-name><surname>Kuhlthau</surname> <given-names>K.</given-names></string-name></person-group> <article-title>Improved outcomes associated with medical home implementation in pediatric primary care</article-title>. <source>Pediatrics</source> <year>2009</year>;<volume>124</volume>(<issue>1</issue>):<fpage>358</fpage>-<lpage>64</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="book"><collab>Injury Prevention Program and the Alaska Native Epidemiology Center</collab>. <chapter-title>Alaska Native Injury Atlas of Mortality and Morbidity</chapter-title>. <source>Alaska Native Tribal Health Consortium</source>, <publisher-loc>Anchorage, AK</publisher-loc>; <year>2008</year>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Higashi</surname> <given-names>A</given-names></string-name>, <string-name><surname>Zhu</surname> <given-names>S</given-names></string-name>, <string-name><surname>Stafford</surname> <given-names>RS</given-names></string-name>, <string-name><surname>Alexander</surname> <given-names>GC.</given-names></string-name></person-group> <article-title>National trends in ambulatory asthma treatment, 1997-2009</article-title>. <source>J Gen Intern Med</source> <year>2011</year>;<volume>26</volume>(<issue>12</issue>):<fpage>1465</fpage>-<lpage>70</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Williams</surname> <given-names>JG.</given-names></string-name></person-group> <article-title>The movement between Alaska&#x0027;s major Native areas and Anchorage</article-title>. <source>Alaska Economic Trends</source> <year>2010</year>;<volume>30</volume>(<issue>2</issue>):<fpage>4</fpage> - <lpage>12</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

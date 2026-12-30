@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">26949-150035-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>A Retrospective Pilot Study of the Use of a New Algorithm to Improve Quality Control in Bronchodilator Studies</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Earle</surname>
+<given-names initials="C.L.">C.L.</given-names>
+</name>
+<xref ref-type="aff" rid="aff1"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Jefferies</surname>
+<given-names initials="R.">R.</given-names>
+</name>
+<xref ref-type="aff" rid="aff1"/>
+</contrib>
+<aff id="aff1">Department and Institution: Aneurin Bevan University Health Board and Swansea University</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Charlotte Earle: College of Human and Health Sciences, Swansea University, Singleton Park, Swansea, SA2 8PP</corresp>
+<fn>
+<p>Email: <email>charliee500@hotmail.co.uk</email>; <email>rhys.jefferies@wales.nhs.uk</email></p>
+</fn>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-12-21"><day>21</day><month>12</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract:</title>
+<p>Reversibility testing is used to identify a positive or negative response to bronchodilators. Results from a reversibility test can not only support a diagnosis of Asthma, but alter a patient&#x2019;s treatment plan; so its clinical importance should not be understated. With multiple guidelines published classifying a &#x2018;positive response&#x2019; it becomes unclear on how to categorise certain individuals. This study looks into the discrepancies between the guidelines, and introduces a new algorithm to help clinicians. This retrospective pilot study was completed across four hospitals in South Wales. Data were collected from a total of 117 patients referred for a reversibility study during November 2013 and April 2014. An algorithm was created to improve flow-volume loop quality control when assessing airways bronchodilation in symptomatic patients. Each patient result was placed through five major reversibility guidelines (BTS, NICE, ARTP and GLI) and the new algorithm. When comparing published guidelines, 75% of patients would receive the same bronchodilator response decision, positive or negative, irrespective of the guideline followed. Variability between the numbers of positive responders in each guideline varied by up to 58%, with NICE found to give the least number of positive responses (7%), and BTS giving the greatest (65%). Using the new algorithm over one third (38%) of patients required a repeat FVL, as baseline and/or post-bronchodilator FVL&#x2019;s did not meet the quality control specification. Further investigation is needed to establish the clinical impact of the new algorithm, and its approach to using the whole of the flow-volume loop in bronchodilator analysis, however, quality control during reversibility testing needs to be improved to ensure that bronchodilator responses are correctly identified.</p>
+</abstract>
+<kwd-group kwd-group-type="author"><title>Key Words:</title>
+<kwd>Quality control</kwd>
+<kwd>inhaler therapy</kwd>
+<kwd>bronchodilator response</kwd>
+<kwd>bronchodilation</kwd>
+<kwd>asthma</kwd>
+<kwd>mid-expiratory flow rates</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="7"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction:</title>
+<p>Asthmatic patients are frequently referred to pulmonary function laboratories for reversibility studies to objectively assess bronchodilation. These patients typically present with wheeze, cough and chest tightness. However, a high proportion of these patients, despite reporting symptomatic benefit from bronchodilator therapy, do not meet the traditional spirometric criteria to determine bronchodilation.</p>
+<p>The BTS Asthma guidelines (<xref ref-type="bibr" rid="cit0001">1</xref>) suggest a diagnosis of Asthma is a high probability if the patient suffers with wheeze, breathlessness, chest tightness and/or cough; especially if these symptoms worsen on exercise, at night or early morning, and/or after exposure to allergens. Asthma is also a high probability if there is a family history, unexplained low FEV<sub>1</sub> or PEF, wheeze on auscultation, history of atopic disorder or unexplained elevated peripheral blood eosinophilia (<xref ref-type="bibr" rid="cit0001">1</xref>).</p>
+<p>A bronchodilator response is regularly used to assess the degree of reversible airways obstruction, with many guidelines published to support a clinical diagnosis. Discrepancies exist between published reversibility guidelines regarding the definition of a positive bronchodilator response, i.e. some guidelines use a percentage increase whilst others suggest volume changes.</p>
+<p>The aims of this study are:</p>
+<list list-type="bullet">
+<list-item><p>To create an algorithm to improve quality control during bronchodilator testing; ensuring that an increased&#x00A0;FEV<sub>1</sub> or PEF is due to&#x00A0;bronchodilation rather than technical or effort changes</p></list-item>
+<list-item><p>To test whether patients&#x00A0;with a &#x0027;normal&#x0027;&#x00A0;FEV<sub>1</sub> and FEV<sub>1</sub>/FVC % may bronchodilate according to low baseline MEF<sub>25-75</sub></p></list-item>
+<list-item><p>To establish a sub-group of patients who may benefit from an inhaler trial or provocation test</p></list-item></list>
+</sec>
+<sec id="s0002">
+<title>Methods:</title>
+<p>Retrospective bronchodilator responses from 117 patients (m= 49, f= 68), were collected between November 2013 and April 2014, across four hospitals in South Wales; St Woolos Hospital (Newport), Nevill Hall Hospital (Abergavenny), Singleton Hospital (Swansea) and Morriston Hospital (Swansea).</p>
+<p>A new algorithm, based around current guidelines, was constructed. This algorithm was designed to allow effective assessment of bronchodilation using the full FVL, without the influence of technique variability. By establishing well-defined parameters during baseline and post-bronchodilator spirometry a &#x2018;grey&#x2019; area, between the values defining a significant bronchodilator change and the values defining intra-test repeatability of spirometry was identified, in the hope that this may add clinical value for further investigation in symptomatic patients.</p>
+<p>Each result was passed through different accepted guidelines 1-5 (see additional material) to determine the percentage positive and negative response. We tested the British Thoracic Society (BTS) (<xref ref-type="bibr" rid="cit0001">1</xref>), European Respiratory Society (ERS)/Global Initiative for Chronic Obstructive Lung Disease (GOLD) (<xref ref-type="bibr" rid="cit0002">2</xref>), Association for Respiratory Technology Physiologists (ARTP) (<xref ref-type="bibr" rid="cit0003">3</xref>) and National Institute for Clinical Excellence (NICE) (<xref ref-type="bibr" rid="cit0004">4</xref>) guidelines. Each result was then passed through the new algorithm shown in fig. 2 (<xref ref-type="bibr" rid="cit0005">5</xref>) substituting the BTS guideline for &#x2018;x&#x2019;.</p>
+<p>Patients who experienced a degree of reversibility but not enough to classify them with having a positive response were categorised into a &#x2018;consider provocation test/steroid inhaler trial&#x2019; group, indicating further investigation may be necessary.</p>
+</sec>
+<sec id="s0003">
+<title>Results:</title>
+<p>The BTS guideline has the highest percentage of positive responses (65%), whereas NICE only classify 7% of patients positive responders. ARTP and ERS lie in between; classifying positive responses in 48% and 36% respectively.</p>
+<p>When comparing published guidelines 1-5, 75% of patients would receive the same bronchodilator response decision, positive or negative, irrespective of the guideline followed. This leaves one quarter (25%) of patients with ambiguity in their bronchodilator response classification. It is possible that this group contain those identified with having poor quality control from following the new algorithm.</p>
+<p>Figure 2 describes the new algorithm. The initial stages of the algorithm involve achieving quality, repeatable baseline FVL&#x2019;s to establish airways obstruction, either by a reduced FEV<sub>1</sub>/FVC ratio or MEF&#x2019;s, before administering the bronchodilator. The next stage of the algorithm allows the department to input their own reversibility criteria, depending on departmental protocol. This is followed by analysis of FET and MEF&#x2019;s.</p>
+<p>The final stage of the algorithm identifies patients whose post FEV<sub>1</sub> or FVC has not improved greater than the reproducibility criteria (i.e. 5%). It would be beneficial to re-assess these patients following an inhaler therapy trial or provocation test.</p>
+<p>The new algorithm identifies an equal number of 30 (26%) patients, who respond positively and negatively. According to the new algorithm, 2 patients (2%) were not suitable for a BD test. In addition, a total of 44 patients (38%) were identified to require a repeat FVL, due to poor quality control, before a decision on bronchodilator reversibility can be made. Another 14 (12%) patients were recommended for an inhaler trial or provocation test.</p>
+<p>This algorithm establishes stringent quality control criteria during reversibility testing; allowing accurate identification of patients who may benefit from inhaler therapy. It also prevents patients with atypical evidence of airways obstruction (reduced mid-expiratory flow rates (MEF<sub>25-75</sub>), and a forced expiratory volume in one second (FEV<sub>1</sub>) / forced vital capacity (FVC) &#x003E;0.7) being excluded from reversibility investigations. Additionally, this algorithm suggests whole flow-volume loop (FVL) analysis: MEF<sub>25-75</sub>, peak expiratory flow (PEF), forced expiratory time (FET), FEV<sub>1</sub> and FVC, may be more effective in identifying patients that would benefit from an inhaler trial.</p>
+</sec>
+<sec id="s0004">
+<title>Discussion:</title>
+<p>Improved quality control in reversibility testing is necessary to ensure bronchodilator responses are correctly identified. This will increase the sensitivity of results and help prevent inaccurate decisions. There are many irregularities amongst published guidelines regarding the definition of a positive bronchodilator response; these should be carefully considered when analysing bronchodilator results.</p>
+<p>Figure 1 shows the number of patients that would be classified as having a positive and negative bronchodilator response depending on the guideline followed by the lung function department. There is good correlation between published guidelines (BTS, ERS/GOLD, ARTP and NICE) for results showing a definitive positive response (where there is a large percentage, or absolute volume, change in FEV<sub>1</sub> or FVC) and those showing a definitive negative response (i.e. less than intra-test variation). Disparities exist where patients improve beyond intra-test variation limits, yet do not exceed the required guideline response (e.g. ERS 12%). The final column shows the distribution of patient responses should the algorithm be used. The algorithm gives equal numbers of positive and negative responses, with more positive responders than NICE. Although results from this algorithm cannot yet be compared with published guidelines, the quality control aspect identifies 38% of patients require a revised FVL before a truly accurate clinical decision can be made. Once quality control is improved, it is possible that some of these patients may fall into the provocation/inhaler trial group in the algorithm.</p>
+<p>The algorithm in this pilot study was created to ensure clinicians identify poor quality FVL&#x2019;s and accurately assess bronchodilator response. A rigid quality control procedure is essential to ensure that a bronchodilator response is correctly assigned.</p>
+<p>We propose that FET should decrease upon bronchodilation, as airways resistance decreases, therefore, facilitating greater flow. In contrast, however, a larger FVC due to bronchodilation could also increase FET as airways collapse occurs later in expiration (reduced residual volume). To accommodate this, the post FET should be equal to or less than pre FET, unless the post MEF<sub>25</sub> is greater than pre MEF<sub>25</sub>.</p>
+<p>The use of MEF&#x2019;s in assessing bronchodilation in children with normal FEV<sub>1</sub> was supported by a recent study (<xref ref-type="bibr" rid="cit0006">6</xref>). It has been suggested that MEF percent predicted should be considered when determining if a child should undergo a reversibility study (<xref ref-type="bibr" rid="cit0006">6</xref>). This paediatric study found MEF&#x2019;s to be more sensitive to bronchial changes than FEV<sub>1</sub> measurements (<xref ref-type="bibr" rid="cit0006">6</xref>), a finding also supported in adults (<xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>The algorithm guarantees that technique changes do not influence a clinician&#x2019;s decision, i.e. a reduced effort and PEF, as this may alleviate dynamic compression of the airways, and reduce the sensitivity of the FEV<sub>1</sub>. The bronchodilator response criteria used in lung function departments vary; therefore, there is the option for each department to enter their own criteria into the algorithm (substituting for &#x2018;x&#x2019;).</p>
+<p>Further analysis of the group of patients with poor quality control as defined by this algorithm is necessary. It would also be useful to use the new algorithm prospectively, i.e. to identify patients who should be requested for a BD test. The new algorithm provides a systematic method for ensuring rigorous quality control when using FVL&#x2019;s to assess a bronchodilator response. To establish clinical significance, particularly in symptomatic patients who bronchodilate beyond baseline variability but less than that defined by the guideline used, further investigation is necessary.</p>
+<p>This study suggests a more rigorous quality control protocol will increase the sensitivity of using FVL&#x2019;s to support a diagnosis of asthma.</p>
+<p>Ethical approval was not necessary for this pilot study. There are no conflicts of interest.</p>
+<p><bold>Additional Material</bold></p>
+<p><bold>Guideline Descriptions</bold></p>
+<list list-type="order">
+<list-item><p>British Thoracic Society (BTS) (<xref ref-type="bibr" rid="cit0001">1</xref>): considered in this pilot study as &#x003E;12% increase in FEV<sub>1</sub> or PEF</p></list-item>
+<list-item><p>European Respiratory Society (ERS)/Global Initiative for Chronic Obstructive Lung Disease (GOLD) (<xref ref-type="bibr" rid="cit0002">2</xref>): &#x003E;12% increase in FEV<sub>1</sub> and &#x003E;200mls</p></list-item>
+<list-item><p>Association for Respiratory Technology Physiologists (ARTP) (<xref ref-type="bibr" rid="cit0003">3</xref>): &#x003E;160mls increase in FEV<sub>1</sub> or &#x003E;330mls increase in FVC</p></list-item>
+<list-item><p>National Institute for Clinical Excellence (NICE) (<xref ref-type="bibr" rid="cit0004">4</xref>): &#x003E;400mls increase in FEV<sub>1</sub></p></list-item>
+</list>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements:</title>
+<p>Our thanks to A. Perkins and Dr P. Willshaw for proof reading and S. Dempsey for data collection.</p></ack>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="web"><collab>British Thoracic Society (BTS)/ Scottish Intercollegiate Guidelines Network (SIGN)</collab>. <source>British Guideline on the Management of Asthma 101</source> (<year>2008</year>) <comment>Available from URL: <ext-link ext-link-type="uri" xlink:href="https://www.brit-thoracic.org.uk/document-library/clinical-information/asthma/btssign-guideline-on-the-management-of-asthma/">https://www.brit-thoracic.org.uk/document-library/clinical-information/asthma/btssign-guideline-on-the-management-of-asthma/</ext-link> (accessed 12 February 2014)</comment></mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="web"><collab>Global Initiative for Chronic Obstructive Lung Disease (GOLD)</collab>. <source>Global Strategy for the Diagnosis, Management, and Prevention of Chronic Obstructive Pulmonary Disease</source> (<year>2010</year>) <comment>Available from URL: <ext-link ext-link-type="uri" xlink:href="http://www.goldcopd.org/uploads/users/files/GOLDReport_April112011.pdf">http://www.goldcopd.org/uploads/users/files/GOLDReport_April112011.pdf</ext-link> (accessed 24 April 2014)</comment></mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><collab>Association of Respiratory Technology Physiologists (ARTP)/ British Thoracic Society (BTS)</collab> <article-title>guidelines for the Measurement of Respiratory Function</article-title>. <source>Respiratory Medicine</source> (<year>1994</year>); <volume>88</volume>: <fpage>165</fpage>-<lpage>194</lpage></mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="web"><collab>National Institute for Clinical Excellence (NICE) Chronic obstructive pulmonary disease</collab>. <source>Management of chronic obstructive pulmonary disease in adults in primary and secondary care (partial update)</source> (<year>2010</year>) <comment>Available from URL: <ext-link ext-link-type="uri" xlink:href="http://www.nice.org.uk/nicemedia/live/13029/49397/49397.pdf">http://www.nice.org.uk/nicemedia/live/13029/49397/49397.pdf</ext-link> (accessed 24 April 2014)</comment></mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pellegrino</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Viegi</surname>, <given-names>G.</given-names></string-name>, <string-name><surname>Brusasco</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>Crapo</surname>, <given-names>R.O.</given-names></string-name>, <string-name><surname>Burgos</surname>, <given-names>F.</given-names></string-name>, <string-name><surname>Casaburi</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Coates</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>van der Grinten</surname>, <given-names>C.P.M.</given-names></string-name>, <string-name><surname>Gustafsson</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Hankinson</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Jensen</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Johnson</surname>, <given-names>D.C.</given-names></string-name>, <string-name><surname>MacIntyre</surname>, <given-names>N.</given-names></string-name>, <string-name><surname>McKay</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Miller</surname>, <given-names>M.R.</given-names></string-name>, <string-name><surname>Navajas</surname>, <given-names>D.</given-names></string-name>,. <string-name><surname>Pedersen</surname>, <given-names>O.F.</given-names></string-name> &#x0026; <string-name><surname>Wanger</surname>, <given-names>J.</given-names></string-name></person-group> <article-title>Interpretation Strategies for Lung Function Tests</article-title> <source>European Respiratory Journal</source>. <year>2005</year>. <volume>26</volume>: <fpage>948</fpage>&#x2013;<lpage>968</lpage> doi: <pub-id pub-id-type="doi">10.1183/09031936.05.00035205</pub-id></mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Simon</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Chinchilli</surname>, <given-names>V.M.</given-names></string-name>, <string-name><surname>Phillips</surname>, <given-names>B.R.</given-names></string-name>, <string-name><surname>Sorkness</surname>, <given-names>C.A.</given-names></string-name>, <string-name><surname>Lemanske</surname>, <given-names>R.F.</given-names></string-name>, <string-name><surname>Szefler</surname>, <given-names>S.J.</given-names></string-name>, <string-name><surname>Taussig</surname>, <given-names>L.</given-names></string-name>, <string-name><surname>Bacharier</surname>, <given-names>L.B.</given-names></string-name> &#x0026; <string-name><surname>Morgan</surname>, <given-names>W.</given-names></string-name></person-group> <article-title>Forced expiratory flow between 25% and 75% of vital capacity and FEV1/forced vital capacity ratio in relation to clinical and physiological parameters in asthmatic children with normal FEV1 values</article-title>. <source>American Journal of Clinical Immunology</source>. <year>2010</year>. <volume>126</volume>(<issue>3</issue>): <fpage>527</fpage>-<lpage>34.e1-8</lpage>. doi: <pub-id pub-id-type="doi">10.1016/j.jaci.2010.05.016</pub-id>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Houghton</surname>, <given-names>C.M.</given-names></string-name>, <string-name><surname>Woodcock</surname>, <given-names>A.A.</given-names></string-name> &#x0026; <string-name><surname>Singh</surname>, <given-names>D.</given-names></string-name></person-group> <article-title>A comparison of lung function methods for assessing dose&#x2013;response effects of salbutamol</article-title>. <source>British Journal of Clinical Pharmacology</source>. <year>2004</year>. <volume>58</volume>(<issue>2</issue>):<fpage>134</fpage>-<lpage>141</lpage> doi: <pub-id pub-id-type="doi">10.1111/j.1365-2125.2004.02105.x</pub-id></mixed-citation></ref></ref-list>
+</back></article>

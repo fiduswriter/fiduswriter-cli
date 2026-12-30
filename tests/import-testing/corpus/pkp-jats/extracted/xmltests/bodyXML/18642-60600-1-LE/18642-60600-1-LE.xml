@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">18642-60600-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>ORIGINAL RESEARCH ARTICLE</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Alaska Native people&#x2019;s perceptions, understandings, and expectations for research involving biological specimens</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Hiratsuka</surname>
+<given-names initials="V.">Vanessa</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Brown</surname>
+<given-names initials="J.">Jennifer</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hoeft</surname>
+<given-names initials="T.">Theresa</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dillard</surname>
+<given-names initials="D.">Denise</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">Southcentral Foundation, Anchorage, USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Vanessa Y. Hiratsuka MPH email: <email>vhiratsuka@scf.cc</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2012-02-07"><day>07</day><month>02</month><year>2012</year></date>
+<date date-type="rev-recd" iso-8601-date="2012-04-23"><day>23</day><month>04</month><year>2012</year></date>
+<date date-type="accepted" iso-8601-date="2012-04-24"><day>24</day><month>04</month><year>2012</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<p><bold>Objectives.</bold> Members of racially and ethnically diverse groups have been persistently underrepresented in biomedical research in general, possibly due to mistrust with the medical and research community. There are no prior published studies on views of indigenous people regarding research with biological specimens. This article describes the perceptions, understandings and expectations of Alaska Native people about research involving the collection and storage of biological specimens.</p>
+<p><bold>Study design.</bold> Stratified focus groups.</p>
+<p><bold>Methods.</bold> Twenty-nine focus groups with Alaska Native people (n=178) were conducted in fourteen locations using a semi-structured moderator guide. ATLAS.ti was used for thematic analysis through iterative readings and coding. Alaska Native peoples&#x2019; perceptions, understandings and expectations of researcher beneficence, informed consent processes, and provision of research findings were elicited.</p>
+<p><bold>Results and conclusions.</bold> Alaska Native people desired extensive disclosure of information beyond that typically provided in consent and results dissemination processes. Information germane to the motivation and intent of researchers and specifics of specimen storage and destruction were specifically requested. A clear and extensive process of informed consent and continued improvements in sharing results may enhance the transparency of research intent, conduct, and use of obtained results among Alaska Native people. Meeting expectations may improve relationships between researchers and the Alaska Native population which could result in increased research participation. Our findings offer a guide for researchers and communities when planning and implementing research with biological specimens.</p>
+<p>(Int J Circumpolar Health 2012)</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords</title>
+<kwd>Alaska</kwd>
+<kwd>Indians</kwd>
+<kwd>North America</kwd>
+<kwd>focus groups research ethics</kwd>
+<kwd>informed consent</kwd>
+<kwd>results dissemination</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="20"/>
+<page-count count="15"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>Racially and ethnically diverse people have been persistently underrepresented in biomedical research and specifically in genomic research (<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0008">8</xref>). American Indian (AI) and Alaska Native (AN) people have a documented history of mistrust with research which may partially account for lower levels of participation in research (<xref ref-type="bibr" rid="cit0001">1</xref>,<xref ref-type="bibr" rid="cit0009">9</xref>,<xref ref-type="bibr" rid="cit0010">10</xref>). The results of a recent ethical misconduct case with the Havasupai tribe where blood samples were in multiple research projects that were far afield of the study purpose within the informed consent further underscore the potential incongruence between AI/AN expectations of research and commonly accepted research practices with biological specimens (<xref ref-type="bibr" rid="cit0011">11</xref>). Since the signing of the Indian Self Determination Act (Public Law 93-638) which made it possible for American Indian and Alaska Native tribes to enter into funding agreements and self-govern health services, AI/AN tribes and groups are increasingly assuming ownership and control of research with people in their communities. For instance, in Alaska, Alaska Native health research requires approval by at least one and often two tribal leadership groups in addition to Institutional Review Board approval with review consisting of detailed evaluation of proposals, recruitment materials, consent forms, and result dissemination plans. Given the limited empiric investigations of the understanding, perceptions, and expectations of AI/ANs when biological specimens are collected and stored for research, there is the potential for research processes to be incongruent with what AI/ANs need in order to participate in research.</p>
+<p>A collection of stored samples dating back to the 1940s from U.S. funded Alaska research projects reside in the Alaska Area Specimen Bank (AASB) in Anchorage, Alaska. Following the Indian Self Determination Act, Alaska Native Tribal Health Organizations (THOs) have assumed management of their healthcare system and in 2004, they assumed shared ownership of the AASB. Management of the AASB is provided by the Alaska Area Specimen Bank Working Group (AASBWG) with membership composed of representatives from THOs as well as the Center for Disease Control and Prevention&#x2019;s Arctic Investigations Program (CDC-AIP) and the state Division of Public Health. The AASBWG formulates policies and procedures regarding the collection and long term storage of human biological samples in the AASB as well as ensuing research. To guide policy and procedure development, the AASBWG posed the question of how ANs view the collection and use of biological samples.</p>
+<p>Funding was sought at the request of tribal and other leadership to answer questions about the views of AI/AN people germane to their oversight of an existing specimen bank in Alaska. Southcentral Foundation, a tribal health organization (THO) in Southcentral Alaska, began a multi-phased research study on the ethical and cultural implications of research involving collection and storage of specimens among AN people. To date, this is the first study offering in-depth accounts of AN perspectives directly from the stakeholder (community and tribal leadership), despite a rich history of research collecting and storage biological specimens within AN communities. The lack of prior empirical research suggested the use of qualitative methods would best support an initial exploration of themes. Since the inception of our study, Williams et al. (2010) have provided valuable insight into the perspectives of Southwestern AI and Latino communities about low-risk health research (<xref ref-type="bibr" rid="cit0012">12</xref>). Our study adds to their findings and additionally addresses perceptions of research with biological specimens, banking, and storage which may be greater than minimal risk to the participant and community. This information may help researchers increase AN research participation by taking into consideration participant and community understanding, perceptions and expectations and may also help researchers and ethicists evaluate and modify proposed frameworks of consent for working with populations underrepresented in research.</p>
+</sec>
+<sec id="s0002">
+<title>MATERIALS AND METHODS</title>
+<p>Twenty-nine focus groups were held in 14 Alaskan communities. A moderator of AN/AI heritage facilitated each focus group with an assistant who acted in a supportive role, obtained informed consent in accordance with current federal regulations, audiorecorded the proceedings, and took notes. All groups were held in English. The Alaska Area Institutional Review Board reviewed and approved all aspects of the study which was subsequently approved in individual communities by their tribal authorities. We used a purposive sampling design and included AN community members in both rural and urban areas of Alaska. We worked with community members that were identified by tribal leadership and trained in focus group recruitment methods by our research team to invite a diverse participant pool to participate within each community.</p>
+<p>Eight groups were with individuals over age 40, eight groups were with individuals ages 18 to 40 and thirteen groups were with individuals self-identified as tribal community leaders. This demographic stratification as implemented given norms of respect for elders in the AN community and the recognition that younger participants may have been reluctant to speak freely in front of their elders. The focus group questions (<xref ref-type="table" rid="t0001">Table I</xref>) were designed to elicit participants&#x2019; views on a number of issues related to the conduct of research using biobanked specimens. This included general thoughts on research involving the collection and storage of specimens, when re-consent might be applicable, and return of research results. All focus group recordings were transcribed by a professional transcription service. The program ATLAS.ti 5.2 was used to assign codes and perform textual analysis (Scientific Software, Berlin). Two members of the research team independently coded each transcript and subsequently met to resolve any coding differences through mutual consensus. The final coding framework was additionally reviewed with the remainder of the team and research consultants who are expert in qualitative research and research ethics. Using the coded data, participant responses were examined for emergent patterns and themes.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table I</label>
+<caption><title>Focus group questions.</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">Question 1</td>
+<td align="left">What are some words that come to your mind when you think about research?</td>
+</tr>
+<tr>
+<td align="left">Question 2</td>
+<td align="left">What do you think about researchers collecting samples such as blood, tissue and saliva from you for studies?</td>
+</tr>
+<tr>
+<td align="left">Question 3</td>
+<td align="left">What are your thoughts about researchers collecting a sample from you and storing it for some period of time in a specimen bank for future research?</td>
+</tr>
+<tr>
+<td align="left">Question 4</td>
+<td align="left">For instance, what should happen once you pass away?What if your parents gave permission when you were a child and now you are an adult?What about those samples which were collected when research rules were different?</td>
+</tr>
+<tr>
+<td align="left">Question 5</td>
+<td align="left">What would your thoughts be if your sample was linked to your medical records?</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0003">
+<title>RESULTS</title>
+<p>Characteristics of the 178 focus group members are summarized in <xref ref-type="table" rid="t0002">Table II</xref>. Members were mostly AN (98%) with some non-AN leaders, female (68%), many had attended college (66%), and the majority had not previously participated in a research project (69%). Of those who reported previous participation in a research project, 53% reported providing a biological specimen for research. Of those providing a specimen, 41% reported giving permission for a research specimen to be stored.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table II</label>
+<caption><title>Characteristics of focus group participants (n=178)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">&#160;</th>
+<th align="center">All participants (n=178)</th>
+<th align="center">Community member (n=82)</th>
+<th align="center">Leader (n=81)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Male sex (%)</td>
+<td align="char" char=".">38.2 (68)</td>
+<td align="char" char=".">36.6 (30)</td>
+<td align="char" char=".">40.7 (33)</td>
+</tr>
+<tr>
+<td align="left">Alaska Native (%)</td>
+<td align="char" char=".">97.8 (174)</td>
+<td align="char" char=".">100.0 (82)</td>
+<td align="char" char=".">95.1 (77)</td>
+</tr>
+<tr>
+<td align="left">Age groups (years %)</td>
+<td align="char" char=".">&#160;</td>
+<td align="char" char=".">&#160;</td>
+<td align="char" char=".">&#160;</td>
+</tr>
+<tr>
+<td align="left">18-34 years</td>
+<td align="char" char=".">25.3 (45)</td>
+<td align="char" char=".">45.1 (37)</td>
+<td align="char" char=".">6.2 (5)</td>
+</tr>
+<tr>
+<td align="left">35-54 years</td>
+<td align="char" char=".">41.0 (73)</td>
+<td align="char" char=".">35.4 (29)</td>
+<td align="char" char=".">49.4 (40)</td>
+</tr>
+<tr>
+<td align="left">Over 55 years</td>
+<td align="char" char=".">32.0 (57)</td>
+<td align="char" char=".">17.1 (14)</td>
+<td align="char" char=".">43.2 (35)</td>
+</tr>
+<tr>
+<td align="left">Highest level of education (%)</td>
+<td align="char" char=".">&#160;</td>
+<td align="char" char=".">&#160;</td>
+<td align="char" char=".">&#160;</td>
+</tr>
+<tr>
+<td align="left">Less than high school/High school graduate/GED</td>
+<td align="char" char=".">28.7 (51)</td>
+<td align="char" char=".">23.2 (19)</td>
+<td align="char" char=".">24.7 (20)</td>
+</tr>
+<tr>
+<td align="left">Some college (including trade school)</td>
+<td align="char" char=".">52.8 (94)</td>
+<td align="char" char=".">56.1 (46)</td>
+<td align="char" char=".">55.6 (45)</td>
+</tr>
+<tr>
+<td align="left">Bachelors degree or higher</td>
+<td align="char" char=".">12.9 (23)</td>
+<td align="char" char=".">13.4 (11)</td>
+<td align="char" char=".">14.8 (12)</td>
+</tr>
+<tr>
+<td align="left">Prior participation in research (%)</td>
+<td align="char" char=".">30.9 (55)</td>
+<td align="char" char=".">30.5 (25)</td>
+<td align="char" char=".">33.3 (27)</td>
+</tr>
+<tr>
+<td align="left">Prior participation in research providing biological specimen (%)</td>
+<td align="char" char=".">16.3 (29)</td>
+<td align="char" char=".">15.9 (13)</td>
+<td align="char" char=".">17.3 (14)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Analysis of the focus group discussions elicited three main themes - AN peoples&#x2019; perceptions, understandings, and expectations about the beneficence of researchers, informed consent, sharing research findings with research participants. Concepts described within this article were reflected across both community member and community leader groups. In the interest of maintaining a higher level of individual and community-level confidentiality, we have not included individual characteristics with our illustrative quotes.</p>
+<sec id="s0003-1">
+<title>Researcher beneficence</title>
+<p>Participants expressed considerable interest in the background and characteristics of those conducting the research. More specifically, many participants commented on the motivation or intent of researchers in conducting research on AN people and/or AN communities and ways they could discern beneficence versus personal gain. One participant alluded to her sense of mistrust about researchers&#x2019; intentions this way: &#x201C; [I want to ] <italic>know exactly what the people that are doing the research, exactly what their true intentions are and [I] think that sometimes their true intentions aren&#x2019;t really given&#x2026;they don&#x2019;t fully explain exactly what they need that information for.</italic>&#x201D; Participants additionally expressed interest in a detailed explanation of the researchers&#x2019; rationale and intent in collecting and storing a biological specimen during and after the study. Some wanted the possibility of profit for the researcher discussed and others mentioned non-monetary profits such as career advancement as important pieces of knowledge.</p>
+</sec>
+<sec id="s0003-2">
+<title>Informed consent</title>
+<p>Participants clearly mentioned community consent as important elements of consent. However, participants more fully delineated their thoughts about consent framed from the viewpoint of an individual. Participants emphasized mental processing time is required to be fully informed. Clear language, free of legal jargon, in the informed consent form as well as during the informed consent process was mentioned. One participant also recommended training of research staff and participants on research ethics as well as researcher&#x2019;s receiving training on cultural context to ensure a minimum level of understanding before permission is given. Participants also commented that consent documents should clearly specify the data and/or biological specimens the researchers are collecting, the study questions, and specifics about specimen storage and reuse. For instance, participants expressed curiosity about what type of container specimens are stored in, how exactly specimens are preserved over time (e.g., how they are protected from freezer burn), and the security of the storage facility. Our participants also suggested including additional information regarding the care of specimens. Specifically, individuals mentioned a &#x2018;destroy by&#x2019; date or the option for choosing to have the sample destroyed after a participant&#x2019;s death.</p>
+<p>Participants expressed a range of opinions regarding consent for specimen use in future studies. Some recommended re-contact each time the specimen is used, while others only wanted to be contacted for sample use in a different study. Some participants suggested presenting a variety of specimen use options (i.e. types of studies) as well storage and destruction options in the informed consent form, with the option to accept or decline each option. Some individuals wanted the researcher to be very clear about whether or not information collected in the course of the study or the individual&#x2019;s specimen would be released to another organization.</p>
+</sec>
+<sec id="s0003-3">
+<title>Sharing research findings</title>
+<p>Many participants reported not being aware of the results of prior research studies. Some participants expressed interest in receiving individualized results based on the data and biological specimens they provided. When commenting on a specific study that a participant had been part of, he stated &#x201C;<italic>I never heard any results. Our specimens [are] just being kept, being used however they might. What I would like to see is if specific tests are run. I would like to know the results</italic>&#x201D;. Some participants stated they wanted to be notified if anything was wrong with their health. Another participant commented how feedback ceases at the end of funding for a research project, stating &#x201C;<italic>Once the money is gone, we don&#x2019;t know what happened. That&#x2019;s the end of it. Some of them were good projects. Others were not so good but it lasts as long as the money lasts&#x201D;</italic>. In addition to return of individual results, participants were highly interested in learning about the benefit of their individual contribution to the overall study. One participant stated <italic>&#x201C;I&#x2019;d be curious of my own sample and how it reflected or benefited the outcome of all the research, the results and their findings, if it was beneficial or non-beneficial.&#x201D;</italic>Participants also expressed a desire of learning the public health implications of research findings as explained by a participant who stated &#x201C; <italic>I&#x2019;d like to know the results and whatever the issue is, how we can help communities, how we can help one another. Just what the next steps are. Where do we go from here?&#x201D;</italic>Participants also expressed a desire to receive information from researchers even before results are compiled such as information about the progress of the study. A few participants connected the lack of results with AN/AI distrust of researchers with one participant speculating on the implications not returning results: &#x201C;<italic>&#x2026;a lot of the researchers were always promising verbally that they were going to share the information with you and &#x2026;more than half the time they never see that the results of the data after they leave your community. That&#x2019;s part of the reason why a lot of the Natives in small communities don&#x2019;t trust the researchers.&#x201D;</italic> Discussions about results dissemination also linked back to assessments of researcher beneficence.</p>
+</sec>
+</sec>
+<sec id="s0004">
+<title>DISCUSSION</title>
+<p>Contemporary research standards stipulate participants should receive full disclosure of relevant information in order to decide whether to participate in research (<xref ref-type="bibr" rid="cit0013">13</xref>). Although the review and approval of research by tribal authorities in Alaska offers an additional assessment of the balance of risks and benefits to communities, AN participants&#x2019; description of relevant information went beyond the purpose of the research, the duration of participation, foreseeable risks and benefits, researcher conflict of interest, and available alternative procedures with respect to informed consent. Most notably, information in order to assess the beneficence of the researcher and detailed information about the handling and storage of specimens is missing or hard to capture in typical informed consent forms and processes. Participants expressed an interest in understanding the intent not only of the research but of the researcher&#x2019;s interest in conducting that particular research, in that particular manner, with that particular group of people. When conducting research with Alaska Native people researchers may enhance their relationship with potential research participants if they make themselves available to answer potential participants&#x2019; questions as they have them.</p>
+<p>The apparent disconnect between current research practices in Alaska which are increasingly comprehensive and AN perceptions of practices, suggests implementation of new practices does not immediately change perception. More outreach may be needed to disseminate information about additions to research practice and the expressed intent of these changes. For instance, tiered or multi-layered consent approaches have been explored in recent publications (<xref ref-type="bibr" rid="cit0014">14</xref>,<xref ref-type="bibr" rid="cit0015">15</xref>) and used by multiple researchers in Alaska contributing to an existing specimen bank.</p>
+<p>AN participants also introduced several options to include in the consent form including a specimen destruction date. Concerns raised about how specimens would be destroyed or handled in the case of a participant&#x2019;s death may be related to cultural norms where all pieces of the body are viewed as important (<xref ref-type="bibr" rid="cit0016">16</xref>). Hence, incorporating a destroy-by date and more detailed information about the specimen destruction process into the consent form was mentioned by multiple participants across Alaska. The recent Havasupai case (<xref ref-type="bibr" rid="cit0017">17</xref>) ended with a ceremonial return of the samples that were then destroyed and likewise, most of our participants emphasized the importance of treating the physical specimens with respect.</p>
+<p>Public trust also hinges to some extent upon public access to research results (<xref ref-type="bibr" rid="cit0018">18</xref>-<xref ref-type="bibr" rid="cit0020">20</xref>). Mistrust among AN people may also be related to lack of awareness of results dissemination of previous studies. Unfortunately, history has shown the undesired effects of this perception that results are not shared with individuals and communities, a form of research referred to as &#x2018;helicopter research&#x2019; by our participants. By not sharing findings or not disseminating findings in the expected way, there may be a resultant risk of lower interest in future participation in research and ensuing perceptions of self-serving motivations and intentions on the part of researchers. It is important for researchers to be aware of community and participant expectations regarding the return of results and the link to trust of researchers. Including discussion of results dissemination as part of disclosure of relevant study information may help AN people weigh the benefit of participating in research, while also creating an agreement to which AN people can hold the researchers accountable. For this reason, we recommend that dissemination of results, including individual-level results, be discussed in the informed consent process (<xref ref-type="bibr" rid="cit0020">20</xref>). We also recommend progress of the study be shared.</p>
+<p>This study provides an overview of the views and beliefs of an indigenous population about research with stored biological specimens. The study had several limitations that affect the scope of the findings. The intent of the qualitative approach was not to reveal the representativeness of expressed beliefs but the range of beliefs among AN people about a handful of key domains. The original set of focus group questions was quite lengthy and the number of questions and follow up prompts had to be reduced to minimize participant burden. Additional qualitative work is recommended to explore other domains like views of genetic research using collected specimens as well as to facilitate more in depth discussion of important constructs such as ways to provide information about researcher beneficence. Quantitative methods would be necessary to delineate the relative predominance of views. Furthermore, there are 231 AN tribes and groups, yet focus groups were held in only 14 locations within Alaska. It is possible that responses from AN communities that declined participation in the project may differ from the responses that were shared within this project. This study also highlights the need to explore several other issues in greater depth including: (<xref ref-type="bibr" rid="cit0001">1</xref>) the views of researchers about issues related to the collection and use of specimens among indigenous peoples; (<xref ref-type="bibr" rid="cit0002">2</xref>) best practices in maintaining contact with research participants during the course of the study, and (<xref ref-type="bibr" rid="cit0003">3</xref>) the best ways to communicate of results to individual participants.</p>
+<p>Notwithstanding these limitations, the range of opinions shared offer a guide for researchers and AI/AN communities when partnering on research projects (<xref ref-type="table" rid="t0003">Table III</xref>). Each community will be distinct in their expectations regarding research, however, and continued dialogue on participant expectations and how researchers can meet these expectations within each community is recommended.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table III</label>
+<caption><title>Recommendations for researchers.</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">
+<list list-type="order">
+<list-item><p>Be readily available to answer potential participants&#x2019; questions as they have them.</p></list-item>
+<list-item><p>Gain awareness of past clinical and social science research and surveillance projects, including community stigmatizing research conducted within the Alaska Native community.</p></list-item>
+<list-item><p>Honor the community and individual participant&#x2019;s expectations of the return of results, data, and specimens collected during the study.</p></list-item>
+<list-item><p>Actively address and dialogue with community leaders and community members on your research project and other research conducted in the community.</p></list-item>
+<list-item><p>Work with the community to determine how to treat collected data and specimens with respect.</p></list-item>
+<list-item><p>Consider both the return of individual results as well as sharing results on how individual contribution impacted the findings of the overall study.</p></list-item>
+<list-item><p>Provide clear, jargon free information in the informed consent including a set data and specimen destruction date.</p></list-item>
+<list-item><p>Give potential participants the options for participation in the study through the use of tiered or multi-layered consent approaches.</p></list-item>
+<list-item><p>Share information on the study progress and preliminary results to individual participants and participating communities during and after the study.</p></list-item>
+<list-item><p>Allow community leaders to review and comment on study findings prior to peer review publication and presentation.</p></list-item>
+</list>
+</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<sec id="s0004-1">
+<title>Sources of support</title>
+<p>Funded by the National American Research Centers for Health (U26 IHS3000131) from the Indian Health Service with support from the National Human Genome Research Institute.</p>
+</sec>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Buchwald</surname> <given-names>D</given-names></string-name>, <string-name><surname>Mendoza-Jenkins</surname> <given-names>V</given-names></string-name>, <string-name><surname>Croy</surname> <given-names>C</given-names></string-name>, <string-name><surname>McGough</surname> <given-names>H</given-names></string-name>, <string-name><surname>Bezdek</surname> <given-names>M</given-names></string-name>, <string-name><surname>Spicer</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Attitudes of urban American Indians and Alaska Natives regarding participation in research</article-title>. <source>J Gen Intern Med</source> <year>2006</year>;<volume>21</volume>(<issue>6</issue>):<fpage>648</fpage>-<lpage>651</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Corbie-Smith</surname> <given-names>G</given-names></string-name>, <string-name><surname>Thomas</surname> <given-names>SB</given-names></string-name>, <string-name><surname>St George</surname> <given-names>DM</given-names></string-name></person-group>. <article-title>Distrust, race, and research</article-title>. <source>Arch Intern Med</source> <year>2002</year>;<volume>162</volume>(<issue>21</issue>):<fpage>2458</fpage>-<lpage>2463</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hussain-Gambles</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Ethnic minority under-representation in clinical trials. Whose responsibility is it anyway?</article-title> <source>J Health Organ Manag</source>. <year>2003</year>;<volume>17</volume>(<issue>2</issue>):<fpage>138</fpage>-<lpage>143</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shavers</surname> <given-names>VL</given-names></string-name>, <string-name><surname>Lynch</surname> <given-names>CF</given-names></string-name>, <string-name><surname>Burmeister</surname> <given-names>LF</given-names></string-name></person-group>. <article-title>Knowledge of the Tuskegee study and its impact on the willingness to participate in medical research studies</article-title>. <source>J Natl Med Assoc</source> <year>2000</year>;<volume>92</volume>(<issue>12</issue>):<fpage>563</fpage>-<lpage>572</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shepard</surname> <given-names>CW</given-names></string-name>, <string-name><surname>Simard</surname> <given-names>EP</given-names></string-name>, <string-name><surname>Finelli</surname> <given-names>L</given-names></string-name>, <string-name><surname>Fiore</surname> <given-names>AE</given-names></string-name>, <string-name><surname>Bell</surname> <given-names>BP</given-names></string-name></person-group>. <article-title>Hepatitis B virus infection: epidemiology and vaccination</article-title>. <source>Epidemiol Rev</source> <year>2006</year>;<volume>28</volume>:<fpage>112</fpage>-<lpage>125</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stark</surname> <given-names>N</given-names></string-name>, <string-name><surname>Paskett</surname> <given-names>E</given-names></string-name>, <string-name><surname>Bell</surname> <given-names>R</given-names></string-name>, <string-name><surname>Cooper</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Walker</surname> <given-names>E</given-names></string-name>, <string-name><surname>Wilson</surname> <given-names>A</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Increasing participation of minorities in cancer clinical trials: summary of the &#x201C;Moving Beyond the Barriers&#x201D; Conference in North Carolina</article-title>. <source>J Natl Med Assoc</source> <year>2002</year>;<volume>94</volume>(<issue>1</issue>):<fpage>31</fpage>-<lpage>39</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wallace</surname> <given-names>S</given-names></string-name>, <string-name><surname>Lazor</surname> <given-names>S</given-names></string-name>, <string-name><surname>Knoppers</surname> <given-names>BM</given-names></string-name></person-group>. <article-title>Consent and population genomics: the creation of generic tools</article-title>. <source>IRB</source> <year>2009</year>;<volume>31</volume>(<issue>2</issue>):<fpage>15</fpage>-<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wells</surname> <given-names>AA</given-names></string-name>, <string-name><surname>Zebrack</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Psychosocial barriers contributing to the under-representation of racial/ethnic minorities in cancer clinical trials</article-title>. <source>Soc Work Health Care</source> <year>2008</year>;<volume>46</volume>(<issue>2</issue>):<fpage>1</fpage>-<lpage>14</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Christopher</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Recommendations for conducting successful research with Native Americans</article-title>. <source>J Cancer Educ</source> <year>2005</year>;<volume>20</volume>(<supplement>1 Suppl</supplement>):<fpage>47</fpage>-<lpage>51</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Manson</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Garroutte</surname> <given-names>E</given-names></string-name>, <string-name><surname>Goins</surname> <given-names>RT</given-names></string-name>, <string-name><surname>Henderson</surname> <given-names>PN</given-names></string-name></person-group>. <article-title>Access, relevance, and control in the research process: lessons from Indian country</article-title>. <source>J Aging Health</source> <year>2004</year>;<volume>16</volume>(<supplement>5 Suppl</supplement>):<fpage>58S</fpage>-<lpage>77S</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Whitener</surname> <given-names>RJ</given-names></string-name></person-group>. <article-title>Research in Native American Communities in the Genetics Age: Can the Federal Data Sharing Statute of General Applicability and Tribal Control of Research Be Reconciled?</article-title> <source>Journal Of Technology Law &#x0026; Policy</source> <year>2010</year>;<volume>15</volume>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Williams</surname> <given-names>RL</given-names></string-name>, <string-name><surname>Willging</surname> <given-names>CE</given-names></string-name>, <string-name><surname>Quintero</surname> <given-names>G</given-names></string-name>, <string-name><surname>Kalishman</surname> <given-names>S</given-names></string-name>, <string-name><surname>Sussman</surname> <given-names>AL</given-names></string-name>, <string-name><surname>Freeman</surname> <given-names>WL</given-names></string-name></person-group>. <article-title>Ethics of health research in communities: perspectives from the southwestern United States</article-title>. <source>Ann Fam Med</source> <year>2010</year>;<volume>8</volume>(<issue>5</issue>):<fpage>433</fpage>-<lpage>439</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Deschenes</surname> <given-names>M</given-names></string-name>, <string-name><surname>Cardinal</surname> <given-names>G</given-names></string-name>, <string-name><surname>Knoppers</surname> <given-names>BM</given-names></string-name>, <string-name><surname>Glass</surname> <given-names>KC</given-names></string-name></person-group>. <article-title>Human genetic research, DNA banking and consent: a question of &#x2018;form&#x2019;?</article-title> <source>Clin Genet</source> <year>2001</year>;<volume>59</volume>(<issue>4</issue>):<fpage>221</fpage>-<lpage>239</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Simon</surname> <given-names>C</given-names></string-name>, <string-name><surname>Mosavel</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Community members as recruiters of human subjects: ethical considerations</article-title>. <source>Am J Bioeth</source> <year>2010</year>;<volume>10</volume>(<issue>3</issue>):<fpage>3</fpage>-<lpage>11</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fong</surname> <given-names>M</given-names></string-name>, <string-name><surname>Braun</surname> <given-names>KL</given-names></string-name>, <string-name><surname>Chang</surname> <given-names>RM</given-names></string-name></person-group>. <article-title>Native Hawaiian preferences for informed consent and disclosure of results from genetic research</article-title>. <source>J Cancer Educ</source> <year>2006</year>;<volume>21</volume>(<supplement>1 Suppl</supplement>):<fpage>S47</fpage>-<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bowekaty</surname> <given-names>MB</given-names></string-name>, <string-name><surname>Davis</surname> <given-names>DS</given-names></string-name></person-group>. <article-title>Cultural issues in genetic research with American Indian and Alaskan Native people</article-title>. <source>IRB</source> <year>2003</year>;<volume>25</volume>(<issue>4</issue>):<fpage>12</fpage>-<lpage>15</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mello</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Wolf</surname> <given-names>LE</given-names></string-name></person-group>. <article-title>The Havasupai Indian tribe case--lessons for research involving stored biologic samples</article-title>. <source>N Engl J Med</source> <volume>363</volume>(<issue>3</issue>):<fpage>204</fpage>-<lpage>207</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hoeyer</surname> <given-names>K</given-names></string-name>, <string-name><surname>Olofsson</surname> <given-names>BO</given-names></string-name>, <string-name><surname>Mj&#x00F6;rndal</surname> <given-names>T</given-names></string-name>, <string-name><surname>Lyn&#x00F6;e</surname> <given-names>N</given-names></string-name></person-group>. <article-title>The ethics of research using biobanks: reason to question the importance attributed to informed consent</article-title>. <source>Arch Intern Med</source> <year>2005</year>;<volume>165</volume>(<issue>1</issue>):<fpage>97</fpage>-<lpage>100</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hoeyer</surname> <given-names>K</given-names></string-name>, <string-name><surname>Olofsson</surname> <given-names>BO</given-names></string-name>, <string-name><surname>Mjorndal</surname> <given-names>T</given-names></string-name>, <string-name><surname>Lynoe</surname> <given-names>N</given-names></string-name></person-group>. <article-title>Informed consent and biobanks: a population-based study of attitudes towards tissue donation for genetic research</article-title>. <source>Scand J Public Health</source> <year>2004</year>;<volume>32</volume>(<issue>3</issue>):<fpage>224</fpage>-<lpage>229</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Boyer</surname> <given-names>BB</given-names></string-name>, <string-name><surname>Mohatt</surname> <given-names>GV</given-names></string-name>, <string-name><surname>Pasker</surname> <given-names>RL</given-names></string-name>, <string-name><surname>Drew</surname> <given-names>EM</given-names></string-name>, <string-name><surname>McGlone</surname> <given-names>KK</given-names></string-name></person-group>. <article-title>Sharing results from complex disease genetics studies: a community based participatory research approach</article-title>. <source>Int J Circumpolar Health</source> <year>2007</year>;<volume>66</volume>(<issue>1</issue>):<fpage>19</fpage>-<lpage>30</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

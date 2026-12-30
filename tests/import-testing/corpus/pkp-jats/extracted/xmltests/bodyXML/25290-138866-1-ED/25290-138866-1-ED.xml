@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">25290-138866-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Update to <italic>An evaluation of ICD-11 PTSD and complex PTSD criteria in a sample of adult survivors of childhood institutional abuse</italic> by Knefel &#x0026; Lueger-Schuster (2013): A latent profile analysis.</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Background: The WHO International Classification of Diseases, 11th version (ICD-11), has proposed a trauma-related diagnosis of complex posttraumatic stress disorder (CPTSD) separate and distinct from posttraumatic stress disorder (PTSD).</p>
+<p>Objective: To determine whether the symptoms endorsed by individuals who had experienced childhood institutional abuse form classes that are consistent with diagnostic criteria for ICD-11 CPTSD as distinct from PTSD.</p>
+<p>Methods: A latent profile analysis (LPA) was conducted on 229 adult survivors of institutional abuse using the Brief Symptom Inventory (BSI) and the PTSD Checklist - Civilian Version (PCL-C) to assess current psychopathological symptoms.</p>
+<p>Results: The LPA revealed four classes of individuals: (<xref ref-type="bibr" rid="cit0001">1</xref>) a class with elevated symptoms of CPTSD (PTSD symptoms and disturbances in self-organization); (<xref ref-type="bibr" rid="cit0002">2</xref>) a class with elevated symptoms of PTSD and low disturbances in self-organization; (<xref ref-type="bibr" rid="cit0003">3</xref>) a class with elevated disturbances in self-organization symptoms and some elevated PTSD symptoms; and (<xref ref-type="bibr" rid="cit0004">4</xref>) a class with low symptoms.</p>
+<p>Conclusion: The results support the proposal that there is another trauma-related diagnosis besides PTSD, termed CPTSD. This disorder can be understood as a conceptually discrete consequence of the experience of a traumatic event. In addition, there seems to be a group of persons that do not fulfill the criteria for a trauma-related disorder but yet suffer from psychopathological symptoms.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>Complex PTSD</kwd>
+<kwd>posttraumatic stress disorder</kwd>
+<kwd>institutional abuse</kwd>
+<kwd>WHO</kwd>
+<kwd>ICD-11</kwd>
+<kwd>latent profile analysis</kwd>
+<kwd>childhood abuse</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="3"/>
+<ref-count count="14"/>
+<page-count count="9"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The World Health Organization (WHO) is in the process of revising the International Classification of Diseases for its 11<sup>th</sup> edition (ICD-11). Proposals for mental disorders specifically associated with stress have been published by the associated working group (Maercker et al., <xref ref-type="bibr" rid="cit0003">2013</xref>). The proposals include a new diagnosis termed complex posttraumatic stress disorder (CPTSD) in addition to and distinct from posttraumatic stress disorder (PTSD). The working group defines CPTSD as an extensive reaction typically arising from severe and prolonged stressors such as repeated child sexual abuse, severe domestic violence, torture, or slavery (Maercker et al, <xref ref-type="bibr" rid="cit0003">2013</xref>). In addition to the PTSD symptoms, CPTSD is comprised of disturbances in the domains of affect, self-concept and relational functioning (Maercker et al., <xref ref-type="bibr" rid="cit0003">2013</xref>). The WHO working group process and decision making was guided by the principle of clinical utility and proposed the distinction between PTSD and CPTSD as consistent with this notion (see Cloitre, Garvert, Brewin, Bryant, &#x0026; Maercker, <xref ref-type="bibr" rid="cit0003">2013</xref>). Empirical evaluation of the proposed symptom clusters for PTSD and for CPTSD have demonstrated good internal consistency and construct validity (Cloitre et al, <xref ref-type="bibr" rid="cit0003">2013</xref>; Elklit, Hyland, &#x0026; Shevlin, <xref ref-type="bibr" rid="cit0006">2014</xref>; Knefel &#x0026; Lueger-Schuster, <xref ref-type="bibr" rid="cit0008">2013</xref>).</p>
+<p>The confirmatory factor analysis performed by Knefel and Lueger-Schuster (<xref ref-type="bibr" rid="cit0008">2013</xref>) supported the construct validity of Complex PTSD. We wished to extend that investigation by conducting latent profile analyses (LPA) to assess whether the sample participants would fall into distinct classes consistent with the proposed PTSD and CPTSD and thus determine whether the class distinctions found in the above studies (Cloitre et al., <xref ref-type="bibr" rid="cit0003">2013</xref>, Elklit, Hyland &#x0026; Shevlin, <xref ref-type="bibr" rid="cit0006">2014</xref>) would replicate in this predominantly male sample of adult survivors of childhood institutional abuse. Individuals in the sample experienced maltreatment in institutional settings, defined as an inappropriate use of power and authority, including the potential to harm a child&#x2019;s well-being and development (Wolfe, Jaffe, Jette, &#x0026; Poisson, <xref ref-type="bibr" rid="cit0013">2003</xref>) over a longer period of time. Maltreatment included physical, sexual, and emotional abuse (Knefel &#x0026; Lueger-Schuster, <xref ref-type="bibr" rid="cit0008">2013</xref>). We expected to identify three different groups of individuals: (<xref ref-type="bibr" rid="cit0001">1</xref>) a group with elevated PTSD symptoms and affect, self-concept, and interpersonal symptoms (disturbances in self-organization), consistent with the CPTSD diagnosis, (<xref ref-type="bibr" rid="cit0002">2</xref>) a group with elevated PTSD symptoms but low level of symptoms related to self-organization, consistent with the ICD-11 PTSD diagnosis, and (<xref ref-type="bibr" rid="cit0003">3</xref>) a group with no elevation in trauma-specific symptoms. We then compared the observed classes regarding differences in severity of symptoms as well as differences in the proportion of individuals meeting the ICD-11 CPTSD and PTSD diagnoses across the classes.</p>
+</sec>
+<sec id="s0002">
+<title>Method</title>
+<sec id="s0002-0001">
+<title>Participants and Procedure.</title>
+<p>Participants of this study were the same as in Knefel and Lueger-Schuster (<xref ref-type="bibr" rid="cit0008">2013</xref>). All (n&#x003D;229) were adult survivors of childhood institutional abuse within the Catholic Church and within a federal organization for foster children. The age ranged from 24 to 80 years, the mean age of the sample was 55.8 years (SD &#x003D; 9.8), 177 individuals were men (77.3&#x0025;) and 52 women (22.7&#x0025;). The civil status of the sample was representative for the Austrian population, with the majority being married/cohabited (Knefel &#x0026; Lueger-Schuster, <xref ref-type="bibr" rid="cit0008">2013</xref>; Lueger-Schuster et al., <xref ref-type="bibr" rid="cit0008">2013</xref>). All were Caucasians without any migrant background.</p>
+<p>All participants experienced at least one type of childhood institutional abuse (physical abuse, sexual abuse, emotional abuse), whereas 86.9 percent experienced at least two types of violence (see Knefel &#x0026; Lueger-Schuster, <xref ref-type="bibr" rid="cit0008">2013</xref> for details).</p>
+</sec>
+<sec id="s0002-0002">
+<title>Measures.</title>
+<p>We used items from two measures to assess psychopathological symptoms: the Posttraumatic Stress Disorder Checklist - Civilian Version (PCL-C; Weathers, Litz, Herman, Huska, &#x0026; Keane, <xref ref-type="bibr" rid="cit0012">1991</xref>) and the Brief Symptom Inventory (BSI; Derogatis &#x0026; Melisaratos, <xref ref-type="bibr" rid="cit0004">1983</xref>). The specific items to assess PTSD and CPTSD symptoms were selected according to the proposed criteria (Cloitre et al., <xref ref-type="bibr" rid="cit0003">2013</xref>; Maercker et al., <xref ref-type="bibr" rid="cit0003">2013</xref>), resulting in a total of twelve items, seven from the PCL-C and five from the BSI (see Knefel &#x0026; Lueger-Schuster, <xref ref-type="bibr" rid="cit0008">2013</xref>). The PCL-C assesses 17 PTSD symptoms on a five-point Likert scale (1 &#x003D; &#x201C;none&#x201D; to 5 &#x003D; &#x201C;very&#x201D;). The BSI is a 53-item self-report psychological symptom inventory with nine primary symptom dimensions where symptom distress is similarly rated on a five-point Likert scale (0 &#x003D; &#x201C;not at all&#x201D; to 4 &#x003D; &#x201C;extremely&#x201D;).</p>
+<p>Both measures have proved good psychometric properties (Weathers et al., <xref ref-type="bibr" rid="cit0012">1991</xref>; Derogatis &#x0026; Melisaratos, <xref ref-type="bibr" rid="cit0004">1983</xref>). To compute the ICD-11 diagnoses, which required that the presence of symptoms be categorically defined, we used cut-off points in the PCL-C and BSI that referenced the same symptom level of distress in both questionnaires (2 &#x003D; &#x201C;moderately&#x201D; for the PCL-C and 3 &#x003D; &#x201C;moderately&#x201D; for the BSI) for the items relevant to the diagnoses.</p>
+</sec>
+<sec id="s0002-0003">
+<title>Statistical analyses.</title>
+<p>Latent profile analysis. In order to determine the optimal number of classes in this study population the Lo-Mendell-Rubin adjusted likelihood ratio test (LMR-A), the bootstrap likelihood ratio test (BLRT), and the Bayesian Information Criterion (BIC) were used. In a simulation study, the BLRT was the most consistent indicator of classes, and among the information criterions examined, the BIC performed the best (Nylund et al, <xref ref-type="bibr" rid="cit0011">2007</xref>). The general practice of LPA is to test the fit of a two-class model and systematically increase the number of classes until adding more classes is no longer warranted. The LMR-A and the BLRT compare the fit of the specified class solution to models with one less class. A p-value &#x003C; .05 suggests that the specified model provides a better fit to the data relative to the model with one less class. The BIC provides information about model fit with lower relative values indicating improved model fit. A total of 12 items (standardized) were used in the LPA and gender was included as a covariate. A total of 12 items were used for CPTSD which included 6 ICD-11 PTSD items and 6 items for the disturbances in self-organization unique to Complex PTSD (see Cloitre et al., <xref ref-type="bibr" rid="cit0003">2013</xref>; Maercker et al., <xref ref-type="bibr" rid="cit0003">2013</xref>). The ICD-11 PTSD diagnosis was comprised only of the six ICD-11 PTSD items used in the CPTSD analysis.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p><italic>Latent profile analysis</italic>.</p>
+<p>The two- and three-class models yielded a significant LMR-A and BLRT result at p &#x003C; .05. The four-class model yielded a significant BLRT result at p &#x003C; .05, but not a significant LMR-A result at p &#x003E; .05. A five-class model was examined, but the best log-likelihood value was not replicated and it was not considered for the final model as the p-value may not be trustworthy due to local maxima. Although the four-class model did not have a significant LMR-A result, it did have a significant BLRT result and also had the lowest BIC value of all models examined; therefore, it was selected over the other models examined. The fit indices of the different class models can be seen in <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Latent Class Models and Fit Indices.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Model</th>
+<th align="center">Log-likelihood</th>
+<th align="center">BIC</th>
+<th align="center">Entropy</th>
+<th align="center">LMR-A</th>
+<th align="center">BLRT</th>
+</tr>
+<tr>
+<th align="center"></th>
+<th align="center"></th>
+<th align="center"></th>
+<th align="center"></th>
+<th align="center">p-value</th>
+<th align="center">p-value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">2 classes</td>
+<td align="center">-3399.874</td>
+<td align="center">7006.230</td>
+<td align="center">.932</td>
+<td align="center">&#x003C;.0001</td>
+<td align="center">&#x003C;.0001</td>
+</tr>
+<tr>
+<td align="center">3 classes</td>
+<td align="center">-3305.687</td>
+<td align="center">6893.928</td>
+<td align="center">.884</td>
+<td align="center">.0135</td>
+<td align="center">&#x003C;.0001</td>
+</tr>
+<tr>
+<td align="center">4 classes</td>
+<td align="center">-3257.731</td>
+<td align="center">6874.088</td>
+<td align="center">.901</td>
+<td align="center">.5351</td>
+<td align="center">&#x003C;.0001</td>
+</tr>
+<tr>
+<td align="center">5 classes</td>
+<td align="center">-3223.071</td>
+<td align="center">6880.840</td>
+<td align="center">.897</td>
+<td align="center">.7018</td>
+<td align="center">&#x003C;.0001&#x002A;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p><italic>Note</italic>. BIC, Bayesian information criterion; LMR-A, Lo-Mendell-Rubin adjusted likelihood ratio test; BLRT, bootstrap likelihood ratio test.</p>
+<p>&#x002A; the best log-likelihood value was not replicated in 26 out of 50 bootstrap draws. The <italic>p</italic>-value may not be trustworthy due to local maxima.</p>
+<p>The four classes were compared on the 12 standardized items of symptom severity that were used in the LPA in order to provide descriptive labels for each class. Class 1 was labelled as Complex PTSD or &#x201C;CPTSD&#x201D; as this class had higher levels of symptom severity across the PTSD and disturbances in self-organization when compared to the other classes. Class 2 was labelled as &#x201C;PTSD&#x201D; as this class had elevated symptom severity on the PTSD symptoms, but relatively low symptom severity on disturbances in self-organization. Class 3 was labelled as Disturbances in Self-Organization or &#x201C;DSO&#x201D; as this class had relatively low symptom severity on the PTSD symptoms but somewhat elevated disturbances in self-organization. Finally, Class 4 was labelled as &#x201C;Low Symptoms&#x201D; as this class had relatively low symptom severity on all the symptoms across all domains. The mean standardized values of the items by class are shown in <xref ref-type="fig" rid="f0001">Figure 1</xref>.</p>
+<fig id="f0001"><label>Figure 1.</label>
+<caption><title>Standardized symptom severity profile by class.</title></caption>
+<graphic xlink:href="25290-138866-1-ED_F0001.jpg"/>
+</fig>
+<p>The average probability of latent profile membership in the four-class model was acceptable: .975 for the CPTSD class, .918 for the PTSD class, .927 for the DSO class, and .958 for the Low Symptoms class, which implies acceptable discrimination between the classes. An acceptable entropy value probability of .901 lends support to this result by suggesting adequate class separation. Overall, 20.1&#x0025; (<italic>n</italic> &#x003D; 46) of participants were classified into the CPTSD class, 17.5&#x0025; (<italic>n</italic> &#x003D; 40) into the PTSD class, 19.2&#x0025; (<italic>n</italic> &#x003D; 44) into the DSO class, and 43.2&#x0025; (<italic>n</italic> &#x003D; 99) into the Low Symptoms class. Interestingly, a gender effect was found between the classes. Females had significantly higher odds of being in the CPTSD class (OR &#x003D; 3.630, <italic>p</italic> &#x003C; .001) than males, and females had significantly lower odds of being in the Low Symptoms class (OR &#x003D; 0.399, <italic>p</italic> &#x003D; .008) than males. There was not a significant gender effect in the PTSD nor in the DSO classes.</p>
+<sec id="s0003-0001">
+<title>ICD-11 Diagnoses by Class</title>
+<p>We identified the proportion of individuals across the four classes that met the proposed ICD-11 PTSD criteria and the CPTSD criteria. There was a distinct overlap between the diagnoses and the corresponding classes. Most individuals with a PTSD diagnosis were in the PTSD class (59.0&#x0025;), and most individuals with a CPTSD diagnosis were in the CPTSD class (75.5&#x0025;). Only three individuals allocated to the Low Symptoms class had PTSD. However, there was a substantial minority of individuals in the DSO class who met either the CPTSD (22.4&#x0025;) or PTSD (17.9&#x0025;) diagnosis. We also assessed two types of subthreshold CPTSD (Knefel &#x0026; Lueger-Schuster, <xref ref-type="bibr" rid="cit0008">2013</xref>). The proportion of individuals with the subthreshold variants in the CPTSD and PTSD class did not change much. However, 23.6&#x0025; of subthreshold1 CPTSD and 32.3&#x0025; of the subthreshold2 CPTSD group fell into the DSO class (<xref ref-type="table" rid="t0002">table 2</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<table>
+<thead>
+<tr>
+<th colspan="6" align="center">Classes</th>
+</tr>
+<tr>
+<th align="center">Diagnoses</th>
+<th align="center">CPTSD Class 1</th>
+<th align="center">PTSD Class 2</th>
+<th align="center">DSO Class 3</th>
+<th align="center">Low Symptoms Class 4</th>
+<th align="center">Sign. Test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">N (%) of sample with ICD-11 PTSD (n=39)</td>
+<td align="center">6 (15.4)</td>
+<td align="center">23 (59.0)</td>
+<td align="center">7 (17.9)</td>
+<td align="center">3 (7.7)</td>
+<td align="center">p&#x003C;.001</td>
+<td align="center">2&#x003E;1,3,4</td>
+</tr>
+<tr>
+<td align="center">N (%) of sample with ICD-11 CPTSD (n=49)</td>
+<td align="center">37 (75.5)</td>
+<td align="center">1 (2.0)</td>
+<td align="center">11 (22.4)</td>
+<td align="center">0 (0.0)</td>
+<td align="center">p&#x003C;.001</td>
+<td align="center">1&#x003E;2,3,4</td>
+</tr>
+<tr>
+<td align="center">N (%) of sample with ICD-11 sub1CPTSDa (n=55)</td>
+<td align="center">40 (72.7)</td>
+<td align="center">2 (3.6)</td>
+<td align="center">13 (23.6)</td>
+<td align="center">0 (0.0)</td>
+<td align="center">p&#x003C;.001</td>
+<td align="center">1&#x003E;2,3,4</td>
+</tr>
+<tr>
+<td align="center">N (%) of sample with ICD-11 sub2CPTSDb (n=62)</td>
+<td align="center">40 (64.5)</td>
+<td align="center">2 (3.2)</td>
+<td align="center">20 (32.3)</td>
+<td align="center">0 (0.0)</td>
+<td align="center">p&#x003C;.001</td>
+<td align="center">1&#x003E;2,3,4</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p><sup>a</sup>sub1CPTSD consists of at least one re-experiencing and either one avoidance or sense of threat symptom with no changes in the proposed additional symptoms for CPTSD; <sup>b</sup>sub2CPTSD consists of at least any two PTSD criteria, with no changes in the proposed additional symptoms for CPTSD.</p>
+<p>Symptom level differences across the classes were also assessed. The mean sums of the reported symptoms are given in <xref ref-type="table" rid="t0003">Table 3</xref> for all four classes. As expected, the low symptoms class has the lowest sums in all dimensions. In contrast, individuals in the CPTSD class report the highest values in all dimensions. The DSO class was significantly lower on all symptoms relative to the CPTSD class. However when compared to the PTSD class, the DSO class was not significantly different in severity of sense of threat symptoms and was significantly higher on self-organization disturbances, specifically affect regulation and negative self-concept.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Symptom characteristics of the four classes</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Characteristics</th>
+<th align="center">CPTSD Class 1</th>
+<th align="center">PTSD Class 2</th>
+<th align="center">DSO Class 3</th>
+<th align="center">Low Symptom Class 4</th>
+<th align="center">Sign. Test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">PTSD</td>
+<td align="center">18.02 (2.77)</td>
+<td align="center">12.58 (2.81)</td>
+<td align="center">8.90 (3.55)</td>
+<td align="center">3.47 (2.53)</td>
+<td align="center">p&#x003C;0.001</td>
+<td align="center">1&#x003E;2&#x003E;3&#x003E;4</td>
+</tr>
+<tr>
+<td align="center">&#x00A0;&#x00A0;Re-experiencing</td>
+<td align="center">6.09 (1.34)</td>
+<td align="center">4.38 (1.58)</td>
+<td align="center">2.93 (1.90)</td>
+<td align="center">0.91 (1.19)</td>
+<td align="center">p&#x003C;0.001</td>
+<td align="center">1&#x003E;2&#x003E;3&#x003E;4</td>
+</tr>
+<tr>
+<td align="center">&#x00A0;&#x00A0;Avoidance</td>
+<td align="center">6.11 (1.37)</td>
+<td align="center">4.70 (1.94)</td>
+<td align="center">2.52 (1.74)</td>
+<td align="center">1.44 (1.69)</td>
+<td align="center">p&#x003C;0.001</td>
+<td align="center">1&#x003E;2&#x003E;3&#x003E;4</td>
+</tr>
+<tr>
+<td align="center">&#x00A0;&#x00A0;Sense of Threat</td>
+<td align="center">5.87 (1.66)</td>
+<td align="center">3.50 (1.87)</td>
+<td align="center">3.52 (1.98)</td>
+<td align="center">1.12 (1.39)</td>
+<td align="center">p&#x003C;0.001</td>
+<td align="center">1&#x003E;2,3&#x003E;4</td>
+</tr>
+<tr>
+<td align="center">Self-organization</td>
+<td align="center">17.09 (3.42)</td>
+<td align="center">7.78 (2.94)</td>
+<td align="center">12.69 (3.04)</td>
+<td align="center">3.65 (2.97)</td>
+<td align="center">p&#x003C;0.001</td>
+<td align="center">1&#x003E;3&#x003E;2&#x003E;4</td>
+</tr>
+<tr>
+<td align="center">&#x00A0;&#x00A0;Affect dysregulation</td>
+<td align="center">5.70 (2.03)</td>
+<td align="center">3.50 (1.80)</td>
+<td align="center">4.58 (2.28)</td>
+<td align="center">1.57 (1.57)</td>
+<td align="center">p&#x003C;0.001</td>
+<td align="center">1&#x003E;3&#x003E;2&#x003E;4</td>
+</tr>
+<tr>
+<td align="center">&#x00A0;&#x00A0;Negative Self-concept</td>
+<td align="center">5.36 (1.72)</td>
+<td align="center">1.28 (1.21)</td>
+<td align="center">4.28 (1.26)</td>
+<td align="center">0.82 (1.20)</td>
+<td align="center">p&#x003C;0.001</td>
+<td align="center">1&#x003E;3&#x003E;2,4</td>
+</tr>
+<tr>
+<td align="center">&#x00A0;&#x00A0;Interpersonal problems</td>
+<td align="center">6.07 (1.53)</td>
+<td align="center">2.95 (1.69)</td>
+<td align="center">3.77 (2.01)</td>
+<td align="center">1.26 (1.43)</td>
+<td align="center">p&#x003C;0.001</td>
+<td align="center">1&#x003E;2,3&#x003E;4</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>In the present paper we tested whether the distinction between PTSD and CPTSD as defined by the WHO working group (Maercker et al., <xref ref-type="bibr" rid="cit0003">2013</xref>) could be observed in a sample of adult survivors of childhood institutional abuse. The results from the LPA support the proposed concept of two distinct diagnoses and our hypotheses that three classes would emerge (PTSD, CPTSD, and Low Symptoms). In addition, gender differences were observed where women had significantly higher odds of being in the CPTSD class, and lower odds of being in the Low Symptoms class. The frequently reported gender differences in PTSD rates (e.g. Tolin &#x0026; Foa, <xref ref-type="bibr" rid="cit0005">2006</xref>) might be attributable to women&#x2019;s higher likelihood of CPTSD rather than simple PTSD.</p>
+<p>It should be noted, however that a four class model was the best fit to the data. In addition to the expected three classes, we found a fourth class. Individuals in this class, which we have labelled the &#x201C;Disturbances in Self-Organization&#x201D; class reported elevated symptoms of affect, self-concept, and interpersonal problems as well as having disturbing dreams and being jumpy or easily startled. We have considered two possibilities. First, we considered that the third class might represent individuals with a distinct class of subthreshold CPTSD. However, as presented in <xref ref-type="table" rid="t0002">Table 2</xref>, the proportion of participants with the sub1CPTSD and sub2CPTSD were not particularly high in the DSO class (23.6&#x0025; and 32.6&#x0025; respectively), with most individuals who had subthreshold CPTSD still found to fit best as member of the CPTSD class (72.7&#x0025; and 64.5&#x0025;, respectively). A second possibility is that this group may be characterized by other axis I and/or axis II disorders. It has been demonstrated that traumatic events during childhood are associated with personality disorders (Bierer et al., <xref ref-type="bibr" rid="cit0002">2003</xref>), especially with borderline personality disorder (Bandelow et al., <xref ref-type="bibr" rid="cit0001">2005</xref>; Yen et al., <xref ref-type="bibr" rid="cit0014">2002</xref>) as well as axis I disorders (Galatzer-Levy, Nickerson, Litz, Marmar, 2013). In addition, given the specific symptom profile of these individuals (elevated sense of threat and some level of DSO), anxiety and fear disorders might describe them adequately. However, future research is necessary which includes larger and more varied samples and in which axis I and axis II disorders are assessed.</p>
+<p>This brief communication reports on the replication of the ICD-11 distinction of PTSD and CPTSD in a fairly specific population, a predominantly male population who experienced institutional abuse. These finding contribute to the growing evidence of the distinction between PTSD and CPTSD in a variety of samples. In addition, investigation of institutional abuse is of growing importance and systematic characterization of individuals with this type of childhood trauma is important. Lastly, we identified a fourth class of individuals and ruled out that they represented variations of PTSD or CPTSD, suggesting an as yet uncharacterized group of individuals who may be suffering from post-traumatic consequences that represent a mix of other disorders.</p>
+<p>Given the growing evidence for CPTSD, next steps require a comparison of the extent to which ICD-11 CPTSD patient populations overlap with DSM-5 populations, particularly those with the dissociative subtype. It will also be important to assess the presence of other disorders in future studies.</p>
+<sec id="s0004-0001">
+<title>Limitations</title>
+<p>We did not use CPTSD specific instruments. It is unknown how well the BSI symptom items reflect affect dysregulation and negative self-concept. The ICD-11 diagnoses also require functional impairment, which we did not measure.</p>
+</sec>
+<sec id="s0004-0002">
+<title>Conclusions</title>
+<p>We replicated findings identifying two distinct classes of individuals with symptom profiles consistent with the proposed ICD-11 PTSD and CPTSD diagnoses among men and women who experienced childhood institutional abuse.</p>
+</sec>
+</sec>
+</body><back>
+<ack><title>Acknowledgements</title>
+<p>The authors thank Asisa Butollo, Tobias Gl&#x00FC;ck, Reinhold Jagsch, Viktoria Kantor, Yvonne Moy, and Dina Weindl for their invaluable collaboration in this research.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bandelow</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>Krause</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Wedekind</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Broocks</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Hajak</surname>, <given-names>G.</given-names></string-name>, &#x0026; <string-name><surname>R&#x00FC;ther</surname>, <given-names>E</given-names></string-name></person-group>. (<year>2005</year>). <article-title>Early traumatic life events, parental attitudes, family history, and birth risk factors in patients with borderline personality disorder and healthy controls</article-title>. <source><italic>Psychiatry Research</italic></source>, <volume>134</volume>, <fpage>169</fpage>-<lpage>179</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bierer</surname>, <given-names>L. M.</given-names></string-name>, <string-name><surname>Yehuda</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Schmeidler</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Mitropoulou</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>New</surname>, <given-names>A. S.</given-names></string-name>, <string-name><surname>Silverman</surname>, <given-names>J. M.</given-names></string-name>, &#x0026; <string-name><surname>Siever</surname>, <given-names>L. J</given-names></string-name></person-group>. (<year>2003</year>). <article-title>Abuse and neglect in childhood: relationship to personality disorder diagnoses</article-title>. <source><italic>CNS spectrums</italic></source>, <volume>8</volume>, <fpage>737</fpage>-<lpage>740</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cloitre</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Garvert</surname>, <given-names>D. W.</given-names></string-name>, <string-name><surname>Brewin</surname>, <given-names>C. R.</given-names></string-name>, <string-name><surname>Bryant</surname>, <given-names>R. A.</given-names></string-name>, &#x0026; <string-name><surname>Maercker</surname>, <given-names>A</given-names></string-name></person-group>. (<year>2013</year>). <article-title>Evidence for proposed ICD-11 PTSD and complex PTSD: A latent profile analysis</article-title>. <source><italic>European Journal of Psychotraumatology</italic></source>, <volume>4</volume>. <comment>doi</comment>: <pub-id pub-id-type="doi">10.3402/ejpt.v4i0.20706</pub-id>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Derogatis</surname>, <given-names>L. R.</given-names></string-name>, &#x0026; <string-name><surname>Melisaratos</surname>, <given-names>N</given-names></string-name></person-group>. (<year>1983</year>). <article-title>The brief symptom inventory: An introductory report</article-title>. <source>Psychological Medicine</source>, <volume>3</volume>, <fpage>595</fpage>-<lpage>605</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tolin</surname>, <given-names>D. F.</given-names></string-name>, &#x0026; <string-name><surname>Foa</surname>, <given-names>E. B</given-names></string-name></person-group>. (<year>2006</year>). <article-title>Sex differences in trauma and posttraumatic stress disorder: A quantitative review of 25 years of research</article-title>. <source><italic>Psychological Bulletin</italic></source>, <volume>132</volume>, <fpage>959</fpage>-<lpage>992</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Elklit</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Hyland</surname>, <given-names>P.</given-names></string-name>, &#x0026; <string-name><surname>Shevlin</surname>, <given-names>M</given-names></string-name></person-group>. (<year>2014</year>). <article-title>Evidence of symptom profiles consistent with posttraumatic stress disorder and complex posttraumatic stress disorder in different trauma samples</article-title>. <source><italic>European Journal of Psychotraumatology</italic></source>, <volume>5</volume>. <comment>doi</comment>:<pub-id pub-id-type="doi">10.3402/ejpt.v5.24221</pub-id></mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Galatzer&#x2010;Levy</surname>, <given-names>I. R.</given-names></string-name>, <string-name><surname>Nickerson</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Litz</surname>, <given-names>B. T.</given-names></string-name>, &#x0026; <string-name><surname>Marmar</surname>, <given-names>C. R</given-names></string-name></person-group>. (<year>2013</year>). <article-title>Patterns of lifetime PTSD comorbidity: a latent class analysis</article-title>. <source><italic>Depression and Anxiety</italic></source>, <volume>30</volume>, <fpage>489</fpage>-<lpage>496</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Knefel</surname>, <given-names>M.</given-names></string-name>, &#x0026; <string-name><surname>Lueger-Schuster</surname>, <given-names>B</given-names></string-name></person-group>. (<year>2013</year>). <article-title>An evaluation of ICD-11 PTSD and complex PTSD criteria in a sample of adult survivors of childhood institutional abuse</article-title>. <source>European Journal of Psychotraumatology</source>, <volume>4</volume>. <comment>doi</comment>: <pub-id pub-id-type="doi">10.3402/ejpt.v4i0.22608</pub-id></mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lueger-Schuster</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>Kantor</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>Weindl</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Knefel</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Moy</surname>, <given-names>Y.</given-names></string-name>, <string-name><surname>Butollo</surname>, <given-names>A.</given-names></string-name>, &#x2026; <string-name><surname>Gl&#x00FC;ck</surname>, <given-names>T</given-names></string-name></person-group>. (<year>2013</year>). <article-title>Institutional abuse of children in the Austrian Catholic Church: Types of abuse and impact on adult survivors&#x2019; current mental health</article-title>. <source><italic>Child Abuse &#x0026; Neglect</italic></source>, <volume>38</volume>, <fpage>52</fpage>&#x2013;<lpage>64</lpage>. <comment>doi</comment>:<pub-id pub-id-type="doi">10.1016/j.chiabu.2013.07.013</pub-id></mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Maercker</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Brewin</surname>, <given-names>C. R.</given-names></string-name>, <string-name><surname>Bryant</surname>, <given-names>R. A.</given-names></string-name>, <string-name><surname>Cloitre</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Ommeren</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Jones</surname>, <given-names>L. M.</given-names></string-name>, &#x2026; <string-name><surname>Reed</surname>, <given-names>G. M</given-names></string-name></person-group>. (<year>2013</year>). <article-title>Diagnosis and classification of disorders specifically associated with stress: proposals for ICD&#x2010;11</article-title>. <source><italic>World Psychiatry</italic></source>, <volume>12</volume>, <fpage>198</fpage>-<lpage>206</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nylund</surname>, <given-names>K. L.</given-names></string-name>, <string-name><surname>Asparouhov</surname>, <given-names>T.</given-names></string-name>, &#x0026; <string-name><surname>Muthen</surname>, <given-names>B. O</given-names></string-name></person-group>. (<year>2007</year>). <article-title>Deciding on the number of classes in latent class analysis and growth mixture modeling: A monte carlo simulation study</article-title>. <source><italic>Structural Equation Modeling</italic></source>, <volume>14</volume>, <fpage>535</fpage>-<lpage>569</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Weathers</surname>, <given-names>F. W.</given-names></string-name>, <string-name><surname>Litz</surname>, <given-names>B. T.</given-names></string-name>, <string-name><surname>Herman</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Huska</surname>, <given-names>J.</given-names></string-name>, &#x0026; <string-name><surname>Keane</surname>, <given-names>T. M</given-names></string-name></person-group>. (<year>1991</year>). <source><italic>The PTSD Checklist&#x005F;Civilian Version (PCL-C</italic>)</source>. <publisher-loc>Boston, MA</publisher-loc>: <publisher-name>FW Weathers National Center for PTSD, Boston Veterans Affairs Medical Center</publisher-name>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wolfe</surname>, <given-names>D. A.</given-names></string-name>, <string-name><surname>Jaffe</surname>, <given-names>P. G.</given-names></string-name>, <string-name><surname>Jette</surname>, <given-names>J. L.</given-names></string-name>, &#x0026; <string-name><surname>Poisson</surname>, <given-names>S. E</given-names></string-name></person-group>. (<year>2003</year>). <article-title>The impact of child abuse in community institutions and organizations: Advancing professional and scientific understanding</article-title>. <source><italic>Clinical Psychology-Science and Practice</italic></source>, <volume>10</volume>, <fpage>179</fpage>&#x2013;<lpage>191</lpage>. <comment>dx.doi.org/10.1093/clipsy/bpg021</comment></mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yen</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Shea</surname>, <given-names>M. T.</given-names></string-name>, <string-name><surname>Battle</surname>, <given-names>C. L.</given-names></string-name>, <string-name><surname>Johnson</surname>, <given-names>D. M.</given-names></string-name>, <string-name><surname>Zlotnick</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Dolan-Sewell</surname>, <given-names>R.</given-names></string-name>, &#x2026; <string-name><surname>McGlashan</surname>, <given-names>T. H</given-names></string-name></person-group>. (<year>2002</year>). <article-title>Traumatic exposure and posttraumatic stress disorder in borderline, schizotypal, avoidant, and obsessive-compulsive personality disorders: findings from the collaborative longitudinal personality disorders study</article-title>. <source><italic>Journal of Nervous and Mental Disease</italic></source>, <volume>190</volume>, <fpage>510</fpage>-<lpage>518</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

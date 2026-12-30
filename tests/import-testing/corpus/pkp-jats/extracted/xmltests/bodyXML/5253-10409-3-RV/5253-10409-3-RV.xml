@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5253-10409-3-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Special Articles</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Avicenna&#x02019;s Concept Of Pain</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Osama</surname>
+<given-names initials="A.">Tashani</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Mark</surname>
+<given-names initials="I.J.">I. Johnson</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">Centre for Pain Research, Faculty of Health, Leeds Metropolitan University, UK, Leeds Pallium Research Group, Leeds, UK</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Dr Osama Tashani</bold> Research Fellow at The Centre for Pain Research Faculty of Health, Leeds Metropolitan University, Civic Quarter, Leeds, LS1 3HE, UK Email: <email>o.tashani@Leedsmet.ac.uk</email> Tel: +44(0) 113 2832600 ext. 23858</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2010-05-03"><day>03</day><month>05</month><year>2010</year></date>
+<date date-type="accepted" iso-8601-date="2010-06-29"><day>29</day><month>06</month><year>2010</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Ibn Sina (L; Avicenna, 980-1037) is a famous Muslim physician who wrote <italic>The Canon of Medicine.</italic> Pain-related writings within <italic>The Canon</italic> were identified and analysed and compared to Galen and Modern Pain theory. We found evidence in <italic>The Canon</italic> that Avicenna challenged Galen&#x2019;s concept of Pain. Galen insisted that injuries (&#x201C;breach of continuity&#x201D;) were the only cause of Pain. In contrast Avicenna suggested that the true cause of Pain was a change of the physical condition (&#x201C;temperament change&#x201D;) of the organ whether there was an injury present or not. Avicenna extended Galen&#x2019;s descriptions of 4 types of pain to 15 types of pain and used terminology that is remarkably similar to that used in the McGill Pain Questionnaire.</p>
+</abstract>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="18"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Ibn Sina was a famous Muslim philosopher and physician who was born in 980 at Bukhara (Uzbekistan) and died in 1037, at Hamadan (Iran) [<xref ref-type="bibr" rid="cit0001">1</xref>]. In the West, Ibn Sina is more commonly known by his Latin name Avicenna. Most of his works were written in Arabic as it was the language of science at that time. Two of his books achieved an international circulation and influence and were translated into Latin, handwritten and reprinted many times after his death. <italic>The Book of Healing</italic> was, principally, Avicenna&#x2019;s interpretation of Aristotelian Philosophy although it also included Chapters about metaphysics, psychology and other sciences. <italic>The Canon of Medicine</italic> was Avicenna&#x2019;s account of the sum of medical knowledge from the period in which he attempted to amalgamate the works of, the famous Greek physician, Galen of Pergamum (129-200 AD) with known eastern medical practises, especially the work of Al-Razi (Rhazes (835-925)) in Kitab Al-Hawi (The Continens). Avicenna also added his own contributions in what became the reference of medicine for almost 6 centuries.</p>
+<p>The Latin translation of <italic>The Canon</italic> was a major part of the syllabus at many European universities until late 16<sup>th</sup> century, including Montpellier, Leipzig, T&#x00FC;bingen, Vienna and Frankfurt-on-Oder [<xref ref-type="bibr" rid="cit0002">2</xref>]. The general rule was &#x201C;a good doctor must be a good Avicennist&#x201D; [<xref ref-type="bibr" rid="cit0003">3</xref>]. When <italic>The Canon</italic> fell out of favour it was burned in Basel by Paracelsus (1493-1541) as an objection to the Avicenna doctrine [<xref ref-type="bibr" rid="cit0004">4</xref>].</p>
+<p>Avicenna is held in esteem for many pioneering descriptions, including surgical procedures and diseases such as diabetes, although nowadays much of his work is studied for historical interest [<xref ref-type="bibr" rid="cit0005">5</xref>] [<xref ref-type="bibr" rid="cit0006">6</xref>] [<xref ref-type="bibr" rid="cit0007">7</xref>]. Interestingly, few modern day scholars have explored Avicenna&#x2019;s understanding of sensation and pain. In the 1993 textbook <italic>The History of Pain,</italic> Rey highlighted an absence of research into pain from Avicenna&#x2019;s era [8]. However, only one page within this 409 page book was devoted to Avicenna&#x2019;s work. The aim here is to present and analyse Avicenna&#x2019;s writing on Pain using an original Arabic manuscript of The <italic>Canon</italic> which was printed in Rome in the 16<sup>th</sup> century [<xref ref-type="bibr" rid="cit0009">9</xref>]</p>
+</sec>
+<sec id="s0002">
+<title>Avicenna&#x2019;s description of Pain within <italic>The Canon</italic></title>
+<p><bold>Kit*ab al-Q*an*un f*i al-.-tibb</bold> is the Arabic for <italic>The Canon of Medicine</italic> and it is usually abbreviated to <italic>The Canon.</italic> It consists of five books (volumes). Each book is subdivided into the modern equivalents of: Parts, Chapters, Sub-Chapters and Sections. The first volume is &#x201C;The General Principles of Medicine&#x201D;. After a definition of medicine and how it should be studied, the book describes anatomy, the nature of health and disease and principles of treatment. A general description of pain and its treatment is found in this first volume. The second volume, &#x201C;Single Medicines&#x201D; explains pharmacy and principles of scientific investigation of the effect of medicines. The third and the fourth volumes are &#x201C;Diseases of Individual Organs&#x201D; and &#x201C;General Diseases&#x201D;, respectively in which Avicenna lists and describes diseases and fevers, surgical procedures, diagnostic criteria and treatment plans. His account on wounds, fractures, toxic substances, skin diseases and cosmetics are presented and discussed in these two volumes. There is also an extended chapter devoted to Headache. The last volume, &#x201C;Pharmacopoeia&#x201D;, is a list of all known medicines and concoctions and how to prepare and use them. Pain and its treatment are mentioned throughout all volumes although the major description of pain and analgesia are to be found in chapter two of the first volume.</p>
+</sec>
+<sec id="s0003">
+<title>Nature of Pain <italic>(Waja&#x2019;)</italic></title>
+<p>In the first volume, Avicenna defines the nature of pain and describes it in 5 pages (The Canon, pages 54, 55, 61, 67, 111)[<xref ref-type="bibr" rid="cit0009">9</xref>]. He classifies Pain into 15 types and relates each type to cause. He uses the word <italic>Waja&#x2019;</italic> (hurt) as a general name for Pain. However, he also uses <italic>Alam</italic> (pain) interchangeably with <italic>Waja&#x2019;</italic> to describe how the patient feels. Nowadays, both words are in common use throughout the Arab speaking world to describe painful conditions. However, in old Arabic usage <italic>Waja&#x2019; also</italic> denotes the presence of a disease. To avoid confusion, modern Arabic texts use <italic>Alam</italic> as the scientific term for Pain. Avicenna defined <italic>Waja&#x2019;</italic> as &#x201C;one of un-natural (abnormal) conditions that affect the body&#x201D; and that it is a &#x201C;feeling of incongruity&#x201D;. He offers further clarity in the statement &#x201C;Waja&#x2019; is the sudden sensation of a different stimulus such as a sudden feeling of cold which leads to cooling of an otherwise hot organ&#x201D; (The Canon, page 54)[<xref ref-type="bibr" rid="cit0009">9</xref>]. He provides an example of how a man would feel if he was exposed to changes of water&#x2019;s heat during a bath. If these changes are sudden then the man would experience pain. However, if the man&#x2019;s body gradually adapted he would not feel any pain. As an additional explanation of pain Avicenna introduced pleasure as the opposite feeling to <italic>Waja&#x2019;.</italic> Avicenna described pleasure as &#x201C;the feeling of a harmonizing stimulus&#x201D; while pain was the feeling of &#x201C;an incongruous stimulus&#x201D; (The Canon, page 54)[<xref ref-type="bibr" rid="cit0009">9</xref>]. Avicenna stated that any stimulus leading to pain or pleasure should produce changes in a sudden way; otherwise the body would not be able to feel anything. Avicenna associated the sense of touch with the strongest feelings of pleasure or pain but clearly acknowledges that other senses are able to produce both sensations.</p>
+<p>Avicenna subscribed to Galen&#x2019;s description of temperaments (physical condition of organs: hot or cold and dry or wet) and humours (blood, yellow bile, black bile and phlegm). This humoural concept is associated with all Hippocratic writers but it possibly originated before Hippocrates. It was suggested that the four homuors were description of different layers of blood if it was left in a container for an hour or more [<xref ref-type="bibr" rid="cit0010">10</xref>]. The Concept is simple: all health and illness conditions are the result of balance or imbalance of these four bodily liquids. Using Galen&#x2019;s terminology, Avicenna grouped <italic>Waja&#x2019;</italic> into two broad categories. The first category describes <italic>Waja&#x2019;</italic> according to sudden changes in temperament. He stated&#x201D; if the existing organ&#x2019;s temperament is changed to the contrary, becomes hotter or cooler, pain would be felt. If the changes persist, no more pain would be experienced&#x201D; &#x201D; (The Canon, page 54)[<xref ref-type="bibr" rid="cit0009">9</xref>].. Here, Avicenna implies the situation of adaptation to pain. The second category describes &#x201C;interruptions in continuity&#x201D; which is a concept described by Galen as &#x201C;alterations&#x201D; which break, cut, stretch or abrade [<xref ref-type="bibr" rid="cit0008">8</xref>]. Avicenna criticised Galen for being dogmatic about the &#x201C;interruption of continuity&#x201D; as the sole cause of pain as it implies that all stimuli must interrupt the nature of organs to cause of pain. Avicenna maintained that some stimuli don&#x2019;t interrupt the nature of organs (i.e. do not cause injuries) and the true cause of pain is, therefore, the temperament change (i.e. a stimulus that alters the physical condition of organs). Avicenna also indicates that pain may persist even if the original stimulus had disappeared. He classified this pain as &#x201C;not true pain&#x201D; and suggested that doctors should not attempt to treat it because the cause (i.e. the stimulus) &#x201C;does not exist&#x201D;. This is consistent with modern pain theory which recognizes that pain can often occur in the absence of injury. Avicenna agreed with Galen that nerves carried pain sensation to the brain. Galen identified three conditions for pain perception: the organ to receive impression, a connecting passageway and an organizational centre [8]. Avicenna wrote extensively about brain anatomy and its role as a centre for pain sensation. Both Galen and Avicenna believed that the brain was the principal organ for perception of pain. It is now well established that there are specialized (tissue injury) receptors in many different tissues of the body and their activation may lead to the sensation of pain which occurs in the brain [<xref ref-type="bibr" rid="cit0011">11</xref>]. However, recent advances in pain research indicated that while this is enough to explain nociceptive pain, which is a physiological protective mechanism, it does not explain other types of pain such as neuropathic pain. Mechanism of generating inflammatory and neuropathic pain involve changes of nociceptors sensitization, recruitment of new population of previously unresponsive receptors and changes in brain modulation and perception of pain [<xref ref-type="bibr" rid="cit0012">12</xref>] thus making devising one theory to how pain occurs unrealistic approach.</p>
+</sec>
+<sec id="s0004">
+<title>Types and causes of Pain</title>
+<p>Avicenna extended Galen&#x2019;s classification of 4 types of pain within <italic>The Canon</italic> and categorised 15 types of pain with their causes. These were: itching (exposure to irritating substance or salt); coarse (coarse substance); pricking (something stretches membranes); compressing; stretching (bloat or muscle or nerve stretch); disintegrating (a substance disintegrate inside the muscle and membranes); breaking (bone change); soft (muscle change); penetrating (a thick substance or bloat trapped in colon); Stabbing, <italic>Massli</italic> (a substance trapped inside an organ); numbing (extreme cold or vessels obstruction); pulsating (a tumour or swelling close to arteries); heavy (a tumour or a swelling in lungs, kidney or spleen); tiredness; and bitter (ulcers) &#x201D; (The Canon, pages 54, 55)[<xref ref-type="bibr" rid="cit0009">9</xref>].. Some of these terms are remarkably similar to those used in the McGill Pain Questionnaire (MPQ) [<xref ref-type="bibr" rid="cit0013">13</xref>] (<xref ref-type="table" rid="t0001">Table 1</xref>). However, one should be cautious when cross matching terms because the MPQ classifies an individual&#x2019;s report of their experience of pain whereas Avicenna classified types of pain based on cause. Further research into Avicenna&#x2019;s reasoning behind his classification would be interesting.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table (1)</label>
+<caption><title>Comparison of Galen&#x2019;s, Avicenna&#x2019;s and Modern Classification of pain types.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Galen&#x2019;s*</th>
+<th align="center">Avicenna&#x2019;s types of pain</th>
+<th align="center">McGill Pain Questionnaire**</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="3"><italic>Similar or comparable types</italic></td>
+</tr>
+<tr>
+<td align="left">Pulsating</td>
+<td align="left">Pulsating</td>
+<td align="left">Pulsing, Throbbing, Beating</td>
+</tr>
+<tr>
+<td align="left">Lancinating</td>
+<td align="left">Stabbing</td>
+<td align="left">Stabbing, Lancerating, cutting</td>
+</tr>
+<tr>
+<td align="left">Weighty</td>
+<td align="left">Heavy</td>
+<td align="left">Heavy, Dull, Aching</td>
+</tr>
+<tr>
+<td align="left">Stretching</td>
+<td align="left">Stretching Soft</td>
+<td align="left">Tugging, Cramping, Taut Tender</td>
+</tr>
+<tr>
+<td align="left">Itching</td>
+<td align="left">Itchy, Pricking, Stinging</td>
+</tr>
+<tr>
+<td align="left">Breaking</td>
+<td align="left">Splitting, Tearing, Cutting</td>
+</tr>
+<tr>
+<td align="left">Tiredness</td>
+<td align="left">Tiring, Exhausting</td>
+</tr>
+<tr>
+<td align="left">Coarse</td>
+<td align="left">Rasping</td>
+</tr>
+<tr>
+<td align="left">Disintegrating Pricking</td>
+<td align="left">Pricking, Stinging, Itchy</td>
+</tr>
+<tr>
+<td align="left">Penetrating</td>
+<td align="left">Penetrating, Stabbing, Lancinating</td>
+</tr>
+<tr>
+<td align="left">Compressing</td>
+<td align="left">Squeezing, Pinching, Crushing</td>
+</tr>
+<tr>
+<td align="left">Numbing</td>
+<td align="left">Numb</td>
+</tr>
+<tr>
+<td align="left">Bitter</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>*</label><p>based on Rey (1993).</p></fn>
+<fn id="tfn0002"><label>**</label><p>MPQ [10]</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>According to Avicenna organs can be either sensitive or not sensitive. Sensitive organs produce pain sensation if stimulated while non sensitive organs like upper part of the stomach may transmit other sensation like the feeling of the &#x201C;weight of tumour&#x201D; while no pain sensation is associated with it. Avicenna further explained how movement, bad substances and bloats cause the sensation of pain. Most of these changes lead to a stretch, pressure or distortion of organs and membranes which in turn causes pain.</p>
+</sec>
+<sec id="s0005">
+<title>Effects and diagnostic value of pain</title>
+<p>Avicenna realized the devastating effects of pain and identified two major outcomes &#x201C;interruption of the functions of organs and persistent heat production&#x201D;. Within the volume entitled &#x201C;The General Principles of Medicine&#x201D; Avicenna included a chapter about Signs and Symptoms in which he described &#x201C;The most serious symptoms of &#x201C;swellings&#x201D; and &#x201C;interruption of continuity&#x201D; are those arising from sensitive nervous organs and include fainting due to pain, or seizure.&#x201D;</p>
+<p>Avicenna appeared to appreciate the importance of pain in medical diagnosis and refers to pain as a diagnostic criterion throughout <italic>The Canon.</italic> In a chapter about Tumours, Avicenna wrote &#x201C;External tumours can be seen and inspected. Internal ones are recognised by associated fever or by the feeling of heaviness if they are in insensitive organs. Feelings of heaviness are accompanied by pain in sensitive organs&#x201D; &#x201D; (The Canon, page 61)[<xref ref-type="bibr" rid="cit0009">9</xref>].. He develops a detailed discussion on how to use knowledge about the source and type of pain to diagnose the nature of swelling and its location. A comparison of Avicenna&#x2019;s discussion with clinical reasoning used in modern day pain medicine would be interesting. However, Avicenna considered alterations in Pulse and Urine, rather than pain, as more important indicators of the condition of the body and devoted extended chapters to diagnosing general signs of disease with little mention of pain.</p>
+</sec>
+<sec id="s0006">
+<title>Pain Relief</title>
+<p>Avicenna called pain relief <italic>&#x201C;Taskeen</italic> of Pain&#x201D; which literally means &#x201C;making pain quite&#x201D;. In modern Arabic language <italic>Taskeen</italic> has become the equivalent of &#x201C;Analgesia&#x201D;. Avicenna included a 3 page chapter entitled &#x201C;Pain Analgesia&#x201D; in which he suggested that doctors should always seek the cause of pain through proper diagnosis and that treatment of pain should be directed to the cause of the pain. He described three general analgesic protocols: &#x201C;temperament change&#x201D;; &#x201C;matter dissolving drugs&#x201D;; and &#x201C;anaesthetics&#x201D;. Avicenna described temperament change in a chapter devoted to General Treatment as a &#x201C;change of the condition of an organ from cold to hot or vice versa&#x201D;. Avicenna believed that the factors affecting temperament included changes in food, climate, rest, exercise, sleep and emotions. An example of Avicenna&#x2019;s temperament change protocol was &#x201C;walking long distance, listening to nice music which induces sleep or engaging in pleasurable experience can be powerful analgesics&#x201D; &#x201C; (The Canon, page 111)[<xref ref-type="bibr" rid="cit0009">9</xref>]. In the volume &#x201C;Single Medicines&#x201D;, Avicenna referred to &#x201C;Matter dissolving drugs&#x201D; as relaxants or softeners and included linseed and chamomile. These were not antispasmodic as translated by Shah in 1966 [<xref ref-type="bibr" rid="cit0002">2</xref>].</p>
+<p>Avicenna referred to &#x201C;anaesthetics&#x201D; as <italic>Mokhader. Mokhader</italic> has a range of meanings including a place of tranquillity, especially for women, and a description of an inebriated man. The word <italic>Mokhader</italic> was in common use before Avicenna&#x2019;s writings to describe a recipe used to dull the sensation. For example, Rhazes (835-925) used opium as <italic>Mokhader</italic> prior to surgery. In the fifth volume &#x201C;Pharmacopoeia&#x201D;, Avicenna included ice as <italic>Mokhader</italic> and he also listed a variety of plants with hypnotic, anaesthetic and analgesic action including mandragora or nightshade, opium and henbane [<xref ref-type="bibr" rid="cit0014">14</xref>]. Avicenna advocated the use of various recipes of these agents for anaesthesia and analgesia before surgery and was aware of the strength and potential toxicity of some of the formulas. Avicenna advised doctors not to use strong analgesics unless it was absolutely necessary. Avicenna appeared to distinguish between drugs that induced sleep and those that induce a &#x201C;dull the sensation&#x201D; [<xref ref-type="bibr" rid="cit0015">15</xref>], although he also claimed that &#x201C;Anaesthetics might relieve pain by inducing sleep&#x201D;.</p>
+</sec>
+<sec id="s0007">
+<title>Conclusions</title>
+<p>The virtues of Avicenna as a writer and a scholar of Medicine is well known within the Muslim world and beyond [<xref ref-type="bibr" rid="cit0001">1</xref>]. In <italic>The Canon</italic> Avicenna uses a style of writing which is elegant, eloquent and articulate, and the quality of his deductive reasoning is clearly visible and has been acknowledged by modern historians [<xref ref-type="bibr" rid="cit0008">8</xref>]. Avicenna&#x2019;s originality in his investigations of a range of anatomical and surgical issues contributed much to those fields [<xref ref-type="bibr" rid="cit0017">17</xref>][<xref ref-type="bibr" rid="cit0018">18</xref>]. Nevertheless, Avicenna&#x2019;s theories and his contribution to medical knowledge has been challenged with claims that Avicenna did not develop Galen&#x2019;s idea&#x2019;s to any appreciable extent [<xref ref-type="bibr" rid="cit0003">3</xref>][<xref ref-type="bibr" rid="cit0016">16</xref>]. Our analysis of <italic>The Canon</italic> suggests that Avicenna built on Galen&#x2019;s concept of pain by insisting that pain does not necessarily have to result from an ongoing injury. He also gave a more detailed description of types of pain.</p>
+<p>Further critical investigation of the writings of Islamic scholars on the science and practice of pain medicine is welcomed, as they are often neglected in historical accounts. Such investigations will not only provide a historical context for medical anthropology but will inform current practices such as Greco-Arab Medicine which is still practised in a number of places in the Islamic world today.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="book"><label>1.</label><person-group person-group-type="author"><string-name><surname>Qashsh</surname>, <given-names>E</given-names></string-name></person-group>., <source><italic>Avicenna &#x03C7;s al-Q*an*un f*i al-.-tibb</italic></source>. <year>1993</year>, <publisher-loc>Beirut</publisher-loc>: <publisher-name>Mu&#x2019;as&#x2019;sasat Ez Eldin</publisher-name>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="book"><label>2.</label><person-group person-group-type="author"><string-name><surname>Shah</surname>, <given-names>M.H</given-names></string-name></person-group>., <source><italic>The General Principles of Avicenna &#x03C7;Canon of Medicine</italic></source>. <year>1966</year>, <publisher-loc>Karachi</publisher-loc>: <publisher-name>Inter Services Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="book"><label>3.</label><person-group person-group-type="author"><string-name><surname>Ulmann</surname>, <given-names>M</given-names></string-name></person-group>., <source><italic>Islamic Medicine</italic></source>. <year>1978</year>, <publisher-name>Edinburgh</publisher-name>: <publisher-loc>Edinburgh University Press</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="book"><label>4.</label><person-group person-group-type="author"><string-name><surname>Goodman</surname>, <given-names>L.E</given-names></string-name></person-group>., <source><italic>Avicenna</italic></source>. <year>2006</year>: <publisher-name>Cornell University Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><label>5.</label><person-group person-group-type="author"><string-name><surname>Eknoyan</surname>, <given-names>G</given-names></string-name>. and <string-name><surname>Nagy</surname>, <given-names>J</given-names></string-name></person-group>. <article-title>A history of diabetes mellitus or how a disease of the kidneys evolved into a kidney disease</article-title>. <source>Adv Chronic Kidney Dis</source>, <year>2005</year>. <volume>12</volume>(<issue>2</issue>): p. <fpage>223</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><label>6.</label><person-group person-group-type="author"><string-name><surname>Naderi</surname>, <given-names>S.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Functional anatomy of the spine by Avicenna in his eleventh century treatise Al-Qanun fi al-Tibb (The Canons of Medicine)</article-title>. <source>Neurosurgery</source>, <year>2003</year>. <volume>52</volume>(<issue>6</issue>): p. <fpage>1449</fpage>-<lpage>53</lpage>; discussion <fpage>1453</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><label>7.</label><person-group person-group-type="author"><string-name><surname>Aciduman</surname>, <given-names>A</given-names></string-name>., <string-name><surname>Belen</surname>, <given-names>D</given-names></string-name>. and <string-name><given-names>S</given-names>. <surname>Simsek</surname></string-name></person-group>, <article-title>Management of spinal disorders and trauma in Avicenna&#x2019;s Canon of medicine</article-title>. <source>Neurosurgery</source>, <year>2006</year>. <volume>59</volume>(<issue>2</issue>): p. <fpage>397</fpage>-<lpage>403</lpage>; discussion <fpage>397</fpage>-<lpage>403</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="book"><label>8.</label><person-group person-group-type="author"><string-name><surname>Rey</surname>, <given-names>R</given-names></string-name></person-group>., <source><italic>History of Pain</italic></source>. <year>1993</year>, <publisher-loc>Paris</publisher-loc>: <publisher-name>&#x00C9;ditions La D&#x00E9;couverte</publisher-name>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="book"><label>9.</label><person-group person-group-type="author"><string-name><surname>Avicenna</surname></string-name></person-group>, <source><italic>Kit*ab al-Q*an*un f*i al-.-tibb</italic></source>. <year>1593</year>, <publisher-loc>Rome</publisher-loc>: <publisher-name>Typogarphia Medicea</publisher-name>.</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><label>10.</label><person-group person-group-type="author"><string-name><surname>Hart</surname>, <given-names>G.D</given-names></string-name>.</person-group>. (<year>2001</year>) <article-title>Descriptions of blood and blood disorders before the advent of laboratory studies</article-title>. : <source>British Journal of Haematology</source>. <volume>115</volume> (<issue>4</issue>); <fpage>719</fpage>-<lpage>728</lpage></mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="book"><label>11</label><person-group person-group-type="author"><string-name><surname>Belmonte</surname>, <given-names>C</given-names></string-name> and <string-name><surname>Cervero</surname>, <given-names>F</given-names></string-name></person-group>. (<year>1996</year>) <article-title>Neurobiology of nociceptors</article-title>. <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><label>12</label><person-group person-group-type="author"><string-name><surname>Cervero</surname>, <given-names>F.</given-names></string-name></person-group>,. <year>(2009)</year> <chapter-title>Pain Theories. In &#x201C; Pain Science&#x201D; ( Basbaum and Bushnell, Eds)</chapter-title> <publisher-name>Elsevier</publisher-name>, <publisher-loc>London.</publisher-loc> pp <fpage>5</fpage>-<lpage>10</lpage></mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><label>13.</label><person-group person-group-type="author"><string-name><surname>Melzack</surname>, <given-names>R</given-names></string-name></person-group>., <article-title>The McGill Pain Questionnaire: major properties and scoring methods</article-title>. <source>Pain</source>, <year>1975</year>. <volume>1</volume>(<issue>3</issue>): p. <fpage>277</fpage>-<lpage>99</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="journal"><label>14.</label><person-group person-group-type="author"><string-name><surname>Aziz</surname>, <given-names>E</given-names></string-name>., <string-name><given-names>B</given-names>. <surname>Nathan</surname></string-name>, and <string-name><given-names>J</given-names>. <surname>McKeever</surname></string-name></person-group>, <article-title>Anesthetic and analgesic practices in Avicenna&#x2019;s Canon of Medicine</article-title>. <source>Am J Chin Med</source>, <year>2000</year>. <volume>28</volume>(<issue>1</issue>): p. <fpage>147</fpage>-<lpage>51</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="journal"><label>15.</label><person-group person-group-type="author"><string-name><surname>Ansary</surname>, <given-names>M.E.</given-names>,</string-name> <string-name><surname>Steigerwald</surname>, <given-names>I.</given-names></string-name> and <string-name><surname>Esser</surname>, <given-names>S.</given-names></string-name></person-group>, <article-title>Egypt: Over 5000 Years of Pain Management-Cultural and Historic Aspects</article-title>. <source>Pain Practice</source>, <year>2003</year>. <volume>3</volume>(<issue>1</issue>): p. <fpage>84</fpage>-<lpage>87</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="journal"><label>16.</label><person-group person-group-type="author"><string-name><surname>Savage-Smith</surname>, <given-names>E.</given-names>,</string-name></person-group> <article-title>The practice of surgery in Islamic lands: myth and reality</article-title>. <source>Soc Hist Med</source>, <year>2000</year>. <volume>13</volume>(<issue>2</issue>): p. <fpage>307</fpage>-<lpage>21</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="journal"><label>17.</label><person-group person-group-type="author"><string-name><surname>Caggiati</surname>, <given-names>A.</given-names></string-name> and <string-name><given-names>J.J.</given-names> <surname>Bergan</surname></string-name></person-group>, <article-title>The saphenous vein: derivation of its name and its relevant anatomy</article-title>. <source>J Vasc Surg</source>, <year>2002</year>. <volume>35</volume>(<issue>1</issue>): p. <fpage>172</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="journal"><label>18.</label><person-group person-group-type="author"><string-name><surname>Mannan</surname>, <given-names>AA</given-names>,</string-name> <string-name><given-names>M</given-names> <surname>Kahvic</surname></string-name></person-group>., <article-title>Ibn Sina: A tribute</article-title>. .<source>Gulf J Oncolog</source>. <year>2010</year> <volume>7</volume>:<fpage>60</fpage>-<lpage>63</lpage></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">6307-16720-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Traumatic Pseudomeningocoele</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Jakhere</surname>
+<given-names initials="S.G.">Sandeep G</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bharambay</surname>
+<given-names initials="H.V.">Himanshu V</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">Department of Radiology, B Y L Nair Charitable Hospital &#x0026; T N Medical College Mumbai Central, Mumbai, Maharashtra India &#x2013; 400008</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="4"/>
+<table-count count="0"/>
+<ref-count count="2"/>
+<page-count count="7"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>An 18 year old male was involved in a road traffic accident led to fracture of the left clavicle. He was put in a brace. Over a mouth the patient noted tingling, numbness and difficulty in moving with in his left upper limb. The exanimation showed server motor weakness on the left upper limb. A traumatic brachial plexopathy was suspected. Nerve conduction studies and electromyography showed a complete brachial plexopathy affecting C5-D1 fibres with complete axon degeneration. A cervical magnetic resonance imaging (MRI) showed paraspinal cystic lesions at the level of C7-D1 and D1-D2 neural foramen consistent with traumatic pseudomeningocoeles (<xref ref-type="fig" rid="f0001">Figure 1</xref>-<xref ref-type="fig" rid="f0004">4</xref>). No spinal cord injury was found.</p>
+<p>Pseudomeningocoeles are formed due to leakage of cerebrospinal fluid through a defect in the overlying meninges. The leaked CSF collects in the adjacent soft tissues and forms a fibrous pseudomembrane over a period of time (<xref ref-type="bibr" rid="cit0001">1</xref>). Traumatic pseudomeningocoeles typically occur after a severe traction injury. Although there is a strong association between nerve root avulsion and pseudomeningocoeles a significant percentage of avulsions do not show any pseudomeningocoeles and pseudomeningocoeles can occur without any nerve root avulsion (<xref ref-type="bibr" rid="cit0002">2</xref>). Traumatic pseudomeningocoeles should be differentiated from other dumb-bell shaped lesion occurring in the paraspinal location including synovial cysts, paraspinal abscesses, neural sheath tumours and other benign and malignant lesions .MRI is the modality of choice for evaluating brachial plexus injuries because of its excellent soft tissue contrast and multiplanar capability.</p>
+<fig id="f0001">
+<label>Figure 1:</label>
+<caption><title>Coronal T2 weighted image showing a well defined cystic structure (arrow) in the left paraspinal location at C7-D1 level.</title></caption>
+<graphic xlink:href="6307-16720-2-RV_F0001.jpg"/>
+</fig>
+<fig id="f0002">
+<label>Figure 2:</label>
+<caption><title>Coronal T2 weighted image showing similar morphology lesion (arrow) at an inferior level of D1-D2 neural foramen.</title></caption>
+<graphic xlink:href="6307-16720-2-RV_F0002.jpg"/>
+</fig>
+<fig id="f0003">
+<label>Figure 3:</label>
+<caption><title>Axial T2 weighted image showing the intra as well extra spinal location of the lesion (arrow)</title></caption>
+<graphic xlink:href="6307-16720-2-RV_F0003.jpg"/>
+</fig>
+<fig id="f0004">
+<label>Figure 4:</label>
+<caption><title>Axial gradient echo image showing the lesion (arrow) as being completely cystic.</title></caption>
+<graphic xlink:href="6307-16720-2-RV_F0004.jpg"/>
+</fig>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nairus</surname> <given-names>JG</given-names></string-name>, <string-name><surname>Richman</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Douglas</surname> <given-names>RA</given-names></string-name></person-group>. <article-title>Retroperitoneal pseudomeningocele complicated by meningitis following a lumbar burst fracture: a case report</article-title>. <source>Spine</source> <year>1996</year>;<volume>21</volume>:<fpage>1090</fpage>&#x2013;<lpage>3</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kivrak</surname> <given-names>AS</given-names></string-name>, <string-name><surname>Koc</surname> <given-names>O</given-names></string-name>, <string-name><surname>Emlik</surname> <given-names>D</given-names></string-name>, <string-name><surname>Kiresi</surname> <given-names>D</given-names></string-name>, <string-name><surname>Odev</surname> <given-names>K</given-names></string-name>, <string-name><surname>Kalkan</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Differential diagnosis of dumbbell lesions associated with spinal neural foraminal widening: imaging features</article-title>. <source>Eur J Radiol</source> <year>2009</year> <month>Jul</month>;<volume>71</volume>(<issue>1</issue>):<fpage>29</fpage>-<lpage>41</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

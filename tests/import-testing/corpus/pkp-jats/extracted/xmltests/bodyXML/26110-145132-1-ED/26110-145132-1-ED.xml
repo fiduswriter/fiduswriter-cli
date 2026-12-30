@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">26110-145132-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Rapid identification of oral Actinomyces species cultivated from subgingival biofilm by MALDI-TOF-MS</article-title>
+<alt-title>Identification of oral Actinomyces with MALDI-TOF-MS</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Stingu</surname>
+<given-names initials="C.S.">C.S.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Borgmann</surname>
+<given-names initials="T.">T.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Rodloff</surname>
+<given-names initials="A.C.">A.C.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Vielkind</surname>
+<given-names initials="P.">P.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Jentsch</surname>
+<given-names initials="H.">H.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Schellenberger</surname>
+<given-names initials="W.">W.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Eschrich</surname>
+<given-names initials="K.">K.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff><label>*</label>both Authors had contributed equally to this work</aff>
+<aff id="aff0001">1. Institute for Medical Microbiology and Epidemiology of Infectious Diseases, UniversityHospital, University of Leipzig, Liebigstrasse 21, 04103 Leipzig, Germany</aff>
+<aff id="aff0002">2. Centre of Periodontology, Department for Cariology, Endodontology and Periodontotology, University Hospital of Leipzig, Liebigstrasse 12, Haus 1, 04103, Leipzig, Germany</aff>
+<aff id="aff0003">3. Institute of Biochemistry, Medical Faculty, University of Leipzig, Johannisalle 30, 04103, Leipzig, Germany</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Catalina Suzana Stingu, Institute for Medical Microbiology and Epidemiology of Infectious Diseases, UniversityHospital, University of Leipzig, Liebigstrasse 21, 04103 Leipzig, Germany E-mail:<email>CatalinaSuzana.Stingu@medizin.uni-leipzig.de</email>, tel: 00493419715242</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Background: <italic>Actinomyces</italic> are a common part of the residential flora of the human intestinal tract, genito-urinary system and skin. Isolation and identification of <italic>Actinomyces</italic> by conventional methods is often difficult and time-consuming. In recent years matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF-MS) has become a rapid and simple method to identify bacteria.</p>
+<p>Objective: The present study aimed to evaluate the use and value of MALDI-TOF-MS for rapid identification of different species of oral <italic>Actinomyces</italic> cultivated from subgingival biofilm.</p>
+<p>Design: Eleven reference strains and 674 clinical strains were used in this study. All the strains were preliminary identified using biochemical methods and then subjected to MALDI-TOF-MS analysis using both similarity based analysis and classification methods (support vector machine). The genotype of the reference strains and of 232 clinical strains was identified by sequence analysis of the 16S ribosomal RNA.</p>
+<p>Results: The sequence analysis of 16S rRNA gene of all references strains confirmed their previous identification. The MALDI-TOF-MS spectra obtained from the reference strains and the other clinical strains undoubtedly identified as <italic>Actinomyces</italic> by 16S rRNA were used to create the mass spectra reference database. Already a visual inspection of the mass spectra of different species reveals both, similarities and differences. However, the differences between them are not large enough to allow a reliable differentiation of them by similarity analysis. Therefore, classification methods were applied as an alternative approach for differentiation and identification of <italic>Actinomyces</italic> at the species level. A cross-validation of the reference database representing 14 Actinomyces species yielded correct results for all species which were represented by more than 2 strains in the database.</p>
+<p>Conclusion: Our results suggests that a combination of MALDI-TOF-MS with powerful classification algorithms, like support vector machines, provides a useful tool for the differentiation and identification of oral <italic>Actinomyces.</italic></p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>MALDI-TOF-MS</kwd>
+<kwd>oral actinomyces</kwd>
+<kwd>support vector machine</kwd>
+</kwd-group>
+<counts>
+<fig-count count="2"/>
+<table-count count="2"/>
+<ref-count count="22"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>Introduction</p>
+<p>Actinomyces are a common part of the residential flora of the human intestinal tract as well as other habitats like the genito-urinary system and the skin. They are Gram-positive, anaerobic and aerotolerant, non-spore-forming, non-motile pleomorphic rods. Although the genus Actinomyces was already described in 1919, many species were found quite recently. While in 1986 only 10 species were recognized as Actinomyces (<xref ref-type="bibr" rid="cit0001">1</xref>), the number increased to at least 36 by now (<xref ref-type="bibr" rid="cit0002">2</xref>), 20 of them being relevant for human medicine. Actinomyces spp. is mainly associated with cervico-facial actinomycosis, oral or cerebral abscesses, caries and parodontitis (<xref ref-type="bibr" rid="cit0001">1</xref>) (<xref ref-type="bibr" rid="cit0003">3</xref>) (<xref ref-type="bibr" rid="cit0004">4</xref>). They seem to play a bigger role than expected in the pathogenesis of osteoradionecrosis and bisphosphonate-related osteonecrosis of the jaw (<xref ref-type="bibr" rid="cit0005">5</xref>) (<xref ref-type="bibr" rid="cit0006">6</xref>) and can cause lethal infection like mediastinitis (<xref ref-type="bibr" rid="cit0007">7</xref>). As a consequence, fast and reliable identification methods for Actinomycesspp. became increasingly important.</p>
+<p>Isolation and identification of Actinomyces by conventional methods is often difficult and time-consuming. Many studies have been performed to characterize Actinomyces spp. using phenotypic (<xref ref-type="bibr" rid="cit0008">8</xref>) (<xref ref-type="bibr" rid="cit0009">9</xref>) (<xref ref-type="bibr" rid="cit0010">10</xref>) and molecular (<xref ref-type="bibr" rid="cit0011">11</xref>) (<xref ref-type="bibr" rid="cit0012">12</xref>) approaches. Most of the available commercial identification kits (Rapid ID 32 A, API Coryne, VITEK 2, ANC ID Card, bio-Merieux, Lyon, France, VITEK-MS, bioMerieux) do not include the majority of newer species in their database and the sophisticated molecular methods, like chromosomal DNA fingerprinting, arbitrarily primed PCR, polymerase chain reaction- restriction fragment length polymorphism (PCR-RFLP) (<xref ref-type="bibr" rid="cit0013">13</xref>) and 16S rRNA sequencing, are still available only in research and reference laboratories.</p>
+<p>In recent years, matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF-MS) has become a rapid and simple method to identify bacteria. However, this method can be used for routine detection only if high quality reference spectra databases are available (<xref ref-type="bibr" rid="cit0014">14</xref>) (<xref ref-type="bibr" rid="cit0015">15</xref>). Moreover, if phenotypically similar bacterial species are to be discriminated, powerful algorithms for spectra analysis are critical for success.</p>
+<p>The present study aimed to evaluate the use and value of MALDI-TOF-MS for rapid identification of different species of oral Actinomyces cultivated from subgingival biofilm.</p>
+<sec id="s0001">
+<title>Material and Methods</title>
+<sec id="s0002-0001">
+<title>Bacterial strains</title>
+<p>A total of 685 bacterial strains were used in this study. Eleven were reference strains: Actinomyces dentalis (DSM 19115), Actinomyces georgiae (DSM 6843), Actinomyces gerencseriae (ATCC 23860), Actinomyces graevenitzii (DSM 15540), Actinomyces neuii (DSM 8576), Actinomyces odontolyticus (DSM 43331), Actinomyces radicidentis (DSM 15433), Actinomyces viscosus (DSM 43798), Actinomyces naeslundii (DSM 17233), Actinomyces oris (DSM 23056), A. israelii ATCC 12107</p>
+<p>The other 674 strains were recent clinical isolates from the subgingival biofilm of patients with chronic periodontitis. The presumptive identification of the clinical strains was performed by established biochemical methods: colony morphology, pigmentation, Gram stain morphology, catalase test, CAMP test and Rapid ID 32 A. Flowcharts for preliminary identification of Actinomyces species proposed from Sarkonen et al. were also used (<xref ref-type="bibr" rid="cit0009">9</xref>). The newly described species (Actinomyces timonensis, Actinomyces massiliensis, A. dentalis) were preliminary identified using the diagnostic traits of the type strains (<xref ref-type="bibr" rid="cit0016">16</xref>, <xref ref-type="bibr" rid="cit0017">17</xref>, <xref ref-type="bibr" rid="cit0018">18</xref>).</p>
+<p>The genotypes of all the reference strains and of 232 clinical isolates were identified by sequence analysis of the 16S ribosomal RNA (rRNA) gene. The strain sequences were compared with sequences deposited in GenBank using the program BLAST through the NCBI server and with the sequences deposited in Human Oral Microbiome Database (HOMD) using the program HOMD 16S rRNA Sequence Identification (<xref ref-type="bibr" rid="cit0019">19</xref>). We included in the reference database only the strains with percent identities of at least 99&#x0025; in both programs.</p>
+<p>The similarity in 16SrRNA gene sequence analysis was very similar for A. odontolyticus and A. meyeri in both programs that we used. Biochemical characteristics cannot separate them either, so we pooled the two species and attemped using MALDI-TOF-MS only to differentiate this group from other Actinomyces species.</p>
+</sec>
+</sec>
+<sec id="s0002">
+<title>Maldi-TOF-MS sample preparation</title>
+<p>Individual colonies of each isolate or reference strain were subcultured on Columbia blood agar for 4 days at 37&#x00BA;C in an anaerobic chamber (Whitley MG1000 anaerobic workstation, Meintrup DWS Laborger&#x00E4;te, GmbH, Germany). Colonies from half plates were suspended in 1ml DNase-free water (SIGMA, Taufkirchen, Germany) and then centrifuged at 8500g for 15 min. The further processing of the samples was done accordingly to Friedrichs et al., 2007. For each strain, ten consecutive spots were prepared. In order to demonstrate reproducibility, the sample preparation was repeated for each strain, starting with a new culture.</p>
+</sec>
+<sec id="s0003">
+<title>Maldi-TOF-MS analysis</title>
+<p>The Maldi-TOF-MS procedures have been described in detail elsewhere (<xref ref-type="bibr" rid="cit0015">15</xref>). Briefly, we used a MALDI-TOF mass spectrometer, Autoflex II (Bruker Daltonics) with a nitrogen laser (337nm) operated in positiv linear mode (delay 150ns, voltage 20kV, massrange 3-20kDa) and we used a Flexcontrol software version 2.4 (Bruker Daltonics). Each spectrum was automatically obtained (average of 500 laser shots) The spectra were calibrated externally using E. coli DH 5 alpha strain prepared the same way as the clinical samples. The data files were transferred to Flexanalysis version 2.4 (Bruker Daltonics) for automated peak extraction. 60 Peaks were automatically labelled in each spectrum according to their appearance above the background (threshold ratio 1.5). We controlled manually the correct labeling. Peak lists containing masses and intensities were exported as Excel files.</p>
+</sec>
+<sec id="s0004">
+<title>Cluster Formation of the Mass Peaks</title>
+<p>To refine spectra accuracy, peak lists were aligned for mass drift adjustment (<xref ref-type="bibr" rid="cit0015">15</xref>). Briefly, a mass-dependent size of the mass window was used according to window size &#x003D; sizeabs &#x002B; (sizerel * peak mass) with sizeabs &#x003D; 0.8 m/z and sizerel &#x003D; 0.001. Thus, for each bacterial species we arrived at a mean spectrum containing common m/z values. All spectra obtained for this species were aligned individually to the peaks of the mean spectrum by linear mass adjustment of the peaks (<xref ref-type="bibr" rid="cit0020">20</xref>). Subsequently, peak clusters were formed which contained all peaks originating from different individual spectra, however, occurring in the same window. All peaks assigned to one cluster are represented by the respective mean cluster mass. In this study, each sample was analysed 10 times (see MALDI-TOF-MS sample preparation). The aligned m/z values of cluster peaks occurring in one sample and the respective mean peak intensities are used for further analysis and denoted sample centroid.. To set up the mass spectra reference database all sample centroids of a species were combined to species centroids.</p>
+</sec>
+<sec id="s0005">
+<title>Similarity analysis</title>
+<p>A hierarchical clustering procedure performed with the MatLab software (R2013b; The Math-Works Inc., Natick, MA) (<xref ref-type="bibr" rid="cit0021">21</xref>) was used for both, characterization of the similarity relations between the species centroids of the mass spectra reference database and identification of samples by finding the species centroid of the data base which is most similar to the sample centroid. The similarity between centroids was determined by pair wise comparison. The Jaccard-similarity measure was applied to the similarity of the sample centroids. From the Jaccard similarity coefficients distances were calculated (1-Jaccard similarity coefficient), which are the percentage of nonzero cluster mass peaks that differ between the sample centroids (<xref ref-type="bibr" rid="cit0021">21</xref>). The number of clusters to which the two centroids contributed was counted. By this procedure, a symmetric matrix of pair wise similarities (peak mass-based similarity matrix) was formed. Distance matrices were calculated from normalized similarity matrices. Dendrograms were calculated on the basis of the distance matrices by using a complete linkage function.</p>
+</sec>
+<sec id="s0006">
+<title>Classification analysis</title>
+<p>A machine learning method was used as an alternative to similarity analysis in order to better identify Actinomyces species. Sample centroids were classified using the support vector machine (SVM) tool implemented in the Bioinformatic toolbox of MatLab (<xref ref-type="bibr" rid="cit0021">21</xref>). The SVM-algorithm was trained with the reference database sample centroids of bacteria of known identity using a &#x201C;one against one&#x201D; approach. To estimate the class prediction a 10-fold cross-validation error was calculated for the training group. The training set was first divided into 10 subsets of equal size. Sequentially, one subset was tested by using the classifier trained on the remaining nine subsets. Consequently, each probe of the training set was predicted once. The cross-validation accuracy is the percentage of data which were correctly classified (<xref ref-type="bibr" rid="cit0015">15</xref>).</p>
+</sec>
+<sec id="s0007">
+<title>Results and discussion</title>
+<p>Many scientific and clinical investigations have been hampered by problems in the identification of Actinomyces species. The laboratory growth of these organisms is challenging, so identification of Actinomyces species is often based on histopathology and biopsy material. This has led to an empirical treatment rather than of a true diagnosis of actinomycotic infections. Therefore, efficient, reliable and rapid methods for the identification of Actinomyces at the species level would be of considerable clinical value.</p>
+<p>The sequence analysis of 16S rRNA gene of all references strains confirmed their previous identification. 140 clinical strains were identified as Actinomyces species by sequence analysis of 16S rRNA genes showing percent identities of at least 99&#x0025; in both NCBI Blast and HOMD Blast. The sample centroids calculated from the MALDI-TOF-MS spectra obtained from the reference strains and 100 confirmed Actinomyces were used to create the Actinomyces mass spectra reference database (<xref ref-type="table" rid="t0001">Table 1</xref>). The other 40 very well identified clinical strains (20 A. naeslundii and 20 A. oris) were used as a test group. For each Actinomyces species of the reference database a species centroid was calculated from all sample centroids available from strains of this species. The species centroids were used for quality assessment of the reference database and for identification of unknown clinical samples. Actinomyces johnsonii, formely known as A. naeslundii serotype WVA 963, with only 4 entries proved to be very similar with A. naeslundii strains. That was the reason of pooling this 2 species in one group when we used the database to identify the unknown clinical strains.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Species of Actinomyces which were included in the reference database</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Species</th>
+<th align="center">Number of strains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><italic>Actinomyces dentalis</italic></td>
+<td align="char" char=".">6</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces gerencseriae</italic></td>
+<td align="char" char=".">15</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyes georgiae</italic></td>
+<td align="char" char=".">2</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces graevenitzii</italic></td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces urogenitalis</italic></td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces europaeus</italic></td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces israelii</italic></td>
+<td align="char" char=".">15</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces meyeri/odontolyticus</italic></td>
+<td align="char" char=".">6</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces oris</italic></td>
+<td align="char" char=".">20</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces radicidentis</italic></td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces timonensis</italic></td>
+<td align="char" char=".">4</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces naeslundii/johnsonii</italic></td>
+<td align="char" char=".">24</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces neuii</italic></td>
+<td align="char" char=".">3</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces massiliensis</italic></td>
+<td align="char" char=".">11</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces viscosus</italic></td>
+<td align="char" char=".">1</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Already a visual inspection of the species centroids of different Actinomyces species reveals both, similarities and differences. The results of a computational similarity analysis are shown in <xref ref-type="fig" rid="f0001">Fig. 1</xref>. The dendrogram consists of three significantly different main branches of Actinomyces. Remarkably, the one represented by A. graevenitzii and A. urogenitalis is more dissimilar to the other Actinomyces than is Streptococcus sanguinis, which was included as an external reference. With only one reference spectrum created, one could wonder if the strains are good representatives for these species. The species within each main branch show different degrees of similarity. However, the differences between them are not large enough to allow a reliable differentiation of them. This is mainly caused by the inhomogenity of the sample centroids of each species due to biological variation of strains and in some cases also due to small number of samples contributing to the respective species. Both effects hamper the species identification of unknown samples by similarity analysis. For illustration, the results of a similarity analysis of a test group of 20 confirmed A. naeslundii samples are shown in <xref ref-type="fig" rid="f0002">Fig.2</xref> The sample centroids of each sample were compared pairwise with the species centroids of the reference database. Black indicates identity, white maximum dissimilarity. For a reliable species identification, each sample should reveal a high degree of similarity to the reference database species centroid of A.naeslundii and much less similarity to all other species centroids. As can be seen, this is true only for some samples, e.g.S1309, while other samples show comparable similarities to different species centroids, e.g. S1397.</p>
+<fig id="f0001">
+<label>Fig. 1</label>
+<caption><title>Phenotypical relation between the species centroids of the Actinomyces reference database. The dendrogram was generated by similarity analysis. 1. A. <italic>dentalis</italic>, 2. <italic>A. gerencseriae</italic>, 3. <italic>A. georgiae</italic>, 4. <italic>A. graevenitzii</italic>, 5. <italic>A. urogenitalis</italic>, 6. <italic>A. europaeus</italic>, 7. <italic>A. israelii</italic>, 8. <italic>A. meyeri/odontolyticus</italic>, 9. <italic>A. oris</italic>, 10. <italic>A. radicidentis</italic>, 11. <italic>A. timonensis</italic>, 12. <italic>A. naeslundii/johnsonii</italic>, 13. <italic>A. neuii</italic>, 14. <italic>A. massiliensis</italic>, 15. <italic>Streptococcus sanguinis</italic>.</title></caption>
+<graphic xlink:href="26110-145132-1-ED_F0001.jpg"/>
+</fig>
+<fig id="f0002">
+<label>Fig 2.</label><caption><title>Similarity of the test group of 20 <italic>A. naeslundii</italic> strains on the x-axis with the centroids of the <italic>Actinomyces</italic> reference database on the y-axis. Black indicates identity while white indicates maximum dissimilarity.</title>
+<p>1. <italic>A. dentalis</italic>, 2. <italic>A. gerencseriae</italic>, 3. <italic>A. georgiae</italic>, 4. <italic>A. graevenitzii</italic>, 5. <italic>A. urogenitalis</italic>, 6. <italic>A. europaeus</italic>, 7. <italic>A. israelii</italic>, 8. <italic>A. meyeri/odontolyticus</italic>, 9. <italic>A. oris</italic>, 10. <italic>A. radicidentis</italic>, 11. <italic>A. timonensis</italic>, 12. <italic>A. naeslundii/johnsonii</italic>, 13. <italic>A. neuii</italic>, 14. <italic>A. massiliensis</italic>.</p></caption>
+<graphic xlink:href="26110-145132-1-ED_F0002.jpg"/>
+</fig>
+<p>Therefore, classification based on a support vector machine algorithm was applied as an alternative approach for differentiation and identification of Actinomyces at the species level. A cross-validation of the reference database represented by the sample centroids of the 14 actinomycetes species yielded correct results (accuracy &#x003D; 100&#x0025;) for all species which were represented by more than 2 strains in the database. This provides a sound basis for an assignment of unknown Actinomyces samples to those species which are represented in the reference database by a sufficient number of different strains to reflect the biological heterogeneity within a species. Identification results pointing to species which are represented by less than 10 samples (A. georgiae, A. radicidentis, A. urogenitalis, A. europaeus, A. neuii, A. graevenitzii) may be correct but have to be interpreted with caution and should be verified by 16S rRNA sequencing. The performance of the classification analysis was tested by two test groups of 20 samples each of confirmed A. naeslundii and A.oris. All of them were correctly identified (correct rate &#x003D;100&#x0025;, sensitivity &#x003D;1, specificity &#x003D;1). Taken into account that A. oris, formely known as A. naeslundii genotype 2, is closely related to A.naeslundii, this result is very encouraging.</p>
+<p>The results of the identification of the unknown clinical samples by classification analysis are given in <xref ref-type="table" rid="t0002">Table 2</xref>.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Identification of the unknown Actinomyces species using classification by pattern recognition</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Bacterialstrains</th>
+<th align="center">No. of clinical strains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><italic>Actinomyces dentalis</italic></td>
+<td align="char" char=".">44</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces gerencseriae</italic></td>
+<td align="char" char=".">58</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyes georgiae</italic></td>
+<td align="char" char=".">16</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces graevenitzii</italic></td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces urogenitalis</italic></td>
+<td align="char" char=".">17</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces europaeus</italic></td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces israelii</italic></td>
+<td align="char" char=".">57</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces meyeri/odontolyticus</italic></td>
+<td align="char" char=".">8</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces oris</italic></td>
+<td align="char" char=".">58</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces radicidentis</italic></td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces timonensis</italic></td>
+<td align="char" char=".">7</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces naeslundii/johnsonii</italic></td>
+<td align="char" char=".">291</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces neuii</italic></td>
+<td align="char" char=".">3</td>
+</tr>
+<tr>
+<td align="left"><italic>Actinomyces massiliensis</italic></td>
+<td align="char" char=".">14</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The quality and reliability of the identification depends on the quality and the amount of reference spectra present in the database (<xref ref-type="bibr" rid="cit0022">22</xref>). A higher number of entries for the same species will better reflect the diversity within the species. Although obvious differences between spectra were observed only tentative identification can be made for the species which were not very well represented in our collection: A. georgiae, A. radicidentis, A. urogenitalis, A. europaeus, A. neuii, A. graevenitzii.</p>
+</sec>
+<sec id="s0008">
+<title>Conclusions</title>
+<p>Our results suggests that a combination of MALDI-TOF-MS with powerful classification algorithms, like support vector machines, provides a useful tool for the differentiation and identification of oral Actinomyces, provided that the database contains enough entries for one species to reflect biological intra-species heterogeneity.</p>
+</sec>
+</body>
+<back>
+<ack><title>Acknowledgements:</title>
+<p>The authors appreciate the laboratory work of Angela P&#x00F6;schel and AnettHennig-Rolle.</p>
+</ack>
+<sec id="s0009">
+<title>Conflict of interest:</title>
+<p>The authors declare no conflict of interest in this study.</p>
+</sec>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Funke</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Actinomyces spp. und verwandte fakultativ anaerobe grampositive St&#x00E4;bchen</article-title>. In: <person-group person-group-type="author"><string-name><surname>Neumeister</surname> <given-names>B</given-names></string-name>, <string-name><surname>Geiss</surname> <given-names>HK</given-names></string-name>, <string-name><surname>Braun</surname> <given-names>R</given-names></string-name>, <string-name><surname>Kimmig</surname> <given-names>P</given-names></string-name></person-group>. <source>Mikrobiologische Diagnostik</source>. <publisher-loc>Stuttgart</publisher-loc>: <publisher-name>Georg Thieme Verlag KG</publisher-name>; <year>2009</year>. p. <fpage>533</fpage>-<lpage>538</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Schaal</surname> <given-names>KP</given-names></string-name>, <string-name><surname>Yassin</surname> <given-names>AF</given-names></string-name>, <string-name><surname>Stackebrandt</surname> <given-names>E</given-names></string-name></person-group>. <article-title>The Family Actinomycetaceae: The Genera Actinomyces, Actinobaculum, Arcanobacterium, Varibaculum, and Mobiluncus</article-title>. In: <person-group person-group-type="author"><string-name><surname>Dworkin</surname> <given-names>M</given-names></string-name>, <string-name><surname>Falkow</surname> <given-names>S</given-names></string-name>, <string-name><surname>Rosenberg</surname> <given-names>E</given-names></string-name>, <string-name><surname>Schleifer</surname> <given-names>K-H</given-names></string-name>, <string-name><surname>Stackebrandt</surname> <given-names>E.</given-names></string-name></person-group><article-title>The Prokaryotes - A Handbook on the Biology of Bacteria. 3.ed, pt 3: Archaea</article-title>. <source>Bacteria: Firmicutes, Actinomycetes</source>. <publisher-loc>New York</publisher-loc>: <publisher-name>Springer Verlag</publisher-name>; <year>2006</year>. p. <fpage>430</fpage>-<lpage>537</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Marsh</surname> <given-names>P</given-names></string-name>, <string-name><surname>Martin</surname> <given-names>MV</given-names></string-name></person-group>. <source>Oral Microbiology</source>. <edition>4th ed</edition>. <publisher-loc>Oxford</publisher-loc>: <publisher-name>Reed Educational and Professional Publishing Ltd</publisher-name>, <year>1999</year>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brailsford</surname> <given-names>SR</given-names></string-name>, <string-name><surname>Tregaskis</surname> <given-names>RB</given-names></string-name>, <string-name><surname>Leftwich</surname> <given-names>HS</given-names></string-name>, <string-name><surname>Beighton</surname> <given-names>D</given-names></string-name></person-group>. <article-title>The Predominant Actinomyces spp. Isolated from Infected Dentin of Active Root Canal Lesions</article-title>. <source>J Dent Res</source>. <year>1999</year>; <volume>78</volume>(<issue>9</issue>):<fpage>1525</fpage>-<lpage>34</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hansen</surname> <given-names>T</given-names></string-name>, <string-name><surname>Kunkel</surname> <given-names>M</given-names></string-name>, <string-name><surname>Kirkpatrick</surname> <given-names>CJ</given-names></string-name>, <string-name><surname>Weber</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Actinomyces in infected osteoradionecrosis-underestimated</article-title>? <source>HumPathol</source>. <year>2006</year>; <volume>37</volume>: <fpage>61</fpage>-<lpage>67</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>De Ceulaer</surname> <given-names>J</given-names></string-name>, <string-name><surname>Tacconelli</surname> <given-names>E</given-names></string-name>, <string-name><surname>Vandecasteele</surname> <given-names>SJ</given-names></string-name></person-group>. <article-title>Actinomyces osteomyelitis in bisphosphonate-related osteonecrosis of the jaw (BRONJ): the missing link</article-title>? <source>Eur J Clin Microbiol Infect Dis</source>. <year>2014</year>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Branquinho</surname> <given-names>DF</given-names></string-name>, <string-name><surname>Andrade</surname> <given-names>DR</given-names></string-name>, <string-name><surname>Almeida</surname> <given-names>N</given-names></string-name>, <string-name><surname>Sofia</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Mediastinitis by Actinomyces meyeri after oesophagal stent placement</article-title>. <source>BMJ Case Rep</source> <year>2014</year>. <comment>DOI</comment>: <pub-id pub-id-type="doi">10.1136/bcr-2014-204499</pub-id>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brander</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Jousimies-Somer</surname> <given-names>HR</given-names></string-name></person-group>. <article-title>Evaluation of the RapID ANA II and API ZYM systems for identification of Actinomyces species from clinical specimens</article-title>. <source>J Clin Microbiol</source>. <year>1992</year>; <volume>30</volume>(<issue>12</issue>): <fpage>3112</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sarkonen</surname> <given-names>N</given-names></string-name>, <string-name><surname>K&#x00F6;n&#x00F6;nen</surname> <given-names>E</given-names></string-name>, <string-name><surname>Summanen</surname> <given-names>P</given-names></string-name>, <string-name><surname>K&#x00F6;n&#x00F6;nen</surname> <given-names>M</given-names></string-name>, <string-name><surname>Jousimies-Somer</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Phenotypic identification of Actinomyces and related species isolated from human sources</article-title>. <source>J Clin Microbiol</source>. <year>2001</year>; <volume>39</volume>(<issue>11</issue>): <fpage>3955</fpage>-<lpage>61</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kerttula</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Carlson</surname> <given-names>P</given-names></string-name>, <string-name><surname>Sarkonen</surname> <given-names>N</given-names></string-name>, <string-name><surname>Hall</surname> <given-names>V</given-names></string-name>, <string-name><surname>K&#x00F6;n&#x00F6;nen</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Enzymatic/biochemical analysis of Actinomyces with commercial test kits with an emphasis on newly described species</article-title>. <source>Anaerobe</source>. <year>2005</year>; <volume>11</volume>(<issue>1-2</issue>):<fpage>99</fpage>-<lpage>108</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hall</surname> <given-names>V</given-names></string-name></person-group>. <article-title>Actinomyces&#x2014;gathering evidence of human colonization and infection</article-title>. <source>Anaerobe</source>. <year>2008</year>; <volume>14</volume>(<issue>1</issue>):<fpage>1</fpage>-<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Henssge</surname> <given-names>U</given-names></string-name>, <string-name><surname>Do</surname> <given-names>T</given-names></string-name>, <string-name><surname>Radford</surname> <given-names>DR</given-names></string-name>, <string-name><surname>Gilbert</surname> <given-names>SC</given-names></string-name>, <string-name><surname>Clark</surname> <given-names>D</given-names></string-name>, <string-name><surname>Beighton</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Emended description of Actinomyces naeslundii and descriptions of Actinomyces oris sp. nov. and Actinomyces johnsonii sp. nov., previously identified as Actinomyces naeslundii genospecies 1, 2 and WVA 963</article-title>. <source>Int J Syst Evol Microbiol</source>. <year>2009</year>; <volume>59</volume>(<issue>Pt 3</issue>): <fpage>509</fpage>&#x2013;<lpage>16</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ruby</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Li</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Luo</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Caufield</surname> <given-names>PW</given-names></string-name></person-group>. <article-title>Genetic characterization of the oral Actinomyces</article-title>. <source>Arch Oral Biol</source>. <year>2002</year>; <volume>47</volume>(<issue>6</issue>): <fpage>457</fpage>-<lpage>63</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stingu</surname> <given-names>CS</given-names></string-name>, <string-name><surname>Eschrich</surname> <given-names>K</given-names></string-name>, <string-name><surname>Rodloff</surname> <given-names>AC</given-names></string-name>, <string-name><surname>Schaumann</surname> <given-names>R</given-names></string-name>, <string-name><surname>Jentsch</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Periodontitis is associated with a loss of colonization by Streptococcus sanguinis</article-title>. <source>J Med Microbiol</source>. <year>2008</year>; <volume>57</volume>(<issue>Pt 4</issue>): <fpage>495</fpage>-<lpage>9</lpage></mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Friedrichs</surname> <given-names>C</given-names></string-name>, <string-name><surname>Rodloff</surname> <given-names>AC</given-names></string-name>, <string-name><surname>Chhatwal</surname> <given-names>GS</given-names></string-name>, <string-name><surname>Schellenberger</surname> <given-names>W</given-names></string-name>, <string-name><surname>Eschrich</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Rapid identification of viridans streptococci by mass spectrometric discrimination</article-title>. <source>JClinMicrobiol</source>. <year>2007</year>; <volume>45</volume>(<issue>8</issue>): <fpage>2392</fpage>-<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Renvoise</surname> <given-names>A</given-names></string-name>, <string-name><surname>Raoult</surname> <given-names>D</given-names></string-name>, <string-name><surname>Roux</surname> <given-names>V</given-names></string-name></person-group>. <article-title>Actinomyces timonensis sp. nov., isolated from a human clinical osteo-articular sample</article-title>. <source>Int J SystEvolMicrobiol</source>. <year>2010</year>; <volume>60</volume>(<issue>Pt 7</issue>): <fpage>1516</fpage>-<lpage>21</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Renvoise</surname> <given-names>A</given-names></string-name>, <string-name><surname>Raoult</surname> <given-names>D</given-names></string-name>, <string-name><surname>Roux</surname> <given-names>V</given-names></string-name></person-group>. <article-title>Actinomyces massiliensis sp. nov., isolated from a patient blood culture</article-title>. <source>Int J Syst Evol Microbiol</source>. <year>2009</year>; <volume>59</volume>(<issue>Pt 3</issue>): <fpage>540</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hall</surname> <given-names>V</given-names></string-name>, <string-name><surname>Collins</surname> <given-names>MD</given-names></string-name>, <string-name><surname>Lawson</surname> <given-names>PA</given-names></string-name>, <string-name><surname>Falsen</surname> <given-names>E</given-names></string-name>, <string-name><surname>Duerden</surname> <given-names>BI</given-names></string-name></person-group>. <article-title>Actinomycesdentalis sp. nov., from a human dental abscess</article-title>. <source>Int J Syst Evol Microbiol</source>. <year>2005</year>; <volume>55</volume>(<issue>Pt 1</issue>): <fpage>427</fpage>-<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chen</surname> <given-names>T</given-names></string-name>, <string-name><given-names>Yu</given-names> <surname>W-Han</surname></string-name>, <string-name><surname>Izard</surname> <given-names>J</given-names></string-name>, <string-name><surname>Baranova</surname> <given-names>O</given-names></string-name>, <string-name><surname>Lakshmanan</surname> <given-names>A</given-names></string-name>, <string-name><surname>Dewhirst</surname> <given-names>FE</given-names></string-name></person-group>. <article-title>The Human Oral Microbiome Database: a web accessible resource for investigating oral microbe taxonomic and genomic information</article-title>. <source>Database</source>. <year>2010</year>; <comment>Article ID baq013</comment>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Morris</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Coombes</surname> <given-names>KR</given-names></string-name>, <string-name><surname>Koomen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Baggerly</surname> <given-names>KA</given-names></string-name>, <string-name><surname>Kobayashi</surname> <given-names>R</given-names></string-name></person-group> (<year>2005</year>) <article-title>Feature extraction and quantification for mass spectrometry in biomedical applications using the mean spectrum</article-title>. <source>Bioinformatics</source> <volume>21</volume>:<fpage>1764</fpage>-<lpage>1775</lpage></mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="book"><source>MATLAB and Statistics Toolbox 2013b</source>, <publisher-name>The Mathworks, Inc</publisher-name>., <publisher-loc>Natick, massachsetts, United States</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Veloo</surname> <given-names>AC</given-names></string-name>, <string-name><surname>Knoester</surname> <given-names>M</given-names></string-name>, <string-name><surname>Degener</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Kuijper</surname> <given-names>EJ</given-names></string-name></person-group>. <article-title>Comparison of two matrix-assisted laser desorption ionisation-time of flight mass spectrometry methods for the identification of clinically relevant anaerobic bacteria</article-title>. <source>ClinMicrobiol Infect</source>. <year>2011</year>; <volume>17</volume>(<issue>10</issue>): <fpage>1501</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

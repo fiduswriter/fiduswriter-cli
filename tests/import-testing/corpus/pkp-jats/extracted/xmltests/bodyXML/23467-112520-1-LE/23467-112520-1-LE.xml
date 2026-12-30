@@ -1,0 +1,634 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">23467-112520-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Short Communication</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Sampling criteria for identifying human biomonitoring chemical differences in the Canadian Arctic</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Curren</surname>
+<given-names initials="M.S.">Meredith S.</given-names>
+</name>
+<degrees>Ph.D.</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Davis</surname>
+<given-names initials="K.">Karelyn</given-names>
+</name>
+<degrees>M.Sc., Ph.D.</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Oostdam</surname>
+<given-names initials="J.V.">Jay Van</given-names>
+</name>
+<degrees>D.V.M., M.P.H.</degrees>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001"><sup>a</sup>Chemicals Surveillance Bureau, Healthy Environments and Consumer Safety Branch, Health Canada, 269 Laurier Avenue West, Ottawa, Ontario, Canada K1A 0K9 J</aff>
+<aff id="aff0002"><sup>b</sup>Environmental Health Science and Research Bureau, Healthy Environments and Consumer Safety Branch, Health Canada, 50 Columbine Driveway, Tunney&#x2019;s Pasture, Ottawa, Ontario, Canada K1A 0K9</aff>
+<aff id="aff0003"><sup>c</sup> Consultant, Ottawa, Ontario, Canada</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><sup>*</sup>Corresponding author. Tel.: &#x002B;1 613 941 3570; fax: &#x002B;1 613 952 5397. Email addresses:<email>meredith.curren@hc-sc.gc.ca</email> (M.S. Curren), <email>karelyn.davis@hc-sc.gc.ca</email> (K. Davis), <email>jayvoo@icloud.com</email> (J. Van Oostdam)</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2013-11-28">
+<day>28</day>
+<month>11</month>
+<year>2013</year>
+</date>
+<date date-type="accepted" iso-8601-date="2014-01-03">
+<day>03</day>
+<month>01</month>
+<year>2014</year>
+</date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Human biomonitoring studies in the Canadian Arctic have measured a wide range of metals and persistent organic pollutants in Aboriginal and non-Aboriginal mothers during two time periods in the Northwest Territories and Nunavut. This analysis provides preliminary estimates on sample sizes and sampling frequencies required to measure significant changes in maternal blood concentrations for PCB 153 and total mercury. For example, sample sizes of 35 to 40 mothers permit the detection of a 40&#x0025; decrease in these chemical concentrations between two groups (e.g., communities or regions). Improvements in method sensitivity can be achieved by on-going sampling over multiple time periods (e.g., 4 or 5) in these regions, or increasing sample sizes.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>Arctic</kwd>
+<kwd>Inuit</kwd>
+<kwd>human biomonitoring</kwd>
+<kwd>persistent organic pollutants</kwd>
+<kwd>mercury</kwd>
+<kwd>Canada</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="5"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Persistent organic pollutants (POPs) and mercury biomagnify in northern traditional foods and have been linked to human health effects, with most concern placed on the immune, nervous, hormonal, or cardiovascular systems of the fetus. Accordingly, human biomonitoring studies conducted in the Canadian Arctic have frequently examined expectant women to obtain insight on potential risks to the developing child.</p>
+<p>Northern studies indicate that concentrations of many historic POPs have declined in Arctic biota (<xref ref-type="bibr" rid="cit0001">1</xref>) and Canadian Arctic peoples (<xref ref-type="bibr" rid="cit0002">2</xref>) over the past few decades. The fate of mercury in the Arctic is less clear, as both increasing and decreasing concentrations have been observed in biota (<xref ref-type="bibr" rid="cit0003">3</xref>), while human concentrations in Canada have shown a general decline (<xref ref-type="bibr" rid="cit0002">2</xref>). In view of this ambiguity, it becomes desirable to characterize temporal and spatial trends using clear quantitative measures. A statistically robust regression-based analysis method has been developed to describe temporal trends of POPs (<xref ref-type="bibr" rid="cit0001">1</xref>) and mercury (<xref ref-type="bibr" rid="cit0003">3</xref>) in Arctic biota. Although this approach has been undertaken for the general Inuit population in Greenland (<xref ref-type="bibr" rid="cit0004">4</xref>), to our knowledge this kind of statistical rigor has not been used to identify chemical trends or define sampling criteria for human biomonitoring in the Canadian Arctic. To inform future study design, we performed a preliminary statistical analysis of two previous northern biomonitoring studies to estimate sample sizes and sampling frequencies required to report significant changes in blood concentrations for PCB 153 and mercury in mothers from the Northwest Territories and Nunavut.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+</sec>
+<sec id="s0003">
+<title>Study population</title>
+<p>The Northern Contaminants Program (NCP) of Aboriginal Affairs and Northern Development Canada has coordinated maternal biomonitoring studies in the Inuvik Region of the Northwest Territories and the Baffin Region of Nunavut on two occasions (1997-1999 and 2005-2007) (<xref ref-type="bibr" rid="cit0002">2</xref>). All expectant Aboriginal and non-Aboriginal mothers who volunteered for the NCP studies were sampled due to small population sizes, summarized in <xref ref-type="table" rid="t0001">Table 1</xref>. Signed informed consent was obtained from each participant. The study protocols were reviewed and approved by the research ethics boards for each of the participating centres and health authorities, as appropriate.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Demographic variables for mothers from the Inuvik Region of the Northwest Territories, and the Baffin Region of Nunavut.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">&#x00A0;</th>
+<th colspan="2" align="center">Inuvik</th>
+<th colspan="2" align="center">Baffin</th>
+</tr>
+<tr>
+<th align="center">&#x00A0;</th>
+<th align="center">Baseline study: 1998-1999</th>
+<th align="center">Follow-up study: 2005-2006</th>
+<th align="center">Baseline study: 1997</th>
+<th align="center">Follow-up study: 2005-2007</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Age (years)</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Mean (range)</td>
+<td align="char" char=".">25.6 (15 &#x2014;8211; 45)</td>
+<td align="char" char=".">25.3 (16 &#x2014;8211; 39)</td>
+<td align="char" char=".">25.3 (15 - 39)</td>
+<td align="char" char=".">24.1 (15 - 39)</td>
+</tr>
+<tr>
+<td align="left">Ethnicity</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Inuit</td>
+<td align="char" char=".">32.6% (n=31)</td>
+<td align="char" char=".">68.4% (n=54)</td>
+<td align="char" char=".">88.6% (n=31)</td>
+<td align="char" char=".">100% (n=101)</td>
+</tr>
+<tr>
+<td align="left">Dene/Metis</td>
+<td align="char" char=".">44.2% (n=42)</td>
+<td align="char" char=".">24.1% (n=19)</td>
+<td align="left">N/A</td>
+<td align="left">N/A</td>
+</tr>
+<tr>
+<td align="left">Non-Aboriginal</td>
+<td align="char" char=".">23.2% (n=22)</td>
+<td align="char" char=".">7.6% (n=6)</td>
+<td align="char" char=".">11.4% (n=4)</td>
+<td align="left">N/A</td>
+</tr>
+<tr>
+<td align="left">Parity (&#x0023; of children)</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">1</td>
+<td align="char" char=".">40.4% (n=38)</td>
+<td align="char" char=".">36.7% (n=29)</td>
+<td align="char" char=".">34.3% (n=12)</td>
+<td align="char" char=".">21.8% (n=22)</td>
+</tr>
+<tr>
+<td align="char" char=".">2</td>
+<td align="char" char=".">24.5% (n=23)</td>
+<td align="char" char=".">22.8% (n=18)</td>
+<td align="char" char=".">14.3% (n=5)</td>
+<td align="char" char=".">23.8% (n=24)</td>
+</tr>
+<tr>
+<td align="char" char=".">3</td>
+<td align="char" char=".">19.1% (n=18)</td>
+<td align="char" char=".">12.7% (n=10)</td>
+<td align="char" char=".">17.1% (n=6)</td>
+<td align="char" char=".">24.8% (n=25)</td>
+</tr>
+<tr>
+<td align="char" char=".">4+</td>
+<td align="char" char=".">16.0% (n=15)</td>
+<td align="char" char=".">27.8% (n=22)</td>
+<td align="char" char=".">34.3% (n=12)</td>
+<td align="char" char=".">29.7% (n=30)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Statistical analysis</title>
+<p>The polychlorinated biphenyl congener PCB 153 and total mercury were chosen for subsequent analysis because they were nearly 100&#x0025; detected (99.04&#x0025;) and they had amongst the highest variability of all chemicals examined. Here PCB 153 is expressed on a wet weight basis in plasma (&#x03BC;g/L); total mercury is presented in whole blood (&#x03BC;g/L). Probability plots and the Anderson-Darling test demonstrated that both chemicals were lognormally distributed. Statistical inferences were performed on log-transformed data, hence geometric means were assessed on the original scale for a multiplicative effect by determining the percentage increase or decrease in chemical concentration that was detectable and significant.</p>
+<p>We first performed a temporal analysis where a population is re-sampled in subsequent time periods, making the assumption that each time point selects an independent sample of expectant mothers. While independence is typically not assumed for time series or longitudinal studies, the type of temporal dependence is difficult to determine from only two time periods. Further, the sampling design is such that each time period may necessitate a different sample of pregnant women, since the overall population is small and pregnancy is a temporary condition that is difficult to predict. We based these calculations on powers from the Analysis of Variance (ANOVA) hypothesis test. We note that these calculations were approximate since we assumed the estimate of the variability (mean square error or MSE) was constant for two or more time periods. If the MSE were to change, the calculated sample sizes would be different.</p>
+<p>We also examined a situation where two groups (e.g., region, ethnicity, or community) of equal size are sampled during the same time period. From the lognormal distributions, we were able to declare the geometric mean of the first group as being significantly different from the second if it is greater than the corresponding upper confidence limit, or less than the lower confidence limit. This method of calculating confidence intervals on the log scale ensures the lower bound is always positive. As a result, however, they are no longer symmetric about the geometric mean. These group sample size calculations are based on the observed variation of a single pooled dataset for each chemical, expressed as the log of the standard deviation (logsd).</p>
+<p>Sample size calculations were based on 80&#x0025; power (&#x03B2; &#x003D; 0.20) and using a significance level (&#x03B1;) of 0.05, at a 95&#x0025; confidence interval on the log scale. All statistical analyses were performed using the software package SAS Enterprise Guide 4.2 (Statistical Analysis System).</p>
+</sec>
+<sec id="s0005">
+<title>Results and Discussion</title>
+<p><xref ref-type="table" rid="t0002">Table 2</xref> presents our temporal analysis in terms of measurable percent decreases in geometric mean concentrations for PCB 153 and total mercury, in anticipation of future decreases in human chemical concentrations. We observed that fewer samples are required as the number of time periods increases. For instance, in order to detect an overall 35&#x0025; decrease in PCB 153 concentration, we would need to sample 40 mothers over each of two time periods, 33 mothers over each of three time periods, and so on. The number of samples required to measure the same percent change in total mercury is slightly higher.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Percent decrease in geometric mean concentrations for PCB 153 and total mercury that can be detected for different sample sizes as the number of time periods increases (MSE &#x003D; 0.8757 for PCB 153; MSE &#x003D; 1.0422 for total mercury).</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Log Difference</th>
+<th align="center">% Decrease</th>
+<th align="center">Time Periods</th>
+<th align="center">Sample size per period</th>
+<th align="center">Time Periods</th>
+<th align="center">Sample size per period</th>
+<th align="center">Time Periods</th>
+<th align="center">Sample size per period</th>
+<th align="center">Time Periods</th>
+<th align="center">Sample size per period</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="char" char=".">PCB 153</td>
+<td colspan="9" valign="top">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">0.10</td>
+<td align="char" char=".">10.5</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">345</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">283</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">240</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">210</td>
+</tr>
+<tr>
+<td align="char" char=".">0.15</td>
+<td align="char" char=".">16.2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">154</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">127</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">108</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">94</td>
+</tr>
+<tr>
+<td align="char" char=".">0.20</td>
+<td align="char" char=".">22.1</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">87</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">72</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">61</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">54</td>
+</tr>
+<tr>
+<td align="char" char=".">0.30</td>
+<td align="char" char=".">35.0</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">40</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">33</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">28</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">25</td>
+</tr>
+<tr>
+<td align="char" char=".">0.40</td>
+<td align="char" char=".">49.2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">23</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">19</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">16</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">15</td>
+</tr>
+<tr>
+<td align="char" char=".">0.50</td>
+<td align="char" char=".">64.9</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">15</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">13</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">10</td>
+</tr>
+<tr>
+<td align="char" char=".">0.60</td>
+<td align="char" char=".">82.2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">7</td>
+</tr>
+<tr>
+<td align="char" char=".">0.70</td>
+<td align="char" char=".">101</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">6</td>
+</tr>
+<tr>
+<td align="char" char=".">0.80</td>
+<td align="char" char=".">123</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">5</td>
+</tr>
+<tr>
+<td align="char" char=".">0.90</td>
+<td align="char" char=".">146</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4</td>
+</tr>
+<tr>
+<td align="char" char=".">1.00</td>
+<td align="char" char=".">172</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4</td>
+</tr>
+<tr>
+<td align="left">Total Mercury</td>
+</tr>
+<tr>
+<td colspan="9" valign="top">0.10</td>
+<td align="char" char=".">10.5</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">410</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">336</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">286</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">250</td>
+</tr>
+<tr>
+<td align="char" char=".">0.15</td>
+<td align="char" char=".">16.2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">183</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">150</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">128</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">112</td>
+</tr>
+<tr>
+<td align="char" char=".">0.20</td>
+<td align="char" char=".">22.1</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">104</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">85</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">72</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">64</td>
+</tr>
+<tr>
+<td align="char" char=".">0.30</td>
+<td align="char" char=".">35.0</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">47</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">39</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">33</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">29</td>
+</tr>
+<tr>
+<td align="char" char=".">0.40</td>
+<td align="char" char=".">49.2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">27</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">22</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">19</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">17</td>
+</tr>
+<tr>
+<td align="char" char=".">0.50</td>
+<td align="char" char=".">64.9</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">18</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">15</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">13</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">11</td>
+</tr>
+<tr>
+<td align="char" char=".">0.60</td>
+<td align="char" char=".">82.2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">13</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">8</td>
+</tr>
+<tr>
+<td align="char" char=".">0.70</td>
+<td align="char" char=".">101</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">7</td>
+</tr>
+<tr>
+<td align="char" char=".">0.80</td>
+<td align="char" char=".">123</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">5</td>
+</tr>
+<tr>
+<td align="char" char=".">0.90</td>
+<td align="char" char=".">146</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">5</td>
+</tr>
+<tr>
+<td align="char" char=".">1.00</td>
+<td align="char" char=".">172</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Our group analysis in <xref ref-type="table" rid="t0003">Table 3</xref> describes the percent change that can be measured between two populations during a single time period. For example, a sample size of 40 participants (for each group) allows a 39.1&#x0025; decrease or a 64.3&#x0025; increase in the PCB 153 concentration to be detected. In other words, if the geometric mean concentration of the first group is 1 &#x00B5;g/L, then the second group is significantly different if its geometric mean is smaller than 0.609 &#x00B5;g/L or larger than 1.643 &#x00B5;g/L. As before, the estimates for total mercury are slightly larger. Chemicals with less variability will have a higher degree of precision using the sample sizes presented here.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Percentage increase and decrease in geometric mean concentrations for PCB 153 and total mercury that can be detected when comparing two different groups of equal size (logsd &#x003D; 1.132 for PCB 153; logsd &#x003D; 1.203 for total mercury).</title></caption>
+<table>
+<thead>
+<tr>
+<th rowspan="2" align="center">Group sample size</th>
+</tr>
+<tr>
+<td colspan="2" align="center">PCB 153</td>
+<td colspan="2" align="center">Total mercury</td>
+</tr>
+<tr>
+<td align="center">&#x00A0;</td>
+<td align="center">% Decrease</td>
+<td align="center">% Increase</td>
+<td align="center">% Decrease</td>
+<td align="center">% Increase</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="char" char=".">10</td>
+<td align="char" char=".">62.9</td>
+<td align="char" char=".">170</td>
+<td align="char" char=".">65.2</td>
+<td align="char" char=".">187</td>
+</tr>
+<tr>
+<td align="char" char=".">15</td>
+<td align="char" char=".">55.5</td>
+<td align="char" char=".">125</td>
+<td align="char" char=".">57.7</td>
+<td align="char" char=".">137</td>
+</tr>
+<tr>
+<td align="char" char=".">20</td>
+<td align="char" char=".">50.4</td>
+<td align="char" char=".">102</td>
+<td align="char" char=".">52.6</td>
+<td align="char" char=".">111</td>
+</tr>
+<tr>
+<td align="char" char=".">30</td>
+<td align="char" char=".">43.6</td>
+<td align="char" char=".">77.4</td>
+<td align="char" char=".">45.6</td>
+<td align="char" char=".">83.8</td>
+</tr>
+<tr>
+<td align="char" char=".">40</td>
+<td align="char" char=".">39.1</td>
+<td align="char" char=".">64.3</td>
+<td align="char" char=".">41.0</td>
+<td align="char" char=".">69.4</td>
+</tr>
+<tr>
+<td align="char" char=".">50</td>
+<td align="char" char=".">35.8</td>
+<td align="char" char=".">55.9</td>
+<td align="char" char=".">37.6</td>
+<td align="char" char=".">60.2</td>
+</tr>
+<tr>
+<td align="char" char=".">60</td>
+<td align="char" char=".">33.3</td>
+<td align="char" char=".">50.0</td>
+<td align="char" char=".">35.0</td>
+<td align="char" char=".">53.8</td>
+</tr>
+<tr>
+<td align="char" char=".">70</td>
+<td align="char" char=".">31.3</td>
+<td align="char" char=".">45.5</td>
+<td align="char" char=".">32.9</td>
+<td align="char" char=".">49.0</td>
+</tr>
+<tr>
+<td align="char" char=".">80</td>
+<td align="char" char=".">29.6</td>
+<td align="char" char=".">42.0</td>
+<td align="char" char=".">31.1</td>
+<td align="char" char=".">45.2</td>
+</tr>
+<tr>
+<td align="char" char=".">90</td>
+<td align="char" char=".">28.2</td>
+<td align="char" char=".">39.2</td>
+<td align="char" char=".">29.6</td>
+<td align="char" char=".">42.1</td>
+</tr>
+<tr>
+<td align="char" char=".">100</td>
+<td align="char" char=".">26.9</td>
+<td align="char" char=".">36.9</td>
+<td align="char" char=".">28.4</td>
+<td align="char" char=".">39.6</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>These results demonstrate that as study population sizes are increased, smaller percent changes in chemical concentrations can be detected. However, this approach for improving method sensitivity may present a challenge for future biomonitoring in the Canadian Arctic, particularly during maternal studies, due to the inherent challenges of examining sparse populations in remote regions such as the Arctic (<xref ref-type="bibr" rid="cit0005">5</xref>). Improvements in method sensitivity may be better achieved by increasing the number of sampling time periods from two to four or five in order to achieve a precision of less than 20&#x0025;. The northern data examined here indicates that it has been possible to confidently detect contaminant concentration decreases in the range of 20 to 50&#x0025;, depending on the chemical, based on prior sample sizes ranging from 30 to 100 mothers (<xref ref-type="bibr" rid="cit0002">2</xref>). However, since these samples are not random population samples, care must be taken when making conclusions on sample size and temporal trends. We also acknowledge that with additional time points, other statistical approaches to analyzing trends over time would involve regression and/or time series methods. Such methods are more computationally involved and typically require more than five time periods to adequately assess the changes in contaminant levels over time.</p>
+</sec>
+</body>
+<back>
+<ack><title>Acknowledgements</title>
+<p>The authors gratefully acknowledge the women from the Northwest Territories and Nunavut who volunteered to participate in the NCP studies. Special thanks are given to the Northern Contaminants Program, the Chemicals Management Plan, the Government of the Northwest Territories, and the Government of Nunavut for their support and financial assistance for human health research projects in Arctic Canada. We also thank Bryan Adlard, Tara Leech, and Shawn Donaldson for their assistance preparing the manuscript.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rig&#x00E9;t</surname> <given-names>F</given-names></string-name>, <string-name><surname>Bignert</surname> <given-names>A</given-names></string-name>, <string-name><surname>Braune</surname> <given-names>B</given-names></string-name>, <string-name><surname>Stow</surname> <given-names>J</given-names></string-name>, <string-name><surname>Wilson</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Temporal trends of legacy POPs in Arctic biota, an update</article-title>. <source>Sci Total Environ</source>. <year>2010</year>;<volume>408</volume>:<fpage>2874</fpage>-<lpage>84</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Donaldson</surname> <given-names>SG</given-names></string-name>, <string-name><surname>Van Oostdam</surname> <given-names>J</given-names></string-name>, <string-name><surname>Tikhonov</surname> <given-names>C</given-names></string-name>, <string-name><surname>Feeley</surname> <given-names>M</given-names></string-name>, <string-name><surname>Armstrong</surname> <given-names>B</given-names></string-name>, <string-name><surname>Ayotte</surname> <given-names>P</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Environmental contaminants and human health in the Canadian Arctic</article-title>. <source>Sci Total Environ</source>. <year>2010</year>;<volume>408</volume>:<fpage>5165</fpage>-<lpage>234</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rig&#x00E9;t</surname> <given-names>F</given-names></string-name>, <string-name><surname>Braune</surname> <given-names>B</given-names></string-name>, <string-name><surname>Bignert</surname> <given-names>A</given-names></string-name>, <string-name><surname>Wilson</surname> <given-names>S</given-names></string-name>, <string-name><surname>Aars</surname> <given-names>J</given-names></string-name>, <string-name><surname>Born</surname> <given-names>E</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Temporal trends of Hg in Arctic biota, an update</article-title>. <source>Sci Total Environ</source>. <year>2011</year>;<volume>409</volume>:<fpage>3520</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bjerregaard</surname> <given-names>P</given-names></string-name>, <string-name><surname>Pedersen</surname> <given-names>HS</given-names></string-name>, <string-name><surname>Nielsen</surname> <given-names>NO</given-names></string-name>, <string-name><surname>Dewailly</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Population surveys in Greenland 1993-2009: Temporal trend of PCBs and pesticides in the general Inuit population by age and urbanisation</article-title>. <source>Sci Total Environ</source>. <year>2013</year>;<volume>454</volume>-<volume>455</volume>:<fpage>283</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Odland</surname> <given-names>J&#x00D8;</given-names></string-name>, <string-name><surname>Nieboer</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Human biomonitoring in the Arctic. Special challenges in a sparsely populated area</article-title>. <source>Int J Hyg Environ Health</source>. <year>2012</year>;<volume>215</volume>:<fpage>159</fpage>-<lpage>67</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">10611-55310-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Original article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Studies on strains of <italic>Streptococcus mutans</italic> isolated from caries- active and caries-free individuals in Iceland</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Holbrook</surname>
+<given-names initials="W.P.">W Peter</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Magn&#250;sd&#243;ttir</surname>
+<given-names initials="M.O.">Margr&#233;t O</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Faculty of Odontology, University of Iceland,</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Professor W. Peter Holbrook, <email>phol@hi.is</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2011-10-10"><day>10</day><month>10</month><year>2011</year></date>
+<date date-type="accepted" iso-8601-date="2012-02-21"><day>21</day><month>02</month><year>2012</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Dental caries has been strongly associated with mutans streptococci, particularly <italic>Streptococcus mutans</italic> and <italic>S. sobrinus</italic>. Many studies have linked these organisms to the carious process and counts of mutans streptococci have been used to monitor caries risk. The high levels of caries generally found in Iceland have enabled several studies to be performed on the variation within strains of <italic>S. mutans</italic>. This paper reports some studies showing phenotypic differences between strains of <italic>S. mutans</italic> that were related to whether the strain was isolated from an individual with active caries or from a caries-free subject. Strains from individuals with active caries generally adhered better to apatite, were more vigorous in decalcifying apatite and had bacteriocin-like activity that was likely to help the strain compete successfully with other strains, for example in the dental plaque biofilm.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd><italic>Streptococcus mutans</italic></kwd>
+<kwd>dental caries</kwd>
+<kwd>bacteriocin</kwd>
+<kwd>decalcification</kwd>
+<kwd>hydroxyapatite</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="3"/>
+<ref-count count="32"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p><italic>Streptococcus mutans</italic> has been recognised for many years as the predominant microorganism in the aetiology of dental caries. It is the key cariogenic organism according to the &#8220;specific plaque hypothesis&#8221; [<xref ref-type="bibr" rid="cit0001">1</xref>] and a considerable amount of research has been carried out on the role of this organism in causing caries and in predicting a higher caries risk [<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0003">3</xref>]. Counts of mutans streptococci from clinical samples, usually salivary samples, have been extensively used to predict and monitor caries risk [<xref ref-type="bibr" rid="cit0004">4</xref>-<xref ref-type="bibr" rid="cit0006">6</xref>] Furthermore <italic>S. mutans</italic> has been shown to be transmitted from mother to child, leading to the potential early onset of caries [<xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0008">8</xref>]; to colonise the mouths of children during &#8220;windows of infectivity&#8221; that also open up the possibility of caries [<xref ref-type="bibr" rid="cit0009">9</xref>]. Early colonisation of the mouth with mutans streptococci results in more caries later in life [<xref ref-type="bibr" rid="cit0003">3</xref>] and high counts of mutans streptococci in samples of dental plaque or saliva have been shown to predict a higher incidence of caries [<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0005">5</xref>]. The considerable amount of clinical data linking mutans streptococci to dental caries is further backed up by a vast amount of laboratory and animal studies, not least the production of a vaccine [<xref ref-type="bibr" rid="cit0010">10</xref>] that has been shown to protect against caries induced in experimental animals, including monkeys, by <italic>S. mutans</italic> and a highly cariogenic diet.</p>
+<p>Dental caries has been a major problem in Iceland for several decades. The prevalence of caries was higher than in other Nordic countries [<xref ref-type="bibr" rid="cit0011">11</xref>] and the decline in caries recorded in N. America, Europe and elsewhere in the latter part of the 20<sup>th</sup> century did not occur in Iceland until later and, according to the latest surveys, caries prevalence seems to have risen again [<xref ref-type="bibr" rid="cit0012">12</xref>]. A number of studies of mutans streptococci have been carried out in Iceland that have served to confirm a number of conclusions that fit with the specific plaque hypothesis. (13-16). Interestingly, one longitudinal study of the development of approximal caries on originally healthy approximal tooth surfaces showed that <italic>S. mutans</italic> sometimes only appeared on the particular approximal tooth surface after the development of caries as detected radiographically. In all cases the count of <italic>S. mutans</italic> increased following the onset of caries (16).</p>
+<p><italic>Streptococcus sobrinus</italic> belongs to the group termed mutans streptococci and was originally a serotype (d,g,h) of <italic>S. mutans</italic>, later being reclassified as a species and one that is known to be particularly cariogenic due to its enhanced production of acid and tolerance of low pH. <italic>S. sobrinus</italic> is, consequently, often associated with particularly severe caries both in studies of communities [<xref ref-type="bibr" rid="cit0017">17</xref>] and individuals [<xref ref-type="bibr" rid="cit0018">18</xref>,<xref ref-type="bibr" rid="cit0019">19</xref>] and its frequency in the oral flora was found to be high in Iceland and associated with more observed caries [<xref ref-type="bibr" rid="cit0018">18</xref>-<xref ref-type="bibr" rid="cit0020">20</xref>].</p>
+<p><italic>S. mutans</italic> has been isolated from individuals in Iceland over at least three decades and a number of microbiological factors have been investigated. It has been of particular interest that <italic>S. mutans</italic> strains were sometimes isolated from individuals that had no caries although high counts of mutans streptococci in saliva samples were usually isolated from individuals with much caries. The salivary count of <italic>S. mutans</italic> was a significant component in a caries activity test developed from the analysis of salivary, microbiological and dietary data collected in a longitudinal study of Icelandic children aged 4-6y [<xref ref-type="bibr" rid="cit0005">5</xref>,<xref ref-type="bibr" rid="cit0015">15</xref>] However, the mutans count alone was not sufficient to give a reliable indication of caries risk for any particular individual. K&#246;hler and Krasse [<xref ref-type="bibr" rid="cit0021">21</xref>] demonstrated in a hamster model, greatly increased carious destruction of teeth when the experimental animal was fed a cariogenic diet including a strain of <italic>S. mutans</italic> from an Icelandic patient compared with an experimental animal receiving the same diet but including the <italic>S. mutans</italic> strain Ingbritt, that has been widely used in microbiological studies of caries. This finding [<xref ref-type="bibr" rid="cit0021">21</xref>] prompted further studies of the role of mutans streptococci in caries that have subsequently been carried out in the research laboratory of the Faculty of Odontology, University of Iceland. In particular one aim was to determine if any differences were present between those strains of <italic>S. mutans</italic> that were isolated from individuals with no caries compared with those strains isolated from individuals with much caries. These investigations were used to determine phenotypic differences between strains in these two categories. Studies on this collection of strains over a number of years have included investigation of adherence of the strains to hydroxyapatite and decalcification of hydroxyapatite. Both these properties can be envisaged to play a role in the caries process and represent areas where strain differences may be significant with respect to pathogenicity. Later, bacteriocin-like activity was investigated as such bacterial interaction might play a role in determining which bacteria can become established in the dental plaque biofilm [<xref ref-type="bibr" rid="cit0022">22</xref>,<xref ref-type="bibr" rid="cit0023">23</xref>]</p>
+</sec>
+<sec id="s0002">
+<title>Materials and Methods</title>
+<p>Strains of <italic>S. mutans</italic> were collected regularly from subjects of different ages from four years up to adulthood as part of one of a number of research projects aimed at assessing caries risk [<xref ref-type="bibr" rid="cit0015">15</xref>,<xref ref-type="bibr" rid="cit0016">16</xref>,<xref ref-type="bibr" rid="cit0018">18</xref>,<xref ref-type="bibr" rid="cit0020">20</xref>]. Ethical permission for each study was obtained from the relevant authority in Iceland as appropriate. Following the completion of these individual studies a collection of 38 strains of <italic>S.mutans</italic> was established (24 from subjects with active caries and 14 from individuals that were caries-free according to the examination criteria used in each particular study). All strains were stored frozen at -80&#176;C in a preservative medium (Nunc cryotubes, Fisher Scientific Loughborough, UK) All personal identifiers were removed and the strain collection was merely grouped into the identification of the species as <italic>S. mutans</italic> or <italic>S. sobrinus</italic> and the disease category as either caries-free or considerable active caries above average for the age group.</p>
+<sec id="s0003">
+<title>Adherence to hydroxyapatite</title>
+<p>Test strains were removed from the freezer, cultured for 48 h in Todd-Hewitt broth (Difco) and subsequently incubated overnight in Todd-Hewitt broth containing tritiated thymidine and hydroxyapatite powder (Sigma-Aldrich) [<xref ref-type="bibr" rid="cit0024">24</xref>]. The cultures were shaken gently on a Gyro rocker (Stuart Scientific, KeisonInternational Ltd, UK). Following this treatment, the cultures were centrifuged and washed to remove non-adherent bacteria. The apatite powder was dissolved in 1N HCl and 0.25 mL aliquots transferred to a scintillation tube to which were added 1 mL Hionic fluor scintillation fluid and the radioactive count recorded in a scintillation counter (Packard instruments, Rockville, Md, USA).</p>
+</sec>
+<sec id="s0004">
+<title>Decalcification of apatite</title>
+<p>The ability of strains of different <italic>S. mutans</italic> to decalcify hydroxyapatite was assessed using the method described by Chestnutt <italic>et al</italic> [<xref ref-type="bibr" rid="cit0025">25</xref>]. Test strains from caries-active individuals (24 strains) and caries-free individuals (14 strains) aged 7-20 years were obtained from the strain collection and cultured for 24 h in Todd-Hewitt broth (Difco). Cultures were centrifuged and 40 mg of bacterial deposit was resuspended in 400&#181;L glucose to which 40 mg hydroxyapatite slurry (Sigma) was added. This culture was incubated for 5 h at 37<sup>o</sup> C on a Gyro rocker (Stuart Scientific, Keison International Ltd, UK). Cultures were then centrifuged for 20 min at 15,000 rpm (Microspin 12S, Sorvall Instruments, UK). Then the pH of the supernatant fluid was determined and the calcium concentration of the supernatant was determined using 10 &#181;L aliquots tested in a clinical chemistry autoanalyser (Kodak, Rochester, USA) at 680 nm.</p>
+</sec>
+<sec id="s0005">
+<title>Bacteriocin-like activity</title>
+<p>The bacteriocin-like inhibitory effect was tested, using the methods of Rogers [<xref ref-type="bibr" rid="cit0022">22</xref>] and Parrot et al. [<xref ref-type="bibr" rid="cit0023">23</xref>]. All eight test strains of <italic>S. mutans</italic> from caries-active individuals with open caries and the eight test strains from caries-free individuals were investigated against each other . Thus each strain was tested for bacteriocin-like activity against 15 strains of <italic>S. mutans</italic>. In addition, 14 <italic>S. mutans</italic> strains (seven from caries active and seven from caries-free individuals) were tested using the same methodology against a laboratory collection of 25 oral microorganisms as listed in <xref ref-type="table" rid="t0003">Table 3</xref>. All test strains were grown overnight in Todd-Hewitt broth, yielding approximately 10<sup>5</sup>/ cfu/ mL, and 1 ml of each culture was used to inoculate pour-plates of semi-solid tryptic-soy-yeast-extract agar. In this role the strains were indicator strains of bacteriocin-like production. After the pour plates had set all of the test strains were stab-inoculated into the agar surface of each pour plate. These pour plates were then incubated at 37&#176;C in a candle jar for 48 h and zones of inhibition of the indicator strain around the stab inoculations were viewed in a bifocal microscope and the diameter of the zone of inhibition measured. Zones of inhibition of the indicator strains around the stab inoculated test strain ranged from 7 to 12 mm and all zones of diameter 7 mm or greater were recorded as positive for bacteriocin activity.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Bacteriocin-like activity against oral commensals by 14 strains of S. mutans, seven from caries-active subjects and seven from caries-free subjects</title></caption>
+<table>
+<thead>
+<tr>
+<th>Indicator organism</th>
+<th>(no. of strains tested)</th>
+<th colspan="2">Total number of indicator oral bacteria inhibited by the producer strains for each test group of <italic>S. mutans</italic> (number inhibited/ number of tests)</th>
+</tr>
+<tr>
+<th></th>
+<th></th>
+<th>Caries free ( N=7)</th>
+<th>Caries active (N=7)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><italic>S. salivarius</italic></td>
+<td align="center">3</td>
+<td align="center">15/21</td>
+<td align="center">5/21</td>
+</tr>
+<tr>
+<td align="left"><italic>S. bovis</italic></td>
+<td align="center">1</td>
+<td align="center">4/7</td>
+<td align="center">2/7</td>
+</tr>
+<tr>
+<td align="left"><italic>S. sanguinis</italic></td>
+<td align="center">1</td>
+<td align="center">5/7</td>
+<td align="center">7/7</td>
+</tr>
+<tr>
+<td align="left"><italic>S. mitis</italic></td>
+<td align="center">4</td>
+<td align="center">16/28</td>
+<td align="center">10/28</td>
+</tr>
+<tr>
+<td align="left"><italic>S. sobrinus</italic></td>
+<td align="center">2</td>
+<td align="center">7/14</td>
+<td align="center">4/14</td>
+</tr>
+<tr>
+<td align="left">&#x201C;Viridans streptococci&#x201D;</td>
+<td align="center">3</td>
+<td align="center">16/21</td>
+<td align="center">13/21</td>
+</tr>
+<tr>
+<td align="left"><italic>S. pneumoniae</italic></td>
+<td align="center">4</td>
+<td align="center">25/28</td>
+<td align="center">18/28</td>
+</tr>
+<tr>
+<td align="left">Staphylococci coag.+</td>
+<td align="center">3</td>
+<td align="center">11/21</td>
+<td align="center">5/21</td>
+</tr>
+<tr>
+<td align="left">Staphylococci coag. &#x2013;</td>
+<td align="center">2</td>
+<td align="center">8/14</td>
+<td align="center">4/14</td>
+</tr>
+<tr>
+<td align="left"><italic>Lactobacillus</italic> sp.</td>
+<td align="center">2</td>
+<td align="center">8/14</td>
+<td align="center">9/14</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+</sec>
+<sec id="s0006">
+<title>Results</title>
+<p><italic>Adherence of S. mutans strains to hydroxyapatite</italic></p>
+<p>Strains of <italic>S. mutans</italic> isolated from caries-active individuals were found to adhere significantly better to apatite than did those strains isolated from caries-free subjects (Student&#180;s t-test; P&#x003C;0.05), see <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Scintillation counts for strains of <italic>S. mutans</italic> from caries-active and caries free subjects and adhering to hydroxyapatite</title></caption>
+<table>
+<thead>
+<tr>
+<th>Strains from individuals :</th>
+<th>Mean scintillation count (cpm)</th>
+<th>(s.d.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Caries active</td>
+<td align="left">1639</td>
+<td align="left">(961)</td>
+</tr>
+<tr>
+<td align="left">Caries free</td>
+<td align="left">603</td>
+<td align="left">(103)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p><italic>Decalcification of hydroxyapatite by strains of S. mutans</italic> Strains of <italic>S. mutans</italic> from individuals with active caries were found to release significantly more calcium from hydroxyapatite than strains isolated from caries-free individuals (Student&#x00B4;s t-test; P&#x003C;0.02), see <xref ref-type="table" rid="t0002">Table 2</xref>.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Calcium released from hydroxyapatite by strains of <italic>S. mutans</italic> from caries-active and caries free subjects</title></caption>
+<table>
+<thead>
+<tr>
+<th>Strains isolated from individuals:</th>
+<th>Mean calcium release (mmol/L) (s.d.)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Caries free</td>
+<td align="center">10.5 (4.1)</td>
+</tr>
+<tr>
+<td align="left">Caries active</td>
+<td align="center">15.7 (6.6)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The pH of the individual cultures was measured at the end of the incubation period. Considerable strain variation in the final pH was observed with pH values from caries-active individuals ranging from 4.1 to 4.9 (mean 4.4; s.d. 0.23) and from caries-free individuals 4.2 to 5.1 ( mean 4.6; s.d. 0.19) but the difference in final pH between strains was significantly lower in the cultures containing strains from caries-active individuals (Student&#180;s t-test; P&#x003C; 0.01).</p>
+<sec id="s0007">
+<title>Bacteriocin-like activity</title>
+<p>Strains isolated from caries-active subjects showed greater bacteriocin-like activity against other isolates of <italic>S. mutans (</italic>average 3.4 strains<italic>)</italic> than did strains isolated from subjects that were caries free (average 1.0 strains; p&#x003C;0.01(chi<sup>2</sup>); see <xref ref-type="fig" rid="f0001">Fig. 1</xref>). Furthermore 7/8 strains from caries active individuals inhibited &#8805;2 other strains of <italic>S. mutans</italic>whereas only 1/8 strains from a caries-free individual inhibited &#8805;2 other strains of <italic>S. mutans.</italic></p>
+<fig id="f0001">
+<label>Fig.1.</label>
+<caption><title>Pattern of bacteriocin-like activity within strains of <italic>S. mutans</italic> (strains 1-8 isolated from caries-free subjects and strains 9-16 from caries-active subjects). Note that the strains from caries-active subjects produce bacteriocins that inhibit growth of more indicator strains than do strains isolated from caries-free subjects.</title></caption>
+<graphic xlink:href="10611-55310-1-LE_F0001.jpg"/>
+</fig>
+<p>When bacteriocin-like inhibition of 25 oral commensal organisms by <italic>S. mutans</italic> producer strains was tested (7 strains from caries active individuals and 7 strains from caries-free individuals) the strains of <italic>S. mutans</italic> from caries-free individuals were found to be significantly more inhibitory to other oral commensals than the strains from caries active individuals (P&#x003C;0.001; see <xref ref-type="table" rid="t0003">Table 3</xref>).</p>
+<p>Thus the seven <italic>S. mutans</italic> strains from caries-free individuals inhibited other oral commensals in a total of 88/126 tests whereas the seven <italic>S. mutans</italic> strains inhibited from caries-active individuals inhibited oral commensals in only 58/126 tests (t-test; P&#x003C;0.05)</p>
+</sec>
+</sec>
+<sec id="s0008">
+<title>Discussion</title>
+<p>Intitially studies of the role of <italic>S. mutans</italic> in caries in Iceland was expected to confirm the pathogenic role of this organism and indeed it was hoped to add to our knowledge of the pathogenic capacity of this bacterium in the light of the high levels of caries that were being investigated. The findings of K&#246;hler and Krasse [<xref ref-type="bibr" rid="cit0021">21</xref>] that an Icelandic strain of <italic>S. mutans</italic> was particularly cariogenic in an animal model reinforced this line of thought. Laboratory studies then demonstrated that Icelandic strains of <italic>S. mutans</italic> from subjects with active caries indeed adhered significantly better to hydroxyapatite and decalcified hydroxyapatite significantly more than strains isolated from subjects that were caries free. Furthermore the prevalence of <italic>S. sobrinus</italic> had been found in several studies [<xref ref-type="bibr" rid="cit0018">18</xref>-<xref ref-type="bibr" rid="cit0020">20</xref>] to be relatively high in the Icelandic population, reinforcing the view that the teeth of Icelanders were in a rather more cariogenic environment than was found in many other studies being carried out at this time.</p>
+<p>With the development of the ecological plaque hypothesis [<xref ref-type="bibr" rid="cit0027">27</xref>,<xref ref-type="bibr" rid="cit0028">28</xref>] the emphasis on the differing cariogenic potentials of strains of mutans streptococci began to wane. Studies of bacteriocin-like activity among the Icelandic test strains suggested indeed that the strains of <italic>S. mutans</italic> from caries active subjects were more aggressive at inhibiting other strains of <italic>S. mutans</italic> than those strains isolated from caries-free individuals. Thus <italic>S. mutans</italic> from caries-active individuals may dominate the less cariogenic strains of the same species and succeed in finding space to adhere and multiply within the cariogenic dental plaque biofilm. In caries-free individuals, however, the apparently less cariogenic strains of <italic>S. mutans</italic> appear to compete more successfully against other oral commensals than do the more cariogenic strains of <italic>S. mutans</italic>. These less cariogenic strains then occupy the niche for <italic>S. mutans</italic>-like organism within the dental plaque biofilm and thus help maintain its low cariogenicity. Several studies of bacteriocin-like properties have suggested a significant role for this activity in the ecology of dental plaque [<xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0029">29</xref>-<xref ref-type="bibr" rid="cit0031">31</xref>]. It is quite possible that the differing degrees of cariogenicity seen in <italic>S. mutans</italic> strains from caries-active and caries-free subjects could be a reflection of the oral/ dental environment from which the organisms were originally isolated rather than a genetically determined pathogenic potential. Thus <italic>S. mutans</italic> bacteria in a dental biofilm that has ready access to sucrose could have several metabolic pathways working that contribute to the cariogenicity of the organism whereas <italic>S. mutans</italic> strains from a biofilm that is less exposed to sucrose, for example, may have to compete with other organisms to retain a place in the biofilm but this possibly results in less expression of the cariogenic potential of the <italic>S. mutans</italic> strain.</p>
+<p>In developing this hypothesis further the authors were fortunate in being asked to submit strains of <italic>S. mutans</italic> from this collection to an international study of possible genetic differences between strains isolated from caries-active and caries-free individuals. This investigation was carried out by recently by Beighton and co-workers [<xref ref-type="bibr" rid="cit0032">32</xref>] and showed no genetic differences between strains and thus reinforces somewhat the ecological plaque hypothesis and the idea that the increased cariogenic properties found in strains of <italic>S. mutans</italic> from caries-active subjects are manifestations of phenotypic characteristics related to the environment from which the strains were sampled. It may also serve to illustrate the considerable potential for adaptability of strains of <italic>S. mutans</italic> in the oral cavity.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>[1]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Loesche</surname> <given-names>WJ</given-names></string-name></person-group>. <article-title>Clinical and microbiological aspects of chemotherapeutic agents used according to the specific plaque hypothesis</article-title>. <source>J Dent Res</source> <year>1979</year>, <volume>58</volume>:<fpage>2404</fpage>-<lpage>2412</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>[2]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zickert</surname> <given-names>I</given-names></string-name>, <string-name><surname>Emilson</surname> <given-names>CG</given-names></string-name>, <string-name><surname>Krasse</surname> <given-names>B</given-names></string-name></person-group>. <article-title><italic>Streptococcus mutans</italic>, lactobacilli and dental health in 13-14-year-old Swedish children</article-title>. <source>Community Dent Oral Epidemiol</source> <year>1982</year>;<volume>10</volume>:<fpage>77</fpage>-<lpage>81</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>[3]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>K&#x00F6;hler</surname> <given-names>B</given-names></string-name>, <string-name><surname>Pettersson</surname> <given-names>BM</given-names></string-name>, <string-name><surname>Brathall</surname> <given-names>D</given-names></string-name></person-group>. <article-title><italic>Streptococcus mutans</italic> in plaque and saliva and the development of caries</article-title>. <source>Scand J Dent Res</source> <year>1981</year>; <volume>89</volume>:<fpage>19</fpage>-<lpage>25</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>[4]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Holbrook</surname> <given-names>WP</given-names></string-name></person-group>. <article-title>Bacteriological tests as an aid in the management of dental caries in Iceland</article-title>. <source>World J Microbiol Biotechnol</source> <year>1992</year>;<volume>8</volume>: <fpage>60</fpage>-<lpage>64</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>[5]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Holbrook</surname> <given-names>WP</given-names></string-name>, <string-name><surname>de Soet</surname> <given-names>JJ</given-names></string-name>, <string-name><surname>De Graaff</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Prediction of dental caries in preschool children</article-title>. <source>Caries Res</source> <year>1993</year>;<volume>27</volume>: <fpage>424</fpage>-<lpage>430</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>[6]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Holbrook</surname> <given-names>WP</given-names></string-name></person-group>. <article-title>Dental caries and cariogenic factors in preschool urban Icelandic children</article-title>. <source>Caries Res</source> <year>1993</year>;<volume>27</volume>: <fpage>431</fpage>-<lpage>437</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>[7]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Alaluusua</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Transmission of mutans streptococci</article-title>. <source>Proc Finn Dent Soc</source>. <year>1991</year>;<volume>87</volume>:<fpage>443</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>[8]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Berkowitz</surname> <given-names>RJ</given-names></string-name></person-group>. <article-title>Mutans streptococci: acquistion and transmission</article-title>. <source>Pediatr Dent</source> <year>2006</year> ;<volume>28</volume>:<fpage>106</fpage>-<lpage>9</lpage>; discussion 192-198.</mixed-citation></ref>
+<ref id="cit0009"><label>[9]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Caufield</surname> <given-names>PW</given-names></string-name>, <string-name><surname>Cutter</surname> <given-names>GR</given-names></string-name>, <string-name><surname>Dasanayake</surname> <given-names>AP</given-names></string-name></person-group>. <article-title>Initial acquisition og mutans streptococci by infants: evidence for a discrete window of infectivity</article-title>. <source>J Dent Res</source> <year>1993</year>;<volume>72</volume>:<fpage>3</fpage>-<lpage>45</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>[10]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Russell</surname> <given-names>MW</given-names></string-name>, <string-name><surname>Childers</surname> <given-names>NK</given-names></string-name>, <string-name><surname>Michalek</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>DJ</given-names></string-name>, <string-name><surname>Taubman</surname> <given-names>MA</given-names></string-name></person-group>. <article-title>A caries vaccine? The state of the science of immunization against dental caries</article-title>. <source>Caries Res</source> <year>2004</year>;<volume>38</volume>:<fpage>230</fpage>-<lpage>235</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>[11]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Einarsdottir</surname> <given-names>KG</given-names></string-name>, <string-name><surname>Bratthall</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Restoring oral health. On the rise and fall of dental caries in Iceland</article-title>. <source>Eur J Oral Sci</source>. <year>1996</year>;<volume>104</volume>:<fpage>459</fpage>-<lpage>469</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>[12]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Agustsdottir</surname> <given-names>H</given-names></string-name>, <string-name><surname>Gudmundsdottir</surname> <given-names>H</given-names></string-name>, <string-name><surname>Eggertsson</surname> <given-names>H</given-names></string-name>, <string-name><surname>Jonsson</surname> <given-names>SH</given-names></string-name>, <string-name><surname>Gudlaugsson</surname> <given-names>JO</given-names></string-name>, <string-name><surname>Saemundsson</surname> <given-names>SR</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Caries prevalence of permanent teeth: a national survey of children in Iceland using ICDAS</article-title>. <source>Community Dent Oral Epidemiol</source>. <year>2010</year>;<volume>38</volume>:<fpage>299</fpage>-<lpage>309</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>[13]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>S&#x00E6;mundsson</surname> <given-names>S R</given-names></string-name>, <string-name><surname>Bergmann</surname> <given-names>H</given-names></string-name>, <string-name><surname>Magn&#x00FA;sd&#x00F3;ttir</surname> <given-names>M O</given-names></string-name>, <string-name><surname>Holbrook</surname> <given-names>W P</given-names></string-name></person-group>. <article-title>Dental caries and <italic>Streptococcus mutans</italic> in a rural child population in Iceland</article-title>. <source>Scand J Dent Res</source> <year>1992</year>;<volume>100</volume>, <fpage>299</fpage>-<lpage>303</lpage></mixed-citation></ref>
+<ref id="cit0014"><label>[14]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bjarnason</surname> <given-names>S</given-names></string-name>, <string-name><surname>Finnbogason</surname> <given-names>SY</given-names></string-name>, <string-name><surname>Holbrook</surname> <given-names>WP</given-names></string-name>, <string-name><surname>K&#x00F6;hler</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Caries experience in Icelandic 12-year-old urban children 1984 and 1991</article-title>. <source>Community Dentistry</source> <year>1993</year>; <volume>21</volume>:<fpage>194</fpage>-<lpage>197</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>[15]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Holbrook</surname> <given-names>W P</given-names></string-name>, <string-name><surname>Kristinsson</surname> <given-names>M J</given-names></string-name>, <string-name><surname>Gunnarsd&#x00F3;ttir</surname> <given-names>S</given-names></string-name>, <string-name><surname>Briem</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Caries prevalence, <italic>Streptococcus mutans</italic> and sugar intake in a selected group of 4-year-old urban children in Iceland. Community Dent</article-title>. <source>Oral Epidemiol</source>. <year>1989</year>; <volume>17</volume>: <fpage>292</fpage>-<lpage>295</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>[16]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sigurj&#x00F3;ns</surname> <given-names>H</given-names></string-name> , <string-name><surname>Magn&#x00FA;sd&#x00F3;ttir</surname> <given-names>MO</given-names></string-name>, <string-name><surname>Holbrook</surname>, <given-names>WP</given-names></string-name></person-group>. <article-title>Cariogenic bacteria in a longitudinal study of approximal caries</article-title>. <source>Caries Res</source> <year>1995</year>;<volume>29</volume>:<fpage>42</fpage>-<lpage>45</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>[17]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>K&#x00F6;hler</surname> <given-names>B</given-names></string-name>, <string-name><surname>Bjarnason</surname> <given-names>S</given-names></string-name></person-group>. <article-title>mutans streptococci, lactobacilli and caries prevalence in 11- and 12-year-old Icelandic children</article-title>. <source>Community Dent Oral Epidemiol</source>. <year>1987</year>;<volume>15</volume>:<fpage>332</fpage>-<lpage>335</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>[18]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>de Soet</surname> <given-names>JJ</given-names></string-name>, <string-name><surname>Holbrook</surname> <given-names>WP</given-names></string-name>, <string-name><surname>Magn&#x00FA;sd&#x00F3;ttir</surname> <given-names>MO</given-names></string-name>, <string-name><surname>de Graaf</surname> <given-names>J</given-names></string-name></person-group>. <article-title>(1993) <italic>Streptococcus sobrinus, Streptococcus mutans</italic> and the progression of dental caries in Icelandic children</article-title>. <source>Microbial Ecology in Health and Disease</source> <year>1993</year>; <volume>6</volume>: <fpage>237</fpage>-<lpage>243</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>[19]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>de Soet</surname> <given-names>JJ</given-names></string-name>, <string-name><surname>Holbrook</surname> <given-names>WP</given-names></string-name>, <string-name><surname>van Amerongen</surname> <given-names>WE</given-names></string-name>, <string-name><surname>Schipper</surname> <given-names>RE</given-names></string-name>, <string-name><surname>Homburg</surname> <given-names>CHE</given-names></string-name>, <string-name><surname>de Graaff</surname> <given-names>J</given-names></string-name></person-group> (<year>1990</year>) <article-title>Prevalence of <italic>Streptococcus sobrinus</italic> in relation to dental caries in children from Iceland and The Netherlands</article-title>. <source>J. Dent Child</source>, <year>1990</year>; <volume>57</volume>: <fpage>337</fpage>-<lpage>342</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>[20]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Holbrook</surname> <given-names>WP</given-names></string-name>, <string-name><surname>Beighton</surname> <given-names>D</given-names></string-name></person-group>. <article-title><italic>Streptococcus mutans</italic> levels in saliva and distribution of serotypes among 9-year-old Icelandic children</article-title>. <source>Scand J Dent Res</source> <year>1987</year>;<volume>95</volume>: <fpage>37</fpage>-<lpage>42</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>[21]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>K&#x00F6;hler</surname> <given-names>B</given-names></string-name>, <string-name><surname>Krasse</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Human strains of mutans streptococci show different cariogenic potential in the hamster model</article-title>. <source>Oral Microbiol Immunol</source> <year>1990</year>; <volume>5</volume>:<fpage>177</fpage>-<lpage>180</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>[22]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rogers</surname> <given-names>AH</given-names></string-name></person-group>. <article-title>Bacteriocin typing of <italic>Streptococcus mutans</italic> strains isolated from family groups</article-title>. <source>Aust Dent J</source> <year>1980</year>;<volume>25</volume>:<fpage>279</fpage>-<lpage>283</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>[23]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Parrot</surname> <given-names>M</given-names></string-name>, <string-name><surname>Dr&#x00E9;an</surname> <given-names>M-F</given-names></string-name>, <string-name><surname>Trahan</surname> <given-names>L</given-names></string-name>, <string-name><surname>Lavoie</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Incidence of bacteriocinogeny among fresh isolates of Streptococcus mutans</article-title>. <source>Can J Microbiol</source> <year>1990</year>;<volume>36</volume>:<fpage>507</fpage>-<lpage>509</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>[24]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Holbrook</surname> <given-names>WP</given-names></string-name>, <string-name><surname>Magn&#x00FA;sd&#x00F3;ttir</surname> <given-names>MO</given-names></string-name></person-group>. <article-title>Differences in adherence of <italic>Strept mutans</italic> to hydroxyapatite</article-title>. <source>J Dent Res</source> <year>1998</year>;<volume>77</volume> Special Issue B:<issue>970</issue> abstract 2708.</mixed-citation></ref>
+<ref id="cit0025"><label>[25]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chestnutt</surname> <given-names>IG</given-names></string-name>, <string-name><surname>MacFarlane</surname> <given-names>TW</given-names></string-name>, <string-name><surname>Stephen</surname> <given-names>KW</given-names></string-name></person-group>. <article-title>An in vitro investigation of the cariogenic potential of oral streptococci</article-title>. <source>Arch Oral Biol</source>. <year>1994</year>; <volume>39</volume>: <fpage>589</fpage>-<lpage>593</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>[26]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Magn&#x00FA;sd&#x00F3;ttir</surname> <given-names>MO</given-names></string-name>, and <string-name><surname>Holbrook</surname> <given-names>WP</given-names></string-name></person-group>. <article-title>Ability of Str. Mutans from caries-active and caries-free subjects to release calcium from hydroxtapatite</article-title>. <source>J Dent Res</source> <volume>77</volume>;<issue>5</issue>:1251-abstract 353.</mixed-citation></ref>
+<ref id="cit0027"><label>[27]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Marsh</surname> <given-names>PD</given-names></string-name></person-group>. <article-title>Are dental diseases examples of ecological catastrophes? Microbiology</article-title>. <year>2003</year>;<volume>149</volume>(Pt <issue>2</issue>):<fpage>279</fpage>-<lpage>294</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><label>[28]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Marsh</surname> <given-names>PD</given-names></string-name></person-group>. <article-title>Microbial ecology of dental plaque and its significance in health and disease</article-title>. <source>Adv Dent Res</source> <year>1994</year>;<volume>8</volume>:<fpage>263</fpage>-<lpage>271</lpage>.</mixed-citation></ref>
+<ref id="cit0029"><label>[29]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Balakrishnan</surname> <given-names>M</given-names></string-name>, <string-name><surname>Simmonds</surname> <given-names>RS</given-names></string-name>, <string-name><surname>Tagg</surname> <given-names>JR</given-names></string-name></person-group> <article-title>Diverse activity spectra of bacteriocin-like ionhibitory substances having activity against mutans streptococci</article-title>. <source>Caries Res</source> <year>2001</year>;<volume>35</volume>:<fpage>75</fpage>-<lpage>80</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><label>[30]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Balakrishnan</surname> <given-names>M</given-names></string-name>, <string-name><surname>Simmonds</surname> <given-names>RS</given-names></string-name>, <string-name><surname>Kilian</surname> <given-names>M</given-names></string-name>, <string-name><surname>Tagg</surname> <given-names>JR</given-names></string-name></person-group>. <article-title>Different bacteriocin activities of Streptococcus mutans reflect distinct phylogenetic lineages</article-title>. <source>J Med Microbiol</source> <year>2002</year>; <volume>51</volume>: <fpage>941</fpage>-<lpage>948</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><label>[31]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>van Loveren</surname> <given-names>C</given-names></string-name>, <string-name><surname>Buijs</surname> <given-names>JF.</given-names></string-name> <string-name><surname>Ten Cate</surname> <given-names>JM</given-names></string-name></person-group>. <article-title>Similarity of bacteriocin activity profiles of mutans streptococci within the family when the children acquire the strains aftert he age of 5</article-title>. <source>Caries Res</source> <year>2000</year>; <volume>34</volume>:<fpage>481</fpage>-<lpage>485</lpage>..</mixed-citation></ref>
+<ref id="cit0032"><label>[32]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Do</surname> <given-names>T</given-names></string-name>, <string-name><surname>Gilbert</surname> <given-names>SC</given-names></string-name>, <string-name><surname>Clark</surname> <given-names>D</given-names></string-name>, <string-name><surname>Ali</surname> <given-names>F</given-names></string-name>, <string-name><surname>Fatturi Parolo</surname> <given-names>CC</given-names></string-name>, <string-name><surname>Maltz</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>.. <article-title>Generation of diversity in <italic>Streptococcus mutans</italic> genes demonstrated by MLST</article-title>. <source>PLoS One</source>. <year>2010</year> Feb 5;<volume>5</volume>(<issue>2</issue>):<fpage>e9073</fpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

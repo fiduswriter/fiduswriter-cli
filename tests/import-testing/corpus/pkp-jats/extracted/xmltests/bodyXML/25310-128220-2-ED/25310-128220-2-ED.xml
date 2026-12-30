@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">25310-128220-2-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Short Communication</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Child Support Grant access and receipt among 12 week old infants in an urban township setting in South Africa</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Zembe-Mkabile</surname>
+<given-names initials="W.">W.</given-names>
+</name>
+<degrees>MSc, DPhil</degrees>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Doherty</surname>
+<given-names initials="T.">T.</given-names>
+</name>
+<degrees>MPH, PhD</degrees>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Sanders</surname>
+<given-names initials="D.">D.</given-names>
+</name>
+<degrees>MD, MRCP, DSc</degrees>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Jackson</surname>
+<given-names initials="D.">D.</given-names>
+</name>
+<degrees>MPH, DSc</degrees>
+</contrib>
+<aff id="aff0001">Health Systems Research Unit, South African Medical Research Council; <email>wanga.zembe@mrc.ac.za</email></aff>
+<aff id="aff0002">a. Health Systems Research Unit, South African Medical Research Council b. School of Public Health, University of the Western Cape <email>Tanya.doherty@mrc.ac.za</email></aff>
+<aff id="aff0003">a.School of Public Health, University of the Western Cape <email>sandersdav5845@gmail.com</email></aff>
+<aff id="aff0004">a. School of Public Health, University of the Western Cape b. Knowledge Management &#x0026; Implementation Research Unit Health Section, UNICEF <email>djackson@unicef.org</email></aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Corresponding author:</bold> Wanga Zembe Medical Research Council of South Africa Francie van Zyl Dr Parow Valley Cape Town 7500 Email: <email>wanga.zembe@mrc.ac.za</email> Tel: 0027 21 938 0447/Fax: 0027 21 938 0483</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background:</bold> Cash transfers are increasingly used as a strategy to alleviate poverty and improve child health outcomes in low and middle-income countries. The Child Support Grant (CSG) is the largest cash transfer programme in South Africa, and on the continent, targeting poor children under 18 years of age with a monthly sum of R300 (USD30). Evidence on the CSG shows that early receipt of the grant is associated with improved child health outcomes. Since its implementation, one of the major concerns about the grant has been take-up rates, particularly for younger children. This paper reports results on take-up rates for 12 week old infants residing in an urban township in South Africa.</p>
+<p><bold>Methods:</bold> This is a descriptive study utilising data from a community based cluster-randomised trial which evaluated a programme providing pregnancy and postnatal home visits by community health workers (CHWs) to 3494 mothers in Umlazi township, South Africa.</p>
+<p><bold>Results:</bold> At the 12 week visit, half (52&#x0025;) of mothers enrolled in the study had applied for the CSG on behalf of their children, while 85&#x0025; of mothers who had not applied were still planning to apply. Only 38&#x0025; (1327) of all children had received the CSG.</p>
+<p><bold>Conclusions:</bold> In this study many mothers had not applied for the CSG in the first few months after delivery, and only a third of children had accessed the grant. Further research is needed to understand what the current barriers are that prevent mothers from applying for this important form of social protection in the early months after delivery.</p>
+<sec>
+<title>Conflict of interest and funding</title>
+<p>The authors declare that they have no competing interests. The research study component was funded through a grant to Save the Children&#x2019;s Saving Newborn Lives programme, from the Bill &#x0026; Melinda Gates Foundation. TD, DS and DJ are also supported by the South African National Research Foundation</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>Cash transfers</kwd>
+<kwd>Child health</kwd>
+<kwd>Take-up rates</kwd>
+<kwd>Child Support Grant</kwd>
+<kwd>South Africa</kwd>
+</kwd-group>
+<counts>
+<fig-count count="2"/>
+<table-count count="0"/>
+<ref-count count="20"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>In recent years, cash transfer (CT) programmes have become popular policy instruments for reducing child poverty and improving a range of child health outcomes in low and middle income countries (<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0003">3</xref>). Such CT programmes can take the form of conditional or unconditional cash grants, can be means-tested and targeted or universal (<xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0005">5</xref>). Over the last decade a strong evidence base has been built in low and middle-income countries to show that cash transfers, even if transferring small amounts of money to poor children, can have a positive impact on child growth and nutritional status(<xref ref-type="bibr" rid="cit0006">6</xref>-<xref ref-type="bibr" rid="cit0008">8</xref>), school attendance and educational attainment(<xref ref-type="bibr" rid="cit0009">9</xref>, <xref ref-type="bibr" rid="cit0010">10</xref>), reduce child hunger, and reduce risky sexual behaviours amongst adolescent children(<xref ref-type="bibr" rid="cit0011">11</xref>-<xref ref-type="bibr" rid="cit0013">13</xref>). This strong evidence base has increased the urgency and call for countries to expand child-focused CT programmes, and, where take-up is low, to accelerate it.</p>
+<p>In South Africa the Child Support Grant (CSG) is the largest cash transfer program in the country and on the continent. It targets children from poor households who receive about USD30 per month from birth until the age of 18. To qualify for the grant, caregivers of CSG applicants have to earn less than 10 times the amount of the CSG (currently this amounts to &#x003C;R3600 per year or &#x003C;USD360 per year for single caregivers, and &#x003C;R7200 per year or &#x003C;USD720 per year for married or cohabiting couples)(<xref ref-type="bibr" rid="cit0014">14</xref>).</p>
+<p>Since its implementation, one of the major concerns about the CSG has been take-up rates, particularly for younger children (<xref ref-type="bibr" rid="cit0015">15</xref>-<xref ref-type="bibr" rid="cit0017">17</xref>). More recent evidence has reported take-up rates of about 60&#x0025; for children under 2(<xref ref-type="bibr" rid="cit0009">9</xref>, <xref ref-type="bibr" rid="cit0017">17</xref>), and even lower take-up rates for children under 6 months(<xref ref-type="bibr" rid="cit0017">17</xref>). Children who receive the CSG early after birth have been shown to achieve better growth (height-for-age) and nutritional status than children who receive it later (<xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>This paper reports results on CSG access, reasons for non-application and non-receipt among caregivers of 12 week old children in Umlazi, a large urban township in Durban, South Africa. The study utilised data from a community based cluster-randomised trial which evaluated a programme providing pregnancy and postnatal home visits by community health workers (CHWs) to encourage exclusive breastfeeding (<xref ref-type="bibr" rid="cit0018">18</xref>). In the control arm, mothers received home visits (one antenatal and two postnatal) from CHWs who advised them on the process of applying for a CSG; however the CHW visits in the control arm had no effect on grant uptake at 12 weeks (Relative risk 0.97; 95&#x0025; CI: 0.90 - 1.03). Details of the trial are published elsewhere (<xref ref-type="bibr" rid="cit0018">18</xref>, <xref ref-type="bibr" rid="cit0019">19</xref>).</p>
+<p>The main outcomes for the trial were measured at 12 weeks. Questions related to the CSG were included in the questionnaire with self-reported responses regarding whether a mother had applied for the CSG, whether they were intending to apply, and reasons for not applying. To apply for the CSG, a mother or primary caregiver of the child for whom the grant is sought needs to have the following documents: an Identity Document (ID) for the mother or primary caregiver, birth certificate of the child, and proof of income (or an affidavit confirming unemployment).</p>
+</sec>
+<sec id="s0003">
+<title>Ethical considerations</title>
+<p>The analysis of CSG take-up was included in the trial protocol submitted for ethical approval. The Medical Research Council ethics review board (EC08-002) approved the trial study. A Community Advisory Board (CAB), consisting of local stakeholders, was established and acted as a liaison between the community and research staff.</p>
+</sec>
+<sec id="s0004">
+<title>Results</title>
+<sec id="s0004-0001">
+<title>Application for receipt of the CSG</title>
+<p><xref ref-type="fig" rid="f0001">Figure 1</xref> presents data on indicators of CSG application and receipt. Among the 3494 children whose caregivers were interviewed at 12 weeks, 1828 (52&#x0025;) had applied for the CSG. A large proportion of mothers did have the required documents needed for the application with 86&#x0025; of mothers possessing an ID book and 73&#x0025; of infants having a birth certificate. Amongst mothers who had not applied, 1415 (85&#x0025;) reported that they still intended to apply for the grant. Reasons for not applying for the CSG ranged from not possessing an ID document (161/251, 64&#x0025;), to not qualifying for the CSG because of reported financial status that mothers perceived to be higher than the official means-tested threshold (54/251, 21&#x0025;). Given the importance of early receipt, it is concerning that almost half (48&#x0025;) of the mothers in this study had still not applied for the grant 3 months after giving birth.</p>
+<fig id="f0001">
+<label>Figure 1:</label>
+<caption><title>CSG application and reasons for not applying *5 mothers gave more than one reason for not applying.</title></caption>
+<graphic xlink:href="25310-128220-2-ED_F0001.jpg"/>
+</fig>
+<p>Very few mothers attributed not applying for the CSG to lack of knowledge about the application process (4/251, 1.5&#x0025;). These results are encouraging as they are in sharp contrast to the situation in the early years after the CSG was implemented, where many eligible caregivers did not apply for the CSG because they did not know what the process entailed(<xref ref-type="bibr" rid="cit0015">15</xref>, <xref ref-type="bibr" rid="cit0020">20</xref>), and where not possessing a birth certificate was one of the major administrative barriers to CSG receipt(<xref ref-type="bibr" rid="cit0017">17</xref>).</p>
+</sec>
+<sec id="s0004-0002">
+<title>CSG receipt</title>
+<p>Of the 1828 children who applied for the CSG, 1327 (73&#x0025;) had received it at 12 weeks. However, in the total sample only 38&#x0025; were in receipt of the grant (<xref ref-type="fig" rid="f0002">figure 2</xref>). Among the 501 non-recipients, 478 (95&#x0025;) were not in receipt of the CSG at 12 weeks because they were still waiting for their applications to be processed. The turn-around time for CSG receipt is 21 working days after an application has been submitted, and thus a number of these applicants could have still been within that window period.</p>
+<fig id="f0002">
+<label>Figure 2:</label>
+<caption><title>Cascade showing CSG receipt at 12 weeks post-delivery.</title></caption>
+<graphic xlink:href="25310-128220-2-ED_F0002.jpg"/>
+</fig>
+</sec>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>While knowledge about the CSG application process seems to have improved since the early years of the grant&#x2019;s implementation, this study has shown that overall only 38&#x0025; of children, the great majority of whom are likely to have been eligible for the CSG, were in receipt of the grant by 12 weeks of age, despite the majority of mothers possessing the administrative requirements (ID book and birth certificate). From these results it is clear that the major reason for low receipt in this group of infants is that mothers initiate application for the CSG late. Further qualitative research is needed to understand what the current barriers are that prevent mothers from applying for this important form of social protection in the early months after delivery.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Paes-Sousa</surname> <given-names>R</given-names></string-name>, <string-name><surname>Santos</surname> <given-names>LM</given-names></string-name>, <string-name><surname>Miazaki</surname> <given-names>ES.</given-names></string-name></person-group> <article-title>Effects of a conditional cash transfer programme on child nutrition in Brazil</article-title>. <source>Bulletin of the World Health Organization</source>. <year>2011</year>;<volume>89</volume>(<issue>7</issue>):<fpage>496</fpage>-<lpage>503</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Samson</surname> <given-names>M</given-names></string-name>, <string-name><surname>van Niekerk</surname> <given-names>I</given-names></string-name>, <string-name><surname>Mac Quene</surname> <given-names>K.</given-names></string-name></person-group> <article-title>Designing and Implementing Social Transfer Programmes</article-title>. <publisher-loc>Cape Town</publisher-loc>: <ext-link ext-link-type="uri" xlink:href="http://epri.org.za/wp-content/uploads/2011/01/EPRI&#x005F;Book&#x005F;4.pdf">http://epri.org.za/wp-content/uploads/2011/01/EPRI&#x005F;Book&#x005F;4.pdf</ext-link>: <source>EPRI</source>; (<year>2006</year>)</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Soares</surname> <given-names>S</given-names></string-name>, <string-name><surname>Os&#x00F3;rio</surname> <given-names>G</given-names></string-name>, <string-name><surname>Soares</surname> <given-names>R</given-names></string-name>, <string-name><surname>Veras</surname> <given-names>F</given-names></string-name>, <string-name><surname>Medeiros</surname> <given-names>M</given-names></string-name>, and <string-name><surname>Zepeda</surname> <given-names>E.</given-names></string-name></person-group> <chapter-title>Conditional Cash Transfers in Brazil, Chile and Mexico: Impacts upon Inequality</chapter-title>. <publisher-loc>New York</publisher-loc>: <publisher-name>United Nations Development Program</publisher-name>, (<year>2007</year>)</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Van Oorschot</surname> <given-names>W.</given-names></string-name></person-group> <chapter-title>Troublesome Targeting: On the Mulilevel Causes of Nontake-up</chapter-title>. In: <person-group person-group-type="author"><string-name><surname>Ben-Arieh AG</surname>, <given-names>J.</given-names></string-name></person-group> (ed), editor. <source>Into the Promised Land: Issues Facing the Welfare State</source>. <publisher-loc>Westport, Connecticut</publisher-loc>: <publisher-name>Preager Publishers</publisher-name>; <year>2001</year>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Barrientos</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Conditions in antipoverty programmes</article-title>. <source>Journal of Poverty and Social Justice</source> (<year>2011</year>);vol <volume>19</volume>((<issue>1</issue>)):pp <fpage>15</fpage>-<lpage>26</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Duflo</surname> <given-names>E.</given-names></string-name></person-group> <chapter-title>The Effects of Old Age Pension on Child Health in South Africa</chapter-title>. <publisher-loc>Cambridge</publisher-loc>: <publisher-name>Massachusetts Insitute of Technology</publisher-name>, (<year>1999</year>).</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Aguero</surname>, <given-names>J.M</given-names></string-name>; <string-name><surname>Carter</surname>, <given-names>M.R</given-names></string-name>; <string-name><surname>Woolard</surname>, <given-names>I.</given-names></string-name></person-group> <article-title>The Impact of Unconditional Cash Transfers on Nutrition: the South African Child Support Grant</article-title>. <source>Centre for Global Development</source>, <year>2006</year>. <comment>July 2006. Report No</comment>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fernald</surname> <given-names>LC</given-names></string-name>, <string-name><given-names>Paul J.</given-names> <surname>Gertler</surname></string-name>, and <string-name><given-names>Lynnette M.</given-names> <surname>Neufeld</surname></string-name></person-group>. <article-title>Role of cash in conditional cash transfer programmes for child health, growth, and development: an analysis of Mexico&#x0027;s Oportunidades</article-title>. <source>The Lancet</source>. (<year>2008</year>);<volume>371</volume>(<issue>9615</issue>):<fpage>828</fpage>-<lpage>37</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><collab>DSD, SASSA, and UNICEF</collab>. <chapter-title>The South African Child Support Grant Impact Assessment: Evidence from a survey of children, adolescents and their households</chapter-title>. <publisher-loc>Pretoria</publisher-loc>: <publisher-name>UNICEF South Africa: UNICEF</publisher-name>, <year>2011</year>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Gertler</surname> <given-names>P.</given-names></string-name></person-group> <source>Mexico&#x2019;s Progresa: Using a Conditional Cash Transfer to Invest in Human Capital</source>. <ext-link ext-link-type="uri" xlink:href="http://www.sarpn.org/documents/d0001083/P1196-Gertler&#x005F;Mexico&#x005F;Presentation.pdf">http://www.sarpn.org/documents/d0001083/P1196-Gertler&#x005F;Mexico&#x005F;Presentation.pdf</ext-link>. (<year>2003</year>).</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cluver</surname> <given-names>L</given-names></string-name>, <string-name><surname>Boyes</surname>, <given-names>M</given-names></string-name>, <string-name><surname>Orkin</surname>, <given-names>M</given-names></string-name>, <string-name><surname>Pantelic</surname>, <given-names>M</given-names></string-name>, <string-name><surname>Molwena</surname>, <given-names>T</given-names></string-name> &#x0026; <string-name><surname>Sherr</surname>, <given-names>L</given-names></string-name></person-group> <article-title>Child-focused state cash transfers and adolescent HIV-infection risks: A prospective multi-site study in South Africa</article-title>. <source>The Lancet: Global Health</source>. (<year>2013</year>);<volume>1</volume>:<fpage>362</fpage>-<lpage>70</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Baird</surname> <given-names>S</given-names></string-name>, <string-name><given-names>Richard S</given-names> <surname>Garfein</surname></string-name>, <string-name><given-names>Craig T</given-names> <surname>McIntosh</surname></string-name>, <string-name><surname>&#x00D6;zler</surname> <given-names>aB.</given-names></string-name></person-group> <article-title>Effect of a cash transfer programme for schooling on prevalence of HIV and herpes simplex type 2 in Malawi: a cluster randomised trial</article-title>. <source>The Lancet</source>. (<year>2012</year>).</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>De Walque</surname> <given-names>D</given-names></string-name>, <string-name><surname>Dow</surname>, <given-names>W. H.</given-names></string-name>, <string-name><surname>Nathan</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Abdul</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Abilahi</surname>, <given-names>F.</given-names></string-name>, <string-name><surname>Gong</surname>, <given-names>E.</given-names></string-name>, &#x0026; <string-name><surname>Medlin</surname>, <given-names>C. A.</given-names></string-name></person-group> <article-title>Incentivising safe sex: a randomised trial of conditional cash transfers for HIV and sexually transmitted infection prevention in rural Tanzania</article-title>. <source>BMJ open</source> (<year>2012</year>);<volume>2</volume>(<issue>1</issue>).</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="web"><collab>SASSA</collab>. <comment>Your Grants</comment> <year>2013/2014</year>. <source>In: Development DoS, editor</source>. <publisher-loc>Pretoria</publisher-loc>: <ext-link ext-link-type="uri" xlink:href="http://www.sassa.gov.za/index.php/knowledge-centre/grant-booklets">http://www.sassa.gov.za/index.php/knowledge-centre/grant-booklets</ext-link>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kola S</surname> <given-names>BS</given-names></string-name>, <string-name><surname>Kanyane</surname> <given-names>M</given-names></string-name>, <string-name><surname>Morake</surname> <given-names>R</given-names></string-name> &#x0026; <string-name><surname>Kimmie</surname> <given-names>Z.</given-names></string-name></person-group> <chapter-title>Phasing in the Child Support Grant: A social impact study</chapter-title>. <publisher-loc>Johannesburg</publisher-loc>: <publisher-name>Community Agency for Social Enquiry</publisher-name>., (<year>2000</year>).</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Noble MW</surname>, <given-names>G</given-names></string-name>, <string-name><surname>Barnes</surname>, <given-names>H</given-names></string-name>; <string-name><surname>Noble</surname>, <given-names>S</given-names></string-name>; <string-name><surname>Ntshongwana</surname>, <given-names>P</given-names></string-name>; <string-name><surname>Gutierrez-Romere</surname>, <given-names>R</given-names></string-name>; <string-name><surname>Mclennan</surname>, <given-names>D</given-names></string-name>; <string-name><surname>Avenell</surname>, <given-names>D</given-names></string-name></person-group> <article-title>The Child Support Grant: a sub-provincial analysis of eligibility and take up in January 2005</article-title>. <source>Republic of South Africa: Department of Social Development</source>., (<year>2005</year>).</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zembe-Mkabile</surname> <given-names>W</given-names></string-name>, <string-name><surname>Doherty</surname> <given-names>T</given-names></string-name>, <string-name><surname>Sanders</surname> <given-names>D</given-names></string-name>, <string-name><surname>Jackson</surname> <given-names>D</given-names></string-name>, <string-name><surname>Chopra</surname> <given-names>M</given-names></string-name>, <string-name><surname>Swanevelder</surname> <given-names>S</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Why do families still not receive the child support grant in South Africa? A longitudinal analysis of a cohort of families across South Africa</article-title>. <source>BMC Int Health Hum Rights</source>. <year>2012</year>;<volume>12</volume>:<fpage>24</fpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tomlinson</surname> <given-names>M</given-names></string-name>, <string-name><surname>Doherty</surname> <given-names>T</given-names></string-name>, <string-name><surname>Ijumba</surname> <given-names>P</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Goodstart: a cluster randomised effectiveness trial of an integrated, community-based package for maternal and newborn care, with prevention of mother-to-child transmission of HIV in a South African township</article-title>. <source>Trop Med Int Health</source>. <year>2014</year>;<volume>19</volume>(<issue>3</issue>):<fpage>256</fpage>-<lpage>66</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tomlinson</surname> <given-names>M</given-names></string-name>, <string-name><surname>Doherty</surname> <given-names>T</given-names></string-name>, <string-name><surname>Jackson</surname> <given-names>D</given-names></string-name>, <string-name><surname>Lawn</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Ijumba</surname> <given-names>P</given-names></string-name>, <string-name><surname>Colvin</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>An effectiveness study of an integrated, community-based package for maternal, newborn, child and HIV care in South Africa: study protocol for a randomized controlled trial</article-title>. <source>Trials</source>. <year>2011</year>;<volume>12</volume>:<fpage>236</fpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sogaula</surname> <given-names>N</given-names></string-name>, <string-name><surname>Jackson</surname> <given-names>D</given-names></string-name>, <string-name><surname>McCoy</surname> <given-names>D</given-names></string-name>, <string-name><surname>Karaolis</surname> <given-names>N</given-names></string-name>, <string-name><surname>Sanders</surname> <given-names>D</given-names></string-name>, <string-name><surname>Chopra</surname> <given-names>D</given-names></string-name>, <string-name><surname>Ashworth</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Child Health Care: What&#x2019;s the point when there is no food at home?</article-title>. <source>Children First</source>. (<year>2001</year>).</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

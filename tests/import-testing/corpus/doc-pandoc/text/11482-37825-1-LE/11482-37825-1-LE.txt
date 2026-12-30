@@ -1,0 +1,70 @@
+﻿
+
+
+
+
+
+Host-pathogen dynamics: It’s complicated!
+
+Margaret Duncan
+Department of Molecular Genetics
+The Forsyth Institute,
+Cambridge, MA 02142, USA
+
+
+
+
+
+
+e-mail: mduncan@forsyth.org
+Host-pathogen dynamics: It’s complicated!
+
+     This set of reviews on host-pathogen interactions begins with a discussion of emerging concepts on homeostasis of a specific microbiome, that of the gut, and how disruption of the microbial status quo can result in several syndromes (Korecka and Arulampalam).  The following papers highlight research on host-pathogen interactions with two oral bacteria: the dynamics between Treponema denticola virulence factors and host proteins (Fenno); and Porphyromonas gingivalis infection of a novel animal model that will ultimately shed light on pathogenesis and innate immune responses to the organism (Igboin et al..).  
+     Research on the pathogenic infection of animal hosts began with whole animal studies (see Ullmann [2007] for a review of the work by Pasteur and Koch, and Riedel [2005] for the work of Jenner on small pox vaccination), an approach that yielded many milestones in our understanding of infection and tremendous medical benefits for generations of humans. With the advent of bacterial genetics, and later molecular biology, the reductionist approach has held sway for the past 40 years with obvious triumphs such as the development of the field of cellular microbiology and whole genome sequencing of pathogenic (and non-pathogenic) microorganisms.  More recently, the ability to isolate and amplify nucleic acids from small biologic/clinical samples together with technological advances in high throughput deep sequencing enables us to look beyond which organisms are present in a specific ecological niche (i.e. the microbiome of the oral cavity, skin, gut etc.) and ask “what are they doing?” This is key to understanding how a specific microbiome communicates with the host in both health and disease. 
+     Because we and our microbiome have evolved together we rationalize that the equilibrium between us results in health and disruption of the homeostasis leads to disease. The constituent microbes in a microbiome do not act alone and alliances have evolved with each other, and with host proteins and cells.  Recently, Whiteley et al., examined the metabolic relationship between the oral bacteria Aggregatibacter actinomycetemcomitans (Aa) and streptococci. Because they inhabit the same environmental niche, the gingival pocket, it was reasoned that Aa must derive benefits from this co-existence. Streptococci efficiently produce lactic acid from 6-carbon sugars and dietary sucrose, and it was established that Aa preferentially utilizes lactic acid as a carbon source over glucose, fructose, mannose, even at the cost of a lowered growth rate (Brown and Whiteley, 2007). Furthermore, Aa  consumed the lactate produced from sucrose catabolized by S. gordonii. Microarray-based comparative transcription profiling was used to measure the Aa response to hydrogen peroxide, another metabolite produced by streptococci (Ramsey and Whiteley, 2009). Surprisingly, only two genes were significantly induced after exposure to sublethal concentrations of peroxide: katA whose product detoxifies peroxide to water and oxygen, and apiA, encoding a multifunctional outer membrane protein that also mediates binding to serum protein factor H, a complement regulatory protein, thus blocking and protecting Aa from killing by the alternate complement pathway. Expression of both katA and apiA is activated by the OxyR transcriptional regulator.  Finally, to test the biological relevance of these interactions, it was demonstrated that co-culture with S. gordonii enhances virulence of Aa in a murine abcesss model (Ramsey et al., 2011). Thus many inter-microbe alliances that are based on nutritional dependencies may also affect host functions. 
+        The literature is replete with examples of how microorganisms use host proteins for adherence to and, in certain cases, to promote their internalization by host cells. In turn, adherence to host cell surface proteins may trigger host innate immune responses such as production of antimicrobial peptides. This is not the only form of “dialogue” between bacteria and host.  It has long been established that bacteria communicate with each other via autoinducers (AI-1, AI-2, AI-3, and AIP) leading to the regulation of specific genes and pathways (Nealson et al., 1970; Fuqua et al., 1996; Schauder et al., 2001; Parker and Sperandio, 2009). A new participant was introduced into this conversation with the discovery that host cells communicate with commensal bacteria via the interaction of epinephrine/norepinephrine (host) and AI-3. This inter-kingdom dialogue was first described by Sperandio et al., (2003).  Bacteria in the gut, including commensal Escherichia coli and pathogenic EHEC and EPEC strains, produce AI-3 (Walters et al., 2006); and mammalian hormones epinephrine and norepinephrine are also present in the intestine (Eldrup and Richter, 2000). EHEC and other pathogens sense the hormones through the QseBC two-component system, of which the QseC sensor histidine kinase is a receptor for and activated by epinephrine/norepinephrine (Clark et al., 2006).  In the ensuing regulation cascade (reviewed by Curtis and Sperandio, 2011), QseC activates its cognate response regulator QseB and also KdpE and QseF to up regulate expression of genes virulence genes such as those involved in the production of flagella and motility (QseB); potassium uptake, osmotic protection, and the formation of attaching and effacing lesions (KdpE); and the SOS response (QseF) (Hughes et al., 2009). 
+      The themes of these two examples apply to the major oral infections, caries and periodontal disease. The ecology and physiology that regulates the growth and persistence of these host–associated microbial communities necessitate metabolic cooperativity.  Microaerobic and anaerobic growth conditions favour cross-feeding and syntrophy (mutualism) because the disposal of metabolism-derived electrons is problematic in the absence of oxygen as an acceptor. What are the complex cross-feeding and syntrophic strategies that have evolved between anaerobes, microaerobes, and aerobes in the oral cavity? In the case of periodontitis, what triggers the disruption of the healthy homeostasis?  Does the subgingival microbiota communicate with gingival epithelium via as yet unknown extracellular signaling systems? 
+Increased knowledge of the systems we study has shown them to be more complicated than we ever imagined but provokes a reluctant appreciation for the ingenuity of the discourse. 
+
+REFERENCES
+
+Brown SA, Whiteley M. 2007. A novel exclusion mechanism for carbon resource partitioning in Aggregatibacter actinomycetemcomitans. J Bacteriol.  189:6407-6414.  
+
+Clarke MB, Sperandio V. 2005. Transcriptional regulation of flhDC by QseBC and sigma (FliA) in enterohaemorrhagic Escherichia coli. Mol Microbiol. 57:1734–1749. 
+
+
+Clarke MB, Hughes DT, Zhu C, Boedeker EC, Sperandio V. 2006. The QseC sensor kinase: a bacterial adrenergic receptor. Proc Natl Acad Sci U S A. 103:10420–10425. 
+
+Curtis MM, Sperandio V.  2011. A complex relationship: the interaction among symbiotic microbes, invading pathogens, and their mammalian host. Mucosal Immunol. 4:133-138. 
+
+Eldrup E, Richter EA. 2000. DOPA, dopamine, and DOPAC concentrations in the rat gastrointestinal tract decrease during fasting. Am J Physiol Endocrinol Metab. 279:E815–822. 
+
+Fuqua C, Winans SC, Greenberg EP. 1996. Census and consensus in bacterial ecosystems: the LuxR-LuxI family of quorum-sensing transcriptional regulators. Annu Rev Microbiol.  50:727–
+751.
+
+Hughes DT, Clarke MB, Yamamoto K, Rasko DA, Sperandio V. 2009. The QseC adrenergic signaling cascade in Enterohemorrhagic E. coli (EHEC). PLoS Pathog. 5:e1000553.
+
+Nealson KH, Platt T, Hastings JW. 1970. Cellular control of the synthesis and activity of the bacterial luminescent system. J Bacteriol. 104:313–322. 
+
+Parker CT, Sperandio V. 2009. Cell-to-cell signalling during pathogenesis. Cell Microbiol. 
+11:363–369. 
+
+Ramsey MM, Whiteley M. 2009. Polymicrobial interactions stimulate resistance to host innate immunity through metabolite perception. Proc Natl Acad Sci U S A. 106:1578-1583. 
+
+Ramsey MM, Rumbaugh KP, Whiteley M. 2011. Metabolite cross-feeding enhances virulence in a model polymicrobial infection. PLoS Pathog. 7:e1002012.   
+
+Riedel S. 2005. Edward Jenner and the history of smallpox and vaccination. BUMC Proc. 18: 21-25. 
+
+Schauder S, Shokat K, Surette MG, Bassler BL. 2001. The LuxS family of bacterial autoinducers: biosynthesis of a novel quorum-sensing signal molecule. Mol Microbiol.  41:463–476.
+
+Sperandio V, Torres AG, Jarvis B, Nataro JP, Kaper JB. 2003. Bacteria-host communication: the language of hormones. Proc Natl Acad Sci U S A.100:8951–8956. 
+
+Ullmann A. 2007. Pasteur-Koch: Distinctive ways of thinking about infectious diseases. ASM Microbe 2: 383-387.
+
+Walters M, Sircili MP, Sperandio V. 2006. AI-3 synthesis is not dependent on luxS in Escherichia coli. J Bacteriol. 188:5668–5681. 
+
+
+
+
+
+

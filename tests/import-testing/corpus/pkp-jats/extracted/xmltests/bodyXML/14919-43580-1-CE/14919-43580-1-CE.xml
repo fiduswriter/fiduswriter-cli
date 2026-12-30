@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">14919-43580-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The effectiveness of educational podcasts for teaching music and visual arts in higher education</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Tam</surname>
+<given-names initials="C.O.">Cheung On</given-names>
+<prefix>Dr</prefix>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001">Hong Kong Institute of Education - Department of Cultural and Creative Arts</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Email: <email>cotam@ied.edu.hk</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-09"><day>09</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<p>Podcasting is now being used frequently in the higher education sector. Although research has been conducted into the use of podcasting in teaching business, engineering, sciences and languages, little has been done on its use in arts learning. This paper reports on a study that investigated the effectiveness of using podcasts to learn music and visual arts in a teacher-education institution. A total of 128 Year-One to Year-Four students completed a survey and 24 students attended focus-group interviews and gave their feedback on the effectiveness of using podcasts in learning. Generally speaking, the students found the podcasts useful and viewed podcasting as a method which could be used to supplement face-to-face teaching. Results of the study indicated that demonstration of procedures or skills was the most effective type of podcast while reproduction of lecture materials was the least effective. The students suggested that the teachers needed to increase the relevance of the podcast content to what was taught during lessons. The paper concludes with a discussion of the production of effective podcasts and directions for future studies.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>podcasting</kwd>
+<kwd>podcasts</kwd>
+<kwd>teaching/learning strategy</kwd>
+<kwd>arts education</kwd>
+<kwd>teacher education</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="5"/>
+<ref-count count="31"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background</title>
+<p>This paper reports on a study that investigated the effectiveness of customized educational materials in the form of podcast files created by teachers. These files included video presentations, demonstrations and edited lectures teaching particular aspects of the music and visual arts courses offered by the Hong Kong Institute of Education in the academic year 2009-2010. The Institute is a tertiary institution dedicated to providing professional teacher education for those who wish to teach at early childhood, primary or secondary levels in Hong Kong. Feedback collected from students by means of a survey and interviews offered information on the effectiveness of using podcasts to learn and learners&#x2019; views on what constitutes an effective educational podcast. The term &#x2018;podcasting&#x2019; was first proposed by journalist Ben Hammersley in a February 2004 article of <italic>The Guardian</italic> (Copley <xref ref-type="bibr" rid="cit0010">2007</xref>). It is a portmanteau word blending &#x2018;iPod&#x2019; and &#x2018;broadcast&#x2019; (Sutton-Brady, Scott, Taylor, Carabetta and Clark <xref ref-type="bibr" rid="cit0029">2009</xref>). Podcasting is a method of distributing a digital media file or a series of files over the Internet for playback on portable media players such as iPods or personal computers (Lazzari <xref ref-type="bibr" rid="cit0021">2009</xref>). Users may subscribe to a feed that links automatically to the most recent materials, or download the files manually from the Internet. All podcasts used in this study were movie files in MPEG-4 format, which is a multimedia container format that allows the storage and presentation of digital video, digital audio, texts and images. For the distribution of the podcasts in this study, it was carried out through the iTunes program by providing RSS feeds to students. First, a series of podcasts was saved on the distributor&#x2019;s server. Students then downloaded the podcasts using the &#x2018;subscribe&#x2019; function of iTunes by adding a URL feed. Teachers periodically uploaded newly produced podcasts to the server and students would get the updated files automatically each time they started iTunes. Files were stored locally on students&#x2019; computers or other devices and could also be used even offline. The iTunes program also provided one special function &#x2013; the &#x2018;iTunes U&#x2019;. Students could search and download podcasts from universities, museums and educational institutions all over the world on topics related to the course.</p>
+<sec id="s0001-0001">
+<title>Podcasting in higher education</title>
+<p>Among the general public and in particular among young people, web-based applications of sharing information, images and videos through YouTube, Facebook or Twitter have been used increasingly (Lenhart, Purcell, Smith and Zickuhr <xref ref-type="bibr" rid="cit0023">2010</xref>). The launch of &#x2018;iTunes U&#x2019; in American universities including Yale, MIT, Stanford and Berkeley by Apple Computer, Inc. also shows that digital learning is becoming important in higher education and that technologies such as podcasting are being used more often (Lonn and Teasley <xref ref-type="bibr" rid="cit0024">2009</xref>). Most studies on the use of podcasting in higher education have focused on describing the results of pilot projects (e.g. Edirisingha, Rizzi, Nie and Rothwell <xref ref-type="bibr" rid="cit0011">2007</xref>) and the benefits and shortcomings of using podcasts from the perspectives of university lecturers and students (e.g. Sutton-Brady et al. <xref ref-type="bibr" rid="cit0029">2009</xref>).</p>
+<p>According to Tohill&#x2019;s study (2008), podcasts have been used most frequently in teaching engineering and science (33.3%), computer and information technology (33.3%), and business and law (13.3%). The number of studies on applications of podcasting in arts learning is quite small. Kerstetter (<xref ref-type="bibr" rid="cit0016">2009</xref>) suggests that the use of podcasts enriches the music classroom in the dissemination of course content, provision of supplementary course materials, recording of visiting lecturers and provision of campus updates in music courses. In researching how technology can be employed in art education, Buffington (<xref ref-type="bibr" rid="cit0006">2008</xref>) asked students to create podcasts on specific works of art. He found that students not only learnt about the technology of podcasting, but also engaged in deep discussions about the meanings of the artworks.</p></sec>
+<sec id="s0001-0002">
+<title>Types of podcast currently in use</title>
+<p>Educational podcasts at university level can be divided into four categories based on their purposes of production, namely, teaching-driven (e.g. record of lecture), service-driven (e.g. library tour), marketing-driven (e.g. student recruiting advertisement) and technology-driven (e.g. support provided by university technology/media departments) (Harris and Park <xref ref-type="bibr" rid="cit0014">2008</xref>). Rosell-Aguilar (<xref ref-type="bibr" rid="cit0028">2007</xref>) further classified teaching-driven podcasts into teacher-initiated and student-initiated. For the former, there are &#x2018;lecture podcasts&#x2019; and &#x2018;supplementary podcasts&#x2019;. Lecture podcasts are simply records of lectures (Copley <xref ref-type="bibr" rid="cit0010">2007</xref>) while supplementary podcasts are materials that support learning in relation to core learning materials (Lee and Chan <xref ref-type="bibr" rid="cit0022">2007</xref>). Nie (<xref ref-type="bibr" rid="cit0027">2006</xref>) lists various types of supplementary podcast that are usually used in higher education, including pre-lecture materials, feedback to students on assignments, records of interviews, supplementary topics that have not been covered in lectures, explanation of difficult areas of courses, and information for field activities. Examples of student-initiated podcasts include assignments, discussions between students, interviews of specialists, as well as records and reflections on learning activities (Abt and Barry <xref ref-type="bibr" rid="cit0001">2009</xref>).</p></sec>
+<sec id="s0001-0003">
+<title>Effectiveness of podcast learning</title>
+<p>There are two major approaches to investigating the effectiveness of podcast learning. The first approach analyses the effects through user self-report while the second makes use of experimental designs and focuses on the examination and test results of students. In general, studies which have adopted the first approach suggest that podcasts can enhance learning. Anzai (<xref ref-type="bibr" rid="cit0002">2007</xref>) studied the use of podcasts to improve English learning for EFL (English as a foreign language) students. The study found that podcasts were beneficial to learning because of special features they possess: for instance, the accumulation of chronologically ordered contents with Really Simple Syndication (RSS), mobile learning and free subscription. Bongey, Cizadlo and Kalnbach (<xref ref-type="bibr" rid="cit0004">2006</xref>) surveyed 246 students on a biology course and found that the students perceived podcasts to be useful in increasing their understanding of material covered in the lectures. Lane (<xref ref-type="bibr" rid="cit0020">2006</xref>) examined health sciences students&#x2019; experiences of using podcasts; 70% of the participants agreed that the podcasts supported their learning and were helpful in preparation for examinations. In Clark, Sutton-Brady, Scott and Taylor&#x2019;s (2007) survey of 30 postgraduate marketing students, 96% indicated that podcasting enhanced their learning and 89% stated that podcasting helped them actively engage in learning.</p>
+<p>However, the results of experimental studies on the effectiveness of podcasts are varied. Kurtz, Fenwick and Ellsworth (<xref ref-type="bibr" rid="cit0018">2007</xref>) found a significant improvement in the final project grades of those students who used podcasts. By contrast, some researchers found a similar effect on student learning when using other review materials and did not find that the use of podcasts had a significant effect in enhancing student grades (Copley <xref ref-type="bibr" rid="cit0010">2007</xref>; Lazzari, <xref ref-type="bibr" rid="cit0021">2009</xref>). Abt and Barry (2007) adopted an experimental research design in the delivery of a physiology course. They found no significant difference between the podcast group and the control group. Lakhal, Khechine and Pascot (2007) compared the final marks of students who used podcasts and those who did not. The results suggested that podcasts have a positive effect on student satisfaction but no effect on student performance.</p>
+<p>The present study subscribed to the first approach and collected data basically through user self-report survey and user interview. The focus of the study was on evaluating students&#x2019; general learning experience of using podcasts.</p>
+</sec>
+</sec>
+<sec id="s0002">
+<title>Methodology</title>
+<p>The aims of this study were to investigate the effectiveness of using podcasts to learn music and visual arts and to identify the characteristics of an effective educational podcast from the perspective of students. A total of 184 students enrolled in eight music or visual arts courses participated in the study. An evaluation survey and focus-group interviews were used to collect students&#x2019; feedback. The survey was administered to all students in the last session of each course and three students from each course were randomly selected to attend the focus-group interview. A total of 128 students completed the survey and 24 students attended the interview. The results of the survey provided a general picture of how the students evaluated the effectiveness of using podcasts to learn. The focus-group interview allowed the researcher to explore the data collected from the survey in an interactive way. During the interview, semi-structured questions were asked and students commented on the podcasts offered in their courses and provided reasons for their ratings.</p>
+<sec id="s0002-0001">
+<title>Participants and procedures</title>
+<p>At the beginning of the study, teachers teaching the eight courses developed podcasts taking into account the content, schedule and assessment of the course. These courses focused on topics of music or visual arts, including pedagogy, arts making and appreciation, arts administration, use of computer software and research skills in the arts. The podcasts produced were mainly supplementary podcasts and could be categorized into three types: informational (I), demonstration (D), and activity or assignment-related (AAR). Informational podcasts delivered references, handouts or PowerPoint presentations in video format with audio commentary by the teachers. Most of the content on the informational podcasts had already been covered by the teachers during the lessons and they were basically developed for student revision purposes. Demonstration podcasts showed the procedures or skills involved in running computer software such as Band in a Box, SPSS and Adobe InDesign. Teachers either captured the computer screen and their voice during demonstrations in lessons or developed a video specifically to show the steps involved in using the software. Students watched these podcasts when they tried the software application after lessons. For podcasts related to learning activities and assignments, students were required to respond to questions asked in the podcast, complete worksheets after watching the podcast or provide feedback by producing their own podcasts. All participants were full-time students studying for a Bachelor of Education or a Postgraduate Diploma in Education. They came from various years of study and over half of them were specializing in music or visual arts. <xref ref-type="table" rid="t0001">Table 1</xref> shows the courses and related podcast types:</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption>
+<title>Podcast type and course title</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Podcast type</th>
+<th align="center">Course title</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Informational</td>
+<td align="left">
+<list id="l0001" list-type="bullet">
+<list-item><p>Art Management and Culture Policy (management)</p></list-item><list-item><p>Music Technology and Creative Music Making (technology)</p></list-item><list-item><p>Print-making (print)</p></list-item>
+</list></td>
+</tr>
+<tr>
+<td align="left">Demonstration</td>
+<td align="left">
+<list id="l0002" list-type="bullet">
+<list-item><p>Foundation Computer-based Music Technology (computer)</p></list-item><list-item><p>Honours Project (project)</p></list-item><list-item><p>Visual Communication (communication)</p></list-item></list></td>
+</tr>
+<tr>
+<td align="left">Activity or Assignment-related</td>
+<td align="left"><list id="l0003" list-type="bullet">
+<list-item><p>Pedagogical Approaches to Music Teaching and Learning (pedagogical)</p></list-item><list-item><p>Sculpture: An Evolution of Body Consciousness and Aesthetics (sculpture)</p></list-item></list></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0002-0002">
+<title>Survey statements and interview questions</title>
+<p>At the beginning of the survey, four general questions related to the ways in which students downloaded and watched the podcasts were asked. They are presented in <xref ref-type="table" rid="t0002">Table 2</xref>.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption>
+<title>General questions on podcast watching</title></caption><table>
+<tbody>
+<tr>
+<td align="left">G1</td>
+<td align="center">What device did you use for watching the podcasts?</td>
+</tr>
+<tr>
+<td align="left">G2</td>
+<td align="left">On average, how many times did you watch each podcast?</td>
+</tr>
+<tr>
+<td align="left">G3</td>
+<td align="left">Where do you usually watch the podcasts?</td>
+</tr>
+<tr>
+<td align="left">G4</td>
+<td align="left">An effective educational podcast should be ___ minutes long.</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>In order to evaluate the effectiveness of the podcasts used on the course they attended, the students were asked to rate six statements according to a five-point Likert-scale, with values ranging from One (strongly disagree) to Five (strongly agree). The statements were constructed based on the findings of past studies (Fernandez, Simo and Sallan <xref ref-type="bibr" rid="cit0013">2009</xref>; Sutton-Brady et al. <xref ref-type="bibr" rid="cit0029">2009</xref>; Evans 2007). The six statements are presented in <xref ref-type="table" rid="t0003">Table 3</xref>.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption>
+<title>Evaluative statements on the effectiveness of podcast learning</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">S1</td>
+<td align="center">Podcast increases my interest in learning</td>
+</tr>
+<tr>
+<td align="left">S2</td>
+<td align="left">I like podcasting because I can learn at my own pace</td>
+</tr>
+<tr>
+<td align="left">S3</td>
+<td align="left">Podcast is a convenient way to learn</td>
+</tr>
+<tr>
+<td align="left">S4</td>
+<td align="left">Podcast is an effective way to revise the course content</td>
+</tr>
+<tr>
+<td align="left">S5</td>
+<td align="left">Podcast aids in assignment preparation</td>
+</tr>
+<tr>
+<td align="left">S6</td>
+<td align="left">The visual effects in the podcasting increase my interest in learning</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Three students from each course were randomly selected and attended separate focus-group interviews after the last lesson. Nine questions were asked to elicit students&#x2019; feedback:</p>
+<list id="l0004" list-type="order">
+<list-item><p>What do you think about the advantages and disadvantages of using podcasting in learning?</p></list-item>
+<list-item><p>Do you think using podcasts is an effective way of learning? Why?</p></list-item>
+<list-item><p>Do you think using podcasts will help to enhance academic achievement?</p></list-item>
+<list-item><p>Which kinds of learning needs can podcasting address more effectively than face-to-face teaching? What is the main difference between learning from podcasts and face-to-face teaching?</p></list-item>
+<list-item><p>How do podcasts assist and supplement face-to-face teaching?</p></list-item>
+<list-item><p>Do you expect podcasts to be used in more courses in the future?</p></list-item>
+<list-item><p>Will you use podcasts in your future teaching?</p></list-item>
+<list-item><p>Can you describe what constitutes an effective educational podcast?</p></list-item>
+<list-item><p>What would you suggest to improve/assist/support podcast learning?</p></list-item></list>
+</sec>
+<sec id="s0002-0003">
+<title>Data analysis</title>
+<p>The SPSS statistical computer software was used to analyse the results of the survey. A reliability test was conducted before the analysis. Cronbach&#x2019;s Alpha (<italic>&#x03B1;&#x003E;0.7)</italic>, a coefficient measuring internal consistency of the scores obtained from the survey, was ensured. An ANOVA was carried out after the reliability test to determine whether there were any significant differences between the three groups of students: those who received (1) informational, (2) demonstration and (3) learning activity or assignment-related podcasts. The Scheffe test (the most conservative test) and the Bonferroni test (a less conservative test) would be conducted as a follow-up procedure if significant differences were found. Both tests are methods for adjusting significance levels so as to prevent data from being incorrectly interpreted as statistically significant.</p>
+<p>For the focus-group interviews, the students&#x2019; responses were audio recorded and a complete typed transcript was made. To ensure anonymity, the name of each student was replaced with a code. In order to identify and classify the target variables, categories were developed and the related data were allocated to available typological categories before the generalization of the data. The interviews were analyzed in the following three areas:</p>
+<list id="l0005" list-type="order">
+<list-item><p>Students&#x2019; attitudes towards learning with podcasts;</p></list-item>
+<list-item><p>Comparing face-to-face learning with learning from podcasts;</p></list-item>
+<list-item><p>Students&#x2019; expectations of effective educational podcasting.</p></list-item></list>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Findings</title>
+<p>A total of 128 (70%) out of 184 students completed the questionnaire. Of the 128 respondents, 24 (19%) students replied that had not watched any of the podcasts. Only feedback from students who had watched the podcasts at least once (n=104) was used in the analysis of the results. Three students from each course, totaling 24 students (n=24), were interviewed. Cronbach&#x2019;s Alpha was 0.87, which was higher than the level of acceptance.</p>
+<sec id="s0003-0001">
+<title>Comparing the effectiveness of different types of podcast</title>
+<p>Overall, the students rated podcast provision of demonstrations of procedures or skills as the most effective and considered informational podcasts as the least effective. Podcasts related to learning activities or assignments were rated in the middle. The details are presented in <xref ref-type="table" rid="t0004">Table 4</xref>.</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4.</label>
+<caption>
+<title>Mean scores for the effectiveness of different types of podcast</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Types of podcast</th>
+<th align="center">Number of students</th>
+<th align="center">Number of podcasts</th>
+<th align="center">Mean</th>
+<th align="center">SD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Informational</td>
+<td align="char" char=".">37</td>
+<td align="char" char=".">28</td>
+<td align="char" char=".">3.12</td>
+<td align="char" char=".">.73</td>
+</tr>
+<tr>
+<td align="left">Demonstration</td>
+<td align="char" char=".">23</td>
+<td align="char" char=".">17</td>
+<td align="char" char=".">3.88</td>
+<td align="char" char=".">.47</td>
+</tr>
+<tr>
+<td align="left">Activity or Assignments-related</td>
+<td align="char" char=".">44</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">3.85</td>
+<td align="char" char=".">.38</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfnt0001a"><p>Notes: Rounded to 2 sig. fig.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>A One-way ANOVA, a statistical test used to compare means of different groups, was conducted to explore any differences in effectiveness rating among the three groups of podcasts. Significant differences were found between the evaluation of the effectiveness of informational podcasts and the other two types,<italic> F</italic> (2, 101) = 22.297, <italic>p&#x003C;.05.</italic>  However, there was no significant difference between the evaluation of the effectiveness of podcasts integrating information with learning activities and assignments and that of podcasts demonstrating procedures or skills. In the following discussion, the capital letters I, D and AAR are used to represent informational, demonstration, and activities or assignment-related podcasts respectively. One word in smaller letters is selected from the course title and is used to refer to the course. S1, S2 or S3 refers to the student being interviewed.</p>
+<p>Demonstrations of procedures or skills received the highest rating among the three types of podcast. Students indicated how these podcasts helped them to learn:</p>
+<disp-quote><p>&#x2018;By following the steps in the podcast, I can run the [SPSS] test smoothly at home.&#x2019; (D, project, S1)</p><p>&#x2018;Although the lecturer has explained or demonstrated the skills during lessons, we have to try and see if we really understand them. We can &#x2026; follow &#x2026; and pause whenever we like.&#x2019; (D, computer, S2)</p></disp-quote>
+<p>Students reported that podcasts were especially helpful on courses that taught something abstract and were not easy to explain with notes alone. The video clips with verbal explanations in the podcasts helped the students to comprehend the content more clearly:</p>
+<disp-quote><p>&#x2018;It is obvious that podcasts are more effective than notes if teachers are teaching something about lyrics or editing the lyrics of old songs, as podcasts can show both audio and visual information at the same time.&#x2019; (AAR, pedagogical, S3)</p></disp-quote>
+<p>With regard to podcasts integrated with learning activities or assignments, students rated these as more effective than &#x2018;pure&#x2019; informational podcasts, as shown in their interview responses:</p>
+<disp-quote><p>&#x2018;I don&#x2019;t think it is particularly effective if the lecturer only asks me to watch the podcasts on my own, but it will be better if the lecturer can provide me with some follow-up activities or discussions.&#x2019; (AAR, sculpture, S2)</p></disp-quote>
+<p>Although informational podcasts were generally rated as the least effective, students commented that they could use them to review lecture content, and they thought it was a time-saving and convenient way to learn:</p>
+<disp-quote><p>&#x2018;The advantage is that I can learn at any time and any place I want, so I can make better use of my free time.&#x2019; (I, print, S2)</p></disp-quote>
+</sec>
+<sec id="s0003-0002">
+<title>An effective educational podcast from students&#x2019; perspectives</title>
+<p>In the interviews, the students commented on the content, relevance, length, presentation and technical aspects of an effective educational podcast.</p>
+<sec>
+<title>Considering the nature of the content</title>
+<p>The students highlighted the nature of the content as being an important factor in deciding whether podcasts should be used. In their opinion, not all kinds of course content should be produced in podcast form:</p>
+<disp-quote><p>&#x2018;It depends on the content &#x2026; if it is something factual or something like historical knowledge, I don&#x2019;t think podcast is a good choice.&#x2019; (D, computer, S3)</p><p>&#x2018;This is dependent on the subject matter. If it requires a deep level of logical thinking, say like designing a [teaching] plan, I think it should be presented in notes, and podcasts are not so helpful in this case.&#x2019; (AAR, pedagogical, S2)</p></disp-quote></sec>
+<sec>
+<title>Showing the relevance to lesson learning</title>
+<p>Students pointed out that podcasts would be less effective if they could not see the relevance to their lessons. Short informational podcasts which summarized the main points of a lesson were suggested:</p>
+<disp-quote><p>&#x2018;The podcast should be related to the content taught in lessons and state clearly to which part it is related.&#x2019; (I, technology, S2)</p><p>&#x2018;I think a podcast should be a further explanation of the lecture content; it should focus on the main points&#x2026;&#x2019; (D, project, S3)</p></disp-quote>
+</sec>
+<sec>
+<title>Dividing into small sections and adding instructions</title>
+<p>As students could not interact with their teachers directly when they were using podcasts, they stated that it was important to have clear instructions on how they have to respond and how to complete follow-up activities. They also thought that adding titles, subtitles, captions and sections in the podcast might help:</p>
+<disp-quote><p>&#x2018;The teacher should explain what we need to do clearly at the beginning of the podcast. Short summaries could be used to highlight the points if the podcast contains more than one section.&#x2019; (D, communication, S3)</p><p>&#x2018;Titles and subtitles should also be added so that we can find what we need more easily, just like reading a book&#x2026;&#x2019; (AAR, sculpture, S3)</p></disp-quote>
+</sec>
+<sec>
+<title>Optimal length</title>
+<p>A question was asked in the survey to investigate the optimal length of an educational podcast. Ninety-five students (85.5%) preferred podcasts that lasted for less than 15 minutes (<xref ref-type="table" rid="t0005">Table 5</xref>). This finding was supported by the data obtained from the interviews:</p>
+<table-wrap id="t0005" orientation="portrait">
+<label>Table 5.</label>
+<caption>
+<title>Preferred length of podcasts</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"/>
+<th align="center">Less than 5 minutes</th>
+<th align="center">5 to 15 minutes</th>
+<th align="center">16 to 30 minutes</th>
+<th align="center">Half an hour to an hour</th>
+<th align="center">Longer than an hour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">An effective educational podcast should be ___ minutes long.</td>
+<td align="char" char=".">24%</td>
+<td align="char" char=".">61.5%</td>
+<td align="char" char=".">12.5%</td>
+<td align="char" char=".">1.9%</td>
+<td align="char" char=".">0%</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<disp-quote><p>&#x2018;I think a podcast should not be too long and should be limited to 10 minutes. I feel lost if it is too long and I don&#x2019;t know which part I should watch&#x2026;&#x2019; (I, print, S2)</p></disp-quote>
+</sec>
+<sec>
+<title>Presentation with audio and visual effects</title>
+<p>With regard to the presentation of podcasts, the students suggested that more audio and visual effects such as animation could be added. Teachers also needed to pay attention to their voice and tone:</p>
+<disp-quote><p>&#x2018;I agree that learning materials will be more attractive if some visual effects are used.&#x2019; (I, management, S1)</p><p>&#x2018;It is too boring to listen to the lecture again and I think more pictures and clips should be added.&#x2019; (AAR, sculpture, S1)</p><p>&#x2018;The tone! It will be even more boring if the teacher talks in a dull tone of voice.&#x2019; (AAR, sculpture, S2)</p></disp-quote>
+</sec>
+<sec>
+<title>Dissemination and downloading</title>
+<p>The students thought that an effective podcast should be easy to access and download:</p>
+<disp-quote><p>&#x2018;I think it is a must to teach students how to use podcasts and how to access them.&#x2019; (AAR, pedagogical, S1)</p><p>&#x2018;&#x2026;it would be good if students only had to access one website in order to find all the podcasts they needed.&#x2019; (D, communication, S3)</p></disp-quote>
+</sec>
+</sec>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<sec id="s0004-0001">
+<title>Effective use of different types of podcast to supplement face-to-face teaching</title>
+<p>Concerning the content of podcasts, the students&#x2019; rating of demonstrations as the most effective can be explained in several ways. An examination of those courses that provide demonstrations (graphic design, music creation and research methods) reveals that the application of software constituted an important part of the course. In learning these applications, students had to practise repeatedly in order to become familiar with the skills and apply them in assignments or graduation projects. In many of these podcasts, procedures were explained audibly and visually. This is supported by Brittain et al.&#x2019; s (<xref ref-type="bibr" rid="cit0005">2006</xref>) findings that information-dense course content with a heavy reliance on visual images is better podcasted. Actively utilizing the multimedia technology in presenting information, the podcasts have created a multi-sensory learning experience for students.</p>
+<p>The importance of using podcasts to review demonstrations was also highlighted by the students who participated in the present study, as well as by the students of biomedical subjects who took part in Brittain et al.&#x2019;s study (2006). The reviewing function of podcasts allows students to concentrate on what the lecturer said instead of trying to record all the details presented in lessons. With podcasts, students can trace information missed and catch up with the progress of teaching by self-learning.</p>
+<p>Compared to demonstrations, students rated informational podcasts as less effective. The students&#x2019; responses suggest that if the material presented in the podcast is simply a repetition of that presented in the lecture, the podcast is not useful. For most of the courses in this study, informational podcasts were used to provide supplementary learning materials and students watched them only if they felt it necessary. Some of these podcasts were records of individual student or group work while many of them were PowerPoint or notes with audio commentary that had been gone through during lessons. In some cases, students preferred to have hard copies of handouts because they could make notes directly on the handouts and this made a deeper impression on them during revision. Although previous studies have noted that the reproduction of lectures may lead to benefits (Brittain et al. <xref ref-type="bibr" rid="cit0005">2006</xref>) such as providing the lecture for those who did not attend and a record to support revision (Evans <xref ref-type="bibr" rid="cit0012">2008</xref>), the students who took part in the current study suggested that the reproduction of a lecture in the form of a podcast is not useful. In fact, researchers point out that the strategy of simply reproducing lectures in podcasts is in conflict with learning theories that advocate richer and more active learning experiences for learners (Middleton <xref ref-type="bibr" rid="cit0025">2009</xref>). Another reason that may account for the low rating of informational podcasts is the time of conducting the survey and the interviews. As they were conducted in the last session of each course, the students by that time had not yet recognized the benefits of using podcasts as revision aids for final assignment preparation.</p>
+<p>However, podcasts integrating information with learning activities or assignments obtained higher ratings when compared to &#x2018;pure&#x2019; informational podcasts. In these cases, students were able to see the connection between the podcasts and their learning or assessment. They felt involved and were motivated to watch the podcasts. The students also mentioned the importance of explicitly indicating the relevance of the podcasts to their studies. This demonstrates that the effectiveness of using podcasts to learn is determined not only by the unique advantages of podcasting itself, but also by teachers&#x2019; teaching strategies. An integration of podcasting with existing pedagogies will facilitate the effective use of podcasts. It is suggested that teachers can relate podcasts to classroom teaching with follow-up discussions, learning tasks and assessment.</p></sec>
+<sec id="s0004-0002">
+<title>Appropriate length and use of multimedia technology in podcasting</title>
+<p>In this study, we found that students were in favour of relatively short podcasts and they preferred podcasts to be an edited summary of lessons, further explanations of difficult concepts or a quick review of what was taught in lessons. A majority of the students suggested that an educational podcast should be at most fifteen minutes long. This finding is in line with the findings of previous studies that the length of podcasts should range between five and twenty minutes (Anzai <xref ref-type="bibr" rid="cit0002">2007</xref>; Chan and Lee <xref ref-type="bibr" rid="cit0008">2005</xref>; Muppala and Kong 2007).</p>
+<p>The increasing use of multimedia technology in education has allowed teachers to create learning resources that appeal to students (Sutton-Brady et al. <xref ref-type="bibr" rid="cit0029">2009</xref>) and stimulate their learning motivation (Belanger <xref ref-type="bibr" rid="cit0003">2007</xref>). In the opinion of the students who participated in this study, audio and visual effects could be added to podcasts to make them more attractive. The students commented that the use of animation in podcasts increased their interest in learning and that in some cases they preferred watching clips to reading words. This supports Evans&#x2019; (<xref ref-type="bibr" rid="cit0012">2008</xref>) findings that university students today are more receptive to learning using podcasts than traditional learning materials. This is also related to the environment in which students have grown up. Campbell (<xref ref-type="bibr" rid="cit0007">2005</xref>) suggests that current university students are familiar with working in &#x2018;rich media&#x2019;. Students not only have a good understanding of multimedia but also use them as a &#x2018;language&#x2019; on a daily basis. In a study of 183 undergraduate students, Howard, Ellis and Rasmssen (2004) also note that multimedia with their video, audio and graphics effects can capitalize on the contemporary rich media environment and contribute significantly to learning. However, for teachers, creating podcasts with appealing visual effects or animations inevitably implies more workload. In this connection, technical and human resource support from the teaching institution becomes indispensable for the successful implementation of podcast learning.</p></sec>
+<sec id="s0004-0003">
+<title>Technical issues</title>
+<p>Hew (<xref ref-type="bibr" rid="cit0015">2009</xref>) reviewed past studies on the barriers to using podcasts and found that unfamiliarity with podcasts and technical problems in accessing and downloading were common problems in podcast learning. During the interview conducted for the current study, a number of students expressed difficulties in subscribing to the podcast files, especially at the beginning stage of the study. This is the major disadvantage associated with podcast learning explicitly mentioned by students. The students also mentioned that they preferred to go to one website to access the podcasts instead of navigating through many different sites. Students nowadays have a better understanding and experience of using multimedia tools, but the use of podcasts or the RSS feed is still relatively new to them. The findings also reflected the importance of choosing a platform for uploading and downloading and of technical support being provided throughout the learning process. The suggestions from the students supported past findings. To ensure the same learning opportunity for all students in using podcasts and to lessen the influence exerted by differences in levels of computer literacy, introductory sessions on what podcasting is, how to download podcasts from the selected platform, and how to fix common technical problems should be provided.</p></sec></sec>
+<sec id="s0005">
+<title>Conclusions and suggestions for further studies</title>
+<p>In general, the findings suggested that podcasts helped the students who took part in this study in achieving personalized learning. They perceived podcasting as a platform that provided supplementary learning materials to support face-to-face teaching. Among the three types of podcast that have been identified, demonstration and activity or assignment-related podcasts are more effective than informational podcasts. Podcasts that demonstrate the application of skills and content that requires audio and visual explanation are well received. Simply converting lecture PowerPoints or handouts into podcast files does not work well. Students strongly suggested that instead of duplicating course content that has been taught in lessons in podcasts, teachers should integrate podcasts with lesson learning in the form of follow-up discussions, completion of assessment-related tasks or extension of lesson learning activities. The study has provided educators with an initial categorization of podcasts according to their functions, purposes and their relative effectiveness in teaching music and visual arts courses. Future podcast producers may work on this taxonomy and create finer classifications addressing the different nature of podcasts and their effectiveness.</p>
+<p>This paper has pointed out some of the factors that teachers may take into account when deciding whether and how podcasts should be used. Further exploration of other factors, such as the relationship between podcast effectiveness and student educational levels, the use of podcasts in learning different types of subject matter, and the relationship between podcasts and student digital competency, is needed. There is still little description of how to combine podcasting successfully with existing pedagogies and there is no evidence-based model to follow, in either strategy or practice. There is also a lack of research on supporting podcast learning at an institutional level and there is a pressing need to develop a strategic plan for mobile learning. These aspects of podcast learning present possible directions for future studies.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Abt</surname>, <given-names>G.</given-names></string-name>,  <string-name><given-names>T.</given-names> <surname>Barry</surname>.</string-name></person-group> <year>2007</year>. <article-title>The quantitative effect of students using podcast in a first year undergraduate exercise physiology module.</article-title> <source><italic>Bioscience Education e-Journal</italic></source> <volume>10</volume>: <fpage>8</fpage>-<lpage>10</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Abt</surname>, <given-names>G.</given-names></string-name>, and <string-name><given-names>T.</given-names> <surname>Barry</surname></string-name></person-group>. <year>2009</year>. <article-title>A strategy for using podcasts for teaching and learning in the Biosciences. Centre for Bioscience, The Higher Education Academy</article-title>. <comment>Website: <ext-link ext-link-type="uri" xlink:href="http://www.bioscience.heacademy.ac.uk/resources/projects/barry.aspx">http://www.bioscience.heacademy.ac.uk/resources/projects/barry.aspx</ext-link></comment></mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Anzai</surname>, <given-names>Y.</given-names></string-name></person-group> <year>2007</year>. <chapter-title>Empowering English learning utilizing podcasts.</chapter-title> In <source><italic>Proceedings of World Conference on</italic> E-Learn<italic>ing in Corporate, Government, Healthcare, and Higher Education 2007</italic></source>, ed. <person-group person-group-type="editor"><string-name><given-names>G.</given-names> <surname>Richard</surname></string-name></person-group>, <fpage>10</fpage>&#x2013;<lpage>15</lpage>. <publisher-loc>Chesapeake, VA</publisher-loc>: <publisher-name>AACE.</publisher-name></mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Belanger</surname>, <given-names>Y.</given-names></string-name></person-group> <year>2007</year>. <source>Summary of Duke digital initiative instructional programs 2006-2007.</source> <publisher-loc>Durham, North Carolina</publisher-loc>: <publisher-name>Duke University.</publisher-name></mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bongey</surname>, <given-names>S. B.</given-names></string-name>, <string-name><given-names>G.</given-names> <surname>Cizadlo</surname></string-name>, and <string-name><given-names>L.</given-names> <surname>Kalnbach</surname></string-name></person-group>. <year>2006</year>. <article-title>Explorations in course-casting: podcasts in higher education.</article-title> <source><italic>Campus-Wide Information Systems</italic></source> <volume>23</volume>, no. <issue>5</issue>: <fpage>350</fpage>&#x2013;<lpage>367</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brittain</surname>, <given-names>S.</given-names></string-name>, <string-name><given-names>P.</given-names> <surname>Glowacki</surname></string-name>, <string-name><given-names>J. V.</given-names> <surname>Ittersum</surname></string-name>, and <string-name><given-names>L.</given-names> <surname>Johnson</surname></string-name></person-group>. <year>2006</year>. <article-title>Podcasting lectures: Formative evaluation strategies helped identify a solution to a learning dilemma.</article-title> <source><italic>Educause Quarterly</italic></source> <volume>29</volume>, no. <issue>3</issue>: <fpage>24</fpage>&#x2013;<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Buffington</surname>, <given-names>M. L.</given-names></string-name></person-group> <year>2008</year>. <article-title>Creating and consuming Web 2.0 in art education</article-title>. <source><italic>Computers in the Schools</italic></source> <volume>25</volume>, no. <issue>3&#x2013;4</issue>: <fpage>303</fpage>&#x2013;<lpage>313</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Campbell</surname>, <given-names>G.</given-names></string-name></person-group> <year>2005</year>. <article-title>There&#x2019;s something in the air: Podcasting in education</article-title>. <source><italic>Educause Review</italic></source> <month>November/December</month>: <fpage>32</fpage>&#x2013;<lpage>46</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Chan</surname>, <given-names>A.</given-names></string-name>, and <string-name><given-names>M. J.W.</given-names> <surname>Lee</surname></string-name></person-group>. <year>2005</year>. <chapter-title>An MP3 a day keeps the worries away: Exploring the use of podcasting to address preconceptions and alleviate pre-class anxiety amongst undergraduate information technology students.</chapter-title> In <source><italic>Good practice in practice. Proceedings of the Student Experience Conference 5-7th September</italic>&#x2019;<italic>05</italic></source>, ed. <person-group person-group-type="editor"><string-name><given-names>D.H.R.</given-names> <surname>Spennemann</surname></string-name> and <string-name><given-names>L.</given-names> <surname>Burr</surname></string-name></person-group>, <fpage>59</fpage>&#x2013;<lpage>71</lpage>. <publisher-loc>Wagga Wagga, NSW</publisher-loc>: <publisher-name>Charles Sturt University.</publisher-name></mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Clark</surname>, <given-names>S.</given-names></string-name>, <string-name><given-names>C.</given-names> <surname>Sutton-Brady</surname></string-name>, <string-name><given-names>K. M.</given-names> <surname>Scott</surname></string-name>, and <string-name><given-names>L.</given-names> <surname>Taylor</surname></string-name></person-group>. <year>2007</year>. <chapter-title>Short podcasts: The impact on learning and teaching.</chapter-title> In <source><italic>Proceedings of mLearn Conference 2007</italic></source>, ed. <person-group person-group-type="editor"><string-name><given-names>A.</given-names> <surname>Austin</surname></string-name> and <string-name><given-names>J.</given-names> <surname>Pearce</surname></string-name></person-group>, <fpage>285</fpage>&#x2013;<lpage>289</lpage>. <publisher-loc>Melbourne, Australia</publisher-loc>: <publisher-name>University of Melbourne.</publisher-name></mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Copley</surname>, <given-names>J.</given-names></string-name></person-group> <year>2007</year>. <article-title>Audio and video podcasts of lectures for campus-based students: production and evaluation of student use.</article-title> <source><italic>Innovations in Education and Teaching International</italic></source> <volume>44</volume>, no. <issue>4</issue>: <fpage>387</fpage>&#x2013;<lpage>399</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Edirisingha</surname>, <given-names>P</given-names></string-name>, <string-name><given-names>C.</given-names> <surname>Rizzi</surname></string-name>, <string-name><given-names>M.</given-names> <surname>Nie</surname></string-name>, and <string-name><given-names>L.</given-names> <surname>Rothwell</surname></string-name></person-group>. <year>2007</year>. <article-title>Podcasting to provide teaching and learning support for an undergraduate module on English language and communication.</article-title> <source><italic>Turkish Online Journal of Distance Education</italic></source> <volume>8</volume>, no. <issue>3</issue>: <fpage>87</fpage>&#x2013;<lpage>107</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Evans</surname>, <given-names>C.</given-names></string-name></person-group> <year>2008</year>. <article-title>The effectiveness of m-learning in the form of podcast revision lectures in higher education.</article-title> <source><italic>Computers and Education</italic></source> <volume>50</volume>: <fpage>491</fpage>&#x2013;<lpage>498</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fernandez</surname>, <given-names>V</given-names></string-name>, <string-name><given-names>P.</given-names> <surname>Simo</surname></string-name>, and <string-name><given-names>J. M.</given-names> <surname>Sallan</surname></string-name></person-group>. <year>2009</year>. <article-title>Podcasting: A new technological tool to facilitate good practice in higher education.</article-title> <source><italic>Computers and Education</italic></source> <volume>53</volume>: <fpage>285</fpage>&#x2013;<lpage>392</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Harris</surname>, <given-names>H.</given-names></string-name>, and <string-name><given-names>S.</given-names> <surname>Park</surname></string-name></person-group>. <year>2008</year>. <article-title>Educational usages of podcasting.</article-title> <source><italic>British Journal of Educational Technology</italic></source> <volume>39</volume>, no. <issue>8</issue>: <fpage>548</fpage>&#x2013;<lpage>551</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hew</surname>, <given-names>K. F.</given-names></string-name></person-group> <year>2009</year>. <article-title>Use of audio podcast in K-12 and higher education: A review of research topics and methodologies</article-title>. <source><italic>Education Tech Research Dev</italic></source> <volume>57</volume>: <fpage>333</fpage>&#x2013;<lpage>357</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kerstetter</surname>, <given-names>K.</given-names></string-name></person-group> <year>2009</year>. <article-title>Educational applications of podcasting in the music classroom.</article-title> <source><italic>Music Educators Journal</italic></source> <volume>95</volume>: <fpage>23</fpage>&#x2013;<lpage>26</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Howard</surname>, <given-names>W.</given-names></string-name>, <string-name><given-names>H.</given-names> <surname>Ellis</surname></string-name>, and <string-name><given-names>K.</given-names> <surname>Rasmussen</surname></string-name></person-group>. (<year>2004</year>). <article-title>From the Arcade to the Classroom: Capitalizing on Students&#x0027; Sensory Rich Media Preferences in Disciplined-Based Learning.</article-title> <source><italic>College Student Journal</italic></source> <volume>38</volume>, no, <issue>3</issue>: <fpage>431</fpage>&#x2013;<lpage>440</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Kurtz</surname>, <given-names>B. L.</given-names></string-name>, <string-name><given-names>J. B.</given-names> <surname>Fenwick</surname><suffix>Jr.</suffix></string-name>, and <string-name><given-names>C. C.</given-names> <surname>Ellsworth</surname></string-name></person-group>. <year>2007</year>. <article-title>Using podcasts and tablet PCs in computer science</article-title>. <ext-link ext-link-type="uri" xlink:href="http://portal.acm.org/citation.cfm?doid=1233341.1233428">http://portal.acm.org/citation.cfm?doid=1233341.1233428</ext-link></mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Lakhal</surname>, <given-names>S.</given-names></string-name>, <string-name><given-names>K.</given-names> <surname>Hager</surname></string-name>, and <string-name><given-names>D.</given-names> <surname>Pascot</surname></string-name></person-group>. <year>2007</year>. <chapter-title>Evaluation of the effectiveness of podcasting in teaching and learning.</chapter-title> In <source><italic>Proceedings of World Conference on</italic> E-Learn<italic>ing in Corporate, Government, Healthcare, and Higher Education 2007</italic></source>, ed. <person-group person-group-type="editor"><string-name><given-names>G.</given-names> <surname>Richards</surname></string-name> and <string-name><given-names>S.</given-names> <surname>Carliner</surname></string-name></person-group>, <fpage>6181</fpage>&#x2013;<lpage>6188</lpage>. <publisher-loc>Chesapeake, VA</publisher-loc>: <publisher-name>AACE.</publisher-name></mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Lane</surname>, <given-names>C.</given-names></string-name></person-group> <year>2006</year>. <source><italic>Podcasting at the UW: An evaluation of current use</italic></source>. <publisher-loc>University of Washington</publisher-loc>: <publisher-name>The Office of Learning Technologies</publisher-name>.<ext-link ext-link-type="uri" xlink:href="http://www.washington.edu/lst/research_development/papers/2006/podcasting_report.pdf">http://www.washington.edu/lst/research_development/papers/2006/podcasting_report.pdf</ext-link></mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lazzari</surname>, <given-names>M.</given-names></string-name></person-group> <year>2009</year>. <article-title>Creative use of podcasting in higher education and its effect on competitive agency.</article-title> <source><italic>Computers and Education</italic></source> <volume>52</volume>, no. <issue>1</issue>: <fpage>27</fpage>&#x2013;<lpage>34</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lee</surname>, <given-names>M. J. W.</given-names></string-name>, and <string-name><given-names>A.</given-names> <surname>Chan</surname></string-name></person-group>. <year>2007</year>. <article-title>Pervasive, lifestyle-integrated mobile learning for distance learners: An analysis and unexpected results from a podcasting study.</article-title> <source><italic>The Journal of Open and Distance Learning</italic></source> <volume>22</volume>, no. <issue>3</issue>: <fpage>201</fpage>&#x2013;<lpage>218</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lenhart</surname>, <given-names>A.</given-names></string-name>, <string-name><given-names>K.</given-names> <surname>Purcell</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Smith</surname></string-name>, and <string-name><given-names>K.</given-names> <surname>Zickuhr</surname></string-name></person-group>, (<year>2010</year>). <source><italic>Social Media and Young Adults</italic></source>. <comment>Pew Internet and American Life Project. <ext-link ext-link-type="uri" xlink:href="http://www.pewinternet.org/Reports/2010/Social-Media-and-Young-Adults.aspx">http://www.pewinternet.org/Reports/2010/Social-Media-and-Young-Adults.aspx</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0025"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lonn</surname>, <given-names>S.</given-names></string-name>, and <string-name><given-names>S. D.</given-names> <surname>Teasley</surname></string-name></person-group>. <year>2009</year>. <article-title>Podcasting in higher education: What are the implications for teaching and learning?</article-title> <source><italic>The Internet and Higher Education</italic></source> <volume>12</volume>, no. <issue>2</issue>: <fpage>88</fpage>&#x2013;<lpage>92</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Middleton</surname>, <given-names>A.</given-names></string-name></person-group> <year>2009</year>. <article-title>Beyond podcasting: Creative approaches to designing educational audio.</article-title> <source><italic>Research in Learning Technology</italic></source> <volume>17</volume>, no. <issue>2</issue>: <fpage>143</fpage>&#x2013;<lpage>155</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Muppala</surname>, <given-names>J. K.</given-names></string-name>, and <string-name><given-names>K. K.</given-names> <surname>Chan</surname></string-name></person-group>. <year>2007</year>. <chapter-title>Podcasting and its use in enhancing course content.</chapter-title> In <source><italic>CATE</italic>&#x2019;<italic> 07 Proceedings of the 10th IASTED International Conference on Computers and Advanced Technology in Education</italic></source>, ed. <person-group person-group-type="editor"><string-name><given-names>V.</given-names> <surname>Uskov</surname></string-name></person-group>, <fpage>492</fpage>&#x2013;<lpage>495</lpage>. <publisher-loc>Beijing, China.</publisher-loc></mixed-citation></ref>
+<ref id="cit0028"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nie</surname>, <given-names>M.</given-names></string-name></person-group> <year>2006</year>. <source><italic>The pedagogical perspectives of mobile learning</italic></source>. <ext-link ext-link-type="uri" xlink:href="http://hdl.handle.net/2381/407">http://hdl.handle.net/2381/407</ext-link></mixed-citation></ref>
+<ref id="cit0029"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rosell-Aguilar</surname>, <given-names>F.</given-names></string-name></person-group> <year>2007</year>. <article-title>Top of the pods &#x2013; in search of a podcasting &#x201C;pedagogy&#x201D; for language learning.</article-title> <source><italic>Computer Assisted Language Learning</italic></source> <volume>20</volume>, no. <issue>5</issue>: <fpage>471</fpage>&#x2013;<lpage>492</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sutton-Brady</surname>, <given-names>C</given-names></string-name>, <string-name><given-names>K. M.</given-names> <surname>Scott</surname></string-name>, <string-name><given-names>L.</given-names> <surname>Taylor</surname></string-name>, <string-name><given-names>G.</given-names> <surname>Carabetta</surname></string-name>, and <string-name><given-names>S.</given-names> <surname>Clark</surname></string-name></person-group>. <year>2009</year>. <article-title>The value of using short-format podcasts to enhance learning and teaching.</article-title> <source><italic>Research in Learning Technology</italic></source> <volume>17</volume>, no. <issue>3</issue>: <fpage>219</fpage>&#x2013;<lpage>232</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Tohill</surname>, <given-names>K.</given-names></string-name></person-group> <year>2008</year>. <chapter-title>I podcast, you podcast, together we podcast: Podcasting as a learning tool in second language classrooms.</chapter-title> In <source><italic>Proceedings of Society for Information Technology and Teacher Education International Conference 2008</italic></source>, ed. <person-group person-group-type="editor"><string-name><given-names>K.</given-names> <surname>McFerrin</surname></string-name></person-group> <etal>et al.</etal>, <fpage>3645</fpage>&#x2013;<lpage>3650</lpage>. <publisher-loc>Chesapeake, VA</publisher-loc>: <publisher-name>AACE.</publisher-name></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

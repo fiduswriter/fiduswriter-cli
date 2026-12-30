@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">19228-67627-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>A rapid assessment of a community health worker pilot programme to improve the management of hypertension and diabetes in Emfuleni sub-district of Gauteng Province, South Africa</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Ndou</surname>
+<given-names initials="T.">Tshipfuralo</given-names>
+</name>
+<degrees>MA</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Zyl</surname>
+<given-names initials="G.v">Greer van</given-names>
+</name>
+<degrees>MPH</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hlahane</surname>
+<given-names initials="S.">Salamina</given-names>
+</name>
+<degrees>MCur</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Goudge</surname>
+<given-names initials="J.">Jane</given-names>
+</name>
+<degrees>MA Msc PhD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup> Centre for Health Policy, School of Public Health, Faculty of Health Sciences, University of the Witwatersrand, Johannesburg</aff>
+<aff id="aff0002"><sup>2</sup> Sedibeng District Health Service, Department of Health and Social Development, Gauteng Province, South Africa</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Jane Goudge Centre for Health Policy, School of Public Health, Faculty of Health Sciences Private Bag 3 University of the Witwatersrand 2050 South Africa Email: <email>Jane.goudge@gmail.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<sec id="s0001">
+<title>Background</title>
+<p>Non-communicable diseases (NCD) and infectious chronic illnesses are recognised as contributing significantly to the burden of disease globally and specifically in South Africa; and yet clinical management is often poor. The involvement of community health workers (CHWs) in TB and HIV care in South Africa, and other low and middle income settings, suggests they could make an important contribution in the management of non-communicable diseases.</p>
+</sec>
+<sec id="s0002">
+<title>Objectives</title>
+<p>Using a rapid assessment, this paper examines the outcomes of a pilot community health worker programme intending to improve the management of hypertension and diabetes in Gauteng province, South Africa.</p>
+</sec>
+<sec id="s0003">
+<title>Methods</title>
+<p>A record review compared outcomes of patients receiving home visits (<italic>n&#x003D;</italic>56) with a control group (n&#x003D;168) attending the clinic, matched, as far as possible, on age, gender and condition. Focus group discussions and semi-structured interviews with CHWs, patients, district, clinic, and NGO staff were used to obtain descriptions of the functioning of the programme and patient experience.</p>
+</sec>
+<sec id="s0004">
+<title>Results</title>
+<p>Despite the greater age and co-morbidity among those in the pilot programme, the findings suggest that control of hypertension was improved by CHW home visits in comparison to usual clinic care. However, too few doctor visits, insufficient monitoring of patient outcomes by clinic staff, and poor procurement process of supplies required by the CHW hampered the programmes activities.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>The role of CHW in the management of hypertension should be given greater consideration, with larger studies being conducted to provide more robust evidence. However, adequate training, supervision and operational support will be required to ensure success of any CHW programme.</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>community health worker</kwd>
+<kwd>chronic care</kwd>
+<kwd>home visits</kwd>
+<kwd>South Africa</kwd>
+<kwd>hypertension</kwd>
+<kwd>diabetes</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="15"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0006">
+<title>Introduction</title>
+<p>Management of chronic illnesses in low and middle income countries is often poor with health systems struggling with an outward flow of human resources and insufficient funds [<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0003">3</xref>]. There has been a re-emergence of community health worker (CHW) programmes in such settings to strengthen outreach activities and increase the numbers of health workers, in order to improve access to care[<xref ref-type="bibr" rid="cit0004">4</xref>]. However, the focus of these programmes has predominately been on improving maternal and child related health outcomes. Efforts to strengthen chronic disease management have focused primarily on HIV &#x0026; TB treatment. In South Africa, CHWs have played a crucial role in the provision of effective HIV and TB care (from pre and post-test counselling, administering treatment, adherence, to tracing defaulters)[<xref ref-type="bibr" rid="cit0005">5</xref>]. The contribution of community health workers to infectious chronic disease care in South Africa suggests they could play an important role in NCD care.</p>
+<p>This paper provides a rapid assessment of a community health worker pilot programme in Emfuleni sub-district of Gauteng, South Africa that aimed to improve the management of hypertension and diabetes. A description of the programme and the research objectives in the next section are followed in subsequent sections by the research methods, findings, and we conclude with a discussion of the relevance of the findings for national and international policy.</p>
+<sec id="s0006-0001">
+<title>The Kgatelopele Community Health Worker Programme</title>
+<p>The Gauteng Provincial Department of Health South Africa in 2008 initiated the &#x2018;Kgatelopele&#x2019; programme at one clinic in Emfuleni sub-district, in collaboration with Hands of Hope, a non-governmental organisation. The programme seeks to improve the management of hypertension and diabetes among patients by home delivery of medication and assessment of basic clinical indicators. Home visits by CHWs are intended to improve the accessibility, acceptability and affordability of health care, and strengthen the referral system between the community and health facilities. The CHWs provide social support and counselling to improve patient literacy and adherence, and to encourage appropriate visits to the PHC clinic. The clinic serves a population of 27,199, of whom 23,677 are un-insured, and hence use the public health sector. At the time of the study, patients enrolled on the Kgatelopele programme were visited once a month by one member of a team of six CHWs. A pharmacist packed a month&#x2019;s supply of medication for delivery to named patients. Patients are required to visit the clinic every six months for a physical examination by a doctor, who provides a renewed prescription. Community health workers have attended a 14 week training course primarily focused on home-based care, but also providing skills in adherence counselling and health promotion, with a particular focus on chronic illnesses, including hypertension and diabetes. Other anticipated benefits of the programme were a reduction clinic visits for elderly patients for whom there are physical challenges in attending the clinic, reduction in transport cost for patients, and opportunities for CHWs to identify and refer other family members in need of health care. Hypertensive and diabetic patients not in the pilot programme attend the clinic on a monthly basis.</p>
+<p>The objectives of the paper are to, firstly, provide a comparison of treatment outcomes to give some insights into how extension of care into the community may be developing; describe the operational challenges of the programme; and lastly, to draw lessons relevant to CHW programmes providing NCD care in other settings, both within South Africa and other low and middle income countries.</p>
+</sec>
+</sec>
+<sec id="s0007">
+<title>Methods</title>
+<p>We were asked by the Sedibeng district manager to conduct a rapid evaluation of the pilot CHW programme. The evaluation used a retrospective case study approach employing both qualitative and quantitative methods. The study population was individuals registered in the Kgatelopele programme (56 patients) in Emfuleni sub-district, Gauteng, as well as patients receiving usual clinic care at the same clinic. Interviews were conducted with 20 Kgatelopele patients on their experience of the programme. Seven key informants (clinic, NGO and district staff) were interviewed to obtain information on the training of CHW, supervision, procurement and referral processes in addition to other elements of the programme operation and its challenges. Two focus group discussions were held with two groups of six community health workers to obtain a description of practical day-to-day functioning of the pilot and its challenges.</p>
+<p>A record review, using a pre-designed record review form, was undertaken of patients on the Kgatelopele programme and a control group comprising three clinic patients matched for condition, age and gender for every Kgatelopele patient. The Kgatelopele programme enrolled stable patients, and a clinic patient was deemed a suitable match if, where possible, the person was within five years of age the Kgatelopele patient. With 56 patients in the intervention group and three-fold more controls, we would be able to detect a difference between groups if hypertension was controlled in 40&#x0025; of intervention group and in 20&#x0025; of controls, with 80&#x0025; power (control defined as having a normal blood pressure at least &#x003E;40&#x0025; of clinic visits). There is little gain in power with having more than three-fold the number of participants in the control arm.</p>
+<p>The record review collected data for the year prior to the study on a number of variables, including age, sex, number of home visits, monthly measures of BP and blood glucose, doctor reviews and clinic attendance. For this study we took 110/60mmHG to 130/85mmHG as an acceptable range for controlled hypertension. We used 3.6mmol/l to 5.8mmol/l as an acceptable range for controlled diabetes. The record review data were analysed by comparing the blood pressure levels (BP) and glucose level (Hgt) (using a random sample) of patients on programme and comparison group.</p>
+<p>Thematic analysis was conducted on interview and focus group discussion transcripts, identifying data on <italic>a priori</italic> and emergent themes. Respondent views that were divergent from common perspectives were explored further to ensure opposing views were retained within the analysis. Ethics approval was given by the University of the Witwatersrand Human Research Ethics Committee (Medical). Informed consent was given by all respondents.</p>
+</sec>
+<sec id="s0008">
+<title>Results</title>
+<p>The sample consisted of 56 patients on the outreach programme and 168 clinic patients, with slightly more female patients than males in both groups (<xref ref-type="table" rid="t0001">Table 1</xref>). Despite attempts to match patients on the programme with those that the clinic, there were important differences between the two groups.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Description of the sample and the comparison group</title></caption>
+<table border="1">
+<tr>
+<td align="left"></td>
+<td align="left">Kgatelopele patients</td>
+<td align="left">Clinic patients</td>
+</tr>
+<tr>
+<td align="left">Number of patients</td>
+<td align="char" char=".">56</td>
+<td align="char" char=".">168</td>
+</tr>
+<tr>
+<td align="left">Female (n)</td>
+<td align="char" char=".">69.6 (39)</td>
+<td align="char" char=".">69.9 (117)</td>
+</tr>
+<tr>
+<td align="left">Age (range)</td>
+<td align="char" char=".">75 (54-96)</td>
+<td align="char" char=".">69 (51-92)</td>
+</tr>
+<tr>
+<td align="left">Patients with co-morbidities (n)</td>
+<td align="char" char=".">39.3 (22)</td>
+<td align="char" char=".">25.0 (42)</td>
+</tr>
+<tr>
+<td align="left">Months on treatment recorded in file (range)<sup><xref ref-type="fn" rid="tfn0001a">*</xref></sup></td>
+<td align="char" char=".">9 (1-20)</td>
+<td align="char" char=".">6 (2-13)</td>
+</tr>
+<tr>
+<td align="left">Months on Kgatelopele programme</td>
+<td align="char" char=".">8 (2-18)</td>
+<td align="char" char=".">N/A</td>
+</tr>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><label>*</label><p>When treatment was interrupted or the patient&#x2019;s record could not be found a new record was started; hence the relatively short period on treatment is unlikely to be accurate.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Percentage of patients with controlled of hypertension and diabetes at health checks in the past year in the programme and control groups (n)</title></caption>
+<table border="1">
+<tr>
+<td rowspan="2">Percent of health checks in the previous year at which the condition was controlled</td>
+<td colspan="2"><bold>Hypertension patients</bold></td>
+<td align="left"></td>
+<td colspan="2"><bold>Diabetes patients</bold></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Kgatelopele</td>
+<td align="left">Clinic</td>
+<td align="left"><italic>P</italic></td>
+<td align="left">Kgatelopele</td>
+<td align="left">Clinic</td>
+<td align="left"><italic>P</italic></td>
+</tr>
+<tr>
+<td align="char" char=".">0-20</td>
+<td align="char" char=".">50.0 (28)</td>
+<td align="char" char=".">66.7 (112)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">72.7 (16)</td>
+<td align="char" char=".">64.3 (27)</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="char" char=".">21-40</td>
+<td align="char" char=".">28.6 (16)</td>
+<td align="char" char=".">20.2 (34)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">18.2 (4)</td>
+<td align="char" char=".">9.5 (4)</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="char" char=".">41-60</td>
+<td align="char" char=".">12.5 (7)</td>
+<td align="char" char=".">9.5 (16)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">4.5 (1)</td>
+<td align="char" char=".">11.9 (5)</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="char" char=".">61-80</td>
+<td align="char" char=".">7.1 (4)</td>
+<td align="char" char=".">3.6 (6)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">4.5 (1)</td>
+<td align="char" char=".">7.1 (3)</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="char" char=".">81-100</td>
+<td align="char" char=".">1.8 (1)</td>
+<td align="char" char=".">0 (0)</td>
+<td align="char" char=".">0.10</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7.1 (3)</td>
+<td align="char" char=".">0.47</td>
+</tr>
+<tr>
+<td align="char" char=".">Total</td>
+<td align="char" char=".">100&#x0025; (56)</td>
+<td align="char" char=".">100&#x0025; (168)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">100&#x0025; (22)</td>
+<td align="char" char=".">100&#x0025; (42)</td>
+<td align="char" char="."></td>
+</tr>
+</table>
+</table-wrap>
+<p>Note: Health checks may have occurred either on a home visit or a 6 monthly clinic review; <italic>P</italic> value&#x003D;0.03 comparing those with hypertension control at &#x003E;20&#x0025; of visits in past year.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3:</label>
+<caption><title>Of patients with both diabetes and hypertension, percentage controlled at health checks in the year prior to the study (n)</title></caption>
+<table border="1">
+<tr>
+<td rowspan="3">Percent of health checks in the previous year at which the condition was controlled</td>
+<td align="left"></td>
+<td colspan="4"><bold>Patients with both hypertension and diabetes</bold></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td colspan="2">Hypertension control</td>
+<td rowspan="2"><italic>P</italic></td>
+<td colspan="2">Diabetes control</td>
+<td rowspan="2"><italic>P</italic></td>
+</tr>
+<tr>
+<td align="left">Kgatelopele</td>
+<td align="left">Clinic</td>
+<td align="left">Kgatelopele</td>
+<td align="left">Clinic</td>
+</tr>
+<tr>
+<td align="char" char=".">0-20</td>
+<td align="char" char=".">36.4 (8)</td>
+<td align="char" char=".">66.7 (28)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">72.7 (16)</td>
+<td align="char" char=".">64.3 (27)</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="char" char=".">21-40</td>
+<td align="char" char=".">36.4 (8)</td>
+<td align="char" char=".">28.6 (12)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">18.2 (4)</td>
+<td align="char" char=".">9.5 (4)</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="char" char=".">41-60</td>
+<td align="char" char=".">22.7 (5)</td>
+<td align="char" char=".">2.4 (1)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">4.5 (1)</td>
+<td align="char" char=".">11.9 (5)</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="char" char=".">61-80</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">2.4 (1)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">4.5 (1)</td>
+<td align="char" char=".">7.1 (3)</td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="char" char=".">81-100</td>
+<td align="char" char=".">4.5 (1)</td>
+<td align="char" char=".">0 (0)</td>
+<td align="char" char=".">0.02</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7.1 (3)</td>
+<td align="char" char=".">0.47</td>
+</tr>
+<tr>
+<td align="left">Total</td>
+<td align="char" char=".">100&#x0025; (22)</td>
+<td align="char" char=".">100&#x0025; (42)</td>
+<td align="char" char="."></td>
+<td align="char" char=".">100&#x0025; (22)</td>
+<td align="char" char=".">100&#x0025; (42)</td>
+<td align="left"></td>
+</tr>
+</table>
+</table-wrap>
+<p><italic>P</italic> value&#x003D;0.02 comparing those with hypertension control at &#x003E;20&#x0025; of visits in past year.</p>
+<p>The mean age of those on the programme was 75 years (range 54-96), and 69 years (range 51-92) in the clinic group. Nearly 40&#x0025; of the programme patients had both hypertension and diabetes, in comparison to 25&#x0025; in the clinic group. The mean number of months on treatment was 9 (range 1-20) compared to 6 months (range 2-13) for clinic patients, and the mean number of months since enrolment on the programme was 8 (range 2-18).</p>
+<sec id="s0008-0001">
+<title>Comparison of outcomes</title>
+<p>For patients with hypertension, the condition was controlled for a higher proportion of patients on the Kgatelopele programme in comparison with those attending the clinic. 21.4&#x0025; (12.5&#x002B;7.1&#x002B;1.8) of Kgatelopele patients (12/56) were controlled at 40&#x0025; of health checks in comparison to 13.1&#x0025; (9.5&#x002B;3.6) of clinic patients (22/126). In contrast, diabetes was better controlled among clinic patients, with 26.1&#x0025; (11/42) controlled for 40&#x0025; of health checks compared to only 9.0&#x0025; (2/22) of the Kgatelopele patients.</p>
+<p>If we consider only those <italic>with both conditions,</italic> hypertension was controlled amongst a considerably higher proportion of Kgatelopele patients than clinic patients (28&#x0025;; 22.7&#x002B;4.5) of Kgatelopele patients (6/22) at 40&#x0025; of health checks in comparison with 4&#x0025; (2.4&#x002B;2.4) of clinic patients (2/42)).<sup><xref ref-type="fn" rid="citl0001">i</xref></sup></p>
+</sec>
+<sec id="s0008-0002">
+<title>Demand-side issues</title>
+<p>Study participants stated that the Kgatelopele programme had a positive impact on access to care: <italic>&#x201C;Kgatelopele is helping many people and is saving many people&#x2019;s lives. So people in this area are getting help from it and they are happy with the program&#x201D; (KII)</italic>. In particular the programme assisted elderly patients who had difficulties travelling to the clinic:</p>
+<disp-quote>
+<p><italic>&#x201C;With the problem of taxis and being old, this programme is helping by delivering my medication at home.&#x201D;</italic> [Patient]</p>
+</disp-quote>
+<p>Patients were also satisfied with the CHW counselling and health information:</p>
+<disp-quote>
+<p><italic>&#x201C;The care giver who comes here always gives me advice on how to avoid high BP and sugar level. She told me that if I don&#x2019;t follow the advice it might cause me stroke.</italic>&#x201D; [Patient]</p>
+</disp-quote>
+<p>A variety of explanations were given for the overall poor levels of control of both conditions. Some patients explained they discontinued their medication because of side effects; key informant interviews with staff agreed.</p>
+<disp-quote>
+<p><italic>&#x201C;Patients are defaulting. They are not taking medication as they are directed. Medications are packed with written instructions but then the patient will not take some medication; they will choose (which pills to take).&#x201D;</italic> [KII &#x2013; Clinic nurse]</p>
+</disp-quote>
+<p>The elderly respondents reported difficulty in attending the 6 monthly review (by a doctor) at the clinic due to inability to walk to the public transport, or funds to pay for public transport. One key informant also reported: &#x201C;<italic>Patients do not want to go see a nurse. When we tell the patients they must come to the clinic they say &#x2018;You said I must come to see a doctor; so where is the doctor, not a nurse again&#x2019; &#x201D;</italic> As result the patients&#x2019; prescriptions are not renewed and treatment is missed.</p>
+</sec>
+<sec id="s0008-0003">
+<title>Supply-side issues</title>
+<p>An important benefit of the programme was the reduction in the patient load at the clinic:</p>
+<disp-quote>
+<p><italic>&#x201C;It is good programme because our clinics are flooded with patients. Some of the patients really don&#x2019;t need to be at the clinic.&#x201D;</italic> [KII]</p>
+</disp-quote>
+<p>There were difference views as to the criteria for enrolling patients on the programme, with some respondents stating the programme should be for all chronic disease patients. Other respondents were of the view that younger, more mobile patients should come to the clinic, as they are often not at home when the CHW make visits.</p>
+<disp-quote>
+<p><italic>&#x201C;I don&#x2019;t think she (the doctor) understands what is happening really, even people who are very well who can come to the clinic, but I took them on the side and said no you are not going to be on the program, we are taking care of people who cannot come to the clinic, those who must hire the transport to the clinic because they are very sick.&#x201D; (KII)</italic></p>
+</disp-quote>
+<p>However, an insufficient number of visits to the clinic by the rotating doctor increased the number of visits required to renew a prescription. The doctor was not available for the patient review as scheduled in 14&#x0025; of cases.</p>
+<disp-quote>
+<p><italic>&#x201C;The first challenge is the availability of the doctor and this is the serious one. When I say the availability of the doctor I mean like now the last time she came here was 12<sup>th</sup> of August till today (19 October). So the patients who were supposed to be reviewed are not getting medication.&#x201D;</italic> [KII &#x2013; District staff]</p>
+</disp-quote>
+<p>In addition, the insufficient number of doctor visits limited clinical supervision available for nurses.</p>
+<p>The interview data provided limited explanation as to the differential effects on control of hypertension and diabetes. Community health workers and NGO staff complained of shortages of glucose strips, which is likely to have hindered monthly monitoring of blood sugar levels, and efforts at self-management by patients. Lack of materials, a key to barrier effective functioning of the programme, was caused by a lack of dedicated funding and unclear procurement processes and responsibilities:</p>
+<disp-quote>
+<p><italic>&#x201C;The [provincial Department of Health] gave us the bags and there&#x2019;s BP machine, sugar strips and everything but when those things are finished we (NGO) have to find the money (for materials such as glucose strips).&#x201D;</italic> [KII &#x2013;NGO staff]</p>
+</disp-quote>
+<p>No regular meetings between the NGO, clinic staff and the district staff were held to discuss issues such as shortages of CHW equipment, or funding constraints to purchase new supplies.</p>
+<p>CHW records provided descriptive data on activities, such as the number of patients seen, patients&#x2019; health complaints and dates for next visit. The information collected by the CHW was reported to supervisors at the NGO, who did not see it as their responsibility to intervene should a patient have poor clinical outcomes. Clinic nurses did not regularly examine the CHW records; hence did not identify, or take action to assist patients that required intervention or referral.</p>
+<disp-quote>
+<p><italic>&#x201C;I don&#x2019;t get time to communicate or sit with the NGO manager and discuss the work of CHWs or which patients were added. They could at least give me copy of papers where CHWs record test results for patients&#x201D; (KII)</italic></p>
+</disp-quote>
+</sec>
+</sec>
+<sec id="s0009">
+<title>Discussion</title>
+<p>Systematic reviews have provided evidence of the efficacy of CHW programmes with respect to certain health service outcomes (such as immunisation, take up of breast feeding, TB), in a range of different low and middle income settings[<xref ref-type="bibr" rid="cit0006">6</xref>]. However, there is little evidence on the effectiveness of their role in management of hypertension and diabetes. The comparison of the outcomes of this pilot programme with usual care is limited by the differences in age and co-morbidity between the two groups of patients. Further limitations include that blood pressure was measured by CHW rather than nurses (electronic devices were used), and that the range for controlled hypertension was lower than the internationally accepted range. However, despite these limitations, the findings suggest that hypertension is better controlled amongst patients in the pilot programme.</p>
+<p>Despite concerns of adherence and problems with doctor availability, these findings suggest home delivery of medication and monitoring by community health workers (rather than nurses) did not worsen control of hypertension; instead the benefit of not having to travel to the clinic, as well as perhaps the care provided in the home setting, led to better control. The findings of this study suggest that the role of CHW in the management of hypertension should be given greater consideration, with larger studies being conducted to provide more robust evidence.</p>
+<p>However, the same was not true for diabetes, where the condition was better managed among clinic patients. Diabetes was controlled for 26&#x0025; of patients at the clinic in comparison to 9&#x0025; of the Kgatelopele patients. The explanation for this was unclear from the interviews. It may be due to insufficient training of CHW on assisting patients manage diabetes (mentioned in the description of the programme), a condition that requires more active self-management by patients[<xref ref-type="bibr" rid="cit0007">7</xref>], or the irregular supply of glucose strips, preventing the CHWs from monitoring glucose levels.</p>
+<p>Although the level of control for either condition was far from ideal, the findings were not dis-similar to other South African studies. (The level at which blood pressure is deemed controlled varies across research studies, reducing ability to draw comparisons. The level used in this study (130/85 mmHg) is lower than the international and South African standard (140/90 mmHg).) Edwards <italic>et al</italic> [<xref ref-type="bibr" rid="cit0008">8</xref>] assessed hypertension control levels of about 12&#x00A0;000 South African hypertensive private patients with medical aid insurance of whom 34.7&#x0025; had BP &#x003C;140/90 mmHg. A study of 9 133 patients attending 680 private practices throughout the country found 53&#x0025; of patients with controlled hypertension (&#x003C;140/90 mmHg) [<xref ref-type="bibr" rid="cit0009">9</xref>]. Both studies suggest better management of hypertension in comparison to the Kgatelopele programme, possibly due to provision of care by private general practitioners, and a higher cut-off of 140/90 mmHg rather than 130/80 mmHg used in this study. However, a population survey at the rural health and demographic surveillance site in Mpumalanga of pre-dominantly public health service users, found only a small proportion (~9&#x0025;) of people with hypertension had their blood pressure successfully controlled with medication (Xavier Gomez-Olive &#x2013; person comm). A study at Hlabisa district hospital, Kwa Zulu Natal, of 164 patients with both diabetes and hypertension, only 20&#x0025; achieved a target blood pressure of &#x003C;130/85 mmHg [<xref ref-type="bibr" rid="cit0010">10</xref>], and acceptable glycaemic control (HbA&#x0027;e &#x003C; 2&#x0025; above normal population range) was found in only 15.7&#x0025; of subjects (95&#x0025; confidence interval).</p>
+<p>International evidence has shown that community health worker programmes often do not yield the expected outcomes because of insufficient training and skills, and inadequate support from the health system (both in terms of clinic staff and referrals to high levels)[<xref ref-type="bibr" rid="cit0011">11</xref>]. The findings from this study suggest similar conclusions. Higher quality and more relevant training for CHW (which previously focused on TB and HIV) is needed; such training has shown to be successful in other low and middle income settings[<xref ref-type="bibr" rid="cit0012">12</xref>].</p>
+<p>Lack of support from the health system was evident in that the CHWs didn&#x2019;t report to the nurses their monthly clinical assessments of patients. As a result the information that was collected did not trigger an intervention for patients whose condition was not controlled. Moreover, too few doctor visits to the clinic prevented renewal of patient prescriptions and hence limited clinical oversight. Furthermore poor procurement processes for required materials hampered programme activities. In addition, poverty and the associated social determinants of health, often result in barriers to care that CHW are unable to resolve without intervention from other sectors such as social welfare[<xref ref-type="bibr" rid="cit0013">13</xref>]. Again this is reflected in this study with patients experiencing considerable difficulty in attending the clinic for the doctor&#x2019;s review.</p>
+<p>South Africa&#x2019;s antiretroviral treatment (ART) programme, the largest worldwide with recent notable increases in coverage, has generated substantial knowledge on how to improve adherence, tracing defaulters, and enabling patient participation through treatment literacy and patient support groups[<xref ref-type="bibr" rid="cit0005">5</xref>]. It is important that this knowledge and experience is translated into the management of other chronic conditions, such as hypertension and diabetes, in this and similar outreach programmes. Other low and middle income countries have begun to integrate HIV care with hypertension and diabetes[<xref ref-type="bibr" rid="cit0014">14</xref>], or provide an integrated chronic care service[<xref ref-type="bibr" rid="cit0015">15</xref>]. The findings of this rapid assessment of a pilot programme suggest that CHW can make an useful contribution to the management of chronic conditions, although more effort is required to ensure there are effective procurement processes, communication between clinic and outreach staff, as well as clinical supervision than was demonstrated in this pilot, to ensure greater success.</p>
+</sec>
+<sec id="s0010">
+<title>Conclusion</title>
+<p>Outcomes of this pilot programme suggest home visits and delivery of medication by community health workers can lead to improved control of hypertension in comparison to patients who attended the public clinics on a monthly basis. However, this programme did not meet CHW training and supervision needs, or ensure effective procurement processes. Further efforts are required in this regard for CHW programmes to contribute successfully to improved management of non-communicable disease.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgement</title>
+<p>We thank the District Health Office of Sedibeng, Gauteng, the staff and patients of the Boipatong clinic and Hands of Hope NGO, including the CHWs, for their support and hard work for the evaluation. We also extend gratitude to Prof M. Cherish for study design and sampling advice.</p>
+</ack>
+<fn-group>
+<fn id="citl0001"><label>i</label><p>All diabetic patients also had hypertension; hence the second part of <xref ref-type="table" rid="t0002">table 2</xref> and <xref ref-type="table" rid="t0003">3</xref> are the same.</p></fn>
+</fn-group>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mayosi</surname>, <given-names>B.M.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>The burden of non-communicable diseases in South Africa</article-title>. <source>Lancet</source>, <year>2009</year>. <volume>6736</volume>: p. <fpage>54</fpage>-<lpage>67</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><collab>United Nations General Assembly</collab>, in <source><italic>High Level Meeting on prevention and control of non-communicable disease</italic></source>., <publisher-loc>New York</publisher-loc>, Editor. <fpage>19</fpage>-<lpage>20</lpage> <comment>September</comment> <year>2011</year>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tollman</surname>, <given-names>S.M.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Implications of mortality transition for primary health care in rural South Africa: a population-based surveillance study</article-title>. <source>Lancet</source>, <year>2008</year>. <volume>372</volume>(<issue>9642</issue>): p. <fpage>893</fpage>-<lpage>901</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="book"><collab>The Earth Institute</collab>, <chapter-title><italic>One million community health workers: Technical task force report</italic></chapter-title>. <year>2011</year>, <publisher-name>Columbia University</publisher-name>: <publisher-loc>New York</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Achmat</surname>, <given-names>Z.</given-names></string-name> and <string-name><given-names>J.</given-names> <surname>Simcock</surname></string-name></person-group>, <article-title>Combining prevention, treatment and care: lessons from South Africa</article-title>. <source>AIDS</source>, <year>2007</year>. <volume>21</volume>(<supplement>Suppl 4</supplement>): p. <fpage>S11</fpage>-<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Christopher</surname>, <given-names>J.B.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Thirty years after Alma-Ata: a systematic review of the impact of community health workers delivering curative interventions against malaria, pneumonia and diarrhoea on child mortality and morbidity in sub-Saharan Africa</article-title>. <source>Human Resources for Health</source>, <year>2011</year>. <volume>9</volume>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="book"><collab>World health Organization</collab>, <chapter-title><italic>Adherence for long-term therapies: Evidence to action</italic></chapter-title>. <year>2003</year>, <publisher-name>World Health Organisation</publisher-name>: <publisher-loc>Geneva</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Edwards</surname>, <given-names>P.R.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Hypertension management of medical aid patients attending private practices</article-title>. <source>South African Medical Journal</source>, <year>1999</year>. <volume>89</volume>: p. <fpage>160</fpage>-<lpage>164</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Connor</surname>, <given-names>M.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>The South African Stroke Risk in General Practice study</article-title>. <source>South African Medical Journal</source>, <year>2005</year>. <volume>95</volume>(<issue>334-339</issue>).</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rotchford</surname>, <given-names>A.P.</given-names></string-name> and <string-name><given-names>K.M.</given-names> <surname>Rotchford</surname></string-name></person-group>, <article-title>Diabetes in rural South Africa - an assessment of care and complications</article-title>. <source>South African Medical Journal</source>, <year>2002</year>. <volume>92</volume>: p. <fpage>536</fpage>-<lpage>541</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hermann</surname>, <given-names>K.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Community health workers for ART in sub-Saharan Africa: learning from experience--capitalizing on new opportunities</article-title>. <source>Human Resources for Health</source>, <year>2009</year>. <volume>9</volume>: p. <fpage>7</fpage>-<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jafar</surname>, <given-names>T.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Community based lifestyle intervention for blood pressure reductionin children and young adults in developing country:cluster randomised controlled trial</article-title>. <source>British Medical Journal</source>, <year>2010</year>. <volume>340</volume>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="book"><collab>Commission on Social Determinants of Health</collab>, <chapter-title><italic>Closing the gap in a generation: health equity through action on the social determinants of health. Final Report of the Commission on Social Determinants of Health</italic></chapter-title>. <year>2008</year>, <publisher-name>World Health Organization</publisher-name>: <publisher-loc>Geneva</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Janssens</surname>, <given-names>B.</given-names></string-name>, <etal>et al</etal></person-group>., <article-title>Offering integrated care for HIV/AIDS, diabetes and hypertension within chronic disease clinics in Cambodia</article-title>. <source>Bulletin of the World Health Organization</source>, <year>2007</year>. <volume>85</volume>(<issue>11</issue>): p. <fpage>880</fpage>-<lpage>885</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>de-Graft Aikins</surname>, <given-names>A.</given-names></string-name>, <string-name><given-names>P.</given-names> <surname>Boynton</surname></string-name>, and <string-name><given-names>L.</given-names> <surname>Atanga</surname></string-name></person-group>, <article-title>Developing effective chronic disease interventions in Africa: insights from Ghana and Cameroon</article-title>. <source>Globalization and health</source>, <year>2010</year>. <volume>6</volume>(<issue>6</issue>): p. <fpage>1</fpage>-<lpage>15</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

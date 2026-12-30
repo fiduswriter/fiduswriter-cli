@@ -1,0 +1,607 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">11105-36542-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Research/Review Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Phosphate solubilizing ability of two Arctic <italic>Aspergillus niger</italic> strains</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Shiv</surname>
+<given-names initials="M.S.">Mohan Singh</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Lal</surname>
+<given-names initials="S.Y.">Sahab Yadav</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Sanjay</surname>
+<given-names initials="K.S">Kumar Singh</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Purnima</surname>
+<given-names initials="S.">Singh</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Paras</surname>
+<given-names initials="N.S.">Nath Singh</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Rasik</surname>
+<given-names initials="R.">Ravindra</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">1. National Centre for Antarctic and Ocean Research, Vasco Da Gama, Goa403804, India.</aff>
+<aff id="aff0002">2. Agharkar Research Institute, G.G.Agarkar Road, Pune 411004, India.</aff>
+<aff id="aff0003">3. Birla Institute of Technology &#38; Science, Pilani-K.K. Birla Goa Campus, Zuarinagar, Goa 403726, India.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Correspondence: Shiv Mohan Singh, National Centre for Antarctic and Ocean Research, Vasco Da Gama, Goa 403804, India. E-mail: <email>smsingh@ncaor.org</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Many filamentous fungi were isolated from the soils of Ny-&#197;lesund, Spitsbergen, Svalbard, and were screened in vitro for their phosphate solubilizing ability. Two strains of <italic>Aspergillus</italic> <italic>niger</italic> showed good tricalcium phosphate (TCP) solubilizing ability in Pikovskaya&#8217;s medium. The TCP solubilization index was calculated at varying levels of pH and temperatures. The ability of <italic>Aspergillus nige</italic>r strain-1 to solubilize and release inorganic-P was 285&#181;g ml-1, while <italic>Aspergillus niger</italic> strain-2 solubilized 262 &#181;g ml-1 from 0.5&#37; TCP after 7 days. This is the first report of TCP solubilization by Arctic strains that may serve as very good phosphate solubilizers in the form of biofertilizer.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>Phosphate</kwd>
+<kwd>Arctic</kwd>
+<kwd>fungi</kwd>
+<kwd><italic>Aspergillus</italic></kwd>
+</kwd-group>
+<counts>
+<fig-count count="6"/>
+<table-count count="2"/>
+<ref-count count="42"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>Phosphorus is an important plant nutrient, playing a key role in the development and yield of crop plants. Phosphorus exists in nature in a variety of organic and inorganic forms. The majority of soils contain insoluble inorganic phosphates, which are of no use to plants unless they are solubilized. Soil contains organic phosphorus that can be used by plants only if it is mineralized. Phosphate solubilizing microorganisms convert these insoluble phosphates into soluble form through the processes of acidification, chelation and exchange reaction (Earl et al. <xref ref-type="bibr" rid="cit0009">1979</xref>; Storkanova et al. <xref ref-type="bibr" rid="cit0038">1999</xref>; Narisen &#38; Patel <xref ref-type="bibr" rid="cit0026">2000</xref>; Reyes et al. <xref ref-type="bibr" rid="cit0034">2002</xref>). A number of phosphate solubilizing bacteria, fungi and actinomycetes have been reported (Vassileva et al. <xref ref-type="bibr" rid="cit0040">1988</xref>; Gaur <xref ref-type="bibr" rid="cit0015">1990</xref>; Chabot et al. <xref ref-type="bibr" rid="cit0007">1993</xref>; Khalil <xref ref-type="bibr" rid="cit0022">1995</xref>; Subba Rao <xref ref-type="bibr" rid="cit0037">1999</xref>). Filamentous fungi&#8212;particularly <italic>Aspergillus niger</italic> gr. and some species of <italic>Penicillium</italic>&#8212;from non-polar habitats have been tested for solubilization of inorganic phosphorus (Asea &#38; Kucey <xref ref-type="bibr" rid="cit0003">1988</xref>; Gaur <xref ref-type="bibr" rid="cit0015">1990</xref>; Vassilev et al. <xref ref-type="bibr" rid="cit0039">1996</xref>; Goenodi et al. <xref ref-type="bibr" rid="cit0017">2000</xref>; Narisen &#38; Patel <xref ref-type="bibr" rid="cit0026">2000</xref>; Pandey et al. <xref ref-type="bibr" rid="cit0029">2008</xref>).</p>
+<p>The solubilization of inorganic phosphorus at low temperatures by cold adaptive bacteria has been tested (Trivedi et al. 2007). However, to our knowledge, the study reported here is the first investigation of phosphate solubilizing fungi from Arctic soils. Fungi obtained from different soil samples of tundra in the Arctic archipelago of Svalbard were investigated for their phosphate solubilization properties using tricalcium phosphate (TCP) in solid and liquid media. The purpose of this work was to document the fungal diversity in the sampled soils and to obtain phosphate solubilizing fungal strains from an Arctic region that have the potential to be used as biofertilizers for agricultural crops in colder climates across the world, such as mountainous areas.</p>
+<sec id="s0001">
+<title>Materials and methods</title>
+<sec id="s0002">
+<title>Study sites and sampling</title>
+<p>Ny-&#197;lesund (78&#176;55`N, 11&#176;56` E) is on the west coast of Spitsbergen, the largest island of the Svalbard Archipelago. Topographical features of Ny-&#197;lesund include nearby glaciers, terminal moraines and glacial streams flowing northward to Kongsfjorden. Within the marine terraces, gravelly and stony plains predominate. The sampling sites were situated in different habitats, such as near a glacier, in a wetland and on plains (<xref ref-type="fig" rid="f0001">Fig. 1</xref>). The mean temperature in the coldest month (February) is -14oC, while the warmest month (July) has a mean temperature of &#43;5oC (Nygaard <xref ref-type="bibr" rid="cit0028">2009</xref>). The soils of the area are loose and poorly developed and support tundra vegetation (Klimowicz &#38; Uziak <xref ref-type="bibr" rid="cit0024">1998</xref>).</p>
+<fig id="f0001">
+<label>Fig 1.</label>
+<caption><title>Sampling sites in Ny-&#197;lesund, Spitsbergen, Svalbard. The location of the archipelago of Svalbard is shown in the inset.</title></caption>
+<graphic xlink:href="7283-20911-1-LE_F0001.jpg"/>
+</fig>
+<p>In the present study, soil samples were collected from the surface to 10 cm depth from vegetated and barren lands in the area of Ny-&#197;lesund during the 2007 Indian Arctic Expedition. The samples were placed in sterile ampules (Himedia, Mumbai, India) and stored at 4&#176;C until studied.</p>
+<p>Collected from five different sites, nine soil samples were designated as F1 Veg, F1 Barr, F2 Veg, F3 Veg, F3 Barr, F4 Veg, F4 Barr, F5 Veg and F5 Barr (<xref ref-type="table" rid="t0001">Table 1</xref>). &#8220;Veg&#8221; refers to a vegetated area and &#8220;Barr&#8221; refers to a barren area at the collection sites (F1 &#8211;F5). Located in the near vicinity of the glacier Austre Lov&#233;nbreen, F1 had fragmentary moss vegetation. F2 was at a comparatively higher altitude with high plant diversity. The moss <italic>Sanionia uncinata</italic> was dominant in the area along with healthy flowering plants such as <italic>Deschampsia alpina</italic> and <italic>Dryas octopetala.</italic> Sites F3 and F4 were low-lying plains with scanty moss and lichen vegetation. F5 was a coastal area with moss, lichen and <italic>Dryas</italic> sp.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Screening of isolates for tricalcium phosphate solubilization (TCP) properties and the presence of each fungus in different soil samples from vegetated (Veg) and barren (Barr) collection sites in the vicinity of Ny-&#197;lesund, Spitsbergen, Svalbard.</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">Isolated fungi</td>
+<td align="center">TCP solubil-ization</td>
+<td colspan="9">Sampling site</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center" colspan="2">F1</td>
+<td align="center">F2</td>
+<td align="center" colspan="2">F3</td>
+<td align="center" colspan="2">F4</td>
+<td align="center" colspan="2">F5</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">78 55.082 N 11 51.527 E 36 m a.s.l.</td>
+<td align="center">78 55.165 N 11 52.660 E 60 m a.s.l.</td>
+<td align="center">78 55.254 N 11 54.256 E 30 m a.s.l.</td>
+<td align="center">78 54 .978 N 11 57.330 E 31 m a.s.l.</td>
+<td align="center">78 54.817 N 11 58.378 E 17 m a.s.l.</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"></td>
+<td align="center">Veg</td>
+<td align="center">Barr</td>
+<td align="center">Veg</td>
+<td align="center">Veg</td>
+<td align="center">Barr</td>
+<td align="center">Veg</td>
+<td align="center">Barr</td>
+<td align="center">Veg</td>
+<td align="center">Barr</td>
+</tr>
+<tr>
+<td align="left"><italic>Aspergillus aculeatus</italic></td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Aspergillus nidulans</italic></td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Aspergillus flavus</italic> gr.</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Aspergillus niger strain 1</italic></td>
+<td align="center">&#43;a</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Aspergillus niger strain-2</italic></td>
+<td align="center">&#43; a</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Acremonium</italic> sp.</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Arthrinium</italic> sp.</td>
+<td align="center">-</td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Cladosporium cladosporioides</italic></td>
+<td align="center">-</td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Cladosporium</italic> sp.</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Corynespora</italic> sp.</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+</tr>
+<tr>
+<td align="left"><italic>Chrysosporium panorum</italic></td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Epicoccum</italic> sp.</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Hypoxylon</italic> sp.</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Mortierella</italic> sp.</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Mucor</italic> sp.</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Myrothecium</italic> sp.</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Paecilomyces roseolus</italic></td>
+<td align="center">-</td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Penicillium</italic> sp.</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Phialophora</italic> sp.1</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left"><italic>Phialophora</italic> sp.2</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left">Non sporulating</td>
+<td align="center">-</td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+<td align="center">&#43;</td>
+<td align="center">&#43;</td>
+<td align="center">&#43;</td>
+<td align="center">&#43;</td>
+<td align="center">&#43;</td>
+<td align="center"></td>
+<td align="center">&#43;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>a Clearing zone formed around colony.</p>
+<p>For the isolation of fungi, 1 g of soil sample was taken and serially diluted up to 10-7 (Waksman <xref ref-type="bibr" rid="cit0042">1916</xref>). Soil suspension (0.2 ml) was used as inoculum for the isolation of fungi on three different culture media: malt extract agar, corn meal agar and potato dextrose agar. The plates were initially incubated at 4oC for 20 days and later at 15oC for 7 days. The growing fungal colonies having different morphological features were purified and transferred onto potato dextrose agar slants for detailed study. Pure and well sporulating cultures were identified on the basis of morphotaxonomy with the help of standard literature (Barnett <xref ref-type="bibr" rid="cit0004">1960</xref>; Rapper &#38; Fennell <xref ref-type="bibr" rid="cit0033">1965</xref>; Von Arx <xref ref-type="bibr" rid="cit0041">1974</xref>; Ellis <xref ref-type="bibr" rid="cit0013">1976</xref>, 1993; Barron <xref ref-type="bibr" rid="cit0005">1977</xref>; Pitt <xref ref-type="bibr" rid="cit0031">1979</xref>; Carmichael et al. <xref ref-type="bibr" rid="cit0006">1980</xref>; Gams et al. <xref ref-type="bibr" rid="cit0014">1980</xref>; Kirk et al. <xref ref-type="bibr" rid="cit0023">2008</xref>).</p>
+<p>Diversity indices for the fungi at different localities were calculated using PAST software (Hammer et al. <xref ref-type="bibr" rid="cit0018">2001</xref>) and statistical calculators available online (<ext-link ext-link-type="uri" xlink:href="http:/biome.sdsu.edu/fastgroup/cal&#95;tools.htm">http:/biome.sdsu.edu/fastgroup/cal&#95;tools.htm</ext-link>).</p>
+</sec>
+<sec id="s0003">
+<title>Screening for TCP solubilizing ability</title>
+<p>All fungal isolates were screened for their phosphate solubilizing activity on Pikovskaya&#8217;s medium (Himedia) by spot inoculation and incubated at 10oC, 15oC, 20oC, 25oC and 30oC for 7 days (Pikovskaya <xref ref-type="bibr" rid="cit0030">1948</xref>). A clear zone around a growing colony indicated phosphate solubilization. After primary screening the positive isolates were taken for detailed study at different pH and temperature regimes. Phosphate solubilization index was calculated using the following formula (Edi-Premono et al. <xref ref-type="bibr" rid="cit0010">1996</xref>):</p>
+<disp-quote>
+<p>solubilizing index &#61; colony diameter &#43; clearing zone</p>
+<p>colony diameter</p>
+</disp-quote>
+</sec>
+<sec id="s0004">
+<title>Quantitative estimation of phosphate solubilization in broth culture</title>
+<p>Pikovskaya&#8217;s broth medium (pH 7.2) was prepared and 100 ml of the medium was dispensed in 250 ml conical flasks. Insoluble phosphate in the form of TCP (500 mg) was added to each flask and was then sterilized at 15 lb pressure for 20 min. Ten-day-old culture grown on PDA medium was used as an inoculum source and 1.0 ml of spore suspension of the isolates was inoculated in triplicate. A set that was not inoculated was maintained as a control. Flasks were kept on an incubator shaker for 7 days at 20oC and 140 rpm. After incubation, the contents of each flask were filtered through grade 42 filter paper (Whatman, Maidstone, Kent, UK). Water-soluble phosphorus was measured using the chlorostanous-reduced molybdophosphoric acid blue method (Jackson 1973).</p>
+</sec>
+</sec>
+<sec id="s0005">
+<title>Result and discussion</title>
+<p>During the course of isolation of fungi from the soil samples collected in Ny-&#197;lesund, 21 fungal taxa belonging to 14 different genera were isolated (<xref ref-type="table" rid="t0001">Table 1</xref>). Screening of these isolates for their TCP solubilizing ability revealed that among different groups of fungi only two strains of <italic>A. niger</italic> group (<xref ref-type="fig" rid="f0002">Fig. 2</xref>) were found to be TCP solubilizers in Pikovskaya&#8217;s medium. Both <italic>A. niger</italic> strains were grown at different temperatures and pH for TCP solubilization. Both the isolates showed maximum clearing zones at pH 7.2 and 20oC (<xref ref-type="fig" rid="f0003">Figs. 3</xref>-<xref ref-type="fig" rid="f0005">5</xref>). The maximum solubilization index was observed in strain-1 (2.2) followed by strain-2 (1.12).</p>
+<fig id="f0002">
+<label>Fig 2.</label>
+<caption><title><italic>Aspergillus niger</italic> strain-1 (NFCCI-2140). (b) <italic>Aspergillus niger</italic> strain-2 (NFCCI-2141).</title></caption>
+<graphic xlink:href="7283-20911-1-LE_F0002.jpg"/>
+</fig>
+<fig id="f0003">
+<label>Fig 3.</label>
+<caption><title>Clearing zones around colonies of (a) <italic>Aspergillus niger</italic> strain-1 and (b) strain-2.</title></caption>
+<graphic xlink:href="7283-20911-1-LE_F0003.jpg"/>
+</fig>
+<fig id="f0004">
+<label>Fig 4.</label>
+<caption><title>Effect of pH on the phosphate solubilization index for the two A<italic>spergillus niger</italic> strains tested.</title></caption>
+<graphic xlink:href="7283-20911-1-LE_F0004.jpg"/>
+</fig>
+<fig id="f0005">
+<label>Fig 5.</label>
+<caption><title>Effect of temperature on tricalcium phosphate (TCP) solubilization by the two A<italic>spergillus niger</italic> strains tested.</title></caption>
+<graphic xlink:href="7283-20911-1-LE_F0005.jpg"/>
+</fig>
+<p>Phosphate solubilization in Pikovskaya&#8217;s broth medium for both isolates was analysed quantitatively. The culture was sampled daily to determine the change in pH (<xref ref-type="fig" rid="f0006">Fig. 6</xref>) of the liquid broth. The pH of the culture broth dropped significantly as compared to the control, where it remained constant at 7.2. <italic>A. niger</italic> strain-1 (NFCCI-2140) decreased the pH from 7.2 to 4, while strain-2 (NFCCI-2141) decreased the pH from 7.2 to 3.4 (<xref ref-type="fig" rid="f0006">Fig. 6</xref>). The differences in drop in pH by the two strains indicates the varying diffusion rates of different organic acids secreted by these two tested strains of fungi. The drop in pH during the experiment reported here resembles results from non-polar areas (Sadia Alam et al. <xref ref-type="bibr" rid="cit0002">2002</xref>; El-Katatny et al. <xref ref-type="bibr" rid="cit0011">2004</xref>; Pradhan &#38; Sukla <xref ref-type="bibr" rid="cit0032">2005</xref>; Chalit et al. 2007). After seven days incubation in Pikovskaya liquid medium, it was observed that strain-1 solubilized and released 285 &#956;g P ml-1 whereas strain-2 produced 262 &#956;g P ml-1.</p>
+<fig id="f0006">
+<label>Fig 6.</label>
+<caption><title>Decreases in pH of media during incubation of the two tested <italic>Aspergillus niger</italic> strains.</title></caption>
+<graphic xlink:href="7283-20911-1-LE_F0006.jpg"/>
+</fig>
+<p>The relation between the drop in the pH of the medium and TCP solubilization was examined in detail in this study. However, no significant relationship could be established. Similar observations have been made by those working with fungi from tropical habitats in India (Das <xref ref-type="bibr" rid="cit0008">1963</xref>; Sethi &#38; Subba Rao <xref ref-type="bibr" rid="cit0036">1968</xref>; Ahmad &#38; Jha 1969; Narsian &#38; Patel <xref ref-type="bibr" rid="cit0026">2000</xref>).</p>
+<p>We found that the diversity of fungi varied in the different soils tested. Soil sample F2 showed significant diversity (Shannon diversity index &#61; 2.1) while other localities had less fungal diversity (<xref ref-type="table" rid="t0002">Table 2</xref>). The two strains of <italic>A. niger</italic> that we found to be good phosphate solubilizers were from site F2, a location with very good plant diversity. It is well known that many plants benefit from their association with soil microbes that promote plant growth (Glick <xref ref-type="bibr" rid="cit0016">1995</xref>; Illemer et al. <xref ref-type="bibr" rid="cit0020">1995</xref>; Richardson <xref ref-type="bibr" rid="cit0035">2001</xref>). Among them, phosphate solubilizing microbes increase the availability of phosphate to plants, resulting in higher plant growth and, in the case of crops, higher yield (Kueey et al. <xref ref-type="bibr" rid="cit0025">1989</xref>). It is possible that the presence of good phosphate solubilizing fungi may be one of the reasons that the plant community in the F2 area is so well developed.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Diversity indices of filamentous fungi in soil samples from vegetated (Veg) and barren (Barr) collection sites in the vicinity of Ny-&#197;lesund, Spitsbergen, Svalbard.</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">Indices</td>
+<td align="left">F1 Veg</td>
+<td align="left">F1 Barr</td>
+<td align="left">F2 Veg</td>
+<td align="left">F3 Veg</td>
+<td align="left">F3 Barr</td>
+<td align="left">F4 Veg</td>
+<td align="left">F4 Barr</td>
+<td align="left">F5 Veg</td>
+<td align="left">F5 Barr</td>
+</tr>
+<tr>
+<td align="left">Distinct fungal taxa</td>
+<td align="left">2</td>
+<td align="left">7</td>
+<td align="left">10</td>
+<td align="left">3</td>
+<td align="left">2</td>
+<td align="left">1</td>
+<td align="left">1</td>
+<td align="left">1</td>
+<td align="left">2</td>
+</tr>
+<tr>
+<td align="left">Individuals</td>
+<td align="left">14</td>
+<td align="left">34</td>
+<td align="left">60</td>
+<td align="left">22</td>
+<td align="left">2</td>
+<td align="left">5</td>
+<td align="left">7</td>
+<td align="left">9</td>
+<td align="left">13</td>
+</tr>
+<tr>
+<td align="left">Shannon diversity index</td>
+<td align="left">0.5983</td>
+<td align="left">1.83</td>
+<td align="left">2.18</td>
+<td align="left">1.09</td>
+<td align="left">0.6931</td>
+<td align="left">0</td>
+<td align="left">0</td>
+<td align="left">0</td>
+<td align="left">0.6172</td>
+</tr>
+<tr>
+<td align="left">Simpson&#8217;s diversity index</td>
+<td align="left">0.4082</td>
+<td align="left">0.8235</td>
+<td align="left">0.8761</td>
+<td align="left">0.6612</td>
+<td align="left">0.5</td>
+<td align="left">0</td>
+<td align="left">0</td>
+<td align="left">0</td>
+<td align="left">0.426</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>To the best of our knowledge, this is the first report of phosphate solubilizing fungi from the Arctic tundra. Isolating filamentous fungi from the soils of Ny-&#197;lesund, we documented 21 fungal taxa, including non-sporulating forms. Two strains of <italic>A. niger</italic> were found to be good phosphate solubilizers at 20&#176;C. In future, these promising strains may be utilized as biofertilizers to increase agricultural yields in colder regions around the world, such as the Himalayas and other mountainous areas.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>We are highly indebted to Dr Shailesh Nayak, Secretary of the Ministry of Earth Sciences, for encouragement and facilities. We are also thankful to the directors of the Agharkar Research Institute and the Birla Institute of Technology and Science for facilities. SKS and PS are thankful to the Department of Science and Technology, Government of India, for financial support. Thanks are also due to Dr Nikolay Vassilev and anonymous reviewer for their valuable suggestions to improve the quality of the manuscript.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><string-name><surname>Ahmad</surname> <given-names>N</given-names></string-name>. &#38; <string-name><surname>Jha</surname> <given-names>K.K.</given-names></string-name> <year>1968</year>. <article-title>Solubilization of rock phosphate by microorganism isolated from Bihar soil</article-title>. <source><italic>Journal of General and Applied Microbiology</italic></source> <volume>14</volume>, <fpage>89</fpage>&#8211;<lpage>95</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="journal"><string-name><surname>Alam</surname> <given-names>S</given-names></string-name>., <string-name><surname>Khalil</surname> <given-names>S</given-names></string-name>., <string-name><surname>Ayub</surname> <given-names>N</given-names></string-name>. &#38; <string-name><surname>Rashid</surname> <given-names>M</given-names></string-name>. <year>2002</year>. <article-title>In vitro solubilization of inorganic phosphate solubilizing microorganisms (PSM) from maize rhizosphere</article-title>. <source><italic>International Journal of Agriculture &#38; Biology</italic></source> <volume>4</volume>, <fpage>454</fpage>&#8211;<lpage>458</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><string-name><surname>Asea</surname> <given-names>P.E.A.</given-names></string-name> &#38; <string-name><surname>Kucey</surname>, <given-names>R.M.N.</given-names></string-name> <year>1988</year>. <article-title>Inorganic phosphate solubilization by two <italic>Penicillium</italic> species in solution culture and soil</article-title>. <source><italic>Soil Biology and Biochemistry</italic></source> <volume>20</volume>, <fpage>459</fpage>&#8211;<lpage>464</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><string-name><surname>Barnett</surname> <given-names>H.L.</given-names></string-name> <year>1960</year>. <chapter-title><italic>Illustrated genera of imperfect fungi</italic></chapter-title>. <edition>2nd edn</edition>. <publisher-loc>Minneapolis</publisher-loc>: <publisher-name>Burgess Publishing Company</publisher-name>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><string-name><surname>Barron</surname> <given-names>G.L.</given-names></string-name> <year>1977</year>. <chapter-title><italic>The genera of hyphomycetes from soil</italic></chapter-title>. <publisher-loc>Huntington, NY</publisher-loc>: <publisher-name>Robert E. Krieger Publishing Company</publisher-name>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><string-name><surname>Carmichael</surname> <given-names>J.W.</given-names></string-name>, <string-name><surname>Bryce Kendrick</surname> <given-names>W</given-names></string-name>., <string-name><surname>Conners</surname> <given-names>I.L.</given-names></string-name> &#38; <string-name><surname>Sigler</surname> <given-names>L</given-names></string-name>. <year>1980</year>. <chapter-title><italic>Genera of Hyphomycetes</italic></chapter-title>. <publisher-loc>Edmonton</publisher-loc>: <publisher-name>University of Alberta Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><string-name><surname>Chabot</surname> <given-names>R</given-names></string-name>., <string-name><surname>Antoun</surname> <given-names>H</given-names></string-name>. &#38; <string-name><surname>Cescas</surname> <given-names>M.P.</given-names></string-name> <year>1993</year>. <article-title>Stimulation of growth of maize and lettuce by inorganic phosphorus solubilising microorganisms</article-title>. <source><italic>Canadian Journal of Microbiology</italic></source> <volume>39</volume>, <fpage>941</fpage>&#8211;<lpage>47</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><string-name><surname>Das</surname> <given-names>A.C.</given-names></string-name> <year>1963</year>. <article-title>Utilization of insoluble phosphate by soil fungi</article-title>. <source><italic>Journal of the Indian Society of Soil Science</italic></source> <volume>11</volume>, <fpage>195</fpage>&#8211;<lpage>207</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="journal"><string-name><surname>Earl</surname> <given-names>K</given-names></string-name>., <string-name><surname>Syers</surname> <given-names>J</given-names></string-name>., &#38; <string-name><surname>McLaughlin</surname> <given-names>R.M.</given-names></string-name> <year>1979</year>. <article-title>Origin of the effect of citrate, tartrate, and acetate on phosphate sorption by soila and synthetic gels</article-title>. <source><italic>Soil Science Society of America Journal</italic></source> <volume>43</volume>, <fpage>674</fpage>&#8211;<lpage>678</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><string-name><surname>Edi-Premono</surname> <given-names>M.A.</given-names></string-name>, <string-name><surname>Moawad</surname></string-name> &#38; <string-name><surname>Vleck</surname> <given-names>P.L.G.</given-names></string-name> <year>1996</year>. <article-title>Effect of phosphate solubilizing <italic>Pseudmonas putida</italic> on the growth of maize and its survival in the rhizosphere</article-title>. <source><italic>Indonesian Journal of Crop Science</italic></source> <volume>11</volume>, <fpage>13</fpage>&#8211;<lpage>23</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><string-name><surname>El-Katatny</surname> <given-names>M.S.</given-names></string-name> <year>2004</year>. <article-title>Inorganic phosphate solubilization by free or immobilized <italic>Trichoderma</italic> <italic>harzianum</italic> cells in comparison with some other soil fungi</article-title>. <source><italic>Egyptian Journal of Biotechnology</italic></source> <volume>17</volume>, <fpage>138</fpage>&#8211;<lpage>153</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><string-name><surname>Ellis</surname> <given-names>M.B.</given-names></string-name> <year>1971</year>. <chapter-title><italic>Dematiaceous hyphomycetes</italic></chapter-title>. <publisher-loc>Kew, Surrey</publisher-loc>: <publisher-name>Commonwealth Mycological Institute</publisher-name>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><string-name><surname>Ellis</surname> <given-names>M.B.</given-names></string-name> <year>1976</year>. <chapter-title><italic>More dematiaceous hyphomycetes</italic></chapter-title>. <publisher-loc>Kew, Surrey</publisher-loc>: <publisher-name>Commonwealth Mycological Institute</publisher-name>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="journal"><string-name><surname>Gams</surname> <given-names>W</given-names></string-name>, <string-name><surname>Domsch</surname> <given-names>K.H.</given-names></string-name> &#38; <string-name><surname>Anderson</surname> <given-names>T.H.</given-names></string-name> <year>1980</year>. <chapter-title><italic>Compendium of soil fungi</italic></chapter-title>. <publisher-loc>London</publisher-loc>: <publisher-name>Academic Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="journal"><string-name><surname>Gaur</surname> <given-names>A.C</given-names></string-name>. <year>1990</year>. <source><italic>Phosphate solubilizing microorganisms as biofertilizer</italic></source>. <publisher-loc>New Delhi</publisher-loc>: <publisher-name>-Omega Scientific Publishers</publisher-name>.</mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="journal"><string-name><surname>Glick</surname> <given-names>B.R.</given-names></string-name> <year>1995</year>. <article-title>The enhancement of plant growth by free living bacteria</article-title>. <source><italic>Canadian Journal of Microbiology</italic></source> <volume>41</volume>, <fpage>109</fpage>&#8211;<lpage>117</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="journal"><string-name><surname>Goenadi</surname> <given-names>D.H.</given-names></string-name>, <string-name><surname>Siswanto</surname> <given-names>R</given-names></string-name>. &#38; <string-name><surname>Sugiarto</surname> <given-names>Y</given-names></string-name>. <year>2000</year>. <article-title>Bioactivation of poorly soluble phosphate rocks with phosphorus-solubilizing fungus</article-title>. <source><italic>Soil Science Society of America Journal</italic></source> <volume>64</volume>, <fpage>927</fpage>&#8211;<lpage>932</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="journal"><string-name><surname>Hammer</surname> <given-names>&#216;.</given-names></string-name>, <string-name><surname>Harper</surname> <given-names>D.A.T.</given-names></string-name> &#38; <string-name><surname>Ryan</surname> <given-names>P.D.</given-names></string-name> <year>2001</year>. <article-title>PAST: paleontological statistics software package for education and data analysis</article-title>. <source><italic>Palaeontologia Electronica</italic></source> <volume>4</volume>, article no. <issue>4</issue>.</mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="journal"><string-name><surname>Holmgren</surname> <given-names>P.K.</given-names></string-name>, <string-name><surname>Holmgren</surname> <given-names>N.H.</given-names></string-name> &#38; <string-name><surname>Barnett</surname> <given-names>L.C.</given-names></string-name> <year>1990</year>. <chapter-title><italic>Index herbariorum. Part 1: the herbaria of the world (regnum vegetabile.</italic></chapter-title> <edition>8th edn</edition>. <publisher-loc>NY</publisher-loc>: <publisher-name>New York Botanical Garden</publisher-name>.</mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="journal"><string-name><surname>Illmer</surname> <given-names>R</given-names></string-name>., <string-name><surname>Barbato</surname> <given-names>A</given-names></string-name>. &#38; <string-name><surname>Schinner</surname> <given-names>F</given-names></string-name>. <year>1995</year>. <article-title>Solubilization of hardly-soluble AlPO<sub>4</sub> with P-solubilizing microorganisms</article-title>. <source><italic>Soil Biology and Biochemistry</italic></source> <volume>27</volume>, <fpage>265</fpage>&#8211;<lpage>270</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="journal"><string-name><surname>Jackson</surname> <given-names>M.L.</given-names></string-name> <year>1967</year>. <chapter-title><italic>Soil chemical analysis</italic></chapter-title>. <publisher-loc>New Delhi</publisher-loc>: <publisher-name>Prentice-Hall of India</publisher-name>.</mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="journal"><string-name><surname>Khalil</surname> <given-names>S</given-names></string-name>. <year>1995</year>. <chapter-title>Direct application of phosphate rock and appropriate technology fertilizers in Pakistan</chapter-title>. In <string-name><surname>Dahanayake</surname> <given-names>K.</given-names></string-name> et al. (eds.): <comment><italic>Direct application of phosphate rock and appropriate technology fertilizers in Asia: what hinders acceptance and growth.</italic></comment> Pp. <fpage>231</fpage>&#8211;<lpage>136</lpage>. <publisher-loc>Kandy, Sri Lanka</publisher-loc>: <publisher-name>Institute of Fundamental Studies</publisher-name>.</mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="journal"><string-name><surname>Kirk</surname> <given-names>P.M.</given-names></string-name>, <string-name><surname>Cannon</surname> <given-names>P.F.</given-names></string-name>, <string-name><surname>Minter</surname> <given-names>D.W</given-names></string-name> &#38; <string-name><surname>Stalpers</surname> <given-names>J.A.</given-names></string-name> <year>2008</year>. <chapter-title><italic>Ainsworth and Bisby&#8217;s dictionary of the fungi</italic></chapter-title>. <edition>10th edn</edition>. <publisher-loc>Wallingford, Oxfordshire</publisher-loc>: <publisher-name>CABI Publishing</publisher-name>.</mixed-citation></ref>
+<ref id="cit0024"><mixed-citation publication-type="journal"><string-name><surname>Klimowicz</surname> <given-names>Z</given-names></string-name>. &#38; <string-name><surname>Uziak</surname> <given-names>S</given-names></string-name>. <year>1988</year>. <article-title>Soil&#8722;forming processes and soil properties in Calypsostranda, Spitsbergen</article-title>. <source><italic>Polish Polar Research</italic></source> <volume>9</volume>, <fpage>61</fpage>&#8211;<lpage>71</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><mixed-citation publication-type="journal"><string-name><surname>Kueey</surname> <given-names>R.M.N</given-names></string-name>, <string-name><surname>Tanzen</surname> <given-names>H.H.</given-names></string-name>, <string-name><surname>Leggett</surname> <given-names>M.E.</given-names></string-name> <year>1989</year>. <article-title>Microbially mediated increase in plant available phosphorus</article-title>. <source><italic>Advances in Agronomy</italic></source> <volume>42</volume>, <fpage>199</fpage>&#8211;<lpage>228</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><mixed-citation publication-type="journal"><string-name><surname>Narsian</surname> <given-names>V</given-names></string-name>. &#38; <string-name><surname>Patel</surname> <given-names>H.H.</given-names></string-name> <year>2000</year>. <article-title><italic>Aspergillus aculeatus</italic> as rock phosphate solubilizers</article-title>. <source><italic>Soil Biology and Biochemistry</italic></source> <volume>32</volume>, <fpage>559</fpage>&#8211;<lpage>565</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><mixed-citation publication-type="journal"><string-name><surname>Nopparat</surname> <given-names>C</given-names></string-name>., <string-name><surname>Jatupoenpipat</surname> <given-names>M</given-names></string-name>. &#38; <string-name><surname>Rittiboon</surname> <given-names>A</given-names></string-name>. <year>2007</year>. <article-title>Isolation of phosphate solubilizing fungi in soil from Kanchanaburi, Thailand</article-title>. <source><italic>KMITL Science and Technology Journal</italic></source> <volume>7</volume>, <fpage>137</fpage>&#8211;<lpage>146</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><mixed-citation publication-type="journal"><string-name><surname>Nygaard</surname> <given-names>E.J.</given-names></string-name> <year>2009</year>. <chapter-title><italic>Ny-&#197;lesund, international Arctic research and monitoring station at 79&#176;N.</italic></chapter-title> <publisher-loc>Ny-&#197;lesund</publisher-loc>: <publisher-name>Kings Bay AS</publisher-name>.</mixed-citation></ref>
+<ref id="cit0029"><mixed-citation publication-type="journal"><string-name><surname>Pandey</surname> <given-names>A</given-names></string-name>., <string-name><surname>Das</surname> <given-names>N</given-names></string-name>., <string-name><surname>Kumar</surname> <given-names>B</given-names></string-name>., <string-name><surname>Rinu</surname> <given-names>K</given-names></string-name>. &#38; <string-name><surname>Trivedi</surname> <given-names>P</given-names></string-name>. <year>2008</year>. <article-title>Phosphate solubilization by <italic>Penicillium</italic> spp. isolated from soil samples of Indian Himalayan region</article-title>. <source><italic>World Journal of Microbiology &#38; Biotechnology</italic></source> <volume>24</volume>, <fpage>97</fpage>&#8211;<lpage>102</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><mixed-citation publication-type="journal"><string-name><surname>Pikovskaya</surname> <given-names>R.I.</given-names></string-name> <year>1948</year>. <article-title>Mobilization of phosphorus in soil connection with the vital activity of some microbial species</article-title>. <source><italic>Microbiologiya</italic></source> <volume>17</volume>, <fpage>362</fpage>&#8211;<lpage>370</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><mixed-citation publication-type="journal"><string-name><surname>Pitt</surname> <given-names>J.I.</given-names></string-name> <year>1979</year>. <chapter-title><italic>The genus Penicillium and its teleomorphic states Eupenicillium and Talaromyces</italic></chapter-title>. <publisher-loc>London</publisher-loc>: <publisher-name>Academic Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0032"><mixed-citation publication-type="journal"><string-name><surname>Pradhan</surname> <given-names>N</given-names></string-name>. &#38; <string-name><surname>Shukla</surname> <given-names>L.B.</given-names></string-name> <year>2005</year>. <article-title>Solubilization of inorganic phosphates by fungi isolated from agriculture soil</article-title>. <source><italic>African Journal of Biotechnology</italic></source> <volume>5</volume>, <fpage>850</fpage>&#8211;<lpage>854</lpage>.</mixed-citation></ref>
+<ref id="cit0033"><mixed-citation publication-type="journal"><string-name><surname>Rapper</surname> <given-names>K.B.</given-names></string-name> &#38; <string-name><surname>Fennell</surname> <given-names>D.I.</given-names></string-name> <year>1965</year>. <chapter-title><italic>The Aspergillus</italic></chapter-title>. <publisher-loc>Baltimore</publisher-loc>: <publisher-name>Williams &#38; Wilkins Company</publisher-name>.</mixed-citation></ref>
+<ref id="cit0034"><mixed-citation publication-type="journal"><string-name><surname>Reyes</surname> <given-names>I</given-names></string-name>., <string-name><surname>Bernier</surname> <given-names>L</given-names></string-name>. &#38; <string-name><surname>Antoun</surname> <given-names>H</given-names></string-name>. <year>2002</year>. <article-title>Rock phosphate solubilization and colonization of maize rhizosphere by wild and genetically modified strains of <italic>Penicillium rugulosum</italic></article-title>. <source><italic>Microbial Ecology</italic></source> <volume>44</volume>, <fpage>39</fpage>&#8211;<lpage>48</lpage>.</mixed-citation></ref>
+<ref id="cit0035"><mixed-citation publication-type="journal"><string-name><surname>Richardson</surname> <given-names>A.E.</given-names></string-name> <year>2001</year>. <article-title>Prospects for using soil microorganisms to improve the acquisition of phosphorus by plants</article-title>. <source><italic>Australian Journal of Plant Physiology</italic></source> <volume>28</volume>, <fpage>896</fpage>&#8211;<lpage>906</lpage>.</mixed-citation></ref>
+<ref id="cit0036"><mixed-citation publication-type="journal"><string-name><surname>Sethi</surname> <given-names>R.P.</given-names></string-name> &#38; <string-name><surname>Subba-Rao</surname> <given-names>N.S.</given-names></string-name> <year>1968</year>. <article-title>Solubilization of tricalcium phosphates and calcium phosphate by soil fungi</article-title>. <source><italic>Journal of General and Applied Microbiology</italic></source> <volume>14</volume>, <fpage>329</fpage>&#8211;<lpage>331</lpage>.</mixed-citation></ref>
+<ref id="cit0037"><mixed-citation publication-type="journal"><string-name><surname>Subba Rao</surname> <given-names>N.S.</given-names></string-name> <year>1999</year>. <chapter-title><italic>Soil microbiology</italic></chapter-title>. <publisher-loc>Enfield, NH</publisher-loc>: <publisher-name>Science Publishers</publisher-name>.</mixed-citation></ref>
+<ref id="cit0038"><mixed-citation publication-type="journal"><string-name><surname>Starkanova</surname> <given-names>G</given-names></string-name>., <string-name><surname>Vorisek</surname> <given-names>K</given-names></string-name>., <string-name><surname>Mikanova</surname> <given-names>O</given-names></string-name>. &#38; <string-name><surname>Randova</surname> <given-names>D</given-names></string-name>. <year>1999</year>. <article-title>P solubilisation activity of <italic>Rhizobium</italic> species strains</article-title>. <source><italic>Rostlinna Vyroba</italic></source> <volume>45</volume>, <fpage>403</fpage>&#8211;<lpage>406</lpage>.</mixed-citation></ref>
+<ref id="cit0039"><mixed-citation publication-type="journal"><string-name><surname>Vassilev</surname> <given-names>N</given-names></string-name>., <string-name><surname>Fenice</surname> <given-names>M</given-names></string-name>. &#38; <string-name><surname>Federici</surname> <given-names>F</given-names></string-name>. <year>1996</year>. <article-title>Rock phosphate solubilization with gluconic acid produced by immobilized <italic>Penicillium</italic> variable P16</article-title>. <source><italic>Biotechnology Techniques</italic></source> <volume>10</volume>, <fpage>585</fpage>&#8211;<lpage>588</lpage>.</mixed-citation></ref>
+<ref id="cit0040"><mixed-citation publication-type="journal"><string-name><surname>Vassileva</surname> <given-names>M</given-names></string-name>., <string-name><surname>Azcon</surname> <given-names>R</given-names></string-name>., <string-name><surname>Barea</surname> <given-names>J.M.</given-names></string-name> &#38; <string-name><surname>Vassilev</surname> <given-names>N</given-names></string-name>. <year>1998</year>. <article-title>Application of an encapsulated filamentous fungus in solubilization of inorganic phosphate</article-title>. <source><italic>Journal of Biotechnology</italic></source> <volume>63</volume>, <fpage>67</fpage>&#8211;<lpage>72</lpage>.</mixed-citation></ref>
+<ref id="cit0041"><mixed-citation publication-type="journal"><string-name><surname>Von Arx</surname> <given-names>J.A.</given-names></string-name> <year>1974</year>. <source><italic>The genera of fungi sporulating in pure culture</italic></source>. <publisher-loc>Lehre, Germany</publisher-loc>: <publisher-name>J. Cramer</publisher-name>.</mixed-citation></ref>
+<ref id="cit0042"><mixed-citation publication-type="journal"><string-name><surname>Waksman</surname> <given-names>S.A.</given-names></string-name> <year>1916</year>. <article-title>Do fungi live and produce mycelium in the soil?</article-title> <source><italic>Science New Series</italic></source> <volume>44</volume>, <fpage>320</fpage>&#8211;<lpage>322</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

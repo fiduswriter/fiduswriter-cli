@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">28545-160421-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Early interventions: from e-health to neurobiology</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Olff</surname>
+<given-names initials="M.">Miranda</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>van Zuiden</surname>
+<given-names initials="M.">Mirjam</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bakker</surname>
+<given-names initials="A.">Anne</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Department of Psychiatry, Academic Medical Centre, University of Amsterdam, Amsterdam, The Netherlands</aff>
+<aff id="aff0002"><label>2</label>Arq Psychotrauma Expert Group, Diemen, The Netherlands</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">E-mail: <email>m.olff@amc.nl</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-09"><day>09</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="13"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title/>
+<p>80% of adults experience at least one traumatic event throughout their lives and approximately 10% of them subsequently develops a posttraumatic stress disorder (PTSD) (e.g. De Vries &#x0026; Olff, 2007). Trauma exposure, especially when prolonged and in childhood, may have negative health consequences throughout the lifespan, in severe cases leading not only to psychological morbidity, but also increased physical diseases as cardiac disease, cancer, and early death (e.g. Vaccarino,et al., <xref ref-type="bibr" rid="cit0012">2013</xref>; Wahlstr&#x00F6;m et al., <xref ref-type="bibr" rid="cit0011">2013</xref>). Thus, there clearly is a significant public health impact of exposure to trauma and much to gain with effective preventive interventions.</p>
+<p>Most trauma-exposed individuals will display acute symptoms of posttraumatic stress, but in most of them these will gradually disappear over time. However a subgroup of trauma-exposed individuals will continue to develop a trauma-related psychiatric disorder. Some time ago it was believed that &#x201C;debriefing&#x201D; was a good solution, helping people to express their emotions and giving them psychoeducation after trauma. However, research soon showed that the classical forms of debriefing were not effective and even worsened symptoms in some (e.g. Sijbrandij et al, <xref ref-type="bibr" rid="cit0010">2006</xref>). Psychosocial support and Psychological First Aid are evidence informed interventions expected to be beneficial (Olff, <xref ref-type="bibr" rid="cit0007">2012</xref>).</p>
+<p>To provide the highly needed easily applicable and (cost-) effective early interventions researchers have focused on finding new forms of potential early interventions using both pharmacological (e.g. hydrocortisone (Delahanty et al., 2013 or morphine (Mouthaan et al., <xref ref-type="bibr" rid="cit0005">2015</xref>)) and psychological routes, such as innovative dyadic CBT by Brunet et al., (<xref ref-type="bibr" rid="cit0001">2013</xref>), while Rothbaum et al. (<xref ref-type="bibr" rid="cit0009">2012</xref>) performed the first trial showing early exposure treatment to be effective shortly after trauma. Recently e-Health has been added as a promising agent to deliver preventive interventions (Olff, <xref ref-type="bibr" rid="cit0008">2015</xref>, Mouthaan et al., <xref ref-type="bibr" rid="cit0006">2013</xref>).</p>
+<p>At the AMC we are currently testing the efficacy of the neuropeptide oxytocin shortly after trauma (BONDS) and the efficacy of mobile apps to detect and reduce trauma related symptoms (SAM, SUPPORT Coach).</p>
+<p>In the BONDS study we examine the efficacy of intranasal administration of the neuropeptide oxytocin in the prevention of PTSD (Frijling et al, <xref ref-type="bibr" rid="cit0003">2014</xref>, Olff et al <xref ref-type="bibr" rid="cit0008">2015</xref>). Recently traumatized individuals at increased risk for PTSD due to high levels of acute distress are identified at various emergency departments throughout Amsterdam. Within 10 days post-trauma they commence an 8-day treatment-regimen of either intranasal oxytocin or placebo. Follow-up occurs at 1.5, 3 and 6 months after trauma. Results of interim analyses on the first 120 randomized participants regarding PTSD symptoms at 1.5 month after trauma will be presented.</p>
+<p>SAM, Smart Assessment on your Mobile, is a brief mobile screener to assess psychological problems and resilience after a traumatic event as well as risk and protective factors. We investigate the validity, usability, and collect data in different samples of trauma-exposed employees in high risk professions such as the police. Preliminary results demonstrate SAM&#x0027;s usability and point at high user satisfaction. Our second e-health project concerns the Dutch equivalent of the PTSD Coach: The SUPPORT Coach, a smartphone application designed to support adults who suffer from posttraumatic stress symptoms (PTSS). In an ongoing RCT, we test the effectiveness of the SUPPORT Coach in reducing PTSS and satisfaction with the app in individuals in high risk professions, such as emergency department personnel and ambulance workers.</p>
+<p>Special issue: the Swedish Psychotrauma Society scientific conference &#x2013; selected abstracts</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brunet</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Bousquet Des Groseilliers</surname>, <given-names>I.</given-names></string-name>, <string-name><surname>Cordova</surname>, <given-names>M.</given-names></string-name>, &#x0026; <string-name><surname>Ruzek</surname>, <given-names>J.</given-names></string-name></person-group> (<year>2013</year>). <article-title>Randomized controlled trial of a brief dyadic cognitive-behavioral intervention designed to prevent PTSD.</article-title>&#x00A0;<source>European Journal Of Psychotraumatology</source>, <fpage>4</fpage>. <comment>doi:http://dx.doi.org/10.3402/ejpt.v4i0.21572</comment></mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>de Vries</surname>, <given-names>G.J</given-names></string-name>, &#x0026;  <string-name><surname>Olff</surname>, <given-names>M.</given-names></string-name></person-group> (<year>2009</year>),<article-title>The lifetime prevalence of traumatic events and posttraumatic stress disorder in the Netherlands.</article-title> <source>J Trauma Stress</source> <volume>22</volume>(<issue>4</issue>):<fpage>259</fpage>&#x2013;<lpage>267</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Frijling</surname>, <given-names>J. L.</given-names></string-name>, <string-name><surname>Van Zuiden</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Koch</surname>, <given-names>S. B.</given-names></string-name>, <string-name><surname>Nawijn</surname>, <given-names>L.</given-names></string-name>, <string-name><surname>Goslings</surname>, <given-names>J. C.</given-names></string-name>, <string-name><surname>Luitse</surname>, <given-names>J. S.</given-names></string-name></person-group>, <etal>et al.</etal> (<year>2014</year>). <article-title>Efficacy of oxytocin administration early after psychotrauma in preventing the development of PTSD: Study protocol of a randomized controlled trial.</article-title> <source>BMC Psychiatry</source>, <volume>28</volume>(<issue>14</issue>), <fpage>92</fpage>. doi:<pub-id pub-id-type="doi">10.1186/1471-244X-14-92</pub-id>.&#x00A0;<comment>Publisher Full Text</comment></mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Koch</surname>, <given-names>S. B.</given-names></string-name>, <string-name><surname>Van Zuiden</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Nawijn</surname>, <given-names>L.</given-names></string-name>, <string-name><surname>Frijling</surname>, <given-names>J. L.</given-names></string-name>, <string-name><surname>Veltman</surname>, <given-names>D. J.</given-names></string-name>, &#x0026; <string-name><surname>Olff</surname>, <given-names>M.</given-names></string-name></person-group> (<year>2014</year>). <article-title>Intranasal oxytocin as strategy for medication-enhanced psychotherapy of PTSD: Salience processing and fear inhibition processes.</article-title>&#x00A0;<source>Psychoneuroendocrinology</source>, <volume>40</volume>, <fpage>242</fpage>&#x2013;<lpage>256</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.psyneuen.2013.11.018.</pub-id>&#x00A0;<comment>PubMed Abstract&#x00A0;&#x007C;&#x00A0;Publisher Full Text</comment></mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mouthaan</surname> <given-names>J</given-names></string-name>, <string-name><surname>Sijbrandij</surname> <given-names>M</given-names></string-name>, <string-name><surname>Reitsma</surname> <given-names>JB</given-names></string-name>, <string-name><surname>Luitse</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Goslings</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Gersons</surname> <given-names>BP</given-names></string-name>, <string-name><surname>Olff</surname> <given-names>M.</given-names></string-name></person-group> (<year>2015</year>). <article-title>The role of early pharmacotherapy in the development of posttraumatic stress disorder symptoms after traumatic injury: an observational cohort study in consecutive patients.</article-title> <source>Gen Hosp Psychiatry.</source> <comment>2015 Mar 11. pii: S0163-8343(15)00040-7.</comment> doi:<pub-id pub-id-type="doi">10.1016/j.genhosppsych.2015.02.010.</pub-id> [<comment>Epub ahead of print</comment>]</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mouthaan</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Sijbrandij</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>de Vries</surname>, <given-names>G.-J.</given-names></string-name>, <string-name><surname>Reitsma</surname>, <given-names>J. B.</given-names></string-name>, <string-name><surname>van de Schoot</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Goslings</surname>, <given-names>J. C.</given-names></string-name>, &#x2026; <string-name><surname>Olff</surname>, <given-names>M.</given-names></string-name></person-group> (<year>2013</year>). <article-title>Internet-Based Early Intervention to Prevent Posttraumatic Stress Disorder in Injury Patients: Randomized Controlled Trial.</article-title> <source>Journal of Medical Internet Research</source>, <volume>15</volume>(<issue>8</issue>). doi:<pub-id pub-id-type="doi">10.2196/jmir.2460</pub-id></mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Olff</surname>, <given-names>M.</given-names></string-name></person-group> (<year>2012</year>). <article-title>Bonding after trauma: On the role of social support and the oxytocin system in traumatic stress.</article-title>&#x00A0;<source>European Journal of Psychotraumatology</source>, <volume>3</volume>, <fpage>18597</fpage>, <comment>doi:http://dx.doi.org/10.3402/ejpt.v3i0.18597</comment></mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Olff</surname>, <given-names>M.</given-names></string-name></person-group> (<year>2015</year>) <article-title>Mobile mental health paper &#x2013; in press &#x2013; EJPT (pubisher to add ref please)</article-title></mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rothbaum</surname>, <given-names>B. O.</given-names></string-name>, <string-name><surname>Kearns</surname>, <given-names>M. C.</given-names></string-name>, <string-name><surname>Price</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Malcoun</surname>, <given-names>E.</given-names></string-name>, <string-name><surname>Davis</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Ressler</surname>, <given-names>K. J.</given-names></string-name>,&#x2026; <string-name><surname>Houry</surname>, <given-names>D.</given-names></string-name></person-group> (<year>2012</year>). <article-title>Early intervention may prevent the development of posttraumatic stress disorder: a randomized pilot civilian study with modified prolonged exposure.</article-title> <source>Biol Psychiatry</source>, <volume>72</volume>(<issue>11</issue>), <fpage>957</fpage>&#x2013;<lpage>963</lpage>. doi:<pub-id pub-id-type="doi">10.1016/j.biopsych.2012.06.002</pub-id></mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sijbrandij</surname>, <given-names>E.M.</given-names></string-name>, <string-name><surname>Olff</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Reitsma</surname>, <given-names>J.B.</given-names></string-name>, <string-name><surname>Carlier</surname>, <given-names>I.V.E.</given-names></string-name>, <string-name><surname>Gersons</surname>, <given-names>B.P.R.</given-names></string-name></person-group> (<year>2006</year>). <article-title>Emotional or educational debriefing after psychological trauma: Randomised controlled trial.</article-title> <source>Br J Psychiatry.</source> <volume>189</volume>, <fpage>150</fpage>&#x2013;<lpage>155</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wahlstr&#x00F6;m</surname>, <given-names>L.</given-names></string-name>, <string-name><surname>Mich&#x00E9;lsen</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Schulman</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Backheden</surname>, <given-names>H.</given-names></string-name>, &#x0026; <string-name><surname>Keskinen-Rosenqvist</surname>, <given-names>R.</given-names></string-name></person-group> (<year>2013</year>). <article-title>Longitudinal course of physical and psychological symptoms after a natural disaster.</article-title>&#x00A0;<source>European Journal of Psychotraumatology</source>, <volume>4</volume>. <comment>doi:http://dx.doi.org/10.3402/ejpt.v4i0.21892</comment></mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vaccarino</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>Goldberg</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Rooks</surname>, <given-names>C.</given-names></string-name></person-group>, et al. (<year>2013</year>). <article-title>Post-traumatic stress disorder and incidence of coronary heart disease: a twin study.</article-title> <source>J. Am. Coll. Cardio</source>.<volume>l,62</volume>, <fpage>970</fpage>&#x2013;<lpage>978</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Van der Meer</surname>, <given-names>C. A. I.</given-names></string-name>, <string-name><surname>Bakker</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Broeksteeg</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Schrieken</surname>, <given-names>B.</given-names></string-name>, &#x0026; <string-name><surname>Olff</surname>, <given-names>M.</given-names></string-name></person-group> . (<year>2014</year>). <source>Enhancing self-screening for trauma related symptoms through a mobile application: the rationale and design of a validation study.</source> <publisher-name>Poster presented at the ISTSS</publisher-name>, <publisher-loc>Miami, US</publisher-loc>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

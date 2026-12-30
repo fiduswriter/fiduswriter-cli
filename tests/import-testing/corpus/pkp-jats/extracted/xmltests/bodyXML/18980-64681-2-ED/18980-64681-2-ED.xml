@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">18980-64681-2-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Clinical Research Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Associated Risk Factors and Management of Chronic Diabetic Foot Ulcers Exceeding 6 Months Duration</article-title>
+<alt-title>Chronic Diabetic Foot Ulcers</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Musa</surname>
+<given-names initials="H.">Hassan Gubara</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ahmed</surname>
+<given-names initials="M.E.">Mohamed E.</given-names>
+</name>
+<degrees>MS</degrees>
+<degrees>FRCSI</degrees>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Jabir AbuEliz Diabetic Center, Khartoum, Sudan</aff>
+<aff id="aff0002"><sup>2</sup>Department of Surgery, Faculty of Medicine University of Khartoum, Sudan</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Mohamed E. Ahmed email: <email>rasheid@usa.net</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<p><bold>Background:</bold> The management of chronic diabetic foot ulcers (DFU) poses a great challenge to the treating physician and surgeon. The aim of this study was to identify the risk factors, clinical presentation and outcomes associated with chronic DFU &#x003E; 6 months of duration.</p>
+<p><bold>Methods:</bold> This prospective study was performed in Jabir Abu Eliz Diabetic Centre (JADC), Khartoum, Sudan. One hundred eight patients with DFU &#x003E; 6 months duration were included. Recorded data included patient&#x2019;s demographics, DFU presentation, associated co-morbidities and outcomes. DFU description included size, depth, protective sensation, perfusion and presence of infection. Co-morbidities assessed included eye impairment, renal and heart disease. All patients received necessary local wound care with sharp debridement of any concomitant necrotic and infected tissues and off-loading with appropriate shoe gear and therapeutic devices.</p>
+<p><bold>Results</bold>: The mean age of the studied patients was 56 + SD 9 years with a male to female ratio of 3:3.3. The mean duration of DFU was 18 + SD 17 months (ranged from 6-84 months). Ulcer healing was significantly associated with off- loading, mainly the use of total contact cast (TCC) (p=0.013). Non-healing ulcerations were significantly associated with longer duration of the chronic DFU &#x003E; 12 months (p=0.002), smoking (p=0.000), poor glycemic control as evidenced by an elevated HbA1c (>7 %), large size (mean SD 8 + 4 cm), increased depth (p&#x003C;0.001), presence of skin callus (p&#x003C;0.000), impaired limb perfusion (p=0.001), impaired protective sensation as measured by 10-g monofilament (p=0.002), neuroischemia (p=0.002) and Charcot neuroarthropathy (p=0.017).</p>
+<p><bold>Discussion:</bold> Risk factors associated with chronic DFU &#x003E; 6 months of duration included the presentation of an ulcer with increased size and depth with associated skin callus and neuroischemia, in a diabetic patient with a history of smoking and increased HbA1c &#x003C;7%. Off-loading mainly with the use of TCC is an effective method of managing long-standing DFU.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>diabetic foot</kwd>
+<kwd>ulcer</kwd>
+<kwd>amputation</kwd>
+<kwd>neuropathy</kwd>
+<kwd>ischemia</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="4"/>
+<ref-count count="49"/>
+<page-count count="19"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Diabetic foot ulcers (DFU) and concomitant infections are one of the most frequent complications in patients with diabetes mellitus (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>). DFU affect approximately 12 to 25% of persons with diabetes mellitus throughout their lives (<xref ref-type="bibr" rid="cit0003">3</xref>). Lower limb disease is the most common source of complications and hospitalization in the diabetic population (<xref ref-type="bibr" rid="cit0004">4</xref>). Seven to ten percent of diabetics develop chronic foot ulcers, a severe and expensive complication with threatening life and limb conditions (<xref ref-type="bibr" rid="cit0005">5</xref>). Chronic DFU are one of the most common indications for hospital admission in diabetics, and almost 50% of all non-traumatic amputations are performed in diabetic patients (<xref ref-type="bibr" rid="cit0006">6</xref>). It is now understood that the majority of diabetic lower extremity amputations are preceded by foot ulcers (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>Chronic DFU do not follow the well-described sequence of wound healing. Recent research has shown that true chronic wounds are biochemically different from acute wounds differing in their expression of growth factors, matrix metalloproteases, and various proteins. The most frequent chronic wounds are DFU, ulcers due to peripheral arterial occlusive disease and/or venous disease (<xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0009">9</xref>).</p>
+<p>A chronic DFU is defined as a wound failing to heal after 4 weeks (<xref ref-type="bibr" rid="cit0009">9</xref>) and this definition was adopted by the American Diabetes Association (<xref ref-type="bibr" rid="cit0010">10</xref>). It has been reported that a decrease in wound size by at least 0.7 mm per week is 80% sensitive and specific for ultimate wound closure, the opposite being a marker of chronicity (<xref ref-type="bibr" rid="cit0011">11</xref>). Alternatively, a less than 10% decrease in wound surface per month, may empirically be a predictor of poor healing, although reliability and predictive values are missing (<xref ref-type="bibr" rid="cit0008">8</xref>-<xref ref-type="bibr" rid="cit0011">11</xref>).</p>
+<p>The aim of this study was to identify the risk factors, clinical presentation and outcomes associated with chronic DFU &#x003E; 6 months duration.</p>
+</sec>
+<sec id="s0002">
+<title>Patients and Methods</title>
+<p>This prospective study included 108 patients with chronic DFU more than 6 months duration and was conducted in the Jabir Abu Eliz Diabetic Centre (JADC) in Khartoum, Sudan from June 2010 to June 2011. Recorded data included patient&#x2019;s demographics, DFU presentation, associated co-morbidities and outcomes. Exclusion criteria included DFU less than 6 months duration or patients that were not interested to participate in the study. The study was approved by an ethical committee in JADC.</p>
+<p>All patients underwent a complete lower extremity examination and classification of their DFU according to the following 5 categories: perfusion, size, depth, presence of infection and protective sensation. The perfusion assessment included evaluation of the presence of pedal pulses and measurement of the ankle brachial index (ABI) using a hand-held Doppler device. Peripheral arterial disease (PAD) was considered to be present if the ABI was &#x003C;0.9 and/or both dorsalis pedis and posterior tibial pulses were absent. Limb ischemia was graded as shown in <bold><xref ref-type="table" rid="t0001">Table 1</xref>.</bold></p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Grading of Lower Extremity Perfusion Utilized for this Study</title></caption>
+<table border="1">
+<tbody>
+<tr>
+<td align="left"><bold><italic>Grade 1</italic></bold></td>
+<td align="left"><bold>No Ischemia Palpable DP and PT ABI 0.9 - 1.1.</bold></td>
+</tr>
+<tr>
+<td align="left"><bold><italic>Grade 2</italic></bold></td>
+<td align="left"><bold>Intermittent claudication ABI &#x003C; 0.9 but with a systolic ankle pressure &#x003E; 50 mm Hg.</bold></td>
+</tr>
+<tr>
+<td align="left"><bold><italic>Grade 3</italic></bold></td>
+<td align="left"><bold>Critical limb ischemia</bold><bold>Systolic ankle pressure &#x003C;50 mm Hg or toe pressure &#x003C; 20 mm Hg.</bold></td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p><bold>DP=dorsalis pedis, PT=posterior tibial, ABI=ankle brachial index</bold></p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>The size of the ulcer was determined by multiplying the largest by the second largest ulcer diameter and divided it into 3 categories: &#x003C;2 cm<sup>2</sup>, 2&#x2013;5 cm<sup>2</sup>, and &#x003C;5 cm<sup>2</sup>. The depth was described as either deep or superficial if a full-thickness DFU was extending through the subcutaneous tissues or not. The grading system for the DFU depth is shown in <bold><xref ref-type="table" rid="t0002">Table 2</xref>.</bold> Peripheral neuropathy was defined as loss of protective sensation of a 10-g monofilament tested on the plantar aspect of the hallux, metatarsophalangeal joints 1 and 5, or loss of vibration sensation by using a 128 Hz tuning fork on the dorsum of the hallux.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Grading for Ulcer Depth Utilized for this Study</title></caption>
+<table border="1">
+<tbody>
+<tr>
+<td align="left"><bold><italic>Grade 1</italic></bold></td>
+<td align="left"><bold>Superficial ulcers not penetrating any structure below the dermis</bold></td>
+</tr>
+<tr>
+<td align="left"><bold><italic>Grade 2</italic></bold></td>
+<td align="left"><bold>Deep ulcers penetrating to the level of subcutaneous tissue, fascia, muscle and tendon</bold></td>
+</tr>
+<tr>
+<td align="left"><bold><italic>Grade 3</italic></bold></td>
+<td align="left"><bold>Deep ulcers penetrating to the level of bone and/or joint</bold></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The site of ulcer was divided into plantar (toes, forefoot, midfoot and hindfoot) and non-plantar (dorsal, interdigital part of the toes and dorsal-lateral aspect of the foot and hindfoot). The ulcer duration was divided into 3 categories: 6-12 months, 12-24 months, and &#x003E;24 months. Patient&#x2019;s co-morbidities included the presence of severe visual impairment (i.e., cataract, retinopathy), presence of renal disease (hemodialysis, peritoneal dialysis, renal transplant), and ischemic heart disease.</p>
+<p>All patients received local wound care, sharp debridement, antibiotics and off-loading techniques as appropriate. The ulcer management included adequate drainage by sharp debridement of all necrotic and infected tissues or any abscess. The wound was left open for further assessment and treatment without any evidence of undermining or tracking. Deep infected tissues or bone fragments were sent for bacteriological cultures, and empiric intravenous antibiotic therapy was initiated by a third-generation cephalosporin that was changed if necessary according to the culture results and sensitivities. Proper glycemic control was maintained throughout the patient&#x2019;s management by using short acting insulin. The treatment protocol had been consistent throughout the study period.</p>
+<p>Data were collected using a pre-designed data collection sheet after getting informed consent from all patients. Data analysis was done using the statistical package for social sciences (SPSS v19) to compare healed versus non-healed DFU. Differences were tested by Chi-squared test and statistical significance was defined as 0.05.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>Chronic DFU &#x003E; 6 months (n=108) accounted for 1.5% of all patients presented to JADC during the study period. Sixty five patients (60%) had their ulcer healed and 42 were still on treatment during one year follow up (39.2%). One mortality incidence was reported from myocardial infarction. The mean age of all studied groups was 56 + 9 years and male to female ratio was 3:3.3. The mean ulcer duration + SD was 18&#x00B1;17 months with a range from 6-84 months.</p>
+<p><bold><xref ref-type="table" rid="t0003">Table 3</xref></bold> shows the general factors affecting DFU healing. Neither age (p=0.053) nor gender (p=0.871) ratio had an effect in DFU healing. A long standing DFU with a mean duration of 28 + 9 months in a smoker with poor glycemic control (HbA1c> 7%) was unlikely to heal. In addition, the higher the grading system for perfusion was identified, the worse the outcome of healing. Fifty three and 75% of patients with grade 2 and 3 limb perfusion respectively did not heal (p&#x003C;0.001). Fifty nine percent of ischemic ulcers did not heal (p=0.002). Neuropathic ulcers as diagnosed by impaired 10-g monofilament nylon were more likely to heal than neuroischaemic ulcers (p=0.002). Sixty five per cent of smokers did not have ulcer healing versus 35% of non-smokers (p=0.000). Ulcers with a mean duration of 28 months were unlikely to heal when compared with those with a mean duration of 18 months (p=0.002). However, the following factors had no effect on ulcer healing: alcohol consumption (p=0.189), type of diabetes (p=0.357), and type of anti-diabetic therapy (p=0.226). Associated co-morbidities also did not have an effect on ulcer healing: hypertension (p=0.169), ischaemic heart disease (p=0.537), renal disease (p=0.167) and eye impairment (p=0.874).</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>General factors affecting healing in chronic DFU &#x003E;6 months</title></caption>
+<table border="1">
+<thead>
+<tr>
+<th align="left" colspan="2">&#160;</th>
+<th align="left">Healed No. (%)</th>
+<th align="left">Not healed No. (%)</th>
+<th align="left">P-value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left" colspan="2">Mean age &#x00B1;SD (years)</td>
+<td align="char" char=".">54.8&#x00B1;10.4</td>
+<td align="char" char=".">58.5&#x00B1;8.3</td>
+<td align="char" char=".">0.053</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Male : Female ratio</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">3.3</td>
+<td align="char" char=".">0.871</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Mean duration of ulcer &#x00B1;SD(months)</td>
+<td align="char" char=".">18.5&#x00B1;12.4</td>
+<td align="char" char=".">28.9&#x00B1;21.2</td>
+<td align="char" char=".">0.002*</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Smoking</td>
+<td align="char" char=".">13 (35%)</td>
+<td align="char" char=".">24 (65%)</td>
+<td align="char" char=".">0.000*</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">HbA1c</td>
+<td align="char" char="."><bold>&#x003C; 7%</bold></td>
+<td align="char" char=".">33 (86%)</td>
+<td align="char" char=".">5 (14%)</td>
+<td align="char" char=".">0.000*</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>&#x003E;7%</bold></td>
+<td align="char" char=".">32 (46%)</td>
+<td align="char" char=".">38 (54%)</td>
+<td align="char" char=".">0.000*</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">Limb perfusion</td>
+<td align="left">Grade 1</td>
+<td align="char" char=".">37 (80%)</td>
+<td align="char" char=".">9 (20%)</td>
+<td align="char" char=".">0.001*</td>
+</tr>
+<tr>
+<td align="left">Grade 2</td>
+<td align="char" char=".">27 (47%)</td>
+<td align="char" char=".">31 (53%)</td>
+<td align="char" char=".">0.001*</td>
+</tr>
+<tr>
+<td align="left">Grade 3</td>
+<td align="char" char=".">1 (25%)</td>
+<td align="char" char=".">3 (75%)</td>
+<td align="char" char=".">0.001*</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Type of ulcer</td>
+<td align="left">Neuropathic</td>
+<td align="char" char=".">30 (79%)</td>
+<td align="char" char=".">10 (21%)</td>
+<td align="char" char=".">0.002*</td>
+</tr>
+<tr>
+<td align="left">Neuroschemic</td>
+<td align="char" char=".">28 (41%)</td>
+<td align="char" char=".">40 (59%)</td>
+<td align="char" char=".">0.002*</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Alcohol consumption</td>
+<td align="char" char=".">10 (76%)</td>
+<td align="char" char=".">3 (24%)</td>
+<td align="char" char=".">0.189</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Duration of DM>20years</td>
+<td align="char" char=".">29 (58%)</td>
+<td align="char" char=".">21 (42%)</td>
+<td align="char" char=".">0.445</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Type of DM</td>
+<td align="left">Type 1</td>
+<td align="char" char=".">10 (71%)</td>
+<td align="char" char=".">4 (29%)</td>
+<td align="char" char=".">0 .357</td>
+</tr>
+<tr>
+<td align="left">Type 2</td>
+<td align="char" char=".">55 (58%)</td>
+<td align="char" char=".">39 (42%)</td>
+<td align="char" char=".">0.357</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">Glycemic control</td>
+<td align="left">Insulin</td>
+<td align="char" char=".">60 (64%)</td>
+<td align="char" char=".">36 (36%)</td>
+<td align="char" char=".">0.226</td>
+</tr>
+<tr>
+<td align="left">OHD</td>
+<td align="char" char=".">3 (33%)</td>
+<td align="char" char=".">6 (67%)</td>
+<td align="char" char=".">0.226</td>
+</tr>
+<tr>
+<td align="left">Diet</td>
+<td align="char" char=".">1 (33%)</td>
+<td align="char" char=".">2 (67)</td>
+<td align="char" char=".">0.226</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">Associated co&#x00AC;morbidities</td>
+<td align="left">Hypertension</td>
+<td align="char" char=".">18 (72%)</td>
+<td align="char" char=".">7 (28%)</td>
+<td align="char" char=".">0.169</td>
+</tr>
+<tr>
+<td align="left">IHD</td>
+<td align="char" char=".">3 (75%)</td>
+<td align="char" char=".">1 (25%)</td>
+<td align="char" char=".">0.537</td>
+</tr>
+<tr>
+<td align="left">Renal Disease</td>
+<td align="char" char=".">2 (33%)</td>
+<td align="char" char=".">4 (67%)</td>
+<td align="char" char=".">0.167</td>
+</tr>
+<tr>
+<td align="left">Eye Impairment</td>
+<td align="char" char=".">42 (61%)</td>
+<td align="char" char=".">27 (39%)</td>
+<td align="char" char=".">0.874</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p><bold>*(p value &#x003C;0.05)</bold></p></fn>
+<fn><p>HbA1C= Glycated hemoglobin A1C, DM= diabetes mellitus, OHD = oral hypoglycemic drugs, IHD = ischemic heart disease</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p><bold><xref ref-type="table" rid="t0004">Table 4</xref></bold> shows the local factors affecting DFU healing. The mean size of ulcer (&#x00B1;SD) was found to be significantly greater in those patients who did not heal (8&#x00B1;4 cm). Eight out of 10 patients with an ulcer that penetrated the level of bone and/or joint (Grade 3) did not heal (p=0.001). Bacteriological examination revealed <italic>Staphylococcus aureus</italic> as the predominant isolant during the course of treatment in both groups without a significant effect on wound healing. Fourteen patients had a concomitant Charcot neuroarthropathy (CN), of whom 10 patients did not heal (p= 0.017) while all other foot deformities did not affect healing; clawtoes (p=0.853), pes cavus (p=0.653), crowded toes (p=0.809), hallux valgus (p=0.321), hammertoe (p=0.495) and other deformities (p=0.734). Twenty seven out of 35 patients using TCC had their ulcers healed (p=0.013). Forty eight patients did wear their therapeutic shoes, of whom 75% had their ulcers healed (n=36) (p=0.017). Fourteen out of 17 patients using a wheelchair had their ulcers healed (p=0.042). Diabetic patients using crutches regularly (n=24) had healing versus 9 patients who were not using them regular (p=0.077). The presence of skin callus was more frequent in those who did not heal compared with those who healed (p=0.000) and previous history of toe amputation did not affect the healing of chronic DFU (p=0.692).</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4</label>
+<caption><title>Local factors affecting healing in chronic DFU &#x003E; 6 months duration</title></caption>
+<table border="1">
+<thead>
+<tr>
+<th align="left" colspan="2">&#160;</th>
+<th align="left">Healed No. (%)</th>
+<th align="left">Not healed No. (%)</th>
+<th align="left">P-value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left" rowspan="3">Ulcer Depth</td>
+<td align="left">Grade 1</td>
+<td align="char" char=".">20 (87%)</td>
+<td align="char" char=".">3 (13%)</td>
+<td align="char" char=".">0.001*</td>
+</tr>
+<tr>
+<td align="left">Grade 2</td>
+<td align="char" char=".">43 (57%)</td>
+<td align="char" char=".">32 (43%)</td>
+<td align="char" char=".">0.001*</td>
+</tr>
+<tr>
+<td align="left">Grade 3</td>
+<td align="char" char=".">2 (20%)</td>
+<td align="char" char=".">8 (80%)</td>
+<td align="char" char=".">0.001*</td>
+</tr>
+<tr>
+<td align="left" colspan="2"><italic>Staphylococcus aureus</italic></td>
+<td align="char" char=".">19 (53%)</td>
+<td align="char" char=".">17(47%)</td>
+<td align="char" char=".">0.516</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Skin Callus</td>
+<td align="char" char=".">30 (42%)</td>
+<td align="char" char=".">41 (58%)</td>
+<td align="char" char=".">0.000*</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Previous toe amputation</td>
+<td align="char" char=".">28 (61%)</td>
+<td align="char" char=".">18 (39%)</td>
+<td align="char" char=".">0.692</td>
+</tr>
+<tr>
+<td align="left" rowspan="7">Foot deformity</td>
+<td align="left">C h arcot joint</td>
+<td align="char" char=".">4 (29%)</td>
+<td align="char" char=".">10 (71%)</td>
+<td align="char" char=".">0.017*</td>
+</tr>
+<tr>
+<td align="left">Clawtoe</td>
+<td align="char" char=".">13 (62%)</td>
+<td align="char" char=".">8 (38%)</td>
+<td align="char" char=".">0.853</td>
+</tr>
+<tr>
+<td align="left">Pes Cavus</td>
+<td align="char" char=".">27 (63%)</td>
+<td align="char" char=".">16 (37%)</td>
+<td align="char" char=".">0.653</td>
+</tr>
+<tr>
+<td align="left">Crowded(overlapping) Toes</td>
+<td align="char" char=".">18 (62%)</td>
+<td align="char" char=".">11 (38%)</td>
+<td align="char" char=".">0.809</td>
+</tr>
+<tr>
+<td align="left">Hallux Valgus</td>
+<td align="char" char=".">14 (70%)</td>
+<td align="char" char=".">6 (30%)</td>
+<td align="char" char=".">0.321</td>
+</tr>
+<tr>
+<td align="left">Hammertoe</td>
+<td align="char" char=".">13 (54%)</td>
+<td align="char" char=".">11 (46%)</td>
+<td align="char" char=".">0.495</td>
+</tr>
+<tr>
+<td align="left">Other deformity</td>
+<td align="char" char=".">17 (63%)</td>
+<td align="char" char=".">10 (37%)</td>
+<td align="char" char=".">0.734</td>
+</tr>
+<tr>
+<td align="left" rowspan="5">Off-loading</td>
+<td align="left">Total contact cast</td>
+<td align="char" char=".">27 (77%)</td>
+<td align="char" char=".">8 (23%)</td>
+<td align="char" char=".">0.013*</td>
+</tr>
+<tr>
+<td align="left">Therapeutic shoes</td>
+<td align="char" char=".">36 (75%)</td>
+<td align="char" char=".">12 (25%)</td>
+<td align="char" char=".">0.017*</td>
+</tr>
+<tr>
+<td align="left">Wheelchair</td>
+<td align="char" char=".">14 (82%)</td>
+<td align="char" char=".">3 (18%)</td>
+<td align="char" char=".">0.042*</td>
+</tr>
+<tr>
+<td align="left">Crutches</td>
+<td align="char" char=".">24 (73%)</td>
+<td align="char" char=".">9 (27%)</td>
+<td align="char" char=".">0.077</td>
+</tr>
+<tr>
+<td align="left">Other</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0.578</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p><bold>*(p value &#x003C;0.05)</bold></p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Treatment of diabetic foot ulcers is complicated, and healing may take several months or sometimes years (<xref ref-type="bibr" rid="cit0005">5</xref>) and our literature review revealed no reporting on this specific category of chronic DFU &#x003E; 6 months duration. In our study, neither the patient&#x2019;s age, gender or type of diabetes had any effect in DFU healing. Ince et al (<xref ref-type="bibr" rid="cit0011">11</xref>) reported similar findings where age, gender and type of diabetes in addition to infection and peripheral neuropathy had no effect on healing of diabetic foot ulcers of short duration (mean of 29 days) in the United Kingdom. Other publishers reported similar findings (<xref ref-type="bibr" rid="cit0012">12</xref>) in addition to the duration of diabetes and ulcer site, where both had no effect in ulcer healing (<xref ref-type="bibr" rid="cit0013">13</xref>).</p>
+<p>The most significant general characteristics of the patient with chronic non-healing DFU in our study were ischemia, peripheral neuropathy, smoking, and elevated HbA1c. Peripheral vascular disease is considered a limiting factor for healing (<xref ref-type="bibr" rid="cit0014">14</xref>), however, this finding is not consistent in all studies. Parisi et al reported no association between healing of a diabetic ulcer and peripheral vascular disease (<xref ref-type="bibr" rid="cit0015">15</xref>). This could be due to the fact that life expectancy of diabetics is lower in developing countries compared to the western world. In the absence of vascular intervention in our center, peripheral vascular disease was the most significant indication for major lower extremity amputation. Similar data have been reported from other developing countries due to a lack of revascularization services (<xref ref-type="bibr" rid="cit0016">16</xref>).</p>
+<p>The association between severe peripheral neuropathy and non-healing diabetic ulcers was reported from developing countries (<xref ref-type="bibr" rid="cit0015">15</xref>, <xref ref-type="bibr" rid="cit0017">17</xref>). In our study, the combination of peripheral neuropathy and ischemia was the commonest predictor of non-healing DFU. Loss of sensation and PAD were associated with a poorer outcome in these patients, suggesting that loss of protective sensation is not only a key factor in the development of an ulcer, but also affects its outcome. This may be related to the preserved mechanism of off-loading the ulcer in individuals with intact protective sensation. However, neuropathy may also have direct effects on wound healing with some studies suggesting that denervation may contribute to impaired wound healing in diabetes (<xref ref-type="bibr" rid="cit0018">18</xref>, <xref ref-type="bibr" rid="cit0019">19</xref>). On the contrary, a large retrospective database analysis on individuals with neuropathic ulcers reported higher healing rates. These may be related to an increased awareness of the importance of adequate off-loading, as a result of publication of international guidelines and reports on casting techniques (<xref ref-type="bibr" rid="cit0020">20</xref>, <xref ref-type="bibr" rid="cit0021">21</xref>). In the absence of health education and emphasis on diabetic foot care as being practiced in developing countries, peripheral neuropathy will continue to be a major component in delayed wound healing.</p>
+<p>Smoking has been related to slow wound healing (<xref ref-type="bibr" rid="cit0022">22</xref>) and to insulin resistance (<xref ref-type="bibr" rid="cit0023">23</xref>) especially in those smoking more than 10 packs/year (<xref ref-type="bibr" rid="cit0024">24</xref>). A significant correlation was also noted between a history of smoking and increased HgbA1c levels (<xref ref-type="bibr" rid="cit0025">25</xref>). In our study, smoking was significantly common among the non-healing group of patients. The number of patients with medical co-morbidities, like retinopathy, nephropathy, and cardiac disease was small and no significant association with outcome was observed. End stage renal disease and hemodialysis pose a high risk for foot ulceration and amputation and hence, those ulcers may not last long enough to attain chronicity (<xref ref-type="bibr" rid="cit0026">26</xref>, <xref ref-type="bibr" rid="cit0027">27</xref>).</p>
+<p>The local ulcer characteristics like depth and presence of skin callus had a significant effect on delayed wound healing. The callus in the diabetic foot ulcer has shown pathology similar to human papillomavirus but without its presence (<xref ref-type="bibr" rid="cit0028">28</xref>) and serial surgical debridements may increase the wound healing rate (<xref ref-type="bibr" rid="cit0029">29</xref>, <xref ref-type="bibr" rid="cit0030">30</xref>). Parisi et al also reported delayed healing in deeper ulcers of long duration (<xref ref-type="bibr" rid="cit0015">15</xref>). The deeper the ulcer, the more tissue damage, necrosis and osteomyelitis is usually found. Rooh et al reported that those with higher grades of sepsis needed amputation (<xref ref-type="bibr" rid="cit0031">31</xref>). In addition, Imran et al (<xref ref-type="bibr" rid="cit0032">32</xref>) stated that the frequency of minor and major amputations increases with the higher grades of diabetic foot ulceration. In our study, we reported the incidence of <italic>Staphylococcus aureus</italic> isolation during the course of treatment with and without manifesting the classical clinical systemic symptoms with a similar experience reported by other authors (<xref ref-type="bibr" rid="cit0033">33</xref>, <xref ref-type="bibr" rid="cit0034">34</xref>). The absence of other isolates like anaerobes reflect the difficulties encountered in sampling and isolation by the traditional methods (<xref ref-type="bibr" rid="cit0035">35</xref>).</p>
+<p>Total contact casting is commonly recognized as a great off-loading modality in healing DFU. Off-loading is the most important healing factor for chronic diabetic wounds (<xref ref-type="bibr" rid="cit0036">36</xref>) and there is evidence based data to support its use (<xref ref-type="bibr" rid="cit0037">37</xref>, <xref ref-type="bibr" rid="cit0038">38</xref>). A clinical trial by Wu et al (<xref ref-type="bibr" rid="cit0039">39</xref>) found that the TCC resulted in higher healing rates and a shorter time to healing than a removable cast walker, with a similar capacity for off-loading wounds. However, the most important attribute of the TCC may be its ability to maintain patient&#x2019;s compliance. The patient has little choice other than to adhere to the regimen prescribed by the clinician, because the device is not easily removable (<xref ref-type="bibr" rid="cit0039">39</xref>). The TCC helps to reduce or control edema and potentially protect the foot from infection (<xref ref-type="bibr" rid="cit0040">40</xref>). Seventy five percent of our patients using TCC for off-loading had their ulcer healed in less than one year while 25% did so in more than one year. Those using the TCC for more than 6 weeks (83%) had their ulcer healed.</p>
+<p>In our study, 29% of all patients complied with therapeutic shoes and 75% of them had their ulcers healed (P=0.01). Despite its beneficial effects, compliance with preventative footwear is rather poor. A study looking into prescribed footwear use in the United Kingdom found that only 22% of their subjects wore their prescribed footwear all day (<xref ref-type="bibr" rid="cit0041">41</xref>). Other authors reported no effect with the use of conventional or standard footwear (<xref ref-type="bibr" rid="cit0038">38</xref>). Regular adherence to prescribed therapeutic shoes reduced the formation of skin callus around the ulcer. The presence of skin callus in the DFU was considered as evidence of high vertical load that could be prevented by off-loading, however, other factors might have played an important role. In addition, 13% of our patients had CN, of whom two thirds had non-healing ulcerations. The rocker-bottom deformity associated with CN is prone to increased pressure and ulceration and is more resistant to healing. Wound closure may be difficult to achieve with local wound care and off-loading techniques if the predisposing deformity that caused the ulceration is not addressed (<xref ref-type="bibr" rid="cit0042">42</xref>).</p>
+<p>Edmond et al (<xref ref-type="bibr" rid="cit0043">43</xref>) reported that heel ulcers tend to be ischemic, with relative paucity of vessels and hence take a longer time to heal. Heel ulcers may be considered to have the poorest prognosis among DFU attributed by fat pad atrophy in people with diabetic neuropathy, reducing the heel&#x2019;s cushioning ability (<xref ref-type="bibr" rid="cit0044">44</xref>). Bakheit et al reported a favorable outcome in patients with superficial heel ulcers and adequate limb perfusion (<xref ref-type="bibr" rid="cit0045">45</xref>) and similarly in this study, heel ulcers were not associated with non-healing.</p>
+<p>With regards to the overall outcomes, our study showed that 60% of DFU healed, 39.2% were still under treatment and one death was reported due to a myocardial infarction. Many studies found relatively comparable outcomes, however, the duration of those ulcers were not uniformly exceeding 6 months. A more recent study (<xref ref-type="bibr" rid="cit0046">46</xref>) showed that within a period of 1-year follow-up, 77% of patients healed, 12% were still under treatment, and 6% died. Jeffcoate et al (<xref ref-type="bibr" rid="cit0047">47</xref>) reported healing rates of 66% and a German cohort study by Beckert et al (<xref ref-type="bibr" rid="cit0048">48</xref>) found healing rates between 57% and 93%.</p>
+<p>The costs of chronic ulcer care represent a major portion of the health care budget and continue to grow at exponential rates and this is an important issue in developing countries (<xref ref-type="bibr" rid="cit0049">49</xref>). Prevention in the form of health education, diabetic foot care and footwear will be the most effective tools to avoid a chronic DFU. Our study limitations included the lack of patient&#x2019;s recorded body mass index, type of wound dressing and patient compliance. In addition, frequent complications such as sepsis were also not reported in our study. In conclusion, risk factors associated with long standing DFU &#x003E; 6 months duration included a large and deep ulcer with a skin callus, an ulcer of longer duration, inadequate limb perfusion, impaired protective sensation with an elevated HbA1c, and history of smoking. Off-loading using TCC was an effective adjunctive method of managing chronic DFU.</p>
+</sec>
+<sec id="s0005">
+<title>Conflict of interest and funding</title>
+<p>The authors have received no funding or benefits from industry to conduct this literature review.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Boulton</surname> <given-names>AJ</given-names></string-name></person-group>. <article-title>The diabetic foot: from art to science</article-title>. <source>The 18th Camillo Golgi lecture. Diabetologia</source> <year>2004</year>; <volume>47</volume>: <fpage>1343</fpage>-<lpage>53</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Boulton</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Vileikyte</surname> <given-names>L</given-names></string-name>, <string-name><surname>Ragnarson-Tennvall</surname> <given-names>G</given-names></string-name>, <string-name><surname>Apelqvist</surname> <given-names>J</given-names></string-name></person-group>. <article-title>The global burden of diabetic foot disease</article-title>. <source>Lancet</source> <year>2005</year>; <volume>366</volume>: <fpage>1719</fpage>-<lpage>24</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brem</surname> <given-names>H</given-names></string-name>, <string-name><surname>Sheehan</surname> <given-names>P</given-names></string-name>, <string-name><surname>Rosenberg</surname> <given-names>HJ</given-names></string-name>, <string-name><surname>Schneider</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Boulton</surname> <given-names>AJ</given-names></string-name></person-group>. <article-title>Evidence-based protocol for diabetic foot ulcers</article-title>. <source>Plast Reconstr Surg</source> <year>2006</year>; <volume>117</volume>: <fpage>193S</fpage>-<lpage>209S</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Boyko</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Ahroni</surname> <given-names>JH</given-names></string-name>, <string-name><surname>Cohen</surname> <given-names>V</given-names></string-name>, <string-name><surname>Nelson</surname> <given-names>KM</given-names></string-name>, <string-name><surname>Heagerty</surname> <given-names>PJ</given-names></string-name></person-group>. <article-title>Prediction of diabetic foot ulcer occurrence using commonly available clinical information: the Seattle Diabetic Foot Study</article-title>. <source>Diabetes Care</source> <year>2006</year>; <volume>29</volume>: <fpage>1202</fpage>-<lpage>1207</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Apelqvist</surname> <given-names>J</given-names></string-name>, <string-name><surname>RagnarsonTennvall</surname> <given-names>G</given-names></string-name>, <string-name><surname>Persson</surname> <given-names>U</given-names></string-name>, <string-name><surname>Larsson</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Diabetic foot ulcers in a multidisciplinary setting. An economic analysis of primary healing and healing with amputation</article-title>. <source>J Intern Med</source> <year>1994</year>; <volume>235</volume>: <fpage>463</fpage>&#x2013;<lpage>471</lpage></mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Boulton</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Connor</surname> <given-names>H</given-names></string-name>, <string-name><surname>Cavanagh</surname> <given-names>PR</given-names></string-name></person-group>. <source>The Foot in Diabetes</source>. <publisher-name>Wiley</publisher-name>: <publisher-loc>Chichester UK</publisher-loc>; <year>2000</year>, pp. <fpage>245</fpage>-<lpage>260</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Reiber</surname> <given-names>GE</given-names></string-name>, <string-name><surname>Vileikyte</surname> <given-names>L</given-names></string-name>, <string-name><surname>Boyko</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>del Aguila</surname> <given-names>M</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Lavery</surname> <given-names>LA</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Causal pathways for incident lower-extremity ulcers in patients with diabetes from two settings</article-title>. <source>Diabetes Care</source> <year>1999</year>; <volume>22</volume>: <fpage>157</fpage>-<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>K&#x00F6;veker</surname> <given-names>GB</given-names></string-name></person-group>. <article-title>Growth factors in clinical practice</article-title>. <source>Int J Clin Pract</source> <year>2000</year>; <volume>54</volume>: <fpage>590</fpage>-<lpage>3</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pfeffer</surname> <given-names>F</given-names></string-name>, <string-name><surname>von Dobschuetz</surname> <given-names>E</given-names></string-name>, <string-name><surname>Riediger</surname> <given-names>H</given-names></string-name>, <string-name><surname>Moosmann</surname> <given-names>C</given-names></string-name>, <string-name><surname>Hopt</surname> <given-names>UT</given-names></string-name></person-group>. <article-title>The non-healing wound [Article in German]</article-title>. <source>MMW Fortschr Med</source> <year>2004</year>; <volume>146</volume>: <fpage>45</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><collab>Consensus Development Conference on Diabetic Foot Wound Care: 7-8 April 1999, Boston, Massachusetts</collab>. <source>American Diabetes Association. Diabetes Care</source> <year>1999</year>; <volume>22</volume>: <fpage>1354</fpage>&#x2013;<lpage>1360</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ince</surname> <given-names>P</given-names></string-name>, <string-name><surname>Kendrick</surname> <given-names>D</given-names></string-name>, <string-name><surname>Game</surname> <given-names>F</given-names></string-name>, <string-name><surname>Jeffcoate</surname> <given-names>W</given-names></string-name></person-group>. <article-title>The association between baseline characteristics and outcome of foot lesions in a UK population with diabetes</article-title>. <source>Diabet Med</source> <year>2007</year>; <volume>24</volume>: <fpage>977</fpage> &#x2013; <lpage>81</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Oyibo</surname> <given-names>SO</given-names></string-name>, <string-name><surname>Jude</surname> <given-names>EB</given-names></string-name>, <string-name><surname>Tarawneh</surname> <given-names>I</given-names></string-name>, <string-name><surname>Nguyen</surname> <given-names>HC</given-names></string-name>, <string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Harkless</surname> <given-names>LB</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>The effects of ulcer size and site, patient&#x2019;s age, sex and type and duration of diabetes on the outcome of diabetic foot ulcers</article-title>. <source>Diabet Med</source> <year>2001</year>; <volume>18</volume>: <fpage>133</fpage>&#x2013;<lpage>138</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Margolis</surname> <given-names>DJ</given-names></string-name>, <string-name><surname>Allen-Taylor</surname> <given-names>L</given-names></string-name>, <string-name><surname>Hoffstad</surname> <given-names>O</given-names></string-name>, <string-name><surname>Berlin</surname> <given-names>JA</given-names></string-name></person-group>. <article-title>Diabetic neuropathic foot ulcers: the association of wound size, wound duration, and wound grade on healing</article-title>. <source>Diabetes Care</source> <year>2002</year>; <volume>25</volume>: <fpage>1835</fpage>-<lpage>1839</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Apelqvist</surname> <given-names>J</given-names></string-name>, <string-name><surname>Elgzyri</surname> <given-names>T</given-names></string-name>, <string-name><surname>Larsson</surname> <given-names>J</given-names></string-name>, <string-name><surname>L&#x00F6;ndahl</surname> <given-names>M</given-names></string-name>, <string-name><surname>Nyberg</surname> <given-names>P</given-names></string-name>, <string-name><surname>Th&#x00F6;rne</surname> <given-names>J</given-names></string-name></person-group>.. <article-title>Factors related to outcome of neuroischemic/ischemic foot ulcer in diabetic patients</article-title>. <source>J Vasc Surg</source> <year>2011</year>; <volume>53</volume>: <fpage>1582</fpage> &#x2013; <lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Parisi</surname> <given-names>MC</given-names></string-name>, <string-name><surname>Zantut-Wittmann</surname> <given-names>DE</given-names></string-name>, <string-name><surname>Pavin</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Machado</surname> <given-names>H</given-names></string-name>, <string-name><surname>Nery</surname> <given-names>M</given-names></string-name>, <string-name><surname>Jeffcoate</surname> <given-names>WJ</given-names></string-name></person-group>. <article-title>Comparison of three systems of classification in predicting the outcome of diabetic foot ulcers in Brazilian population</article-title>. <source>Eur J Endocrinol</source> <year>2008</year>; <volume>159</volume>: <fpage>417</fpage> &#x2013; <lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>G&#x00FC;rlek</surname> <given-names>A</given-names></string-name>, <string-name><surname>Bayraktar</surname> <given-names>M</given-names></string-name>, <string-name><surname>Sava&#x015F;</surname> <given-names>C</given-names></string-name>, <string-name><surname>Gedik</surname> <given-names>O</given-names></string-name></person-group>. <article-title>Amputation rate in 147 Turkish patients with diabetic foot: the Hacettepe University Hospital experience</article-title>. <source>Exp Clin Endocrinol Diabetes</source> <year>1998</year>; <volume>106</volume>: <fpage>404</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Abbas</surname> <given-names>ZG</given-names></string-name>, <string-name><surname>Lutale</surname> <given-names>JK</given-names></string-name>, <string-name><surname>Game</surname> <given-names>FL</given-names></string-name>, <string-name><surname>Jeffcoate</surname> <given-names>WJ</given-names></string-name></person-group>. <article-title>Comparison of four systems of classification of diabetic foot ulcers in Tanzania</article-title>. <source>Diabet Med</source> <year>2008</year>; <volume>25</volume>: <fpage>134</fpage> &#x2013; <lpage>137</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Richards</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Floyd</surname> <given-names>DC</given-names></string-name>, <string-name><surname>Terenghi</surname> <given-names>G</given-names></string-name>, <string-name><surname>McGrouther</surname> <given-names>DA</given-names></string-name></person-group>. <article-title>Cellular changes in denervated tissue during wound healing in a rat model</article-title>. <source>Br J Dermatol</source> <year>1999</year>; <volume>140</volume>: <fpage>1093</fpage>-<lpage>1099</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gibran</surname> <given-names>NS</given-names></string-name>, <string-name><surname>Jang</surname> <given-names>YC</given-names></string-name>, <string-name><surname>Isik</surname> <given-names>FF</given-names></string-name>, <string-name><surname>Greenhalgh</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Muffley</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Underwood</surname> <given-names>RA</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Diminished neuropeptide levels contribute to the impaired cutaneous healing response associated with diabetes mellitus</article-title>. <source>J Surg Res</source> <year>2002</year>; <volume>108</volume>: <fpage>122</fpage>-<lpage>128</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Lavery</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Wu</surname> <given-names>S</given-names></string-name>, <string-name><surname>Boulton</surname> <given-names>AJ</given-names></string-name></person-group>. <article-title>Evaluation of removable and irremovable cast walkers in the healing of diabetic foot wounds: a randomized controlled trial</article-title>. <source>Diabetes Care</source> <year>2005</year>; <volume>28</volume>: <fpage>551</fpage>-<lpage>554</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nabuurs-Franssen</surname> <given-names>MH</given-names></string-name>, <string-name><surname>Sleegers</surname> <given-names>R</given-names></string-name>, <string-name><surname>Huijberts</surname> <given-names>MS</given-names></string-name>, <string-name><surname>Wijnen</surname> <given-names>W</given-names></string-name>, <string-name><surname>Sanders</surname> <given-names>AP</given-names></string-name>, <string-name><surname>Walenkamp</surname> <given-names>G</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Total contact casting of the diabetic foot in daily practice: a prospective follow-up study</article-title>. <source>Diabetes Care</source> <year>2005</year>; <volume>28</volume>: <fpage>243</fpage>-<lpage>247</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="thesis"><person-group person-group-type="author"><string-name><surname>Eneroth</surname> <given-names>M</given-names></string-name></person-group>. <source>Amputation for vascular disease: prognostic factors for healing, long-term outcome and costs</source>. <comment>Thesis</comment>, <publisher-name>Lund University</publisher-name>, <publisher-loc>Sweden</publisher-loc>, <year>1997</year></mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eliasson</surname> <given-names>B</given-names></string-name>, <string-name><surname>Attvall</surname> <given-names>S</given-names></string-name>, <string-name><surname>Taskinen</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>U</given-names></string-name></person-group>. <article-title>Smoking cessation improves insulin sensitivity in healthy middle-aged men</article-title>. <source>Eur J Clin Invest</source> <year>1997</year>; <volume>27</volume>: <fpage>450</fpage>&#x2013;<lpage>456</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Otto</surname> <given-names>GH</given-names></string-name>, <string-name><surname>Buyukcakir</surname> <given-names>C</given-names></string-name>, <string-name><surname>Fife</surname> <given-names>CE</given-names></string-name></person-group>. <article-title>Effects of smoking on cost and duration of hyperbaric oxygen therapy for diabetic patients with non-healing wounds</article-title>. <source>Undersea Hyperb Med</source> <year>2000</year>; <volume>27</volume>: <fpage>83</fpage> &#x2013; <lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Markuson</surname> <given-names>M</given-names></string-name>, <string-name><surname>Hanson</surname> <given-names>D</given-names></string-name>, <string-name><surname>Anderson</surname> <given-names>J</given-names></string-name>, <string-name><surname>Langemo</surname> <given-names>D</given-names></string-name>, <string-name><surname>Hunter</surname> <given-names>S</given-names></string-name>, <string-name><surname>Thompson</surname> <given-names>P</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>The relationship between hemoglobin A(1c) values and healing time for lower extremity ulcers in individuals with diabetes</article-title>. <source>Adv Skin Wound Care</source> <year>2009</year>; <volume>22</volume>: <fpage>365</fpage>-<lpage>72</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lewis</surname> <given-names>S</given-names></string-name>, <string-name><surname>Raj</surname> <given-names>D</given-names></string-name>, <string-name><surname>Guzman</surname> <given-names>NJ</given-names></string-name></person-group>. <article-title>Renal failure: implications of chronic kidney disease in the management of the diabetic foot</article-title>. <source>Semin Vasc Surg</source> <year>2012</year>; <volume>25</volume>: <fpage>82</fpage> &#x2013; <lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><label>27.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ndip</surname> <given-names>A</given-names></string-name>, <string-name><surname>Lavery</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Boulton</surname> <given-names>AJ</given-names></string-name></person-group>. <article-title>Diabetic foot disease in people with advanced nephropathy and those on renal dialysis</article-title>. <source>Curr Diab Rep</source> <year>2010</year>; <volume>10</volume>: <fpage>283</fpage> &#x2013; <lpage>90</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><label>28.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Li</surname> <given-names>L</given-names></string-name>, <string-name><surname>Iwamoto</surname> <given-names>S</given-names></string-name>, <string-name><surname>Jisun</surname> <given-names>Cha</given-names></string-name>, <string-name><surname>Falanga</surname> <given-names>V</given-names></string-name></person-group>. <article-title>Diabetic foot ulcer calluses show histological similarities to HPV infection without evidence of HPV involvement by nested PCR</article-title>. <source>Int J Low Extrem Wounds</source> <year>2010</year>; <volume>9</volume>: <fpage>84</fpage> &#x2013; <lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0029"><label>29.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cardinal</surname> <given-names>M</given-names></string-name>, <string-name><surname>Eisendbud</surname> <given-names>DE</given-names></string-name>, <string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Zelen</surname> <given-names>C</given-names></string-name>, <string-name><surname>Driver</surname> <given-names>V</given-names></string-name>, <string-name><surname>Attinger</surname> <given-names>C</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Serial surgical debridement: a retrospective study on clinical outcomes in chronic lower extremity wounds</article-title>. <source>Wound Repair Regen</source> <year>2009</year>; <volume>17</volume>: <fpage>306</fpage> &#x2013; <lpage>11</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><label>30.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Golinko</surname> <given-names>MS</given-names></string-name>, <string-name><surname>Joffe</surname> <given-names>R</given-names></string-name>, <string-name><surname>de Vinck</surname> <given-names>D</given-names></string-name>, <string-name><surname>Chandrasekaran</surname> <given-names>E</given-names></string-name>, <string-name><surname>Stojadinovic</surname> <given-names>O</given-names></string-name>, <string-name><surname>Barrientos</surname> <given-names>S</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Surgical pathology to describe the clinical margin of debridement of chronic wounds using a wound electronic medical record</article-title>. <source>J Am Coll Surg</source>. <year>2009</year>; <volume>209</volume>: <fpage>254</fpage>-<lpage>260</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><label>31.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rooh-UI-Mugim</surname>, <given-names>Ahmed M</given-names></string-name>, <string-name><surname>Griffin</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Evaluation and management of diabetic foot according to Wagner&#x2019;s classification. A study of 100 cases</article-title>. <source>J Ayub Med Coll Abbottabad</source> <year>2003</year>; <volume>15</volume>: <fpage>39</fpage>&#x2013;<lpage>42</lpage>.</mixed-citation></ref>
+<ref id="cit0032"><label>32.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Imran</surname> <given-names>S</given-names></string-name>, <string-name><surname>AliR</surname></string-name>, <string-name><surname>Mahboob</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Frequency of lower extremity amputation in diabetics with reference to glycemic control and Wagner&#x2019;s grades</article-title>. <source>J Coll Physicians Surg Pak</source> <year>2006</year>; <volume>16</volume>: <fpage>124</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0033"><label>33.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lipsky</surname> <given-names>BA</given-names></string-name>, <string-name><surname>Berendt</surname> <given-names>AR</given-names></string-name>, <string-name><surname>Deery</surname> <given-names>HG</given-names></string-name>, <string-name><surname>Embil</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Joseph</surname> <given-names>WS</given-names></string-name>, <string-name><surname>Karchmer</surname> <given-names>AW</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Diagnosis and treatment of diabetic foot infections</article-title>. <source>Clin Infect Dis</source>. <year>2004</year>; <volume>39</volume>: <fpage>885</fpage>&#x2013;<lpage>910</lpage>.</mixed-citation></ref>
+<ref id="cit0034"><label>34.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pittet</surname> <given-names>D</given-names></string-name>, <string-name><surname>Wyssa</surname> <given-names>B</given-names></string-name>, <string-name><surname>Herter-Clavel</surname> <given-names>C</given-names></string-name>, <string-name><surname>Kursteiner</surname> <given-names>K</given-names></string-name>, <string-name><surname>Vaucher</surname> <given-names>J</given-names></string-name>, <string-name><surname>Lew</surname> <given-names>PD</given-names></string-name></person-group>. <article-title>Outcome of diabetic foot infections treated conservatively: a retrospective cohort study with long-term follow-up</article-title>. <source>Arch Intern Med</source> <year>1999</year>; <volume>159</volume>: <fpage>851</fpage>&#x2013;<lpage>856</lpage>.</mixed-citation></ref>
+<ref id="cit0035"><label>35.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dowd</surname> <given-names>SE</given-names></string-name>, <string-name><surname>Wolcott</surname> <given-names>RD</given-names></string-name>, <string-name><surname>Sun</surname> <given-names>Y</given-names></string-name>, <string-name><surname>McKeehan</surname> <given-names>T</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>E</given-names></string-name>, <string-name><surname>Rhoads</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Polymicrobial nature of chronic diabetic foot ulcer biofilm infections determined using bacterial tag encoded FLX amplicon pyrosequencing (bTEFAP)</article-title>. <source>PLoS One</source> <year>2008</year>; <volume>3</volume>: <fpage>e3326</fpage>.</mixed-citation></ref>
+<ref id="cit0036"><label>36.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ali</surname> <given-names>R</given-names></string-name>, <string-name><surname>Qureshi</surname> <given-names>A</given-names></string-name>, <string-name><surname>Yaqoob</surname> <given-names>MY</given-names></string-name>, <string-name><surname>Shakil</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Total contact cast for neuropathic diabetic foot ulcers</article-title>. <source>J Coll Physicians Surg Pak</source> <year>2008</year>; <volume>18</volume>: <fpage>695</fpage> &#x2013; <lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0037"><label>37.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Lavery</surname> <given-names>LA</given-names></string-name></person-group>. <article-title>Evidence-based options for off-loading diabetic wounds</article-title>. <source>Clin Podiatr Med Surg</source> <year>1998</year>; <volume>15</volume>: <fpage>95</fpage> &#x2013; <lpage>104</lpage>.</mixed-citation></ref>
+<ref id="cit0038"><label>38.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cavanagh</surname> <given-names>PR</given-names></string-name>, <string-name><surname>Bus</surname> <given-names>SA</given-names></string-name></person-group>. <article-title>Off-loading the diabetic foot for ulcer prevention and healing</article-title>. <source>J Vasc Surg</source> <year>2010</year>; <volume>52</volume>: <fpage>37S</fpage>- <lpage>43S</lpage>.</mixed-citation></ref>
+<ref id="cit0039"><label>39.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wu</surname> <given-names>SC</given-names></string-name>, <string-name><surname>Crews</surname> <given-names>RT</given-names></string-name>, <string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name></person-group>. <article-title>The pivotal role of off loading in the management of neuropathic foot ulceration</article-title>. <source>Curr Diab Rep</source> <year>2005</year>; <volume>5</volume>: <fpage>423</fpage>&#x2013;<lpage>429</lpage>.</mixed-citation></ref>
+<ref id="cit0040"><label>40.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mueller</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Diamond</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Sinacore</surname> <given-names>DR</given-names></string-name>, <string-name><surname>Delitto</surname> <given-names>A</given-names></string-name>, <string-name><surname>Blair</surname> <given-names>VP</given-names> <suffix>3rd</suffix></string-name>, <string-name><surname>Drury</surname> <given-names>DA</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Total contact casting in treatment of diabetic plantar ulcers. Controlled clinical trial</article-title>. <source>Diabetes Care</source> <year>1989</year>; <volume>12</volume>: <fpage>384</fpage>-<lpage>388</lpage>.</mixed-citation></ref>
+<ref id="cit0041"><label>41.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Knowles</surname> <given-names>EA</given-names></string-name>, <string-name><surname>Boulton</surname> <given-names>AJ</given-names></string-name></person-group>. <article-title>Do people with diabetes wear their prescribed footwear</article-title>? <source>Diabet Med</source> <year>1996</year>; <volume>13</volume>: <fpage>1064</fpage>&#x2013;<lpage>1068</lpage>.</mixed-citation></ref>
+<ref id="cit0042"><label>42.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Edmonds</surname> <given-names>M</given-names></string-name>, <string-name><surname>Bates</surname> <given-names>M</given-names></string-name>, <string-name><surname>Doxford</surname> <given-names>M</given-names></string-name>, <string-name><surname>Gough</surname> <given-names>A</given-names></string-name>, <string-name><surname>Foster</surname> <given-names>A</given-names></string-name></person-group>. <article-title>New treatments in ulcer healing and wound infection</article-title>. <source>Diabetes Metab Res Rev</source> <year>2000</year>; <volume>16</volume>: <fpage>S51</fpage>-<lpage>S54</lpage>.</mixed-citation></ref>
+<ref id="cit0043"><label>43.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Edmonds</surname> <given-names>ME</given-names></string-name>, <string-name><surname>Blundell</surname> <given-names>MP</given-names></string-name>, <string-name><surname>Morris</surname> <given-names>ME</given-names></string-name>, <string-name><surname>Thomas</surname> <given-names>EM</given-names></string-name>, <string-name><surname>Cotton</surname> <given-names>LT</given-names></string-name>, <string-name><surname>Watkins</surname> <given-names>PJ</given-names></string-name></person-group>. <article-title>Improved survival of the diabetic foot: the role of a specialized foot clinic</article-title>. <source>Q J Med</source> <year>1986</year>; <volume>60</volume>: <fpage>763</fpage>&#x2013;<lpage>71</lpage>.</mixed-citation></ref>
+<ref id="cit0044"><label>44.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Laing</surname> <given-names>P</given-names></string-name></person-group>. <article-title>The development and complications of diabetic foot ulcers</article-title>. <source>Am J Surg</source> <year>1998</year>; <volume>176</volume>: <fpage>11S</fpage>&#x2013; <lpage>19S</lpage>.</mixed-citation></ref>
+<ref id="cit0045"><label>45.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bakheit</surname> <given-names>HE</given-names></string-name>, <string-name><surname>Mohamed</surname> <given-names>MF</given-names></string-name>, <string-name><surname>Mahadi</surname> <given-names>SE</given-names></string-name>, <string-name><surname>Widatalla</surname> <given-names>AB</given-names></string-name>, <string-name><surname>Shawer</surname> <given-names>MA</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Diabetic heel ulcer in the Sudan: determinants of outcome</article-title>. <source>J Foot Ankle Surg</source> <year>2012</year>; <volume>51</volume>: <fpage>152</fpage>-<lpage>155</lpage>.</mixed-citation></ref>
+<ref id="cit0046"><label>46.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Prompers</surname> <given-names>L</given-names></string-name>, <string-name><surname>Schaper</surname> <given-names>N</given-names></string-name>, <string-name><surname>Apelqvist</surname> <given-names>J</given-names></string-name>, <string-name><surname>Edmonds</surname> <given-names>M</given-names></string-name>, <string-name><surname>Jude</surname> <given-names>E</given-names></string-name>, <string-name><surname>Mauricio</surname> <given-names>D</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Prediction of outcome in individuals with diabetic foot ulcers: focus on the differences between individuals with and without peripheral arterial disease</article-title>. <source>The EURODIALE Study. Diabetologia</source> <year>2008</year>; <volume>51</volume>: <fpage>747</fpage>&#x2013;<lpage>755</lpage>.</mixed-citation></ref>
+<ref id="cit0047"><label>47.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jeffcoate</surname> <given-names>WJ</given-names></string-name>, <string-name><surname>Chipchase</surname> <given-names>SY</given-names></string-name>, <string-name><surname>Ince</surname> <given-names>P</given-names></string-name>, <string-name><surname>Game</surname> <given-names>FL</given-names></string-name></person-group>. <article-title>Assessing the outcome of the management of diabetic foot ulcers using ulcer-related and person-related measures</article-title>. <source>Diabetes Care</source> <year>2006</year>; <volume>29</volume>: <fpage>1784</fpage>-<lpage>1787</lpage>.</mixed-citation></ref>
+<ref id="cit0048"><label>48.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Beckert</surname> <given-names>S</given-names></string-name>, <string-name><surname>Witte</surname> <given-names>M</given-names></string-name>, <string-name><surname>Wicke</surname> <given-names>C</given-names></string-name>, <string-name><surname>K&#x00F6;nigsrainer</surname> <given-names>A</given-names></string-name>, <string-name><surname>Coerper</surname> <given-names>S</given-names></string-name></person-group>. <article-title>A new wound-based severity score for diabetic foot ulcers: A prospective analysis of 1,000 patients</article-title>. <source>Diabetes Care</source> <year>2006</year>; <volume>29</volume>: <fpage>988</fpage>&#x2013;<lpage>992</lpage>.</mixed-citation></ref>
+<ref id="cit0049"><label>49.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ramachandran</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Specific problems of the diabetic foot in developing countries</article-title>. <source>Diabetes Metab Res Rev</source> <year>2004</year>; <volume>20</volume>: <fpage>S19</fpage>-<lpage>22</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">4884-8655-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Research Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>&#x2018;The Next Step&#x2019; &#x2013; Alumni Students&#x2019; Views on Their Preparation for Their First Position as a Physician</article-title>
+<alt-title>The next step &#x2013; Alumni students&#x2019; views</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Lindberg</surname>
+<given-names initials="O.">Ola</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001">Department of Education, Ume&#x00E5; University</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Ola Lindberg email: <email>ola.lindberg@pedag.umu.se</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="accepted" iso-8601-date="2010-01-15"><day>15</day><month>01</month><year>2010</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Although medical programmes are often thoroughly evaluated, these evaluations more seldom include workplace points of view. The present study focuses on how well a Swedish medical programme was judged to prepare students for work as a physician. Thirty-two competences in physicians work were identified through interviews. A subsequent questionnaire was completed by 123 programme alumni who had worked for 1-2&#x00BD; years in different parts of the country. Alumni were asked to rate the importance of each competence, their self-assessed competence as well as how these competences were addressed during their medical training. The subsequent analysis identified areas where their training programme, according to the alumni, failed to prepare them satisfactorily. Problem areas included competences in clinical skills, handling stressful situations, and in applied rather than foundational knowledge about common symptoms and diseases. Despite extensive practical training, medical education still faces some problems in the transition from education to work.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>Medical Education</kwd>
+<kwd>Alumni</kwd>
+<kwd>Evaluation</kwd>
+<kwd>Professional education</kwd>
+<kwd>Professional training</kwd>
+<kwd>Education-Work Relationship</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="5"/>
+<ref-count count="16"/>
+<page-count count="19"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Given the importance of medical training, medical schools undoubtedly put a great deal of time and thought into the design and assessment of training programmes. In addition to course structure and content, other aspects taken into consideration are likely to include learning methods and student satisfaction. Nevertheless, less attention has been paid to how well such programmes prepare the student for <italic>the next step</italic>, their first positions as interns, as house officers, or as newly-registered physicians. This article concerns a study undertaken at a medical faculty in Sweden where the training programme was assessed through the views of alumni. The aim of this study was to describe and analyse alumni accounts of their medical education in order to evaluate how well their training prepared them for their current work as physicians.</p>
+<p>A growing body of higher education research points to a &#x2018;gap&#x2019; between professional education and work (<xref ref-type="bibr" rid="cit0001">1</xref>). Labour market representatives, recruiters and employees often regard higher education as an entry ticket to a workplace competition where success is decided by other achievements (<xref ref-type="bibr" rid="cit0002">2</xref>). However, medical education may be better placed in this respect than other educational programmes. Medical programmes generally have more practical training than other university programmes; there are also strong ties between the profession and medical education (<xref ref-type="bibr" rid="cit0003">3</xref>).</p>
+<p>A number of studies have addressed how graduate students view their training programme and curriculum. Generally, these studies report that many graduates feel unprepared for their first positions (<xref ref-type="bibr" rid="cit0004">4</xref>). Expressions of insecurity and anxiety about their first employment are themes in many alumni studies (<xref ref-type="bibr" rid="cit0005">5</xref>), (<xref ref-type="bibr" rid="cit0006">6</xref>). Lack of preparedness regarding decision making, prescribing, treatment and practical skills is also reported (<xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>However, these studies have often targeted a set of predefined competences. Graduates have been asked to rate their own competences in areas defined as crucial by the medical school, by the researcher, or from a standard list of generic or specific skills such as those presented in <italic>Tomorrow&#x2019;s Doctors</italic>(<xref ref-type="bibr" rid="cit0008">8</xref>), (<xref ref-type="bibr" rid="cit0009">9</xref>). Many such studies have also aimed to compare traditional medical training versus Problem-Based Learning (PBL) (<xref ref-type="bibr" rid="cit0010">10</xref>), (<xref ref-type="bibr" rid="cit0011">11</xref>). Few studies have investigated the quality of education based on criteria other than those defined by the medical school or by teaching staff. What is felt important for graduates might differ from these pre-defined competences, as is shown by for instance Fitch, Kearns &#x0026; Manthey (<xref ref-type="bibr" rid="cit0012">12</xref>).</p>
+<p>The present study seeks to broaden the debate concerning what a graduate in medicine should master. The central question leading up to this study concerns what the <italic>alumni themselves</italic> consider to be valuable competences in situations they have faced as new graduates. Essentially, this question seeks to establish what is felt to be important rather than what has been taught well during the programme. This study regards <italic>the competent physician</italic> as an entity which must be defined empirically.</p>
+<p>The specific medical programme studied in this article is similar in length and curriculum to many other medical programmes in Europe. The core teaching programme lasts 5&#x00BD; years, followed by approximately 1&#x00BD; years of internship, roughly equivalent to the British pre-registration house officer (PRHO) system. While not being a &#x2018;full&#x2019; PBL curriculum, the programme uses student-centred forms of learning and aims at vertical and horizontal integration. Furthermore, a 30-credit (European Credit Transfer System; ECTS) course in <italic>professionalism</italic> is included in the programme. The training programme has undergone revisions similar to those adopted in other European universities following the Bologna agreement and a shift towards outcome-based education.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>The study employed a two-step inquiry procedure. First, alumni were interviewed in order to evaluate what they felt were the most important skills needed for the work they had just started. The aim of this first step was not to constitute a conclusive qualitative study, but rather to inform the creation of survey items, a method successfully used in other studies (<xref ref-type="bibr" rid="cit0013">13</xref>). Although the sample was rather small, it more than well filled this function. Second, a survey-based investigation was performed, using categories established from the interviews, to provide a statistical breakdown of the views of the alumni.</p>
+<sec id="s0003">
+<title>Interview</title>
+<p>Nine alumni, who had already worked as medical practitioners for from 1 to 3 years, were interviewed by phone. These alumni were selected with the objective of maximizing the ranges of age, ethnicity, gender and geographical location. The initial enquiry sought to establish what they felt to be important for a (new) physician to know. Semi-structured interviews addressed the informants&#x2019; views on their medical training programme and their current work situation. The interview guide used is presented in the appendix. The questions presented were used as headlines for conversation and follow-up questions were asked where appropriate. Interview duration was approximately 30 minutes. A more honest rather than politically correct view of physicians work was desired. Therefore, the use of phone interviews was not chosen entirely for practical reasons. It was felt that the issues dealt with during the interview might in fact be easier to discuss with a distance from the interviewer. Following these interviews, key competences were extracted and reformulated as skills, knowledge or attitudes relevant to working as a physician. The following quote from one of the interviews illustrates how these extractions were made:</p>
+<disp-quote>
+<p>It [being a competent physician] is first and foremost about a good doctor-patient relationship, that you respect the patient. I&#x2019;m easily impressed by older colleagues who handle patients well. It&#x2019;s also about listening to the patient&#x2019;s needs, being a good listener&#x2026; that you have a nice manner. And you also present things in a way the patient can understand. (Quotation translated from Swedish and adjusted for clarity)</p>
+</disp-quote>
+<p>Competences identified in this quotation include being able to (a) establish a strong doctor-patient relationship, (b) show the patient respect, (c) listen to the patient&#x2019;s needs, (d) present information to the patient intelligibly. This step of interview analysis produced a list of 52 competences.</p>
+<p>The second step in this analysis classified these 52 competences into a more manageable number. The number of competences was reduced by merging interview statements expressing similar meaning. Since the author (not being a physician himself) was not fully acquainted with medical terminology, two senior staff members from the medical school were consulted during this process. Formulation of the competences to be included in the survey aimed to preserve as far as possible the original wording as used by the informants at interview because changing the expressions employed might have altered the specific meaning attributed to them. This process identified 32 key competences in 5 major categories. These categories were:</p>
+<list list-type="bullet">
+<list-item><p>Medical knowledge and skills &#x2013; 8 items</p></list-item>
+<list-item><p>Interpersonal skills (patient relationships) &#x2013; 6 items</p></list-item>
+<list-item><p>Interpersonal skills (staff and workplace issues) &#x2013; 8 items</p></list-item>
+<list-item><p>Life-long learning skills &#x2013; 5 items</p></list-item>
+<list-item><p>Intrapersonal skills &#x2013; 5 items</p></list-item>
+</list>
+</sec>
+<sec id="s0004">
+<title>Survey</title>
+<p>An electronic survey was prepared based on the interview data. The survey was sent to three cohorts of graduates (n=169). The alumni had then been working for at least one year and a maximum of two and a half years. Some were still working as interns while others were newly-registered physicians. Letters with a url pointing to the electronic survey were sent to respondents&#x2019; home addresses. These letters also contained information of the purpose of the investigation. The response rate was 73% (n=123). Two reminders were sent to non-respondents, in approximately two weeks interval. Of the non-respondents, ten were contacted briefly by telephone and asked if they could comment on why they had not answered the survey. Time pressures and forgetfulness were the two major reasons given.</p>
+<p>The 32 competences derived from the preliminary interviews each headlined a set of questions. Under this headline, three subsidiary questions were asked in which the respondents were asked to rate how <italic>important</italic> they thought the competence in question was, how they rated their <italic>own competence</italic> in the specific area identified, and how much <italic>attention</italic> they felt this competence should have given during their undergraduate training. <xref ref-type="fig" rid="f0001">Figure 1</xref> shows an example of a survey question.</p>
+<fig id="f0001">
+<label>Figure 1</label>
+<caption><title>Example of a survey question.</title></caption>
+<graphic xlink:href="4884-8655-1-LE_F0001.jpg"/>
+</fig>
+<p>{FIGURE 1}</p>
+<p>An important principle, originating from the design of this study, is that interpretation of data has been done <italic>relatively</italic>. That is, any mark on the scale in the questionnaire should not be viewed as an absolute but rather interpreted in relation to other answers. For instance, a noted five on importance is only considered in relation to how other competencies have been rated, giving the result that one competence was felt to be more important than another. This more careful interpretation allows for the reasonable assumption that newly graduated doctors are not the best judges of, for instance, their own competence, as have been shown in other studies (<xref ref-type="bibr" rid="cit0014">14</xref>).</p>
+<p>In addition, each questionnaire contained several free-text sections in which respondents were encouraged to add, in their own words, any further information or comments they felt to be relevant or appropriate. These comments were coded according to topic and used for clarification and explanation of results in the discussion.</p>
+<p>This survey was not piloted, as a pilot was seen as conflicting with the ambition to create survey questions from interview statements. A pilot with the purpose of changing survey questions was seen as incompatible with an inductive approach and the ambition to preserve the wording from interview respondents.</p>
+</sec>
+</sec>
+<sec id="s0005">
+<title>Results</title>
+<p>The findings are structured according to the category of competence identified in the first interview study. Competences under each category are presented as a table giving the mean respondent score and standard deviation for each question. Question titles in the tables are abbreviations of the original questions.</p>
+<sec id="s0006">
+<title>Medical knowledge and skills</title>
+<p>The results in the category of medical knowledge and skills are shown in <xref ref-type="table" rid="t0001">Table 1</xref>. This category includes practical and theoretical knowledge specific to the medical profession. As we shall see, the other categories deal more with generic or transferable skills (<xref ref-type="bibr" rid="cit0015">15</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Competence regarding medical knowledge and skills</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left" colspan="2">Competence</th>
+<th align="center" colspan="2">Mean rating and standard deviation (&#x03C3;)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">&#160;</td>
+<td align="center"><italic>Importance (1-5)</italic></td>
+<td align="center"><italic>Self-assessed ability (1-5)</italic></td>
+<td align="center"><italic>Preferred coverage during programme (-2 - +2)</italic></td>
+</tr>
+<tr>
+<td align="left">Knowledge of basic biomedicine</td>
+<td align="char" char=".">3.6 <italic>(&#x03C3;0.9)</italic></td>
+<td align="char" char=".">3.7 <italic>(&#x03C3;0.9)</italic></td>
+<td align="char" char=".">-0.1 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Knowledge of symptoms and diseases</td>
+<td align="char" char=".">4.9 <italic>(&#x03C3;0.3)</italic></td>
+<td align="char" char=".">3.6 <italic>(&#x03C3;0.7)</italic></td>
+<td align="char" char=".">0.9 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Patient examination skills</td>
+<td align="char" char=".">4.7 <italic>(&#x03C3;0.5)</italic></td>
+<td align="char" char=".">3.1 <italic>(&#x03C3;0.9)</italic></td>
+<td align="char" char=".">1.2 <italic>(&#x03C3;0.8)</italic></td>
+</tr>
+<tr>
+<td align="left">Knowledge of terms and conceptions</td>
+<td align="char" char=".">4.0 <italic>(&#x03C3;0.8)</italic></td>
+<td align="char" char=".">4.2 <italic>(&#x03C3;0.8)</italic></td>
+<td align="char" char=".">0.1 <italic>(&#x03C3;0.4)</italic></td>
+</tr>
+<tr>
+<td align="left">Treating common diseases and problems</td>
+<td align="char" char=".">4.7 <italic>(&#x03C3;0.5)</italic></td>
+<td align="char" char=".">3.4 <italic>(&#x03C3;0.9)</italic></td>
+<td align="char" char=".">0.9 <italic>(&#x03C3;0.8)</italic></td>
+</tr>
+<tr>
+<td align="left">Practical skills</td>
+<td align="char" char=".">4.2 <italic>(&#x03C3;0.7)</italic></td>
+<td align="char" char=".">2.8 <italic>(&#x03C3;1.0)</italic></td>
+<td align="char" char=".">1.0 <italic>(&#x03C3;0.9)</italic></td>
+</tr>
+<tr>
+<td align="left">Handle patients with somatic problems</td>
+<td align="char" char=".">4.6 <italic>(&#x03C3;0.6)</italic></td>
+<td align="char" char=".">3.2 <italic>(&#x03C3;1.0)</italic></td>
+<td align="char" char=".">0.8 <italic>(&#x03C3;0.8)</italic></td>
+</tr>
+<tr>
+<td align="left">Do medical research</td>
+<td align="char" char=".">3.2 <italic>(&#x03C3;0.9)</italic></td>
+<td align="char" char=".">2.6 <italic>(&#x03C3;1.1)</italic></td>
+<td align="char" char=".">0.2 <italic>(&#x03C3;0.9)</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Two areas stand out in respondents&#x2019; views on important competences. Specifically, &#x2018;<italic>Knowledge of basic biomedicine&#x2019;</italic> and &#x2018;<italic>Perform medical research&#x2019;</italic> (mean scores 3.6 and 3.2 respectively) were seen to be significantly less important than other competences. This view was also reflected by responses regarding coverage where a score of 3 indicated &#x2018;appropriate&#x2019; or &#x2018;sufficient&#x2019; coverage during the training programme. The mean coverage scores for these 2 competences were close to 3. &#x2018;<italic>Knowledge of terms and conceptions&#x2019;</italic>, while considered more important, was also rated close to 3 regarding coverage. In contrast, the mean coverage scores for all the other competences were closer to 4, indicating that the alumni felt that more attention should have been devoted to these areas. Practical skills and patient examination skills appeared to be of most concern, both regarding coverage and self-assessed competence.</p>
+</sec>
+<sec id="s0007">
+<title>Interpersonal skills &#x2013; patient relationships</title>
+<p>Abilities regarding the doctor-patient relationship are presented in <xref ref-type="table" rid="t0002">Table 2</xref>.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Competence regarding interpersonal skills &#x2013; patient</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left" colspan="2">Competence</th>
+<th align="center" colspan="2">Mean Rating and standard deviation (&#x03C3;)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">&#160;</td>
+<td align="center"><italic>Importance (1-5)</italic></td>
+<td align="center"><italic>Self-assessed ability (1-5)</italic></td>
+<td align="center"><italic>Preferred coverage during programme (-2 - +2)</italic></td>
+</tr>
+<tr>
+<td align="left">Build a (good) doctor-patient relation</td>
+<td align="char" char=".">4.8 <italic>(&#x03C3;0.4)</italic></td>
+<td align="char" char=".">4.2 <italic>(&#x03C3;0.7)</italic></td>
+<td align="char" char=".">0.0 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Build trust between doctor-patient</td>
+<td align="char" char=".">4.8 <italic>(&#x03C3;0.4)</italic></td>
+<td align="char" char=".">3.7 <italic>(&#x03C3;0.9)</italic></td>
+<td align="char" char=".">0.4 <italic>(&#x03C3;0.8)</italic></td>
+</tr>
+<tr>
+<td align="left">Inform patients intelligibly</td>
+<td align="char" char=".">4.9 <italic>(&#x03C3;0.4)</italic></td>
+<td align="char" char=".">3.9 <italic>(&#x03C3;0.8)</italic></td>
+<td align="char" char=".">0.5 <italic>(&#x03C3;0.8)</italic></td>
+</tr>
+<tr>
+<td align="left">Breaking bad news</td>
+<td align="char" char=".">4.6 <italic>(&#x03C3;0.6)</italic></td>
+<td align="char" char=".">3.1 <italic>(&#x03C3;1.0)</italic></td>
+<td align="char" char=".">0.6 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Being humble in relation to patient</td>
+<td align="char" char=".">4.3 <italic>(&#x03C3;0.8)</italic></td>
+<td align="char" char=".">4.2 <italic>(&#x03C3;0.8)</italic></td>
+<td align="char" char=".">0.1 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Acknowledge patient integrity</td>
+<td align="char" char=".">4.4 <italic>(&#x03C3;0.7)</italic></td>
+<td align="char" char=".">4.0 <italic>(&#x03C3;0.9)</italic></td>
+<td align="char" char=".">0.2 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>In general, the alumni felt that competences in this category were very important. However, they also found themselves (with the exception of &#x2018;<italic>breaking bad news&#x2019;</italic>) fairly competent with respect to their interpersonal skills. In addition, the respondents rated &#x2018;desired coverage&#x2019; fairly low compared to the other categories.</p>
+</sec>
+<sec id="s0008">
+<title>Interpersonal skills &#x2013; staff and workplace issues</title>
+<p>This category deals with relations at work and ancillary duties (such as administration and night duty) that the alumni at interview felt to be of importance. The questions are responses are listed in <xref ref-type="table" rid="t0003">Table 3</xref>.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Competence regarding interpersonal skills &#x2013; staff and workplace issues</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left" colspan="2">Competence</th>
+<th align="center" colspan="2">Mean Rating and standard deviation ()</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">&#160;</td>
+<td align="center"><italic>Importance (1-5)</italic></td>
+<td align="center"><italic>Self-assessed ability (1-5)</italic></td>
+<td align="center"><italic>Preferred coverage during programme (-2 - +2)</italic></td>
+</tr>
+<tr>
+<td align="left">Practice good leadership</td>
+<td align="char" char=".">4.1 <italic>(&#x03C3;0.8)</italic></td>
+<td align="char" char=".">2.9 <italic>(&#x03C3;1.0)</italic></td>
+<td align="char" char=".">0.7 <italic>(&#x03C3;0.8)</italic></td>
+</tr>
+<tr>
+<td align="left">Being humble in relation to staff</td>
+<td align="char" char=".">4.2 <italic>(&#x03C3;0.7)</italic></td>
+<td align="char" char=".">4.3 <italic>(&#x03C3;0.9)</italic></td>
+<td align="char" char=".">0.3 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Cooperate with staff</td>
+<td align="char" char=".">4.8 <italic>(&#x03C3;0.4)</italic></td>
+<td align="char" char=".">4.2 <italic>(&#x03C3;0.8)</italic></td>
+<td align="char" char=".">0.4 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Knowledge of other medical professions</td>
+<td align="char" char=".">3.9 <italic>(&#x03C3;0.7)</italic></td>
+<td align="char" char=".">3.4 <italic>(&#x03C3;1.1)</italic></td>
+<td align="char" char=".">0.3 <italic>(&#x03C3;0.6)</italic></td>
+</tr>
+<tr>
+<td align="left">Conflict management</td>
+<td align="char" char=".">4.2 <italic>(&#x03C3;0.9)</italic></td>
+<td align="char" char=".">3.0 <italic>(&#x03C3;1.1)</italic></td>
+<td align="char" char=".">0.6 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Administrative tasks</td>
+<td align="char" char=".">4.0 <italic>(&#x03C3;0.9)</italic></td>
+<td align="char" char=".">3.1 <italic>(&#x03C3;1.1)</italic></td>
+<td align="char" char=".">0.4 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Handling night duty (on call)</td>
+<td align="char" char=".">4.7 <italic>(&#x03C3;0.6)</italic></td>
+<td align="char" char=".">2.9 <italic>(&#x03C3;1.1)</italic></td>
+<td align="char" char=".">1.0 <italic>(&#x03C3;0.8)</italic></td>
+</tr>
+<tr>
+<td align="left">Preparedness for being reported</td>
+<td align="char" char=".">3.9 <italic>(&#x03C3;1.0)</italic></td>
+<td align="char" char=".">2.3 <italic>(&#x03C3;1.1)</italic></td>
+<td align="char" char=".">0.6 <italic>(&#x03C3;0.8)</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Overall the alumni felt less competent in many areas concerning decision-making, conflict management, and handling night duty. They felt ill-prepared for the possible eventuality that they might be reported to the Board. Night duty in particular was perceived to be stressful. Alumni clearly would have wanted more coverage and/or preparation for these occasions.</p>
+</sec>
+<sec id="s0009">
+<title>Life-long learning skills</title>
+<p>Several of the informants in the interviews stressed the importance of continuing education and related competences (<xref ref-type="table" rid="t0004">Table 4</xref>).</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4</label>
+<caption><title>Competence regarding life-long learning skills</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left" colspan="2">Competence</th>
+<th align="center" colspan="2">Mean Rating and standard deviation (&#x03C3;)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">&#160;</td>
+<td align="center"><italic>Importance (1-5)</italic></td>
+<td align="center"><italic>Self-assessed ability (1-5)</italic></td>
+<td align="center"><italic>Preferred coverage during programme (-2 - +2)</italic></td>
+</tr>
+<tr>
+<td align="left">Browse books for knowledge</td>
+<td align="char" char=".">4.4 <italic>(&#x03C3;0.8)</italic></td>
+<td align="char" char=".">4.5 <italic>(&#x03C3;0.8)</italic></td>
+<td align="char" char=".">0.0 <italic>(&#x03C3;0.5)</italic></td>
+</tr>
+<tr>
+<td align="left">Browse databases for scientific articles</td>
+<td align="char" char=".">4.4 <italic>(&#x03C3;0.7)</italic></td>
+<td align="char" char=".">3.1 <italic>(&#x03C3;1.3)</italic></td>
+<td align="char" char=".">0.6 <italic>(&#x03C3;0.9)</italic></td>
+</tr>
+<tr>
+<td align="left">Understand scientific articles</td>
+<td align="char" char=".">4.2 <italic>(&#x03C3;0.7)</italic></td>
+<td align="char" char=".">3.3 <italic>(&#x03C3;1.2)</italic></td>
+<td align="char" char=".">0.5 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Learning from colleagues</td>
+<td align="char" char=".">4.7 <italic>(&#x03C3;0.5)</italic></td>
+<td align="char" char=".">4.6 <italic>(&#x03C3;0.7)</italic></td>
+<td align="char" char=".">0.2 <italic>(&#x03C3;0.5)</italic></td>
+</tr>
+<tr>
+<td align="left">Critical thinking</td>
+<td align="char" char=".">4.8 <italic>(&#x03C3;0.5)</italic></td>
+<td align="char" char=".">3.6 <italic>(&#x03C3;0.9)</italic></td>
+<td align="char" char=".">0.7 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>In general these competences were judged to be very important. However, there was marked variation in self-assessed abilities in this area. Learning from books and from colleagues appeared less problematic than finding and understanding scientific articles. There was also a desire for more training in finding scientific articles and, notably, in critical thinking skills.</p>
+</sec>
+<sec id="s0010">
+<title>Intrapersonal skills</title>
+<p>The final category, intrapersonal skills, addresses how the respondent personally handles workplace issues as interns or as newly-registered physicians (<xref ref-type="table" rid="t0005">Table 5</xref>).</p>
+<table-wrap id="t0005" orientation="portrait">
+<label>Table 5</label>
+<caption><title>Competence regarding intrapersonal skills</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left" colspan="2">Competence</th>
+<th align="left" colspan="2">Mean Rating and standard deviation (&#x03C3;)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">&#160;</td>
+<td align="center"><italic>Importance (1-5)</italic></td>
+<td align="center"><italic>Self-assessed ability (1-5)</italic></td>
+<td align="center"><italic>Preferred coverage during programme (-2 - +2)</italic></td>
+</tr>
+<tr>
+<td align="left">Ability to work hard</td>
+<td align="char" char=".">3.2 <italic>(&#x03C3;1.0)</italic></td>
+<td align="char" char=".">3.9 <italic>(&#x03C3;1.0)</italic></td>
+<td align="char" char=".">0.1 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Ability to separate work and spare-time</td>
+<td align="char" char=".">4.6 <italic>(&#x03C3;0.7)</italic></td>
+<td align="char" char=".">2.9 <italic>(&#x03C3;1.2)</italic></td>
+<td align="char" char=".">0.8 <italic>(&#x03C3;0.8)</italic></td>
+</tr>
+<tr>
+<td align="left">Stress management</td>
+<td align="char" char=".">4.7 <italic>(&#x03C3;0.4)</italic></td>
+<td align="char" char=".">3.0 <italic>(&#x03C3;1.0)</italic></td>
+<td align="char" char=".">0.9 <italic>(&#x03C3;0.8)</italic></td>
+</tr>
+<tr>
+<td align="left">Ability to get an overview and prioritize</td>
+<td align="char" char=".">4.8 <italic>(&#x03C3;0.4)</italic></td>
+<td align="char" char=".">3.0 <italic>(&#x03C3;1.1)</italic></td>
+<td align="char" char=".">1.0 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+<tr>
+<td align="left">Being confident</td>
+<td align="char" char=".">4.1 <italic>(&#x03C3;0.7)</italic></td>
+<td align="char" char=".">3.3 <italic>(&#x03C3;1.1)</italic></td>
+<td align="char" char=".">0.6 <italic>(&#x03C3;0.7)</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The largest differences between &#x2018;Importance&#x2019; and &#x2018;Self-assessed ability&#x2019; were found in this category. This may not be surprising because this category deals with situations which are stressful or psychologically demanding. The alumni clearly wished to be more prepared in dealing with stressful situations.</p>
+<p>In the free-text sections many comments concerned &#x201C;ability to work hard&#x201D;. A substantial number of alumni appeared to be unhappy that they were expected to work hard and for long hours, even though they often acknowledged that the job demands this commitment.</p>
+</sec>
+<sec id="s0011">
+<title>Summary of results</title>
+<p>This study has highlighted a number of areas where the alumni feel either well-prepared or unprepared for <italic>the next step</italic> and their first positions. Most competences listed in the survey were seen to be important in the work of physicians. This suggests, even though the interview sample was small, that the interviews covered the majority of areas that the alumni felt to be important. The following conclusions can be drawn from the result of the survey:</p>
+<list list-type="bullet">
+<list-item><p>The alumni considered that training in knowledge of symptoms, diseases and treatments was significantly more important than basic biomedical knowledge.</p></list-item>
+<list-item><p>The alumni reported a lack of training and preparedness regarding practical competences including patient examination skills.</p></list-item>
+<list-item><p>Many of the skills listed as important are in fact generic skills.</p></list-item>
+<list-item><p>The alumni were generally confident about their skills regarding doctor-patient relationships and cooperation with other staff.</p></list-item>
+<list-item><p>There were many concerns concerning their abilities to handle stressful situations at work. Issues identified included leadership, conflicts, being reported to the Board, and handling night-duty. Respondent scores on intrapersonal skills, including ability to prioritize, stress-management and balancing work with free-time, reflected similar concerns.</p></list-item>
+<list-item><p>The alumni generally considered that life-long learning skills are important. While they felt fairly confident in this respect, browsing for and understanding scientific articles were areas where more training would have been helpful.</p></list-item>
+</list>
+</sec>
+</sec>
+<sec id="s0012">
+<title>Discussion</title>
+<p>The inductive approach used in this study has produced a list of important competences that differ somewhat from those found in other lists. For example, life-long learning was considered to be very important while other lists seldom include these items. Most lists have not discriminated between different forms of medical knowledge (basic and applied), an important finding in the present study. One interpretation of <xref ref-type="table" rid="t0001">Table 1</xref> is that the alumni feel themselves to be adequately prepared regarding basic biomedical theory as required for their current positions and duties, and even in some cases overly prepared. However, the respondents felt they lacked practical skills and &#x2018;clinical&#x2019; knowledge of symptoms, diseases and treatments &#x2013; competences that have more direct practical applicability in the workplace than knowledge of the underlying anatomical or biomedical structures.</p>
+<p>There are, however, many similarities with studies that have employed predefined lists of competences. Regarding the doctor-patient relationship, alumni generally felt themselves to be fairly competent in the area and did not advise more training. In another study, student graduates similarly provided high self-estimates of interpersonal competence compared to other general competences (<xref ref-type="bibr" rid="cit0010">10</xref>). One explanation of these results is that whereas the alumni consider these competences to be very important, they do not consider these to be &#x2018;teachable&#x2019; or &#x2018;learnable&#x2019; in a medical programme. A quote from one of the interviews might illustrate this opinion:</p>
+<disp-quote>
+<p>My competence in the doctor-patient relationship is much more because of my personality traits and my personal experience than anything we learned during the programme. Much of it is common sense and self-evident politeness in interpersonal relations&#x2026; It should not be taught in an academic setting.</p>
+</disp-quote>
+<p>However, there is evidence to suggest that students change their attitude to training in communication skills after completing medical school. Watmough, Garden &#x0026; Taylor reported a similar attitude to learning interpersonal skills. In their study, students realised the value of specific courses in communication skills only after they had completed them (<xref ref-type="bibr" rid="cit0016">16</xref>).</p>
+<p>No evident problems were identified regarding relations with other staff in the areas of cooperation and professional respect. In contrast, several comments in the free-text sections of the surveys indicated that the alumni felt themselves to be unprepared for the &#x201C;loneliness&#x201D; of leadership and that they had to be much firmer than expected.</p>
+<disp-quote>
+<p>We are very well trained for working in teams by the methods from the programme, but when I am the only doctor on the ER a dark night, I alone must decide what to do.</p>
+</disp-quote>
+<p>Due to the number of similar comments, competence regarding firmness and &#x201C;standing your ground&#x201D; should possibly be considered for inclusion if this study is repeated.</p>
+<p>The present study is consistent with earlier studies reporting that alumni generally feel themselves unprepared for dealing with critical and stressful situations. They feel uncomfortable with their competence regarding prioritization, stress management, and issues regarding clinical leadership. However, the overall results suggest a rather consistent view that these skills are &#x201C;unlearnable&#x201D; except in real life encounters. One of the interviewed alumni who had been working for 2&#x00BD; years remarked:</p>
+<disp-quote>
+<p>This is not possible to learn or train for prior to working, and then things sort themselves out after a while. You are less stressed out, can prioritize better, and when your confidence increases, the night duty feels OK and even exciting at times.</p>
+</disp-quote>
+<p>Goldacre <italic>et al.</italic> asks whether mismatches between education and work are short term hindrances rather than critical flaws of undergraduate education (<xref ref-type="bibr" rid="cit0004">4</xref>). Some comments in the free-text sections as well as interviews with more experienced alumni suggest that these problems sort themselves out over a relatively short period of time. However, it may be possible to prepare students better for stressful situations in the first years of employment. There is evidence that shadowing a physician whose post a student is to take over can provide more security and familiarity (<xref ref-type="bibr" rid="cit0005">5</xref>).</p>
+<p>Concerning life-long learning skills, the alumni highlighted a need for more training in finding and understanding scientific articles and in developing their critical thinking skills. Nevertheless, an important finding was that the alumni generally did not consider that an ability to actually <italic>do</italic> medical research was an important competence as a physician. It seems clear that a majority of the alumni picture their future careers in clinical practice rather than in research. This is a growing concern for members of the medical faculty in question. A 30 ECTS-credit student research project is currently scheduled for inclusion in the revised curriculum, with the expectation that this will raise students&#x2019; interest in medical research.</p>
+<p>Finally, an important note on the methodology of this study. The author would like to stress that interpretation of means in <xref ref-type="table" rid="t0001">table 1</xref>-<xref ref-type="table" rid="t0005">5</xref> should be done relatively rather than absolute. Viewing the mean ratings as absolute would give rise to unreasonable conclusions. For instance, considering &#x201C;preferred coverage&#x201D;, the answers would suggest that alumni would have liked &#x201C;more of everything&#x201D; (since almost all competencies have been given positive number on preferred coverage). Instead, interpretation of data has consistently been done relatively, so that a high rating of one competence only mean something in so far as it is rated higher than other competencies.</p>
+<p>The following limitations of the study are noted: All interviews and subsequent analysis were carried by the author alone. Ideally, more researchers would have been involved in the process of selecting items for the survey. Additionally, this study has explored the views of graduates in a single Swedish medical school. Even if the results are perhaps most relevant to consider for the educators at that particular institution, there are features of this study that make results more general. The study does not ask questions about particular features of local curriculum but rather of general competences related to the first years of medical practice. In addition, as all Swedish physicians are accredited to work at the hospital of choice in Sweden as well as in other EU-countries, the curricula have to be similar enough to make the results presented in this study possible to apply to other institutions.</p>
+<sec id="s0013">
+<title>Concluding remarks</title>
+<p>Education research continues to emphasize differences between the educational and workplace environments. Graduates are seldom of the view that their education has provided them with a key set of skills and competences for their chosen career. Nevertheless, medical training programmes may hope to be better attuned to the needs of the trainee. Medical students, in view of long periods of internship combined with a tradition of clinical supervision, are likely to be better prepared for their future work than are students in other fields. However, despite these advantages, the alumni respondents in this study expressed several concerns about their preparedness for work as a physician.</p>
+<p>As noted by some alumni, perhaps the perfect preparation for work as a physician is not attainable. Real-life situations such as encounters with sick patients, decision-making under pressure, and conflicts with colleagues cannot be easily or realistically simulated. In addition, it may not be enough to discuss these situations in class or to read about them in books. It is therefore likely that the perfect medical curriculum, which fully prepares graduates for working life, may be impossible to realize.</p>
+<p>The views of the alumni are likely to be helpful when revising the content of the medical curriculum. They suggest ways in which medical teachers might better prepare their students. Even so, it is important to bear in mind that there may be other equally important views regarding what medical education should focus upon. What do senior physicians consider to be the most important areas for inclusion; what in retrospect did they find most useful in their education? Conversely, what type of doctor do patients want to see in our hospitals? Finally, in addition to preparation for work, are there other aims or agendas that must shape the medical curriculum? Further studies will be required to address these issues.</p>
+</sec>
+</sec>
+</body>
+<back>
+<sec id="a0001">
+<label>Appendix</label>
+<title>Interview guide</title>
+<list list-type="order">
+<list-item><p><italic>1. Tell me, in your own words, how you experienced the transition from medical student to medical practitioner.</italic></p></list-item>
+<list-item><p><italic>2. What do you consider to be important competences in your current work?</italic></p></list-item>
+<list-item><p><italic>3. How did you acquire these competences?</italic></p></list-item>
+<list-item><p><italic>4. Tell me about a critical incident that you encountered in your work. How was this situation resolved?</italic></p></list-item>
+<list-item><p><italic>5. Tell me about an incident when you felt particularly competent or proficient. How was this situation resolved?</italic></p></list-item>
+<list-item><p><italic>6. Could you describe in what ways you felt 1) prepared 2) unprepared, for medical practice when you started to work?</italic></p></list-item>
+<list-item><p><italic>7. What areas of your undergraduate training do you consider most helpful or important in your current work?</italic></p></list-item>
+<list-item><p><italic>8. What areas of your undergraduate training do you consider unhelpful or unimportant in your current work?</italic></p></list-item>
+<list-item><p><italic>9. Are there competence areas, important in your current work, which you consider to be missing or overlooked in the undergraduate programme?</italic></p></list-item>
+</list>
+</sec>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>West</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Higher Education and Employment: Opportunities and Limitations in the Formation of Skills in a Mass Higher Education System</article-title>. <source>J Vocat Educ Training</source>. <year>2000</year>;<volume>52</volume>:<fpage>573</fpage>-<lpage>588</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Knight</surname> <given-names>P</given-names></string-name>, <string-name><surname>Yorke</surname> <given-names>M</given-names></string-name></person-group>. <source>Assessment, learning and employability</source>. <publisher-loc>Buckingham</publisher-loc>: <publisher-name>Open University Press</publisher-name>; <year>2003</year>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Nilsson</surname> <given-names>S</given-names></string-name></person-group>. <source>From higher education to professional practice: a comparative study of physicians&#x2019; and engineers&#x2019; learning and competence use</source>. <publisher-loc>Link&#x00F6;ping</publisher-loc>: <publisher-name>Department of Behavioural Sciences and learning, Link&#x00F6;ping University</publisher-name>; <year>2007</year>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Goldacre</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lambert</surname> <given-names>T</given-names></string-name>, <string-name><surname>Evans</surname> <given-names>J</given-names></string-name>, <string-name><surname>Turner</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Preregistration house officers&#x2019; views on whether their experience at medical school prepared them well for their jobs: national questionnaire survey</article-title>. <source>Brit Med J</source>. <year>2003</year>;<volume>326</volume>: <fpage>1011</fpage>-<lpage>1012</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jones</surname> <given-names>A</given-names></string-name>, <string-name><surname>Willis</surname> <given-names>S</given-names></string-name>, <string-name><surname>Mcardle</surname> <given-names>P</given-names></string-name>, <string-name><surname>O&#x2019;Neill</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Learning the house officer role: reflections on the value of shadowing a PRHO</article-title>. <source>Med Teach</source>. <year>2006</year>;<volume>2</volume>:<fpage>291</fpage>-<lpage>293</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Evans</surname> <given-names>D</given-names></string-name>, <string-name><surname>Roberts</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Preparation for practice: how can medical schools better prepare PRHOs</article-title>? <source>Med Teach</source>. <year>2006</year>;<volume>28</volume>:<fpage>549</fpage>-<lpage>552</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wall</surname> <given-names>D</given-names></string-name>, <string-name><surname>Bolshaw</surname> <given-names>A</given-names></string-name>, <string-name><surname>Carolan</surname> <given-names>J</given-names></string-name></person-group>. <article-title>From undergraduate medical education to pre-registration house officer year: how prepared are students</article-title>? <source>Med Teach</source>. <year>2006</year>;<volume>28</volume>:<fpage>435</fpage>-<lpage>439</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lueddeke</surname> <given-names>G</given-names></string-name>, <string-name><surname>Anderson</surname> <given-names>F</given-names></string-name>, <string-name><surname>Carr</surname> <given-names>N</given-names></string-name>, <string-name><surname>Mitchell</surname> <given-names>B</given-names></string-name>, <string-name><surname>Taylor</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Looking &#x2018;back to the future&#x2019;: alumni perceptions of a UK undergraduate medical programme</article-title>. <source>Med Teach</source>. <year>2006</year>;<volume>28</volume>:<fpage>654</fpage>-<lpage>656</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schmidt</surname> <given-names>H</given-names></string-name>, <string-name><surname>Vermeulen</surname> <given-names>L</given-names></string-name>, <string-name><surname>Van der Molen</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Longterm effects of problem-based learning: a comparison of competencies acquired by graduates of a problem-based and a conventional medical school</article-title>. <source>Med Educ</source>. <year>2006</year>;<volume>40</volume>:<fpage>562</fpage>-<lpage>567</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schmidt</surname> <given-names>H</given-names></string-name>, <string-name><surname>van der Molen</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Self-reported competency ratings of graduates of a problem-leased medical curriculum</article-title>. <source>Acad Med</source>. <year>2001</year>;<volume>76</volume>:<fpage>466</fpage>-<lpage>468</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Prince</surname> <given-names>K</given-names></string-name>, <string-name><surname>van Eijs</surname> <given-names>P</given-names></string-name>, <string-name><surname>Boshuizen</surname> <given-names>H</given-names></string-name>, <string-name><surname>van der Vleuten</surname> <given-names>C</given-names></string-name>, <string-name><surname>Scherpbier</surname> <given-names>A</given-names></string-name></person-group>. <article-title>General competencies of problem-based learning (PBL) and non-PBL graduates</article-title>. <source>Med Educ</source>. <year>2005</year>;<volume>39</volume>:<fpage>394</fpage>-<lpage>401</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fitch</surname> <given-names>M</given-names></string-name>, <string-name><surname>Kearns</surname> <given-names>S</given-names></string-name>, <string-name><surname>Manthey</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Faculty physicians and new physicians disagree about which procedures are essential to learn in medical school</article-title>. <source>Med Teach</source>. <year>2009</year>;<volume>31</volume>:<fpage>342</fpage>-<lpage>347</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cave</surname> <given-names>J</given-names></string-name>, <string-name><surname>Woolf</surname> <given-names>K</given-names></string-name>, <string-name><surname>Dacre</surname> <given-names>J</given-names></string-name>, <string-name><surname>Potts</surname> <given-names>H</given-names></string-name>, <string-name><surname>Jones</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Medical student teaching in the UK: how well are newly qualified doctors prepared for their role caring for patients with cancer in hospital?</article-title> <source>Brit J Cancer</source>. <year>2007</year>;<volume>97</volume>:<fpage>472</fpage>-<lpage>478</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>O&#x2019;Sullivan</surname> <given-names>A</given-names></string-name>, <string-name><surname>Toohey</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Assessment of professionalism in undergraduate medical students</article-title>. <source>Med Teach</source>. <year>2008</year>;<volume>30</volume>:<fpage>280</fpage>-<lpage>286</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Beckett</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Embodied Competence and Generic Skill: The emergence of inferential understanding</article-title>. <source>Educ Phil Theory</source>. <year>2004</year>;<volume>36</volume>:<fpage>497</fpage>-<lpage>508</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Watmough</surname> <given-names>S</given-names></string-name>, <string-name><surname>Garden</surname> <given-names>A</given-names></string-name>, <string-name><surname>Taylor</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Does a new integrated PBL curriculum with specific communication skills classes produce Pre Registration House Officers (PRHOs) with improved communication skills</article-title>? <source>Med Teach</source>. <year>2006</year>;<volume>28</volume>:<fpage>264</fpage>-<lpage>269</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

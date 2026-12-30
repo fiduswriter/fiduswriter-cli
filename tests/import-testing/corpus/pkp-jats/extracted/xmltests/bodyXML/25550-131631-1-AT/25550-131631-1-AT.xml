@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">25550-131631-1-AT</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Applying InterVA-4 model to determine causes of death in rural Ethiopia</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Weldearegawi</surname>
+<given-names initials="B.">Berhe</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="aff" rid="aff0003"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Spigt</surname>
+<given-names initials="M.">Mark</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Melaku</surname>
+<given-names initials="Y.A.">Yohannes Adama</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dinant</surname>
+<given-names initials="G.J.">GeertJan</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup> Department of Public Health, College of Health Sciences, Mekelle University, Mekelle, Ethiopia</aff>
+<aff id="aff0002"><sup>2</sup> CAPHRI, School for Public Health and Primary Care, Maastricht University, Maastricht, Netherlands</aff>
+<aff id="aff0003"><sup>3</sup> INDEPTH Network, Accra, Ghana</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">*Corresponding author. Department of Public Health, College of Health Sciences, Mekelle University, P.O. Box 1871, Mekelle, Ethiopia. E-mail: <email>berheph@gmail.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><italic>Introduction:</italic> In Ethiopia most deaths take place at home and routine certification of cause of death by a physicians is absent. As a result, reliable causes of death data are often not available. Recently, a computerized method for interpretation of verbal autopsy data, called InterVA, has been developed and used. It calculates the probability of a set of causes of death given the presence of circumstances, signs, and symptoms reported during VA interviews. We applied the InterVA model to describe causes of death in a rural population of Ethiopia.</p>
+<p><italic>Methods:</italic> Verbal autopsy data for 436/599 (72.7&#x0025;) deaths that occurred during 2010-2011 was included. InterVA-4 was used to interpret the verbal autopsy data in to probable cause of death. Cause specific mortality fraction (CSMF) was used to describe frequency of occurrence of death from specific causes.</p>
+<p><italic>Results:</italic> InterVA-4 was able to give likely cause(s) of death for 401/436 of the cases (92.0&#x0025;). Overall, 35.0&#x0025; of the total deaths were attributed to communicable diseases, and 31.8&#x0025; to chronic non-communicable diseases. Tuberculosis (12.5&#x0025;) and acute respiratory tract infections (10.4&#x0025;) were the most frequent causes.</p>
+<p><italic>Conclusion:</italic> InterVA-4 can produce plausible estimates of the major public health problems that can guide public health interventions. We encourage further validation studies, in local settings, so that InterVA can be integrated into national health surveys.</p>
+<sec id="s0001">
+<title>Conflict of interest</title>
+<p>The authors declare that they have no competing interests.</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>InterVA</kwd>
+<kwd>cause of death</kwd>
+<kwd>HDSS</kwd>
+<kwd>chronic-non communicable</kwd>
+<kwd>Ethiopia</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="25"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0002">
+<title>Introduction</title>
+<p>Information about causes of death (CoD) is needed by health managers and policy makers at all levels of governance [<xref ref-type="bibr" rid="cit0001">1</xref>,<xref ref-type="bibr" rid="cit0002">2</xref>]. In countries where registration of vital events and medical documentation of death are practiced, such information can easily be generated. However, three quarters of the world&#x2019;s total population lives in countries where registration of vital events and CoD certification are not in place [<xref ref-type="bibr" rid="cit0003">3</xref>]. Verbal autopsy (VA) is a technique growing in importance for estimating the CoD in populations without vital registration or other medical death certification and where the proportion of people who die at home is high [<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0005">5</xref>].</p>
+<p>Verbal autopsy means that trained data collectors interview the caregivers or family of a recently deceased person, about signs and symptoms preceding the death, which is then interpreted into a probable cause of death. It is now widely used to estimate cause specific deaths, in research and for routine registration of deaths [<xref ref-type="bibr" rid="cit0001">1</xref>,<xref ref-type="bibr" rid="cit0006">6</xref>,<xref ref-type="bibr" rid="cit0007">7</xref>]. Physician review, the commonly used method to derive a probable CoD from VA data is a costly, slow and non-reproducible process. Recently, a computerized method for interpretation of verbal autopsy data (InterVA) has come into use. The InterVA process is comparatively fast and cheap and it is reproducible over time and place [<xref ref-type="bibr" rid="cit0007">7</xref>]. It is also aligned with the WHO 2012 VA standard [<xref ref-type="bibr" rid="cit0008">8</xref>].</p>
+<p>In Ethiopia, routine registration of vital events is non-existent and death certification is not compulsory. Thus, producing consistent, timely and reliable causes of death data has remained a challenge. Therefore, we used the InterVA method to interpret verbal autopsy data from a rural population in Ethiopia.</p>
+</sec>
+<sec id="s0003">
+<title>Methods</title>
+<sec id="s0003-0001">
+<title>Study setting</title>
+<p>The Kilite Awlaelo Health and Demographic Surveillance System (KA-HDSS), is a longitudinal population based surveillance site located about 802 km North of Addis Ababa, Ethiopia. The KA-HDSS is a member of the International Network for the Demographic Evaluation of Populations and Their Health (INDEPTH) Network [<ext-link ext-link-type="uri" xlink:href="http://www.indepth-network.org/">http://www.indepth-network.org/</ext-link>]. The KA-HDSS started in September 2009, with a baseline population of 66,438 individuals living in 14,453 households. Data on household and vital individual events (pregnancy status, birth, death, marital status change, and migrations) and verbal autopsy data were collected during house-to-house visits twice a year.</p>
+</sec>
+<sec id="s0003-0002">
+<title>Verbal autopsy questionnaire and interview</title>
+<p>The VA questionnaire was adapted from the WHO, INDEPTH Network, Sample Vital Registration with Verbal Autopsy (SAVVY) [<xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0009">9</xref>]. It has three separate questionnaires for the three age groups: neonate, post-neonate and children (29 days to 15 years) and adults (&#x003E;15 years). Deaths were identified by data collectors during regular visits to the households. An adult relative of the deceased, who was caregiver during the terminal illness, was interviewed by trained data collectors who completed at least high school. Data were collected after the end of the mourning period (45&#x2013;55 days) using the paper format which on average takes 110 minutes to fill out.</p>
+</sec>
+<sec id="s0003-0003">
+<title>Interpretation of VA data</title>
+<p>The InterVA-4 model (version 4.02) was used to interpret VA data into probable cause(s) of death. As described by Byass et al [<xref ref-type="bibr" rid="cit0007">7</xref>] the model is based on Bayes&#x2019; theorem, which calculates the probability of a set of CoD given the presence of indicators (circumstances, signs, and symptoms) reported in VA interviews [<xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0010">10</xref>]. The InterVA requires extraction of a defined set of indicators from the VA questionnaire, and then processes these indicators to generate a summary of as many as three possible causes of death with their corresponding likelihood [<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0011">11</xref>]. Fractional causes are then aggregated and any residual component (where fractional causes total less than 1) ascribed as indeterminate. This approach thus integrates a measure of the individual uncertainty with which InterVA-4 is able to assign cause(s) of death into the analysis for each case. Before interpretation of verbal autopsy data to likely causes of death, InterVA-4 requires information on the incidence of malaria and HIV/AIDS deaths in the study setting as &#x201C;high&#x201D; or &#x201C;low&#x201D;. The prevalence of malaria and HIV/AIDS in Ethiopia were both set to low with a prevalence of 1&#x0025; and 1.5&#x0025;, respectively [<xref ref-type="bibr" rid="cit0012">12</xref>,<xref ref-type="bibr" rid="cit0013">13</xref>]. The current report is based on VA for deaths during 2010 and 2011.</p>
+</sec>
+<sec id="s0003-0004">
+<title>Ethical Statement:</title>
+<p>The KA-HDSS received ethical clearance from the Ethiopian Science and Technology Agency with identification number&#x2014;IERC 0030. Informed verbal consent was obtained from every respondent. The consent procedure was stated in the proposal which was approved by the ethical review committee.</p>
+</sec>
+</sec>
+<sec id="s0004">
+<title>Results</title>
+<p>Verbal autopsy data were collected for a total of 436/599 (72.7&#x0025;) deaths that occurred in KA-HDSS during 2010 and 2011. These were processed by the InterVA-4 model which assigned cause(s) of death to all except 35 cases (8.0&#x0025;) which were completely indeterminate. Residual components assigned to indeterminate cause amounted to a further 33.5 (7.7&#x0025;) of cases. Ninety percent of the deceased were from rural areas and the median age at death was 58 years (inter quartile range&#x003D; 33 years). Most deaths, about 89&#x0025;, took place outside health facilities. Neonates accounted for 6.9&#x0025; of the cases, post neonates for 5.7&#x0025;, children of 1-4 years for 5.3&#x0025; and those 5-14 for 6.9&#x0025;. Among adults, age groups 15-49, 50-65 years and 65-plus years old accounted for 20.2&#x0025;, 12.2&#x0025;, and 42.9&#x0025; respectively.</p>
+<p>Overall, 152.8 deaths (35.0&#x0025;) were attributed to communicable diseases, 138.5 deaths (31.8&#x0025;) to chronic non-communicable diseases, and 28.3 deaths (6.5&#x0025;) to neonatal causes [<xref ref-type="table" rid="t0001">Table 1</xref>]. Tuberculosis (TB) and acute respiratory tract infections (ARTI) including pneumonia were frequent communicable causes of death, contributing 12.5&#x0025; and 10.4&#x0025; of overall mortality respectively. Neoplasms and diseases of the circulatory system were major chronic non-communicable causes, contributing 9.6&#x0025; and 7.2&#x0025; of the deaths respectively. Neonatal pneumonia (4.0&#x0025;), and external causes (9.3&#x0025;) were further important components of overall mortality.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>InterVA-4 based cause of death by sex in KA-HDSS Ethiopia, 2010-2011</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"><bold>Cause of Death</bold></th>
+<th align="left"><bold>WHO VA code</bold></th>
+<th align="left">Female N (&#x0025;)</th>
+<th align="left">Male N(&#x0025;)</th>
+<th align="left">Total N(&#x0025;)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><bold>I. Communicable diseases</bold></td>
+<td align="left"></td>
+<td align="char" char="."><bold>75.4(38.5)</bold></td>
+<td align="char" char="."><bold>77.4(32.2)</bold></td>
+<td align="char" char="."><bold>152.8(35.0)</bold></td>
+</tr>
+<tr>
+<td align="left">Tuberculosis</td>
+<td align="left">VA-01.09</td>
+<td align="char" char=".">25.9(13.2)</td>
+<td align="char" char=".">28.7(12.0)</td>
+<td align="char" char=".">54.6(12.5)</td>
+</tr>
+<tr>
+<td align="left">ARTI including pneumonia</td>
+<td align="left">VA-01.02</td>
+<td align="char" char=".">21.9(11.2)</td>
+<td align="char" char=".">23.4(9.7)</td>
+<td align="char" char=".">45.3(10.4)</td>
+</tr>
+<tr>
+<td align="left">HIV/AIDS related</td>
+<td align="left">VA-01.03</td>
+<td align="char" char=".">8.8(4.5)</td>
+<td align="char" char=".">7.8(3.2)</td>
+<td align="char" char=".">16.6(3.8)</td>
+</tr>
+<tr>
+<td align="left">Malaria</td>
+<td align="left">VA-01.05</td>
+<td align="char" char=".">6.0(3.1)</td>
+<td align="char" char=".">5.9(2.5)</td>
+<td align="char" char=".">11.9(2.7)</td>
+</tr>
+<tr>
+<td align="left">Diarrhoeal diseases</td>
+<td align="left">VA-01.04</td>
+<td align="char" char=".">5.8(2.9)</td>
+<td align="char" char=".">3.3(1.4)</td>
+<td align="char" char=".">9.0(2.1)</td>
+</tr>
+<tr>
+<td align="left">Others (meningitis, sepsis, measles)</td>
+<td align="left">Other VA-01</td>
+<td align="char" char=".">7.0(3.6)</td>
+<td align="char" char=".">8.3(3.4)</td>
+<td align="char" char=".">15.4(3.5)</td>
+</tr>
+<tr>
+<td align="left"><bold>II. Non Communicable diseases:</bold></td>
+<td align="left"></td>
+<td align="char" char="."><bold>61.5(31.4)</bold></td>
+<td align="char" char="."><bold>81.8(34.1)</bold></td>
+<td align="char" char="."><bold>143.4(32.9)</bold></td>
+</tr>
+<tr>
+<td align="left"><bold>Neoplasms</bold></td>
+<td align="left"></td>
+<td align="char" char="."><bold>20.4(10.4)</bold></td>
+<td align="char" char="."><bold>21.6(9.0)</bold></td>
+<td align="char" char="."><bold>41.9(9.6)</bold></td>
+</tr>
+<tr>
+<td align="left">Respiratory neoplasms</td>
+<td align="left">VA-02.03</td>
+<td align="char" char=".">6.2(3.1)</td>
+<td align="char" char=".">9.8(4.1)</td>
+<td align="char" char=".">16.0(2.6)</td>
+</tr>
+<tr>
+<td align="left">Other neoplasms</td>
+<td align="left">VA-02.99</td>
+<td align="char" char=".">4.7(2.4)</td>
+<td align="char" char=".">5.8(2.4)</td>
+<td align="char" char=".">10.5(2.4)</td>
+</tr>
+<tr>
+<td align="left">Digestive neoplasms</td>
+<td align="left">VA-02.02</td>
+<td align="char" char=".">6.9(3.5)</td>
+<td align="char" char=".">4.4(1.8)</td>
+<td align="char" char=".">11.3(2.6)</td>
+</tr>
+<tr>
+<td align="left">Reproductive neoplasms</td>
+<td align="left">VA-02.05, 06</td>
+<td align="char" char=".">2.6(1.3)</td>
+<td align="char" char=".">1.6(0.7)</td>
+<td align="char" char=".">4.2(1.0)</td>
+</tr>
+<tr>
+<td align="left"><bold>Diseases of the circulatory system</bold></td>
+<td align="left"></td>
+<td align="char" char="."><bold>16(7.1)</bold></td>
+<td align="char" char="."><bold>24(9.0)</bold></td>
+<td align="char" char="."><bold>40(8.1)</bold></td>
+</tr>
+<tr>
+<td align="left">Stroke</td>
+<td align="left">VA-04.02</td>
+<td align="char" char=".">8.1(4.1)</td>
+<td align="char" char=".">8.8(3.6)</td>
+<td align="char" char=".">16.8(3.9)</td>
+</tr>
+<tr>
+<td align="left">Other cardiac disease</td>
+<td align="left">VA-04.99</td>
+<td align="char" char=".">4.1(2.1)</td>
+<td align="char" char=".">6.8(2.9)</td>
+<td align="char" char=".">10.9(2.5)</td>
+</tr>
+<tr>
+<td align="left">Acute cardiac disease</td>
+<td align="left">VA-04.01</td>
+<td align="char" char=".">0.9(0.4)</td>
+<td align="char" char=".">2.9(1.2)</td>
+<td align="char" char=".">3.7(0.9)</td>
+</tr>
+<tr>
+<td align="left">Gastrointestinal disorders</td>
+<td align="left">VA-06.01,02</td>
+<td align="char" char=".">4.2(2.1)</td>
+<td align="char" char=".">17.1(7.1)</td>
+<td align="char" char=".">21.2(4.9)</td>
+</tr>
+<tr>
+<td align="left">Diabetes mellitus</td>
+<td align="left">VA-03.03</td>
+<td align="char" char=".">2.7(1.4)</td>
+<td align="char" char=".">2.9(1.2)</td>
+<td align="char" char=".">5.6(1.3)</td>
+</tr>
+<tr>
+<td align="left">Mental disorders: Epilepsy</td>
+<td align="left">VA-08.01</td>
+<td align="char" char=".">3.9(2.0)</td>
+<td align="char" char=".">7.3(3.0)</td>
+<td align="char" char=".">11.2(2.6)</td>
+</tr>
+<tr>
+<td align="left">Respiratory disorders*</td>
+<td align="left">VA-05.01,02</td>
+<td align="char" char=".">6.6(3.4)</td>
+<td align="char" char=".">6.0(2.5)</td>
+<td align="char" char=".">12.6(2.9)</td>
+</tr>
+<tr>
+<td align="left">Renal disorders: Renal failure</td>
+<td align="left">VA-07.01</td>
+<td align="char" char=".">2.5(1.3)</td>
+<td align="char" char=".">2.1(0.9)</td>
+<td align="char" char=".">4.5(1.0)</td>
+</tr>
+<tr>
+<td align="left">Other and unspecified NCD</td>
+<td align="left">VA-98</td>
+<td align="char" char=".">3.4(1.7)</td>
+<td align="char" char=".">1.5(0.6)</td>
+<td align="char" char=".">4.9(1.1)</td>
+</tr>
+<tr>
+<td align="left"><bold>III. Neonatal causes of death</bold></td>
+<td align="left"></td>
+<td align="char" char="."><bold>9.6(4.9)</bold></td>
+<td align="char" char="."><bold>18.7(7.8)</bold></td>
+<td align="char" char="."><bold>28.3(6.5)</bold></td>
+</tr>
+<tr>
+<td align="left">Neonatal pneumonia</td>
+<td align="left">VA-10.03</td>
+<td align="char" char=".">7.0(3.6)</td>
+<td align="char" char=".">10.5(4.4)</td>
+<td align="char" char=".">17.5(4.0)</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Other neonatal</td>
+<td align="left">Other VA-10</td>
+<td align="char" char=".">2.6(1.3)</td>
+<td align="char" char=".">8.2(3.4)</td>
+<td align="char" char=".">10.8(2.5)</td>
+</tr>
+<tr>
+<td align="left"><bold>IV. External causes of death</bold></td>
+<td align="left"></td>
+<td align="char" char="."><bold>14.5(7.4)</bold></td>
+<td align="char" char="."><bold>26.1(10.9)</bold></td>
+<td align="char" char="."><bold>40.6(9.3)</bold></td>
+</tr>
+<tr>
+<td align="left">Accidental fall, drowning</td>
+<td align="left">VA-12.03-04</td>
+<td align="char" char=".">3.8(1.9)</td>
+<td align="char" char=".">8.5(3.5)</td>
+<td align="char" char=".">12.3(2.8)</td>
+</tr>
+<tr>
+<td align="left">Self-harm, assault</td>
+<td align="left">VA-12.08-09</td>
+<td align="char" char=".">2.7(1.4)</td>
+<td align="char" char=".">9.0(3.8)</td>
+<td align="char" char=".">11.7(2.7)</td>
+</tr>
+<tr>
+<td align="left">Road traffic accident</td>
+<td align="left">VA-12.01</td>
+<td align="char" char=".">2.0(1.0)</td>
+<td align="char" char=".">4.5(1.9)</td>
+<td align="char" char=".">6.5(1.5)</td>
+</tr>
+<tr>
+<td align="left">Others &#x0026; unspecified</td>
+<td align="left">Other VA-12</td>
+<td align="char" char=".">6.0(3.1)</td>
+<td align="char" char=".">4.1(1.7)</td>
+<td align="char" char=".">10.1(2.3)</td>
+</tr>
+<tr>
+<td align="left"><bold>V. Malnutrition</bold></td>
+<td align="left"><bold>VA-03.01-02</bold></td>
+<td align="char" char="."><bold>4.9(2.5)</bold></td>
+<td align="char" char="."><bold>5.0(2.1)</bold></td>
+<td align="char" char="."><bold>10.0(2.3)</bold></td>
+</tr>
+<tr>
+<td align="left"><bold>VI. Maternal Causes</bold></td>
+<td align="left"><bold>VA-09</bold></td>
+<td align="char" char="."><bold>2.4(1.2)</bold></td>
+<td align="char" char="."><bold>-</bold></td>
+<td align="char" char="."><bold>2.4(0.6)</bold></td>
+</tr>
+<tr>
+<td align="left"><bold>VII. Indeterminate</bold></td>
+<td align="left"><bold>VA-99</bold></td>
+<td align="char" char="."><bold>32.6(16.6)</bold></td>
+<td align="char" char="."><bold>35.9(15.0)</bold></td>
+<td align="char" char="."><bold>68.5(15.7)</bold></td>
+</tr>
+<tr>
+<td align="left"><bold>Total</bold></td>
+<td align="left"></td>
+<td align="char" char="."><bold>196(100.0)</bold></td>
+<td align="char" char="."><bold>240(100.0)</bold></td>
+<td align="char" char="."><bold>436(100.0)</bold></td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>*</label><p>Chronic obstructive pulmonary disease, Asthma</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Chronic non-communicable diseases and communicable diseases caused comparable proportions of deaths in both sexes. External and neonatal causes, in contrast, were more frequent in males. A large proportion of neonatal deaths (61.7&#x0025;) was attributed to neonatal pneumonia [<xref ref-type="table" rid="t0002">Table 2</xref>]. ARTI including pneumonia was the leading cause of death in infants and children, accounting for 63.3&#x0025; and 31.8&#x0025;, respectively. Accidents caused 41.4&#x0025; of the deaths to 5-14 years old children. Tuberculosis was the leading cause of death in 15-49 years, 50-64 years and 65&#x002B; years old adults; accounting for 19.4&#x0025;, 25.5&#x0025; and 14.1&#x0025; respectively.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Leading InterVA-4 based causes of death by age group, KA-HDSS Ethiopia, 2010 &#x2013; 2011</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"><bold>Neonates (&#x003D;30)</bold></td>
+<td align="left">N (&#x0025;)</td>
+</tr>
+<tr>
+<td align="left">Neonatal Pneumonia</td>
+<td align="char" char=".">17.5(58.3)</td>
+</tr>
+<tr>
+<td align="left">Unspecified neonatal COD</td>
+<td align="char" char=".">5.5(18.3)</td>
+</tr>
+<tr>
+<td align="left">Birth asphyxia</td>
+<td align="char" char=".">2.9(9.6)</td>
+</tr>
+<tr>
+<td align="left"><bold>Infants (n&#x003D;25)</bold></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">ARTI including pneumonia</td>
+<td align="char" char=".">18.0(72.0)</td>
+</tr>
+<tr>
+<td align="left">Indeterminate</td>
+<td align="char" char=".">2.7(10.8)</td>
+</tr>
+<tr>
+<td align="left">HIV/AIDS related</td>
+<td align="char" char=".">1.9(7.6)</td>
+</tr>
+<tr>
+<td align="left"><bold>1-4 years (n&#x003D;23)</bold></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Indeterminate</td>
+<td align="char" char=".">5.3(23.0)</td>
+</tr>
+<tr>
+<td align="left">ARTI including pneumonia</td>
+<td align="char" char=".">3.9(17.0)</td>
+</tr>
+<tr>
+<td align="left">HIV/AIDS related</td>
+<td align="char" char=".">2.9(12.6)</td>
+</tr>
+<tr>
+<td align="left"><bold>5-14 years (n&#x003D;30)</bold></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Indeterminate</td>
+<td align="char" char=".">6.0(20.0)</td>
+</tr>
+<tr>
+<td align="left">Accidental drowning</td>
+<td align="char" char=".">3.0(10.0)</td>
+</tr>
+<tr>
+<td align="left">Road traffic accident</td>
+<td align="char" char=".">2.5(8.3)</td>
+</tr>
+<tr>
+<td align="left"><bold>15-49 years (n&#x003D;88)</bold></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Tuberculosis</td>
+<td align="char" char=".">17.5(19.9)</td>
+</tr>
+<tr>
+<td align="left">Indeterminate</td>
+<td align="char" char=".">7.7(8.8)</td>
+</tr>
+<tr>
+<td align="left">Acute abdomen</td>
+<td align="char" char=".">5.0(5.7)</td>
+</tr>
+<tr>
+<td align="left"><bold>50-64 years(n&#x003D;53)</bold></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Tuberculosis</td>
+<td align="char" char=".">13.0(24.5)</td>
+</tr>
+<tr>
+<td align="left">Indeterminate</td>
+<td align="char" char=".">8.7(16.4)</td>
+</tr>
+<tr>
+<td align="left">HIV/AIDS related</td>
+<td align="char" char=".">4.1(7.7)</td>
+</tr>
+<tr>
+<td align="left"><bold>65-plus years (n&#x003D;187)</bold></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Indeterminate</td>
+<td align="char" char=".">37.4(20.0)</td>
+</tr>
+<tr>
+<td align="left">Tuberculosis</td>
+<td align="char" char=".">23.1(12.4)</td>
+</tr>
+<tr>
+<td align="left">ARTI including pneumonia</td>
+<td align="char" char=".">14.6(7.8)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0005">
+<title>Discussion</title>
+<p>In this rural community, where reliable sources of causes of death data are absent, the InterVA model generated plausible estimate of the major public health problems. Moreover, InterVA yields causes of death which is completely internally consistent, allowing comparisons of data from different countries. It is also less labour intensive as compared to physician review. Despite its computational simplicity, it is certainly true that using any mathematical model for interpreting cause of death may not reflect the subjective subtleties of physician review, barring inconsistent physician reviews.</p>
+<p>The proportion of deaths attributed to chronic non-communicable causes in our study (32.9&#x0025;) was similar to the 34.5&#x0025; (cardiac diseases, other non-communicable diseases, diabetes) reported in a similar study from rural north western Ethiopia [<xref ref-type="bibr" rid="cit0014">14</xref>]. Comparable estimates were also reported from other studies in Ethiopia that used hospital records (31.0&#x0025;) and physician review (28.6&#x0025;) methods [<xref ref-type="bibr" rid="cit0015">15</xref>,<xref ref-type="bibr" rid="cit0016">16</xref>]. The preponderance of chronic non-communicable causes in the rural setting is likely to be explained by rapid socio-economic development and parallel large scale investments in healthcare [<xref ref-type="bibr" rid="cit0012">12</xref>,<xref ref-type="bibr" rid="cit0017">17</xref>]. According to the World Bank, the Ethiopian economy has experienced strong and broad based growth over the past decade, averaging 9.9&#x0025; per year in 2004/05 to 2011/12 compared to the East African average of 5.4 &#x0025; [<xref ref-type="bibr" rid="cit0018">18</xref>]. As a result, there is an increase in life expectancy [<xref ref-type="bibr" rid="cit0012">12</xref>], as well as exposure to risk factors for chronic non-communicable diseases [<xref ref-type="bibr" rid="cit0019">19</xref>]. A recent survey in rural south western Ethiopia showed that 80&#x0025; of the population surveyed had at least one risk factor for chronic non-communicable diseases [<xref ref-type="bibr" rid="cit0019">19</xref>]. Several studies from Ethiopia also showed that chronic non-communicable diseases are increasingly becoming more apparent health problems [<xref ref-type="bibr" rid="cit0019">19</xref>-<xref ref-type="bibr" rid="cit0021">21</xref>].</p>
+<p>The contribution of communicable causes to the overall deaths in our study (35.0&#x0025;) was lower than the 47.5&#x0025; (TB, HIV/AIDS, and other infectious disease) reported from north western Ethiopia [<xref ref-type="bibr" rid="cit0014">14</xref>] and much lower than the 58.0&#x0025; in Kenya [<xref ref-type="bibr" rid="cit0002">2</xref>]. Misganaw et al. also reported that mortality from communicable, maternal, neonatal and nutritional conditions have decreased from 68.0&#x0025; in 2002 to 41.0&#x0025; in 2010 [<xref ref-type="bibr" rid="cit0015">15</xref>]. Despite the variation in the estimates, both studies showed that the burden of communicable diseases in Ethiopia has declined. This could also be explained by the improvements in health and socio-economic status of the population. Primary health service coverage has nowadays reached 92&#x0025; [<xref ref-type="bibr" rid="cit0022">22</xref>]. The national health care program, which focuses on health promotion and prevention of common health problems also, is likely to have played a significant role [<xref ref-type="bibr" rid="cit0012">12</xref>]. Deaths from malaria have declined by 50&#x0025; between 2007/8 to 2011, child mortality rate by 28.4&#x0025;, during 2005 to 2010, and HIV/AIDS prevalence amongst the adults has dropped to 1.5&#x0025; in 2010/11 [<xref ref-type="bibr" rid="cit0012">12</xref>].</p>
+<p>In our study, TB and ARTI including pneumonia were frequently diagnosed communicable causes of death. TB was also identified as the leading communicable CoD in other similar studies, but the estimates attributed to TB were higher than in our findings (12.5&#x0025;); 36&#x0025; in Ethiopia and 31&#x0025; in Nairobi, Kenya [<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0014">14</xref>]. A lower prevalence of TB than the national estimate was also reported in a recent survey in the region where our study was conducted [<xref ref-type="bibr" rid="cit0023">23</xref>]. Studies from Ethiopia reported comparable mortality estimates attributed to ARTI including pneumonia [<xref ref-type="bibr" rid="cit0015">15</xref>,<xref ref-type="bibr" rid="cit0016">16</xref>]. The proportion of deaths attributed to HIV/AIDS in our study (3.8&#x0025;) was much lower than findings from other studies in Ethiopia (7.6&#x0025;), Nairobi (17.0&#x0025;) and Kilifi (12.4&#x0025;) in Kenya [<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0010">10</xref>,<xref ref-type="bibr" rid="cit0014">14</xref>]. Despite, the geographic variation in the prevalence of HIV/AIDS, in three of these studies, the level of HIV was set to be &#x201C;high&#x201D; in the model which might have affected the estimates.</p>
+<p>Diseases arising during the neonatal period were important causes of death next to the two leading groups of CoD. This was comparable to findings from rural south Ethiopia, where 6.5 of total deaths were attributed to neonatal causes/premature deaths [<xref ref-type="bibr" rid="cit0015">15</xref>]. In our finding, neonatal pneumonia was the major killer among neonates, causing over half of all deaths during the neonatal period. Generally, pneumonia is the major cause of neonatal deaths in developing countries [<xref ref-type="bibr" rid="cit0024">24</xref>].</p>
+<p>The model also estimated deaths from accidents/injuries consistent to findings from Ethiopia (9.6&#x0025;), Kenya (8.8&#x0025;) and the global WHO estimate (9&#x0025;) [<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0014">14</xref>,<xref ref-type="bibr" rid="cit0025">25</xref>]. In our study, deaths from accidents and injuries were more prevalent in males; and 5-14 years old children were more affected than other age groups. This was consistent with findings from Uganda and a WHO global report on injuries [<xref ref-type="bibr" rid="cit0025">25</xref>]. The sex difference in burden of deaths from accidents/injuries is explained by variation in the roles men have in most societies. Males often engage in more hazardous and risky jobs than females [<xref ref-type="bibr" rid="cit0025">25</xref>]. Children are also more vulnerable to accidents/injuries as they are less able to predict and prevent accidents than adults [<xref ref-type="bibr" rid="cit0025">25</xref>].</p>
+<p>This study used standardized data collection tools and trained fulltime data collectors Moreover, the VA data analysed in this study were collected as part of the routine follow-up of the KA-HDSS, which would have minimized recall bias. However, this study will have limitations inherent to limitations of the VA process.</p>
+</sec>
+<sec id="s0006">
+<title>Conclusion</title>
+<p>In general, the major public health problems identified by the InterVA model were comparable to the expected local burden of diseases. Communicable diseases and chronic non-communicable diseases caused similar proportions of deaths. Neoplasms and diseases of the circulatory system were the major chronic non-communicable causes. Tuberculosis and acute respiratory infections were the leading specific causes of death. In countries where death certification is non-existent, the InterVA tool is feasible for generating cause of death data that would be satisfactory to guide public health interventions. We encourage validation studies, in local settings, so that the InterVA can be integrated into the national health surveys to yield nationwide cause of death data.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>The authors are grateful to Centers for Disease Control and Prevention (CDC), Ethiopian Public Health Association (EPHA), Mekelle University and INDEPTH Network for their support to the study. We are also grateful to Professor Peter Byass who gave training on application of this InterVA model to the surveillance team members. We are also thankful to field workers of the KA-HDSS and respondents who participated in the study.</p>
+<sec id="s0007">
+<title>Disclaimer</title>
+<p>This surveillance is sponsored by the US Centers for Disease Control and Prevention (CDC), in accordance with the EPHA-CDC Cooperative Agreement No.5U22/PS022179&#x005F;10 and Mekelle University. However, contents of this publication are solely the responsibility of the authors and do not necessarily represent the official views of funding organizations.</p>
+</sec>
+</ack>
+<ref-list id="reference">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vergnano</surname> <given-names>S</given-names></string-name>, <string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Osrin</surname> <given-names>D</given-names></string-name>, <string-name><surname>Kazembe</surname> <given-names>PN</given-names></string-name>, <string-name><surname>Mwansambo</surname> <given-names>C</given-names></string-name>, <string-name><surname>Manandhar</surname> <given-names>DS</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Adaptation of a probabilistic method (InterVA) of verbal autopsy to improve the interpretation of cause of stillbirth and neonatal death in Malawi, Nepal, and Zimbabwe</article-title>. <source>Popul Health Metr</source> <year>2011</year>; <volume>9</volume>, <fpage>48</fpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Oti</surname> <given-names>S</given-names></string-name>, <string-name><surname>Kyobutungi</surname> <given-names>C.</given-names></string-name></person-group> <article-title>Verbal autopsy interpretation: a comparative analysis of the InterVA model versus physician review in determining causes of death in the Nairobi DSS</article-title>. <source>Popul Health Metr</source> <year>2010</year>; <volume>8</volume>, <fpage>21</fpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P.</given-names></string-name></person-group> <article-title>Person, place and time&#x2014;but who, where, and when?</article-title> <source>Scand J Public Health</source> <year>2001</year>; <volume>29</volume>, <fpage>84</fpage>&#x2013;<lpage>86</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>King</surname> <given-names>G</given-names></string-name>, <string-name><surname>Ying Lu</surname> <given-names>Y.</given-names></string-name></person-group> <article-title>Verbal Autopsy Methods with Multiple Causes of Death</article-title>. <source>Statistical science</source> <year>2008</year>; <volume>23</volume>, <fpage>78</fpage>&#x2013;<lpage>91</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Setel</surname> <given-names>PW</given-names></string-name>, <string-name><surname>Sankoh</surname> <given-names>O</given-names></string-name>, <string-name><surname>Rao</surname> <given-names>C</given-names></string-name>, <string-name><surname>Velkoff</surname> <given-names>VA</given-names></string-name>, <string-name><surname>Mathers</surname> <given-names>C</given-names></string-name>, <string-name><surname>Gonguan</surname> <given-names>Y</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Sample registration of vital events with verbal autopsy: a renewed commitment to measuring and monitoring vital statistics</article-title>. <source>Bull World Health Organ</source> <year>2005</year>; <volume>83</volume>, <fpage>611</fpage>-<lpage>617</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>King</surname> <given-names>G</given-names></string-name>, <string-name><surname>Lu</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Shibuya</surname> <given-names>K.</given-names></string-name></person-group> <article-title>Designing verbal autopsy studies</article-title>. <source>Popul Health Metr</source> <year>2010</year>; <volume>8</volume>, <fpage>19</fpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P</given-names></string-name>, <string-name><surname>Chandramohan</surname> <given-names>D</given-names></string-name>, <string-name><surname>Clark</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>D&#x0027;Ambruoso</surname> <given-names>L</given-names></string-name>, <string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Graham</surname> <given-names>WJ</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Strengthening standardized interpretation of verbal autopsy data: the new InterVA-4 tool</article-title>. <source>Glob Health Action</source> <year>2012</year>; <volume>5</volume>, <fpage>19281</fpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="book"><collab>World Health Organization</collab>. <chapter-title>Verbal autopsy standards: the 2012 WHO verbal autopsy instrument</chapter-title>. <publisher-loc>Geneva</publisher-loc>: <publisher-name>World Health Organization</publisher-name> [Available from: <ext-link ext-link-type="uri" xlink:href="http://www.who.int/healthinfo/statistics/WHO&#x005F;VA&#x005F; 2012&#x005F;RC1&#x005F;Instrument.pdf">http://www.who.int/healthinfo/statistics/WHO&#x005F;VA&#x005F; 2012&#x005F;RC1&#x005F;Instrument.pdf</ext-link>] [<comment>cited 28 November</comment> <year>2013</year>].</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="web"><collab>SAVVY</collab>. <article-title>Sample Vital Registration with Verbal Autopsy</article-title> [Available at: <ext-link ext-link-type="uri" xlink:href="http://www.cpc.unc.edu/measure/tools/monitoring-evaluation-systems/savvy">http://www.cpc.unc.edu/measure/tools/monitoring-evaluation-systems/savvy</ext-link>] [<comment>cited 28 November</comment> <year>2013</year>].</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bauni</surname> <given-names>E</given-names></string-name>, <string-name><surname>Ndila</surname> <given-names>C</given-names></string-name>, <string-name><surname>Mochamah</surname> <given-names>G</given-names></string-name>, <string-name><surname>Nyutu</surname> <given-names>G</given-names></string-name>, <string-name><surname>Matata</surname> <given-names>L</given-names></string-name>, <string-name><surname>Ondieki</surname> <given-names>C</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Validating physician-certified verbal autopsy and probabilistic modeling (InterVA) approaches to verbal autopsy interpretation using hospital causes of adult deaths</article-title>. <source>Popul Health Metr</source> <year>2011</year>; <volume>9</volume>, <fpage>49</fpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fantahun</surname> <given-names>M</given-names></string-name>, <string-name><surname>Fottrell</surname> <given-names>E</given-names></string-name>, <string-name><surname>Berhane</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Wall</surname> <given-names>S</given-names></string-name>, <string-name><surname>Hogberg</surname> <given-names>U</given-names></string-name>, <string-name><surname>Byass</surname> <given-names>P.</given-names></string-name></person-group> <article-title>Assessing a new approach to verbal autopsy interpretation in a rural Ethiopian community: the InterVA model</article-title>. <source>Bull World Health Organ</source> <year>2006</year>; <volume>84</volume>, <fpage>204</fpage>-<lpage>210</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="web"><collab>Federal Democratic Republic of Ethiopia</collab>. <chapter-title>Ministry of Finance and Economic Development (2012) MDGs Report 2012 Addis Ababa, Ethiopia</chapter-title> [available from: <ext-link ext-link-type="uri" xlink:href="http://www.mofed.gov.et/English/Resources/Documents/Ethiopia&#x005F;MDG&#x005F;Report&#x005F;2012.pdf">http://www.mofed.gov.et/English/Resources/Documents/Ethiopia&#x005F;MDG&#x005F;Report&#x005F;2012.pdf</ext-link>] [<comment>cited 17 December</comment> <year>2013</year>].</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="book"><collab>Central Statistical Agency [Ethiopia] and ICF International: Ethiopia demographic and health survey 2011</collab>. <publisher-loc>Addis Ababa, Ethiopia and Calverton, Maryland, USA</publisher-loc>: <publisher-name>Central Statistical Agency and ICF International</publisher-name>; <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tadesse</surname> <given-names>S.</given-names></string-name></person-group> <article-title>Validating the InterVA Model to Estimate the Burden of Mortality from Verbal Autopsy Data: A Population-Based Cross-Sectional Study</article-title>. <source>PLoS ONE</source> <year>2013</year>; <volume>8</volume>, <fpage>9</fpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Misganaw</surname> <given-names>A</given-names></string-name>, <string-name><surname>Haile Mariam</surname> <given-names>D</given-names></string-name>, <string-name><surname>Araya</surname> <given-names>T</given-names></string-name>, <string-name><surname>Ayele</surname> <given-names>K.</given-names></string-name></person-group> <article-title>Patterns of mortality in public and private hospitals of Addis Ababa. Ethiopia</article-title>. <source>BMC Public Health</source> <year>2012</year>; <volume>12</volume>, <fpage>2458</fpage>&#x2013;<lpage>12</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Weldearegawi</surname> <given-names>B</given-names></string-name>, <string-name><surname>Ashebir</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Gebeye</surname> <given-names>E</given-names></string-name>, <string-name><surname>Gebregziabiher</surname> <given-names>T</given-names></string-name>, <string-name><surname>Yohannes</surname> <given-names>M</given-names></string-name>, <string-name><surname>Mussa</surname> <given-names>S</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Emerging chronic non-communicable diseases in rural communities of Northern Ethiopia: evidence using population-based verbal autopsy method in Kilite Awlaelo surveillance site</article-title>. <source>Health Policy and Plann</source> <year>2013</year>; <volume>10</volume>, <fpage>1</fpage>&#x2013;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="book"><collab>Federal Democratic Republic of Ethiopia, Ministry of Health</collab>. <source>Health Sector Development Program IV</source>. <publisher-loc>Addis Ababa, Ethiopia</publisher-loc>. <year>2010</year>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="web"><collab>World Bank</collab>. <article-title>Global Indicators</article-title> <year>2013</year>. [Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://data.worldbank.org/topic/health">http://data.worldbank.org/topic/health</ext-link></comment>] <comment>[cited 24 June 2013]</comment>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Alemseged</surname> <given-names>F</given-names></string-name>, <string-name><surname>Haileamlak</surname> <given-names>A</given-names></string-name>, <string-name><surname>Tegegn</surname> <given-names>A</given-names></string-name>, <string-name><surname>Tessema</surname> <given-names>F</given-names></string-name>, <string-name><surname>Woldemichael</surname> <given-names>K</given-names></string-name>, <string-name><surname>Asefa</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Risk factors for chronic non-communicable diseases at Gilgel gibe field research center, southwest Ethiopia: population based study</article-title>. <source>Ethiop J Health Sci</source> <year>2012</year>; <volume>22</volume>(Special Issue).</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Prevett</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Chronic non-communicable diseases in Ethiopia a hidden burden</article-title>. <source>Ethiop J Health Sci</source> <year>2012</year>; <volume>22</volume>, <fpage>2</fpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mamo</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Seid</surname> <given-names>E</given-names></string-name>, <string-name><surname>Adams</surname> <given-names>SS</given-names></string-name>, <string-name><surname>Gardiner</surname> <given-names>A</given-names></string-name>, <string-name><surname>Parry</surname> <given-names>E.</given-names></string-name></person-group> <article-title>A primary healthcare approach to the management of chronic disease in Ethiopia: an example for other countries</article-title>. <source>Clinical Medicine</source> <year>2007</year>; <volume>7</volume>, <fpage>3</fpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="book"><collab>Federal Democratic Republic of Ethiopia, Ministry of Health</collab>. <chapter-title>Health and health related indicators</chapter-title>. <publisher-loc>Addis Ababa, Ethiopia</publisher-loc>. <year>2011</year>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Berhe</surname> <given-names>G</given-names></string-name>, <string-name><surname>Enqueselassie</surname> <given-names>F</given-names></string-name>, <string-name><surname>Hailu</surname> <given-names>E</given-names></string-name>, <string-name><surname>Mekonnen</surname> <given-names>W</given-names></string-name>, <string-name><surname>Teklu</surname> <given-names>T</given-names></string-name>, <string-name><surname>Gebretsadik</surname> <given-names>A</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Population-based prevalence survey of tuberculosis in the Tigray region of Ethiopia</article-title>. <source>BMC Infectious Diseases</source> <year>2013</year>; <volume>13</volume>, <fpage>448</fpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="web"><collab>World Health Organization</collab>. <article-title>Children: Reducing child Mortality 2013</article-title>. [Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://www.who.int/mediacentre/factsheets/fs178/en/">http://www.who.int/mediacentre/factsheets/fs178/en/</ext-link></comment>] [<comment>Cited on 18 December</comment> <year>2013</year>].</mixed-citation></ref>
+<ref id="cit0025"><label>25.</label><mixed-citation publication-type="web"><collab>World Health Organization, UNICEF</collab>. <article-title>World report on child injury prevention 2008</article-title>. [Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://whqlibdoc.who.int/publications/2008/9789241563574&#x005F;eng.pdf">http://whqlibdoc.who.int/publications/2008/9789241563574&#x005F;eng.pdf</ext-link></comment>] [<comment>Cited on 18 December</comment> <year>2013</year>].</mixed-citation></ref>
+</ref-list>
+<glossary>
+<title>Abbreviations</title>
+<def-list id="DL1">
+<def-item>
+<term>ARTI:</term>
+<def>
+<p>Acute respiratory tract infections</p>
+</def>
+</def-item>
+<def-item>
+<term>CoD:</term>
+<def>
+<p>causes of death</p>
+</def>
+</def-item>
+<def-item>
+<term>CSMF:</term>
+<def>
+<p>cause specific mortality fraction</p>
+</def>
+</def-item>
+<def-item>
+<term>KA-HDSS:</term>
+<def>
+<p>Kilite Awlaelo Health and Demographic Surveillance Site</p>
+</def>
+</def-item>
+<def-item>
+<term>TB:</term>
+<def>
+<p>tuberculosis</p>
+</def>
+</def-item>
+<def-item>
+<term>VA:</term>
+<def>
+<p>verbal autopsy</p>
+</def>
+</def-item>
+</def-list>
+</glossary>
+</back>
+</article>

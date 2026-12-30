@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">19769-74354-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>No association between cold temperatures and deaths from cardiovascular and cerebrovascular diseases in Astana, Kazakhstan &#x2013; the second coldest capital in the world</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Grjibovski</surname>
+<given-names initials="A.M.">Andrej M</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Nurgaliyeva</surname>
+<given-names initials="N.">Nassikhat</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Kosbayeva</surname>
+<given-names initials="A.">Aliya</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Menne</surname>
+<given-names initials="B.">Bettina</given-names>
+</name>
+<xref ref-type="aff" rid="aff0005"/>
+</contrib>
+<aff id="aff0001">1. Department of International Public Health, Norwegian Institute of Public Health, Oslo, Norway</aff>
+<aff id="aff0002">2. International School of Public Health, Northern State Medical University, Arkhangelsk, Russia</aff>
+<aff id="aff0003">3. Medical University of Astana, Astana, Kazakhstan</aff>
+<aff id="aff0004">4. WHO office in Kazakhstan, Astana, Kazakhstan</aff>
+<aff id="aff0005">5. WHO European Centre for Environment and Health, Bonn Office, Bonn, Germany</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding author: Prof. Andrej M Grjibovski, Department of International Public Health, Norwegian Institute of Public Health, Postbox 4404 Nydalen, 0403 Oslo, NORWAY, Phone: &#x002B;47 2107 8319 E-mail: <email>andrei.grjibovski@fhi.no</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background:</bold> Several European and North American studies have reported associations between cold temperatures and mortality from diseases of the circulatory system. However, the effects of cold vary between the settings warranting further research in other parts of the world.</p>
+<p><bold>Objectives:</bold> To study associations between temperature and mortality from selected diseases of circulatory system in Astana, Kazakhstan &#x2013; the second coldest capital in the world.</p>
+<p><bold>Methods:</bold> Daily counts of deaths from hypertensive diseases (ICD-10 codes: I10-I15), ischemic heart disease (I20-I25) and cerebrovascular diseases (I60-I69) among adults 18 years and older in Astana, Kazakhstan during cold periods (October-March) in 2000-2001 and 2006-2010, were collected from the City Registry Office. Associations between mortality and mean apparent temperature and minimum apparent temperature (average for lags 0-15) were studied using Poisson regression controlling for barometric pressure (average for lags 0-3), wind speed and effects of month, year, weekends and holidays. Analyses were repeated using mean and minimum temperatures.</p>
+<p><bold>Results:</bold> Altogether, there were 320, 4468 and 2364 deaths from hypertensive disorders, ischemic heart disease and cerebrovascular diseases, respectively. No significant associations between either mean, mean apparent, minimum or minimum apparent temperatures were found for any of the studied outcomes.</p>
+<p><bold>Conclusions:</bold> Contrary to the European findings we did not find inverse associations between apparent temperatures and mortality from cardiovascular or cerebrovascular causes. Factors behind the lack of association may be similar to those in urban settings in Siberia, i.e. centrally-heated houses and culture of using massive winter cloths outdoors. Further research on sensitivity of population in Kazakhstan to climatic factors and its adaptive capacity is warranted.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>Cold</kwd>
+<kwd>apparent temperature</kwd>
+<kwd>mortality</kwd>
+<kwd>hypertensive disorders</kwd>
+<kwd>coronary heart disease</kwd>
+<kwd>cerebrovascular diseases</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="3"/>
+<page-count count="8"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Deleterious effects of exposure to cold on human health are well-recognized (<xref ref-type="bibr" rid="cit0001">1</xref>). Inverse associations between air temperature and both overall and cause-specific mortality including cardiovascular, cerebrovascular and respiratory causes have been observed in many European cities (<xref ref-type="bibr" rid="cit0002">2</xref>). However, the effect of cold on cardiovascular mortality varies between settings (<xref ref-type="bibr" rid="cit0002">2</xref>) warranting replication of the findings in other parts of the world. We studied associations between cold and mortality from selected diseases of the circulatory system in the second coldest capital in the world &#x2013; Astana, Kazakhstan.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>Astana (population 709 thousand, 2010) has a humid continental climate with cold winters and hot summers with average temperatures of &#x2212;17.3 &#x00B0;C and 20.2 &#x00B0;C for January and July, respectively. Daily counts of deaths from hypertensive diseases (ICD-10 codes I10-I15), ischemic heart disease (ICD-10 codes I20-I25) and cerebrovascular diseases (ICD-10 codes I60-I69) among adults for periods from October through March 2000-2001 and 2006-2010, were obtained from the City Registry Office. Mean and minimum apparent temperatures were calculated as described in details elsewhere (<xref ref-type="bibr" rid="cit0002">2</xref>) using the data on mean and minimum daily temperatures and humidity from the Kazakhstani Hydrometerological Service (Kazhydromet). Apparent temperatures represent discomfort indices and are more appropriate for studies on the effects of cold since they combine the effect of temperature and humidity. However, we repeated all analyses using mean and minimum daily temperatures. Data on barometric pressure and wind speed were also obtained from Kazhydromet.</p>
+<p>First, a curvilinear relationship between temperature and outcomes was modeled by fitting cubic splines with knots spaced every 5&#x00B0;C followed by fitting hockey-stick models to assess threshold values for temperature (<xref ref-type="bibr" rid="cit0002">2</xref>). These analyses revealed that the relationships between the temperature and all the outcomes were linear across the whole temperature spectrum. Associations between temperatures and daily counts of deaths were quantified using first order autoregressive Poisson regression. Given that the effect of cold and barometric pressure can be delayed, average values for lags 0-15 days for temperature and for lags 0-3 days for barometric pressure were used as in (<xref ref-type="bibr" rid="cit0002">2</xref>). Months, years and holidays were included in the models as dichotomous variables while wind speed and barometric pressure were used as continuous variables.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>Median values for mean and minimum apparent temperatures for the studied period were -7.7&#x00B0;C and -10.3&#x00B0;C, respectively. No significant associations between daily death counts and either mean or minimum apparent temperatures for any of the studied outcomes were observed (<xref ref-type="table" rid="t0001">Table 1</xref>). Additional analyses using mean and minimum temperatures yielded similar results.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Associations between daily counts of death from selected causes and mean and minimum apparent temperatures (average of lags 0-15 days).</title></caption>
+<table>
+<thead>
+<tr>
+<th rowspan="3" align="center">Cause of death</th>
+<th rowspan="3" align="center">Gender</th>
+<th rowspan="3" align="center">Number of deaths</th>
+<th rowspan="3" align="center">Temperature</th>
+<th colspan="3" align="center">Changes in daily mortality per 1&#x00B0;C</th>
+</tr>
+<tr>
+<th align="center">&#x0025;</th>
+<th colspan="2" align="center">95&#x0025; Confidence Intervals</th>
+</tr>
+<tr>
+<th align="center">Change&#x002A;</th>
+<th align="center">Lower limit</th>
+<th align="center">Upper limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="6" align="left">Hypertensive disorders (IDC10 codes: I10-I15)</td>
+<td rowspan="2" align="center">Men</td>
+<td rowspan="2" align="center">188</td>
+<td align="left">Mean apparent T</td>
+<td align="center">-3.4</td>
+<td align="center">-10.7</td>
+<td align="center">3.9</td>
+</tr>
+<tr>
+<td align="left">Minimum apparent T</td>
+<td align="center">-4.4</td>
+<td align="center">-13.1</td>
+<td align="center">4.2</td>
+</tr>
+<tr>
+<td rowspan="2" align="center">Women</td>
+<td rowspan="2" align="center">132</td>
+<td align="left">Mean apparent T</td>
+<td align="center">2.0</td>
+<td align="center">-4.5</td>
+<td align="center">8.5</td>
+</tr>
+<tr>
+<td align="left">Minimum apparent T</td>
+<td align="center">-0.2</td>
+<td align="center">-8.0</td>
+<td align="center">7.6</td>
+</tr>
+<tr>
+<td rowspan="2" align="center">Both genders</td>
+<td rowspan="2" align="center">320</td>
+<td align="left">Mean apparent T</td>
+<td align="center">-0.2</td>
+<td align="center">-5.1</td>
+<td align="center">4.6</td>
+</tr>
+<tr>
+<td align="left">Minimum apparent T</td>
+<td align="center">-2.0</td>
+<td align="center">-7.7</td>
+<td align="center">3.7</td>
+</tr>
+<tr>
+<td rowspan="6" align="left">Ischaemic heart disease (IDC10 codes: I20-I25)</td>
+<td rowspan="2" align="center">Men</td>
+<td rowspan="2" align="center">2296</td>
+<td align="left">Mean apparent T</td>
+<td align="center">-0.4</td>
+<td align="center">-2.6</td>
+<td align="center">1.8</td>
+</tr>
+<tr>
+<td align="left">Minimum apparent T</td>
+<td align="center">-0.7</td>
+<td align="center">-3.2</td>
+<td align="center">1.8</td>
+</tr>
+<tr>
+<td rowspan="2" align="center">Women</td>
+<td rowspan="2" align="center">2172</td>
+<td align="left">Mean apparent T</td>
+<td align="center">0.3</td>
+<td align="center">-1.7</td>
+<td align="center">2.2</td>
+</tr>
+<tr>
+<td align="left">Minimum apparent T</td>
+<td align="center">0.2</td>
+<td align="center">-2.0</td>
+<td align="center">2.6</td>
+</tr>
+<tr>
+<td rowspan="2" align="center">Both genders</td>
+<td rowspan="2" align="center">4468</td>
+<td align="left">Mean apparent T</td>
+<td align="center">-0.1</td>
+<td align="center">-1.6</td>
+<td align="center">1.4</td>
+</tr>
+<tr>
+<td align="left">Minimum apparent T</td>
+<td align="center">-0.3</td>
+<td align="center">-2.0</td>
+<td align="center">1.5</td>
+</tr>
+<tr>
+<td rowspan="6" align="left">Cerebrovascular diseases (IDC10 codes: I60-I69)</td>
+<td rowspan="2" align="center">Men</td>
+<td rowspan="2" align="center">977</td>
+<td align="left">Mean apparent T</td>
+<td align="center">1.4</td>
+<td align="center">-2.2</td>
+<td align="center">5.0</td>
+</tr>
+<tr>
+<td align="left">Minimum apparent T</td>
+<td align="center">1.8</td>
+<td align="center">-2.4</td>
+<td align="center">6.0</td>
+</tr>
+<tr>
+<td rowspan="2" align="center">Women</td>
+<td rowspan="2" align="center">1388</td>
+<td align="left">Mean apparent T</td>
+<td align="center">0.9</td>
+<td align="center">-2.1</td>
+<td align="center">3.8</td>
+</tr>
+<tr>
+<td align="left">Minimum apparent T</td>
+<td align="center">0.3</td>
+<td align="center">-3.1</td>
+<td align="center">3.7</td>
+</tr>
+<tr>
+<td rowspan="2" align="center">Both genders</td>
+<td rowspan="2" align="center">2364</td>
+<td align="left">Mean apparent T</td>
+<td align="center">1.1</td>
+<td align="center">-1.3</td>
+<td align="center">3.4</td>
+</tr>
+<tr>
+<td align="left">Minimum apparent T</td>
+<td align="center">0.9</td>
+<td align="center">-1.7</td>
+<td align="center">3.6</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>&#x002A;</label><p>Adjusted for barometric pressure (average of lags 0-3 days), wind speed, month, year, holidays and weekends.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Our results suggest no association between the daily counts of deaths from hypertensive disorders, ischemic health disease or cerebrovascular diseases and temperature in Astana, Kazakhstan. These findings partly contradict the results obtained from 15 European cities (<xref ref-type="bibr" rid="cit0002">2</xref>), where cardiovascular, but not cerebrovascular mortality increased in parallel to decrease in minimum apparent temperature (<xref ref-type="bibr" rid="cit0002">2</xref>). Moreover, the effect of cold on mortality in Europe was less pronounced in cities with lower winter temperatures (<xref ref-type="bibr" rid="cit0002">2</xref>). Given that the median value for minimum apparent temperature in our study is -10.3&#x00B0;C while the corresponding temperature for the coldest city in the abovementioned study was -5.3&#x00B0;C, our results are not surprising and are further supported by evidence from Yakutsk, Russia &#x2013; the coldest town in the world &#x2013; where no effect of low temperatures on all-cause or cardiovascular mortality was found (<xref ref-type="bibr" rid="cit0003">3</xref>). This can be explained by the fact that Astana is a rapidly developing capital of the oil rich Republic of Kazakhstan, where adaptive capacities to harsh climatic conditions were in place traditionally with well established warning system, central heating arrangement with the indoor temperature kept between 20 and 24&#x00B0;C in most of the apartments and public transport infrastructure, combined with a culture of putting fur or feather cloths and hats when going outdoors. We do not recommend generalizing our results to much less affluent rural areas of Kazakhstan where the quality of housing is poorer and people are more disadvantaged than in the capital city.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusions</title>
+<p>No association between cold temperatures and mortality from hypertensive disorders, ischemic heart disease and cerebrovascular diseases was observed in Astana, Kazakhstan.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>This publication has been developed within the WHO/BMU project on protecting health from climate change in Europe, coordinated by Dr. Bettina Menne and Dr. Joanna Nurse, WHO Regional Office for Europe. We are grateful for the financial support received from Germany.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Keatinge</surname> <given-names>WR</given-names></string-name></person-group>. <article-title>Winter mortality and its causes</article-title>. <source>Int J Circumpolar Health</source>. <year>2002</year>; <volume>61</volume>: <fpage>292</fpage>-<lpage>99</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Analitis</surname> <given-names>A</given-names></string-name>, <string-name><surname>Katsouyanni</surname> <given-names>K</given-names></string-name>, <string-name><surname>Biggeri</surname> <given-names>A</given-names></string-name>, <string-name><surname>Baccini</surname> <given-names>M</given-names></string-name>, <string-name><surname>Forsberg</surname> <given-names>B</given-names></string-name>, <string-name><surname>Bisanti</surname> <given-names>L</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Effects of Cold Weather on Mortality: Results from 15 European Cities within the PHEWE Project</article-title>. <source>Am J Epidemiol</source>. <year>2008</year>; <volume>168</volume>:<fpage>1397</fpage>-<lpage>1408</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Donaldson</surname> <given-names>GC</given-names></string-name>, <string-name><surname>Ermakov</surname> <given-names>SP</given-names></string-name>, <string-name><surname>Komarov</surname> <given-names>YM</given-names></string-name>, <string-name><surname>McDonald</surname> <given-names>CP</given-names></string-name>, <string-name><surname>Keatinge</surname> <given-names>WR</given-names></string-name></person-group>. <article-title>Cold related mortalities and protection against cold in Yakutsk, eastern Siberia: observation and interview study</article-title>. <source>BMJ</source>. <year>1998</year>; <volume>317</volume>: <fpage>978</fpage>-<lpage>82</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

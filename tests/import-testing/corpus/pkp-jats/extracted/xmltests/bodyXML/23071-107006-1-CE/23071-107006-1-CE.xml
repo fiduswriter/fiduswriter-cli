@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">23071-107006-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Title</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract:</title>
+<p>The objective of this study was to assess communication at the bedside in the emergency room between residents and their patients in order to identify common communication gaps. We also intended to evaluate whether residents for whom English is a second language (ESL residents) communicate less effectively.</p>
+<p>A scorable checklist was developed in order to assess and identify communication gaps between the residents and their patients. Medical students observed the internal medicine and family medicine residents while they admitted patients to the medical service in the Emergency Room. Before this, medical students were trained for two weeks with a senior internist. The role of the medical student was not revealed; rather they were self-described as observers of the admission process. Over an 8 week period, 71 observations were made of 27 medicine residents. 71 patient intakes were observed, evaluating 27 residents. In 52.1&#x0025; of these interactions, the residents used medical acronyms when communicating with the patients. During 66.2&#x0025; of interactions, technical medical terms or expressions were used during the history taking and in only 27.6&#x0025; of those cases were the terms explained at least partially. Teach back technique was not observed in any of the interactions evaluated. Data was also analyzed based on whether the doctors were ESL residents or native English speakers. ESL residents tended to use significantly more technical language than the native English speakers, but the native English speakers tended to use more acronyms.</p>
+<p>How much patients understand of what their doctor says is called &#x201C;health literacy.&#x201D; Resident physicians often overestimate their patients&#x2019; health literacy, and this leads to communication gaps which have the potential to result in poorer health outcomes for the patients. The checklist developed for this pilot study assessed how well residents tailor their communication to their patients&#x2019; health literacy. Our assessment revealed much room for improvement. This checklist can be used as a tool to teach future residents how to better assess and take into consideration their patients&#x2019; health literacy level and as a result communicate with patients more effectively.</p>
+</abstract>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="9"/>
+<page-count count="9"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction:</title>
+<p>Health literacy has been a growing topic of interest in Medicine over the past 20 years. Health literacy is a measure of the degree to which individuals are able to process and understand basic health information and make appropriate health decisions (<xref ref-type="bibr" rid="cit0001">1</xref>). Studies have shown that low health literacy is a prevalent problem in the United States, affecting approximately 40&#x0025; of adults (<xref ref-type="bibr" rid="cit0002">2</xref>). Studies have shown that low health literacy often results in poorer outcomes for the patients, more frequent ED visits and hospital readmissions (<xref ref-type="bibr" rid="cit0004">4</xref>). Patient&#x2019;s with low health literacy are rarely forthcoming and tend to ask fewer questions to their provider, this along with the physician&#x2019;s use of complex medical terminology may seriously compromise the efficacy of the interaction. One study looking at the use of un-clarified medical Jargon with patients showed that in 81&#x0025; of encounters observed contained at least one un-clarified jargon term and that patient comprehension rates were generally low and inadequate (<xref ref-type="bibr" rid="cit0003">3</xref>). Other studies have shown that the use of un-clarified medical jargon causes there to be a wide communication gap between the patient and the provider. Several studies show that there exists a wide in doctor-patient understanding of common physiological terms and diseases (<xref ref-type="bibr" rid="cit0005">5</xref>,<xref ref-type="bibr" rid="cit0006">6</xref>).</p>
+<p>Most studies looking at Health literacy have assessed communication in the outpatient setting; very few studies have looked at communication between the patient and the provider during hospitalization. Studies have looked at the health literacy of adults presenting to an urban Emergency Department without taking into account whether or not the patients were later admitted to the hospital (<xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0008">8</xref>). Another study tried to elucidate the relationship between patient- provider communication and health literacy in the hospital setting by giving patients a survey 2 weeks after discharge. This study showed that patients with low health literacy when compared to those with higher health literacy skills reported that the physician did not explain the process of care well (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>Although low health literacy is the cause for wide communication gaps, miss understandings and medical complications health literacy skills are not taught an integral part of many medical school curriculum or residency trainings. A survey of community-based internal medicine residency programs showed that less than 50&#x0025; of the programs provided any kind of formal teaching on Health literacy. In the programs that did include such teaching 75&#x0025; of the time health literacy was taught primarily via didactics and in only 25&#x0025; of cases role playing was involved (<xref ref-type="bibr" rid="cit0009">9</xref>).</p>
+<p>In this study, we are interested in assessing patient-provider communication in the emergency department during the transition of care from the ED physician to the admitting resident medicine team in an urban emergency room. Our goal is to assess how well physicians are able to put into practice health literacy skills in this pressing environment. We were also interested in assessing whether physicians for whom English is their native language struggle less with this issue than physicians who graduated from foreign medical schools.</p>
+</sec>
+<sec id="s0002">
+<title>Methodology:</title>
+<p>First, the existing health literacy literature was reviewed to compile a checklist of items that would assess how well Internal Medicine and Family Medicine interns and residents address their patients&#x2019; health literacy. The health literacy (HL) checklist was then edited to only include items that apply to inpatient admission interviews at the bedside. The two medical students who were scoring the checklist were introduced to the interns and residents as observers interested in shadowing doctors taking patient histories upon admission. The two medical students then observed the same doctor-patient interviews for two weeks, scored the checklist independently, and compared their scores. By the end of the two weeks, the two medical students were scoring the checklist the same way for every patient and behaving in the same &#x201C;fly on the wall&#x201D; manner. Then data collection began and each medical student observed as many doctor-patient bedside inpatient admission history-taking interviews as possible. This was a convenience study of 71 doctor-patient interviews in which the medical students followed the first available intern and/or resident to the first available patient willing to let the medical students observe their inpatient admitting interview, most frequently, in the Emergency Department. The medical students said as little as possible and recorded as much as possible.</p>
+<p>The HL checklist is attached in Addendum A and includes items such as the patient&#x2019;s HL, the number of technical terms or acronyms used by the physician, whether or not the physician explained these terms, whether or not the physician asked if the patient had any questions, and whether the physician taught health literacy with any of the strategies mentioned in the literature (eg- did the doctor use pictures or models to explain? Did the doctor use the teach-back technique in which the doctor asks the patient to repeat back what was just explained).</p>
+<p>While most of the data collection consisted of recording whether or not events happened, there was a little bit of subjectivity involved in assessing the patient&#x2019;s HL. The patient&#x2019;s HL was a subjective measure using a Gestalt summation of the patient&#x2019;s profession, education, how many doctors they see, how well they know their medications, and what technical terms they use unprovoked by the doctor</p>
+<p>The medical students kept the HL checklist and their true motivations hidden from the interns and residents throughout the duration of the data collection. After the data was collected, it was analyzed.</p>
+</sec>
+<sec id="s0003">
+<title>Results:</title>
+<p>Seventy one admission interviews were observed and scored over a two month period. Twenty seven internal medicine and family medicine interns and residents were observed. Eleven of these residents were classified as English as a second language (ESL) speakers and sixteen where native English speakers (Non- ESL).</p>
+<p>The average patient age for these admissions was found to be approximately sixty one and a little over half of the patients admitted were females (<xref ref-type="table" rid="t0001">Table 1</xref>). The median health literacy was found to be a 3 on a 1 to 5 scale. A health literacy level of 3 signifies that the patient&#x2019;s had a good understanding of their health conditions if spoken to in plain language and if complex medical terms and procedures were adequately explained, and that the medical students impression of the patients&#x2019; health literacy was generally consistent with the HL measurements in the literature that require testing patients.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Patient sample Gender, Race and Age Distribution</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Patient Information</th>
+<th align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">African American</td>
+<td align="center">66.2&#x0025;</td>
+</tr>
+<tr>
+<td align="left">Caucasian</td>
+<td align="center">29.6&#x0025;</td>
+</tr>
+<tr>
+<td align="left">Other</td>
+<td align="center">4.2&#x0025;</td>
+</tr>
+<tr>
+<td align="left">Female</td>
+<td align="center">59&#x0025;</td>
+</tr>
+<tr>
+<td align="left">Male</td>
+<td align="center">41&#x0025;</td>
+</tr>
+<tr>
+<td align="left">Median Patient Age</td>
+<td align="center">59</td>
+</tr>
+<tr>
+<td align="left">Average Patient Age</td>
+<td align="center">61.69</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Because of the nature of the HL Checklist, the quantitative results focus on the use of medical terminology and abbreviations/ acronyms during the admission process. Two analyses were conducted to assess the results. First the use of medical jargon and acronyms was examined per hospital admission. The use of such terms was then analyzed based on the admitting residents&#x2019; ESL or Non- ESL status. When looking at hospital admissions, it was found that in over two thirds of the admission interview medical terminology was used and was explained at least partially only 27&#x0025; of the time. Similarly in almost 80 &#x0025; of observed admissions either medical jargon or acronyms/abbreviations were used during the patient interview. In almost 40&#x0025; of the observed admissions both medical terms and acronyms were used by the resident (<xref ref-type="table" rid="t0002">Table 2</xref>). Some examples of medical jargon that was used include: <italic>gram stain, ablation, cardioversion, meningioma, recycle bp, creatinine clearance, dyspnea, syncope, diaphoresis, trend cardiac enzymes, angina, edema, deep vein thrombosis and echocardiogram</italic>. When interviewing the patients the residents used acronyms and abbreviations such as : <italic>DVT, ID, GI,&#x00A0;echo, cath, ED, PCP, A. fib, A1C, BUN, COPD, AC clinic, UTI, C-PAP, ABG, OB Doc, ICU, DNR/DNI, IRI</italic>.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Use of Medical Jargon, Technical Terms, Acronyms and Abbreviations per Hospital Admission</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Variables</th>
+<th align="center"><italic>#</italic> ol Interactions</th>
+<th align="center">Percentage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Use of technical terms</td>
+<td align="center">47/71</td>
+<td align="center">66.20&#x0025;</td>
+</tr>
+<tr>
+<td align="left">explanation of tech terms</td>
+<td align="center">13/47</td>
+<td align="center">27.6&#x0025;</td>
+</tr>
+<tr>
+<td align="left">Use of acronyms</td>
+<td align="center">40/71</td>
+<td align="center">52.1&#x0025;</td>
+</tr>
+<tr>
+<td align="left">Admissions where technical language and/or acronyms are used</td>
+<td align="center">56/71</td>
+<td align="center">78.8&#x0025;</td>
+</tr>
+<tr>
+<td align="left">Admissions where technical language AND acronyms are used</td>
+<td align="center">30/71</td>
+<td align="center">39.4&#x0025;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>When the use of such language was examined based on the residents&#x2019; fluency in English significant differences were found between the ESL and Non- ESL group. The ESL residents not only tended to use medical jargon more often but also used more medical terms per admissions than the Non- ESL residents. T-Tests revealed that there was a statistically significant difference between the use of medical jargon and the amount of medical jargon per interaction when comparing the ESL and Non- ESL groups (<xref ref-type="table" rid="t0003">Table 3</xref>). On the other hand ESL residents tended to use acronyms and abbreviations less often than the Non-ESL residents; this difference was not found to be statistically significant at the 5&#x0025; confidence level.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3:</label>
+<caption><title>Use of Medical Jargon. Technical Terms. Acronyms and abbreviations based on Admitting Resident&#x2019;s English Fluencv</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Variables</th>
+<th align="center">ESL</th>
+<th align="center">Non ESL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">&#x0025; Interactions with use of Medical Jargon (p&#x003D;0.0413)</td>
+<td align="center">68.2&#x0025;</td>
+<td align="center">50&#x0025;</td>
+<td align="left">Explanation of Medical Jargon</td>
+<td align="center">21&#x0025;</td>
+<td align="center">29&#x0025;</td>
+<td align="left">Average number of Medical Terms used (p&#x003D;0.0411)</td>
+<td align="center">1.43</td>
+<td align="center">0.917</td>
+<td align="left">&#x0025; Interactions with use of Acronyms/Abbreviations</td>
+<td align="center">39&#x0025;</td>
+<td align="center">45.8&#x0025;</td>
+<td align="left">Average number of Acronyms/Abbreviations used</td>
+<td align="center">0.561</td>
+<td align="center">0.625</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Other key points from the HL Checklist yielded interesting results. For example, Teach back was not used in any of the 71 admissions; only 36&#x0025; of the time did the residents ask the patients if they had any questions and pictures or models to explain medical concepts were used only 5&#x0025; of the time.</p>
+</sec>
+<sec id="s0004">
+<title>Discussion:</title>
+<p>Previous literature has provided evidence that the lack of health literacy training is a barrier to effective patient-provider communication, and in turn health outcomes in the outpatient setting. This study tried to assess resident-patient communication at the patient&#x2019;s bedside in the inpatient admitting interview without a formalized HL training program for residents. Our results suggest that residents do not use the HL techniques proposed by the literature, and that some communication problems may be pervasive. For example, residents, especially ESL residents, use medical jargon in the majority of their patient interviews and mostly do not explain these terms</p>
+<p>Furthermore, in the majority of interviews, residents did not ask if the patient had any questions. The authors hope the data presented by this study is used to raise awareness about how doctors can constantly be mindful to ask patients how much they understand to optimize their health care. &#x00A0;</p>
+<p>Finally, the authors feel that a formalized health literacy program would improve doctor-patient communication and in turn health outcomes. The checklist proposed by this study should be used to develop a standardized way to teach health literacy awareness to residents talking to patients by the bedside. &#x00A0;Ideally, after implementing such a training program, studies would provide evidence that the health literacy training improves patient-provider communication and in turn patient outcomes.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References:</title>
+<ref id="cit0001"><label>(1)</label><mixed-citation publication-type="book"><collab>Institute of Medicine</collab>. <chapter-title>Health literacy: a Prescription to End Confusion</chapter-title>. <publisher-loc>Washington, DC</publisher-loc>; <publisher-name>National Academies Press</publisher-name> <year>2004</year>.</mixed-citation></ref>
+<ref id="cit0002"><label>(2)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kripalani</surname> <given-names>S</given-names></string-name>, <string-name><surname>Jacobson</surname> <given-names>TA</given-names></string-name>, <string-name><surname>Mugalla</surname> <given-names>IC</given-names></string-name>, <string-name><surname>Cawthon</surname> <given-names>CR</given-names></string-name>, <string-name><surname>Niesner</surname> <given-names>KJ</given-names></string-name>, <string-name><surname>Vaccarino</surname> <given-names>V</given-names></string-name></person-group>. <article-title>Health literacy and the quality of physician-patient communication during hospitalization</article-title>. <source>J Hosp Med</source>. <year>2010</year> <month>May-Jun</month>;<volume>5</volume>(<issue>5</issue>):<fpage>269</fpage>-<lpage>75</lpage>. <comment>doi: 10.1002/jhm.667. PubMed PMID: 20533572; PubMed Central PMCID: PMC3468649</comment>.</mixed-citation></ref>
+<ref id="cit0003"><label>(3)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Castro</surname>, <given-names>Cesar M.</given-names></string-name>; <string-name><surname>Wilson</surname>, <given-names>Clifford</given-names></string-name>; <string-name><surname>Wang</surname>, <given-names>Frances</given-names></string-name>; <string-name><surname>Schillinger</surname>, <given-names>Dean</given-names></string-name></person-group>. <article-title>Babbel Babble: Physican&#x2019;s Use of Unclarified Medical Jargon with Patients</article-title>. <source>American Journal of Health Behavior</source>. <year>2007</year> <month>Aug</month>; <volume>31</volume>(<issue>1</issue>): <fpage>S85</fpage>-<lpage>S95</lpage>(<comment>11</comment>).</mixed-citation></ref>
+<ref id="cit0004"><label>(4)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>David W</given-names> <surname>Baker</surname>, <degrees>MD, MPH</degrees></string-name>,1 <string-name><given-names>Ruth M.</given-names> <surname>Parker</surname>, <degrees>MD</degrees></string-name>,2 <string-name><given-names>Mark V.</given-names> <surname>Williams</surname>, <degrees>MD</degrees></string-name>,2 and <string-name><given-names>W.</given-names> <surname>Scott Clark</surname>, <degrees>PhD.</degrees></string-name></person-group> <article-title>Health Literacy and the Risk of Hostpical Admission</article-title>. <source>J Gen Intern Med</source>. <year>1998</year> <month>December</month>; <volume>13</volume>(<issue>12</issue>): <fpage>791</fpage>&#x2013;<lpage>798</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>(5)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hadlow</surname> <given-names>J</given-names></string-name>, <string-name><surname>Pitts</surname> <given-names>M</given-names></string-name></person-group>. <article-title>The understanding of common health terms by doctors, nurses and patients</article-title>. <source>Soc Sci Med</source>. <year>1991</year>;<volume>32</volume>(<issue>2</issue>):<fpage>193</fpage>-<lpage>6</lpage>. <comment>PubMed PMID: 2014414</comment>.</mixed-citation></ref>
+<ref id="cit0006"><label>(6)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Boyle</surname> <given-names>CM</given-names></string-name></person-group>. <article-title>Difference between patients&#x0027; and doctors&#x0027; interpretation of some common medical terms</article-title>. <source>Br Med J</source>. <year>1970</year> <month>May</month> <day>2</day>;<volume>2</volume>(<issue>5704</issue>):<fpage>286</fpage>-<lpage>9</lpage>. <comment>PubMed PMID: 5420179; PubMed Central PMCID: PMC1700443</comment>.</mixed-citation></ref>
+<ref id="cit0007"><label>(7)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Olives</surname> <given-names>T</given-names></string-name>, <string-name><surname>Patel</surname> <given-names>R</given-names></string-name>, <string-name><surname>Patel</surname> <given-names>S</given-names></string-name>, <string-name><surname>Hottinger</surname> <given-names>J</given-names></string-name>, <string-name><surname>Miner</surname> <given-names>JR</given-names></string-name></person-group>. <article-title>Health literacy of adults presenting to an urban ED</article-title>. <source>Am J Emerg Med</source>. <year>2011</year> <month>Oct</month>;<volume>29</volume>(<issue>8</issue>):<fpage>875</fpage>-<lpage>82</lpage>. <comment>doi: 10.1016/j.ajem.2010.03.031. Epub 2010 Jul 13. PubMed PMID: 20627212</comment>.</mixed-citation></ref>
+<ref id="cit0008"><label>(8)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lerner</surname> <given-names>EB</given-names></string-name>, <string-name><surname>Jehle</surname> <given-names>DV</given-names></string-name>, <string-name><surname>Janicke</surname> <given-names>DM</given-names></string-name>, <string-name><surname>Moscati</surname> <given-names>RM</given-names></string-name></person-group>. <article-title>Medical communication: do our patients understand?</article-title> <source>Am J Emerg Med</source>. <year>2000</year> <month>Nov</month>;<volume>18</volume>(<issue>7</issue>):<fpage>764</fpage>-<lpage>6</lpage>. <comment>PubMed PMID: 11103725</comment>.</mixed-citation></ref>
+<ref id="cit0009"><label>(9)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ali</surname> <given-names>NK</given-names></string-name></person-group>. <article-title>Are we training residents to communicate with low health literacy patients?</article-title> <source>J Community Hosp Intern Med Perspect</source>. <year>2013</year> <month>Jan</month> <day>7</day>;<volume>2</volume>(<issue>4</issue>). <comment>doi: 10.3402/jchimp.v2i4.19238. Print 2012. PubMed PMID: 23882388; PubMed Central PMCID: PMC3715157</comment>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">22428-97964-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Nano Highlight</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Concentric Energy Transfer with Quantum Dots for Multiplexed Biosensing</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Algar</surname>
+<given-names initials="W.R.">W. Russ</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Medintz</surname>
+<given-names initials="I.L.">Igor L.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup> Department of Chemistry, University of British Columbia, 2036 Main Mall, Vancouver, British Columbia, V6T 1Z1, Canada.</aff>
+<aff id="aff0002"><sup>2</sup> Center for Bio/Molecular Science and Engineering, U.S. Naval Research Laboratory Code 6900, 4555 Overlook Avenue SW, Washington, District of Columbia, 20375, USA.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">For details email: <email>algar@chem.ubc.ca</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="1"/>
+<table-count count="0"/>
+<ref-count count="1"/>
+<page-count count="2"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Building smarter bioprobes using FRET relays</title>
+<p>Colloidal semiconductor quantum dots (QDs) and their bioconjugates are of great interest for bioanalysis and bioimaging. These brightly luminescent nanoparticles can be utilized as probes to light-up biological structures and report on biochemical processes, potentially providing new insight into fundamental biology or enabling better diagnostic methods. Some of the advantages of QDs in these applications include their spectrally narrow, size-tunable emission; broad, strong light absorption; resistance to photobleaching; and facile multicolour imaging and analysis. Over the last decade, a multitude of QD bioprobes based on F&#x00F6;rster resonance energy transfer (FRET) have been developed, where FRET is used to turn QD luminescence &#x201C;on&#x201D; or &#x201C;off&#x201D; in response to binding of biological targets or other bioprocesses of interest.</p>
+<p>Algar and coworkers have recently developed a QD-based &#x201C;concentric&#x201D; energy transfer relay with new and promising capabilities. Two peptide sequences, labeled at their distal termini with either a yellow emitting fluorescent dye, 1 (Alexa Fluor 555), or a deep red emitting fluorescent dye, 2 (Alexa Fluor 647), are self-assembled to a central CdSe/ZnS QD with green emission. As pictured, following optical excitation of the QD, three possible FRET pathways exist within this configuration: (i) from the QD to dye 1, (ii) from the QD to dye 2, and (iii) a relay from dye 1 to dye 2 after initial energy transfer from the QD. The &#x201C;concentric&#x201D; nomenclature arises from the positioning of the two fluorescent dyes on the surface of an imaginary sphere, approximately 10 nm in diameter, surrounding a 5.6 nm diameter QD.</p>
+<p>One application for the concentric FRET relay is multiplexed sensing of protease activity. Abnormal proteolysis is associated with diseases such as Alzheimer&#x2019;s, arthritis, and various cancers. The combination of the three emission signals from the QD, dye 1, and dye 2 can be uniquely correlated to the number of peptides labeled with dye 1 and dye 2 per QD. When the peptides are selected to be substrates for two different proteases, the hydrolytic activity of those enzymes can be quantitatively tracked, including the activation of an inactive pro-protease by an upstream protease. Cascades such as the latter are how many proteolytic signaling pathways operate in biological systems.</p>
+<p>An exciting feature of the concentric FRET relay is that only one type of nanoparticle vector is needed to track the activity of two proteases, both in the ensemble and, in principle, at the level of single QDs. The configuration is uniquely enabled by the surface area of the central QD, which acts as a scaffold upon which multiple dye labeled peptides can be assembled, and also the concentricity, which permits varying degrees of energy transfer from the QD to both dyes, with or without the inter-dye relay. Such an arrangement would not be practically feasible with a fluorescent dye or fluorescent protein as the initial donor in the FRET relay. Importantly, the surface area of the QD will also be able to accommodate cell penetrating peptides or other targeting ligands that are critical for prospective sensing applications in cells or tissues. Further development of the concentric QD-FRET relay is ultimately expected to provide opportunities for visualizing cellular enzymatic processes with new levels of detail.</p>
+<fig id="f0001">
+<label>Graphic</label>
+<caption><title>Rendition of the concentric FRET relay.</title></caption>
+<graphic xlink:href="22428-97964-1-LE_F0001.jpg"/>
+</fig>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>Reference</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Algar</surname>, <given-names>W.R.</given-names></string-name>, <string-name><surname>Ancona</surname>, <given-names>M.G.</given-names></string-name>, <string-name><surname>Malanoski</surname>, <given-names>A.P.</given-names></string-name>, <string-name><surname>Susumu</surname>, <given-names>K.</given-names></string-name>, &#x0026; <string-name><surname>Medintz</surname>, <given-names>I.L</given-names></string-name></person-group>. <article-title>Assembly of a Concentric F&#x00F6;rster Resonance Energy Transfer Relay on a Quantum Dot Scaffold: Characterization and Application to Multiplexed Protease Sensing</article-title>. <source><italic>ACS Nano</italic></source> <year>2012</year>, <volume>6</volume>, <fpage>11044</fpage>&#x2013;<lpage>11058</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

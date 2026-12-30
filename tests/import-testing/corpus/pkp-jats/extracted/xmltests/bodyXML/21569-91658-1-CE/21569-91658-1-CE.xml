@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21569-91658-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Aspirin and its related non steroidal anti-inflammatory drugs</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Mahdi</surname>
+<given-names initials="E.">Eamon</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001">University Hospital of Wales, Heath Park, Cardiff CF14 4XW, UK</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding Author Dr. Eamon J. Mahdi Email.: <email>MahdiE@cardiff.ac.uk</email>
+</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-09"><day>09</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="1"/>
+<table-count count="0"/>
+<ref-count count="10"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec>
+<title/>
+<p><bold>To the Editor:</bold> Aspirin or acetylsalicylic acid has been utilised by physicians for hundreds of years as an analgesic, anti-inflammatory and antipyretic<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup>. Derived from plant sources such as the willow tree, it has the ability to induce apoptosis in cancer cells and stimulate angiogenesis<sup><xref ref-type="bibr" rid="cit0002">2</xref>-<xref ref-type="bibr" rid="cit0004">4</xref></sup>. Early research has established that the therapeutic benefit of willow is related to the pro-drug, &#x03B2; -D-salicin which is metabolised in the gastrointestinal system and blood into salicylic acid (SA) (<xref ref-type="bibr" rid="cit0001">Fig. 1</xref>)<sup><xref ref-type="bibr" rid="cit0001">1</xref>,<xref ref-type="bibr" rid="cit0005">5</xref></sup>. Pharmacologically, SA is capable of modulating inflammation via the inhibition of the transcription factor, NF-&#x03BA; B and subsequently the expression of COX-2<sup><xref ref-type="bibr" rid="cit0005">5</xref></sup>. However, aspirin inhibits both COX-1 and -2 irreversibly, thereby inactivating prostanoid cascades for the production of prostaglandins, thromboxanes and prostacyclins, the essential fatty acid signaling molecules<sup><xref ref-type="bibr" rid="cit0006">6</xref>-<xref ref-type="bibr" rid="cit0007">7</xref></sup>. Thus, the non-specific mode of action of aspirin suggests the necessity for the development of more specific COX-2 inhibitors. Indeed our recent research has clearly shown that a number of salicylate-related compounds exhibit modulation of inflammation which is more effective than aspirin<sup><xref ref-type="bibr" rid="cit0005">5</xref>,<xref ref-type="bibr" rid="cit0008">8</xref></sup>. For example, 4-hydroxybenzoate zinc was found to specifically inhibit COX-2 <italic>via</italic> the inactivation of the transcription factor NF-&#x03BA; B. Indeed, these were also more effective at inhibiting different cancer cell lines <italic>in vitro</italic> and in primary CLL cells when compared to aspirin<sup><xref ref-type="bibr" rid="cit0005">5</xref>,<xref ref-type="bibr" rid="cit0008">8</xref>-<xref ref-type="bibr" rid="cit0009">9</xref></sup>. Despite a host of pharmacological benefits, aspirin is associated with potential side effects such as peptic ulcers, deafness and dizziness in toxicity and it is relatively contraindicated in children<sup><xref ref-type="bibr" rid="cit0010">10</xref></sup>. Therefore, further research into the potential of such aspirin-related compounds is imperative to produce safer and more targeted therapy.</p>
+<fig id="f0001"><label>Fig. 1.</label>
+<caption>
+<title>The structures and metabolisms of salicylate compounds.</title></caption>
+<graphic xlink:href="21569-91658-1-CE_F0001.jpg"/>
+</fig>
+</sec>
+</body>
+<back>
+<ref-list id="reference">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mahdi</surname>, <given-names>JG</given-names></string-name>, <string-name><surname>Mahdi</surname> <given-names>AJ</given-names></string-name> and <string-name><surname>Bowen</surname> <given-names>ID.</given-names></string-name></person-group> <year>2006</year>. <article-title>The historical analysis of aspirin discovery, its relation to the willow tree and antiproliferative and anticancer potential</article-title>. <source><italic>Cell Prolif</italic></source>, <volume>39</volume>, <fpage>147</fpage>&#x2013;<lpage>55</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mione</surname> <given-names>M</given-names></string-name>, <string-name><surname>Zon</surname> <given-names>LI.</given-names></string-name></person-group> <article-title>Cancer and inflammation: an aspirin a day keeps the cancer at bay</article-title>. <source>Curr Biol</source>. <year>2012</year>, <volume>22</volume>:<fpage>R522</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hossain</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Kim</surname> <given-names>DH</given-names></string-name>, <string-name><surname>Jang</surname> <given-names>JY</given-names></string-name>, <string-name><surname>Kang</surname> <given-names>YJ</given-names></string-name>, <string-name><surname>Yoon</surname> <given-names>JH</given-names></string-name>, <string-name><surname>Moon</surname> <given-names>JO</given-names></string-name>, <string-name><surname>Chung</surname> <given-names>HY</given-names></string-name>, <string-name><surname>Kim</surname> <given-names>GY</given-names></string-name>, <string-name><surname>Choi</surname> <given-names>YH</given-names></string-name>, <string-name><surname>Copple</surname> <given-names>BL</given-names></string-name>, <string-name><surname>Kim</surname> <given-names>ND.</given-names></string-name></person-group> <article-title>Aspirin induces apoptosis in vitro and inhibits tumor growth of human hepatocellular carcinoma cells in a nude mouse xenograft model</article-title>. <source>Int J Oncol</source>. <year>2012</year>, <volume>40</volume>:<fpage>1298</fpage>&#x2013;<lpage>1304</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Watson</surname>, <given-names>A.J M</given-names></string-name></person-group> <year>2006</year>. <article-title>An overview of apoptosis and the prevention of colorectal cancer</article-title>. <source>Critical Reviews in Oncology and Hematology</source>, <volume>57</volume>, <fpage>107</fpage>&#x2013;<lpage>121</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mahdi</surname>, <given-names>JG</given-names></string-name>, <string-name><surname>Al-Musayeib</surname> <given-names>N</given-names></string-name>, <string-name><surname>Mahdi</surname> <given-names>E</given-names></string-name> and <string-name><surname>Pepper</surname> <given-names>C.</given-names></string-name></person-group> <article-title>Pharmacological importance of simple phenolic compounds on inflammation, cell proliferation and apoptosis with a special reference to &#x24FA;-D-salicin and hydroxybenzoic acid</article-title>. <source>Euro. J. Inflammation</source>. <comment>Under publication</comment>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bala</surname>, <given-names>M</given-names></string-name>, <string-name><surname>Chin</surname>, <given-names>C N</given-names></string-name>, <string-name><surname>Logan</surname>, <given-names>A. T</given-names></string-name>, <string-name><surname>Amin</surname>, <given-names>T</given-names></string-name>, <string-name><surname>Marnett</surname>, <given-names>LJ</given-names></string-name>, <string-name><surname>Boutaud</surname>, <given-names>O</given-names></string-name>, <etal>et al</etal></person-group>. <year>2007</year>. <article-title>Acetylation of prostaglandin H2 synthases by aspirin is inhibited by redox cycling of the peroxidase.</article-title> <source>Biochemical Pharmacology. Biochemical pharmacology</source> <year>2008</year>;<volume>75</volume>(<issue>7</issue>):<fpage>1472</fpage>&#x2013;<lpage>1481</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vane</surname>, <given-names>JR</given-names></string-name> and <string-name><surname>Botting</surname>, <given-names>R M</given-names></string-name></person-group> <year>2003</year>. <article-title>The mechanism of action of aspirin</article-title>. <source>Thrombosis Research</source>, <volume>110</volume>, <fpage>255</fpage>&#x2013;<lpage>258</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pepper</surname> <given-names>CJ</given-names></string-name>, <string-name><surname>Mahdi</surname> <given-names>JG</given-names></string-name>, <string-name><surname>Buggins</surname> <given-names>AGS</given-names></string-name>, <string-name><surname>Hewamana</surname> <given-names>S</given-names></string-name>, <string-name><surname>Walsby</surname> <given-names>E</given-names></string-name>, <string-name><surname>Mahdi</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Al-Haza&#x2019;a</surname> <given-names>A</given-names></string-name>, <string-name><surname>Mahdi</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Lin</surname> <given-names>TT</given-names></string-name>, <string-name><surname>Pearce</surname> <given-names>L</given-names></string-name>, <string-name><surname>Morgan</surname> <given-names>L</given-names></string-name>, <string-name><surname>Bowen</surname> <given-names>ID</given-names></string-name>, <string-name><surname>Brennan</surname> <given-names>P</given-names></string-name> and <string-name><surname>Fegan</surname> <given-names>C.</given-names></string-name></person-group> <article-title>Two novel aspirin analogs show selective cytotoxicity in primary chronic lymphocytic leukemia cells mediated through the dual inhibition of Rel A and COX-2</article-title>. <source>Cell Prolif</source> <year>2011</year>; <volume>44</volume>: <fpage>380</fpage>&#x2013;<lpage>390</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mahdi</surname> <given-names>JG</given-names></string-name>, <string-name><surname>Alkarrawi</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Mahdi</surname> <given-names>A.J</given-names></string-name>, <string-name><surname>Bowen</surname> <given-names>ID</given-names></string-name> and <string-name><surname>Humam</surname> <given-names>D.</given-names></string-name></person-group> <year>2006</year>. <article-title>Calcium salicylate-mediated apoptosis in human HT-1080 fibrosarcoma cells</article-title>. <source><italic>Cell Prolif</italic></source>. <year>2006</year>, <volume>39</volume>, <fpage>249</fpage>&#x2013;<lpage>260</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stanton</surname> <given-names>B.</given-names></string-name></person-group> <year>2007</year>. <article-title>Fifty Years Ago in The Journal of Pediatrics Editor&#x0027;s column: The story of aspirin</article-title>. <source><italic>The Journal of Pediatrics</italic></source>, <volume>150</volume>, <fpage>246</fpage>&#x2013;<lpage>246</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

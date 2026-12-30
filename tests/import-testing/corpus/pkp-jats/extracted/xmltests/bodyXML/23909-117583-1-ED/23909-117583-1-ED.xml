@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">23909-117583-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Title</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Since the first clinical use of the ICD in 1980, multiple large randomized controlled trials (RCTs) have been conducted. It became evident that ICDs are indeed beneficial in selected patients. We have translated the evolving ICD/CRT studies into a standard of care at our community hospital by formulating standard, practical and update-to-date ICD inclusion and exclusion criteria.</p>
+<p>Here we present a retrospective analysis in which thirteen cases were selected to represent major indications and contraindications of ICDs in our practice. These cases cover indications of ICD for secondary prevention of sudden cardiac death (SCD), primary prevention of SCD in patients with CHF resulted from either ischemic or nonischemic cardiomyopathy, as well as for infiltrative cardiomyopathy and inherited conditions. We discussed the application of Cardiac Resynchronization Therapy (CRT) in patients with CHF associated with prolonged QRS duration. We then covered the potential benefits of ICD with/without CRT in certain special populations of patients that have not been adequately evaluated by currently available RCTs, these include alcoholic, elderly, female, and ESRD/HD patients. Finally, we addressed risks, complications and contraindications of ICD, as well as application of an external wearable defibrillator in AMI, or s/p CABG patient during the mandatory waiting period for an ICD.</p>
+<p>These criteria represent a practical translation of emerging CRTs that helps to standardize patient care in terms of ICD/CRT implantation in our hospital. It also improves cost-effectiveness as well as appropriate utilization of institute and device resources.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>implantable cardioverter-defibrillator</kwd>
+<kwd>cardiac resynchronization treatment</kwd>
+<kwd>Sudden cardiac death</kwd>
+<kwd>criteria</kwd>
+<kwd>electrophysiology</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="19"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Since the first clinical use of the implantable cardioverter-defibrillator (ICD) in 1980, multiple large randomized controlled trials (RCTs) have been conducted, and ICD guidelines and indications for various patient populations have been emerging as these RCTs conclude. ICDs are indeed beneficial in selected patients; hence a thorough understanding of indications is critical for daily practice.</p>
+<p>In this article we present a retrospective analysis on how evolving ICD/CRT (cardiac resynchronization therapy) studies have translated into a standard of care at our community hospital by guiding us to formulate standard, practical and update-to-date ICD inclusion and exclusion criteria. Before the establishment of these criteria, there was no systematic method for stratification of patients, and decisions were limited to the discretion of the cardiologist, sometimes with little or no involvement of the cardiac electrophysiologist. This situation necessitated a hospital-wide policy to ascertain appropriate device implantation criteria and guidelines for all patients. After the establishment and execution of the criteria that will be discussed in detail in this paper, the adherence and compliance with current recommendations from CRT trials and standard national guidelines has become close to 100&#x0025; in our hospital. Cost-effectiveness has greatly improved; institute and device resources are now better utilized.</p>
+</sec>
+<sec id="s0002">
+<title>Clinical Trial Review</title>
+<p>Since 1980, multiple large RCTs have been conducted. AVID (Antiarrhythmic Versus Implantable Defibrillator)<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> concluded that the ICD is superior to medication for secondary prevention of ventricular tachycardia (VT)/ventricular fibrillation (VF). The survival benefit with ICD implantation in comparison with standard medical therapy for secondary prevention of VT/VF has been replicated by two smaller trials (CIDS<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup> and CASH<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup>). These findings have established the secondary prevention of sudden cardiac death (SCD) as a Class I indication for ICD placement.</p>
+<p>As for primary prevention of SCD, the MADIT,<sup><xref ref-type="bibr" rid="cit0004">4</xref></sup> MADIT-II<sup><xref ref-type="bibr" rid="cit0005">5</xref></sup> and MUSTT<sup><xref ref-type="bibr" rid="cit0006">6</xref></sup> trials showed that ICDs significantly improved survival in high-risk patients with coronary artery disease (CAD) and ischemic cardiomyopathy. High risk is defined as: CAD, prior myocardial infarction, LVEF no greater than 35&#x0025;, nonsustained VT on ambulatory monitoring, VT inducible by programmed stimulation, and failure of intravenous procainamide to prevent inducibility. In contrast, CABG Patch<sup><xref ref-type="bibr" rid="cit0007">7</xref></sup> showed ICDs do not improve survival in high-risk patients after CABG up to 32 months; DINAMIT<sup><xref ref-type="bibr" rid="cit0008">8</xref></sup> showed ICD therapy does not reduce overall mortality in high-risk patients who have recently had acute myocardial infarction (AMI) up to 40 days.</p>
+<p>The DEFINITE trial<sup><xref ref-type="bibr" rid="cit0009">9</xref></sup> showed a strong trend toward ICD benefit over the standard-therapy group for nonischemic cardiomyopathy. SCD-HeFT<sup><xref ref-type="bibr" rid="cit0010">10</xref></sup> was the largest primary prevention ICD clinical trial, which recruited patients with either nonischemic or ischemic cardiomyopathy, LVEF &#x003C;35&#x0025;, and NYHA functional Class II or III congestive heart failure (CHF). It concluded that ICD reduced overall mortality by 23&#x0025; in CHF patients. SCD-HeFT also defined patient selection for ICD therapy to patients with LVEF &#x003C;35&#x0025; and NYHA Class II or III CHF.</p>
+<p>Despite the lack of large-scale RCTs, ICDs are usually a Class IIa recommendation for patients with uncommon conditions such as infiltrative and inherited diseases that are associated with a high risk of SCD. Infiltrative diseases include cardiac sarcoidosis, and less commonly, amyloidosis. An ICD is indicated when the conditions are accompanied by sustained or nonsustained VT, regardless of LVEF. Inherited cardiac diseases include hypertrophic cardiomyopathy (HOCM), arrhythmogenic right ventricular dysplasia, Brugada syndrome, long QT syndrome, and catecholaminergic polymorphic VT.</p>
+<p>MIRACLE,<sup><xref ref-type="bibr" rid="cit0011">11</xref></sup> COMPANION,<sup><xref ref-type="bibr" rid="cit0012">12</xref></sup> and MADIT-CRT<sup><xref ref-type="bibr" rid="cit0013">13</xref></sup> established the base for cardiac resynchronization therapy (CRT). The COMPANION study enrolled patients with low LVEFs, QRS duration &#x003E;120 msec, and NYHA Class III or IV (the only study to evaluate ICDs in NYHA Class IV), and showed that CRT improved LVEF, heart failure symptoms, and reduced the mortality rate in patients with NYHA Class III-IV heart failure and wide QRS interval regardless of ischemic or nonischemic etiology. MADIT-CRT showed ICDs decrease non-fatal heart failure events in mild CHF (NYHA Classes I and II), LVEF &#x003C;30&#x0025;, and QRS duration &#x003E;130 msec. It further proved that patients with a QRS duration &#x003E;150 msec benefit from CRT the most.</p>
+</sec>
+<sec id="s0003">
+<title>Methods</title>
+<p>Translating the results of these emerging studies became critical to our clinical practice for patient care at a community hospital. We established ICD/CRT inclusion/exclusion criteria in our hospital by integrating the results of these major trials.</p>
+<p>Over 450 patients who were admitted to our hospital during the past year for either ICD implantation or for ICD-related events were extensively reviewed; among these, thirteen cases were selected to represent major indications and contraindications of ICDs in our practice. These cases presented here cover ICD indications for the secondary prevention of SCD, primary prevention of SCD in patients with CHF that resulted from either CAD or nonischemic cardiomyopathy, and indications for infiltrative cardiomyopathy and inherited conditions. A greater than one year of life expectancy with reasonable functionality is a prerequisite to qualify for a device. We also discussed the potential benefits of ICDs with and without CRT in certain populations of patients that have not been adequately evaluated by currently available RCTs, including alcoholic, elderly, female, or end-stage renal disease (ESRD)/hemodialysis (HD) patients. Finally, we addressed the risks, complications and contraindications of ICDs, as well as the application of an external wearable defibrillator, which has comparable survival benefit with ICDs<sup><xref ref-type="bibr" rid="cit0014">14</xref></sup>, in AMI or status post-CABG during the mandatory waiting period for an ICD.</p>
+</sec>
+<sec id="s0004">
+<title>Results</title>
+<p><xref ref-type="table" rid="t0001">Table 1</xref> shows the inclusion/exclusion criteria of ICD/CRTs in our hospital. This criteria is based on updated CRT results and recommendations. Execution of these criteria improves the adherence and compliance of ICD guidelines for daily patient care in our hospital.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Easton Hospital ICD Criteria.</title></caption>
+</table-wrap>
+</sec>
+<sec id="s0005">
+<title>Secondary Prevention</title>
+<list id="l0001" list-type="order">
+<list-item><p>Documented episodes of cardiac arrest due to VT/VF, not due to a transient or reversible cause</p></list-item>
+<list-item><p>Documented sustained VT, either spontaneous or induced by EP, not associated with AMI and not due to a transient or reversible cause.</p></list-item>
+</list>
+</sec>
+<sec id="s0006">
+<title>Primary Prevention</title>
+<list id="l0002" list-type="order">
+<list-item><p>Documented familiar or inherited conditions with high risk of life-threatening VT, such as long QT syndrome, hypertrophic obstructive cardiomyopathy, etc.</p></list-item>
+<list-item><p>CAD with all of the following:</p>
+<p>Prior MI greater than 40 days (MADIT I &#x0026; MUSTT)</p>
+<p>LVEF &#x003C;35&#x0025;</p>
+<p>VT/VF inducible and sustained at EP study</p>
+<p>EP study greater than 4 weeks post-qualifying MI</p></list-item>
+<list-item><p>Prior MI with all of the following (MADIT II):</p>
+<p>LVEF &#x003C;30&#x0025;</p>
+<p>NYHA Class II or III</p>
+<p>No cardiogenic shock or hypertension in stable rhythm</p></list-item>
+<list-item><p>Ischemic dilated cardiomyopathy with both of the following (SCD-HeFT):</p>
+<p>NYHA Class II or III</p>
+<p>LVEF &#x003C;35&#x0025;</p></list-item>
+<list-item><p>Non-ischemic dilated cardiomyopathy with all of the following (SCD-HeFT):</p>
+<p>Documented duration greater than 3 months</p>
+<p>NYHA Class II or III</p>
+<p>LVEF &#x003C;35&#x0025;</p></list-item>
+<list-item><p>Severe CHF with all of the following:</p>
+<p>Meets coverage requirements for CRT</p>
+<p>NYHA Class IV</p>
+<p>QRS &#x003E;120 msec</p></list-item>
+</list>
+</sec>
+<sec id="s0007">
+<title>Exclusion Criteria</title>
+<list id="l0003" list-type="order">
+<list-item><p>MI less than 40 days</p></list-item>
+<list-item><p>CABG or PCI less than 90 days</p></list-item>
+<list-item><p>NYHA Class IV who do not meet requirements for CRT Rx</p></list-item>
+<list-item><p>Candidate for coronary revascularization</p></list-item>
+<list-item><p>VT/VF or CHF due to reversible cause</p></list-item>
+<list-item><p>No reasonable expectation of survival with a good functional status for more than 1 year.</p></list-item>
+</list>
+</sec>
+<sec id="s0008">
+<title>Class I Recommendation for CRT</title>
+<p>LVEF &#x003C;30&#x0025;</p>
+<p>Dilated LV cavity with severe systolic dysfunction</p>
+<p>Recurrent CHF (NYHA Class III or ambulatory Class IV) despite optimal medical therapy, &#x003E;3-9 months in duration</p>
+<p>QRS duration &#x003E;120 msec (best responders: LBBB and QRS-d &#x003E;150 msec)</p>
+<p>Ventricular tachyarrhythmia (VT/VF)</p>
+<p>Sinus rhythm best response (AV synchrony &#x0026; VV synchrony)</p>
+</sec>
+<sec id="s0009">
+<title>Abbreviations:</title>
+<p>AAM &#x003D; African American Male; Abnl &#x003D; abnormal; AVB &#x003D; AV block; BMS &#x003D; bare metal stent; Bx&#x003D; biopsy; CHF &#x003D; congestive heart failure; CRT &#x003D; cardiac resynchronization therapy; DDDR &#x003D; DDDR mode pacing; Fx&#x003D;family history; HV &#x003D; His-ventricular; ICD &#x003D; implantable cardioverter defibrillator; IVCD &#x003D; intraventricular conduction delay; LVEF &#x003D; left ventricular ejection fraction; nl &#x003D;normal; NYHA &#x003D; New York Heart Association; PAF &#x003D; paroxysmal atrial fibrillation; PMVT &#x003D; polymorphic ventricular tachycardia; p/w &#x003D;presents with; RCA &#x003D; right coronary artery; RVR &#x003D; rapid ventricular response; Rx&#x003D;treatment; SOB &#x003D; shortness of breath; s/p&#x003D;status post; TOF &#x003D; Tetralogy of Fallot; TTE&#x003D;transthoracic echocardiogram; VF &#x003D; ventricular fibrillation; VT &#x003D; ventricular tachycardia; w/&#x003D;with; WCT &#x003D; wide complex tachycardia; y/o&#x003D;year old.</p>
+<p>In Table 2, we list thirteen cases representing the most common clinical situations encountered in our clinical practice during last year. For each case, a brief clinical history, the electrophysiology study results leading to a guideline-supported device indication (as referenced in <xref ref-type="table" rid="t0001">Table 1</xref>), and the final treatment delivered are outlined. A 12-lead EKG for each case is also shown following the table. Major categories of patients include: 1) patients who meet primary or secondary ICD criteria; 2) patients who meet exclusion criteria; 3) patients who need mandatory waiting time; and 4) patients who meet criteria for CRT.</p>
+</sec>
+<sec id="s0010">
+<title>Special Considerations</title>
+<p>The potential benefits of ICDs with/without CRT in certain patient populations have not been adequately evaluated by currently available RCTs.</p>
+<p><italic>Alcoholic Cardiomyopathy and ICD:</italic> The ICD is indicated for cardiac arrhythmia and/or CHF associated with alcoholic cardiomyopathy. Alcohol can trigger atrial fibrillation, which can make an ICD fire inappropriately. Although new versions of ICD can distinguish atrial fibrillation from other lethal arrhythmias and therefore have less inappropriate firings, abstaining from alcohol is a must for patients with alcoholic cardiomyopathy.</p>
+<p><italic>Age, Gender, and ICDs:</italic> Both the elderly (&#x003E;80 years old) and female patients are underrepresented in current ICD trials, even though about 20&#x0025; of ICDs are implanted in these two patient populations. Meta-analysis data from available trials suggest that ICDs do not reduce overall mortality in the elderly, which is likely due to a higher incidence of non-arrhythmic death as compared with younger patients.<sup><xref ref-type="bibr" rid="cit0015">15</xref></sup> However, due to small population sizes in these studies as well as wide confidence intervals (95&#x0025; CI, 0.29-1.08), we do not consider age to be exclusion criterion in our practice. Similarly, meta-analysis data also found that ICDs do not confer significant overall mortality benefit in women.<sup><xref ref-type="bibr" rid="cit0016">16</xref></sup> This is believed to be because SCD has a weaker impact on total mortality in women than in men &#x2014; hence, the higher ICD benefit in men. Further larger scale studies focusing on these patient populations are warranted, and careful risk stratification in clinical practice is important to avoid overgeneralization of current ICD recommendations.</p>
+<p><italic>ESRD and ICD:</italic> While up to 10&#x0025; of ESRD patients have an ICD implanted, the survival benefit in this population is unclear,<sup><xref ref-type="bibr" rid="cit0017">17</xref></sup> most likely due to the presence of multiple severe comorbidities. Transvenous ICD leads are associated with central vein stenosis resulting in significant adverse consequences for arteriovenous access (in up to 20&#x0025; of ESRD patients). Infections associated with ICD leads are more frequent and associated with worse outcomes in ESRD patients.<sup><xref ref-type="bibr" rid="cit0018">18</xref></sup> An external wearable defibrillator is an alternative for ESRD patients who do not yet meet criteria for permanent ICD therapy or are experiencing serious side effects.</p>
+<p><italic>Complications:</italic> Other than venous stenosis and systemic or local infections, patients can experience discomfort associated with ICD implantation and shocks. ICD shocks can also lead to anxiety as well as panic disorders and even agoraphobia. One of our recent studies showed that underlying malignancy is also a significant risk factor for ICD pocket infection.<sup><xref ref-type="bibr" rid="cit0019">19</xref></sup></p>
+</sec>
+<sec id="s0011">
+<title>Conclusions</title>
+<p>The ICD has a wide spectrum of clinical applications. A thorough understanding of its indications is critically important in daily practice. At our hospital, ICD inclusion and exclusion criterion has been established based on data from major RCTs results. These criteria are practical and up to date. They help to standardize patient care in terms of ICD/CRT implantation. It&#x2019;s evident from our cases that we stress on contraindications, mandatory waiting periods and maximal/optimal medical therapy prior to device implantation. Case 8 and 12, in particular, highlight reversible causes of VT/VF as exclusion criteria. We believe this represents a practical translation of emerging CRTs that results to better patient care in our practice at a community hospital. Further study is certainly necessary to assess the impact of the ICD Criteria in our institution by comparing implant appropriateness both before and after the institution of the Criteria with significant randomized samples sizes.</p>
+<p>ICDs are indeed beneficial in selected patients. Mortality benefit has not been proven in female patients, the elderly, ESRD, and nonischemic cardiomyopathy patients. In addition, ICD shocks can be painful, reduce quality of life, and increase anxiety in patients. Patients should be well informed of all benefits and risks of the ICD before implantation.</p>
+</sec>
+</body>
+<back>
+<ack><title>Acknowledgements</title>
+<p>We would like to thank Drs. Krishnamurthy, Snyder and Livert for critical review and helpful comments.</p>
+<p>Authors declare no conflicts of interest.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><collab>A comparison of antiarrhythmic-drug therapy with implantable defibrillators in patients resuscitated from near-fatal ventricular arrhythmias</collab>. <article-title>The Antiarrhythmics versus Implantable Defibrillators (AVID) Investigators</article-title>. <source><italic>N Engl J Med</italic></source>. <year>1997</year>;<volume>337</volume>:<fpage>1576</fpage>-<lpage>1583</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Connolly</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Gent</surname> <given-names>M</given-names></string-name>, <string-name><surname>Roberts</surname> <given-names>RS</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Canadian implantable defibrillator study (CIDS): a randomized trial of the implantable cardioverter defibrillator against amiodarone</article-title>. <source><italic>Circulation</italic></source>. <year>2000</year>;<volume>101</volume>:<fpage>1297</fpage>-<lpage>1302</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kuck</surname> <given-names>KH</given-names></string-name>, <string-name><surname>Cappato</surname> <given-names>R</given-names></string-name>, <string-name><surname>Siebels</surname> <given-names>J</given-names></string-name>, <string-name><surname>R&#x00FC;ppel</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Randomized comparison of antiarrhythmic drug therapy with implantable defibrillators in patients resuscitated from cardiac arrest: the Cardiac Arrest Study Hamburg (CASH)</article-title>. <source><italic>Circulation</italic></source>. <year>2000</year>;<volume>102</volume>:<fpage>748</fpage>-<lpage>754</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Moss</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Hall</surname> <given-names>WJ</given-names></string-name>, <string-name><surname>Cannom</surname> <given-names>DS</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Improved survival with an implanted defibrillator in patients with coronary disease at high risk for ventricular arrhythmia</article-title>. <source>Multicenter Automatic Defibrillator Implantation Trial Investigators</source>. <source><italic>N Engl J Med</italic></source>. <year>1996</year>;<volume>335</volume>:<fpage>1933</fpage>-<lpage>1940</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Moss</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Zareba</surname> <given-names>W</given-names></string-name>, <string-name><surname>Hall</surname> <given-names>WJ</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Prophylactic implantation of a defibrillator in patients with myocardial infarction and reduced ejection fraction</article-title>. <source><italic>N Engl J Med</italic></source>. <year>2002</year>;<volume>346</volume>:<fpage>877</fpage>-<lpage>883</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Buxton</surname> <given-names>AE</given-names></string-name>, <string-name><surname>Lee</surname> <given-names>KL</given-names></string-name>, <string-name><surname>Fisher</surname> <given-names>JD</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>A randomized study of the prevention of sudden death in patients with coronary artery disease. Multicenter Unsustained Tachycardia Trial Investigators</article-title>. <source><italic>N Engl J Med</italic></source>. <year>1999</year>;<volume>341</volume>:<fpage>1882</fpage>-<lpage>1890</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bigger</surname> <given-names>JT</given-names> <suffix>Jr</suffix></string-name></person-group>. <article-title>Prophylactic use of implanted cardiac defibrillators in patients at high risk for ventricular arrhythmias after coronary-artery bypass graft surgery. Coronary Artery Bypass Graft (CABG) Patch Trial Investigators</article-title>. <source><italic>N Engl J Med</italic></source>. <year>1997</year>;<volume>337</volume>:<fpage>1569</fpage>-<lpage>1575</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hohnloser</surname> <given-names>SH</given-names></string-name>, <string-name><surname>Kuck</surname> <given-names>KH</given-names></string-name>, <string-name><surname>Dorian</surname> <given-names>P</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Prophylactic use of an implantable cardioverter-defibrillator after acute myocardial infarction</article-title>. <source><italic>N Engl J Med</italic></source>. <year>2004</year>;<volume>351</volume>:<fpage>2481</fpage>-<lpage>2488</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kadish</surname> <given-names>A</given-names></string-name>, <string-name><surname>Dyer</surname> <given-names>A</given-names></string-name>, <string-name><surname>Daubert</surname> <given-names>JP</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Prophylactic defibrillator implantation in patients with nonischemic dilated cardiomyopathy</article-title>. <source><italic>N Engl J Med</italic></source>. <year>2004</year>;<volume>350</volume>:<fpage>2151</fpage>-<lpage>2158</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bardy</surname> <given-names>GH</given-names></string-name>, <string-name><surname>Lee</surname> <given-names>KL</given-names></string-name>, <string-name><surname>Mark</surname> <given-names>DB</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Amiodarone or an implantable cardioverter-defibrillator for congestive heart failure</article-title>. <source><italic>N Engl J Med</italic></source>. <year>2005</year>;<volume>352</volume>:<fpage>225</fpage>-<lpage>237</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Abraham</surname> <given-names>WT</given-names></string-name>, <string-name><surname>Fisher</surname> <given-names>WG</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>AL</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Cardiac resynchronization in chronic heart failure</article-title>. <source><italic>N Engl J Med</italic></source>. <year>2002</year>;<volume>346</volume>:<fpage>1845</fpage>-<lpage>1853</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bristow</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Saxon</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Boehmer</surname> <given-names>J</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Cardiac-resynchronization therapy with or without an implantable defibrillator in advanced chronic heart failure</article-title>. <source><italic>N Engl J Med</italic></source>. <year>2004</year>;<volume>350</volume>:<fpage>2140</fpage>-<lpage>2150</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Moss</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Hall</surname> <given-names>WJ</given-names></string-name>, <string-name><surname>Cannom</surname> <given-names>DS</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Cardiac-resynchronization therapy for the prevention of heart-failure events</article-title>. <source><italic>N Engl J Med</italic></source>. <year>2009</year>;<volume>361</volume>:<fpage>1329</fpage>-<lpage>1338</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chung</surname> <given-names>MK</given-names></string-name>, <string-name><surname>Szymkiewicz</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Shao</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Aggregate national experience with the wearable cardioverter-defibrillator: event rates, compliance, and survival</article-title>. <source><italic>J Am Coll Cardiol</italic></source>. <year>2010</year>;<volume>56</volume>:<fpage>194</fpage>-<lpage>203</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Santangeli</surname> <given-names>P</given-names></string-name>, <string-name><surname>Di Biase</surname> <given-names>L</given-names></string-name>, <string-name><surname>Dello Russo</surname> <given-names>A</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Meta-analysis: age and effectiveness of prophylactic implantable cardioverter-defibrillators</article-title>. <source><italic>Ann Intern Med</italic></source>. <year>2010</year>;<volume>153</volume>:<fpage>592</fpage>-<lpage>599</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Santangeli</surname> <given-names>P</given-names></string-name>, <string-name><surname>Pelargonio</surname> <given-names>G</given-names></string-name>, <string-name><surname>Dello Russo</surname> <given-names>A</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Gender differences in clinical outcome and primary prevention defibrillator benefit in patients with severe left ventricular dysfunction: a systematic review and meta-analysis</article-title>. <source><italic>Heart Rhythm</italic></source>. <year>2010</year>;<volume>7</volume>:<fpage>876</fpage>-<lpage>882</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Charytan</surname> <given-names>DM</given-names></string-name>, <string-name><surname>Patrick</surname> <given-names>AR</given-names></string-name>, <string-name><surname>Liu</surname> <given-names>J</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Trends in the use and outcomes of implantable cardioverter-defibrillators in patients undergoing dialysis in the United States</article-title>. <source><italic>Am J Kidney Dis</italic></source>. <year>2011</year>;<volume>58</volume>:<fpage>409</fpage>-<lpage>417</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Greenspon</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Prutkin</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Sohail</surname> <given-names>MR</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Timing of the most recent device procedure influences the clinical outcome of lead-associated endocarditis results of the MEDIC (Multicenter Electrophysiologic Device Infection Cohort)</article-title>. <source><italic>J Am Coll Cardiol</italic></source>. <year>2012</year>;<volume>59</volume>:<fpage>681</fpage>-<lpage>687</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Aung</surname> <given-names>T</given-names></string-name>, <string-name><surname>Thapamager</surname> <given-names>SB</given-names></string-name>, <string-name><surname>Khalighi</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Topical Antibiotic and Skin Antiseptic Prophylaxis after Placement of Cardiac Electronic Implantable Device (CEID): A Prospective Randomized Trial. Abstract</article-title>. <source><italic>J Heart Dis</italic></source>. <year>2013</year>;<volume>10</volume>:<fpage>316</fpage>. <comment>(Article in press)</comment>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

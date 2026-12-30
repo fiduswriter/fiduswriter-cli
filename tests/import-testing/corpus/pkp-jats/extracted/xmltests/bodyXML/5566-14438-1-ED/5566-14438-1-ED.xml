@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5566-14438-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Food &#x0026; nutrition research</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Enhancement of the folate content in Egyptian pita bread</article-title>
+<alt-title>Folate in pita bread</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Hefni</surname>
+<given-names initials="M.">Mohammed</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Witth&#x00F6;ft</surname>
+<given-names initials="C.M.">Cornelia M</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Dept of Food Science, Swedish University of Agricultural Sciences, PO Box 7051, Se-75007 Uppsala, Sweden</aff>
+<aff id="aff0002"><sup>2</sup>Food Industries Department, Mansoura University, Mansoura, Egypt</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Cornelia M Witth&#x00F6;ft, Dept of Food Science, Swedish University of Agricultural Sciences, PO Box 7051, Se-75007 Uppsala, Sweden <email>Cornelia.Witthoft@lmv.slu.se</email> Phone: &#x002B;46 18 671319; Fax : &#x002B;46 18 672995</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract:</title>
+<p><bold><italic>Introduction:</italic></bold> Egypt has a high incidence of neural tube defects related to folate deficiency. One major food source for folate is pita (baladi) bread, which is consumed daily. Bioprocessing, e.g. germination, has been reported to increase the folate content in cereals. The aim was to produce pita bread with increased folate content using germinated wheat flour (GWF).</p>
+<p><bold><italic>Methods:</italic></bold> The effects of germination and drying conditions prior to milling on folate content in wheat grains were studied. Pita bread was baked from wheat flour substituted with different levels of GWF. The folate content in dough and bread and rheological properties of dough were determined.</p>
+<p><bold><italic>Results:</italic></bold> Germination of wheat grains resulted in, depending on temperature, 3-4 fold higher folate content with a maximum of 61 &#x00B5;g/100g DM. The folate content in both, flour and bread increased 1.5-4 fold depending on the level of flour replacement with GWF. Pita bread baked with 50 &#x0025; sieved GWF was acceptable with respect to colour and layer separation, and had a folate content of 50 &#x00B5;g/100g DM compared with 30 &#x00B5;g/100g DM in conventional pita bread (0 &#x0025; GWF).</p>
+<p><bold><italic>Conclusion:</italic></bold> Using 50 &#x0025; GWF, pita bread with increased folate content, acceptable for the Egyptian consumer, was produced. Consumption of this bread would increase the average daily folate intake by 75 &#x00B5;g.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>wheat grains</kwd>
+<kwd>bioprocessing</kwd>
+<kwd>germination</kwd>
+<kwd>baladi bread</kwd>
+<kwd>folate</kwd>
+</kwd-group>
+<counts>
+<fig-count count="6"/>
+<table-count count="0"/>
+<ref-count count="20"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Egypt has an estimated incidence of neural tube defects of 4.5/1000 pregnancies (<xref ref-type="bibr" rid="cit0001">1</xref>; <xref ref-type="bibr" rid="cit0002">2</xref>) indicating that folate deficiencies exist in several population groups (<xref ref-type="bibr" rid="cit0003">3</xref>).</p>
+<p>One of the important folate sources in Egypt is wheat flour with a per capita consumption as high as 363 g/day, providing about 66 energy &#x0025; (<xref ref-type="bibr" rid="cit0004">4</xref>). Wheat flour is almost completely consumed in form of pita bread, which is in Egypt referred to as baladi bread. It is circular, flat bread with almost no crumb forming a pocket from two layers (<xref ref-type="fig" rid="f0001">Fig. 1</xref>), and is produced from high extraction-rate wheat flour. There is no agreement on characteristics to judge the quality of pita bread (<xref ref-type="bibr" rid="cit0005">5</xref>), but layer separation, crust, shape and color are the parameters for subjective evaluation. No representative folate intake data are available for Egypt, but it was estimated that cereal foods could contribute with ca 60 &#x0025; to the daily folate intake (<xref ref-type="bibr" rid="cit0006">6</xref>).</p>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title>Traditional Egyptian pita bread (left &#x2013; from above, right &#x2013; cut open)</title></caption>
+<graphic xlink:href="5566-14438-1-ED_F0001.jpg"/>
+</fig>
+<p>Recently in 2010, Egypt introduced mandatory folic acid and iron fortification of the flour used for the production of subsidized pita bread (<xref ref-type="bibr" rid="cit0007">7</xref>; personal communication with Prof Azza Gohar, National Nutrition Institute, Cairo, Egypt) to reduce incidence of both, neural tube defect pregnancies and anemia. However, there is still a debate regarding the ambiguous role of synthetic folic acid in promotion of e.g. colorectal cancer (<xref ref-type="bibr" rid="cit0008">8</xref>) and other potential adverse or positive health effects (<xref ref-type="bibr" rid="cit0009">9</xref>-<xref ref-type="bibr" rid="cit0012">12</xref>). Therefore, careful monitoring and adjustment of the fortification level is necessary after begin of the fortification programme and complementive approaches to enhance folate intake in the Egyptian population are demanded.</p>
+<p>Different methods of bio-processing, e.g. fermentation and germination, have been shown to increase the content of folate and other micronutrients in cereal-grain and other foods (<xref ref-type="bibr" rid="cit0013">13</xref>-<xref ref-type="bibr" rid="cit0017">17</xref>), and several of these methods are commonly used during household and industrial production of traditional and contemporary Egyptian foods.</p>
+<p>Aim of the current study<sup><xref ref-type="fn" rid="citl0001">1</xref></sup> was to increase the folate content in pita bread using a traditional Egyptian household procedure for the preparation and as candidate functional ingredient germinated wheat flour.</p>
+</sec>
+<sec id="s0002">
+<title>Material and Methods</title>
+<sec id="s0002-0001">
+<title>Food samples</title>
+<p>Wheat grains (<italic>triticum aestivum</italic>) and wheat flour (extraction rate 82 &#x0025;) were supplied from Lantm&#x00E4;nnen, J&#x00E4;rna, Sweden. Grains were harvested in the year 2008 and derived from an unknown mix of varieties commonly grown in Sweden. Dried yeast (Kronj&#x00E4;st, j&#x00E4;stbolaget, Sollentuna, Sweden) was purchased in a food store in Uppsala.</p>
+</sec>
+<sec id="s0002-0002">
+<title>Experimental</title>
+<p>Germination and drying experiments and subsequent milling for the preparation of wheat flour for pita bread baking were carried out as depicted in <xref ref-type="fig" rid="f0002">Fig. 2</xref>. Germination was carried out in a leavening cupboard (Elektro Helios, Stockholm, Sweden) during 48 h at 20, 25, 30 and 35&#x00B0;C. The following drying conditions for wheat germs (germinated at 30&#x00B0;C) were tested using a drying oven (Heraeus, D-63450, Hannover, Germany): 35&#x00B0;C &#x2013; 6 h; 50&#x00B0;C &#x2013; 4 h; 70&#x00B0;C &#x2013; 2 h; 90&#x00B0;C &#x2013; 1 h, aiming for a final dry matter (DM) of 85 &#x0025;.</p>
+<fig id="f0002">
+<label>Figure 2.</label>
+<caption><title>Preparation of germinated wheat flour (left) and pita bread baking (right). *Germination was carried out at 20, 25, 30 &#x0026; 35&#x00B0;C. Drying conditions were 35&#x00B0;C &#x2013; 6 h; 50&#x00B0;C &#x2013; 4 h; 70&#x00B0;C &#x2013; 2 h; 90&#x00B0;C &#x2013; 1 h. RH &#x003D; relative humidity. DM &#x003D; dry matter.</title></caption>
+<graphic xlink:href="5566-14438-1-ED_F0002.jpg"/>
+</fig>
+<p>Pita bread was baked using a sponge dough method (<xref ref-type="fig" rid="f0002">Fig. 2</xref>; 300 g flour, 1.5 g dried yeast, 3 g NaCl, 3 g sugar, 174 ml water), using flour (extraction rate 82 &#x0025;) substituted with 0, 25, 50 or 100 &#x0025; sieved (219 &#x00B5;m) germinated (30&#x00B0; for 48h, <xref ref-type="fig" rid="f0002">Fig. 2</xref>) wheat flour.</p>
+<p>Folate content in dough and bread samples was quantified using HPLC (<xref ref-type="bibr" rid="cit0006">6</xref>). Dry matter (DM) in cereal, dough and bread samples was determined according to AOAC (<xref ref-type="bibr" rid="cit0018">18</xref>). Rheological properties of the dough were determined by farinograph (Brabender OHG, Duisburg, Germany) according to AACC (<xref ref-type="bibr" rid="cit0019">19</xref>).</p>
+<p>Data are expressed as mean and standard error of mean (SEM) from duplicate trials and duplicate analysis. The sum of quantified folate forms (tetrahydrofolate, 5-methyl-tetrahydrofolate and 10-formyl-folic acid) was after correction for molecular weights expressed as folic acid in &#x00B5;g/100 g DM (<xref ref-type="bibr" rid="cit0020">20</xref>). Treatments and their effect on folate content were compared using general linear model. Effects of the different conditions within each treatment were analysed using Tukey&#x2019;s pairwise comparison (SAS, version 9.1, SAS Institute Inc., Cary, NC, USA); differences were considered significant at p&#x003E;0.05.</p>
+</sec>
+<sec id="s0002-0003">
+<title>Results and discussion</title>
+<p>Germination of wheat grains resulted, in accordance to findings by others (<xref ref-type="bibr" rid="cit0016">16</xref>; <xref ref-type="bibr" rid="cit0017">17</xref>), in a 3- to 4-fold higher folate content as compared to the initial 14 &#x00B5;g/100g (<xref ref-type="fig" rid="f0003">Fig. 3</xref>). Maximum folate content was found after germination at 25 and 30&#x00B0;C (<xref ref-type="fig" rid="f0003">Fig. 3</xref>). The folate content of unsieved and sieved GWF (after germination at 30&#x00B0;C) was 72&#x002B;3 &#x00B5;g/100 g and 56&#x002B;3 &#x00B5;g/100 g DM. Drying of germinated wheat grains did not significantly (p&#x003D;0.61) affect the folate content as compared to fresh germinated grains, resulting in a folate content of 56-72 &#x00B5;g/100 g DM.</p>
+<fig id="f0003">
+<label>Figure 3.</label>
+<caption><title>Folate content (&#x00B5;g/100g DM &#x00B1; SEM) in native and germinated wheat grains at different temperatures. Folate values (means from duplicate trials and duplicate analyses) are the sum of quantified folate forms (tetrahydrofolate, 5-methyl-tetrahydrofolate and 10-formyl-folic acid) expressed as folic acid after correction for molecular weights. Different superscripts represent significant differences (p&#x003C;0.05).</title></caption>
+<graphic xlink:href="5566-14438-1-ED_F0003.jpg"/>
+</fig>
+<p>The addition of increasing amounts of sieved germinated wheat flour resulted in enhanced folate content in dough, but rheological properties were affected adversely (<xref ref-type="fig" rid="f0004">Fig. 4</xref>). Baking of pita bread after addition of various amounts of sieved germinated wheat flour resulted in a net increase of folate content in both, flour and bread (<xref ref-type="fig" rid="f0005">Fig. 5</xref>). Pita bread baked with 50 &#x0025; sieved GWF was acceptable with respect to taste, colour and layer separation (data not shown, 20), and had a folate content of 50 &#x00B5;g/100 g DM compared with 30 &#x00B5;g/100 g DM in conventional bread (0 &#x0025; GWF). Fermentation of dough increased the folate content (<xref ref-type="fig" rid="f0006">Fig. 6</xref>); similar observations were reported for other types of bread (<xref ref-type="bibr" rid="cit0013">13</xref>; <xref ref-type="bibr" rid="cit0014">14</xref>). Subsequent baking of the pita bread did not affect the folate content (<xref ref-type="fig" rid="f0006">Fig. 6</xref>).</p>
+<fig id="f0004">
+<label>Figure 4.</label>
+<caption><title>Folate content (&#x00B5;g/100g DM) and dough stability time (min) in dough samples prepared after substitution with sieved germinated wheat flour (GWF). Folate values (means from duplicate trials and duplicate analyses) are the sum of quantified folate forms (tetrahydrofolate, 5-methyl-tetrahydrofolate and 10-formyl-folic acid) expressed as folic acid after correction for molecular weights. Dough stability data derive from duplicate trials.</title></caption>
+<graphic xlink:href="5566-14438-1-ED_F0004.jpg"/>
+</fig>
+<fig id="f0005">
+<label>Figure 5.</label>
+<caption><title>Folate content (&#x00B5;g/100g DM, &#x00B1; SEM) in flour (left, green bars) and bread (right, maroon bars) after substitution with sieved GWF. Folate values (means from duplicate trials and duplicate analyses) are the sum of quantified folate forms (tetrahydrofolate, 5-methyl-tetrahydrofolate and 10-formyl-folic acid) expressed as folic acid after correction for molecular weights. Bars with different letters within the same group are significantly different (p&#x003C;0.05).</title></caption>
+<graphic xlink:href="5566-14438-1-ED_F0005.jpg"/>
+</fig>
+<fig id="f0006">
+<label>Figure 6.</label>
+<caption><title>Net increase of folate content (&#x00B5;g/100g DM, &#x00B1; SEM) in pita bread with 50 &#x0025; sieved GWF during baking. Folate values (means from duplicate trials and duplicate analyses) are the sum of quantified folate forms (tetrahydrofolate, 5-methyl-tetrahydrofolate and 10-formyl-folic acid) expressed as folic acid after correction for molecular weights. Bars with different letters are significantly different (p&#x003C;0.05).</title></caption>
+<graphic xlink:href="5566-14438-1-ED_F0006.jpg"/>
+</fig>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Conclusions</title>
+<p>Egyptian pita bread with enhanced folate content of 50 &#x00B5;g/100 g (compared to 30 &#x00B5;g/100 g using native wheat flour) could be produced by adding 50 &#x0025; sieved GWF. Consumption of this bread would increase the average daily folate intake by approximately 75 &#x00B5;g.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgement</title>
+<p>A PhD grant (MH) from the Egyptian Ministry of Higher Education is gratefully acknowledged. We would like to thank Lantm&#x00E4;nnen R&#x0026;D, J&#x00E4;rna, Sweden, for supplying the wheat grains and flour and Lantm&#x00E4;nnen Mills AB, Uppsala, Sweden, for the milling. Folate standards were a kind gift from Merck Eprova AGF, Schaffhausen, Switzerland.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="book"><collab>Flour Fortification Initiative (FF)</collab>. <comment>FFI Country Information</comment>: <publisher-loc>Egypt</publisher-loc>. <publisher-name>Overview of Progress Toward Fortification</publisher-name>. <year>2009</year> <comment>Apr. [cited 2010 Aug 24]</comment>. Available from: URL: <ext-link ext-link-type="uri" xlink:href="http://www.sph.emory.edu/wheatflour/Egypt.php">http://www.sph.emory.edu/wheatflour/Egypt.php</ext-link>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Temtamy</surname> <given-names>SA</given-names></string-name>, <string-name><surname>Abdel Maguid</surname> <given-names>N</given-names></string-name>, <string-name><surname>Mazen</surname> <given-names>I</given-names></string-name>, <string-name><surname>Ismail</surname> <given-names>SR</given-names></string-name>, <string-name><surname>Kassem</surname> <given-names>NS</given-names></string-name>, <string-name><surname>Bassiouni</surname> <given-names>R</given-names></string-name></person-group>. <article-title>A Genetic epidemiological study of malformations at birth in Egypt</article-title>. <source>EMHJ</source> <year>1998</year>;<volume>4</volume>(<issue>2</issue>):<fpage>252</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hussein</surname> <given-names>L</given-names></string-name>, <string-name><surname>Hermann-Kunz</surname> <given-names>E</given-names></string-name>, <string-name><surname>Dortschy</surname> <given-names>E</given-names></string-name>, <string-name><surname>Kohlmeier</surname> <given-names>L</given-names></string-name>, <string-name><surname>Kuhn</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Food consumption patterns and nutrient intakes among selected Egyptian population groups deferring in their socioeducation status</article-title>. <source>Egypt J Nutr</source> <year>1995</year>;<volume>10</volume>:<fpage>75</fpage>-<lpage>113</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="web"><collab>Food and Agricultural Organization (FAO)</collab>. <article-title>Food Balance Sheet</article-title>. <source>Egypt-2005</source>. <comment>[cited 2007 Nov 4]</comment>. Available from: URL: <comment><ext-link ext-link-type="uri" xlink:href="http://faostat.fao.org/site/368/default.aspx#ancor">http://faostat.fao.org/site/368/default.aspx#ancor</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Morad</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Doherty</surname> <given-names>CA</given-names></string-name>, <string-name><surname>Rooney</surname> <given-names>LW</given-names></string-name></person-group>. <article-title>Effect of sorghum variety on baking properties of US conventional bread, Egyptian pita &#x201C;Balady&#x201D; bread and cookies</article-title>. <source>J Food Sci</source> <year>1984</year>;<volume>49</volume>:<fpage>1070</fpage>&#x2013;<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hefni</surname> <given-names>M</given-names></string-name>, <string-name><surname>&#x00D6;hrvik</surname> <given-names>V</given-names></string-name>, <string-name><surname>Tabekha</surname> <given-names>M</given-names></string-name>, <string-name><surname>Witth&#x00F6;ft</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Folate content in foods commonly consumed in Egypt</article-title>. <source>Food Chem</source> <year>2010</year>;<volume>121</volume>:<fpage>540</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="web"><collab>Global Alliance for Improved Nutrition (GAIN)</collab>. <article-title>WFP, MOSS and GAIN celebrate start of flour fortification in Egypt to reduce widespread anemia by 28&#x0025;</article-title>. <year>2009</year> <comment>[cited 2009 Nov 27]</comment>. Available from: URL: <comment><ext-link ext-link-type="uri" xlink:href="http://www.gainhealth.org/press-releases/wfp-moss-and-gain-celebrate-start-flour-fortification-egypt-reduce-widespread-anemia-">http://www.gainhealth.org/press-releases/wfp-moss-and-gain-celebrate-start-flour-fortification-egypt-reduce-widespread-anemia-</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mason</surname> <given-names>JB</given-names></string-name>, <string-name><surname>Dickstein</surname> <given-names>A</given-names></string-name>, <string-name><surname>Jacques</surname> <given-names>PF</given-names></string-name>, <string-name><surname>Haggarty</surname> <given-names>P</given-names></string-name>, <string-name><surname>Selhub</surname> <given-names>J</given-names></string-name>, <string-name><surname>Dallal</surname> <given-names>G</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>A temporal association between folic acid fortification and an increase in colorectal cancer rates may be illuminating important biological principles: a hypothesis</article-title>. <source>Cancer Epidemiol Biomarkers Prev</source> <year>2007</year>;<volume>16</volume>:<fpage>1325</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Boushey</surname> <given-names>CJ</given-names></string-name>, <string-name><surname>Beresford</surname> <given-names>SA</given-names></string-name>, <string-name><surname>Omenn</surname> <given-names>GS</given-names></string-name>, <string-name><surname>Motulsky</surname> <given-names>AG</given-names></string-name></person-group>. <article-title>A quantitative assessment of plasma homocysteine as a risk factor for vascular disease</article-title>. <source>JAMA</source> <year>1995</year>;<volume>274</volume>:<fpage>1049</fpage>-<lpage>57</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Seshadri</surname> <given-names>S</given-names></string-name>, <string-name><surname>Beiser</surname> <given-names>A</given-names></string-name>, <string-name><surname>Selhub</surname> <given-names>J</given-names></string-name>, <string-name><surname>Jacques</surname> <given-names>PF</given-names></string-name>, <string-name><surname>Rosenberg</surname> <given-names>IH</given-names></string-name>, <string-name><surname>D&#x2019;Agostino</surname> <given-names>RB</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Plasma homocysteine as a risk factor for dementia and Alzheimer&#x2019;s disease</article-title>. <source>N Engl J Med</source> <year>2002</year>;<volume>346</volume>:<fpage>476</fpage>-<lpage>83</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wald</surname> <given-names>DS</given-names></string-name>, <string-name><surname>Law</surname> <given-names>M</given-names></string-name>, <string-name><surname>Morris</surname> <given-names>JK</given-names></string-name></person-group>. <article-title>Homocysteine and cardiovascular disease: evidence on causality from a meta-analysis</article-title>. <source>BMJ</source> <year>2002</year>;<volume>325</volume>:<fpage>1202</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Smith</surname> <given-names>AD</given-names></string-name>, <string-name><surname>Kim</surname> <given-names>Y-I</given-names></string-name>, <string-name><surname>Refsum</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Is folic acid good for everyone?</article-title> <source>Am J Clin Nutr</source> <year>2008</year>;<volume>87</volume>(<issue>3</issue>),<fpage>517</fpage>-<lpage>33</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Osseyi</surname> <given-names>ES</given-names></string-name>, <string-name><surname>Wehling</surname> <given-names>RL</given-names></string-name>, <string-name><surname>Albrecht</surname> <given-names>JA</given-names></string-name></person-group>. <article-title>HPLC determination of stability and distribution of added folic acid and some endogenous folates during breadmaking</article-title>. <source>Cereal Chem</source> <year>2001</year>;<volume>78</volume>:<fpage>375</fpage>&#x2013;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kariluoto</surname> <given-names>S</given-names></string-name>, <string-name><surname>Vahteristo</surname> <given-names>L</given-names></string-name>, <string-name><surname>Salovaara</surname> <given-names>H</given-names></string-name>, <string-name><surname>Katina</surname> <given-names>K</given-names></string-name>, <string-name><surname>Liukkonen</surname> <given-names>KH</given-names></string-name>, <string-name><surname>Piironen</surname> <given-names>V</given-names></string-name></person-group>. <article-title>Effect of baking method and fermentation on folate content of rye and wheat breads</article-title>. <source>Cereal Chem</source> <year>2004</year>;<volume>81</volume>:<fpage>134</fpage>&#x2013;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>J&#x00E4;gerstad</surname> <given-names>M</given-names></string-name>, <string-name><surname>Piironen</surname> <given-names>V</given-names></string-name>, <string-name><surname>Walker</surname> <given-names>C</given-names></string-name>, <string-name><surname>Ros</surname> <given-names>G</given-names></string-name>, <string-name><surname>Carnovale</surname> <given-names>E</given-names></string-name>, <string-name><surname>Holasova</surname> <given-names>M</given-names></string-name>, <string-name><surname>Nau</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Increasing natural food folates through bioprocessing and biotechnology</article-title>. <source>Trends Food Sci Tech</source> <year>2005</year>;<volume>16</volume>(<issue>6-7</issue>):<fpage>298</fpage>-<lpage>306</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kariluoto</surname> <given-names>S</given-names></string-name>, <string-name><surname>Liukkonen</surname> <given-names>K</given-names></string-name>, <string-name><surname>Myllym&#x00E4;ki</surname> <given-names>O</given-names></string-name>, <string-name><surname>Vahteristo</surname> <given-names>L</given-names></string-name>, <string-name><surname>Kaukovirta-Norja</surname> <given-names>A</given-names></string-name>, <string-name><surname>Piironen</surname> <given-names>V</given-names></string-name></person-group>. <article-title>Effect of germination and thermal treatments on folates in rye</article-title>. <source>J Agric Food Chem</source> <year>2006</year>;<volume>54</volume>:<fpage>9522</fpage>&#x2013;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Koehler</surname> <given-names>P</given-names></string-name>, <string-name><surname>Hartmann</surname> <given-names>G</given-names></string-name>, <string-name><surname>Wieser</surname> <given-names>H</given-names></string-name>, <string-name><surname>Rychlik</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Changes of folates, dietary fiber, and proteins in wheat as affected by germination</article-title>. <source>J Agric Food Chem</source> <year>2007</year>;<volume>55</volume>:<fpage>4678</fpage>-<lpage>83</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="book"><collab>AOAC</collab>. <chapter-title>Official methods of analysis (17<sup>th</sup> ed.)</chapter-title>. <publisher-loc>Arlington, VA</publisher-loc>: <publisher-name>Association of Official Analytical Chemists</publisher-name>. <year>2000</year>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="book"><collab>AACC</collab>. <chapter-title>Approved methods of American association of cereal chemists (10th ed.)</chapter-title>. <publisher-loc>St Paul</publisher-loc>: <publisher-name>American Association of Cereal Chemists, Inc.</publisher-name>;<year>2000</year>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hefni</surname> <given-names>M</given-names></string-name>, <string-name><surname>Witth&#x00F6;ft</surname> <given-names>CM</given-names></string-name></person-group>. <article-title>Increasing the folate content in Egyptian baladi bread using germinated wheat flour</article-title>. <source>LWT-Food Sci Technol</source> <year>2010</year>; <comment>doi</comment>:<pub-id pub-id-type="doi">10.1016/j.lwt.2010.06.023</pub-id>.</mixed-citation></ref>
+</ref-list>
+<fn-group>
+<fn id="citl0001"><label>1</label><p>Portions of this paper were originally published in Hefni M, Witth&#x00F6;ft CM. Increasing the folate content in Egyptian baladi bread using germinated wheat flour. LWT-Food Sci Technol 2010; doi:10.1016/j.lwt.2010.06.023.</p></fn>
+</fn-group>
+</back>
+</article>

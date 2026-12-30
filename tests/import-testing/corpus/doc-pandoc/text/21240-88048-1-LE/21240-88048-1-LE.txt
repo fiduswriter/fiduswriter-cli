@@ -1,0 +1,314 @@
+﻿Original Research Article
+Accepted: 25 April 2013
+Benefits of probabilistic sensitivity analysis – a review of NICE decisions
+
+Erpur Adalsteinsson, senior HTA analyst1, Mondher Toumi, professor2
+
+1Novo Nordisk, Vandtårnsvej 114, 2860 Søborg, Denmark, erpura@hotmail.com
+2University Claude Bernard Lyon I UFR d'Odontologie
+11, rue Guillaume Paradin, 69372 LYON CEDEX 08, France
+
+
+Contributor statement
+Erpur Adalsteinsson contributed with conception, design, search, analysis of data, drafting article and approval of final manuscript.
+Mondher Toumi contributed with design, analysis of data, critical proofreading and approval of final manuscript.
+
+
+Article Summary
+
+Article Focus: 
+    • How is probabilistic sensitivity analysis used in decision making by the NICE
+Key Messages
+    • NICE applicants should pay attention to probabilistic sensitivity analysis as this was seen to be a key driver of decision making
+Strengths and Limitations
+    • Systematic search of all published technology appraisals performed by NICE
+    • Only 31 technology appraisals could be included in final review
+
+
+Data Sharing statement
+
+There is no additional data available
+
+
+Disclaimer
+
+Statements in this article is solely the opinion of the authors and not their employers
+
+Erpur Adalsteinsson has completed the Unified Competing Interest form at
+www.icmje.org/coi_disclosure.pdf (available on request from the corresponding author) and declare that E.A  has relationships with Novo Nordisk that might have an interest in the submitted work in the previous 3 years; their spouses, partners, or children have no financial relationships that may be relevant to the submitted work; and E.A has no non-financial interests that may be relevant to the submitted work.
+
+
+
+Abstract
+Objective
+Since 2004, the National Institute of Health and Clinical Excellence (NICE) has required manufacturers to conduct a probabilistic sensitivity analysis in their technology appraisals. The objective of this review is to assess the cost effectiveness of different technology appraisals and compare them with the actual decision made by the NICE based on probabilistic sensitivity analysis
+
+Methods
+The search term “probabilistic sensitivity analysis” was used on the NICE homepage (2012-01-25). The appraisals identified in the search were assessed and subjected to further review if a probability of being cost effective was provided, regardless of the threshold indicated. If several probabilities were provided, the number provided by the evidence review group was used. If several scenarios were presented, the base case scenario was chosen. Finally, the probabilities of being cost effective were compared with the actual decision made, which could result in two outcomes: recommended or not recommended.
+
+Results
+A total of 31 assessments were included for final review. The results were plotted on a graph to illustrate whether there was a relationship between the PSA outcomes and the final recommendation. The assessments were ranked according to their probability of being cost effective. 
+
+Conclusions
+A higher probability of a technology being cost effective was correlated with more positive decision making. There appeared to be a clear threshold at which technologies with a 40% certainty of being cost effective tended to be recommended, whereas those below the threshold were not recommended. The reports suggested that the ICER estimate was not a robust driver of decision making. A NICE applicant should pay increased attention to the PSA in addition to the ICER estimate.
+Introduction
+
+Health technology assessment and economic evaluation are increasingly being used to inform decision making and allocate limited funding in healthcare. These methods are becoming more frequently implemented as health care costs are rapidly increasing in an ageing population. Most, if not all, decision makers are facing uncertainty when evaluating new health care technologies. This uncertainty is due to several factors, including a lack of long-term data on efficacy and safety and a lack of credible data on costs and utilities. Economic modelling is inevitable to bridge the gap between clinical trial settings, often with surrogate endpoints, and the decision makers’ need to make decisions on how the technology is likely to work in real-life settings[1].
+
+Economic modelling often results in incremental cost effectiveness ratios (ICERs) compared to other interventions. However, this value is linked to uncertainties due to several factors, such as variability in the underlying data, choice of economic model and whether the results are valid for the intended population. A sensitivity analysis is a tool that aims to address this uncertainty. There are numerous types of sensitivity analyses, such as the simple one, which includes varying one (univariate) or more (multivariate) variables simultaneously and plotting the results depending on various scenarios. This analysis is often referred to as a deterministic sensitivity analysis. 
+
+This type of sensitivity analysis, however, is limited because it does not reveal the likelihood of each scenario occurring. To demonstrate the possibility of a technology being cost effective at a certain threshold, a probabilistic sensitivity analysis (PSA) is required in which distributions of the variables being modelled can be set although PSA also is also useful in testing the robustness of the models.This analysis aims to demonstrate the robustness of the ICER with regard to input. The result can be expressed as the likelihood of being cost effective at a certain threshold. However, a PSA does not have the ability to reduce uncertainty regarding the analytical method being used[2]. 
+
+Since 2004, the National Institute of Health and Clinical Excellence have required manufacturers to conduct a PSA in their technology appraisals. The NICE is among other things responsible for issuing clinical guidelines and single technology appraisals in UK and is one the most prominent HTA agencies in the worlds. The results of an PSA are typically expressed as a cost effectiveness acceptability curve[3]. Manufacturers should clearly justify why certain variables in the analysis was included or excluded. 
+
+How is PSA used by the NICE?
+
+As discussed, PSA has the advantage of showing the probability of a technology being cost effective at various thresholds. A high probability of being cost effective should lead to a more positive outcome in a technology appraisal, whereas the opposite should apply for a low probability. As decision makers are likely to be risk averse, the actual distribution of the results should also play an important role. Figure 1 shows the results of a PSA, which are typically presented in a cost-effectiveness plane with a willingness to pay (WTP) curve that passes through the origin. This curve is often also referred to as the acceptability curve. The higher the willingness to pay, the steeper the curve is. The results are usually concentrated in the upper right corner when a new technology is better but also more costly than an older technology. There are also methodological challenges with results outside of the upper right corner. Interventions in the lower left quadrant are less effective but have lower costs, which mean that a high ICER is preferred over a low ICER. If a new technology is introduced that is less effective than previous technology, it should come with as large an increase in savings as possible. ICERs in the other two quadrants can hardly be graded because they are either good (i.e., favourable effect and negative cost) or bad (i.e., favourable cost and negative effect). Therefore, results concentrated around one point estimate in the upper right corner should provide the least uncertainty concerning the ICER estimate[4].
+
+The objective of this review is to assess the outcomes of different probabilities of being cost effective and to compare them with the actual decision made by the NICE regardless of what cost effectiveness thresholds is applied. The institute typically accept technologies with a ICER  ranging between £20 000 and £30 000 per QALY, although higher values  may apply for end-of-life treatments[5]. It is currently poorly understood how the results of PSA are used in practice by NICE. 
+
+Figure 1 PSA on a cost-effectiveness plane with the diagonal willingness to pay line
+
+The slope of the willingness to pay line determines the threshold.
+Method
+
+The search term “probabilistic sensitivity analysis” was used on the NICE homepage (2012-01-25) and resulted in 90 items.  In total, the NICE has published more than 250 technology appraisals. No additional search was deemed to be needed as all technology appraisals are published on NICE homepage.  The results found in the search were assessed and included for further review if a probability of being cost effective was provided, regardless of the threshold indicated. If several probabilities were provided, the number provided by the evidence review group was used rather than the number provided by the manufacturer because this number is more likely to be used in decision making. If several scenarios were presented, the base case scenario was chosen. All of the mentioned thresholds were presented, as NICE appeared to have used several thresholds, often in the same reports. Finally, the probabilities of being cost effective were compared with the actual decision made, which could result in two outcomes: recommended or not recommended. 
+
+Results
+
+
+Figure 2 illustrates the search, which led to 31 results being included for final review. Most of the initial search had to be excluded due to lack of information about probability of cost effectiveness. 
+
+Figure 2 A flow chart of the included health technology assessments
+
+
+Approximately 2/3 of the assessments contained no details about the likelihood of cost effectiveness
+
+These 31 assessments came from a total of 30 reports, as one report (TA 118) contained probabilities from more than one technology. The reports were from various technologies, with cancer treatments dominating, constituting 16 of the 31 decisions, followed by five decisions in inflammatory diseases. Table 1 illustrates the results.
+
+
+Table 1 Summary of the findings
+TA Nr is the technology appraisal number. The probabilities of being cost effective are ranked in order starting from the lowest probability. In some cases, several thresholds and probabilities were presented.
+
+
+As shown, a variety of thresholds were indicated in the reports, ranging from £15 000 to £70 000, and in some reports, several thresholds were mentioned. The most common thresholds were £20 000 and/or £30 000. The results were plotted to illustrate whether there was a relationship between the PSA outcomes and the final recommendation. The assessments were ranked according to their probability of being cost effective. If several thresholds were mentioned, the lowest threshold was chosen to rank them, but both the lowest and highest thresholds are illustrated in figure 3.
+
+
+Figure 3 Probabilities ranked in order and graphically demonstrated 
+
+Dot = recommended, square = not recommended. The vertical line between the dots indicates that several thresholds and probabilities were presented
+
+
+As shown, there only seemed to be a few exceptions from the pattern that a high probability of cost effectiveness at the mentioned thresholds led to a positive outcome, whereas a low probability led to a negative recommendation. There appeared to be a threshold at which the decision maker wanted a probability of 40% or more to feel safe about the likelihood of cost effectiveness. The one exception in which a low probability was recommended was growth hormone, for which several thresholds were mentioned, and for the highest threshold £50 000, the probability of being cost effective was found to be 100%. Infliximab was also recommended with a 38% probability of being cost effective. Four technologies did not obtain a positive outcome, even though a high probability was presented. For imatinib, the health economic evidence was found to be uncertain; for ranibizumab, the committee found uncertainties in the economic model; and for both dasatinib and everolimus, it was stated that there were uncertainties in the ICER calculation. Figure 4 illustrates the relationship between the likelihood of cost effectiveness and the proportion of recommendations.
+
+
+Figure 4 The proportion recommended versus the probability of cost effectiveness
+
+
+None of the treatments were recommended below a probability of 20%
+
+Discussion
+
+
+A PSA is a more informative statistical analysis than simpler versions of statistical analysis, such as the deterministic method. The method not only addresses the confidence interval of the point estimate of an ICER, but combined with an acceptability curve; it also provides the decision maker with further confidence that the results are robust. The main argument is that a PSA is the only sensitivity analysis that can potentially address uncertainties in all inputs, not only a subset[6].
+
+For advanced economic models, e.g., Markov models with numerous transitions; it can be time consuming to perform the required PSA. It can also require extensive computer resources, and in some cases, the submitting company does not own the model being used, making it more complicated to perform. 
+
+It should therefore be fair to assume that the requirement to perform a PSA gives the decision maker increased confidence compared with a simple point estimate of an ICER. In this review, no comment was found in the reports about the distribution of the PSA. If a deterministic analysis gives an ICER below a certain threshold, there is, on average, at least a 50% probability that the technology will be cost effective. These results show that a 40% probability of being cost effective is enough in most cases, with a few exceptions. The three results that were accepted between 40% and 50% probability are also worth noting. The technologies accepted were against gastric cancer, rheumatoid arthritis, and hepatitis B, which are considered severe conditions, so it  shows that the NICE was willing to accept a point estimate slightly above the normal range for severe conditions with few effective treatment options. In the reports it was surprisingly not argued for why different values were used as basis for probability calculations.. The only disease area where there generally is a higher willingness to pay  is for end of life treatments[7].
+
+A limitation of this analysis is that only a fraction of the published technology reports could be included due lack of information about probability of cost effectiveness. The conclusion has also not been tested in a statistical model e.g. regression analysis of potential confounders. One could also argue that the deterministic cost per QALY is likely to be highly correlated with the probability of being cost effective at a given threshold and therefore also important for decision making. The included assessments were considered too few to perform an analysis of subgroups such as which committee made the decision, which group produced the report etc.
+
+In this review, the reports from the evidence review groups were not assessed; the arguments from the committee were the main focus used to assess the committee evaluation of the PSA. NICE decision making for recommending a drug is multifactorial, and some criteria could be implicit, while here, we only focused on the PSA. However, it is clear that the PSA is a critical factor for decision makers. Similar research has revealed similar results, in which the distribution of the ICER is hardly commented on in the assessments[8].
+
+Conclusion
+
+A PSA has been mandatory in technology appraisals since 2004 for the NICE. A higher probability of a technology being cost effective seems to logically correlate with more positive decision making, and there appears to be a threshold at which technologies with a 40% certainty of being cost effective tend to be recommended, whereas those below this threshold are not recommended. Although the distribution of the PSA was rarely commented on, it is a critical issue for decision makers. A NICE applicant should pay increased attention to the PSA in addition to the ICER estimate. 
+
+
+
+
+
+Reference List
+
+	1. 	Buxton MJ, Drummond MF, Van Hout BA, Prince RL, Sheldon TA, Szucs T et al. Modelling in economic evaluation: an unavoidable fact of life. Health Econ 1997; 6(3):217-227.
+	2. 	Briggs A, Sculpher M, Buxton M. Uncertainty in the economic evaluation of health care technologies: the role of sensitivity analysis. Health Econ 1994; 3(2):95-104.
+	3. 	Claxton K, Sculpher M, McCabe C, Briggs A, Akehurst R, Buxton M et al. Probabilistic sensitivity analysis for NICE technology assessment: not an optional extra. Health Econ 2005; 14(4):339-347.
+	4. 	Groot KB, Hunink MG, Stijnen T, Hammitt JK, Kuntz KM, Weinstein MC. Limitations of acceptability curves for presenting uncertainty in cost-effectiveness analysis. Med Decis Making 2007; 27(2):101-111.
+	5. 	McCabe C, Claxton K, Culyer AJ. The NICE cost-effectiveness threshold: what it is and what that means. Pharmacoeconomics 2008; 26(9):733-744.
+	6. 	Ades AE, Claxton K, Sculpher M. Evidence synthesis, parameter correlation and probabilistic sensitivity analysis. Health Econ 2006; 15(4):373-381.
+	7. 	Towse A. Should NICE's threshold range for cost per QALY be raised? Yes. BMJ 2009; 338:b181.
+	8. 	Andronis L, Barton P, Bryan S. Sensitivity analysis in economic evaluation: an audit of NICE current practice and a review of its use and value in decision-making. Health Technol Assess 2009; 13(29):iii, ix-61.
+
+
+
+
+
+
+
+Figure 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Figure 4
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Table 1
+
+
+Technology	
+Disease	
+Year	
+TA Nr	
+Threshold in £ (probability of being cost effective)	
+Recommended
+Bevacizumab	Colorectal cancer	2007	118	30 000 (0%)	No
+Omalizumab	Severe asthma	2010	201	20 000 (0%), 30 000 (0%)	No
+Fulvestrant	Breast cancer	2011	239	20 000 (2%),	No
+Cetuximab	Colorectal cancer	2007	118	30 000 (10%)	No
+Adalimumab	Psoriasis	2008	146	30 000 (16%)	No
+Pegaptanib	Macular Degeneration	2008	155	20 000 (17%), 30 000 (58%)	No
+Somatropin	Growth failure	2010	188	20 000 (22%), 30 000 (95%), 5000 (100%)	Yes
+Trabectedin	Ovarian cancer	2011	222	30 000 (23%), 70 000 (50%)	No
+Ofatumumab	Leukaemia	2010	202	30 000 (28%)	No
+Infliximab	Psoriasis	2008	134	30 000 (38%)	Yes
+Imatinib	Gastric cancer	2010	196	20 000 (41%), 30 000 (74%)	No
+Sunitinib	Gastric cancer	2009	179	30 000 (42%)	Yes
+Entecavir	Hepatitis B	2008	153	20 000 (45%)	Yes
+Certolizumab	Rheumatoid arthritis	2010	186	20 000 (48.7%)	Yes
+Ranibizumab	Macular oedema	2011	237	20 000 (49.3%), 30 000 (76.8%)	No
+Topotecan	Cervical cancer	2009	183	20 000 (50%), 30 000 (88%)	Yes
+Sunitinib	Renal cancer	2009	169	30 000 (51%)	Yes
+Everolimus	Renal cancer	2011	219	50 000 (52.7%)	No
+Prucalopride	Chronic constipation	2010	211	20 000 (55%), 30 000 (60%)	Yes
+Pemetrexed	Lung cancer	2010	190	50 000 (57.7%)	Yes
+Tenofovir	Hepatitis B	2009	173	20 000 (58%)	Yes
+Erlotinib	Lung cancer	2008	162	30 000 (68%)	Yes
+CRT-P	Heart failure	2007	120	20 000 (72%), 30 000 (95%)	Yes
+Ranibizumab	Macular degeneration	2008	155	20 000 (72%), 30 000 (97%)	Yes
+Rituximab	Leukaemia	2010	193	20 000 (75%), 30 000 (94%)	Yes
+Dasatinib	Leukaemia	2012	241	30 000 (81%)	No
+Rituximab	Lymphoma	2011	226	20 000 (84%), 30 000 (99.7%)	Yes
+Etanercept	Ankylosing spondylitis	2008	143	15 000 (88%),	Yes
+Peginterferon	Hepatitis C	2010	200	20 000 (90%), 30 000 (90%)	Yes
+Rituximab	Lymphoma	2003	65	23 400 (95%)	Yes
+Aripiprazole	Schizophrenia	2011	213	20 000 (96%)	Yes
+

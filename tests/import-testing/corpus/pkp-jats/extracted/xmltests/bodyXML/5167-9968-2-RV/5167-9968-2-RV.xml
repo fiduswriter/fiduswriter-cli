@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5167-9968-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Evaluation of the magnetic field requirements for nanomagnetic gene transfection</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Fouriki</surname>
+<given-names initials="A.">A</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Farrow</surname>
+<given-names initials="N.">N</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001">1</xref>
+<xref ref-type="aff" rid="aff0002">2</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Clements</surname>
+<given-names initials="M.A.">MA</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001">1</xref>
+<xref ref-type="aff" rid="aff0002">2</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dobson</surname>
+<given-names initials="J.">J</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001">1</xref>
+<xref ref-type="aff" rid="aff0002">2</xref>
+<xref ref-type="aff" rid="aff0003">3</xref>
+</contrib>
+<aff id="aff0001">1. <italic>Institute for Science &#38; Technology in Medicine, Thornburrow Drive, Hartshill, Stoke-on-Trent ST4 7QB United Kingdom</italic></aff>
+<aff id="aff0002">2. <italic>nanoTherics Limited, Guy Hilton Research Centre, Thornburrow Drive,Hartshill, Stoke-on-Trent ST4 7QB United Kingdom</italic></aff>
+<aff id="aff0003">3. <italic>Department of Materials Science &#38; Engineering, University of Florida, Gainesville, Florida, USA 32611</italic></aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>In order to examine the effects of magnet distance (and by proxy, field strength) on nanomagnetic transfection efficiency, non-viral magnetic nanoparticle-based transfection was evaluated using both static and oscillating magnet arrays. Fluorescence intensity (firefly luciferase) of transfected H292 cells showed no increase using a 96-well NdFeB magnet array when the magnets were 5 mm from the cell culture plate or nearer. At 6 mm and higher, fluorescence intensity decreased systematically. In all cases, fluorescence intensity was higher when using and oscillating array compared to a static array. For distances closer than 5 mm, the oscillating system also outperformed Lipofectamine 2000<sup>TM</sup>.</p>
+</abstract>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="42"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>Over the last decade, new magnetic technologies have been developed to improve the uptake and expression of DNA and siRNA in cells growing in culture (Dobson, 2006; Plank et al., 2003). The use of magnetic nanoparticles for DNA delivery was first exemplified by Mah et al. in 2000 (Mah et al., 2000; Mah et al., 2002). In those studies, adeno-associated viral vectors coding for the green fluorescent protein (GFP) were coupled to micron-sized magnetic nanoparticles and introduced into HeLa cell cultures. High field / high gradient NdFeB magnets were placed beneath the cell culture plate to concentrate the vectors at a specific location within the cell culture and it was shown to improve both targeting and speed of transfection.</p>
+<p>Following on from that work, Scherer, Plank and others developed a non-viral alternative of this technology, known as magnetofection, in which DNA was coupled directly to magnetic nanoparticles via charge interactions (Scherer et al., 2002; Plank et al., 2003). In this technique, particle/DNA complexes are taken up via endocytosis mechanisms and, once inside the cell, proton pumps are activated which rupture the endosome and release the DNA (Huth et al., 2004; Sauer et al., 2009).</p>
+<p>More recently, the use of a combination of translational magnetic forces acting on the particles along the z-axis and oscillation of the field or magnet arrays in the x-y plane has been shown to improve transfection efficiency when compared to both cationic lipid complexes and static magnetofection (Dobson &#38; Batich, 2005; Kamau et al., 2006; McBain et al., 2008; Pickard &#38; Chari, 2010) (<xref ref-type="fig" rid="f0001">Figure 1</xref>). This has recently been extended to the transport of magnetic-DNA carriers through viscous gels (MacDonald et al., 2010).</p>
+<fig id="f0001">
+<label>Figure 1:</label>
+<caption><title>Proposed mechanism of oscillating nanomagnetic transfection (after Schillinger et al., 2005). Plasmid DNA or siRNA is attached to magnet nanoparticles and incubated with cells in culture (left). An oscillating magnet array below the surface of the cell culture plate pulls the particle into contact with the cell membrane (i) and drags the particles from side-to-side across the cells (ii), mechanically stimulating endocytosis (iii). Once the particle/DNA complex is endocytosed, proton sponge effects rupture the endosome (iv) releasing the DNA (v) which then transcribes the target protein (vi).</title></caption>
+<graphic xlink:href="5167-9968-2-RV_F0001.jpg"/>
+</fig>
+<p>In all of these cases, the force exerted on the particle is proportional to both the field strength and field gradient (Pankhurst et al., 2003). As such, it is important to understand the effects of these parameters on transfection efficiency in order to improve both <italic>in vitro</italic> nanomagnetic transfection and, more importantly, to develop the technology for <italic>in vivo</italic> targeting and transfection. In order to understand the relationship between field strength/gradient and transfection efficiency, we have evaluated luciferase activity, a proxy of protein production, as a function of magnet distance in both static and oscillating systems and compared them to one of the leading cationic lipid transfection agents, Lipofectamine 2000<sup>TM</sup>.</p>
+<sec id="s0001">
+<title>Results and Discussion</title>
+<p>In order to determine the optimal working distance between the magnet and cell culture for the improvement of transfection efficiency in NCI-H292 cells magnet arrays were rearranged in the following format: In column 1 magnet discs were positioned 3mm beneath the cell surface of the 96-well plate. Following, in columns 3, 5, 7, 9 and 11 the magnet discs were rearranged so the distance between the magnet and the cell surface (bottom of the culture plate) was at 3mm, 4mm, 5mm, 6mm, 7mm and 8mm correspondingly (<xref ref-type="fig" rid="f0002">Figure 2</xref>).</p>
+<fig id="f0002">
+<label>Figure 2:</label>
+<caption><title>Redcliffe MagScan image of a nanoTherics Limited magnet array obtained at 3 mm distance between the scanning probe and the magnet surface. This magnet array has been rearranged for the purposes of the experiment as described earlier, to gradually increase the distance between the magnet array and the cell culture between 3mm to 8mm. At the centre of the wells in column 1 (at 3 mm distance) the highest magnetic field was obtained reaching 101 mT.</title></caption>
+<graphic xlink:href="5167-9968-2-RV_F0002.jpg"/>
+</fig>
+<p>The same magnet array mapped in <xref ref-type="fig" rid="f0002">Figure 2</xref> was used in the next experiment to investigate the magnetofection levels of NCI-H292 cells when transfected with Chemicell Polymag nanoparticles at different magnet distances during 2hr exposure.</p>
+<fig id="f0003">
+<label>Figure 3:</label>
+<caption><title>Luciferase activity in NCI-H292 human lung mucoepidermoid carcinoma cells transfected with pCIKLux luciferase reporter construct using Chemicell Polymag particles (&#8220;No magnet&#8221;, &#8220;Static field&#8221; and &#8220;Oscillating field&#8220; ), Lipofectamine (LF2000) and DNA (control). Transfections were performed in 96-well tissue culture plates using 0.1 &#956;g of 0.2mg/ml pCIKLux DNA/well for 2 hours. The 96-well plates were placed above the magnets in a distance ranging between 3mm and 8mm. The data obtained were expressed as mean &#177; standard error of mean (SEM) relative light units (RLU)/mg protein (N &#61; 12) for 200&#181;m/2Hz oscillation amplitude.</title></caption>
+<graphic xlink:href="5167-9968-2-RV_F0003.jpg"/>
+</fig>
+<p>Results from the 2 hr transfection of NCI-H292 cells presented in <xref ref-type="fig" rid="f0003">Figure 3</xref> show that, regardless of magnet distance, luciferase activity using the oscillating field was significantly higher than static magnetofection (P&#60;0.001). It was also observed that the highest level of activity was obtained at 3mm distance between the magnet and the cell surface, though there was no statistically significant improvement when compared to 4mm, 5mm, 6mm and 7mm distance. At distances below 6 mm, the oscillating system outperformed Lipofectamine 2000<sup>TM</sup> at both 2 hr and 6 hr transfection durations (P&#60;0.01).</p>
+<p>The significant drop-off in luciferase activity between 7 mm and 8 mm was seen in both the oscillating and static systems. In <xref ref-type="fig" rid="f0004">Figure 4</xref>, luciferase activity obtained by the transfection of NCI-H292 cells shown in <xref ref-type="fig" rid="f0003">Figure 3</xref> was compared with the corresponding magnetic field strength. This shows that protein production increases with increasing field strength up to a point. At fields higher than 40 mT, there does not appear to be a corresponding increase in luciferase activity. These observations give an indication of the field parameters required to translate the technology from multi-well plates to <italic>in vivo</italic> systems. At all field strengths (magnet distances) tested, luciferase expression was higher in the oscillating system compared to the static magnet array (<xref ref-type="fig" rid="f0004">Figure 4</xref>).</p>
+<fig id="f0004">
+<label>Figure 4:</label>
+<caption><title>Luciferase activity in NCI-H292 cells transfected with pCIKLux luciferase reporter construct using Chemicell Polymag particles (&#8220;Static field&#8221; and &#8220;Oscillating field&#8220; ). Transfections were performed in 96 well tissue culture plates using 0.1 &#956;g of 0.2mg/ml pCIKLux DNA/well with 2 hours transfection time at 200 &#181;m/2Hz oscillation amplitude.</title></caption>
+<graphic xlink:href="5167-9968-2-RV_F0004.jpg"/>
+</fig>
+<p>As part of the optimization of magnetic nanoparticle-based transfection technique, it is necessary to understand the effects of magnetic field strength and distance on transfection efficiency and protein production. The effect of the gradually increased distance between the magnet array and the cell culture revealed that the highest luciferase expression levels of NCI-H292 cells were achieved at the closest spacing between the magnet and the cells (3 mm). However, the difference in luciferase expression was not statistically significant when compared to 4 mm and 5 mm distance, providing scope for potentially transfecting cultured tissue explants with this technique. These results demonstrate that there is a plateau effect beyond which transfection efficiency is not improved.</p>
+<p>As the forces generated on the particle/plasmid complex are in the picoNewton range, effects on cell membrane integrity will be negligible. The primary mechanism for uptake is likely to be via increased endocytosis due to mechanical stimulation as has been seen in previous studies of magnetic ion channel activation (Cartmell et al., 2002; Dobson et al., 2006; Dobson, 2008). Though this mechanical stimulation can potentially affect downstream protein production in mechanoresponsive cells, reporter constructs such as luciferase and Green Fluorescent Protein (GFP) will be dependent upon cell entry and transcription rather than anomalous protein expression (Cartmell et al., 2002;).</p>
+<p>It should be noted here that luciferase activity is not directly related to the number/percentage of cells transfected but rather is a proxy for protein/enzyme production. The technique was used here to provide a rapid and quantitative direct comparison between sample groups under the same experimental conditions at different magnet distances in order to determine the effects of field strength and gradient and, by proxy, magnetic force on protein/enzyme production. It was observed that the magnefect-nano<sup>TM</sup> oscillating field system showed improved luciferase expression when compared to both static field and Lipofectamine 2000<sup>TM</sup> (2 hrs &#38; 6 hrs). Such increases in luciferase activity as well as increases in <italic>transfection efficiency</italic> using green fluorescent protein (GFP) have been reported in earlier studies of oscillating magnetic systems (Kamau et al., 2006; McBain et al., 2008; Pickark &#38; Chari, 2010). This is important as cationic lipid-mediated gene delivery or lipofection, is the most widely used non-viral <italic>in vitro</italic> transfection method. These results provide evidence of threshold effects in nanomagnetic transfection which could be further investigated and exploited in the determination of field parameters for the translation of this technology from <italic>in vitro</italic> to <italic>in vivo</italic> studies.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<sec id="s0003">
+<title>Materials and Reagents</title>
+<p>The eukaryotic expression plasmid pCIKLux carrying a luciferase reporter gene was complexed with different Polymag&#174; particles (diameter 100nm) which were purchased from Christian Plank (OZB composition-CP.X111.77), OzBiosciences (Marseille, France), and Chemicell (Berlin, Germany). The pCI/pCIKLux plasmid DNA was kindly donated by the UK Cystic Fibrosis Gene Therapy Consortium. NdFeB magnets were purchased from magnet Sales (Swindon, UK). Luciferase assay reagents were purchased from Promega (Southampton, UK). All cell culture reagents were supplied by Sigma-Aldrich (Dorset, UK), and Biosera (Sussex, UK).</p>
+</sec>
+<sec id="s0004">
+<title>Magnet Arrays</title>
+<p>Static and oscillating arrays of NdFeB magnets configured for 96-well plate transfections were supplied by nanoTherics, Ltd. Magnetic fields were mapped using a Redcliffe Magtronics MagScan500. For static field experiments, the cell culture plates were placed directly above the magnet array and both were transferred into an incubator for the duration of transfection. For oscillating field experiments, the cell culture plates were placed directly above the magnet array holder, mounted onto a computer-controlled slide assemply (magnefect-nano, nanoTherics, Ltd). The cell culture plate and magnefect-nano oscillating system were transferred into an incubator for the duration of transfection and were interfaced to control electronics outside the incubator. Oscillating array experiments were performed at 2 Hz oscillation frequency and 200 &#956;m amplitude.</p>
+</sec>
+<sec id="s0005">
+<title>Mammalian Cell Treatment before Transfection</title>
+<p>Human lung mucoepidermoid carcinoma cells (NCI-H292) were maintained in RPMI 1640 culture medium supplemented with 10&#37; foetal calf serum, 100U/ml penicillin, 0.1 mg/ml streptomycin, 0.25 &#956;g/ml amphortericin B and 2mM L-glutamine. Before transfection, cells were seeded into 96-well tissue culture plates (from Iwaki) at a density of 2 x 10<sup>4</sup> cells per well and incubated at 37&#186;C and 5.0&#37; CO<sub>2</sub> for a period of 24 hours to allow cells to adhere to the bottom of the wells.</p>
+</sec>
+<sec id="s0006">
+<title>Transfection Conditions: Magnet transfection</title>
+<p>All transfections were performed in 100 &#956;l of serum free (SF) RPMI medium using 0.1 &#956;g of 0.2mg/ml pCIKLux DNA and 0.1 &#956;l of Polymag per well. Following the addition of reagents, the cell culture plates were transferred to an incubator at 37&#186;C, 5&#37; CO<sub>2</sub>, and placed above the static and oscillating magnetic fields for 2hr. At 2hr post transfection, the medium was replaced with 100&#956;l of RPMI 1640 supplemented with 10&#37; foetal calf serum, 100U/ml penicillin, 0.1 mg/ml streptomycin, 0.25 &#956;g/ml amphortericin B and 2mM L-glutamine and cell culture plates were transferred back into the incubator for 48hr before analysis. DNA/particle concentrations were determined from DNA binding curves. The amount of bound and unbound DNA was measured using an Eppendorf Biophotometer</p>
+</sec>
+<sec id="s0007">
+<title>Transfection Conditions: Lipofectamine 2000<sup>TM</sup></title>
+<p>NCI-H292 cells were maintained as described above and seeded into 96-well tissue culture plates. Lipofectamine 2000<sup>TM</sup> transfections were performed in SF RPMI medium using 0.1 &#956;g of 0.2mg/ml pCIKLux DNA and 0.3 &#956;g of Lipofectamine 2000<sup>TM</sup> per well following the manufacturer&#8217;s recommended protocol. Cells transfected with 0.1 &#956;g of 0.2mg/ml pCIKLux DNA (DNA only) and cells exposed to SF medium (medium only) were used as control samples. At 2hr post transfection, the medium of all samples was replaced with 100 &#956;l of RPMI 1640 medium supplemented with 10&#37; foetal calf serum, 100U/ml penicillin, 0.1 mg/ml streptomycin, 0.25 &#956;g/ml amphortericin B and 2mM L-glutamine and the cell culture plates were transferred back into the incubator for 48hr before analysis.</p>
+</sec>
+<sec id="s0008">
+<title>Luciferase Assay</title>
+<p>At 48hr post transfection, the medium was removed from all samples and cells were lysed by the addition of 30 &#956;l per well of cell reporter lysis buffer (Promega). Samples were assayed for Luciferase activity by mixing 10 &#956;l of cell lysate with 30 &#956;l of Luciferase assay substrate (Promega) and by measuring the emitted light in relative light units (RLU) using a Lumat LB 9507 luminometer (Berthold Technologies).</p>
+<p>The samples&#8217; total protein concentration was assayed for the determination of RLU/mg protein. The protein content of each sample was measured by using a BCA assay (Pierce) following manufacturers recommended protocol. Absorbance was recorded at 630nm using a Dynatech MR5000 plate reader and a standard curve was produced using serial dilutions of bovine serum albumin protein (BSA) (0-2 mg/ml) to determine the protein content of each sample.</p>
+</sec>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cartmell</surname>, <given-names>SH</given-names></string-name>, <string-name><given-names>J</given-names> <surname>Dobson</surname></string-name>, <string-name><given-names>S</given-names> <surname>Verschueren</surname></string-name>, <string-name><given-names>A</given-names> <surname>El Haj</surname></string-name></person-group> (<year>2002</year>) <article-title>Development of magnetic particle techniques for long-term culture of bone cells with intermittent mechanical activation</article-title>. <source><italic>IEEE Transactions on NanoBioscience</italic></source> <volume>1</volume>: <fpage>92</fpage>-<lpage>97</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dobson</surname>, <given-names>J</given-names></string-name>, <string-name><given-names>SH</given-names> <surname>Cartmell</surname></string-name>, <string-name><given-names>A</given-names> <surname>Keramane</surname></string-name>, <string-name><given-names>AJ</given-names> <surname>El Haj</surname></string-name></person-group> (<year>2006</year>) <article-title>A magnetic force mechanical conditioning bioreactor for tissue engineering, stem cell conditioning and dynamic in vitro screening</article-title>. <source><italic>IEEE Trans. NanoBiosci</italic></source>. <volume>5</volume>: <fpage>173</fpage>-<lpage>177</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dobson</surname>, <given-names>J</given-names></string-name></person-group> (<year>2006</year>) <article-title>Magnetic nanoparticle-based gene delivery</article-title>. <source><italic>Gene Ther</italic></source>. <volume>13</volume>: <fpage>283</fpage>-<lpage>287</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Dobson</surname> <given-names>J</given-names></string-name> and <string-name><given-names>CD</given-names> <surname>Batich</surname></string-name></person-group>. <article-title>Gene Delivery</article-title>. <source><italic>Patent Pending</italic></source> (Application No. WO2006111770 &#8211; Filed: <year>2005</year>).</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dobson</surname>, <given-names>J</given-names></string-name></person-group> (<year>2008</year>) <article-title>Remote control of cellular behavior with magnetic nanoparticles</article-title>. <source><italic>Nature Nanotechnology</italic></source> <volume>3</volume>: <fpage>139</fpage>-<lpage>143</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Huth</surname>, <given-names>S</given-names></string-name>, <string-name><surname>Lausier</surname> <given-names>J</given-names></string-name>, <string-name><surname>Gersting</surname> <given-names>SW</given-names></string-name>, <string-name><surname>Rudolph</surname> <given-names>C</given-names></string-name>, <string-name><surname>Plank</surname> <given-names>C</given-names></string-name>, <string-name><surname>Welsch</surname> <given-names>U</given-names></string-name>, <string-name><surname>Rosenecker</surname> <given-names>J</given-names></string-name></person-group> (<year>2004</year>) <article-title>Insights into the mechanism of magnetofection using PEI-based magnetofection for gene transfer</article-title>. <source><italic>J. Gene Med</italic></source>. <year>2004</year>; <volume>6</volume>: <fpage>923</fpage>-<lpage>936</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kamau</surname> <given-names>SW</given-names></string-name>, <string-name><surname>Hassa</surname> <given-names>PO</given-names></string-name>, <string-name><surname>Steitz</surname> <given-names>B</given-names></string-name>, <string-name><surname>Petri-Fink</surname> <given-names>A</given-names></string-name>, <string-name><surname>Hofmann</surname> <given-names>H</given-names></string-name>, <string-name><surname>Hoffmann-Amtenbrink</surname> <given-names>M</given-names></string-name>, <string-name><surname>von Rechenberg</surname> <given-names>B</given-names></string-name>, <string-name><surname>Hottinger</surname> <given-names>MO</given-names></string-name></person-group> (<year>2006</year>) <article-title>Enhancement of the efficiency of non-viral gene delivery by application of pulsed magnetic field</article-title>. <source><italic>Neucl. Acid Res</italic></source>. <volume>34</volume>: <fpage>e40</fpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>MacDonald</surname>, <given-names>C</given-names></string-name>, <string-name><given-names>G</given-names> <surname>Friedman</surname></string-name>, <string-name><given-names>J</given-names> <surname>Alamia</surname></string-name>, <string-name><given-names>K</given-names> <surname>Barbee</surname></string-name>, <string-name><given-names>B</given-names> <surname>Polyak</surname></string-name></person-group> (<year>2010</year>) <article-title>Time-varied magnetic field enhances transport of magnetic nanoparticles in viscous gel</article-title>. <source><italic>Nanomedicine</italic></source> <volume>5</volume>: <fpage>65</fpage>-<lpage>76</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mah</surname>, <given-names>C</given-names></string-name>, <string-name><given-names>I</given-names> <surname>Zolotukhin</surname></string-name>, <string-name><given-names>TJ</given-names> <surname>Fraites</surname></string-name>, <string-name><given-names>J</given-names> <surname>Dobson</surname></string-name>, <string-name><given-names>C</given-names> <surname>Batich</surname></string-name>, <string-name><given-names>BJ</given-names> <surname>Byrne</surname></string-name></person-group> (<year>2000</year>) <article-title>Microsphere-mediated delivery of recombinant AAV vectors in vitro and in vivo</article-title>. <source><italic>Molec. Ther</italic></source>. <volume>1</volume>(<issue>5</issue>): <fpage>S239</fpage>.</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mah</surname> <given-names>C</given-names></string-name>, <string-name><given-names>TJ</given-names> <surname>Fraites</surname></string-name>, <string-name><given-names>I</given-names> <surname>Zolotukhin</surname></string-name>, <string-name><given-names>SH</given-names> <surname>Song</surname></string-name>, <string-name><given-names>TR</given-names> <surname>Flotte</surname></string-name>, <string-name><given-names>J</given-names> <surname>Dobson</surname></string-name>, <string-name><given-names>C</given-names> <surname>Batich</surname></string-name>, <string-name><given-names>BJ</given-names> <surname>Byrne</surname></string-name></person-group> (<year>2002</year>) <article-title>Improved method of recombinant AAV2 delivery for systemic targeted gene therapy</article-title>. <source><italic>Molec. Ther</italic></source>. <volume>6</volume>: <fpage>106</fpage>-<lpage>112</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McBain</surname>, <given-names>S</given-names></string-name>, <string-name><given-names>U</given-names> <surname>Griesenbach</surname></string-name>, <string-name><given-names>S</given-names> <surname>Xenariou</surname></string-name>, <string-name><given-names>A</given-names> <surname>Keramane</surname></string-name>, <string-name><given-names>CD</given-names> <surname>Batich</surname></string-name>, <string-name><given-names>EWFW</given-names> <surname>Alton</surname></string-name>, <string-name><given-names>J</given-names> <surname>Dobson</surname></string-name></person-group> (<year>2008</year>) <article-title>Magnetic nanoparticles as gene delivery agents: enhanced transfection in the presence of oscillating magnet arrays</article-title>. <source><italic>Nanotechnology</italic></source> <volume>19</volume>: <fpage>405102</fpage> (<fpage>5</fpage>pp).</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Plank</surname>, <given-names>C</given-names></string-name>, <string-name><surname>Schillinger</surname> <given-names>U</given-names></string-name>, <string-name><surname>Scherer</surname> <given-names>F</given-names></string-name>, <string-name><surname>Bergemann</surname> <given-names>C</given-names></string-name>, <string-name><surname>Remy</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Krotz</surname> <given-names>F</given-names></string-name>, <string-name><surname>Anton</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lausier</surname> <given-names>J</given-names></string-name>, <string-name><surname>Rosenecker</surname>, <given-names>J</given-names></string-name></person-group> (<year>2003</year>) <article-title>The magnetofection method: using magnetic force to enhance gene therapy</article-title>. <source><italic>Biol. Chem</italic></source>. <volume>384</volume>: <fpage>737</fpage>-<lpage>747</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sauer</surname> <given-names>AM</given-names></string-name>, <string-name><surname>De Bruin</surname> <given-names>KG</given-names></string-name>, <string-name><surname>Ruthardt</surname> <given-names>N</given-names></string-name>, <string-name><surname>Mykhaylyk</surname> <given-names>O</given-names></string-name>, <string-name><surname>Plank</surname> <given-names>C</given-names></string-name>, <string-name><surname>Brauchle</surname> <given-names>C</given-names></string-name></person-group> (<year>2009</year>) <article-title>Dynamics of magnetic lipoplexes studied by single particle tracking in living cells</article-title>. <source><italic>J. Control Release</italic></source> <volume>137</volume>: <fpage>136</fpage>-<lpage>145</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Scherer</surname>, <given-names>F</given-names></string-name>, <string-name><given-names>M</given-names> <surname>Anton</surname></string-name>, <string-name><given-names>U</given-names> <surname>Schillinger</surname></string-name>, <string-name><given-names>J</given-names> <surname>Henke</surname></string-name>, <string-name><given-names>C</given-names> <surname>Bergemann</surname></string-name>, <string-name><given-names>A</given-names> <surname>Kruger</surname></string-name>, <string-name><given-names>B</given-names> <surname>Gansbacher</surname></string-name>, <string-name><given-names>C</given-names> <surname>Plank</surname></string-name></person-group> (<year>2002</year>) <article-title>Magnetofection: enhancing and targeting gene delivery by magnetic force in vitro and vivo</article-title>. <source><italic>Gene Ther</italic></source> <volume>2</volume>: <fpage>102</fpage>-<lpage>109</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schillinger</surname>, <given-names>U</given-names></string-name>, <string-name><given-names>T</given-names> <surname>Brill</surname></string-name>, <string-name><given-names>C</given-names> <surname>Rudolph</surname></string-name>, <string-name><given-names>S</given-names> <surname>Huth</surname></string-name>, <string-name><given-names>S</given-names> <surname>Gersting</surname></string-name>, <string-name><given-names>F</given-names> <surname>Kr&#246;tz</surname></string-name>, <string-name><given-names>J</given-names> <surname>Hirschberger</surname></string-name>, <string-name><given-names>C</given-names> <surname>Bergemann</surname></string-name>, <string-name><given-names>C</given-names> <surname>Plank</surname></string-name></person-group> (<year>2005</year>) <article-title>Advances in magnetofection &#8211; magnetically guided nucleic acid delivery</article-title>. <source><italic>J. Magn. Magn. Mater</italic></source>. <volume>293</volume>: <fpage>501</fpage>-<lpage>508</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pankhurst</surname>, <given-names>QA</given-names></string-name>, <string-name><given-names>J</given-names> <surname>Connoly</surname></string-name>, <string-name><given-names>SK</given-names> <surname>Jones</surname></string-name>, <string-name><given-names>J</given-names> <surname>Dobson</surname></string-name></person-group> (<year>2003</year>) <article-title>Applications of magnetic nanoparticles in biomedicine</article-title>. <source><italic>J. Phys. D</italic></source>. <volume>36</volume>: <fpage>R167</fpage>-<lpage>R181</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pickard</surname>, <given-names>M</given-names></string-name> and <string-name><given-names>D</given-names> <surname>Chari</surname></string-name></person-group> (<year>2010</year>) <article-title>Enhancement of magnetic nanoparticle-mediated gene transfer to astrocytes by &#8216;magnetofection&#8217;: effects of static and oscillating fields</article-title>. <source><italic>Nanomedicine</italic></source> <volume>5</volume>: <fpage>217</fpage>-<lpage>232</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

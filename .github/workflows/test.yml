@@ -27,6 +27,8 @@ jobs:
                       sudo apt-get install -y pandoc
                   fi
 
+            - uses: dtolnay/rust-toolchain@stable
+
             - uses: pnpm/action-setup@v6
 
             - name: Set up Node.js ${{ matrix.node-version }}
@@ -36,5 +38,4 @@ jobs:
                   cache: pnpm
 
             - run: pnpm install --frozen-lockfile
-            - run: pnpm run build
             - run: pnpm test

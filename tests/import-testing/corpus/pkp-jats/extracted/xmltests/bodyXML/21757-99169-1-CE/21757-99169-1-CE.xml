@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21757-99169-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>An analysis of clinical activity, admission rates, length of hospital stay and economic impact after a temporary loss of 50% of the non-operative podiatrists from a tertiary specialist foot clinic in the United Kingdom</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Gooday</surname>
+<given-names initials="C.">Catherine</given-names>
+</name>
+<degrees>BSc, PG Dip</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Murchison</surname>
+<given-names initials="R.">Rachel</given-names>
+</name>
+<degrees>DipPod</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dhatariya</surname>
+<given-names initials="K.">Ketan</given-names>
+</name>
+<degrees>MBBS, MSc, MD, MS, FRCP</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Diabetic foot clinic Elsie Bertram Diabetes Centre, Norfolk and Norwich University Hospitals NHS Foundation Trust, Colney Lane Norwich Norfolk NR4 7UY, UK</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Dr Ketan Dhatariya, Email: <email>ketan.dhatariya@nnuh.nhs.uk</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Introduction:</bold> Podiatrists form an integral part of the multidisciplinary foot team in the treatment of diabetic foot related complications. A set of unforeseen circumstances within our specialist diabetes foot service in the United Kingdom (UK) meant that we lost 50% of our non-operative podiatry team within a few days for almost 7 months during 2010. Some of this time was filled by non-specialist community non-operative podiatrists.</p>
+<p><bold>Methods:</bold> We assessed the economic impact of this loss by examining data for the 5 years prior to this 7 month interruption, and for the 2 years after &#x2018;normal service&#x2019; was resumed.</p>
+<p><bold>Results:</bold> Our data shows that the loss of the non-operative podiatrists led to a significant rise in the numbers of admissions into hospital, and hospital length of stay also increased. At our institution a single bed day cost is &#x00A3;275. During the time that the numbers of specialist non-operative podiatry staff were depleted, and for up to 6 months after they returned to normal activities, the extra costs increased by a total of just under &#x00A3;90,000. The numbers of people admitted directly from specialist vascular and orthopaedic clinics is likely to have increased due to the lack of capacity to manage them in the diabetic foot clinic. Our data was unable to assess these individuals and did not look at the costs saved from avoiding surgery. Thus the actual costs incurred are likely to be higher.</p>
+<p><bold>Conclusions:</bold> Our data suggest that specialist non-operative podiatrists involved in the treatment of the diabetic foot may prevent unwarranted hospital admission and increased hospitalization rates by providing skilled assessment and care in the outpatient clinical settings.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>Diabetes</kwd>
+<kwd>foot clinic</kwd>
+<kwd>podiatrist</kwd>
+<kwd>economic value</kwd>
+<kwd>multidisciplinary team</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="22"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title></title>
+<p>Diabetes related foot disease remains one of the most frequent causes of &#x2018;diabetes specific&#x2019; hospital admissions <sup>(<xref ref-type="bibr" rid="cit0001">1</xref>)</sup>. In England alone there are estimated to be 6,000 diabetes related amputations per year, with the estimated cost of diabetes related foot disease &#x2013; in particular ulceration and amputation &#x2013;calculated to be between &#x00A3;639 and &#x00A3;662 million per annum <sup>(<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0003">3</xref>)</sup>. A recent economic analysis of health spending in diabetes in England stated that approximately &#x00A3;1 in every &#x00A3;150 spent by the National Health Service (NHS) in England each year is on diabetes related foot disease <sup>(<xref ref-type="bibr" rid="cit0003">3</xref>)</sup>.</p>
+<p>In 1986, a seminal paper from the team at King&#x2019;s College Hospital, London demonstrated a higher rate of ulcer healing and decreased numbers of major amputations after the introduction of a dedicated diabetic foot clinic (DFC) which gathered a multidisciplinary team (MDT), including the services of podiatrists, together in one place <sup>(<xref ref-type="bibr" rid="cit0004">4</xref>)</sup>.</p>
+<p>Podiatrists are often the frontline professionals in the MDT for the treatment of the diabetic foot related complications. The UK National Diabetes Inpatient Audit 2010 demonstrated that the specialist podiatrist was the largest professional group represented in the MDT, with 78% of teams having one <sup>(<xref ref-type="bibr" rid="cit0001">1</xref>)</sup>. Their importance was further highlighted by a meeting of the UK Parliamentary Commons Health Select Committee held in March 2013 which called for sufficient numbers of specialist podiatrist posts to be funded in order to support the diabetic foot MDT <sup>(<xref ref-type="bibr" rid="cit0005">5</xref>)</sup>. However, in the current financial climate, many purchasers of specialist services require economic data to support these arguments. There are recent data from the USA available to show the economic value of physicians or surgeons of the foot and ankle <sup>(<xref ref-type="bibr" rid="cit0006">6</xref>)</sup> in reducing the cost burden of diabetic foot disease, but to date there have not been an economic analysis done to support the benefits of podiatrists, in particular when addressing admission avoidance, reducing length of hospital stay, and reduction in amputation rates.</p>
+<p>The DFC in the Norfolk and Norwich University Hospital NHS Foundation Trust is a tertiary centre of excellence for the management of acute diabetic foot complications <sup>(<xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0008">8</xref>)</sup>. The hospital has 989 adult beds and serves a population of 700,000 of whom 32,000 have diabetes, across a geographical area of approximately 2000 square miles. The 3.89 whole time equivalent (WTE) podiatrists triage and assess new referrals, with 40% being seen in the specialist podiatrist outpatient clinic within one working day. The podiatrists have extensive diagnostic and clinical skills in the management of diabetic complications and have the responsibility for the management of the majority of the patients referred to the DFC. Appropriate referrals are also initiated if necessary to the specialist consultant led clinics that are available every two weeks in the centre &#x2013; medical, vascular and orthopaedic (i.e. six consultant led specialist clinics per month). Direct hospital admissions from the DFC are also arranged by the podiatrists whenever they deem it necessary &#x2013; either for foot infections with or without systemic signs <sup>(<xref ref-type="bibr" rid="cit0009">9</xref>)</sup>, and those individuals with critical or acute ischemia. In addition, the podiatrists provide a dedicated daily inpatient service providing care and education for hospitalized patients - those known to the DFC, and those not known, but identified with foot problems by the medical and nursing staff. The full MDT (consultants in diabetes, vascular surgery, orthopaedic surgery, and microbiology) also does a weekly ward round.</p>
+<p>Within a 6-week period in 2010 specialist podiatry staffing in the DFC was reduced to 1.89 WTE for 7 months. This was as a result of a post being made vacant due to a member of staff relocating to a different part of the UK and another member of staff experiencing unexpected long term sickness. Subsequently the capacity of the service was significantly affected, with increased waiting times for new patients and intervals between follow-up appointments for existing patients being extended. Patients assessed as &#x2018;stable&#x2019; or &#x2018;close to healing&#x2019; had their discharge to the community foot protection team brought forward.</p>
+<p>In this paper, the definition of a specialist podiatrist included the healthcare non-operative podiatrist involved in a MDT tertiary foot clinic for the management of the diabetic foot and its related complications and our goal was to assess the economic impact of a loss of half of our healthcare podiatrists by undertaking a formal review of our activity before and after a 7-month interruption of normal service.</p>
+</sec>
+<sec id="s0002">
+<title>Methods and Materials</title>
+<p>At our institution, activity data for the specialist DFC is exported directly from the Patient Administration System and collated on a monthly basis. Admissions to hospital from the DFC are collected prospectively by the podiatrists at the time of admission. This information is stored on a password protected Excel<sup>&#x00AE;</sup> spread-sheet (Microsoft, Berkshire, UK) and following discharge the length of stay is added. Because the data presented in this study were contemporaneously collected by a small number of specialist staff who knew almost all of the patients personally, we were confident that we had a complete data set. However, admissions from other sources collected from clinical coding such as the Accident and Emergency department or Emergency Assessment Units were not recorded in this study because previous work done in our institution has shown inaccuracies in clinical coding and discharge data <sup>(<xref ref-type="bibr" rid="cit0010">10</xref>)</sup>.</p>
+<p>We analyzed the change in activity levels in 2 different ways by looking at the impact on inpatient and outpatient activity. First, because in our institution the cost of a &#x2018;hospital bed day&#x2019; was estimated at &#x00A3;275, we compared the cost of admissions before and after the 50% reduction in podiatry staffing levels. Secondly, the DFC currently receives income from the commissioning organization on a &#x2018;cost and volume&#x2019; tariff payment system. The &#x2018;cost&#x2019; is based on the complexity of the assessment and treatment required by patients which is divided into new patients and simple or complex follow ups. The &#x2018;volume&#x2019; is how many patients are seen. These data are shown in <bold><xref ref-type="table" rid="t0001">Table 1</xref></bold>. We analyzed how this reduction in activity in 2010 impacted on the income the DFC received.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>This shows the clinic activity divided into patient complexity. The income generated from a new patient is &#x00A3;141, for &#x2018;simple &#x2018;follow-up feet, &#x00A3;70, and for &#x2018;complex&#x2019; feet, &#x00A3;141. As can be seen, the income generated by the loss of podiatry staff meant a reduction in income from the year before of 23%.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Year</th>
+<th align="center">Total Contacts</th>
+<th align="center">New Patients</th>
+<th align="center">Total Follow Up</th>
+<th align="center">Simple Follow Up</th>
+<th align="center">Complex Follow Up</th>
+<th align="center">Income (&#x00A3;) (New Patients)</th>
+<th align="center">Income (&#x00A3;) (Simple follow up)</th>
+<th align="center">Income (&#x00A3;) (Complex follow up)</th>
+<th align="center">Total income (&#x00A3;)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="char" char=".">2008</td>
+<td align="char" char=".">4197</td>
+<td align="char" char=".">344</td>
+<td align="char" char=".">3853</td>
+<td align="char" char=".">3286</td>
+<td align="char" char=".">567</td>
+<td align="char" char=".">48,504</td>
+<td align="char" char=".">230,020</td>
+<td align="char" char=".">79,947</td>
+<td align="char" char=".">358,471</td>
+</tr>
+<tr>
+<td align="char" char=".">2009</td>
+<td align="char" char=".">4799</td>
+<td align="char" char=".">356</td>
+<td align="char" char=".">4443</td>
+<td align="char" char=".">3794</td>
+<td align="char" char=".">649</td>
+<td align="char" char=".">50,196</td>
+<td align="char" char=".">265,580</td>
+<td align="char" char=".">91,509</td>
+<td align="char" char=".">407,285</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>2010</bold></td>
+<td align="char" char="."><bold>4058</bold></td>
+<td align="char" char="."><bold>382</bold></td>
+<td align="char" char="."><bold>3676</bold></td>
+<td align="char" char="."><bold>2932</bold></td>
+<td align="char" char="."><bold>744</bold></td>
+<td align="char" char="."><bold>53,862</bold></td>
+<td align="char" char="."><bold>205,240</bold></td>
+<td align="char" char="."><bold>104,904</bold></td>
+<td align="char" char="."><bold>314,006</bold></td>
+</tr>
+<tr>
+<td align="char" char=".">2011</td>
+<td align="char" char=".">4294</td>
+<td align="char" char=".">509</td>
+<td align="char" char=".">3785</td>
+<td align="char" char=".">2555</td>
+<td align="char" char=".">1230</td>
+<td align="char" char=".">71,769</td>
+<td align="char" char=".">178,850</td>
+<td align="char" char=".">173,430</td>
+<td align="char" char=".">424,049</td>
+</tr>
+<tr>
+<td align="char" char=".">2012</td>
+<td align="char" char=".">5270</td>
+<td align="char" char=".">697</td>
+<td align="char" char=".">4573</td>
+<td align="char" char=".">3534</td>
+<td align="char" char=".">1039</td>
+<td align="char" char=".">98,277</td>
+<td align="char" char=".">247,380</td>
+<td align="char" char=".">146,499</td>
+<td align="char" char=".">492,106</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>We also compared the number of admissions due to diabetic foot complications and looked at the number of overall &#x2018;bed days&#x2019;, i.e. number of days per year that a bed at our institution was occupied by someone with a diabetic foot problem. In addition, we looked at the length of stay of hospital inpatients admitted with foot problems before and during the period of staff shortage. In 2010 in the UK, the annual salary of a full time senior specialist podiatrist was &#x00A3;35,184. Thus, we were also able to compare the costs incurred by employing someone to the impact to the overall local health economy of them not being employed. <sup>(<xref ref-type="bibr" rid="cit0011">11</xref>)</sup></p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>The activity levels for the clinic between 2005 and 2012 are shown in <bold><xref ref-type="table" rid="t0002">Table 2</xref></bold>. Foot clinic activity steadily increased from 2835 in 2005 to 5270 in 2012. To accommodate this increase in clinical activity, podiatry staffing levels in the DFC had remained stable at 3.89 WTE since 2008. During the 5 years before the staff shortages described, the average number of admissions direct from the DFC was 44 per year and the length of stay (LOS) 16.6 days. At our institution, a &#x2018;hospital bed day&#x2019; costs &#x00A3;275. The increase in hospital admissions and length of stay during the staff shortage equated to 327 extra bed days compared to the 12 months prior to service disruption. The increased expenditure for this year equated to &#x00A3;89,925.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>This shows the clinical activity between 2005 and 2012, showing the drop in number of people seen when the number of staff dropped, but a corresponding increase in the proportion of people admitted, and an increase in their hospital length of stay.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Year</th>
+<th align="center">ClinicActivity</th>
+<th align="center">No of Admissions</th>
+<th align="center">Admissions as a % of TotalActivity</th>
+<th align="center">Total BedDays</th>
+<th align="center">Mean LengthMean Length of HospitalStay (&#x00B1;SD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="char" char=".">2005</td>
+<td align="char" char=".">2835</td>
+<td align="char" char=".">30</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">515</td>
+<td align="char" char=".">17.2 (9.2)</td>
+</tr>
+<tr>
+<td align="char" char=".">2006</td>
+<td align="char" char=".">2921</td>
+<td align="char" char=".">43</td>
+<td align="char" char=".">1.5</td>
+<td align="char" char=".">775</td>
+<td align="char" char=".">17.2 (19.2)</td>
+</tr>
+<tr>
+<td align="char" char=".">2007</td>
+<td align="char" char=".">3325</td>
+<td align="char" char=".">39</td>
+<td align="char" char=".">1.1</td>
+<td align="char" char=".">570</td>
+<td align="char" char=".">14.6 (11.3)</td>
+</tr>
+<tr>
+<td align="char" char=".">2008</td>
+<td align="char" char=".">4197</td>
+<td align="char" char=".">50</td>
+<td align="char" char=".">1.2</td>
+<td align="char" char=".">919</td>
+<td align="char" char=".">18.4 (16.8)</td>
+</tr>
+<tr>
+<td align="char" char=".">2009</td>
+<td align="char" char=".">4799</td>
+<td align="char" char=".">58</td>
+<td align="char" char=".">1.2</td>
+<td align="char" char=".">867</td>
+<td align="char" char=".">14.7 (11.3)</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>2010</bold></td>
+<td align="char" char="."><bold>4058</bold></td>
+<td align="char" char="."><bold>72</bold></td>
+<td align="char" char="."><bold>1.8</bold></td>
+<td align="char" char="."><bold>1194</bold></td>
+<td align="char" char="."><bold>16.5 (12.3)</bold></td>
+</tr>
+<tr>
+<td align="char" char=".">2011</td>
+<td align="char" char=".">4294</td>
+<td align="char" char=".">41</td>
+<td align="char" char=".">0.95</td>
+<td align="char" char=".">838</td>
+<td align="char" char=".">20.4 (16.6)</td>
+</tr>
+<tr>
+<td align="char" char=".">2012</td>
+<td align="char" char=".">5270</td>
+<td align="char" char=".">45</td>
+<td align="char" char=".">0.89</td>
+<td align="char" char=".">733</td>
+<td align="char" char=".">16.2 (15.1)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>This data was a powerful argument in releasing resources from the commissioning organization to allow the vacant post to be advertised and secure the employment of temporary (non-specialist) podiatrists from the community foot protection team to partially cover one of the vacant posts. However, because the temporary staff were non-specialist, clinic capacity was still not optimized due to the requirement to supervise them. Specialist staffing levels and activity levels were eventually restored more than 7 months after the original loss of staff.</p>
+<p>Following staffing and activity levels returning to normal, it took more than a year to restore the number of outpatient patient contacts. As shown in <xref ref-type="table" rid="t0002">Table 2</xref>, the number of patient contacts went down from 4799 individual contacts in 2009 to 4058, and when the number of podiatrists was restored, it rose eventually to 5270 in 2012. In addition, it took over a year to reduce the number of hospital admissions directly from the DFC back to 45 in 2012, which reflected the average of the 5 years preceding the staffing loss.</p>
+<p>The number of new patients that were seen in 2009 was 356 and this rose to 382 in 2010. This is in line with the number of new referrals that we felt needed to be seen. This would be partly due to the increased awareness of our clinic service amongst primary care practitioners across the whole of Norfolk and given the introduction of our new antibiotic protocol <sup>(<xref ref-type="bibr" rid="cit0009">9</xref>)</sup>, but also due to a number of education initiatives that the podiatry team had put in place. In addition, it also reflected the increasing prevalence of diabetes within our population over time.</p>
+<p>It can be seen in <xref ref-type="table" rid="t0002">Table 2</xref> that the total number of follow-ups seen in 2009 dropped by over 17% in 2010, reflecting the reduction in clinic capacity. The main cause for this reduction was due to the lack of capacity to see the &#x2018;simple&#x2019; follow ups, i.e. feet that were at the least risk and could be followed up by the community foot protection team. Overall, the number of patients referred to the foot clinic with complex problems increased as shown by the increase in these types of contacts. These became the focus of foot clinic attention during this period of staff shortages.</p>
+<p>As a result of the number of people in the complex foot clinic being seen this raised the income from this category of patient from &#x00A3;91,509 to &#x00A3;104,904. However, because the number of &#x2018;simple&#x2019; follow-ups reduced substantially, this equated to a lower income from this category of patient from &#x00A3;265,580 in 2009 to &#x00A3;205,240 in 2010. As the number of clinic staff rose again there was a corresponding increase in the number of follow ups that could be seen and therefore the income generated from our clinic.</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>The present data shows the economic value of the podiatrists in the diabetic foot MDT by helping to reduce acute hospital admissions and reducing hospital length of stay. Our data demonstrate that reduced investment in podiatry frontline services and the DFC MDT had a negative impact on outcomes. In this instance, the financial savings associated with not filling the vacant podiatry position and failing to provide adequate resources to cover sickness led to an increase in the overall costs associated with caring for people with acute diabetic foot complications.</p>
+<p>There is an ever increasing global prevalence of diabetes and about 347 million people worldwide have the disease <sup>(<xref ref-type="bibr" rid="cit0012">12</xref>)</sup>. In 2012, the prevalence of diabetes in the UK was estimated to be 5.6% <sup>(<xref ref-type="bibr" rid="cit0012">12</xref>)</sup>. The Association of Public Health Observatories Diabetes Prevalence Model predicts that the number of people with diabetes in England will rise by 23% between 2010 and 2020 <sup>(<xref ref-type="bibr" rid="cit0013">13</xref>)</sup>. Along with the rise in the prevalence of diabetes, the number of people with complications is also expected to rise at the same rate. Diabetes related foot disease remains a major global public health burden and international efforts are being made to ensure that all people with foot disease have access to high quality care when and where they need it <sup>(<xref ref-type="bibr" rid="cit0014">14</xref>)</sup>.</p>
+<p>As part of providing good foot care, there is evidence to support the positive impact of the MDT in improving outcomes for patients with acute diabetic foot complications <sup>(<xref ref-type="bibr" rid="cit0004">4</xref>)</sup>. One centre in the UK showed that following the introduction of a MDT, major amputations rate fell by 82% from 41.4 to 6.7 per 10,000 people with diabetes <sup>(<xref ref-type="bibr" rid="cit0015">15</xref>)</sup>. Another centre showed a reduction in mean length of stay for patients with diabetic foot ulcerations from 50 days to 19 days following the introduction of their MDT <sup>(<xref ref-type="bibr" rid="cit0016">16</xref>)</sup> . Across the UK many guidelines have been introduced supporting this model of care <sup>(<xref ref-type="bibr" rid="cit0017">17</xref>,<xref ref-type="bibr" rid="cit0018">18</xref>,<xref ref-type="bibr" rid="cit0019">19</xref>)</sup>. However, despite these recommendations and the evidence for their effectiveness, the National Diabetes Audit in 2011 found that 40.5% of hospitals did not have a dedicated, functioning, properly staffed MDT <sup>(<xref ref-type="bibr" rid="cit0001">1</xref>)</sup>.</p>
+<p>The MDT is essential for effective management of the acute diabetic foot. When this is disrupted or absent the consequences for patients can be very detrimental. The NHS Atlas of variation showed a 6 fold variation in amputation rates across England <sup>(<xref ref-type="bibr" rid="cit0020">20</xref>)</sup>. The data we have presented have demonstrated how a reduction in access to services may potentially be a reason for the variations described. In addition, our data have shown that when specialist staffing levels were adequate, hospital admission rates from the DFC remained consistent. This was despite the rising prevalence of diabetes and the increasing number of new patient referrals to the foot clinic. Thus, as a percentage of total activity, acute hospital admission dropped.</p>
+<p>The annual costs of diabetic foot disease to healthcare agencies in the UK are estimated to exceed &#x00A3;1 billion <sup>(<xref ref-type="bibr" rid="cit0003">3</xref>)</sup>. Increasing and improving access to specialist podiatrists and ensuring they are actively involved in the DFC MDT has the potential to decrease the overall cost associated with managing acute diabetic foot complications.</p>
+<p>This paper has only focused on admissions not the outcome of these admissions which may have potentially have resulted in an avoidable amputation. The Healthcare Resource Group tariff in 2010-2011 for a major lower extremity amputation was &#x00A3;9477 <sup>(<xref ref-type="bibr" rid="cit0021">21</xref>)</sup>. The Department of Health Audit Office estimated that reducing late referrals by 50% could save &#x00A3;34 million a year through reducing amputation rates <sup>(<xref ref-type="bibr" rid="cit0022">22</xref>)</sup>. In order to achieve this saving, we believe that diabetic foot teams should have ready access to the services of specialist diabetes podiatrists who have the necessary knowledge and skills to deal with these complex patients.</p>
+<p>Some of the strengths of our data were that we prospectively collected and covered all patients seen or admitted directly from the foot clinic and we could accurately collect their length of hospital stay. There are, however potential weaknesses to our data. First, we were unable to collect data on all of the patients admitted from the specialist clinics but this could have suggested that our costs were an underestimate. In addition, the data presented are from one specialist centre and further work to support our hypothesis would need to come from economic analyses of prospective data collected from other units with reductions in staffing levels. Furthermore, data collected over a longer period of time would potentially be of use.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>This paper from our institution demonstrates that podiatrists in the UK play an essential and key role within the MDT, often acting as &#x2018;gate keepers&#x2019;, preventing hospital admission by providing skilled assessment and care in outpatient settings.</p>
+</sec>
+<sec id="s0006">
+<title>Conflicts of interest and funding</title>
+<p>The authors have received no funding or benefits from industry to conduct this study.</p>
+<p>The authors declare no conflicts of interest. Dr Dhatariya acts as the guarantor for the paper. CG and RM wrote the original drafts of the manuscript. All authors analysed the data, contributed to the discussions about the manuscript and have reviewed and approved the final version.</p>
+<p>Funding. There was no external funding. All of the authors are full time employees of the UK National Health Service</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="web"><collab>NHS Diabetes. National Diabetes Inpatient Audit (NaDIA)</collab> <year>2010</year>. <ext-link ext-link-type="uri" xlink:href="http://www.diabetes.nhs.uk/information_and_data/diabetes_audits/national_diabetes_inpatient_audit/">http://www.diabetes.nhs.uk/information_and_data/diabetes_audits/national_diabetes_inpatient_audit/</ext-link>. 2011. Last accessed 23<sup>rd</sup> July 2013</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="web"><collab>Diabetes UK</collab>. <source>White men in poorer areas at highest risk of diabetes-related amputation</source>. <ext-link ext-link-type="uri" xlink:href="http://www.diabetes.org.uk/About_us/News_Landing_Page/White-men-in-poorer-areas-at-highest-risk-of-diabetes-related-amputation/">http://www.diabetes.org.uk/About_us/News_Landing_Page/White-men-in-poorer-areas-at-highest-risk-of-diabetes-related-amputation/</ext-link>. <year>2013</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Kerr</surname>, <given-names>M.</given-names></string-name></person-group> <source>Foot care for people with diabetes: The economic case for change</source>. <ext-link ext-link-type="uri" xlink:href="http://www.diabetes.nhs.uk/document.php?o=3372.2012">http://www.diabetes.nhs.uk/document.php?o=3372.2012</ext-link>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Edmonds</surname>, <given-names>M.E</given-names></string-name>, <string-name><surname>Blundell</surname>, <given-names>M P</given-names></string-name>, <string-name><surname>Morris</surname>, <given-names>M E</given-names></string-name>, <string-name><surname>Thomas</surname>, <given-names>E M</given-names></string-name>, <string-name><surname>Cotton</surname>, <given-names>L T</given-names></string-name>, and <string-name><surname>Watkins</surname>, <given-names>P J</given-names></string-name></person-group>. <article-title>Improved survival of the diabetic foot: The role of a specialised foot clinic</article-title>. <source>QJM</source> <year>1986</year>; <volume>60</volume>: <fpage>763</fpage>-<lpage>771</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="web"><collab>Health Select Committee</collab>. <source>Written evidence from the Society of Chiropodists and Podiatrists (PEX 21)</source>. <comment><ext-link ext-link-type="uri" xlink:href="http//www.publications.parliament.uk/pa/cm201213/cmselect/cmhealth/651/651vw20.htm">http//www.publications.parliament.uk/pa/cm201213/cmselect/cmhealth/651/651vw20.htm</ext-link></comment>. <year>2013</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Carls</surname>, <given-names>G S</given-names></string-name>, <string-name><surname>Gibson</surname>, <given-names>T B</given-names></string-name>, <string-name><surname>Driver</surname>, <given-names>V R</given-names></string-name>, <string-name><surname>Wrobel</surname>, <given-names>J S</given-names></string-name>, <string-name><surname>Garoufalis</surname>, <given-names>M G</given-names></string-name>, <string-name><surname>DeFrancis</surname>, <given-names>R R</given-names></string-name>, <string-name><surname>Wang</surname>, <given-names>S</given-names></string-name>, <string-name><surname>Bagalman</surname>, <given-names>J E</given-names></string-name>, and <string-name><surname>Christina</surname>, <given-names>J R</given-names></string-name></person-group>. <article-title>The economic value of specialized lower-extremity medical care by podiatric physicians in the treatment of diabetic foot ulcers</article-title>. <source>J Am Podiatr Med Assoc</source> <year>2011</year>; <volume>101</volume>: <fpage>93</fpage>-<lpage>115</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="web"><collab>Quality in Care Programme</collab>. <source>Winner of best admissions avoidance and/or safe discharge initiative category</source>. <ext-link ext-link-type="uri" xlink:href="http://www.qualityincare.org/awards/diabetes/qic_diabetes_results/qic_diabetes_2012/Best_admissions_avoidance_andor_safe_discharge_initiative">http://www.qualityincare.org/awards/diabetes/qic_diabetes_results/qic_diabetes_2012/Best_admissions_avoidance_andor_safe_discharge_initiative</ext-link>. <year>2012</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="web"><collab>BMJ group awards</collab>. <source>Diabetes team of the Year Nominee</source>. <ext-link ext-link-type="uri" xlink:href="http://groupawards.bmj.com/shortlist-2013#Diabetes%20Team%20of%20the%20Year">http://groupawards.bmj.com/shortlist-2013#Diabetes%20Team%20of%20the%20Year</ext-link>. <year>2013</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gooday</surname>, <given-names>C</given-names></string-name>, <string-name><surname>Hallam</surname>, <given-names>C</given-names></string-name>, <string-name><surname>Sieber</surname>, <given-names>C</given-names></string-name>, <string-name><surname>Mtariswa</surname>, <given-names>L</given-names></string-name>, <string-name><surname>Turner</surname>, <given-names>J</given-names></string-name>, <string-name><surname>Schelenz</surname>, <given-names>S</given-names></string-name>, <string-name><surname>Murchison</surname>, <given-names>R</given-names></string-name>, <string-name><surname>Messenger</surname>, <given-names>G</given-names></string-name>, <string-name><surname>Morrow</surname>, <given-names>D</given-names></string-name>, <string-name><surname>Hutchinson</surname>, <given-names>R</given-names></string-name>, <string-name><surname>Williams</surname>, <given-names>H</given-names></string-name>, and <string-name><surname>Dhatariya</surname>, <given-names>K.</given-names></string-name></person-group> <article-title>An antibiotic formulary for a tertiary care foot clinic: admission avoidance using intramuscular antibiotics for borderline foot infections in people with diabetes</article-title>. <source>Diabetic Med</source> <year>2013</year>; <volume>30</volume>: <fpage>581</fpage>-<lpage>589</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Daultrey</surname>, <given-names>H</given-names></string-name>, <string-name><surname>Gooday</surname>, <given-names>C</given-names></string-name>, and <string-name><surname>Dhatariya</surname>, <given-names>K.</given-names></string-name></person-group> <article-title>Increased length of inpatient stay and poor clinical coding: audit of patients with diabetes</article-title>. <source>J R Soc Med Sh Rep</source> <year>2011</year>; <volume>2</volume>: <fpage>83</fpage></mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="web"><collab>NHS Staff Council</collab>. <source>Pay Circular (AforC) 2/2010. Changes to NHS terms and conditions of service handbook (amendment 17): Pay and conditions for NHS staff covered by the Agenda for Change agreement</source>. <ext-link ext-link-type="uri" xlink:href="http://www.nhsemployers.org/Aboutus/Publications/PayCirculars/Documents/Pay_circular_AfC_2-2010.pdf">http://www.nhsemployers.org/Aboutus/Publications/PayCirculars/Documents/Pay_circular_AfC_2-2010.pdf</ext-link>. <year>2010</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="web"><collab>International Diabetes Federation</collab>. <source>IDF diabetes estimates</source>. <ext-link ext-link-type="uri" xlink:href="http://www.idf.org/atlasmap/atlasmap">http://www.idf.org/atlasmap/atlasmap</ext-link>. <year>2013</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="web"><collab>Public Health England</collab>. <source>Association of Public Health Observatories diabetes prevalence model</source>. <ext-link ext-link-type="uri" xlink:href="http://www.apho.org.uk/resource/item.aspx?RID=49317">http://www.apho.org.uk/resource/item.aspx?RID=49317</ext-link>. <year>2010</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="web"><collab>International Working Group of the Diabetic Foot</collab>. <source>International consensus</source>. <ext-link ext-link-type="uri" xlink:href="http://www.iwgdf.org">http://www.iwgdf.org</ext-link>. <year>2011</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Krishnan</surname>, <given-names>S</given-names></string-name>, <string-name><surname>Nash</surname>, <given-names>F</given-names></string-name>, <string-name><surname>Baker</surname>, <given-names>N</given-names></string-name>, <string-name><surname>Fowler</surname>, <given-names>D</given-names></string-name>, and <string-name><surname>Rayman</surname>, <given-names>G.</given-names></string-name></person-group> <article-title>Reduction in diabetic amputations over 11 years in a defined U.K. population: Benefits of multidisciplinary team work and continuous prospective audit</article-title>. <source>Diabetes Care</source> <year>2008</year>; <volume>31</volume>: <fpage>99</fpage>-<lpage>101</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="web"><collab>National Diabetes Support Team</collab>. <source>Improving emergency and inpatient care for people with diabetes</source>. <ext-link ext-link-type="uri" xlink:href="www.diabetes.nhs.uk/document.php?o=219">www.diabetes.nhs.uk/document.php?o=219</ext-link>. <year>2008</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="web"><collab>National Institute for Clinical and Healthcare Excellence</collab>. <source>CG10 Type 2 diabetes - footcare: full guideline</source> <ext-link ext-link-type="uri" xlink:href="http://publications.nice.org.uk/type-2-diabetes-foot-problems-cg10">http://publications.nice.org.uk/type-2-diabetes-foot-problems-cg10</ext-link>. <year>2004</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="web"><collab>National Institute for Clinical and Healthcare Excellence</collab>. <source>Diabetic foot problems. Inpatient management of diabetic foot problems. CG119</source>. <ext-link ext-link-type="uri" xlink:href="http://www.nice.org.uk/nicemedia/live/13416/53556/53556.pdf">http://www.nice.org.uk/nicemedia/live/13416/53556/53556.pdf.</ext-link> <year>2011</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="web"><collab>Scottish Intercollegiate Guidelines Network</collab>. <source>Management of diabetes - SIGN 116</source>. <ext-link ext-link-type="uri" xlink:href="http://www.sign.ac.uk/pdf/sign116.pdf">www.sign.ac.uk/pdf/sign116.pdf</ext-link>. <year>2013</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="web"><collab>National Diabetes Information Service</collab>. <source>NHS atlas of variation in healthcare for people with diabetes</source>. <ext-link ext-link-type="uri" xlink:href="http://www.rightcare.nhs.uk/indexphp/atlas/diabetes/">www.rightcare.nhs.uk/indexphp/atlas/diabetes</ext-link>. <year>2012</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="web"><collab>Health and Social Care Information Centre</collab>. <source>Introduction to Healthcare Resource Groups</source>. <ext-link ext-link-type="uri" xlink:href="http//www.hscic.gov.uk/hrg">http//www.hscic.gov.uk/hrg</ext-link>. <year>2013</year>. <comment>Last accessed 23<sup>rd</sup> July 2013</comment></mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="book"><collab>National Audit Office and Department of Health</collab>. <source>The management of adult diabetes services in the NHS</source>. <year>2012</year></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

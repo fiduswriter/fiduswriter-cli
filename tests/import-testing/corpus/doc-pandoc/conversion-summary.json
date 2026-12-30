@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-12-30T02:48:24.648Z",
+  "durationSeconds": 172.9,
+  "pandocVersion": "3.11",
+  "pipeline": "LibreOffice (.doc -> rtf, stylesheet escapes sanitized for Pandoc) -> pandoc -f rtf -t json --extract-media -> Fidus PandocImporter",
+  "totalDoc": 331,
+  "libreOfficeRtfOk": 331,
+  "libreOfficeVisibleTextOk": 331,
+  "libreOfficeVisibleTextFailed": [],
+  "libreOfficeRtfFailed": [],
+  "pandocJsonOk": 331,
+  "pandocJsonFailed": []
+}

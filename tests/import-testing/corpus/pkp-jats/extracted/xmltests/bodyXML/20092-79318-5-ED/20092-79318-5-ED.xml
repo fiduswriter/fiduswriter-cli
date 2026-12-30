@@ -1,0 +1,1365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20092-79318-5-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Atmospheric &#xF044;<sup>14</sup>CO<sub>2</sub> trend in Western European background air from 2000 to 2012</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Levin</surname>
+<given-names initials="I.">Ingeborg</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Levin</surname>
+<given-names initials="I.">Ingeborg</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hammer</surname>
+<given-names initials="I.">Samuel</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">Institut f&#x00FC;r Umweltphysik, Heidelberg University</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Hitoshi Hirose MD email: <email>Ingeborg.Levin@iup.uni-heidelberg.de</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<p>Long-term measurements of atmospheric &#xF044;<sup>14</sup>CO<sub>2</sub> from two monitoring stations, one in the European Alps (Jungfraujoch, Switzerland) and one in the Black Forest (Schauinsland, Germany), are presented. Both records show a steady decrease, changing from about 6&#x2030; per year at the beginning of the century to only 3&#x2030; per year on average in the last four years. A significant seasonal variation of &#xF044;<sup>14</sup>CO<sub>2</sub> is observed at both sites with maxima during late summer and minima in late winter/early spring. While the &#xF044;<sup>14</sup>C maxima are similar at Jungfraujoch and Schauinsland, the minima at Schauinsland are lower by up to 10&#x2030;, due to a larger influence from <sup>14</sup>C-free fossil fuel CO<sub>2</sub> emissions in the footprint of the Schauinsland station in winter. Summer mean &#xF044;<sup>14</sup>C values at Schauinsland are considered best suited as input for studies of biospheric carbon cycling in mid northern latitudes or for dating of organic material of the last half century.</p>
+</abstract>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="28"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<label>1</label>
+<title>Introduction</title>
+<p>The bomb radiocarbon signal in atmospheric carbon dioxide (CO<sub>2</sub>) has been used as transient tracer in numerous applications e.g. to (1) study the dynamics and transport processes in the atmosphere, hydrosphere and biosphere (e.g. Czeplak and Junge, <xref ref-type="bibr" rid="cit0001">1974</xref>; Oeschger et al., <xref ref-type="bibr" rid="cit0016">1975</xref>; Meier-Reimer and Hasselmann, <xref ref-type="bibr" rid="cit0012">1987</xref>; D&#x00F6;rr and M&#x00FC;nnich, <xref ref-type="bibr" rid="cit0002">1986</xref>; Johnston, <xref ref-type="bibr" rid="cit0004">1989</xref>; Trumbore, <xref ref-type="bibr" rid="cit0023">2000</xref>; <xref ref-type="bibr" rid="cit0024">2009</xref>), (2) constrain fluxes in the global carbon cycle (e.g. Siegenthaler et al., <xref ref-type="bibr" rid="cit0020">1980</xref>; Randerson et al., <xref ref-type="bibr" rid="cit0017">2002</xref>; Naegler, <xref ref-type="bibr" rid="cit0013">2009</xref>; Naegler and Levin, <xref ref-type="bibr" rid="cit0014">2009</xref>; Levin et al., <xref ref-type="bibr" rid="cit0010">2010</xref>), and also (3) for dating of young organic material and in forensic studies (e.g. Wild et al., <xref ref-type="bibr" rid="cit0028">2000</xref>; Spalding et al., <xref ref-type="bibr" rid="cit0021">2005</xref>; Ubelacker et al., 2006). Common basis of these investigations are precise atmospheric <sup>14</sup>CO<sub>2</sub> observations which serve as input or reference signal which is transferred into the carbon reservoir under investigation or are used for dating at annual resolution. The radiocarbon measurement records available for Central European background stations such as Vermunt, Austrian Alps, Schauinsland, Black Forest, Germany, and Jungfraujoch, Swiss Alps, covering the period from 1959 onwards (Levin and Kromer, <xref ref-type="bibr" rid="cit0008">2004</xref>), have served as such a reference for applications in mid latitudes of the Northern Hemisphere. Here we present an extension of our measurements from the two stations Schauinsland and Jungfraujoch. These data are not only of importance for the above mentioned applications, but Jungfraujoch measurements are also often used to define the European clean air reference when estimating regional fossil fuel CO<sub>2</sub> levels at polluted stations in Europe (e.g. Levin et al., <xref ref-type="bibr" rid="cit0006">1980</xref>; 2003; <xref ref-type="bibr" rid="cit0011">2011</xref>; Rankowski et al., 2004; Van Der Laan et al., <xref ref-type="bibr" rid="cit0027">2010</xref>). In the following, we present and discuss the data covering the past decade (2000 to 2012). Earlier measurements are available in Levin and Kromer (2004), and in digital form under <ext-link ext-link-type="uri" xlink:href="http://www.iup.uni-heidelberg.de/institut/forschung/groups/kk/Data_html">http://www.iup.uni-heidelberg.de/institut/forschung/groups/kk/Data_html</ext-link>. The new data presented here will be available at the same link.</p>
+</sec>
+<sec id="s0002">
+<label>2</label>
+<title>Sampling sites and Methods</title>
+<p>The high-alpine monitoring station Jungfraujoch is located in the Swiss Alps (JFJ, Berner Oberland, 46&#x00B0;33&#x2019;N, 7&#x00B0;59&#x2019;E) at an elevation of 3450 m a.s.l.. This high-elevation Global Atmosphere Watch (GAW) station is only occasionally &#x2013; e.g. during strong convective mixing conditions - influenced by regional CO<sub>2</sub> sources (e.g. Tucson et al., <xref ref-type="bibr" rid="cit0025">2011</xref>), but for most of the time it samples air from the free troposphere over Europe (Levin et al. <xref ref-type="bibr" rid="cit0009">2008</xref>). The Schauinsland observatory in the Black Forest, situated on a mountain ridge at an elevation of 1205 m a.s.l. (SIL, 47&#x00B0;55&#x2019;N, 7&#x00B0;54&#x2019;E), is located at the eastern boarder of the upper Rhine valley and normally samples free tropospheric air during night. During the day and particularly in summer, Schauinsland station is frequently influenced by boundary layer air and moderate pollution events from the industrialised and populated Rhine valley (Schmidt et al., <xref ref-type="bibr" rid="cit0019">2003</xref>). At both stations, JFJ and SIL, two-week integrated CO<sub>2</sub> samples are collected by chemical absorption in carbonate-free concentrated sodium hydroxide solution (Levin et al., 1980). In the Heidelberg laboratory, CO<sub>2</sub> is extracted from the basic solution with phosphoric acid; samples are then purified over activated charcoal and measured by conventional counting (Kromer and M&#x00FC;nnich, <xref ref-type="bibr" rid="cit0005">1992</xref>). All &#xF044;<sup>14</sup>CO<sub>2</sub> data presented here are reported as fractionation-corrected permil-deviations from Oxalic Acid standard activity corrected for decay (Stuiver and Polach, <xref ref-type="bibr" rid="cit0022">1977</xref>); the measurement precision of individual samples is generally &#x00B1;2&#x2030; (1 sigma).</p>
+</sec>
+<sec id="s0003">
+<label>3</label>
+<title>Results</title>
+<p>The long-term decrease of &#xF044;<sup>14</sup>C in atmospheric CO<sub>2</sub> observed since the 1960s has continued in the last decade, albeit at a decreasing rate of only about 3&#x2030; per year in 2007 &#x2013; 2011. This decreasing trend reduces the precision of bomb <sup>14</sup>C dating compared to the preceding decades. The &#xF044;<sup>14</sup>CO<sub>2</sub> decline today is driven primarily by the ongoing input of <sup>14</sup>C-free fossil fuel CO<sub>2</sub> into the global atmosphere, as the atmospheric bomb-<sup>14</sup>C perturbation of the early 1960s has been almost fully equilibrated with surface ocean water and the terrestrial biosphere (Levin et al., 2010; Graven et al., <xref ref-type="bibr" rid="cit0003">2012</xref>). <xref ref-type="fig" rid="f0001">Figure 1a</xref> shows individual &#xF044;<sup>14</sup>C data measured on the Jungfraujoch samples. In most years we observe a seasonal variation with minimum &#xF044;<sup>14</sup>C values in winter and spring and maxima in summer and autumn. The solid line in <xref ref-type="fig" rid="f0001">Figure 1a</xref> is a fit curve calculated according to Nakazawa et al. (<xref ref-type="bibr" rid="cit0015">1997</xref>) through monthly mean Jungfraujoch data (<xref ref-type="table" rid="t0001">Table 1</xref>). Levin et al. (2010) could show with the carbon cycle box model GRACE that this seasonality is mainly due to seasonal variations of the share of <sup>14</sup>C-elevated stratospheric air in the northern hemispheric troposphere and to a seasonally changing amount of fossil fuel CO<sub>2</sub> in the troposphere. At Schauinsland station (<xref ref-type="fig" rid="f0001">Fig. 1b</xref>), the seasonal variation of &#xF044;<sup>14</sup>C is larger by more than a factor of two compared to Jungfraujoch data. This is due to the closer proximity of the Schauinsland site to the fossil fuel sources e.g. in the Rhine valley. However, the summer values at Schauinsland are very close to those observed at Jungfraujoch, indicating that in summer European fossil fuel CO<sub>2</sub> emissions are smaller and diluted into a higher mixed layer depth than in winter (Levin et al., <xref ref-type="bibr" rid="cit0007">2003</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Monthly mean &#xF044;<sup>14</sup>CO<sub>2</sub> data from Jungfraujoch and Schauinsland as well as monthly values from the fitted curve through Jungfraujoch data. Last column gives spring and summer mean values (including 1&#x03C3; standard deviations of the monthly averaged data).</title></caption>
+<table>
+<tbody>
+<tr>
+<th align="center">decimal</th>
+<th align="center">month</th>
+<th align="center">Jungfraujoch</th>
+<th align="center">JFJ fit curve</th>
+<th align="center">Schauinsland</th>
+<th align="center">SIL summer</th>
+</tr>
+<tr>
+<th align="center">date</th>
+<th align="center"></th>
+<th align="center">&#xF044;<sup>14</sup>C</th>
+<th align="center">&#xF044;<sup>14</sup>C</th>
+<th align="center">&#xF044;<sup>14</sup>C</th>
+<th align="center">May &#x2013; Aug</th>
+</tr>
+<tr>
+<th align="center">&#x00A0;</th>
+<th align="center">&#x00A0;</th>
+<th align="center">[&#x2030;]</th>
+<th align="center">[&#x2030;]</th>
+<th align="center">[&#x2030;]</th>
+<th align="center">[&#x2030;]</th>
+</tr>
+<tr>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">92.3</td>
+<td align="char" char=".">91.31</td>
+<td align="char" char=".">86.9</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.126</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">91.0</td>
+<td align="char" char=".">90.03</td>
+<td align="char" char=".">89.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.208</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">89.4</td>
+<td align="char" char=".">89.15</td>
+<td align="char" char=".">84.6</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.291</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">85.2</td>
+<td align="char" char=".">88.74</td>
+<td align="char" char=".">83.7</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.374</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">87.2</td>
+<td align="char" char=".">88.73</td>
+<td align="char" char=".">87.6</td>
+<td align="char" char="." rowspan="4">86.5&#x00B1;2.0</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.458</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">88.8</td>
+<td align="char" char=".">88.96</td>
+<td align="char" char=".">84.1</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.541</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">90.6</td>
+<td align="char" char=".">89.20</td>
+<td align="char" char=".">85.9</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.626</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">92.3</td>
+<td align="char" char=".">89.21</td>
+<td align="char" char=".">88.5</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.709</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">88.6</td>
+<td align="char" char=".">88.82</td>
+<td align="char" char=".">85.9</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.792</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">86.5</td>
+<td align="char" char=".">87.95</td>
+<td align="char" char=".">85.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.876</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">84.8</td>
+<td align="char" char=".">86.65</td>
+<td align="char" char=".">87.5</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2000.959</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">84.7</td>
+<td align="char" char=".">85.09</td>
+<td align="char" char=".">85.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">84.6</td>
+<td align="char" char=".">83.51</td>
+<td align="char" char=".">79.5</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.125</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">80.9</td>
+<td align="char" char=".">82.16</td>
+<td align="char" char=".">73.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.206</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">80.6</td>
+<td align="char" char=".">81.23</td>
+<td align="char" char=".">80.1</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.289</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">77.3</td>
+<td align="char" char=".">80.82</td>
+<td align="char" char=".">74.7</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.374</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">81.0</td>
+<td align="char" char=".">80.91</td>
+<td align="char" char=".">79.4</td>
+<td align="char" char="." rowspan="4">80.8&#x00B1;1.6</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.458</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">82.1</td>
+<td align="char" char=".">81.34</td>
+<td align="char" char=".">80.8</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.541</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">83.9</td>
+<td align="char" char=".">81.89</td>
+<td align="char" char=".">83.1</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.626</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">82.8</td>
+<td align="char" char=".">82.30</td>
+<td align="char" char=".">79.8</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.709</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">81.1</td>
+<td align="char" char=".">82.38</td>
+<td align="char" char=".">80.9</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.792</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">83.0</td>
+<td align="char" char=".">82.02</td>
+<td align="char" char=".">83.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.876</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">81.8</td>
+<td align="char" char=".">81.22</td>
+<td align="char" char=".">76.7</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2001.959</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">80.5</td>
+<td align="char" char=".">80.12</td>
+<td align="char" char=".">77.1</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">77.7</td>
+<td align="char" char=".">78.93</td>
+<td align="char" char=".">73.1</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.125</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">75.2</td>
+<td align="char" char=".">77.88</td>
+<td align="char" char=".">71.6</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.206</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">76.2</td>
+<td align="char" char=".">77.15</td>
+<td align="char" char=".">70.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.289</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">74.6</td>
+<td align="char" char=".">76.85</td>
+<td align="char" char=".">67.5</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.374</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">75.6</td>
+<td align="char" char=".">76.96</td>
+<td align="char" char=".">73.9</td>
+<td align="char" char="." rowspan="4">74.8&#x00B1;1.4</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.458</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">78.6</td>
+<td align="char" char=".">77.33</td>
+<td align="char" char=".">75.1</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.541</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">79.1</td>
+<td align="char" char=".">77.74</td>
+<td align="char" char=".">76.7</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.626</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">80.9</td>
+<td align="char" char=".">77.94</td>
+<td align="char" char=".">73.5</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.709</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">79.3</td>
+<td align="char" char=".">77.73</td>
+<td align="char" char=".">74.5</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.792</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">76.2</td>
+<td align="char" char=".">77.00</td>
+<td align="char" char=".">70.5</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.876</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">74.5</td>
+<td align="char" char=".">75.77</td>
+<td align="char" char=".">67.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2002.959</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">68.3</td>
+<td align="char" char=".">74.18</td>
+<td align="char" char=".">67.9</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">70.6</td>
+<td align="char" char=".">72.47</td>
+<td align="char" char=".">66.0</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.125</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">69.8</td>
+<td align="char" char=".">70.93</td>
+<td align="char" char=".">62.0</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.206</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">70.2</td>
+<td align="char" char=".">69.78</td>
+<td align="char" char=".">62.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.289</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">66.6</td>
+<td align="char" char=".">69.17</td>
+<td align="char" char=".">65.8</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.374</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">70.4</td>
+<td align="char" char=".">69.13</td>
+<td align="char" char=".">67.3</td>
+<td align="char" char="." rowspan="4">69.1&#x00B1;1.4</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.458</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">70.4</td>
+<td align="char" char=".">69.54</td>
+<td align="char" char=".">70.2</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.541</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">73.7</td>
+<td align="char" char=".">70.16</td>
+<td align="char" char=".">68.7</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.626</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">71.9</td>
+<td align="char" char=".">70.74</td>
+<td align="char" char=".">70.1</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.709</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">70.3</td>
+<td align="char" char=".">70.99</td>
+<td align="char" char=".">68.1</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.792</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">69.5</td>
+<td align="char" char=".">70.75</td>
+<td align="char" char=".">67.5</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.876</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">68.4</td>
+<td align="char" char=".">69.95</td>
+<td align="char" char=".">65.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2003.959</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">65.7</td>
+<td align="char" char=".">68.67</td>
+<td align="char" char=".">63.6</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">63.4</td>
+<td align="char" char=".">67.10</td>
+<td align="char" char=".">61.5</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.125</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">64.0</td>
+<td align="char" char=".">65.48</td>
+<td align="char" char=".">58.7</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.206</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">65.5</td>
+<td align="char" char=".">64.10</td>
+<td align="char" char=".">56.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.289</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">62.5</td>
+<td align="char" char=".">63.13</td>
+<td align="char" char=".">57.7</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.374</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">62.3</td>
+<td align="char" char=".">62.69</td>
+<td align="char" char=".">56.0</td>
+<td align="char" char="." rowspan="4">61.5&#x00B1;3.7</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.458</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">64.3</td>
+<td align="char" char=".">62.74</td>
+<td align="char" char=".">63.4</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.541</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">63.3</td>
+<td align="char" char=".">63.13</td>
+<td align="char" char=".">62.9</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.626</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">64.0</td>
+<td align="char" char=".">63.66</td>
+<td align="char" char=".">63.9</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.709</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">65.2</td>
+<td align="char" char=".">64.10</td>
+<td align="char" char=".">62.6</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.792</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">62.1</td>
+<td align="char" char=".">64.05</td>
+<td align="char" char=".">62.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.876</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">63.1</td>
+<td align="char" char=".">63.47</td>
+<td align="char" char=".">59.0</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2004.959</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">63.4</td>
+<td align="char" char=".">62.62</td>
+<td align="char" char=".">61.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">63.1</td>
+<td align="char" char=".">61.69</td>
+<td align="char" char=".">56.1</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.125</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">60.1</td>
+<td align="char" char=".">60.86</td>
+<td align="char" char=".">49.0</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.206</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">60.1</td>
+<td align="char" char=".">60.28</td>
+<td align="char" char=".">51.8</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.289</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">56.1</td>
+<td align="char" char=".">60.03</td>
+<td align="char" char=".">54.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.374</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">62.3</td>
+<td align="char" char=".">60.09</td>
+<td align="char" char=".">58.4</td>
+<td align="char" char="." rowspan="4">57.9&#x00B1;0.8</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.458</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">59.3</td>
+<td align="char" char=".">60.36</td>
+<td align="char" char=".">57.2</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.541</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">63.9</td>
+<td align="char" char=".">60.66</td>
+<td align="char" char=".">58.7</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.626</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">60.1</td>
+<td align="char" char=".">60.82</td>
+<td align="char" char=".">57.1</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.709</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">60.8</td>
+<td align="char" char=".">60.71</td>
+<td align="char" char=".">54.6</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.792</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">59.3</td>
+<td align="char" char=".">60.28</td>
+<td align="char" char=".">53.6</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.876</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">60.0</td>
+<td align="char" char=".">59.55</td>
+<td align="char" char=".">54.8</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2005.959</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">57.2</td>
+<td align="char" char=".">58.65</td>
+<td align="char" char=".">50.8</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">58.0</td>
+<td align="char" char=".">57.76</td>
+<td align="char" char=".">51.1</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.125</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">58.0</td>
+<td align="char" char=".">57.06</td>
+<td align="char" char=".">46.9</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.206</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">55.4</td>
+<td align="char" char=".">56.68</td>
+<td align="char" char=".">48.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.289</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">54.8</td>
+<td align="char" char=".">56.69</td>
+<td align="char" char=".">53.6</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.374</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">56.4</td>
+<td align="char" char=".">57.03</td>
+<td align="char" char=".">55.3</td>
+<td align="char" char="." rowspan="4">57.0&#x00B1;2.0</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.458</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">59.2</td>
+<td align="char" char=".">57.57</td>
+<td align="char" char=".">55.2</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.541</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">59.1</td>
+<td align="char" char=".">58.11</td>
+<td align="char" char=".">58.8</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.626</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">62.0</td>
+<td align="char" char=".">58.43</td>
+<td align="char" char=".">58.5</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.709</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">57.1</td>
+<td align="char" char=".">58.38</td>
+<td align="char" char=".">54.6</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.792</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">57.8</td>
+<td align="char" char=".">57.88</td>
+<td align="char" char=".">56.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.876</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">52.6</td>
+<td align="char" char=".">56.95</td>
+<td align="char" char=".">55.2</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2006.959</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">54.0</td>
+<td align="char" char=".">55.71</td>
+<td align="char" char=".">54.1</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">54.7</td>
+<td align="char" char=".">54.37</td>
+<td align="char" char=".">56.9</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.125</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">54.2</td>
+<td align="char" char=".">53.14</td>
+<td align="char" char=".">49.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.206</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">50.5</td>
+<td align="char" char=".">52.21</td>
+<td align="char" char=".">46.8</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.289</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">52.9</td>
+<td align="char" char=".">51.70</td>
+<td align="char" char=".">45.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.373</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">51.0</td>
+<td align="char" char=".">51.62</td>
+<td align="char" char=".">48.7</td>
+<td align="char" char="." rowspan="4">50.1&#x00B1;1.0</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.456</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">53.0</td>
+<td align="char" char=".">51.88</td>
+<td align="char" char=".">50.3</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.540</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">53.2</td>
+<td align="char" char=".">52.31</td>
+<td align="char" char=".">50.7</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.625</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">52.8</td>
+<td align="char" char=".">52.71</td>
+<td align="char" char=".">50.7</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.708</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">52.9</td>
+<td align="char" char=".">52.89</td>
+<td align="char" char=".">53.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.792</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">49.6</td>
+<td align="char" char=".">52.74</td>
+<td align="char" char=".">45.0</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.875</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">49.7</td>
+<td align="char" char=".">52.22</td>
+<td align="char" char=".">46.1</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2007.959</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">52.4</td>
+<td align="char" char=".">51.40</td>
+<td align="char" char=".">46.1</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">51.3</td>
+<td align="char" char=".">50.40</td>
+<td align="char" char=".">45.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.125</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">51.9</td>
+<td align="char" char=".">49.40</td>
+<td align="char" char=".">44.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.206</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">49.3</td>
+<td align="char" char=".">48.56</td>
+<td align="char" char=".">43.7</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.289</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">46.2</td>
+<td align="char" char=".">47.97</td>
+<td align="char" char=".">43.5</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.374</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">42.5</td>
+<td align="char" char=".">47.65</td>
+<td align="char" char=".">44.2</td>
+<td align="char" char="." rowspan="4">47.1&#x00B1;2.7</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.458</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">46.0</td>
+<td align="char" char=".">47.56</td>
+<td align="char" char=".">45.6</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.540</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">49.1</td>
+<td align="char" char=".">47.56</td>
+<td align="char" char=".">50.0</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.625</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">49.3</td>
+<td align="char" char=".">47.50</td>
+<td align="char" char=".">48.6</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.708</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">46.6</td>
+<td align="char" char=".">47.26</td>
+<td align="char" char=".">47.0</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.792</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">49.1</td>
+<td align="char" char=".">46.77</td>
+<td align="char" char=".">42.7</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.875</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">44.5</td>
+<td align="char" char=".">46.06</td>
+<td align="char" char=".">42.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2008.959</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">42.3</td>
+<td align="char" char=".">45.22</td>
+<td align="char" char=".">38.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">45.0</td>
+<td align="char" char=".">44.43</td>
+<td align="char" char=".">39.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.125</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">43.8</td>
+<td align="char" char=".">43.87</td>
+<td align="char" char=".">37.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.206</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">45.3</td>
+<td align="char" char=".">43.70</td>
+<td align="char" char=".">37.6</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.289</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">39.4</td>
+<td align="char" char=".">43.98</td>
+<td align="char" char=".">38.9</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.374</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">46.3</td>
+<td align="char" char=".">44.71</td>
+<td align="char" char=".">43.6</td>
+<td align="char" char="." rowspan="4">46.7&#x00B1;2.2</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.458</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">48.2</td>
+<td align="char" char=".">45.74</td>
+<td align="char" char=".">48.8</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.540</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">49.5</td>
+<td align="char" char=".">46.85</td>
+<td align="char" char=".">46.8</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.625</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">49.8</td>
+<td align="char" char=".">47.80</td>
+<td align="char" char=".">47.6</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.708</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">47.8</td>
+<td align="char" char=".">48.36</td>
+<td align="char" char=".">42.7</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.792</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">47.3</td>
+<td align="char" char=".">48.38</td>
+<td align="char" char=".">n.a.</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.875</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">44.7</td>
+<td align="char" char=".">47.80</td>
+<td align="char" char=".">39.0</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2009.959</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">44.7</td>
+<td align="char" char=".">46.73</td>
+<td align="char" char=".">39.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">45.1</td>
+<td align="char" char=".">45.33</td>
+<td align="char" char=".">32.3</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.125</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">45.1</td>
+<td align="char" char=".">43.88</td>
+<td align="char" char=".">34.8</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.206</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">38.8</td>
+<td align="char" char=".">42.61</td>
+<td align="char" char=".">37.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.289</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">41.5</td>
+<td align="char" char=".">41.73</td>
+<td align="char" char=".">33.9</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.374</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">42.2</td>
+<td align="char" char=".">41.36</td>
+<td align="char" char=".">38.0</td>
+<td align="char" char="." rowspan="4">40.0&#x00B1;2.7</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.458</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">39.9</td>
+<td align="char" char=".">41.48</td>
+<td align="char" char=".">37.8</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.541</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">42.6</td>
+<td align="char" char=".">41.97</td>
+<td align="char" char=".">40.7</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.626</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">44.5</td>
+<td align="char" char=".">42.63</td>
+<td align="char" char=".">43.5</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.709</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">47.1</td>
+<td align="char" char=".">43.22</td>
+<td align="char" char=".">41.5</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.792</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">41.4</td>
+<td align="char" char=".">43.47</td>
+<td align="char" char=".">42.2</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.876</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">42.5</td>
+<td align="char" char=".">42.97</td>
+<td align="char" char=".">37.7</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2010.959</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">41.1</td>
+<td align="char" char=".">42.13</td>
+<td align="char" char=".">33.6</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.044</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">39.7</td>
+<td align="char" char=".">41.10</td>
+<td align="char" char=".">38.2</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.125</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">40.5</td>
+<td align="char" char=".">40.08</td>
+<td align="char" char=".">32.0</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.206</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">39.3</td>
+<td align="char" char=".">39.23</td>
+<td align="char" char=".">31.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.289</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">39.5</td>
+<td align="char" char=".">38.69</td>
+<td align="char" char=".">35.8</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.374</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">38.0</td>
+<td align="char" char=".">38.49</td>
+<td align="char" char=".">35.6</td>
+<td align="char" char="." rowspan="4">39.0&#x00B1;2.4</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.458</td>
+<td align="char" char=".">6</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">&#160;</td>
+<td align="char" char=".">39.4</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.541</td>
+<td align="char" char=".">7</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">41.0</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.626</td>
+<td align="char" char=".">8</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">40.1</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.709</td>
+<td align="char" char=".">9</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">37.8</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.792</td>
+<td align="char" char=".">10</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">32.6</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.876</td>
+<td align="char" char=".">11</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">33.4</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2011.959</td>
+<td align="char" char=".">12</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">32.8</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2012.044</td>
+<td align="char" char=".">1</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">32.8</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2012.125</td>
+<td align="char" char=".">2</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">25.2</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2012.206</td>
+<td align="char" char=".">3</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">33.7</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2012.289</td>
+<td align="char" char=".">4</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">31.8</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2012.374</td>
+<td align="char" char=".">5</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">28.7</td>
+<td align="char" char="." rowspan="4">31.5&#x00B1;2.0</td>
+</tr>
+<tr>
+<td align="char" char=".">2012.458</td>
+<td align="char" char=".">6</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">31.4</td>
+</tr>
+<tr>
+<td align="char" char=".">2012.541</td>
+<td align="char" char=".">7</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="char" char=".">33.4</td>
+</tr>
+<tr>
+<td align="char" char=".">2012.626</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">&#160;</td>
+<td align="char" char=".">&#160;</td>
+<td align="char" char=".">32.3</td>
+</tr>
+<tr>
+<td align="char" char=".">2012.709</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">&#160;</td>
+<td align="char" char=".">&#160;</td>
+<td align="char" char=".">32.5</td>
+<td align="char" char=".">&#160;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<fig id="f0001">
+<label>Figure 1</label>
+<caption><title>&#xF044;<sup>14</sup>CO<sub>2</sub> trends in background air over Europe 2000 - 2012. (a) Individual data from Jungfraujoch with 1&#xF073; error bars together with a harmonic fit curve calculated through the monthly mean data; the outlier in spring 2000 is a contaminated sample and not included in the monthly mean values of <xref ref-type="table" rid="t0001">Table 1</xref>, (b) Schauinsland monthly means in comparison with the Jungfraujoch fit curve from (a) and May &#x2013; August (spring and summer) mean values with 1&#xF073; standard deviation of the four monthly values.</title></caption>
+<graphic xlink:href="20092-79318-5-ED_F0001.jpg"/>
+</fig>
+<p>When searching for the proper European <sup>14</sup>CO<sub>2</sub> reference curve for investigations linked to the terrestrial biosphere reservoir or for dating of recent organic material, the question is which data set is most appropriate as input curve. Keeping in mind that photosynthesis by plants is mainly constrained to spring and summer months, and that generally the organic material to be dated has grown in rural areas and at lower elevation than Jungfraujoch, we suggest that only spring and summer months&#x2019; data from SIL may best be taken for reference in such applications. Mean &#xF044;<sup>14</sup>C values for May to August have thus been calculated from monthly mean Schauinsland data and are also plotted in <xref ref-type="fig" rid="f0001">Figure 1b</xref>, together with a 1&#xF073; standard deviation of the four monthly values. Our suggestion would be to use these numbers as input <sup>14</sup>C/C ratios which are transferred into plant material. However, there may be other applications where different data selection may be appropriate. For this purpose, monthly mean Schauinsland values, respective values from the Jungfraujoch together with the monthly data from the Jungfraujoch fit curve are listed along with the SIL summer mean values in <xref ref-type="table" rid="t0001">Table 1</xref>. The individual two-week integrated data are available online under <ext-link ext-link-type="uri" xlink:href="http://www.iup.uni-heidelberg.de/institut/forschung/groups/kk/Data_html">http://www.iup.uni-heidelberg.de/institut/forschung/groups/kk/Data_html</ext-link>.</p>
+</sec>
+<sec id="s0004">
+<label>4</label>
+<title>Summary and Conclusions</title>
+<p>Long-term integrated &#xF044;<sup>14</sup>CO<sub>2</sub> measurements have been continued at the high alpine Jungfraujoch station in the Swiss Alps as well as at Schauinsland in the Black Forest, southern Germany. The almost exponential decrease of &#xF044;<sup>14</sup>C since 1963 has continued with a current rate of ca. 3&#x2030; per year in the last five years. We suggest using the Jungfraujoch fit curve as clean air reference for estimates of the fossil fuel CO<sub>2</sub> concentration at polluted European stations, while mean summer (May &#x2013; August) data from Schauinsland may best represent atmospheric &#xF044;<sup>14</sup>C transferred into the biospheric reservoir. It should be noted, that the mid latitude northern hemispheric reference values presented here may not be applicable for tropical and southern hemispheric studies as the increasing fossil fuel CO<sub>2</sub> emissions in northern mid latitudes tend to increase the meridional gradient so that respective background &#xF044;<sup>14</sup>C data may be higher in latitudes further to the south by as much as 5&#x2030; (see Levin et al., 2010; Graven et al., 2012). Continuation of our long-term records seems appropriate as these data sets are essential as input to study carbon cycle dynamics or for future dating purposes.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>We wish to thank the technical personnel at Jungfraujoch and Schauinsland for their careful work collecting the numerous <sup>14</sup>CO<sub>2</sub> samples as well as the Jungfraujoch Foundation and the German Umweltbundesamt for logistic support at the stations. Sabine K&#x00FC;hr and Eva Gier took care of the <sup>14</sup>CO<sub>2</sub> sample preparation in the Heidelberg Radiocarbon laboratory. Financial support for these long-term <sup>14</sup>CO<sub>2</sub> measurements was provided by a number of agencies in Germany and Europe, namely the Heidelberg Academy of Sciences, the Ministry of Education and Science, Baden-W&#x00FC;rttemberg, Germany; the German Science Foundation, the German Minister of Science and Education (FKZ 01LK1102A), and the European Commission, Brussels, under the projects CarboEurope-IP (Project No. GOCE-CT-2003-505572) and ICOS Preparatory Phase (Project No. 211574).</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Czeplak</surname>, <given-names>G.</given-names></string-name> and <string-name><surname>Junge</surname>, <given-names>C</given-names></string-name></person-group>. <year>1974</year>. <article-title>Studies of interhemispheric exchange in the troposphere by a diffusion model</article-title>. <source><italic>Adv. Geophys</italic></source> . <volume>18</volume>, <fpage>57</fpage>-<lpage>72</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>D&#x00F6;rr</surname>, <given-names>H.</given-names></string-name> and <string-name><surname>M&#x00FC;nnich</surname>, <given-names>K.O</given-names></string-name></person-group>. <year>1986</year>. <article-title>Annual variations of the <sup>14</sup>C content of soil CO<sub>2</sub></article-title>. <source><italic>Radiocarbon</italic></source> <volume>28</volume> (<issue>2A</issue>), <fpage>338</fpage>-<lpage>345</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Graven</surname>, <given-names>H.D.</given-names></string-name>, <string-name><surname>Guilderson</surname>, <given-names>T.P.</given-names></string-name> and <string-name><surname>Keeling</surname>, <given-names>R.F</given-names></string-name></person-group>. <year>2012</year>. <article-title>Observations of radiocarbon in CO<sub>2</sub> at La Jolla, California, USA 1992&#x2013;2007</article-title>. <source><italic>J. Geophys. Res</italic></source>. <volume>117</volume>, <comment>D02302, doi</comment>:<pub-id pub-id-type="doi">10.1029/2011JD016533</pub-id>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Johnston</surname>, <given-names>H.S</given-names></string-name></person-group>. <year>1989</year>. <article-title>Evaluation of excess carbon-14 and strontium-90 data for suitability to test two-dimensional stratospheric models</article-title>. <source><italic>J. Geophys. Res</italic></source>. <volume>94</volume>, <fpage>18485</fpage> &#x2013; <lpage>18493</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Kromer</surname>, <given-names>B.</given-names></string-name> and <string-name><surname>M&#x00FC;nnich</surname>, <given-names>K.O</given-names></string-name></person-group>. <year>1992</year>. <article-title>CO<sub>2</sub> gas proportional counting in Radiocarbon dating &#x2013; review and perspective</article-title>. In: <person-group person-group-type="editor"><string-name><surname>Taylor</surname>, <given-names>R.E</given-names></string-name>., <string-name><given-names>A.</given-names> <surname>Long</surname></string-name> and <string-name><given-names>R.S.</given-names> <surname>Kra</surname></string-name></person-group> (Eds.) <source>Radiocarbon after four decades</source>. <publisher-name>Springer-Verlag</publisher-name>, <publisher-loc>New York</publisher-loc>, pp <fpage>184</fpage>-<lpage>197</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Levin</surname>, <given-names>I.</given-names></string-name>, <string-name><surname>M&#x00FC;nnich</surname>, <given-names>K.O.</given-names></string-name> and <string-name><surname>Weiss</surname>, <given-names>W</given-names></string-name></person-group>. <year>1980</year>. <article-title>The effect of anthropogenic CO<sub>2</sub> and <sup>14</sup>C sources on the distribution of <sup>14</sup>CO<sub>2</sub> in the atmosphere</article-title>. <source><italic>Radiocarbon</italic></source> <volume>22</volume>, <fpage>379</fpage>-<lpage>391</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Levin</surname>, <given-names>I.</given-names></string-name>, <string-name><surname>Kromer</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>Schmidt</surname>, <given-names>M.</given-names></string-name> and <string-name><surname>Sartorius</surname>, <given-names>H</given-names></string-name></person-group>. <year>2003</year>. <article-title>A novel approach for independent budgeting of fossil fuel CO<sub>2</sub> over Europe by <sup>14</sup>CO<sub>2</sub> observations</article-title>. <source><italic>Geophys. Res. Lett</italic></source>. <volume>30</volume>(<issue>23</issue>), <fpage>2194</fpage>, <comment>doi</comment>:<pub-id pub-id-type="doi">10.1029/2003GL018477</pub-id>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Levin</surname>, <given-names>I.</given-names></string-name> and <string-name><surname>Kromer</surname>, <given-names>B</given-names></string-name></person-group>. <year>2004</year>. <article-title>The tropospheric <sup>14</sup>CO<sub>2</sub> level in mid-latitudes of the Northern Hemisphere (1959-2003)</article-title>. <source><italic>Radiocarbon</italic></source> <volume>46</volume>(<issue>3</issue>), <fpage>1261</fpage>-<lpage>1272</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Levin</surname>, <given-names>I.</given-names></string-name>, <string-name><surname>Hammer</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Kromer</surname>, <given-names>B.</given-names></string-name> and <string-name><surname>Meinhardt</surname>, <given-names>F</given-names></string-name></person-group>. <year>2008</year>. <article-title>Radiocarbon Observations in Atmospheric CO<sub>2</sub>: Determining Fossil Fuel CO<sub>2</sub> over Europe using Jungfraujoch Observations as Background</article-title>. <source><italic>Sci. Total. Environ</italic></source>. <volume>391</volume>, <fpage>211</fpage>-<lpage>216</lpage>, <comment>doi</comment>:<pub-id pub-id-type="doi">10.1016/j.scitotenv.2007.10.019</pub-id>.</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Levin</surname>, <given-names>I.</given-names></string-name>, <string-name><surname>Naegler</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Kromer</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>Diehl</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Francey</surname>, <given-names>R. J.</given-names></string-name> and co-authors</person-group> <year>2010</year>. <article-title>Observations and modelling of the global distribution and long-term trend of atmospheric <sup>14</sup>CO<sub>2</sub></article-title>. <source><italic>Tellus</italic></source> <volume>62B</volume>, <fpage>26</fpage>-<lpage>46</lpage>, <comment>doi</comment>:<pub-id pub-id-type="doi">10.1111/j.1600-0889.2009.00446.x</pub-id>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Levin</surname>, <given-names>I.</given-names></string-name>, <string-name><surname>Hammer</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Eichelmann</surname>, <given-names>E.</given-names></string-name> and <string-name><surname>Vogel</surname>, <given-names>F</given-names></string-name></person-group>. <year>2011</year>. <article-title>Verification of greenhouse gas emission reductions: The prospect of atmospheric monitoring in polluted areas</article-title>. <source><italic>Philosophical Transactions A</italic></source> <volume>369</volume>, <fpage>1906</fpage>-<lpage>1924</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Maier-Reimer</surname>, <given-names>E.</given-names></string-name> and <string-name><surname>Hasselmann</surname>, <given-names>K</given-names></string-name></person-group>. <year>1987</year>. <article-title>Transport and storage of CO<sub>2</sub> in the ocean &#x2013; an inorganic ocean-circulation carbon cycle model</article-title>. <source><italic>Clim. Dyn</italic></source>. <volume>2</volume>, <fpage>63</fpage>-<lpage>90</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Naegler</surname>, <given-names>T</given-names></string-name></person-group>. <year>2009</year>. <article-title>Reconciliation of excess <sup>14</sup>C-based global CO<sub>2</sub> piston velocity estimates</article-title>. <source><italic>Tellus</italic></source> <volume>61B</volume>, <fpage>372</fpage>-<lpage>384</lpage>, <comment>doi</comment>:<pub-id pub-id-type="doi">10.1111/j.1600-0889.2008.00408.x</pub-id>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Naegler</surname>, <given-names>T.</given-names></string-name> and <string-name><surname>Levin</surname>, <given-names>I</given-names></string-name></person-group>. <year>2009</year>. <article-title>Biosphere-atmosphere gross carbon exchange flux and the &#xF064;<sup>13</sup>CO<sub>2</sub> and &#xF044;<sup>14</sup>CO<sub>2</sub> disequilibria constrained by the biospheric excess radiocarbon inventory</article-title>. <source><italic>J. Geophys. Res</italic></source>. <volume>114</volume>, <comment>D17303, doi</comment>:<pub-id pub-id-type="doi">10.1029/2008JD011116</pub-id>.</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nakazawa</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Ishizawa</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Higuchi</surname>, <given-names>K.</given-names></string-name> and <string-name><surname>Trivett</surname>, <given-names>N.B.A</given-names></string-name></person-group>. <year>1997</year>. <article-title>Two curve fitting methods applied to CO<sub>2</sub> flask data</article-title>. <source><italic>Environmetrics</italic></source> <volume>8</volume>, <fpage>197</fpage>-<lpage>218</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Oeschger</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Siegenthaler</surname>, <given-names>U.</given-names></string-name>, <string-name><surname>Schotterer</surname>, <given-names>U.</given-names></string-name> and <string-name><surname>Gugelmann</surname>, <given-names>A</given-names></string-name></person-group>. <year>1975</year>. <article-title>A box diffusion model to study the carbon dioxide exchange in nature</article-title>. <source><italic>Tellus</italic></source> <volume>27</volume>(<issue>2</issue>), <fpage>168</fpage>&#x2013;<lpage>192</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Randerson</surname>, <given-names>J.T.</given-names></string-name>, <string-name><surname>Enting</surname>, <given-names>I.G.</given-names></string-name>, <string-name><surname>Schuur</surname>, <given-names>E.A.G.</given-names></string-name>, <string-name><surname>Caldeira</surname>, <given-names>K.</given-names></string-name> and <string-name><surname>Fung</surname>, <given-names>I.Y</given-names></string-name></person-group>. <year>2002</year>. <article-title>Seasonal and latitudinal variability of troposphere &#xF044;<sup>14</sup>CO<sub>2</sub>: Post bomb contributions from fossil fuels, oceans, the stratosphere, and the terrestrial biosphere</article-title>. <source><italic>Global Biogeochem. Cycles</italic></source> <volume>16</volume>(<issue>4</issue>), <fpage>1112</fpage>, <comment>doi</comment>:<pub-id pub-id-type="doi">10.1029/2002GB001876</pub-id>.</mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rakowski</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Kuc</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Nakamura</surname>, <given-names>T.</given-names></string-name> and <string-name><surname>Pazdur</surname>, <given-names>A</given-names></string-name></person-group>. <year>2004</year>. <article-title>Radiocabon concentration in the atmosphere and modern tree rings in the Krak&#x00F3;w area, southern Poland</article-title>. <source><italic>Radiocarbon</italic></source> <volume>46</volume>(<issue>2</issue>), <fpage>911</fpage>-<lpage>916</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schmidt</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Graul</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Sartorius</surname>, <given-names>H.</given-names></string-name> and <string-name><surname>Levin</surname>, <given-names>I</given-names></string-name></person-group>. <year>2003</year>. <article-title>The Schauinsland CO<sub>2</sub> record: 30 years of continental observations and their implications for the variability of the European CO<sub>2</sub> budget</article-title>. <source><italic>J. Geophys. Res</italic></source>. <volume>108</volume>(<issue>19</issue>), <fpage>4619</fpage>, <comment>doi</comment>:<pub-id pub-id-type="doi">10.1029/2002JD003085</pub-id>.</mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Siegenthaler</surname>, <given-names>U.</given-names></string-name>, <string-name><surname>Heimann</surname>, <given-names>M.</given-names></string-name> and <string-name><surname>Oeschger</surname>, <given-names>H</given-names></string-name></person-group>. <year>1980</year>. <article-title><sup>14</sup>C variations caused by changes in the global carbon cycle</article-title>. <source><italic>Radiocarbon</italic></source> <volume>22</volume>, <fpage>177</fpage>-<lpage>191</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Spalding</surname>, <given-names>K.L.</given-names></string-name>, <string-name><surname>Buchholz</surname>, <given-names>B.A.</given-names></string-name>, <string-name><surname>Bergman</surname>, <given-names>L.-E.</given-names></string-name>, <string-name><surname>Druid</surname>, <given-names>H.</given-names></string-name> and <string-name><surname>Fris&#x00E9;n</surname>, <given-names>J</given-names></string-name></person-group>. <year>2005</year>. <article-title>Age written in teeth by nuclear tests</article-title>. <source><italic>Nature</italic></source> <volume>437</volume>, <fpage>333</fpage>-<lpage>334</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stuiver</surname>, <given-names>M.</given-names></string-name> and <string-name><surname>Polach</surname>, <given-names>H</given-names></string-name></person-group>. <year>1977</year>. <article-title>Discussion: Reporting of <sup>14</sup>C data</article-title>. <source><italic>Radiocarbon</italic></source> <volume>19</volume>, <fpage>355</fpage>-<lpage>363</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Trumbore</surname>, <given-names>S.E</given-names></string-name></person-group>. <year>2000</year>. <article-title>Age of soil organic matter and soil respiration: Radiocarbon constraints on belowground C dynamics</article-title>. <source><italic>Ecol. Appl</italic></source>. <volume>10</volume>(<issue>2</issue>), <fpage>399</fpage>&#x2013;<lpage>411</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Trumbore</surname>, <given-names>S.E</given-names></string-name></person-group>. <year>2009</year>. <article-title>Radiocarbon and soil carbon dynamics</article-title>. <source><italic>Annu. Rev. Earth Planet. Sci</italic></source>. <volume>37</volume>, <fpage>47</fpage>&#x2013;<lpage>66</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tucson</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>Henne</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Brunner</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Steinbacher</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Mohn</surname>, <given-names>J.</given-names></string-name> and co-authors</person-group> <year>2011</year>. <article-title>Continuous isotopic composition measurements of tropospheric CO<sub>2</sub> at Jungfraujoch (3580 m a.s.l.), Switzerland: real-time observation of regional pollution events</article-title>. <source><italic>Atmos. Chem. Phys</italic></source>. <volume>11</volume>, <fpage>1685</fpage>-<lpage>1696</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ubelaker</surname>, <given-names>D.H.</given-names></string-name>, <string-name><surname>Buchholz</surname>, <given-names>B.A.</given-names></string-name> and <string-name><surname>Stewart</surname>, <given-names>J.E.B</given-names></string-name></person-group>. <article-title>2006</article-title>. <article-title>Analysis of artificial radiocarbon in different skeletal and dental tissue types to evaluate date of death</article-title>. <source><italic>J. Forensic. Sci</italic></source>. <volume>51</volume>, <fpage>484</fpage>&#x2013;<lpage>488</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Van Der Laan</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Karstens</surname>, <given-names>U.</given-names></string-name>, <string-name><surname>Neubert</surname>, <given-names>R.E.M.</given-names></string-name>, <string-name><surname>Van Der Laan-Luijkx</surname>, <given-names>I.T.</given-names></string-name> and <string-name><surname>Meijer</surname>, <given-names>H.A.J</given-names></string-name></person-group>. <year>2010</year>. <article-title>Observation-based estimates of fossil fuel-derived CO<sub>2</sub> emissions in the Netherlands using &#x03B4;<sup>14</sup>C, CO and <sup>222</sup>Radon</article-title>. <source><italic>Tellus</italic></source> <volume>62B</volume>(<issue>5</issue>), <fpage>389</fpage>-<lpage>402</lpage>, <comment>doi</comment>:<pub-id pub-id-type="doi">10.1111/j.1600-0889.2010.00493.x</pub-id>.</mixed-citation></ref>
+<ref id="cit0028"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wild</surname>, <given-names>E.M.</given-names></string-name>, <string-name><surname>Arlamovsky</surname>, <given-names>K.A.</given-names></string-name>, <string-name><surname>Golser</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Kutschera</surname>, <given-names>W.</given-names></string-name>, <string-name><surname>Priller</surname>, <given-names>A.</given-names></string-name>, and co-authors</person-group> <year>2000</year>. <article-title>C-14 dating with the bomb peak: an application to forensic medicine</article-title>. <source><italic>Nucl. Instrum. Methods Phys. Res. B</italic></source> <volume>172</volume>, <fpage>944</fpage>&#x2013;<lpage>950</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

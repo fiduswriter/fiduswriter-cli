@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">7801-25271-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>STUDYING THE LEARNING OF PROGRAMMING USING GROUNDED THEORY TO SUPPORT ACTIVITY THEORY</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Abadi</surname>
+<given-names initials="M.K.">Maryam Kheir</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Alsop</surname>
+<given-names initials="G.">Graham</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0002"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Faculty of Computing, Information Systems &#x0026; Mathematics, Kingston University Penrhyn Road, Kingston upon Thames, Surrey KT1 2EE</aff>
+<aff id="aff0002"><sup>2</sup>Faculty of Computing, Information Systems &#x0026; Mathematics, Kingston University Penrhyn Road, Kingston upon Thames, Surrey KT1 2EE</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Maryam Kheir Abadi E-mail: <email>Maryam@kingston.ac.uk</email></corresp>
+<corresp id="an0002">Graham Alsop E-mail: <email>Graham@kingston.ac.uk</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2016-02-29"><day>29</day><month>02</month><year>2016</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><italic>Teaching programming to 1<sup>st</sup> year undergraduates in large numbers is challenging. Currently online supported learning is becoming more dominant, even on face-to-face courses and this trend will increase in the future. This paper uses Activity Theory (AT) (Leont&#x2019;ev 1977) to analyse the use of tools to support learning. Data collection took place during 2008-2010 at Kingston University and involves over one hundred responses. This has been analysed into activity systems (Engestrom <xref ref-type="bibr" rid="cit0004">2008</xref>) offering a detailed analysis of the use of a number of tools being used (in AT these include physical tools, such as technologies including books, and non-physical tools, such as conversation). When teaching programming to large numbers of students it is difficult to offer one-to-one attention and the reliance on such tools becomes more important. For example, in student responses a good Integrated Development Environment (IDE) is shown to make learning easier and more enjoyable whereas a bad IDE makes the learning experience poor</italic>.</p>
+<p><italic>Teaching materials, and access to these, were often mentioned positively. These included online communication, discussion boards and video lectures. Using AT offers sufficiently rich detail to identify key interventions and aids the redesign of the learning process. For example, the choice of an IDE for a specific language can have a larger impact than is initially apparent. This paper will report on the data collected to show where simple improvements to the use of tools may have a large impact on students&#x2019; abilities to learn programming</italic>.</p>
+</abstract>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Scope</title>
+<p>The communities that have been involved in this research are students, staff and the researchers. &#x201C;Staff&#x201D; is broadly defined as whoever teaches and helps students to learn. This includes technicians who support students with any difficulty they might have using software and associated development environments. However, this paper presents only the analysis of data from two groups of students. Staff experiences will be reported subsequently.</p>
+</sec>
+<sec id="s0002">
+<title>Methodology</title>
+<p>As Alsop and Tompsett (<xref ref-type="bibr" rid="cit0001">2002</xref>) suggest, the methods that researchers use to collect data seem unimportant to students and to stakeholders such as lecturers. However, to achieve accurate and reliable data, the choice of methodology is critical.</p>
+<p>Activity Theory (AT) was selected because of the nature of the subject being examined. There are multiple communities involved in looking for the same outcome. The outcome could for instance be that of passing a specific assessment. AT allows for a holistic consideration of the multiple perspectives involved. Its ontology requires different research methods depending on the aspect being considered. In particular the choice of methodological approach to study the subject&#x2019;s activity is key. However, AT does not specify any particular research methodology to be used. WE have chosen to combine it with Grounded Theory (GT).</p>
+<p>The case studies undertaken here have particular characteristics that need considering. These include:</p>
+<list list-type="bullet">
+<list-item><p>The nature of the subject being examined (learning Programming);</p></list-item>
+<list-item><p>The number of students involved (in our case the numbers being relatively small and so qualitative research methods were chosen to &#x201C;provide a rich description of the students&#x2019; behaviours&#x201D; (Alsop and Tompsett <xref ref-type="bibr" rid="cit0001">2002</xref>) during the research);</p></list-item>
+<list-item><p>The changes in sample during the research life-cycle; and</p></list-item>
+<list-item><p>The multiple communities involved in looking for the same outcome (in our case passing an assessment).</p></list-item>
+</list>
+<p>We now present short introductions to AT and GT to clarify why they were chosen and how they can work together.</p>
+</sec>
+<sec id="s0003">
+<title>Activity Theory</title>
+<p>Activity Theory (AT) is a psychological framework used to understand human activities. AT was introduced by Vygotsky (1896, 1934) and developed by Leont&#x2019;ev (<xref ref-type="bibr" rid="cit0009">1981</xref>). Thereafter, many researchers have used AT in various subject areas. For example, Kuutti (<xref ref-type="bibr" rid="cit0008">1995</xref>) and Nardi (<xref ref-type="bibr" rid="cit0010">1996</xref>) used AT as a potential framework for Human Computer Interactions and for transforming work in Information Systems. Scanlon and Issroff (<xref ref-type="bibr" rid="cit0013">2002</xref>, <xref ref-type="bibr" rid="cit0012">2005</xref>) specifically utilised AT on the use of technology in Higher Education (HE). Engestrom (<xref ref-type="bibr" rid="cit0006">1999</xref>, <xref ref-type="bibr" rid="cit0005">2000</xref>, <xref ref-type="bibr" rid="cit0004">2008</xref>) employed AT to examine individual and social transformation. They also developed the concept of an Activity System to illustrate AT. <xref ref-type="fig" rid="f0001">Figure 1</xref> illustrates the generic Activity System.</p>
+<fig id="f0001">
+<label>Figure 1:</label>
+<caption><title>Generic Activity System</title></caption>
+<graphic xlink:href="7801-25271-1-LE_F0001.jpg"/>
+</fig>
+<p>Nardi (<xref ref-type="bibr" rid="cit0010">1996</xref>) explains that an activity is the unit of analysis in AT and that the subject is the person or the group involved in the activity. The object stimulates the activity and provides goals and directions to the actions. Tools are the artefacts that can be used in the process of an activity. Other important factors in an AT framework are Rules, Communities and the Division of Labour. The whole result of an activity is the Outcome or Objective of the Activity.</p>
+</sec>
+<sec id="s0004">
+<title>Combining GT and AT</title>
+<p>The choice of AT was justified by reviewing the characteristics of the case being studied, learning programming using specific tools on undergraduate taught modules involving multiple communities. We required a rich collection of information to ensure that AT&#x2019;s ontology is described well. Choosing a method to collect the key data about how and what is used by students in learning and use it to show whether they have &#x201C;learnt programming&#x201D; is a challenge. The decision to focus on a qualitative approach was driven by several factors: sample size, accommodating researcher bias, and a changing sample during the research cycle.</p>
+</sec>
+<sec id="s0005">
+<title>Grounded Theory</title>
+<p>Grounded Theory (GT) was first introduced by Glaser and Strauss in social science almost 50 years ago. GT is an inductive qualitative research method that uses a systematic approach to constantly compare collected data and analysis. Here inductive means that there are no initial hypotheses. Accordingly the researcher has to be as open minded as possible and design the research questions carefully.</p>
+<p>GT interacts closely with data. Any possible hypothesis or theory is driven from the data, as Glaser and Strauss (<xref ref-type="bibr" rid="cit0007">1967</xref>) suggest:</p>
+<disp-quote>
+<p><italic>&#x201C;&#x2026;clearly, a Grounded Theory that is faithful to the everyday realities of the substantive area is one that has been carefully induced from the data.&#x201D;</italic></p>
+</disp-quote>
+<p>While Glaser and Strauss (<xref ref-type="bibr" rid="cit0007">1967</xref>) believe that new concepts and reality can be discovered from the collected data, Corbin (2007) argues that there is no reality out there waiting to be discovered, rather there are concepts and ideas that can be invented. She continues that humans do not discover reality. For example, Schwandt (1998) states that:</p>
+<disp-quote>
+<p>&#x201C;...<italic>constructivist means that human beings do not find or discover knowledge so much as construct or make it. We invent concepts, models and schemes to make sense of experience and, further, we continually test and modify these constructions in light of new experiences.</italic>&#x201D;</p>
+</disp-quote>
+<p>Charmaz (2007) also believes that theory is constructed from the data<italic>:</italic></p>
+<disp-quote>
+<p><italic>&#x201C;Grounded theory involves taking comparisons from data and reaching up to construct abstractions and then down to tie these abstractions to data. It means learning about the specific and the general &#x2013; and seeing what is new in them &#x2013; then exploring their links to larger issues or creating larger unrecognized issues in entirety... Grounded Theory methods can provide a route to see beyond the obvious and a path to reach imaginative interpretations.&#x201D;</italic> (Charmaz, 2007)</p>
+<p><italic>&#x201C;GTM is categorized as an inductive method. Induction can be defined as a type of reasoning that begins with study of a range of individuals&#x2019; cases and extrapolates from them to form a conceptual category.&#x201D;</italic> (Charmaz, 2007)</p>
+</disp-quote>
+<p>Other methods and approaches were considered. These included Action Research and Phenomenography. The choice of GT above other methods and approaches appears to have been sound in the light of the initial outcomes. A further paper on the methodological issues is in preparation.</p>
+<p>AT helped to breakdown complicated situations and made them easier to analyse. GT allowed us to have a flexible and open approach to data collection. It also allowed us to decrease the number of presumptions and hypotheses which would have limited the possibilities of findings. However, the decision to use AT implied the need to conform to ontology. This led to the data collection using some of the terms required by AT.</p>
+</sec>
+<sec id="s0006">
+<title>Data Collection</title>
+<p>Two open-ended questions (adapted from Alsop and Tompsett <xref ref-type="bibr" rid="cit0001">2002</xref>) were used in this research. Students were asked to write about their best and worst educational experiences of learning programming and to specifying the tools they used. They were also asked to summarise their stories in their own words. This was to ensure that the data received was framed in the language of the &#x2018;students&#x2019; rather than the &#x2018;researchers&#x2019;.</p>
+</sec>
+<sec id="s0007">
+<title>Data Analysis</title>
+<p>In using GT, the collected data was examined closely. In considering each response, questions were asked such as what has happened and why has it happened? An Activity System (AS) was built for each response, as well as associated notes that included the researcher&#x2019;s analysis of the case. The early stages of GT analysis were then used. This included open coding (whilst keeping in mind AT&#x2019;s ontology which includes: subject, object, tools, rules, communities and division of labour). In the first instance, the focus taken was on which tools the students have used and which communities have been involved in that event. Thereafter axial coding was undertaken in two sets; one for the worst experiences and one for the best experiences. For the former this represents, put in the language of AT, &#x2018;contradictions&#x2019; that in an AS need to be overcome for the activity to be successful (the resulting redesign, again specifically in the language of AT, is known as a &#x2018;shift&#x2019; in an AS.)</p>
+</sec>
+<sec id="s0008">
+<title>Building Activity Systems</title>
+<p>A first year student (Subject), who attends the &#x201C;Programming Essential Module&#x201D; (Object) in the first semester, is taken as a starting point. S/he goes to the lecture and listens to the lecturer who aims to explain the basic concepts of programming in Java. S/he picks up a hand out and annotates it (this represents a Tool in AT terms). After the lecture, the student has the opportunity to go to the workshop to put the theory into practice. Here s/he practices Java in a real environment using several other Tools (TextPad, the WWW, accessing the internet, notes and books.) S/he can also receive help from lab assistants (another Community). S/he is interacting with a machine, reading her/his notes and books and interacting with students, lecturer, and assistants in order to achieve her/his goal (Outcome) of &#x201C;learning programming&#x201D;.</p>
+<fig id="f0002">
+<label>Figure 2:</label>
+<caption><title>An illustration of the methodology</title></caption>
+<graphic xlink:href="7801-25271-1-LE_F0002.jpg"/>
+</fig>
+<p>As Engestrom (1987) suggests in order to achieve a specific outcome there needs to be a subject, object, rules, tools, division of labour/effort and finally communities. <xref ref-type="fig" rid="f0002">Figure 2</xref> has been annotated from Engestrom to illustrate the example.</p>
+<p>In the process of learning programming there are very likely to be problems, clashes, breaks and difficulties. Engestrom (1987), Nardi (<xref ref-type="bibr" rid="cit0010">1996</xref>) and Roussou et al. (2007) call these disturbances &#x201C;contradictions&#x201D;. Analysis of data in this research aims to identify and clarify these contradictions and help identify how they can be solved to make the process of learning programming better, more smooth and enjoyable for students. For example, if the student above begins by writing a simple program called &#x201C;hello world&#x201D; in Java, compiles code and then faces syntax errors, she could either solve the errors with no help or call on help. This reflects the ability to self-correct or need an intervention from someone else in order to solve the difficulty.</p>
+<p>To move away from a general example to something more specific, we give a response citing a student&#x2019;s worst experience:</p>
+<disp-quote>
+<p><italic>&#x201C;While creating a game in C<sup>++</sup>, using provided engine, I couldn&#x2019;t get it to do what I needed. The program compiled fine, so it was down to my logic. The lecturer suggested using break points to find my mistake- but I could not understand what they were telling me or if I was using them correctly. This was the most frustrating experience of a few while using the visual studio suite- I didn&#x2019;t like using such a complex program without understanding how to use it properly, or having a thorough knowledge of the language beforehand.&#x201D;- &#x201C;Not knowing how to use the program &#x201C;</italic></p>
+</disp-quote>
+<p>We build up an Activity System. The coding is shown in <xref ref-type="table" rid="t0001">table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>An activity system coding</title></caption>
+<table>
+<tr>
+<td align="right">Subject</td>
+<td align="right">Student</td>
+</tr>
+<tr>
+<td align="right">Object</td>
+<td align="right">Game Design</td>
+</tr>
+<tr>
+<td align="right">Tool</td>
+<td align="right">Visual Studio (VS - an IDE from Microsoft to develop programs in C<sup>++</sup>)</td>
+</tr>
+<tr>
+<td align="right">Community</td>
+<td align="right">Student and the lecturer</td>
+</tr>
+<tr>
+<td align="right">Division of Labour (DoL)</td>
+<td align="right">Student writes the codesLecturer helps to find errors</td>
+</tr>
+<tr>
+<td align="right">Outcome</td>
+<td align="right">Confusion, frustration, student didn&#x2019;t understand and not happy to use a complex program</td>
+</tr>
+<tr>
+<td align="right"><bold>Researcher&#x2019;s interpretation:</bold> It seems that the student is not comfortable with the tool (VS), and finds it a to be a complex program. Despite seeking help s/he still does not understand the problem. Is it because the problem has not been fully explained or is it too hard for the student to digest? This student would prefer to understand the concepts before using it in the provided IDE. S/he summarises the story : <bold><italic>&#x201C;Not knowing how to use the program&#x201D;</italic></bold></td>
+</tr>
+</table>
+</table-wrap>
+<p><xref ref-type="fig" rid="f0003">Figure 3</xref> shows the Activity System of the above event.</p>
+<fig id="f0003">
+<label>Figure 3:</label>
+<caption><title>A specific Activity System</title></caption>
+<graphic xlink:href="7801-25271-1-LE_F0003.jpg"/>
+</fig>
+<p>In this example shifts (improvements) are needed in both the tool and communication process. The tool seems to be too complex for the student to use. Why is this the case? It could be because the environment is new or perhaps because Visual Studio is not a good development tool for programming?</p>
+<p>We do not know the answer to the latter question. However, we can investigate the former question. The problem of a new environment can be solved by a &#x201C;short lived goal directed&#x201D; action (Engestrom 1987). A shift in the object of the activity of learning programming in C<sup>++</sup> to &#x201C;learn the IDE&#x201D;, in this case Visual Studio, together with a short-term shift in the Division of Labour by having workshops to learn the IDE instead of writing code/programming could help. In <xref ref-type="fig" rid="f0004">Figure 4</xref>, these shifts have been illustrated.</p>
+<fig id="f0004">
+<label>Figure 4:</label>
+<caption><title>Modified Activity System</title></caption>
+<graphic xlink:href="7801-25271-1-LE_F0004.jpg"/>
+</fig>
+<p>In contrast to a failed AS, an analysis of a good experience follows. This response was chosen from one of the set of best educational experiences from the same group as the previous student. This response, however, was not selected randomly. It was chosen because this student (Subject) shares the same Object with the randomly selected one above. However the description is of a best rather than a worst educational experience. This shows that the same Object can be the reason for both good and bad experiences.</p>
+<disp-quote>
+<p><italic>&#x201C;The best educational experience when using a programming tool would be the time when I had to program a game using C++. Normally i would find this challenging so I decided to do more independent work using the program such as reading books and practicing on simple programs. By the time I&#x2019;d finished I had created what I thought exceeded my expectations and for which I received a good mark. This was very satisfying and now I spend longer on independent work. &#x201C;&#x2013; &#x201C;Spending time on a program is beneficial and is helpful for work. &#x201C;</italic></p>
+</disp-quote>
+<p>This leads to the following coding (<xref ref-type="table" rid="t0002">Table 2</xref>) and Activity System (<xref ref-type="fig" rid="f0005">Figure 5</xref>) developed in the same way as the previous example.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>A further activity system coding</title></caption>
+<table>
+<tr>
+<td align="right">Subject</td>
+<td align="right">Student</td>
+</tr>
+<tr>
+<td align="right">Object</td>
+<td align="right">Game Design</td>
+</tr>
+<tr>
+<td align="right">Tool</td>
+<td align="right">Books</td>
+</tr>
+<tr>
+<td align="right">Community</td>
+<td align="right">Student</td>
+</tr>
+<tr>
+<td align="right">Division of Labour (DoL)</td>
+<td align="right">More independent work, Reading books</td>
+</tr>
+<tr>
+<td align="right">Outcome</td>
+<td align="right">Good grade, satisfaction, encouragement</td>
+</tr>
+<tr>
+<td align="right">Researcher&#x2019;s interpretation: From previous experience the student knew that s/he might have problems with designing the program, that&#x2019;s why s/he decided to do more independent work, study more, read related books to improve his/her ability to design the game. The student summary is clear: <italic>&#x201C;Spending time on a program is beneficial and is helpful for work. &#x201C;</italic></td>
+</tr>
+</table>
+</table-wrap>
+<p><xref ref-type="fig" rid="f0005">Figure 5</xref> shows the Activity System of the above event.</p>
+<fig id="f0005">
+<label>Figure 5:</label>
+<caption><title>Associated Activity System</title></caption>
+<graphic xlink:href="7801-25271-1-LE_F0005.jpg"/>
+</fig>
+<p>Subsequently ASs were built for each response and these were then categorised. In GT, Corbin (2007) call this process &#x201C;identify concepts from data&#x201D;. In other words, labelling data with specific words and terms, adding commentary about data analysis, stating comparisons and investigating ideas that appear in data. The result of this process for the failed ASs is shown in <xref ref-type="fig" rid="f0006">figure 6</xref>.</p>
+<fig id="f0006">
+<label>Figure 6:</label>
+<caption><title>Analysis of Failed Activity Systems</title></caption>
+<graphic xlink:href="7801-25271-1-LE_F0006.jpg"/>
+</fig>
+<p>Since the students were asked to summarise their stories, those summaries guided the researcher to label each response and then classify these into groups. Knowledge, structure, tools and programming languages are the four main categories that were driven from the data.</p>
+<p>Knowledge contradictions are mostly related to syntax and materials. Some of the students found the syntax, taught for the specific programming language, hard to learn or too much for the duration of the semester. Some other students pointed out that the materials available for the modules did not cover the harder assignments.</p>
+<p>Tools are another contradiction in the process of learning programming for these students. IDEs specifically seem to be limited for the work they do. Students also highlighted that some of the IDEs in use are not helpful in terms of solving errors.</p>
+<p>The same analysis is applied to the positive experiences below in <xref ref-type="fig" rid="f0007">figure 7</xref> and illustrates the best educational experiences.</p>
+<fig id="f0007">
+<label>Figure 7:</label>
+<caption><title>Analysis of Positive Activity Systems</title></caption>
+<graphic xlink:href="7801-25271-1-LE_F0007.jpg"/>
+</fig>
+</sec>
+<sec id="s0009">
+<title>Conclusions</title>
+<p>There are two main conclusions. Firstly, using AT with GT has led to the identification of contradictions that require shifts to lead to successful Activity Systems that ensure that students are better able to learn programming. These are that:</p>
+<list list-type="order">
+<list-item><p>The choice of IDE is important. Simple IDEs do not provide the required feedback to ensure adequate problem solving.</p></list-item>
+<list-item><p>It seems that the tools are not as important as the behaviour/motivation of the student toward learning. Utilising all available tools (such as books, IDEs, online videos, search engines, Blackboard, Study Space, etc.) can increase the motivation to learn. These tools make it easier to learn independently of location and time.</p></list-item>
+<list-item><p>The communities involved in the activity of learning programming are another high priority in the responses. The better the level of communication, the more rewarding the activity. The interactions between communities include: student-student, student-lecturer, student-helpers and student-technicians. The involvement of technicians is critical because most of the technical problems occur the first few times that students begin to use a new environment.</p></list-item>
+<list-item><p>A large mixed group does not help to support learning. Designing a suitable lecture/workshop for even the majority of a large diverse set of students is very difficult. Examining all students&#x2019; programming knowledge before the first programming module is one possible solution to enable streaming or, at least, offering more targeted support/advice.</p></list-item>
+</list>
+<p>Secondly, in choosing AT as the framework, there was an implied need to find an appropriate approach to collect and aid the analysis of data, which needed also to be compatible with AT. GT was chosen to complement AT. Using GT offered sufficiently rich detail to identify key interventions and ways to redesign the learning process. AT helps to clarify any contradictions in an Activity System and provides a means to design changes/ shifts to solve these contradictions. Using AT with a series of developing Activity Systems can show the history of contradictions, changes and shifts during the process of learning. This aids the development, knowledge, structure and design of a better learning environment for the future. As Engestrom (<xref ref-type="bibr" rid="cit0005">2000</xref>) argues, there is never a finished product in the learning process since there is always a moving target.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Alsop</surname>, <given-names>G.</given-names></string-name> and <string-name><surname>Tompsett</surname>, <given-names>C</given-names></string-name></person-group>. <year>2002</year>. <article-title>Grounded Theory as an approach to studying students&#x2019; uses of learning management systems, ALT-J</article-title>, vol.<volume>10</volume> , no.<issue>2</issue> : <fpage>63</fpage>-<lpage>76</lpage></mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Corbin</surname>, <given-names>J.</given-names></string-name>, and <string-name><surname>Strauss</surname>, <given-names>A. L</given-names></string-name></person-group>. <year>2008</year>. <source>Basic of Qualitative Research, Techniques and procedure for developing Grounded Theory</source> (<edition>3rd</edition> edition) . <publisher-name>SAGE</publisher-name>, <publisher-loc>London, Thousand Oaks</publisher-loc></mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Charmaz</surname>, <given-names>K</given-names></string-name></person-group>. <year>2006</year>. <source>Constructing Grounded Theory, A practical Guide Through Qualitative Analysis</source>. <publisher-name>SAGE</publisher-name>, <publisher-loc>London, Thousand Oaks, New Delhi</publisher-loc></mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Engestr&#x00F6;m</surname>, <given-names>Y</given-names></string-name></person-group>. <year>2008</year>. <article-title>Enriching Activity Theory without shortcuts</article-title>. <source>Interacting with Computers</source> <volume>20</volume>, no.<issue>2</issue>: <fpage>256</fpage>-<lpage>259</lpage>. <comment>Perseus Digital Library. <ext-link ext-link-type="uri" xlink:href="http://www.elsevier.com/locate/intcom">www.elsevier.com/locate/intcom</ext-link></comment></mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Engestr&#x00F6;m</surname>, <given-names>Y</given-names></string-name></person-group>. <year>2000</year>. <article-title>Activity Theory as a framework for analyzing and redesigning work</article-title>. <source>Ergonomics</source>, vol.<volume>43</volume> , no.<issue>7</issue> :<fpage>960</fpage>-<lpage>974</lpage></mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Engestr&#x00F6;m</surname>, <given-names>Y</given-names></string-name></person-group>. <year>1999</year>. <source>ACTIVITY THEORY AND EXPANSIVE DESIGN</source>. <comment>[online] Accesses on 2008. <ext-link ext-link-type="uri" xlink:href="http://projectsfinal.interactionivrea.org/2004-2005/SYMPOSIUM%202005/communication%20material/ACTIVITY%20THEORY%20AND%20EXPANSIVE%20DESIGN_Engestrom.pdf"></ext-link></comment></mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Glaser</surname>, <given-names>B.G.</given-names></string-name>, and <string-name><surname>Strauss</surname>, <given-names>A. L</given-names></string-name></person-group>. <year>1967</year>. <source>The discovery of grounded Theory, strategies for qualitative research</source>. <publisher-name>Weildenfield and Nicolson</publisher-name></mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kuutti</surname>, <given-names>K</given-names></string-name></person-group>. <year>1995</year>. <article-title>Activity theory as a potential framework for Human Computer Interaction research</article-title>, <source>Context and Conciseness</source>, v.<volume>2</volume>: <fpage>17</fpage>-<lpage>44</lpage>, <publisher-loc>Cambridge</publisher-loc>: <publisher-name>MIT Press</publisher-name></mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Leont&#x2019;ev</surname>, <given-names>A.N</given-names></string-name></person-group>. <comment>[translated in English in 1981 by M. Kopylova]</comment>. <source>Activity and consciousness in the development of mind, Selected Works of Aleksei Nikolaevich Leontyev</source>, ed. <person-group person-group-type="editor"><string-name><given-names>A.</given-names> <surname>Blunden</surname></string-name></person-group>. <ext-link ext-link-type="uri" xlink:href="http://marxists.org/archive/leontev/works/development-mind.pdf">http://marxists.org/archive/leontev/works/development-mind.pdf</ext-link> (accessed 5 July, 2010)</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Nardi</surname>, <given-names>B.A</given-names></string-name></person-group>. <year>1996</year>. <source>Studying Context: a comparison of activity theory, Situated action modles, and distributed cognition</source>. Vol. <volume>4</volume>: <fpage>35</fpage>-<lpage>52</lpage>, <publisher-name>Massachusetts Institute of Technology Cambridge</publisher-name>, <publisher-loc>MA, USA</publisher-loc></mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Roussou</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Oliver</surname>, <given-names>M.</given-names></string-name>, and <string-name><surname>Slater</surname>, <given-names>M</given-names></string-name></person-group>. <year>2008</year>. <article-title>Exploring activity theory as a tool for evaluating interactivity and learning in virtual environments for children</article-title>. <source>Cong Tech Work</source>, <volume>10</volume>:<fpage>141</fpage>-<lpage>153</lpage></mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Scanlon</surname>, <given-names>E.</given-names></string-name> and <string-name><surname>Issroff</surname>, <given-names>K</given-names></string-name></person-group>. <year>2005</year>. <article-title>Activity Theory and Higher Education: evaluating learning technologies</article-title>, <source>Journal of Computers and Learning</source>, Vol. <volume>20</volume> , no. <issue>6</issue>: <fpage>430</fpage>-<lpage>439</lpage></mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Scanlon</surname>, <given-names>E.</given-names></string-name> and <string-name><surname>Issroff</surname>, <given-names>K</given-names></string-name></person-group>. . <year>2002</year> <article-title>Educational Technology: The Influence of Theory</article-title>. <source>Journal of Interactive Media in Education</source>. Vol,<volume>6</volume>. <comment>[<ext-link ext-link-type="uri" xlink:href="http://www-jime.open.ac.uk/2002/6">www-jime.open.ac.uk/2002/6</ext-link>]</comment></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

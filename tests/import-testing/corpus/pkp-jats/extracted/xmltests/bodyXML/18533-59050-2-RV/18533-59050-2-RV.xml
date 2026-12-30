@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">18533-59050-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Topography, Ice Thickness and Ice Volume of Pedersenbreen in Svalbard, using GPR and GPS</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Ai</surname>
+<given-names initials="S.">Songtao</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wang</surname>
+<given-names initials="Z.">Zemin</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>E</surname>
+<given-names initials="D.">Dongchen</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Holm&#x00E9;n</surname>
+<given-names initials="K.">Kim</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Tan</surname>
+<given-names initials="Z.">Zhi</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Zhou</surname>
+<given-names initials="C.">Chunxia</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Sun</surname>
+<given-names initials="W.">Weijun</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Chinese Antarctic Center of Surveying and Mapping, Wuhan University, Wuhan 430079, P.R.China</aff>
+<aff id="aff0002"><sup>2</sup>School of Geodesy and Geomatics, Wuhan University, Wuhan 430079, P.R.China</aff>
+<aff id="aff0003"><sup>3</sup>Norwegian Polar Institute, NO-9296 Tromso, Norway</aff>
+<aff id="aff0004"><sup>4</sup>Cold and Arid Regions Environmental and Engineering Research Institute, Chinese Academy of Sciences, Lanzhou 730000, P.R.China</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><email>E-mail: ast@whu.edu.cn</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Pedersenbreen is a small valley glacier (ca. 6km<sup>2</sup> in 2009), ending on land, located in the northwestern Spitsbergen, Svalbard. Ground-based radio-echo sounding on April 2009, using a 100 MHz commercial radar and a self-made low-frequency radar, revealed a polythermal structure. The radar was coupled with a GPS to position the traces at the same time. Each radar profile has been manually edited to pick the reflection arrival time from the interface between ice and bedrock. Travel times were converted to ice thickness using a velocity of 0.16m/ns, which was acquired from Common Mid-Point (CMP) measurement. Then the surface topography, bedrock topography, ice thickness contour and ice volume are derived using interpolation method. In some deepest area of Pedersenbreen, it&#x2019;s hard to distinguish the reflection wave from the background with the 100 MHz radar. So we use a 5 MHz radar of our own design to fill in. As a whole, the maximum thickness in Pedersenbreen reaches 183&#x00B1;9 m, and the ice volume is 0.393&#x00B1;0.036 km3 in 2009. Compared with the surface topographical data in 1936, this glacier almost lost 12% of its mass in the past 73 years.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>GPR</kwd>
+<kwd>GPS</kwd>
+<kwd>glacier topography</kwd>
+<kwd>ice volume</kwd>
+<kwd>Pedersenbreen</kwd>
+</kwd-group>
+<counts>
+<fig-count count="6"/>
+<table-count count="3"/>
+<ref-count count="24"/>
+<page-count count="7"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>Svalbard (74-81&#x00B0;N, 10-35&#x00B0;E), over 60% area covered by glaciers and ice caps (Hagen &#x0026; Liest&#x00F8;l <xref ref-type="bibr" rid="cit0006">1990</xref>), is dominated by small polythermal glaciers, which respond to climate change rapidly, and play an important role in sea-level change on decadal to centennial scales (Meier <xref ref-type="bibr" rid="cit0015">1984</xref>; Oerlemans &#x0026; Fortuin <xref ref-type="bibr" rid="cit0019">1992</xref>; Hagen et al. <xref ref-type="bibr" rid="cit0009">2003</xref>). Monitoring and studying glaciers in Svalbard is therefore important.</p>
+<p>The Pedersenbreen is a small valley glacier with an area of approximately 6 km<sup>2</sup> located on the Br&#x00F8;gger peninsula, northwestern Spitsbergen, Svalbard (<xref ref-type="fig" rid="f0001">Fig. 1</xref>). Its neighbouring glaciers, Kronebreen &#x0026; Kongsvegen, have been extensively studied (eg. Hagen et al. <xref ref-type="bibr" rid="cit0010">2005</xref>; K&#x00E4;&#x00E4;b et al. <xref ref-type="bibr" rid="cit0011">2005</xref>; Rolstad &#x0026; Norland <xref ref-type="bibr" rid="cit0021">2009</xref>; Chapuis et al. <xref ref-type="bibr" rid="cit0003">2010</xref>; Moholdt et al. <xref ref-type="bibr" rid="cit0016">2010</xref>; K&#x00F6;hler et al. <xref ref-type="bibr" rid="cit0012">2012</xref>). Pedersenbreen is in contrast poorly studied and there is a lack of basic parameters for the glacier. This paper presents a base study on the Pedersenbreen, using GPS and Ground Penetrating Radar (GPR).</p>
+<fig id="f0001">
+<label>Fig. 1</label>
+<caption><title>(a) Sketch view of Pedersenbreen; (b) Map of the main islands of Svalbard indicating the location of Pedersenbreen.</title></caption>
+<graphic xlink:href="18533-59050-2-RV_F0001.jpg"/>
+</fig>
+<p>GPR is an efficient tool for detecting ice thickness of glaciers, internal ice crevasses, water channel locations and the glacier thermal regime (eg. Macheret &#x0026; Zhuravlev <xref ref-type="bibr" rid="cit0014">1982</xref>; Hagen &#x0026; S&#x00E6;trang <xref ref-type="bibr" rid="cit0007">1991</xref>; Hambrey et al. <xref ref-type="bibr" rid="cit0005">2005</xref>; Rolstad &#x0026; Norland 2009; Chapuis et al. 2010). We collected more than 45 km of simultaneous GPR and GPS profiles on Pedersenbreen, from which we retrieved the ice thickness and surface elevation and constructed maps of surface and bedrock topography, and estimated the ice volume of Pedersenbreen.</p>
+</sec>
+<sec id="s0002">
+<title>DATA COLLECTION</title>
+<sec id="s0003">
+<title>A. GPS data</title>
+<p>Since July 2004, a GPS tracking station has been set up beside the Chinese Arctic Yellow River Station. And five observation stakes have been placed along the center line of Pedersenbreen since July 2005. High precision monitoring of movement has been conducted by annual measurements using dual-frequency GPS instruments (Ai et al. <xref ref-type="bibr" rid="cit0001">2006</xref>; Xu et al. <xref ref-type="bibr" rid="cit0024">2010</xref>).</p>
+<p>During April 2009, high density GPS points were collected on the surface of Pedersenbreen within a two week period. The GPS used was a NOVATEL SMART-V1, an integrated GPS capable to work in harsh field conditions with an accuracy of 0.2-1.8 m (NOVATEL website <ext-link ext-link-type="uri" xlink:href="http://www.novatel.com">http://www.novatel.com</ext-link>). Coupled with GPR, the GPS not only presented the point&#x2019;s coordinates but also positioned the GPR trace. Here we should point out that the accuracy claimed by the GPS manufacturer is in horizon and usually hard to reach. That&#x2019;s the reason why we should process acquired GPS data before using it.</p>
+<p>The five observation stakes (<xref ref-type="fig" rid="f0002">Fig. 2b</xref>) have also been measured using dual-frequency Leica GX1230 GPS during April 2009. The high precise coordinates from the stakes were utilized to verify the altitude data acquired from the SMART-V1 GPS.</p>
+<fig id="f0002">
+<label>Fig. 2</label>
+<caption><title>(a) Field work instruments pulseEKKO PRO, composed of GPR &#x0026; GPS on glacier. (b) The data points of survey profiles on the Pedersenbreen, from which three areas markerd A, B &#x0026; C are displayed. The coordinate system is WGS84. The gray area A(0.480 km<sup>2</sup> in 1936 and 0.150 km<sup>2</sup> in 2009, repectively) is the retreated tongue part during 1936-2009, so it&#x2019;s no ice covered now. The green area B(0.625 km<sup>2</sup>) is an northwestern branch stream of Pedersenbreen, which is absent of survey data because we can&#x2019;t climb up it due to its steep fall into the main stream. The yellow area C(1.104 km<sup>2</sup>) is the uphill parts located in high elevation border area, covered with thin snow or firn. The border lines are from old maps (Norsk Polarinstitutt, <xref ref-type="bibr" rid="cit0017">1990</xref>, <xref ref-type="bibr" rid="cit0018">2008</xref>). (c) Self-made low-frequency radar, mainly including oscilloscope (i), transmitter (ii), transmitting antenna (iii) and receiving antenna (iv).</title></caption>
+<graphic xlink:href="18533-59050-2-RV_F0002.jpg"/>
+</fig>
+</sec>
+<sec id="s0004">
+<title>B. GPR profiles</title>
+<p>The main GPR used was of the type pulseEKKO PRO, produced by Sensors &#x0026; Software Inc. in Canada. 100 MHz antennas were chosen to survey on the Pedersenbreen. Two antennas were horizontally placed on two pure wood sledges separated by four meters, and dragged slowly behind a snowmobile. Where the two antennas are parallel to each other and perpendicular to the profiling direction. The integrated GPS was bound to the first sledge connecting with the GPR receiver as in <xref ref-type="fig" rid="f0002">Fig. 2a</xref>. The GPR traces with synchronous GPS coordinates were collected at a one second frequency. Each GPR trace had a time window of 2.8 &#x03BC;s, which was stacked 4 times and composed of 3500 samples. Totally 16400 traces were collected which summed to 45.7 km of distance as presented in <xref ref-type="fig" rid="f0002">Fig. 2b</xref>. It is of high density such that the average distance between two neighbouring traces was about 3 m.</p>
+<p>Over GPR measurement on glaciers, the absorption and scattering of radio-signals by meltwater, soaked firn and ice lenses increase with radio frequency (Smith &#x0026; Evans <xref ref-type="bibr" rid="cit0022">1972</xref>). For most of the 16400 traces, the transmitted and reflected signals are clearly presented. A minority of the traces display weak reflected signals, and these traces were all acquired over the deepest central cirque area. So a low-frequency (5 MHz) radar (<xref ref-type="fig" rid="f0002">Fig. 2c</xref>) of our own design was used to collect a few traces along the central flowline of the glacier. These traces are used to verify the depth from high density traces and fill in for missed bed-echoes by 100 MHz radar.</p>
+</sec>
+<sec id="s0005">
+<title>C. Radio wave velocity estimation</title>
+<p>Usually the radio wave velocity (RWV) in ice is 0.168 m/ns (Paterson <xref ref-type="bibr" rid="cit0020">1981</xref>). But different glaciers have different temperatures and structures, which results in variable velocities. Two Common Mid-Point (CMP) profiles were measured at the tongue of Pedersenbreen as in <xref ref-type="fig" rid="f0002">Fig. 2b</xref>. Then the velocity distribution can be acquired using the CMP analysis function of software EKKOView Deluxe as in <xref ref-type="fig" rid="f0003">Fig. 3</xref>. We can find that the RWV in the upper layer is higher than in the lower layer from <xref ref-type="fig" rid="f0003">Fig 3</xref>. This is probably due to the increasing density and the increasing water factor with increasing depth. Based on these results an approximate velocity, 0.165 m/ns is chosen in this study to process GPR data for Pedersenbreen.</p>
+<fig id="f0003">
+<label>Fig. 3</label>
+<caption><title>CMP analysis of radio velocity. White arrow indicates the mean radio velocity from glacier surface to ice-bedrock interface.</title></caption>
+<graphic xlink:href="18533-59050-2-RV_F0003.jpg"/>
+</fig>
+</sec>
+</sec>
+<sec id="s0006">
+<title>METHODS</title>
+<p>Using the GPS points, a digital elevation model (DEM) of the glacier surface is derived after data processing with an interpolation method. From the DEM we can acquire the topographical map of the glacier.</p>
+<sec id="s0007">
+<title>A. Data Analysis</title>
+<p>Because the SMART-V1 GPS works at a single frequency, the coordinates acquired directly from the GPS are not of sufficiently high precision. From the crossing points between different tracks we are able to evaluate the precision of the GPS survey.</p>
+<p>There are two kinds of crossing points. One is the crossing points between different profiles. The other is the crossing points inside same profiles. The statistical data for the height differences is presented in <xref ref-type="table" rid="t0001">table 1</xref>.</p>
+<p>The data in <xref ref-type="table" rid="t0001">table 1</xref> indicate that within one profile the height differences are relatively small (root mean square error (RMSE) is only 0.23 m), but the height differences between different profiles are much larger. This is mainly due to variable ionospheric and lower atmospheric conditions as well as satellite distributions between the different profile measurements. To acquire the best possible DEM the height data need to be improved by reducing the data error between the different profiles as much as possible; a procedure for doing this is presented in section B below.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Height difference between crossing points.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Type</th>
+<th align="left">Count</th>
+<th align="left">Maximum error</th>
+<th align="left">Root mean square error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Inside same profiles</td>
+<td align="char" char=".">266</td>
+<td align="char" char=".">2.78 m</td>
+<td align="char" char=".">0.23 m</td>
+</tr>
+<tr>
+<td align="left">Between different profiles</td>
+<td align="char" char=".">101</td>
+<td align="left">-8.2 m</td>
+<td align="char" char=".">2.69 m</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The height data from GPS measurements is ellipsoidal height, which needs to be converted into elevation above sea level before further data processing. Fortunately an elevation benchmark near the glacier (&#x003C;10 km) is found in Ny-&#x00C5;lesund whose elevation is determined to 13.40 m from one map (Norsk Polarinstitutt 1990). Its GPS height is 48.558 m from GPS measurement on April 2009. Then the geoidal height at this point is thus determined to be 35.158 m, which was subsequently used to convert the measured GPS heights to altitude above sea level.</p>
+</sec>
+<sec id="s0008">
+<title>B. Data Adjustment</title>
+<p>In order to improve the altitude data quality, a least square method is used to process the GPS data. Assume that each profile needs an altitude corrective variable <inline-formula><inline-graphic xlink:href="18533-59050-2-RV_E0001.jpg"/></inline-formula> (<italic>j</italic>=1,2,&#x2026;,<italic>n</italic>. Here <italic>n</italic> is the number of profiles). As to each crossing GPS point between different profiles, the residual altitude data error <inline-formula><inline-graphic xlink:href="18533-59050-2-RV_E0002.jpg"/></inline-formula> (<italic>i</italic>=1,2,&#x2026;,<italic>m</italic>. Here <italic>m</italic> is the number of crossing points) is as (1).</p>
+<disp-formula><graphic xlink:href="18533-59050-2-RV_E0003.jpg"/></disp-formula>
+<p>Here <inline-formula><inline-graphic xlink:href="18533-59050-2-RV_E0004.jpg"/></inline-formula> and <inline-formula><inline-graphic xlink:href="18533-59050-2-RV_E0005.jpg"/></inline-formula> are the actual altitude data of the crossing points in the dependent profile <italic>k</italic> and profile <italic>l</italic>. <inline-formula><inline-graphic xlink:href="18533-59050-2-RV_E0006.jpg"/></inline-formula> and <inline-formula><inline-graphic xlink:href="18533-59050-2-RV_E0007.jpg"/></inline-formula> are the altitude corrective variables of the dependent profile<italic>k</italic> and profile <italic>l</italic>.</p>
+<p>Then the least squares method finds its optimum when the sum, <italic>S</italic> in (2), of squared residuals is a minimum.</p>
+<disp-formula><graphic xlink:href="18533-59050-2-RV_E0008.jpg"/></disp-formula>
+<p>At the same time we need a rule (3) to keep the altitude benchmark.</p>
+<disp-formula><graphic xlink:href="18533-59050-2-RV_E0009.jpg"/></disp-formula>
+<p>After the adjustment according to (2) and (3), residual altitude errors still exist. Then we smooth the altitude data around the crossing points using inverse distance weighted method (Bartier &#x0026; Keller <xref ref-type="bibr" rid="cit0002">1996</xref>). After the calculation, the statistic data is listed in <xref ref-type="table" rid="t0002">table 2</xref>.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Altitude difference from crossing profiles in different status.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Type</th>
+<th align="left">Maximum Error (m)</th>
+<th align="left">Root mean square error (m)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Actual data</td>
+<td align="left">-8.2</td>
+<td align="char" char=".">2.69</td>
+</tr>
+<tr>
+<td align="left">After adjustment</td>
+<td align="left">-4.01</td>
+<td align="char" char=".">1.35</td>
+</tr>
+<tr>
+<td align="left">After smoothing</td>
+<td align="left">-0.71</td>
+<td align="char" char=".">0.29</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Attentively the data in <xref ref-type="table" rid="t0002">table 2</xref> just show the internal consistency from GPS survey on April 2009. Compared with the altitude data of the observation stakes from the dual-frequency GPS measurement at the same time, the absolute data veracity is calculated to within 0.8 meter after smoothing. This data precision, which is less than the altitude change in seasonal wave and the year-around melting, is veracious enough for our purposes.</p>
+</sec>
+</sec>
+<sec id="s0009">
+<title>SURFACE TOPOGRAPHY</title>
+<p>From the measured points on the glacier, the DEM of the glacier surface can be derived via Kriging interpolation from adjusted and smoothed point data as in <xref ref-type="fig" rid="f0004">Fig. 4</xref>. As the data showed out in <xref ref-type="table" rid="t0002">table 2</xref>, the altitude differences between crossing GPS points bring rough surface, and the processed data show a much more smooth surface.</p>
+<fig id="f0004">
+<label>Fig. 4</label>
+<caption><title>Surface DEM from adjusted and smoothed data.</title></caption>
+<graphic xlink:href="18533-59050-2-RV_F0004.jpg"/>
+</fig>
+<p>With the DEM, the contour map as in <xref ref-type="fig" rid="f0005">Fig. 5b</xref> can be derived using ArcMap software. And the planar area is calculated to be 4.462 km<sup>2</sup>within surveying extent, which excluding three areas without survey, unsurveyed tongue area (0.15 km<sup>2</sup>), northwestern branch stream (0.625 km<sup>2</sup>) and the high elevation uphill areas (1.104 km<sup>2</sup>). So the planar area should be 6.34&#x00B1;0.07 km<sup>2</sup> in total, given maximum uncertainty of 3 m in confirming the glacier border.</p>
+<fig id="f0005">
+<label>Fig. 5</label>
+<caption><title>(a) Depth / Ice thickness distribution on Pedersenbreen. Here the deepest area presented is under the bottom of the cirque. (b) Surface and bedrock topography for Pedersenbreen, in 50 m interval of contour lines.</title></caption>
+<graphic xlink:href="18533-59050-2-RV_F0005.jpg"/>
+</fig>
+</sec>
+<sec id="s0010">
+<title>BEDROCK TOPOGRAPHY &#x0026; ICE VOLUME ESTIMATION</title>
+<p>In the same way as surface DEM, a bedrock DEM is derived using the ice thickness data from GPR combined with the GPS locations. But the depth difference between crossing profiles is much larger than the difference in GPS height. Most depth difference values lie in a Gaussian distribution with RMSE about 4.6 m, with a few values over 15 m. These discrepancies are probably due to misinterpretation during the ice-bedrock interface picking procedure. On the contrary, most GPS height difference values lie in a Gaussian distribution with standard deviation less than 1.5 m after adjustment.</p>
+<p>Here we should point out that the 100 MHz radar can&#x2019;t continuously get clear reflection signal in the deepest area of the glacier, where probably temperate ice is located (Hagen &#x0026; S&#x00E6;trang 1991). So we used the 5 MHz radar of our own design to get some sparse point data, which filled up the data gap. After the data processing for all the traces from GPR survey, a depth distribution map is obtained as in <xref ref-type="fig" rid="f0005">Fig. 5a</xref>. Consequently the bedrock contour map as in <xref ref-type="fig" rid="f0005">Fig. 5b</xref> can be obtained by subtracting the thickness data from the surface DEM.</p>
+</sec>
+<sec id="s0011">
+<title>RESULTS AND DISCUSSION</title>
+<p>There is no detailed GPR or GPS work performed before on the Pedersenbreen. This paper remedies this deficiency by presenting basic elements of the glacier based on a high density field surveying data from GPR &#x0026; GPS. A surface DEM and a bedrock DEM of Pedersenbreen are presented, which bring us reliable information including surface topography, bedrock topography, ice thickness and ice volume. These basic parameters are useful for the future research on glacier mass balance and numerical model simulation. The detailed conclusions are listed as below:</p>
+<sec id="s0012">
+<title>1) Ice thickness and ice volume</title>
+<p>Calculated from the surface and bedrock DEM, the ice volume in Pedersenbreen is estimated to 0.360 km<sup>3</sup>in the surveyed area, i.e. the surface DEM covered area as in <xref ref-type="fig" rid="f0004">Fig. 4</xref>. According to an empirical formula (Hagen et al. <xref ref-type="bibr" rid="cit0008">1993</xref>), the mean depth of northwesten branch stream is given by 25 m, so its ice volume is estimated to be 0.016 km<sup>3</sup>. And the ice volume of the high elevation uphill area is estimated to 0.011 km<sup>3</sup> assuming that the mean depth is 10 m here. And the ice volume of unsurveyed tongue area is estimated to 0.006 km<sup>3</sup> with portable GPS point data. Over the unsurveyed area, there is a uncertainty of &#x00B1;0.015 km<sup>3</sup> given 30% error in unsurveyed tongue volume estitmation and 50% error in unsurveyed branch stream and uphill areas. Simultaneously there&#x2019;s a uncertainty of &#x00B1;0.021 km<sup>3</sup> for the surveyed area, considering depth RMSE of 4.6 m. So the total ice volume of Pedersenbreen was 0.393&#x00B1;0.036 km<sup>3</sup> in April 2009.</p>
+<p>The maximum depth in Pedersenbreen is estimated to 183&#x00B1;9 m at its central area. Limited to the surveyed area (4.462 km<sup>2</sup>), the mean ice thickness is 80.8 m. Over the whole glacier, the mean ice thickness is estimated to be 62.0 m, including the uncertain border areas and the unsurveyed northwestern branch.</p>
+</sec>
+<sec id="s0013">
+<title>2) Bedrock valley feature</title>
+<p>We have chosen five different profiles across the surface and bedrock and one along the length of the glacier in <xref ref-type="fig" rid="f0006">Fig. 6</xref> to present the shape of the glacier. These profiles reveal the bedrock valley shape and different correlations between surface and bedrock.</p>
+<fig id="f0006">
+<label>Fig. 6</label>
+<caption><title>Profiles and their positions in Pedersenbreen on April 2009. (a) The positions of profile P1,P2,P3,P4,P5 (solid line) and the central flowline profile (dash line). (b) Profile P1 with surface and bedrock data curve, which shows out the bedrock valley is close to U shape. (c) Profile P2 indicates that the bottom of bedrock here inclines to East, so the east part is much more steep than the West part, which also reflects on the surface upheaving. (d) Profile P3 shows one branch stream flowing from West. (e) Profile P4 shows a very symmetrical shape in surface and bedrock. (f) Profile P5 shows one branch stream flowing from west, and the bedrock of the branch has been eroded distinctly. (g) Profile along the central flowline of Pedersenbreen, from which we see that the surface is relativly smooth but the bedrock is irregular.</title></caption>
+<graphic xlink:href="18533-59050-2-RV_F0006.jpg"/>
+</fig>
+<p>According to the widely used power law model (Svensson <xref ref-type="bibr" rid="cit0023">1959</xref>), the cross-section data is presented by</p>
+<p>y=ax<sup>b</sup> (4)</p>
+<p>Where x and y are the horizontal and vertical distances from the lowest point of the cross-section, and a and b are constants. b is commonly used as an index of the steepness of the valley side.</p>
+<p>This model has been used widely in the analysis of glacial valley morphology and its evolution. Some studies suggested that the valley morphology progressively approaches a true parabolic form with increasing glacial erosion, which can be gauged by the proximity of b to 2.0 (Svensson 1959; Graf <xref ref-type="bibr" rid="cit0004">1970</xref>). In solving the equation (4), its logarithmic form (ln(y)=ln(a)+bln(x)) is used. Usually assign A=ln(a), X=ln(x), Y=ln(y), transforming it to a linear function.</p>
+<p>The glacier valley form ratio (FR=Depth/Width) is an important parameter in the glacier morphology analysis (Li et al. <xref ref-type="bibr" rid="cit0013">2001</xref>). The calculated FR is presented in <xref ref-type="table" rid="t0003">table 3</xref>.</p>
+<p>With the surface and bedrock DEM, we can get the cross-section feature parameters as in <xref ref-type="table" rid="t0003">table 3</xref>. The b values are between 0.71 to 1.89, so the glacier valley of Pedersenbreen is likely V shaped rather than U shaped (b >=2) according to Svensson&#x2019;s model. This is also consistent with a visual inspection of panels c-f in <xref ref-type="fig" rid="f0006">Fig. 6</xref>. It is obvious that the b in the glacier tongue is larger than in the origin on high altitude. We found that in profile P2 the b in the West side is much less than on the East side. We can conclude that the bedrock conditions on the West side are more rigid than the East side. This is also confirmed by the bedrock topography (<xref ref-type="fig" rid="f0005">Fig. 5b</xref>): the ice flow in section P2 is being forced eastward.</p>
+</sec>
+<sec id="s0014">
+<title>3) Surface and volume change</title>
+<p>From a historic topographic map from Norwegian Polar Institute, which shows the surface of Pedersenbreen in 1936, we can compare the surface data between 1936 and 2009. Assuming that the bedrock change is negligible in the past 73 years, the ice volume in the surveying area included in this study is estimated at 0.382 km<sup>3</sup> in 1936 using the surface data according to the old map. And the ice volume in the retreated tongue area is estimated to be 0.0316 km<sup>3</sup>, using the currently exposed field as bed in 1936. Again we neglect the change of area and volume in the northwestern branch and the uphill area. Then the length along the central line, the area, the ice volume and the mean ice thickness of Pedersenbreen in 1936 and 2009, together with their changes in period 1936-2009, are shown in table 4. Just in the retreated tongue area, which only occupied 5% of the whole area in 1936, the lost mass is contributing ca. 33% of the whole mass loss in the past 73 years.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Comparison in geometric change of Pedersenbreen between 2009 and 1936.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Type</th>
+<th align="left">1936</th>
+<th align="left">2009</th>
+<th align="left">Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Length (km)</td>
+<td align="char" char=".">4.78</td>
+<td align="char" char=".">4.15</td>
+<td align="left">-0.63 (13.2%)</td>
+</tr>
+<tr>
+<td align="left">Planar Area (km<sup>2</sup>)</td>
+<td align="char" char=".">6.48&#x00B1;0.32</td>
+<td align="char" char=".">6.34&#x00B1;0.07</td>
+<td align="left">-0.14 (2.2%)</td>
+</tr>
+<tr>
+<td align="left">Ice volume (km<sup>3</sup>)</td>
+<td align="char" char=".">0.447&#x00B1;0.058</td>
+<td align="char" char=".">0.393&#x00B1;0.036</td>
+<td align="left">-0.054 (12.2%)</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+</tr>
+<tr>
+<td align="left">Mean ice thickness (m)</td>
+<td align="char" char=".">69.1</td>
+<td align="char" char=".">62.0</td>
+<td align="left">-7.1 (10.2%)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The only available ice volume data of Pedersenbreen is 0.46 km<sup>3</sup> in 1977 (Hagen et al. 1993), which is larger than the volume both in 1936 and in 2009. Our study suggests that the 1977 volume data probably is an overestimate since we expect that the volume has decreased between 1936 and 2009.</p>
+</sec>
+</sec>
+<sec id="s0015">
+<title>CONCLUSION</title>
+<p>The following main conclusions can be drawn from our analysis:</p>
+<list list-type="order">
+<list-item><p>1. The GPR works in 2009 confirmed that Pedersenbreen is a polythermal structure, with temperate ice inside the central bottom cirque.</p></list-item>
+<list-item><p>2. The glacier valley of Pedersenbreen is likely V shaped rather than U shaped, according to Svensson&#x2019;s model.</p></list-item>
+<list-item><p>3. Pedersenbreen has experienced a considerable retreat since 1936, with estimated loss in ice volume of 0.054 km<sup>3</sup> during the period 1936-2009, which represents a 12.2% drop during this period.</p></list-item>
+<list-item><p>4. Remarkable mass loss of Pedersenbreen mainly focused in the tongue area of lower altitude, where contributing ca. 33% of the whole mass loss in the past 73 years.</p></list-item>
+</list>
+</sec>
+</body>
+<back>
+<ack>
+<title>ACKNOWLEDGMENT</title>
+<p>We are very grateful to the anonymous reviewers who provided useful comments, which significantly improved the clarity and presentation of the results. This research is funded by National Nature Science Foundation of China (NSFC) (No. 41076126, 41106163, 41174029, 41176172) and Chinese Polar Scientific Strategy Project (No. 20080203, 20100103). The authors thank to Chinese Arctic and Antarctic Administration (CAA), State Oceanic Administration (SOA) for sponsoring the field surveying and research works around Chinese Arctic Yellow River Station. And especially thanks to Roger W. Hagerup and Jack Kohler from Norwegian Polar Institute for their help to find the historical maps in this area.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ai</surname> <given-names>S.</given-names></string-name>, <string-name><given-names>E D.</given-names></string-name>, <string-name><surname>Yan</surname> <given-names>M.</given-names></string-name> &#x0026; <string-name><surname>Ren</surname> <given-names>J</given-names></string-name></person-group>. <year>2006</year>. <article-title>Arctic Glacier Movement Monitoring with GPS Method on 2005</article-title>. <source><italic>Chinese Journal of polar science</italic></source> <volume>17</volume>, <fpage>61</fpage>&#x2013;<lpage>68</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bartier</surname> <given-names>P.M</given-names></string-name>. &#x0026; <string-name><surname>Keller</surname> <given-names>C.P</given-names></string-name></person-group>. <year>1996</year>. <article-title>Multivariate interpolation to incorporate thematic surface data using inverse distance weighting (IDW)</article-title>. <source><italic>Computers &#x0026; Geosciences</italic></source> <volume>22</volume>, <fpage>795</fpage>&#x2013;<lpage>799</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chapuis</surname> <given-names>A.</given-names></string-name>, <string-name><surname>Rolstad</surname> <given-names>C</given-names></string-name> &#x0026; <string-name><surname>Norland</surname> <given-names>R</given-names></string-name></person-group>. <year>2010</year>. <article-title>Interpretation of amplitude data from a ground-based radar in combination with terrestrial photogrammetry and visual observations for calving monitoring of Kronebreen, Svalbard</article-title>. <source><italic>Annals of Glaciology</italic></source> <volume>51</volume>, <fpage>34</fpage>&#x2013;<lpage>40</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Graf</surname> <given-names>W.L</given-names></string-name></person-group>. <year>1970</year>. <article-title>The geomorphology of the glacial valley crosssection</article-title>. <source><italic>Arctic and Alpine Research</italic></source> <volume>2</volume>, <fpage>303</fpage>&#x2013;<lpage>312</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hambrey</surname> <given-names>M. J</given-names></string-name>, <string-name><surname>Murray</surname> <given-names>T.</given-names></string-name>, <string-name><surname>Glasser</surname> <given-names>N.F.</given-names></string-name>, <string-name><surname>Hubbard</surname> <given-names>A.</given-names></string-name>, <string-name><surname>Hubbard</surname> <given-names>B.</given-names></string-name>, <string-name><surname>Stuart</surname> <given-names>G.</given-names></string-name>, <string-name><surname>Hansen</surname> <given-names>S</given-names></string-name>. &#x0026; <string-name><surname>Kohler</surname> <given-names>J</given-names></string-name></person-group>. <year>2005</year>. <article-title>Structure and changing dynamics of a polythermal valley glacier on a centennial timescale: Midre Lovenbreen, Svalbard</article-title>. <source><italic>Journal of Geophysical Research</italic></source> <year>110</year>, <fpage>F01006</fpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hagen</surname> <given-names>J.O</given-names></string-name>. &#x0026; <string-name><surname>Liest&#x00F8;l</surname> <given-names>O</given-names></string-name></person-group>. <year>1990</year>. <article-title>Long-term glacier mass-balance investigations in Svalbard,1950-88</article-title>. <source><italic>Annals of Glaciology</italic></source> <volume>14</volume>, <fpage>102</fpage>&#x2013;<lpage>106</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hagen</surname> <given-names>J.O</given-names></string-name>. &#x0026; <string-name><surname>S&#x00E6;trang</surname> <given-names>A</given-names></string-name></person-group>. <year>1991</year>. <article-title>Radio-echo soundings of sub-polar glaciers with low frequency radar</article-title>. <source><italic>Polar research</italic></source> <volume>9</volume>, <fpage>99</fpage>&#x2013;<lpage>107</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hagen</surname> <given-names>J.O</given-names></string-name>., <string-name><given-names>O.</given-names> <surname>Liest&#x00F8;l</surname></string-name>, <string-name><given-names>E.</given-names> <surname>Roland</surname></string-name> &#x0026; <string-name><given-names>T.</given-names> <surname>J&#x00F8;rgensen</surname></string-name></person-group>. <year>1993</year>. <source><italic>Glacier Atlas of Svalbard and Jan Mayen</italic></source>. <publisher-name>Norsk Polarinstitutt</publisher-name>, <publisher-loc>Oslo, Meddelelser</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hagen</surname> <given-names>J.O</given-names></string-name>., <string-name><given-names>J.</given-names> <surname>Kohler</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Melvold</surname></string-name> &#x0026; <string-name><given-names>Jan-Gunnar</given-names> <surname>Winther</surname></string-name></person-group>. <year>2003</year>. <article-title>Glaciers in Svalbard: mass balance, runoff and freshwater flux</article-title>. <source><italic>Polar Research</italic></source> <volume>22</volume>, <fpage>145</fpage>&#x2013;<lpage>159</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hagen</surname> <given-names>J.O</given-names></string-name>., <string-name><given-names>T.</given-names> <surname>Eiken</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Kohler</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Melvold</surname></string-name></person-group>. <year>2005</year>. <article-title>Geometry changes on Svalbard glaciers: mass-balance or dynamic response?</article-title> <source><italic>Annals of Glaciology</italic></source> <volume>42</volume>, <fpage>255</fpage>&#x2013;<lpage>261</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>K&#x00E4;&#x00E4;b</surname> <given-names>A.</given-names></string-name>, <string-name><surname>Lefauconnier</surname> <given-names>B</given-names></string-name> &#x0026; <string-name><surname>Melvold</surname> <given-names>K</given-names></string-name></person-group>. <year>2005</year>. <article-title>Flow field of Kronebreen, Svalbard, using repeated Landsat 7 and ASTER data</article-title>. <source><italic>Annals of Glaciology</italic></source> <volume>42</volume>, <fpage>7</fpage>&#x2013;<lpage>13</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>K&#x00F6;hler</surname> <given-names>A.</given-names></string-name>, <string-name><surname>Chapuis</surname> <given-names>A.</given-names></string-name>, <string-name><surname>Nuth</surname> <given-names>C.</given-names></string-name>, <string-name><surname>Kohler</surname> <given-names>J</given-names></string-name>. &#x0026; <string-name><surname>Weidle</surname> <given-names>C</given-names></string-name></person-group>. <year>2012</year>. <article-title>Autonomous detection of calving-related seismicity at Kronebreen, Svalbard</article-title>. <source><italic>The Cryosphere</italic></source> <volume>6</volume>, <fpage>393</fpage>&#x2013;<lpage>406</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Li</surname> <given-names>Y.</given-names></string-name>, <string-name><surname>Liu</surname> <given-names>G</given-names></string-name>, <string-name><surname>Cui</surname> <given-names>Z</given-names></string-name></person-group>. <year>2001</year>. <article-title>Glacial valley cross-profile morphology, Tian Shan Mountains, China</article-title>. <source><italic>Geomorphology</italic></source> <volume>38</volume>, <fpage>153</fpage>-<lpage>166</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Macheret</surname> <given-names>Y.Y</given-names></string-name>. &#x0026; <string-name><surname>Zhuravlev</surname> <given-names>A.B</given-names></string-name></person-group>. <year>1982</year>. <article-title>Radio echo-sounding of Svalbard glaciers</article-title>. <source><italic>Journal of Glaciology</italic></source> <volume>28</volume>, <fpage>295</fpage>-<lpage>314</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Meier</surname> <given-names>M F</given-names></string-name></person-group>.. <year>1984</year>. <article-title>Contribution of Small Glaciers to Global Sea Level</article-title>. <source><italic>Science</italic></source> <volume>226</volume>, <fpage>1419</fpage>-<lpage>1422</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Moholdt</surname> <given-names>G.</given-names></string-name>, <string-name><surname>Nuth</surname> <given-names>C.</given-names></string-name>, <string-name><surname>Hagen</surname> <given-names>J. O.</given-names></string-name>, <string-name><surname>Kohler</surname> <given-names>J</given-names></string-name></person-group>. <year>2010</year>. <article-title>Recent elevation changes of Svalbard glaciers derived from ICESat laser altimetry</article-title>. <source><italic>Remote Sensing of Environment</italic></source> <volume>114</volume>, <fpage>2756</fpage>-<lpage>2767</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><given-names>Norsk</given-names> <surname>Polarinstitutt</surname></string-name></person-group>. <year>1990</year>. <source><italic>Kongsfjorden, Svalbard, scale 1:100000,sheet A7</italic></source>, <publisher-name>Troms&#x00F8;</publisher-name>, <publisher-loc>Norway</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><given-names>Norsk</given-names> <surname>Polarinstitutt</surname></string-name></person-group>. <year>2008</year>. <source><italic>Kongsfjorden, Svalbard, scale 1:100000,sheet A7</italic></source>, <publisher-name>Troms&#x00F8;</publisher-name>, <publisher-loc>Norway</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Oerlemans</surname> <given-names>J</given-names></string-name>. &#x0026; <string-name><surname>Fortuin</surname> <given-names>J.P.F</given-names></string-name></person-group>. <year>1992</year>. <article-title>Sensitivity of glaciers and small ice caps to greenhouse warming</article-title>. <source><italic>Science</italic></source> <volume>258</volume>, <fpage>115</fpage>&#x2013;<lpage>117</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Paterson</surname> <given-names>W.S.B</given-names></string-name></person-group>. <year>1981</year>. <source><italic>The Physics of Glaciers</italic></source>, <publisher-name>Pergamon Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rolstad</surname> <given-names>C</given-names></string-name>. &#x0026; <string-name><surname>Norland</surname> <given-names>R</given-names></string-name></person-group>. <year>2009</year>. <article-title>Ground-based interferometric radar for velocity and calving-rate measurements of the tidewater glacier at Kronebreen, Svalbard</article-title>. <source><italic>Annals of Glaciology</italic></source> <volume>50</volume>, <fpage>47</fpage>&#x2013;<lpage>54</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Smith</surname> <given-names>B.M</given-names></string-name>. &#x0026; <string-name><surname>Evans</surname> <given-names>S</given-names></string-name></person-group>. <year>1972</year>. <article-title>Radio echo sounding: absorption and scattering by water inclusion and ice lenses</article-title>. <source><italic>Journal of Glaciology</italic></source>, <volume>11</volume>, <fpage>133</fpage>&#x2013;<lpage>146</lpage></mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Svensson</surname> <given-names>H</given-names></string-name></person-group>. <year>1959</year>. <article-title>Is the cross-section of a glacial valley a parabola?</article-title> <source><italic>Journal of Glaciology</italic></source> <volume>3</volume>, <fpage>362</fpage>&#x2013;<lpage>363</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Xu</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Yan</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Ren</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Ai</surname> <given-names>S.</given-names></string-name>, <string-name><surname>Kang</surname> <given-names>J</given-names></string-name>. &#x0026; <string-name><surname>E</surname> <given-names>D</given-names></string-name></person-group>. <year>2010</year>. <article-title>surface mass balance and ice flow of the glaciers Austre Lov&#x00E9;nbreen and Pedersenbreen, Svalbard, Arctic</article-title>. <source><italic>Chinese Journal of polar science</italic></source> <volume>21</volume>, <fpage>147</fpage>&#x2013;<lpage>159</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

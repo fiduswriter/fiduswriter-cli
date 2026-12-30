@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20008-74581-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Fetal Gender and Pregnancy Outcomes in Libya: A Retrospective Study</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Objective</bold>: The relation between pregnancy outcomes and fetal gender is well reported from different areas in the world, but not from Africa. In this study, we try to understand if the recorded phenomenon of association of adverse pregnancy outcomes with a male fetus applies to our population. <bold>Materials and methods</bold>: 29140 patient records retrieved from Al-Jalaa hospital database, representing the two years period 2009 and 2010. Analysis was made to find the correlation between fetal gender and different pregnancy outcomes. <bold>Results</bold>: Male-pregnancies was associated with increased incidence of gestational diabetes mellitus (odds risk, OR&#x003D;1.4), preterm delivery (6.7&#x0025; for males, 5.5&#x0025; for females, OR&#x003D;1.24), cesarean section (23.9&#x0025; for males, 20&#x0025; for females, OR&#x003D;1.25) and instrumental vaginal delivery (4.4&#x0025; for males, 3.1&#x0025; for females, OR&#x003D;1.48, p&#x003C;0.005). Preeclampsia showed a bimodal variation, being more in preterm females but post-term males (p&#x003C;0.005), and is association with male-bearing primigravids (p&#x003C;0.01). <bold>Conclusion:</bold> We confirm the existence of adverse effect of male fetus on pregnancy and labor in our population. We recommend further research to understand the mechanisms and clinical implications of this phenomenon.</p>
+</abstract>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="17"/>
+<page-count count="10"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Since Hall MH et al (<xref ref-type="bibr" rid="cit0001">1</xref>) 30 years back first described the relation between fetal gender and labor outcomes, several studies from different areas in the world have been published investigating this phenomenon. Most work was done in western countries (<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0007">7</xref>). Significant evidence points towards an adverse effect of a male fetus on outcome of the pregnancy in terms of higher rates of gestational diabetes mellitus GDM, (<xref ref-type="bibr" rid="cit0004">4</xref>) preeclampsia PET, (<xref ref-type="bibr" rid="cit0008">8</xref>) eclampsia, (<xref ref-type="bibr" rid="cit0009">9</xref>) fetal macrosomia, failure to progress during the first and second stages of labor, cord prolapse, nuchal cord, and true umbilical cord knots (<xref ref-type="bibr" rid="cit0007">7</xref>), preterm birth, premature preterm rupture of membranes (<xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0010">10</xref>). Cesarean sections (<xref ref-type="bibr" rid="cit0002">2</xref>-<xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0011">11</xref>) and instrumental deliveries (<xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0011">11</xref>) were also more frequently found among male neonates compared with females. Meanwhile, only theories have been established to explain these findings without providing a full understanding for the etiology.</p>
+<p>Among these studies, no data was published from Africa. In this study, we studied the phenomenon of the association between fetal gender and pregnancy outcome, in Tripoli, Libya. The study population is from Al-Jalaa Maternity Hospital, which is one of three obstetrics and gynecology tertiary centers covering the Libyan capital, Tripoli. It has an annual rate of about 16 000 deliveries.</p>
+</sec>
+<sec id="s0002">
+<title>Methods and Materials</title>
+<p>Data was retrieved retrospectively from the statistical department in Al-Jalaa Maternity Hospital for all patients presented with diagnosis of &#x201C;labor&#x201D; or &#x201C;delivery&#x201D; and admitted to the labor ward (this also includes those who presented immediately after home/car delivery) for completed two years starting form 1st of Jan 2009 till 31st Dec 2010.</p>
+<p>Inclusion criteria were singleton pregnancies that completed 28 weeks of gestation (by last menstrual period or early scan). Stillbirths, neonatal deaths, and infants with congenital anomalies were excluded. According to local regulations, an ethical approval is not required.</p>
+<p>Data collected from patient records (n&#x003D;29051) included maternal age, parity, gestational diseases (preeclampsia, GDM), gestational age at date of delivery, mode of delivery, neonatal weight and gender. Records with missing data (911:3.24&#x0025;) were excluded from the study leaving 28140 complete records for the study.</p>
+<p>Points studied were the effects of fetal gender on incidence of maternal gestational disease (namely Gestation diabetes mellitus and preeclampsia), risk of preterm delivery and the need of operative intervention during delivery.</p>
+<p>Statistics were performed using the SPSS statistics software version 17.0. Data were presented as mean &#x00B1; SD. Pearson Chi-Square test of independence was used for correlating maternal disease, term status and modes of delivery with fetal gender. Independent sample T-test was used with gestational age and birth weight. Correlation with control variables was done using partial correlations. Odds risk, representing sex ratio, was also calculated where appropriate. P values were considered significant at values less than 0.05.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>From the selected 28140 deliveries during the two years period (2009 and 2010), 14491 (51.5&#x0025;) had male neonates, 13649 (48.5&#x0025;) had females. 10045 (35.7&#x0025;) were primigravid, 16377 (58.2&#x0025;) were multiparous while 1718 (6.1&#x0025;) were grandmultiparous (parity of 5 or more). Mean maternal age was 30.87 &#x00B1; 5.66 years. Other data of pregnancies are listed in <xref ref-type="table" rid="t0001">table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Data of study population</title></caption>
+<table>
+<thead>
+<tr>
+<th colspan="2" align="center"></th>
+<th align="center"><bold>Males n&#x003D;14491 (51.5&#x0025;)</bold></th>
+<th align="center"><bold>Females n&#x003D;13649 (48.5&#x0025;)</bold></th>
+<th align="center"><bold>P value</bold></th>
+<th align="center"><bold>M:F ratio</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2" align="center"><bold>GDM</bold></td>
+<td align="center">242 (1.7&#x0025;)</td>
+<td align="center">163 (1.2&#x0025;)</td>
+<td align="center">&#x003C;0.001</td>
+<td align="center">1.4</td>
+</tr>
+<tr>
+<td colspan="2" align="center"><bold>Preeclampsia</bold></td>
+<td align="center">452 (3.1&#x0025;)</td>
+<td align="center">410 (3&#x0025;)</td>
+<td align="center">0.58</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td rowspan="4" align="center"><bold>Gestational age GA</bold></td>
+<td align="center"><bold>Preterm</bold></td>
+<td align="center">976 (6.7&#x0025;)</td>
+<td align="center">754 (5.5&#x0025;)</td>
+<td align="center">&#x003C;0.005</td>
+<td align="center">1.24</td>
+</tr>
+<tr>
+<td align="center"><bold>Term</bold></td>
+<td align="center">12959 (89.4&#x0025;)</td>
+<td align="center">12347 (90.5&#x0025;)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center"><bold>Post term</bold></td>
+<td align="center">556 (3.8&#x0025;)</td>
+<td align="center">548 (4&#x0025;)</td>
+<td align="center">&#x003C;0.005</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center"><bold>Mean GA</bold> (wks)</td>
+<td align="center">39.12 &#x00B1; 1.77</td>
+<td align="center">39.23 &#x00B1; 1.79</td>
+<td align="center">&#x003C;0.001</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td rowspan="6" align="center"><bold>MOD</bold></td>
+<td align="center"><bold>Vaginal delivery</bold></td>
+<td align="center">10645 (73.5&#x0025;)</td>
+<td align="center">10281 (75.3&#x0025;)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center"><bold>Simple</bold></td>
+<td align="center">10438 (98.1&#x0025;)</td>
+<td align="center">10137 (98.6&#x0025;)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center"><bold>Instrumental</bold></td>
+<td align="center">207 (1.9&#x0025;)</td>
+<td align="center">144 (1.4&#x0025;)</td>
+<td align="center">&#x003C;0.005</td>
+<td align="center">1.4</td>
+</tr>
+<tr>
+<td align="center"><bold>Cesarean section</bold></td>
+<td align="center">3846 (26.5&#x0025;)</td>
+<td align="center">3368 (24.7&#x0025;)</td>
+<td align="center">&#x003C;0.001</td>
+<td align="center">1.1</td>
+</tr>
+<tr>
+<td align="center"><bold>Elective</bold></td>
+<td align="center">1362 (35.4&#x0025;)</td>
+<td align="center">1268 (37.6&#x0025;)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center"><bold>Emergency</bold></td>
+<td align="center">2484 (64.6&#x0025;)</td>
+<td align="center">2100 (62.4&#x0025;)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td colspan="2" align="center"><bold>Mean Birth weight</bold></td>
+<td align="center">3400g &#x00B1; 572g</td>
+<td align="center">3296g &#x00B1; 553g</td>
+<td align="center">&#x003C;0.001</td>
+<td align="center">-</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>M male, F female, GA gestational age, wks weeks, MOD Mode of delivery</p>
+<p>Gestational DM was significantly higher among male-bearing women than female-bearing women with a male to female sex ratio of 1.4 (95&#x0025; CI:1.15-1.7, p&#x003C;0.001). This association also persisted after controlling for maternal age, (p&#x003C;0.001). Male birth weights (4026g&#x00B1;835g) were higher than female birth weights (3597g&#x00B1;734g) among this category with a mean difference of 428g, p&#x003C;0.001.</p>
+<p>The overall incidence of preeclampsia (PET) showed no significance to fetal gender differences, p&#x003D;0.58. However, there is a bimodal distribution of PET among both genders at different gestational ages. PET was significantly higher in female bearing pregnancies with preterm labor (9.5&#x0025; for females: 5.1&#x0025; for males, p&#x003C;0.005), while it was significantly higher in male bearing pregnancies at post-term (4&#x0025; in males: 1.1&#x0025; in females, p&#x003C;0.005), <xref ref-type="table" rid="t0003">table 3</xref>.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>PET in Primigravids at different gestational ages</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"><bold>Gestational age</bold></th>
+<th align="center"><bold>Males 425:52.4&#x0025;</bold></th>
+<th align="center"><bold>Females 410:47.6&#x0025;</bold></th>
+<th align="center"><bold>P value</bold></th>
+<th align="center"><bold>sex ratio</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><bold>Preterm</bold></td>
+<td align="center">50 (5.1&#x0025;)</td>
+<td align="center">72 (9.5&#x0025;)</td>
+<td align="center">&#x003C;0.005</td>
+<td align="center">F:M is 1.4</td>
+</tr>
+<tr>
+<td align="center"><bold>Term</bold></td>
+<td align="center">380 (2.9&#x0025;)</td>
+<td align="center">332 (2.7&#x0025;)</td>
+<td align="center">0.24</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center"><bold>Post-term</bold></td>
+<td align="center">22 (4.0&#x0025;)</td>
+<td align="center">6 (1.1&#x0025;)</td>
+<td align="center">&#x003C;0.005</td>
+<td align="center">M:F is 2.35</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>M male, F female</p>
+<p>PET also increases among male-bearing primigravids pregnancies compared to female-bearing primigravids with a male to female sex ratio of 1.17, (95&#x0025; CI: 1.035 to 1.32, p&#x003C;0.01).</p>
+<p>The mean gestational age for male neonates (39.1&#x00B1;1.77wks) was significantly lower than that for females (39.2&#x00B1;1.79wks) p&#x003C;0.001. This resulted in a significant higher rate of preterm deliveries among males, (OR&#x003D;1.24, 95&#x0025;CI: 1.1-1.4, p&#x003C;0.005). These findings remained significant after controlling for the neonatal birth weight, which was higher among males (3400g&#x00B1;576g) than females (3296g&#x00B1;553g) with a mean difference of 104g (p &#x003C; 0.001).</p>
+<p>Analysis on mode of delivery applied on the total population: The male babies had the higher chance to be delivered by a cesarean section than female babies (26.5&#x0025; <italic>vs</italic> 24.7&#x0025;, OR&#x003D;1.103, 95&#x0025;CI: 1.05-1.16, p&#x003C;0.001). For vaginal deliveries, male babies also had the higher rate of operative intervention (vacuum and forceps), with a rate of (1.9&#x0025; <italic>vs</italic> 1.4&#x0025; of vaginal deliveries, OR&#x003D;1.4, 95&#x0025; CI: 1.1 to 1.7, p&#x003C;0.005).</p>
+<p>For the subgroup of primigravid delivered at term without planned CS (<xref ref-type="table" rid="t0002">Table 2</xref>), again the male babies had associated with cesarean delivery in comparison to female babies (23.9&#x0025;, 20&#x0025;, OR&#x003D;1.25, 95&#x0025;CI:1.13-1.39, p&#x003C;0.005).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Data for Primigravid term patients not planned for CS</title></caption>
+<table>
+<thead>
+<tr>
+<th colspan="2" align="center"></th>
+<th align="center"><bold>Males 4400:51.3&#x0025;</bold></th>
+<th align="center"><bold>Females 4171:48.7&#x0025;</bold></th>
+<th align="center"><bold>P value</bold></th>
+<th align="center"><bold>M:F ratio</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="4" align="center"><bold>MOD</bold></td>
+<td align="center"><bold>Vaginal delivery</bold></td>
+<td align="center">3350 (76.1&#x0025;)</td>
+<td align="center">3335 (80&#x0025;)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center"><bold>Smooth</bold></td>
+<td align="center">3201 (95.6&#x0025;)</td>
+<td align="center">3233 (96.9&#x0025;)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center"><bold>Instrumental</bold></td>
+<td align="center">149 (4.4&#x0025;)</td>
+<td align="center">102 (3.1&#x0025;)</td>
+<td align="center">&#x003C;0.001</td>
+<td align="center">1.48</td>
+</tr>
+<tr>
+<td align="center"><bold>Emergency CS</bold></td>
+<td align="center">1050 (23.9&#x0025;)</td>
+<td align="center">836 (20&#x0025;)</td>
+<td align="center">&#x003C;0.005</td>
+<td align="center">1.25</td>
+</tr>
+<tr>
+<td align="center">Mean Birth weight</td>
+<td align="center">3301 &#x00B1; 500 g</td>
+<td align="center">3205 &#x00B1; 477 g</td>
+<td align="center">&#x003C;0.001</td>
+<td align="center">-</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>M male, F female, GA gestational age, CS Cesarean section, MOD Mode of delivery</p>
+<p>A significant association with instrumental delivery was observed too, (4.4&#x0025; of male vaginal deliveries) versus (3.1&#x0025; of female vaginal deliveries, OR&#x003D;1.48, 95&#x0025;CI: 1.14-1.9). All these associations persisted despite controlling for birth weight which was higher in males (3301g&#x00B1;500 g) than females (3205g&#x00B1;477g) p&#x003C;0.001.</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>In the literature, observations about the adverse effect of male fetus on the pregnancy and labor has been reported in many societies.(<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0008">8</xref>) Though the association is statistically well established, there is neither an accepted explanation for it, nor a clear evidence of its clinical relevance.</p>
+<p>Our study, conducted in, Libya, a developing country in North Africa, showed the same phenomenon of association of increased gestational diabetes (GDM), preeclampsia (PET) at advanced gestations, preterm labor, higher birth weight, increased cesarean and operative deliveries with male fetus.</p>
+<p>The relation between fetal gender, birth weight and GDM is a complicated issue with some debate in literature (<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>). Male gender is associated with increased rates of GDM and increased birth weights. GDM in turn, results in higher birth weight. Our results showed a higher difference between male birth weights and female birth weights in population with GDM than in normal population (mean difference in normal population 104g versus 428g in GDM population). We also found a general association between male-bearing and developing GDM, even after controlling for maternal age, another risk factor for the disease. Further investigations like stage of the disease and gestational age of onset are beyond the scope of this study.</p>
+<p>PET prevalence in preterm females and post term males was reported before (<xref ref-type="bibr" rid="cit0008">8</xref>) and a relation to differences in implantation among sexes was suggested as an explanation for such distribution (<xref ref-type="bibr" rid="cit0008">8</xref>). PET association with male-bearing primigravids was also reported in the literature. (<xref ref-type="bibr" rid="cit0014">14</xref>)</p>
+<p>Generally, males tended to be born before females. The less the gestational age, the more males get born than females. Preterm deliveries also occurred more in males (6.7&#x0025;) than females (5.5&#x0025;) p&#x003C;0.001, while post term deliveries was more frequent for females (4&#x0025;) than males (3.8&#x0025;) p&#x003C;0.005.</p>
+<p>Although it is known that preterm delivery is associated with low rather than high fetal weight (<xref ref-type="bibr" rid="cit0014">14</xref>). The difference is still significant after we controlled the gender ratio in preterm deliveries for birth weight.</p>
+<p>There is special interest in the association of male-bearing with increased rates of cesarean deliveries. Although some concluded that this was due to higher male neonatal birth weights that resulted in difficult labor (<xref ref-type="bibr" rid="cit0017">17</xref>), studies that controlled for this cofactor still got the significantly higher cesarean deliveries in male deliveries.(<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0011">11</xref>)</p>
+<p>In our study, after finding significant associations between operative deliveries (cesarean sections and instrumental deliveries) and male babies, we restudied the primigravid women with term deliveries that were not planned for elective cesarean separately. We corrected the results for birth weight to elect the influence of obstetric sequel and prelabor decisions on the mode of delivery. The results were still significant for the male gender and cesarean section association. The high association with operative vaginal deliveries also refers to more &#x201C;male&#x201D; difficult labor or that more male-bearing women should have been delivered cesarean sections.</p>
+<p>Our results, added to published material, suggest that this phenomenon is not dependent on race, ethnicity or environmental conditions, and seems to be biological in origin.</p>
+<p>Until now, the physiological bases of these phenomena remain obscure (<xref ref-type="bibr" rid="cit0011">11</xref>), and scanty documented work to understand the responsible etiology is available. Adverse effect of male fetus has been reported even in heterosexual twins (<xref ref-type="bibr" rid="cit0016">16</xref>). Nevertheless, few theories were introduced relating these differences to different patterns of fetal development among sexes, higher male fetus metabolic rate, endocrine factors, immunological reactions, longer male umbilical cord (with its sequels) and higher males birth weights (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>The well-established statistical data should not be translated into any kind of clinical guidelines, until further research finds if gender-based decisions would improve the outcomes or not.</p>
+<p>The study&#x2019;s drawback is the limitation of available details as some useful information like abortion rates, hyperemesis and other gestational complications incidences, labor progress details, indications for operative interventions, neonatal biometry (head and abdominal circumferences). Apgar score, early neonatal death (and hence perinatal mortality rate) and admission to nursery details were also unavailable.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>We confidently report that the male fetus is an independent adverse factor for the pregnancy outcomes; namely maternal gestational diabetes, after term preeclampsia, preeclampsia in primigravids, preterm deliveries, cesarean sections and instrumental deliveries in Libyan population. Further work is recommended to implement this knowledge into clinical practice.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hall</surname> <given-names>MH</given-names></string-name>, <string-name><surname>Carr-Hill</surname> <given-names>R</given-names></string-name></person-group>. <article-title>The impact of sex ratio on onset and management of labor</article-title>. <source>Br Med J (Clin Res Ed)</source> <year>1982</year>;<volume>285</volume>(<issue>6354</issue>):<fpage>1577</fpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eyal</surname> <given-names>Sheiner</given-names></string-name></person-group>. <article-title>The relationship between fetal gender and pregnancy outcome</article-title>. <source>Arch Gynecol Obstet</source> <year>2007</year>; <volume>275</volume>(<issue>5</issue>):<fpage>317</fpage>-<lpage>319</lpage></mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Melike</surname> <given-names>Do&#x011F;anay</given-names></string-name>, <string-name><surname>Oktay</surname> <given-names>Kaymak</given-names></string-name>, <string-name><surname>Emre</surname> <given-names>Okyay</given-names></string-name> <etal>et al</etal></person-group>. <article-title>The Effect of Gender on Cesarean Rate and Birth Weight in Cases Without Risk Factors</article-title>. <source>Perinatal Journal</source> <year>2008</year>; <volume>16</volume>(<issue>2</issue>):<fpage>62</fpage> &#x2013; <lpage>66</lpage></mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Di Renzo</surname> <given-names>GC</given-names></string-name>, <string-name><surname>Rosati</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sarti</surname> <given-names>RD</given-names></string-name>, <string-name><surname>Cruciani</surname> <given-names>L</given-names></string-name> and <string-name><surname>Cutuli</surname> <given-names>AM</given-names></string-name></person-group>. <article-title>Does fetal sex affect pregnancy outcome?</article-title> <source>Gend Med</source>. <year>2007</year>;<volume>4</volume>(<issue>1</issue>):<fpage>19</fpage>-<lpage>30.5</lpage></mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lieberman</surname> <given-names>E</given-names></string-name>, <string-name><surname>Lang</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Cohen</surname> <given-names>AP</given-names></string-name>, <string-name><surname>Frigoletto</surname> <given-names>FD</given-names> <suffix>Jr</suffix></string-name>, <string-name><surname>Acker</surname> <given-names>D</given-names></string-name> and <string-name><surname>Rao</surname> <given-names>R</given-names></string-name></person-group>. <article-title>The association of fetal sex with the rate of cesarean section</article-title>. <source>Am J Obstet Gynecol</source>. <year>1997</year>;<volume>176</volume>(<issue>3</issue>):<fpage>667</fpage>-<lpage>71</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eogan</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Geary</surname> <given-names>MP</given-names></string-name>, <string-name><surname>O&#x0027;Connell</surname> <given-names>MP</given-names></string-name> and <string-name><surname>Keane</surname> <given-names>DP</given-names></string-name></person-group>. <article-title>Effect of fetal sex on labour and delivery: Restrospective review</article-title>. <source>BMJ</source> <year>2003</year>;<volume>326</volume>:<fpage>137</fpage></mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Aibar</surname> <given-names>Laura</given-names></string-name>, <string-name><surname>Puertas</surname> <given-names>Alberto</given-names></string-name>, <string-name><surname>Valverde</surname> <given-names>Mercedes</given-names></string-name>, <string-name><surname>Carrillo</surname> <given-names>M. Paz</given-names></string-name>, <string-name><surname>Montoya</surname> <given-names>Francisco</given-names></string-name></person-group>. <article-title>Fetal sex and perinatal outcomes</article-title>. <source>J Perinat Med</source>. <year>2012</year>;<volume>40</volume>(<issue>3</issue>):<fpage>271</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lars</surname> <given-names>J. Vatten</given-names></string-name> and <string-name><surname>Rolv</surname> <given-names>Skj&#x00E6;rven</given-names></string-name></person-group>. <article-title>Offspring sex and pregnancy outcome by length of gestation</article-title>. <source>Early Human Development</source> <year>2004</year>;<volume>76</volume>: <fpage>47</fpage> &#x2013; <lpage>54</lpage></mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Z.</given-names> <surname>Saadia</surname></string-name> and <string-name><given-names>R.</given-names> <surname>Farrukh</surname></string-name></person-group>: <article-title>Association Between Fetal Sex Ratio And Maternal Eclampsia - A Descriptive Study In Pakistani Population</article-title>. <source>The Internet Journal of Gynecology and Obstetrics</source>. <year>2009</year>; <comment>DOI</comment>: <pub-id pub-id-type="doi">10.5580/c36</pub-id></mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ingemarsson</surname> <given-names>I</given-names></string-name></person-group>. <article-title>Gender aspects of preterm birth</article-title>. <source>BJOG</source>. <year>2003</year>;<volume>110</volume> <supplement>Suppl 20</supplement>:<fpage>34</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Osborn A.C.</given-names> <surname>Viegas</surname></string-name>, <string-name><given-names>Pei Sue</given-names> <surname>Lee</surname></string-name>, <string-name><given-names>Keng Joo</given-names> <surname>Lim</surname></string-name> <etal>et al</etal></person-group>. <article-title>Male Fetuses Are Associated With Increased Risk for Cesarean Delivery in Malaysian Nulliparae</article-title>. <source>Medscape J Med</source>. <year>2008</year>;<volume>10</volume>(<issue>12</issue>):<fpage>276</fpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Knights</surname> <given-names>S</given-names></string-name>, <string-name><surname>Lucas</surname> <given-names>E</given-names></string-name>, <string-name><surname>Moses</surname> <given-names>R</given-names></string-name></person-group>: <article-title>Gestational diabetes alters the male bias for cesarian section (Letter)</article-title>. <source>Diabetes Care</source> <year>2000</year>;<volume>23</volume>:<fpage>425</fpage>&#x2013;<lpage>426</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>William</surname> <given-names>H. James</given-names></string-name></person-group>. <article-title>Gestational Diabetes, Birth Weight, Sex Ratio, and Cesarian Section</article-title>. <source>Diabetes Care</source> <year>2001</year>;<volume>24</volume>:<fpage>2018</fpage>-<lpage>2019</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Makhseed</surname> <given-names>M</given-names></string-name>, <string-name><surname>Musini</surname> <given-names>VM</given-names></string-name>, <string-name><surname>Ahmed</surname> <given-names>MA</given-names></string-name></person-group>. <article-title>Association of fetal gender with pregnancy induced hypertension and pre-eclampsia Int</article-title> <source>J Gynaecol Obstet</source>. <year>1998</year>;<volume>63</volume>(<issue>1</issue>):<fpage>55</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Severi</surname> <given-names>FM</given-names></string-name>, <string-name><surname>Bocchi</surname> <given-names>C</given-names></string-name>, <string-name><surname>Imperatore</surname> <given-names>A</given-names></string-name>, <string-name><surname>Boni</surname> <given-names>C</given-names></string-name>, <string-name><surname>Ferrata</surname> <given-names>C</given-names></string-name>, <string-name><surname>Florio</surname> <given-names>P</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Ultrasound estimated fetal weight slightly below the median is associated with increased risk of spontaneous preterm birth</article-title>. <source>Prenat Diagn</source>. <year>2012</year>;<volume>32</volume>(<issue>6</issue>):<fpage>588</fpage>-<lpage>91</lpage></mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Melamed</surname> <given-names>N</given-names></string-name>, <string-name><surname>Yogev</surname> <given-names>Y</given-names></string-name> and <string-name><surname>Glezerman</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Effect of Fetal Sex on Pregnancy Outcome in Twin Pregnancies</article-title>. <source>Obstet Gynecol</source>. <year>2009</year>;<volume>114</volume>(<issue>5</issue>):<fpage>1085</fpage>-<lpage>92</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Knights</surname> <given-names>S</given-names></string-name>, <string-name><surname>Lucas</surname> <given-names>E</given-names></string-name>, <string-name><surname>Moses</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Gestational diabetes alters the male bias for cesarean section</article-title>. <source>Diabetes Care</source>. <year>2000</year>;<volume>23</volume>(<issue>3</issue>):<fpage>425</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">7795-24732-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>ALT-C Proceedings Paper Template</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Towards a Framework for co-creating Open Scholarship</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Garnett</surname>
+<given-names initials="F.">Fred</given-names>
+</name>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ecclesfield</surname>
+<given-names initials="N.">Nigel</given-names>
+</name>
+<xref ref-type="corresp" rid="an0002"/>
+</contrib>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">London Knowledge Lab, London WC1N 3QS, <email>fred.garnett@gmail.com</email></corresp>
+<corresp id="an0002">LSIS, Coventry, CV1 2TE, <email>Nigel.Ecclesfield@lsis.org.uk</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><italic>A recent edition of ALT-J made a call for papers that looked at &#x2018;theoretical approaches in digitally-mediated environments.&#x2019; A key part of this call was to use the Boyer Model of Scholarship as a frame of reference. The authors felt that there were limitations to this model which could be addressed in light of the recent moves to develop Open Scholarship (Anderson 2009)</italic>.</p>
+<p><italic>Our concern with Boyer is that he suggests a separation between researchers, who &#x2018;build new knowledge through traditional research&#x2019; and teachers who &#x2018;study teaching models and practices to achieve optimal learning.&#x2019; Boyer identifies four &#x2018;Types&#x2019; of Scholarship, those of Discovery, Integration, Application and Teaching (DIAT), but places the responsibility for &#x2018;creative work in established field,&#x2019; with the traditional researcher role (Discovery). Furthermore this model implies a linear flow concerning how new knowledge becomes a part of teaching, implying that the teaching is mostly instructional, with a limited view of how new and emerging pedagogies might be utilised</italic>.</p>
+<p><italic>The Learner-Generated Contexts Research Group has been concerned to develop a co-creation approach to learning and find this separation curious. We argue that using the PAH Continuum (Luckin et al 2010) enables more flexible approaches, through a mix of pedagogy, andragogy and heutagogy, allowing for a wide range of technology uses, which also changes the relationship to research</italic>.</p>
+<p><italic>We look at how we might both apply a co-creation approach to Boyer&#x2019;s model, inspired by the Open Scholar movement, and also make DIAT more iterative and less discrete. Consequently we have both extended Boyer&#x2019;s DIAT system to include Co-creating as an additional type and changed some &#x2018;measures of performance&#x2019; to enable an iterative process of scholarship to emerge which also involves learners. We also examine how network effects (Haythornthwaite 2009) &#x2018;enable generative network effects to occur&#x2019; on scholarship and how applying Epistemic Cognition (Avramides 2007) to evolving subject frameworks might enable the co-creation of research agendas</italic>.</p>
+<p><italic>The Co-creation Model of Open Scholarship is presented in a table designed to simulate debate on this subject</italic>.</p>
+</abstract>
+<counts>
+<fig-count count="6"/>
+<table-count count="2"/>
+<ref-count count="26"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>A recent edition of ALT-J made a call for papers that looked at &#x2018;theoretical approaches in digitally mediated environments&#x2019;. A key part of this call was to use the Boyer Model of Scholarship as a frame of reference to base such new theoretical approaches upon. The authors felt that there were limitations to this, perfectly valid, model which could be addressed in light of the recent moves to develop a model of Open Scholarship (Anderson <xref ref-type="bibr" rid="cit0001">2009</xref>), and other theories reflecting the &#x2018;networked age&#x2019;, such as Haythornthwaite in New Forms of Doctorate (2009) and our own Open Context Model of Learning and the PAH Continuum (Luckin <italic>et al</italic>, <xref ref-type="bibr" rid="cit0019">2010</xref>).</p>
+<p>Our concern with Boyer&#x2019;s Model lies in the fact that it suggested a separation between researchers, who &#x2018;build new knowledge through traditional research&#x2019; and teachers who &#x2018;study teaching models and practices to achieve optimal learning.&#x2019; Boyer usefully identifies four &#x2018;Types of Scholarship&#x2019; those of Discovery, Integration, Application and Teaching (DIAT), but arrogated the responsibility for &#x2018;creative work in established fields&#x2019; solely to Discovery scholarship (the &#x2018;traditional researcher role&#x2019;). Furthermore this model also implies a linear flow concerning how new knowledge becomes a part of teaching, which suggests that the type of teaching that results is more instructional. In our opinion this reveals a perhaps limited view of how pedagogies, both existing and emerging, might be deployed by an experienced teacher.</p>
+<p>The Learner-Generated Contexts Research Group has been concerned to develop a co-creation approach to learning and consequently find this separation curious. We would argue that using the PAH Continuum, in ways described by such as Cochrane (<xref ref-type="bibr" rid="cit0004">2010</xref>), enables more flexible approaches to learning and teaching by using a mix of pedagogy, andragogy and heutagogy (which also allows for a wide range of technology uses). This also changes teacher&#x2019;s relationship to &#x2018;research&#x2019; through the development of &#x2018;epistemic cognition&#x2019; in the learner (Avramides <xref ref-type="bibr" rid="cit0002">2007</xref>), or action research strategies (Cochrane <xref ref-type="bibr" rid="cit0004">2010</xref>)</p>
+<p>So, in part inspired by the Open Scholar movement, we shall look at how we might both;</p>
+<p>a) apply a co-creation of learning approach to Boyer&#x2019;s model,</p>
+<p>b) make the four stage process more iterative and less discrete.</p>
+<p>In so doing we will propose a framework for the &#x2018;Co-creation of Open Scholarship&#x2019; as a way of taking forward the strengths of each of the models under review as we perceive them in 2011. We will do this by examining each &#x2018;type of scholarship&#x2019; in Boyer&#x0027;s DIAT model through reviewing the descriptors in detail before adding an additional type that we will propose call &#x2018;co-creating&#x2019;</p>
+<p>We hope therefore in this paper to re-examine the notion of scholarship in the age of social media, update our view of learning theory in light of the developments of learning technology and deepen our views of the notion of co-creation in learning and research in the emerging &#x2018;networked society.</p>
+</sec>
+<sec id="s0002">
+<title>Background</title>
+<p>Marta Nibert (<xref ref-type="bibr" rid="cit0022">2001</xref>) in her analysis of Boyer&#x2019;s modelling of the professional role of the academic within American &#x2018;college faculty&#x2019;, in their terms specifically the &#x2018;professoriate&#x2019;, explains that for both her and Boyer the concern is with defining &#x2018;scholarly pursuits&#x2019; with a &#x2018;balanced focus on all forms of scholarship necessary to meet the demands of the <italic>information age&#x2019;.</italic> The beauty of Boyer&#x2019;s model is indeed this clarity; its limitations are that it perfectly describes a situation that had validity over a decade ago, since when we have had thorough-going changes, often in response to the aforementioned &#x2018;demands of the information age.&#x2019; These are mostly around notions relating to the various concepts of &#x2018;Open,&#x2019; ideas that weren&#x2019;t available to Boyer and Nibert. However Boyer&#x2019;s use of a clear structure of &#x2018;types&#x2019; of scholarship, and the use of descriptors to define the related actions of professionals, enables the kind of discussion and review we are undertaking here.</p>
+<p>I am calling this the DIAT structure;</p>
+<p><bold>D</bold>iscovery; the traditional researcher role,</p>
+<p><bold>I</bold>ntegration; focusing on making connections across disciplines,</p>
+<p><bold>A</bold>pplication; focusing on using research findings and innovations to remedy societal problems,</p>
+<p><bold>T</bold>eaching; which Boyer considers a central element of scholarship</p>
+<p>This provides a useful framework from which to review scholarship in the more &#x2018;Open&#x2019; era of 2011. The DIAT model offers clear descriptors within each type of Scholarship and also defines what constitutes a scholarly career whilst attempting to create some balance of recognition across the phases of scholarship described.</p>
+<p>See <xref ref-type="table" rid="t0001">Table 1</xref> for a full description of each of these types of scholarship.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Boyer Model of Scholarship</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"><bold>Type of Scholarship</bold></th>
+<th align="center"><bold>Purpose</bold></th>
+<th align="center"><bold>Measures of Performance</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><bold>Discovery</bold></td>
+<td align="left">Build new knowledge through traditional research.</td>
+<td align="left">Publishing in peer-reviewed forums</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Producing and/or performing creative work within established field</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Creating infrastructure for future studies</td>
+</tr>
+<tr>
+<td align="left"><bold>Integration</bold></td>
+<td align="left">Interpret the use of knowledge across disciplines.</td>
+<td align="left">Preparing a comprehensive literature review</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Writing a textbook for use in multiple disciplines</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Collaborating with colleagues to design and deliver a core course</td>
+</tr>
+<tr>
+<td align="left"><bold>Application</bold></td>
+<td align="left">Aid society and professions in addressing problems.</td>
+<td align="left">Serving industry or government as an external consultant</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Assuming leadership roles in professional organizations</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Advising student leaders, thereby fostering their professional growth</td>
+</tr>
+<tr>
+<td align="left"><bold>Teaching</bold></td>
+<td align="left">Study teaching models and practices to achieve optimal learning.</td>
+<td align="left">Advancing learning theory through classroom research</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Developing and testing instructional materials</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Mentoring graduate students</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Designing and implementing a program-level assessment system</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0003">
+<title>Open Scholarship in a Network Society</title>
+<p>Terry Anderson&#x2019;s discussion of Open Scholarship was given as a keynote talk at the ALT-C Conference (2009) as part of a broader discussion of trends in learning and technology practices in the 21<sup>st</sup> Century. He talks of moving from Communities of Practice to Networks of Practice, arguing that &#x2018;we are all in the change business,&#x2019; capturing the sense of flux that we are now trying to analyse here. Caroline Haythornthwaite in New Forms of Doctorate (2009) also discusses the impact of network effects on learning and scholarship. Building on the Taxonomy of the Many (Dron &#x0026; Anderson <xref ref-type="bibr" rid="cit0010">2008</xref>) Anderson looks at how learning is moving from the group to the collective challenging Boyer&#x2019;s institution-centric approach. Anderson argues for a move to being an Open Scholar arguing that quality scholarship &#x2018;is peer and public reviewed, accessible, persistent, syndicated, commented and transparent&#x2019; picking up on how the network effects of learning are being impacted upon by a range of social media, both generic and also dedicated to scholarly practice. Anderson additionally sees a key function of Open Scholarship as being &#x2018;empowering learners as future teachers.&#x2019; Haythornthwaite amplifies this by defining &#x2018;learning is a relation that connects people,&#x2019; emphasising the relational and networked qualities of learning.</p>
+<p>Anderson is focusing on the affordances of learning in the emerging world of Open Learning and examining its possibilities, whereas Boyer is looking at how professional scholarship can be embedded institutionally, whilst broadening its value by re-asserting the value of teaching, for example. Haythornthwaite (<xref ref-type="bibr" rid="cit0015">2009</xref>) looks more deeply and precisely at the effects that a range of networks are having educationally and sees the future as being characterised by ubiquitous learning in society. So we have three approaches respectively focusing on institutions and professionalism, open learning and social media, and ubiquitous learning and network effects.</p>
+<p>Boyer is concerned to clarify the current role of professional scholarship within institutions whilst Anderson is arguing from a scholarly perspective for a move to a deeper view of networks as collectives, occurring simultaneously within and outside institutions. Haythornthwaite takes the rise of networks as a given and discusses learning in the &#x2018;networked age.&#x2019; Indeed she prefers to see learning as an epi-phenomenon of networks, with technology as a critical enabler of this or, as she puts it, &#x2018;technology is a mediator for network relations including the vital relation of learning&#x2019; in a networked society. She sees learning as a networked relation comprised of learning relations, production, outcomes and spaces in an emerging participatory culture (<italic>pace</italic> Jenkins <xref ref-type="bibr" rid="cit0016">2006</xref>).</p>
+<p>Indeed Haythornthwaite sees &#x2018;contributory, open and participatory practices&#x2019; as signifying trends in learning which signify the &#x2018;emergent work&#x2019; that &#x2018;teachers, learners, educators and researchers&#x2019; should currently be engaging in. She draws her work together more coherently, as a summative social vision of future learning in a networked society, than Anderson. However Anderson is more discursive in his observations on open scholarship flagging a range of emergent practices which an Open Scholar might respond to, into which he adds Personal Learning Environments and social learning, amongst many others. He quotes Gideon Burton &#x2018;the Open Scholar is someone who makes their intellectual projects and processes digitally visible and who invites and encourages ongoing criticism of their work and secondary uses of any or all parts of it - at any stage of its development&#x2019;</p>
+<p>For Anderson, being Open Scholar represents a new type of education work which maximizes: Social learning, Media richness, Participatory and connectivist pedagogies, Ubiquity and persistence, Open data collection and research processes, and Creating connections.</p>
+<p>However for Anderson the <italic>sine qua non</italic> of this process is the production of Open Education Resources, which is perhaps both a little reductive and limiting on how we might usefully characterise being an Open Scholar.</p>
+<p>As &#x2018;change agents for the future&#x2019; Open Scholars are both &#x2018;empowering learners as future teachers,&#x2019; and also inducting their charges into being Open Students, which we read as the inter-generational work of developing co-creative practices in learning.</p>
+<p>So Anderson&#x2019;s work is concerned to identify a range of cutting-edge scholarly practices without fully detailing how they might be embedded within the institution, but perhaps with more of an emphasis on Gideon Burton&#x0027;s notion of their &#x2018;ethical value.&#x2019; Haythornthwaite, however is concerned to identify the emerging affordances of a range of networks and how that might affect ubiquitous learning within society. Boyer however is interested in the professional role of the researcher within an institutionalized &#x2018;professoriat&#x2019;. My interest is in how we might synthesis these approaches, starting with the PAH Continuum as a model of co-creation that might prove useful.</p>
+<sec id="s0003-0001">
+<title>PAH Continuum</title>
+<p>The Pedagogy, Andragogy, Heutagogy Continuum is part of the Open Context Model of Learning (Luckin et al 2008) and like Anderson and Haythornthwaite, is cognisant of the affordances of new, networked, web 2.0 and later technologies for learning and is consequently designed to enable their emergence within the practices of teaching and learning</p>
+<p>We have argued in the Open Context Model of Learning that the PAH Continuum allows for a teaching and learning process to be developed which delivers good subject-based learning, the prime concern of educational policy-makers, whilst enabling collaborative learning strategies and creative forms of assessment to be deployed. Cochrane has demonstrated how this might be done using mobile technologies on the Product Design degree at Unitec, NZ (Cochrane <xref ref-type="bibr" rid="cit0004">2010</xref>) by incorporating it into the design of technology use, and into supporting the increasing self-management of learners. So we believe the PAH Continuum helps in incorporating open learning affordances and networked effects into institutional contexts, given appropriate institutional-readiness (Cochrane <xref ref-type="bibr" rid="cit0004">2010</xref>)</p>
+</sec>
+</sec>
+<sec id="s0004">
+<title>Developing Boyer&#x2019;s Types of Scholarship</title>
+<p>So let us look at how we might review Boyer&#x2019;s four types of scholarship in light of the approaches mentioned above, inspired variously by social media, digital tools, open learning and network effects.</p>
+<sec id="s0004-0001">
+<title>1. Discovery</title>
+<p>For Boyer this is the phase of scholarship where new knowledge is built through traditional research. Whilst this is a reasonable description of subject-based research where new knowledge about say plant cells can be discretely studied and identified, it is less relevant to learning/interdisciplinary research. What it clearly identifies is how new knowledge that will be used in subject-based teaching will be determined. So for the moment we will leave the descriptors relating to Discovery as one type of scholarship unchanged as that is not our immediate concern. However, we will review them at the end of the article as part of considering how we might develop scholarship as an ongoing iterative process, after examining the whole of Boyer&#x2019;s DIAT model; see <xref ref-type="fig" rid="f0001">Figure 1.1</xref>.</p>
+<fig id="f0001">
+<label>Figure 1.1</label>
+<caption><title>Discovery &#x2018;type&#x2019; of Boyer&#x2019;s Model of Scholarship</title></caption>
+<graphic xlink:href="7795-24732-1-LE_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0004-0002">
+<title>2. Integration</title>
+<p>The Integration phase of Scholarship in Boyer moves beyond the professional orientation of the traditional researcher, as described in the Discovery phase, to look at a narrowly defined notion of an &#x2018;interpretation of knowledge,&#x2019; including descriptors of practice and also with a focus on the production of learning materials. These are identified very practically, as literature reviews, textbook creation and course design, but somewhat traditionally. This ignores developments coming from the Learning Technology community over the past fifteen years as described by, for example, Conole (<xref ref-type="bibr" rid="cit0006">2010</xref>) and the newer affordances of social media and its network effects (Haythornthwaite <xref ref-type="bibr" rid="cit0015">2009</xref>). In our view, literature reviews themselves have also been supplemented by data mining techniques using a range of social media tools (Kelly 2011) A number of groups are also examining digital research practice in the age of social media and are producing fresh taxonomies in this field from the librarian&#x2019;s perspective (British Library 2011) More importantly the process of learning content production is being transformed rapidly, most notably by the Open Education (OER) and Open Courseware (OCW) movements, so much so that Anderson in particular sees this as a key descriptor of being an Open Scholar. Additionally we are seeing a number of syllabus-free approaches to learning, such as those proposed by Sugata Mitra (2009) and Ian Cunningham (<xref ref-type="bibr" rid="cit0007">2005</xref>), who separate learning content from learning process, something Cochrane has also developed using the PAH Continuum in course design (Cochrane <xref ref-type="bibr" rid="cit0004">2010</xref>).</p>
+<p>A more complex dimension is that of enabling &#x2018;network relations&#x2019; (Haythornthwaite) to &#x2018;emerge,&#x2019; which might mean allowing new social groupings to emerge around new contexts, as suggested in the Emergent Learning Model (Garnett 2009), or by enabling &#x2018;flocking&#x2019; (Dron &#x0026; Anderson <xref ref-type="bibr" rid="cit0010">2008</xref>). This suggests that we need an approach reflecting the divergent design of resources for appropriation and use in multiple contexts, rather than a convergent design process concerned with educational instruction within an institution. An integration phase of scholarship might be better served by a process of enabling knowledge to be opened out by networked effects and used in a more inter-disciplinary way in a range of contexts. So we suggest the set of descriptors as highlighted in <xref ref-type="fig" rid="f0002">Figure 1.2</xref> (changes highlighted in red).</p>
+<fig id="f0002">
+<label>Figure 1.2</label>
+<caption><title>Integration &#x2018;type&#x2019; of Boyer&#x2019;s Model of Scholarship (modified)</title></caption>
+<graphic xlink:href="7795-24732-1-LE_F0002.jpg"/>
+</fig>
+</sec>
+<sec id="s0004-0003">
+<title>3. Application</title>
+<p>In the &#x2018;Application&#x2019; type of scholarship Boyer&#x2019;s looks for the external validation of the scholar through the application of their knowledge in other communities. Whilst this is certainly a valuable social process, we would rather the research professional started with developing their professional communities of practice through a collaborative mentoring process, as described by Cochrane (<xref ref-type="bibr" rid="cit0004">2010</xref>) in his description of educational communities of practice (Wenger) as course teams. Whilst becoming sufficiently expert as professionals to be able to advise industry and government is clearly of value to the scholarly academic, and also to their host institution, a broader notion of public engagement should also be considered as we move to a more networked society, with more of a peer-to-peer focus (Shirkey 2008) and away from the more traditional notion of institution to institution linkages to promote the career of one individual. This is closer to what Dron and Anderson call the &#x2018;Taxonomy of the Many&#x2019; (2008) shifting the range and character of institutional linkages whilst adding in concerns with public engagement of HE Institutions as they evolve (NCCPE <xref ref-type="bibr" rid="cit0021">2009</xref>)</p>
+<p>The collaborative affordances of social media mean that possible new, networked effects (new partnerships, institutional models, new models of learning and teaching, new modes of innovation) need to be positively designed for institutionally, enabling what Ecclesfield (<xref ref-type="bibr" rid="cit0012">2008</xref>) calls &#x2018;adaptive institutions working across collaborative networks. So Boyer&#x0027;s institutional descriptors in &#x2018;Application&#x2019; need to be broadened beyond direct linkages just with industry and government, both of which are going through their own transformations anyway in the post web 2.0 world (Enterprise 2.0 and Gov 2.0). They need to be made adaptive, to be reflective of a broader range of stakeholder interests (as developed in the recent JISC Curriculum Development and Design initiatives <xref ref-type="bibr" rid="cit0018">2010</xref>) and also to incorporate community responsibilities and ethical approaches, like those defined by Michael Gurstein concerning Community Informatics (2007). See <xref ref-type="fig" rid="f0003">Figure 1.3</xref>;</p>
+<fig id="f0003">
+<label>Figure 1.3</label>
+<caption><title>Application &#x2018;type&#x2019; of Boyer&#x2019;s Model of Scholarship (modified)</title></caption>
+<graphic xlink:href="7795-24732-1-LE_F0003.jpg"/>
+</fig>
+</sec>
+<sec id="s0004-0004">
+<title>4. Teaching</title>
+<p>We feel that the existing descriptors in the Type &#x2018;Teaching&#x2019; most reveal how little Boyer&#x2019;s model reflects the range of transformations in scholarly practice effected by learning technologies and social media in recent years. This might best be exemplified in the five year-old self-organised TeachMeet programme (2006). Again, whilst this has the merit of clarity in how it describes teaching responsibilities, the descriptors have been overtaken by events. For a start it is now not unusual to link together the processes of learning and teaching, and not just in Vygostky-based constructivist approaches, so it is impossible to discuss this Type without incorporating a greater degree of issues concerning learning and the role of the student, thus capturing the more participative approaches to education that have been emerging in recent years (Conole <xref ref-type="bibr" rid="cit0006">2010</xref>, Cochrane <xref ref-type="bibr" rid="cit0004">2010</xref>, Anderson <xref ref-type="bibr" rid="cit0001">2009</xref>)</p>
+<p>In order to reflect this we have added the descriptor &#x2018;Teaching as a reflective and dialogic practice promoting learning&#x2019;, which also mirrors the work we have done on developing the PAH Continuum in the &#x2018;Craft of Teaching&#x2019; (Ecclesfield <xref ref-type="bibr" rid="cit0011">2010</xref>). This more dialogic approach to teaching and learning as practice means that the notion that a teacher would merely &#x2018;study&#x2019; a pre-defined approach to teaching in the classroom has been replaced by the potential for more andragogic, or negotiated, approaches to the process of learning. As Mitra (<xref ref-type="bibr" rid="cit0020">2010</xref>) has shown, resources can now be introduced from a range of contexts via the Internet so teachers need to be capable of &#x2018;brokering&#x2019; learning (Jennings <xref ref-type="bibr" rid="cit0017">2010</xref>) as resources can be introduced on the fly within the learning process by learners themselves. As Anderson indicates, learners now have personal learning networks extending beyond their immediate learning environment, so teaching needs to be capable of negotiating a range of learning contexts; see <xref ref-type="fig" rid="f0004">figure 1.4</xref>.</p>
+<fig id="f0004">
+<label>Figure 1.4</label>
+<caption><title>Teaching &#x2018;type&#x2019; of Boyer&#x2019;s Model of Scholarship (modified)</title></caption>
+<graphic xlink:href="7795-24732-1-LE_F0004.jpg"/>
+</fig>
+</sec>
+<sec id="s0004-0005">
+<title>5. Co-Creating</title>
+<p>Finally we look at the proposed additional &#x2018;type of Scholarship, that of co-creating. A key phrase in O&#x2019;Reilly&#x2019;s description of Web 2.0 (<xref ref-type="bibr" rid="cit0023">2005</xref>) is that it is in &#x2018;permanent beta&#x2019; which might be highlighted as a factor in why some teachers resist new approaches to teaching, but which has transformed the way we now view a range of processes. We would argue that we are now in a world in which knowledge creation itself is in permanent beta, what Weinberger describes as Everything is Miscellaneous (2008), or the &#x2018;post-digital disorder.&#x2019; Consequently the notion of a linear process of knowledge creation with knowledge discovery as the role of researcher and knowledge transmission as the role of the teacher, as separate scholarly practices, has been replaced by a more fluid and dynamic process which we are only just beginning to understand. The emerging knowledge networks are no longer something about which we receive information from researchers, they are processes in which practitioners participate, and we need to design scholarship practices that reflect this.</p>
+<p>The dynamic outline of Open Scholarship that Anderson has presented (2009) provides an insight into the ethical issues in developing this approach, whilst also indicating the ongoing range of initiatives in development that support an Open Scholarship approach, which will need to be adapted to as their mature and prove their scholarly value. Haythornthwaite&#x2019;s more synthetic vision of scholarly practice anticipates some of the cultural shifts that might change that practice in more participatory, networked societies.</p>
+<p>We see these as differing ways of addressing the positive aspects of the emerging &#x2018;permanent beta&#x2019; world of knowledge resources and knowledge creation, but what we are trying to do here is to evolve the traditional notions of scholarship in light of these emerging theories of teaching and learning, post web 2.0, and integrate the worlds of scholarship, along with teaching and learning to reflect the changing qualities of knowledge in a networked world where the ubiquity of social media is a quality that also challenges our traditional notions of academic institutions. We think the essence of this lies in the notion of co-creating learning and so we have added this as an additional type of Scholarship, namely &#x2018;Co-creating.&#x2019;</p>
+<p>We see the dimensions of this new view of scholarship emerging from the process of engaging in collaborative peer-to-peer networks, which would also practice inter-disciplinary approaches, which might also be disruptive of existing subject disciplines. This disruptive quality is what we describe as heutagogy and we have indicated how that can deployed in the learning and teaching process in the PAH Continuum (Luckin et at <xref ref-type="bibr" rid="cit0019">2010</xref>). The PAH Continuum is a framework of teaching and learning that allows for epistemic cognition to emerge by co-created learning, and it is through epistemic cognition that new knowledge can be forged (Avramides <xref ref-type="bibr" rid="cit0002">2007</xref>), see <xref ref-type="fig" rid="f0005">Figure 1.5</xref>.</p>
+<fig id="f0005">
+<label>Figure 1.5</label>
+<caption><title>Co-creating &#x2018;type&#x2019; Scholarship (proposed)</title></caption>
+<graphic xlink:href="7795-24732-1-LE_F0005.jpg"/>
+</fig>
+</sec>
+</sec>
+<sec id="s0005">
+<title>Reviewing Discovery</title>
+<p>The discussion of the co-creation of open scholarship presented here, where we have also presented a deeper notion of the role of the co-creation of learning along with the learner, or the Open Student as Anderson puts it, also enables us to incorporate epistemic cognition into the learning process. However the inclusion of epistemic cognition also changes the description of Discovery as a type of scholarship as epistemic cognition, within the co-creation process described in the PAH Continuum, is capable of stimulating research agendas <italic>within</italic> the learning process. In which case we might wish to redefine Discovery as the &#x2018;co-creation of research agenda.&#x2019; so that Discovery as a type of scholarship might be better described as in <xref ref-type="fig" rid="f0006">Figure 1.6</xref>;</p>
+<fig id="f0006">
+<label>Figure 1.6</label>
+<caption><title>Discovery &#x2018;type&#x2019; Scholarship (proposed)</title></caption>
+<graphic xlink:href="7795-24732-1-LE_F0006.jpg"/>
+</fig>
+</sec>
+<sec id="s0006">
+<title>Conclusion</title>
+<p>So through examining Boyer&#x2019;s traditional approach to scholarship and by contrasting it to a range of emerging practices, admittedly driven by new web and social technologies and the early responses of Anderson in his reflections on Open Scholarship, and Haythornthwaite in her reflections on networked societies, we believe that we can outline a framework in which a co-creation model of scholarship can be developed and recognized professionally. What is presented here is merely a proposed outline, which we hope will be discussed, torn apart and further developed. For now here is our proposition of what a co-creation model of Open Scholarship (<xref ref-type="table" rid="t0002">Table 2</xref>) might look like in light of the above discussion;</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Co-creation Model of Open Scholarship</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"><bold>Type of Scholarship</bold></th>
+<th align="center"><bold>Purpose</bold></th>
+<th align="center"><bold>Measures of Performance</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="4" align="left"><bold>Discovery</bold></td>
+<td rowspan="4" align="left">Aggregate new forms of knowledge through the co-creation of research agendas.</td>
+<td align="left">Performing creative work in education</td>
+</tr>
+<tr>
+<td align="left">Identifying useful domains for research</td>
+</tr>
+<tr>
+<td align="left">Publishing collaboratively in peer- edited fora</td>
+</tr>
+<tr>
+<td align="left">Dynamically supporting new infrastructures for learning</td>
+</tr>
+<tr>
+<td rowspan="3" align="left"><bold>Integration</bold></td>
+<td align="left">Enable the use</td>
+<td align="left">Preparing comprehensive literature reviews Undertaking data mining analysis</td>
+</tr>
+<tr>
+<td rowspan="2" align="left">knowledge across disciplines.</td>
+<td align="left">Producing Open Education Resources (OER) &#x0026; Content Creation Tools</td>
+</tr>
+<tr>
+<td align="left">Enabling generative network effects to occur</td>
+</tr>
+<tr>
+<td rowspan="6" align="left"><bold>Application</bold></td>
+<td rowspan="6" align="left">Aid society and professions in addressing problems through serving community and public needs and purposes</td>
+<td align="left">Mentoring colleagues collaboratively</td>
+</tr>
+<tr>
+<td align="left">Serving industry or government as an external consultant</td>
+</tr>
+<tr>
+<td align="left">Assuming leadership roles in professional organizations</td>
+</tr>
+<tr>
+<td align="left">Empowering learners through co-creation to become future scholars</td>
+</tr>
+<tr>
+<td align="left">Working with community groups and on public engagement strategies</td>
+</tr>
+<tr>
+<td align="left">Using network effect to transform practice</td>
+</tr>
+<tr>
+<td rowspan="5" align="left"><bold>Teaching</bold></td>
+<td rowspan="5" align="left">Promote Teaching as a reflective and dialogic practice promoting learning</td>
+<td align="left">Advancing learning theory through contextual research and practice</td>
+</tr>
+<tr>
+<td align="left">Collaborating in the design and delivery of courses &#x0026; learning programmes</td>
+</tr>
+<tr>
+<td align="left">Brokering new learning processes</td>
+</tr>
+<tr>
+<td align="left">Developing Open Students</td>
+</tr>
+<tr>
+<td align="left">Designing and implementing responsive assessment systems</td>
+</tr>
+<tr>
+<td rowspan="4" align="left"><bold>Co-creating</bold></td>
+<td rowspan="4" align="left">Participating in the perpetual Beta of knowledge creation through the co-creation of learning</td>
+<td align="left">Engaging and collaborating in peer networks</td>
+</tr>
+<tr>
+<td align="left">Engaging in activity to develop, disrupt or join up established fields</td>
+</tr>
+<tr>
+<td align="left">Enabling Epistemic Cognition to be a part of evolving subject frameworks</td>
+</tr>
+<tr>
+<td align="left">Creating infrastructure for future learning and research</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0007">
+<title>Caveat</title>
+<p>We have not discussed many new pedagogies, such as Connectivism in this article, nor new approaches to scholarship, such as e-science or Technology-Enhanced Research. This is not because we think they have nothing useful to say: obviously they do. However, our starting point was to find a bridge between Boyer&#x0027;s Model of Scholarship and Open Scholarship whilst taking account of relevant work, concerning the co-creation of learning. This then lead to a broadening out of the debate and the references used such that this might appear as an overview of networked learning theories, which it is not. We view this as perhaps the start of process of discussion and would obviously welcome the views of for instance Siemens (<xref ref-type="bibr" rid="cit0024">2005</xref>) and Downes (<xref ref-type="bibr" rid="cit0008">2005</xref>) from both their Connectivist and E-learning 2.0 perspectives, amongst many others.</p>
+</sec>
+</body>
+<back>
+<ref-list id="reference">
+<title>References and Citations;</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Anderson</surname>, <given-names>T.</given-names></string-name></person-group> (<year>2009</year>) <article-title>&#x2018;In Dreams begin Responsibilities,&#x2019;</article-title> <source>Keynote ALT-C</source> <ext-link ext-link-type="uri" xlink:href="http://www.slideshare.net/terrya/terry-anderson-alt-c-final">http://www.slideshare.net/terrya/terry-anderson-alt-c-final</ext-link>, <comment>accessed June 13</comment>, <year>2011</year></mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Avramides</surname>, <given-names>K.</given-names></string-name> &#x0026; <string-name><surname>Luckin</surname>, <given-names>R.</given-names></string-name></person-group> (<year>2007</year>) <chapter-title>Towards the Design of A Representational Tool To Scaffold Students&#x0027; Epistemic Understanding of Psychology in Higher Education</chapter-title>. <source>Proceedings of the Workshop on AIED Applications for Ill-Defined Domains at the 13th International Conference on Artificial Intelligence in Education</source>. <publisher-loc>Los Angeles, CA</publisher-loc></mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Boyer</surname>, <given-names>E. L.</given-names></string-name></person-group> <year>1997</year>. <chapter-title>Scholarship reconsidered: Priorities of the professoriate</chapter-title>. <publisher-loc>San Francisco</publisher-loc>: <publisher-name>Jossey-Bas</publisher-name></mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cochrane</surname>, <given-names>Thomas D.</given-names></string-name></person-group> <year>2010</year>. <article-title>&#x0027;Exploring mobile learning success factors&#x0027;</article-title>, <source>ALT-J</source>, <volume>18</volume>: <issue>2</issue>, <fpage>133</fpage> &#x2014; <lpage>148</lpage></mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cochrane</surname>, <given-names>Thomas D.</given-names></string-name></person-group> <year>2010</year>. <article-title>&#x0027;Beyond the Yellow Brick Road: mobile Web 2.0 informing a new institutional e-learning strategy&#x0027;</article-title>, <source>Research in Learning Technology</source>, <volume>18</volume>: <issue>3</issue>, <fpage>221</fpage> &#x2014; <lpage>231</lpage></mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Conole</surname>, <given-names>Grainne</given-names></string-name> and <string-name><surname>Alevizou</surname>, <given-names>Panagiota</given-names></string-name></person-group> <year>2010</year>. <article-title>A literature review of the use of Web 2.0 tools in Higher Education</article-title>. <source>HEA Academy</source>, <publisher-loc>York, UK</publisher-loc></mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Cunningham</surname>, <given-names>I.</given-names></string-name></person-group> <year>2005</year>. <article-title>What is self-managed learning?</article-title> <comment><ext-link ext-link-type="uri" xlink:href="http://www.selfmanagedlearning.org/about-sml/what-is-self-managed-learning/">http://www.selfmanagedlearning.org/about-sml/what-is-self-managed-learning/</ext-link></comment>, <comment>accessed June 13, 2011</comment></mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Downes</surname>, <given-names>S.</given-names></string-name></person-group> <year>2005</year>. <article-title>E-learning 2.0</article-title>, <comment><ext-link ext-link-type="uri" xlink:href="http://www.downes.ca/post/31741">http://www.downes.ca/post/31741</ext-link></comment>, <comment>accessed June 13, 2011</comment></mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Dron</surname>, <given-names>J.</given-names></string-name> and <string-name><surname>Anderson</surname>, <given-names>T.</given-names></string-name></person-group> <year>2007</year>. <chapter-title>Collectives, Networks and Groups in Social Software for E- Learning</chapter-title>. In <person-group person-group-type="editor"><string-name><given-names>G.</given-names> <surname>Richards</surname></string-name></person-group> (Ed.), <source>Proceedings of World Conference on E-Learning in Corporate, Government, Healthcare, and Higher Education 2007 (pp. 2460-2467)</source>. <publisher-loc>Chesapeake, VA</publisher-loc>: <publisher-name>AACE</publisher-name></mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dron</surname>, <given-names>J.</given-names></string-name> and <string-name><surname>Anderson</surname>, <given-names>T.</given-names></string-name></person-group> <year>2008</year>. <article-title>How the crowd can teach</article-title>. In <person-group person-group-type="editor"><string-name><given-names>S.</given-names> <surname>Hatzipanagos</surname></string-name>, and <string-name><given-names>S.</given-names> <surname>Warburton</surname></string-name></person-group> (Eds), S. <source>Handbook of Research on Social Software and Developing Community Ontologies, PA, IGI Global</source></mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ecclesfield</surname>, <given-names>N.</given-names></string-name> and <string-name><surname>Garnett</surname> <given-names>F.</given-names></string-name></person-group>, <year>2010</year>, <article-title>The Open Context Model and the Craft of Teaching, iPED 2010</article-title>, <ext-link ext-link-type="uri" xlink:href="http://www.slideshare.net/fredgarnett/nefg-opencontextmodelcraftteachingoutlinev4">http://www.slideshare.net/fredgarnett/nefg-opencontextmodelcraftteachingoutlinev4</ext-link>, <comment>accessed June 13, 2010</comment></mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Garnett</surname>, <given-names>F.</given-names></string-name> and <string-name><surname>Ecclesfield</surname>, <given-names>N.</given-names></string-name></person-group> <year>2008</year>. <article-title>Developing an organisational architecture of participation, British Journal of Educational Technology</article-title>, <volume>39</volume>;<issue>3</issue>, <fpage>468</fpage>-<lpage>474</lpage></mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Garnett</surname>, <given-names>F.</given-names></string-name></person-group> <year>2010</year>, <article-title>Emergent Learning Model, Open University Talk</article-title>, <ext-link ext-link-type="uri" xlink:href="http://www.slideshare.net/fredgarnett/fg-ouemergenttable">http://www.slideshare.net/fredgarnett/fg-ouemergenttable</ext-link>, <comment>accessed June 13, 2011</comment></mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Gurstein</surname>, <given-names>M.</given-names></string-name></person-group> <chapter-title>What is Community Informatics (and Why Does It Matter)?</chapter-title>. <publisher-loc>Milan</publisher-loc>: <publisher-name>POLIMETRICA</publisher-name>, <year>2007</year></mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Haythornthwaite</surname>, <given-names>C.</given-names></string-name></person-group> <year>2009</year>. <publisher-name>New forms of doctorate, Leverhume Trust Public Lectures, Institute of Education</publisher-name>, <publisher-loc>London</publisher-loc>, <ext-link ext-link-type="uri" xlink:href="http://newdoctorates.blogspot.com/2009/10/leverhulme-trust-public-lectures.html">http://newdoctorates.blogspot.com/2009/10/leverhulme-trust-public-lectures.html</ext-link>, <comment>accessed June 13, 2011</comment></mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Jenkins</surname>, <given-names>H.</given-names></string-name></person-group> <year>2006</year>. <chapter-title>Convergence Culture: Where Old and New Media Collide</chapter-title>. <publisher-loc>New York</publisher-loc>: <publisher-name>New York University Press</publisher-name></mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jennings</surname>, <given-names>D.</given-names></string-name></person-group> <year>2010</year>, <article-title>How to create new contexts for your learning</article-title>, <ext-link ext-link-type="uri" xlink:href="http://alchemi.co.uk/archives/ele/fred&#x005F;garnett&#x005F;on.html">http://alchemi.co.uk/archives/ele/fred&#x005F;garnett&#x005F;on.html</ext-link>, <comment>accessed June 13, 2011</comment></mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="web"><collab>JISC, Curriculum Design &#x0026; Delivery Project</collab>, <year>2010</year>. <article-title>Listening, blog post</article-title> <comment><ext-link ext-link-type="uri" xlink:href="http://jisccdd.jiscinvolve.org/wp/tag/stakeholders/">http://jisccdd.jiscinvolve.org/wp/tag/stakeholders/</ext-link></comment>, <comment>accessed June 13</comment>, <year>2011</year></mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Luckin</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Clark</surname>, <given-names>W.</given-names></string-name>, <string-name><surname>Garnett</surname>, <given-names>F.</given-names></string-name>, <string-name><surname>Whitworth</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Akass</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Cook</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Day</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Ecclesfield</surname>, <given-names>N</given-names></string-name>., <string-name><surname>Hamilton</surname>, <given-names>T.</given-names></string-name> and <string-name><surname>Robertson</surname>, <given-names>J.</given-names></string-name></person-group> (<year>2010</year>) <article-title>Learner Generated Contexts: a framework to support the effective use of technology to support learning</article-title>. In <person-group person-group-type="editor"><string-name><surname>Lee</surname>, <given-names>M.J.W.</given-names></string-name>&#x0026; <string-name><surname>McLoughlin</surname>, <given-names>C.</given-names></string-name></person-group> (Eds.) <source>Web 2.0-based e-learning: applying social informatics for tertiary teaching</source>. <comment>PA, IGI Global</comment></mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mitra</surname>, <given-names>S.</given-names></string-name></person-group> <year>2010</year>. <article-title>The hole in the wall, self-organising systems in education, Keynote, ALT-C</article-title>, <ext-link ext-link-type="uri" xlink:href="http://repository.alt.ac.uk/855/1/ALTC&#x005F;2010&#x005F;keynote&#x005F;Sugata&#x005F;Mitra&#x005F;transcript.pdf">http://repository.alt.ac.uk/855/1/ALTC&#x005F;2010&#x005F;keynote&#x005F;Sugata&#x005F;Mitra&#x005F;transcript.pdf</ext-link>, <comment>accessed June 13, 2011</comment></mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="web"><collab>NCCPE</collab>, <year>2009</year>, <article-title>National Co-ordinating Centre for Public Engagement</article-title>, <comment><ext-link ext-link-type="uri" xlink:href="http://www.publicengagement.ac.uk/">http://www.publicengagement.ac.uk/</ext-link></comment>, <comment>accessed June 13</comment>, <year>2011</year></mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nibert</surname>, <given-names>M.</given-names></string-name></person-group> <year>2001</year>. <article-title>Boyer&#x2019;s Model of Scholarship</article-title>, <ext-link ext-link-type="uri" xlink:href="http://www.pcrest.com/PC/FGB/test/2&#x005F;5&#x005F;1.htm">http://www.pcrest.com/PC/FGB/test/2&#x005F;5&#x005F;1.htm</ext-link>, <comment>accessed June 13, 2011</comment></mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="web"><collab>O&#x2019;Reilly</collab> <year>2005</year>. <article-title>What is Web 2.0?</article-title>, <comment><ext-link ext-link-type="uri" xlink:href="http://oreilly.com/web2/archive/what-is-web-20.html">http://oreilly.com/web2/archive/what-is-web-20.html</ext-link></comment> <comment>accessed June 13, 2011</comment></mixed-citation></ref>
+<ref id="cit0024"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Siemens</surname>, <given-names>G.</given-names></string-name></person-group>, <year>2005</year>. <article-title>Connectivism: A learning theory for the digital age, International Journal of Instructional Technology and Distance Learning</article-title> <volume>2</volume> (<issue>10</issue>), <year>2005</year></mixed-citation></ref>
+<ref id="cit0025"><mixed-citation publication-type="web"><collab>Teachmeet</collab>, <year>2005</year>. <comment><ext-link ext-link-type="uri" xlink:href="http://teachmeet.pbworks.com/">http://teachmeet.pbworks.com/</ext-link></comment>, <comment>accessed June 13, 2011</comment></mixed-citation></ref>
+<ref id="cit0026"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Weinberger</surname>, <given-names>David.</given-names></string-name></person-group> <year>2008</year>. <chapter-title>Everything is miscellaneous: The power of the new digital disorder</chapter-title>. <publisher-loc>New York</publisher-loc>: <publisher-name>Holt</publisher-name></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

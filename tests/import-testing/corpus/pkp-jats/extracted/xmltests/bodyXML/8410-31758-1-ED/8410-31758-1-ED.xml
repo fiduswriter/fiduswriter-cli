@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">8410-31758-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>First Documented Case of a <italic>Staphylococcus lugdunensis</italic> Strain Carrying the <italic>mecA</italic> Gene in Northern Europe</article-title>
+<alt-title alt-title-type="running-title">Methicillin resistant Staphylococcus lugdunensis</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Starlander</surname>
+<given-names initials="G.">Gustaf</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001">&#x002A;</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wir&#x00E9;n</surname>
+<given-names initials="M.">Marcus</given-names>
+</name>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Melhus</surname>
+<given-names initials="A.">&#x00C5;sa</given-names>
+</name>
+</contrib>
+<aff id="aff0001">Department of Medical Sciences/Section of Clinical Bacteriology, Uppsala University, Sweden</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><label>&#x002A;</label>Corresponding author. Mailing address: Department of Clinical Microbiology, Uppsala University Hospital, S-751 85 Uppsala, Sweden. Phone# &#x002B;46 70 653 97 33. Fax# &#x002B;46 18 55 91 57. E-mail: <email>gustaf&#x005F;starlander@hotmail.com</email></corresp>
+<corresp id="an0002">There are no arrangements that could be considered to pose a conflict of interest.</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><italic>Staphylococcus lugdunensis</italic> is a clinically common wound pathogen belonging to coagulase-negative staphylococci. We herein report the first case of a <italic>S. lugdunensis</italic> isolate carrying the <italic>mecA</italic> gene in Northern Europe.</p>
+</abstract>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="17"/>
+<page-count count="6"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p><italic>Staphylococcus lugdunensis</italic> is a Gram-positive bacterium which was first described in 1988 by Freney <italic>et al</italic>. (<xref ref-type="bibr" rid="cit0001">1</xref>). It belongs to the coagulase-negative staphylococci (CoNS), but it is clinically more similar to <italic>Staphylococcus aureus</italic> due to its virulence and pathogenesis (<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0003">3</xref>). It is a common colonizer of the human skin (<xref ref-type="bibr" rid="cit0004">4</xref>), and it is the only pathogen in approximately 10&#x0025; of skin and soft tissue infections (<xref ref-type="bibr" rid="cit0005">5</xref>). Apart from these infections, it is reported to cause endocarditis with high mortality (<xref ref-type="bibr" rid="cit0003">3</xref>), osteomyelitis, peritonitis, infections associated with foreign bodies (<xref ref-type="bibr" rid="cit0006">6</xref>), and urinary tract infections. With proper identification methods, the incidence is 53/100,000 infections per year (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>The first case of a meticillin-resistant <italic>S. lugdunensis</italic> carrying the <italic>mecA</italic> gene was documented in 2003(<xref ref-type="bibr" rid="cit0007">7</xref>). Since then only a four additional cases have been reported on three different continents (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0008">8</xref>-<xref ref-type="bibr" rid="cit0010">10</xref>). Here we describe the first reported case of <italic>mecA</italic>-carrying <italic>S. lugdunensis</italic> in Northern Europe.</p>
+</sec>
+<sec id="s0002">
+<title>Case report</title>
+<p>A 93-year old man visited his general practitioner for a wound on his left calf that had not healed after 1.5 months of observation. He had not received any antibiotic treatment recently, and his contacts with health care were limited. When inspected, four grouped skin lesions were noticed on the left calf. They ranged from 5 to 15 mm in diameter, and the largest had a suppurative ulcer with a central necrosis. The largest wound was cultured and punch biopsies were taken. The PAD showed basal cell carcinoma and the cultures yielded growth of <italic>S</italic>. <italic>lugdunensis</italic> and group G streptococci. The basaliomas were removed surgically, and the wounds healed thereafter without any antibiotic treatment.</p>
+</sec>
+<sec id="s0003">
+<title>Bacterial findings</title>
+<p>The wound sample was inoculated onto blood and chocolate agar (Becton, Dickinson and Company, Sparks, MD, USA). The plates were incubated overnight at 37&#x00B0;C, and <italic>S. lugdunensis</italic> and group G streptococci were identified with conventional methods. Antibiotic susceptibility to isoxazolylpenicillin, cefoxitin, fusidic acid, clindamycin, erythromycin, and trimethoprim-sulfamethoxazole was determined for the <italic>S. lugdunensis</italic> strain by disk diffusion test, according to the recommendations of the Swedish Reference Group for Antibiotics (<ext-link ext-link-type="uri" xlink:href="http://www.srga.org">www.srga.org</ext-link>). The strain was resistant to cefoxitin (inhibition zone 20 mm) and isoxazolylpenicillin (inhibition zone 9 mm). It was susceptible to all other antibiotics tested.</p>
+<p>The <italic>mecA</italic> gene was detected with PCR (<xref ref-type="bibr" rid="cit0011">11</xref>), and the identity of the species was confirmed with 16S rDNA sequencing (<xref ref-type="bibr" rid="cit0012">12</xref>).</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p><italic>S. lugdunensis</italic> is not a rare finding in clinical samples, but it is often identified as a CoNS and not to the species level in clinical microbiology laboratories (<xref ref-type="bibr" rid="cit0002">2</xref>). Its pathogenic potential is thereby missed, which may lead to an unnecessary treatment delay.</p>
+<p><italic>S. lugdunensis</italic> is not only a clinically relevant pathogen with an ability to form biofilms, it has also as become a possible carrier of the <italic>mecA</italic> gene in recent years. Overall, this gene appears to be on the move. It has disseminated through multiple acquisitions by different clones of otherwise usually beta-lactam susceptible species, such as <italic>Staphylococcus saprophyticus</italic>, during the last decade (<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>). The methicillin-resistance may go unrecognized, since there are sometimes discrepancies between oxacillin and cefoxitin susceptibility among CoNS (<xref ref-type="bibr" rid="cit0015">15</xref>). In this case, there was resistance to both antibiotics, but the inhibition zone around the cefoxitin disc was much larger and could have been overlooked if the zone had not been measured. The resistance to beta-lactams in <italic>S. lugdunensis</italic> can, in addition, be mediated by changes in other PBPs (<xref ref-type="bibr" rid="cit0016">16</xref>).</p>
+<p>Patients with diabetes mellitus and implants appear to be at increased risk for infections with <italic>S. lugdunensis</italic> (<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>). Hitherto, no report has indicated that this bacterium is associated with basal cell carcinoma, but it seems reasonable to assume that the patient&#x2019;s skin lesions increased the risk of infection with typical wound pathogens. Since the patient had not been treated with antibiotics or been admitted to any hospital recently, the strain was probably community-acquired. It is, however, worrying, that it was found in a country with a relatively low selective pressure and with an isolation frequency of methicillin-resistant <italic>Staphylococcus aureus</italic> below 5&#x0025; (<xref ref-type="bibr" rid="cit0017">17</xref>).</p>
+<p>Although <italic>S. lugdunensis</italic> strains harbouring the <italic>mecA</italic> gene have been rare clinical findings, so far, staphylococcal clones with this type of resistance have become more frequent. An acceleration of this development would mean a loss of beta-lactams as first-line drugs for treatment of more severe skin and soft tissue infections in the future. With rapid and correct identification of methicillin-resistant CoNS with a higher pathogenic ability, such as <italic>S. lugdunensis</italic>, the awareness may increase among physicians resulting in adequate treatments and early infection control measures.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>Refences</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Freney</surname> <given-names>J</given-names></string-name>, <string-name><surname>Brun</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Bes</surname> <given-names>M</given-names></string-name>, <string-name><surname>Meugnier</surname> <given-names>H</given-names></string-name>, <string-name><surname>Grimont</surname> <given-names>F</given-names></string-name>, <string-name><surname>Grimont</surname> <given-names>PAD</given-names></string-name>, <string-name><surname>Nervi</surname> <given-names>C</given-names></string-name>, <string-name><surname>Fleurette</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Staphylococcus lugdunensis sp. nov. and Staphylococcus schleiferi sp. nov., Two Species from Human Clinical Specimens</article-title>. <source>Int J Syst Bacteriol</source> <year>1988</year>;<volume>38</volume>: <fpage>168</fpage>-<lpage>72</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>B&#x00F6;cher</surname> <given-names>S</given-names></string-name>, <string-name><surname>T&#x00F8;nning</surname> <given-names>B</given-names></string-name>, <string-name><surname>Skov</surname> <given-names>RL</given-names></string-name>, <string-name><surname>Prag</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Staphylococcus lugdunensis, a common cause of skin and soft tissue infections in the community</article-title>. <source>J Clin Microbiol</source> <year>2009</year>;<volume>47</volume>: <fpage>946</fpage>-<lpage>50</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Liu</surname> <given-names>PY</given-names></string-name>, <string-name><surname>Huang</surname> <given-names>YF</given-names></string-name>, <string-name><surname>Tang</surname> <given-names>CW</given-names></string-name>, <string-name><surname>Chen</surname> <given-names>YY</given-names></string-name>, <string-name><surname>Hsieh</surname> <given-names>KS</given-names></string-name>, <string-name><surname>Ger</surname> <given-names>LP</given-names></string-name>, <string-name><surname>Chen</surname> <given-names>YS</given-names></string-name>, <string-name><surname>Liu</surname> <given-names>YC</given-names></string-name></person-group>. <article-title>Staphylococcus lugdunensis infective endocarditis: a literature review and analysis of risk factors</article-title>. <source>J Microbiol Immunol Infect</source> <year>2010</year>;<volume>43</volume>: <fpage>478</fpage>-<lpage>84</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bieber</surname> <given-names>L</given-names></string-name>, <string-name><surname>Kahlmeter</surname> <given-names>G</given-names>.</string-name></person-group> <article-title>Staphylococcus lugdunensis in several niches of the normal skin flora</article-title>. <source>Clin Microbiol Infect</source> <year>2010</year>;<volume>16</volume>: <fpage>385</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sj&#x00F6;lund</surname> <given-names>M</given-names></string-name>, <string-name><surname>Kahlmeter</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Staphylococci in primary skin and soft tissue infections in a Swedish county</article-title>. <source>Scand J Infect Dis</source> <year>2008</year>;<volume>40</volume>: <fpage>894</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shah</surname> <given-names>NB</given-names></string-name>, <string-name><surname>Osmon</surname> <given-names>DR</given-names></string-name>, <string-name><surname>Fadel</surname> <given-names>H</given-names></string-name>, <string-name><surname>Patel</surname> <given-names>R</given-names></string-name>, <string-name><surname>Kohner</surname> <given-names>PC</given-names></string-name>, <string-name><surname>Steckelberg</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Marbry</surname> <given-names>T</given-names></string-name>, <string-name><surname>Berbari</surname> <given-names>EF</given-names></string-name></person-group>. <article-title>Laboratory and clinical characteristics of Staphylococcus lugdunensis prosthetic joint infections</article-title>. <source>J Clin Microbiol</source> <year>2010</year>;<volume>48</volume>: <fpage>1600</fpage>-<lpage>3</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tee</surname> <given-names>WS</given-names></string-name>, <string-name><surname>Soh</surname> <given-names>SY</given-names></string-name>, <string-name><surname>Lin</surname> <given-names>R</given-names></string-name>, <string-name><surname>Loo</surname> <given-names>LH</given-names></string-name></person-group>. <article-title>Staphylococcus lugdunensis carrying the mecA gene causes catheter-associated bloodstream infection in premature neonate</article-title>. <source>J Clin Microbiol</source> <year>2003</year>:<volume>41</volume>; <fpage>519</fpage>-<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kleiner</surname> <given-names>E</given-names></string-name>, <string-name><surname>Monk</surname> <given-names>AB</given-names></string-name>, <string-name><surname>Archer</surname> <given-names>GL</given-names></string-name>, <string-name><surname>Forbes</surname> <given-names>BA</given-names></string-name></person-group>. <article-title>Clinical significance of Staphylococcus lugdunensis isolated from routine cultures</article-title>. <source>Clin Infect Dis</source> <year>2010</year>;<volume>51</volume>: <fpage>801</fpage>-<lpage>3</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Spanu</surname> <given-names>T</given-names></string-name>, <string-name><surname>Rigante</surname> <given-names>D</given-names></string-name>, <string-name><surname>Tamburrini</surname> <given-names>G</given-names></string-name>, <string-name><surname>Fiori</surname> <given-names>B</given-names></string-name>, <string-name><surname>D&#x0027;Inzeo</surname> <given-names>T</given-names></string-name>, <string-name><surname>Posteraro</surname> <given-names>B</given-names></string-name>, <string-name><surname>Policicchio</surname> <given-names>D</given-names></string-name>, <string-name><surname>Sanguinetti</surname> <given-names>M</given-names></string-name>, <string-name><surname>Fadda</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Ventriculitis due to Staphylococcus lugdunensis: two case reports</article-title>. <source>J Med Case Reports</source> <year>2008</year>;<volume>2</volume>: <fpage>267</fpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tan</surname> <given-names>TY</given-names></string-name>, <string-name><surname>Ng</surname> <given-names>SY</given-names></string-name>, <string-name><surname>He</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Microbiological characteristics, presumptive identification, and antibiotic susceptibilities of Staphylococcus lugdunensis</article-title>. <source>J Clin Microbiol</source> <year>2008</year>;<volume>46</volume>: <fpage>2393</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Salisbury</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Sabatini</surname> <given-names>LM</given-names></string-name>, <string-name><surname>Spiegel</surname> <given-names>CA</given-names></string-name></person-group>. <article-title>Identification of methicillin-resistant staphylococci by multiplex polymerase chain reaction assay</article-title>. <source>Am J Clin Pathol</source> <year>1997</year>;<volume>107</volume>: <fpage>368</fpage>-<lpage>73</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Edwards</surname> <given-names>U</given-names></string-name>, <string-name><surname>Rogall</surname> <given-names>T</given-names></string-name>, <string-name><surname>Blocker</surname> <given-names>H</given-names></string-name>, <string-name><surname>Emde</surname> <given-names>M</given-names></string-name>, <string-name><surname>B&#x00F6;ttger</surname> <given-names>EC</given-names>.</string-name></person-group> <article-title>Isolation and direct complete nucleotide determination of entire genes. Characterization of a gene coding for 16S ribosomal RNA</article-title>. <source>Nucleic Acids Res</source> <year>1989</year>;<volume>17</volume>: <fpage>7843</fpage>-<lpage>53</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Higashide</surname> <given-names>M</given-names></string-name>, <string-name><surname>Kuroda</surname> <given-names>M</given-names></string-name>, <string-name><surname>Omura</surname> <given-names>CT</given-names></string-name>, <string-name><surname>Kumano</surname> <given-names>M</given-names></string-name>, <string-name><surname>Ohkawa</surname> <given-names>S</given-names></string-name>, <string-name><surname>Ichimura</surname> <given-names>S</given-names></string-name>, <string-name><surname>Ohta</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Methicillin-resistant Staphylococcus saprophyticus isolates carrying staphylococcal cassette chromosome mec have emerged in urogenital tract infections</article-title>. <source>Antimicrob Agents Chemother</source> <year>2008</year>;<volume>52</volume>: <fpage>2061</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>S&#x00F6;derquist</surname> <given-names>B</given-names></string-name>, <string-name><surname>Berglund</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Methicillin-resistant Staphylococcus saprophyticus in Sweden carries various types of staphylococcal cassette chromosome mec (SCCmec)</article-title>. <source>Clin Microbiol Infect</source>. <year>2009</year>;<volume>15</volume>: <fpage>1176</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hung</surname> <given-names>KH</given-names></string-name>, <string-name><surname>Yan</surname> <given-names>JJ</given-names></string-name>, <string-name><surname>Lu</surname> <given-names>YC</given-names></string-name>, <string-name><surname>Chen</surname> <given-names>HM</given-names></string-name>, <string-name><surname>Wu</surname> <given-names>JJ</given-names></string-name></person-group>. <article-title>Evaluation of discrepancies between oxacillin and cefoxitin susceptibility in coagulase-negative staphylococci</article-title>. <source>Eur J Clin Microbiol Infect Dis</source>. <year>2011</year>;<volume>30</volume>: <fpage>785</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kotsakis</surname> <given-names>SD</given-names></string-name>, <string-name><surname>Tzouvelekis</surname> <given-names>LS</given-names></string-name>, <string-name><surname>Zerva</surname> <given-names>L</given-names></string-name>, <string-name><surname>Liakopoulos</surname> <given-names>A</given-names></string-name>, <string-name><surname>Petinaki</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Staphylococcus lugdunensis strain with a modified PBP1A/1B expressing resistance to &#x03B2;-lactams</article-title>. <source>Eur J Clin Microbiol Infect Dis</source> <year>2011</year> (Epub ahead of print).</mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="web"><collab>European Antimicrobial Resistance Surveillance System</collab>. <source>Annual epidemiological report on communicable diseases in Europe - 2010</source>. Available at: <comment><ext-link ext-link-type="uri" xlink:href="http://www.ecdc.europa.eu/en/publications/Publications/Forms/ECDC&#x005F;DispForm.aspx?ID&#x003D;578">www.ecdc.europa.eu/en/publications/Publications/Forms/ECDC&#x005F;DispForm.aspx?ID&#x003D;578</ext-link> (accessed 1 june 2011)</comment>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

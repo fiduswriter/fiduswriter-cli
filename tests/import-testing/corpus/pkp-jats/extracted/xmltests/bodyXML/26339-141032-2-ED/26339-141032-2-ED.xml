@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">26339-141032-2-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Ischemic Stroke management in West Scotland: A Chart Review</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Verpillat</surname>
+<given-names initials="P.">Patrice</given-names>
+</name>
+<degrees>MD, MPH, PhD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Guilhaume-Goulant</surname>
+<given-names initials="C.">Chantal</given-names>
+</name>
+<degrees>PharmD, MSc</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dorey</surname>
+<given-names initials="J.">Julie</given-names>
+</name>
+<degrees>MSc</degrees>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dabbous</surname>
+<given-names initials="F.">Firas</given-names>
+</name>
+<degrees>MSc</degrees>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Aball&#x00E9;a</surname>
+<given-names initials="S.">Samuel</given-names>
+</name>
+<degrees>MSc</degrees>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>H. Lundbeck A/S, Issy Les Moulineaux, France</aff>
+<aff id="aff0002"><sup>2</sup>University of Lyon 1, Lyon, France</aff>
+<aff id="aff0003"><sup>3</sup>3 Creativ-Ceutical, Paris, France</aff>
+<aff id="aff0004"><sup>4</sup>University of Illinois at Chicago, Chicago, USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Julie Dorey, E-mail: <email>Jdo@creativ-ceutical.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background:</bold> Little information is available about the long term management of Ischemic stroke in West-Scotland. In this study we aim to describe the management of Ischemic Stroke (IS) at onset, admission and during follow-up among patients who survived an IS event.</p>
+<p><bold>Methods:</bold> General practitioners (n=20) were randomly selected to recruit IS patients between and extract data about patient characteristics, hospitalisations, discharge and ambulatory care from GPs databases, hospital letters and direct contact with patients and their relatives. Descriptive analyses were conducted.</p>
+<p><bold>Results:</bold> 101 patients were included with mean age of 65.6&#x00B1;13.4. About half of the patients contacted their contacted their GPs at the time of onset (45.4%). Cardiovascular history was prevalent in 29.7% and 14% of all cases were recurrences. 89 (88%) of the patients were hospitalised with mean length of stay 11.8 days. Treatment was administered on average within 12.9 hours from admission and 23.6% of the admitted patients received thrombolytic treatment. During the one year follow-up, 33.6% of patients were re-hospitalised and the mean length of stay was 15.1&#x00B1;29.5 days. Further, patients on average sought nursing care (10.9%), physical therapy (45.5%), occupational therapy (27.7%), speech therapy (12.9%) and professional caregivers (12%).</p>
+<p><bold>Conclusion</bold>: We described the healthcare resource utilization of IS patients which is a major driver of economic burden.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>Ischemic Stroke</kwd>
+<kwd>Healthcare resource utilisation</kwd>
+<kwd>Thrombolysis</kwd>
+<kwd>long term management</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="4"/>
+<ref-count count="23"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<label>1.1</label>
+<title>Background</title>
+<p>Ischaemic stroke (IS) is the most common type of stroke among the Scottish English population. It is a heterogeneous disease with 50% of cases attributed to high blood pressure. Older age, diabetes and atrial fibrillation are also known risk factors<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup>. IS is the third cause of death in the United Kingdom (UK) which claims the lives of 60,000 patients annually<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup> and is a major cause of severe disability<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup>. It was estimated around 110,000 first stroke events occur in the UK every year<sup><xref ref-type="bibr" rid="cit0004">4</xref></sup>. In Scotland however, the risk of suffering and dying from stroke is higher compared to the UK. The stroke association estimated stroke incidence to be 202 for men and 160 for women per 100,000 in Scotland compared to 178 and 139 in England, respectively. Prevalence was estimated to be 3.3% for men and 2.5% for women in Scotland compared to 2.4% and 2.2% in the UK5. In addition, stroke-specific cause of death is 41% higher in Scotland compared to the rest of UK6. The annual cost of stroke care was estimated to be &#x00A3;9 billion, with direct care accounting for 50%, informal care (defined as the time spent by family/friends or professional carers) for 27% and indirect costs for 24%. Furthermore, around 200,000 IS individuals required assistance either from professional caregivers or from family members to carry out daily living activities leading to substantial economic burden on the society<sup><xref ref-type="bibr" rid="cit0007">7</xref></sup>.</p>
+<p>In the UK, there are multiple organisations that provide guidance on stroke management to prevent stroke and reduce its burden such as the Department of Health which developed a national strategy for stroke, the National Institute for Health and Clinical Excellence (NICE) and the evaluation unit of the Royal College of Physicians(RCP)<sup><xref ref-type="bibr" rid="cit0008">8</xref></sup>. The strategy for stroke focuses on raising awareness for both medical professionals and general public but does not act as a detailed clinical guideline; rather it provides a quality framework for stroke services<sup><xref ref-type="bibr" rid="cit0009">9</xref></sup>. Along with the national stroke strategy, the NICE guidelines focus on the acute phase and recommend admission to an acute stroke unit directly from Accident and emergency (A&#x0026;E) units and brain imaging must be performed as soon as possible. Treatment of acute IS using alteplase was approved by NICE but the guidelines did not specify the time window for administering the medication<sup><xref ref-type="bibr" rid="cit0010">10</xref></sup>.</p>
+<p>Few studies have described the management of ischemic stroke patients, but most focus on pre-hospitalisation and acute phases. These studies described arrival methods, time to arrival, length of stay and transferring to units within the hospital. In the UK, the rate of arrival via ambulance was estimated at 50%<sup><xref ref-type="bibr" rid="cit0011">11</xref></sup> and the median time between symptoms onset and hospital arrival was within 3 hours for 37% of patients and within 6 hours for 50% of the patients<sup><xref ref-type="bibr" rid="cit0012">12</xref></sup>. Hospital admission rates range from 56% in Oxfordshire<sup><xref ref-type="bibr" rid="cit0013">13</xref></sup>, 83% in South London to 91%<sup><xref ref-type="bibr" rid="cit0014">14</xref></sup> in the Scottish Borders<sup><xref ref-type="bibr" rid="cit0015">15</xref></sup>. Among those admitted to hospital, 25.4% were either admitted or transferred to the stroke unit<sup><xref ref-type="bibr" rid="cit0016">16</xref></sup>. Although the mean length of stay (LOS) has decreased from 23.7 days in 2008 to 19.5 in 2010, it is still longer compared to other European countries. Data from the National Sentinel Stroke Audit 2008 showed that the mean length of stay on acute stroke units was 13 days (median 7 days), which was considerably long.</p>
+</sec>
+<sec id="s0002">
+<label>1.2</label>
+<title>Objectives</title>
+<p>The long term management of IS stroke in WS is not well documented in the literature; therefore we have conducted this descriptive study in order to describe patient management and resource utilisation during the first year following the occurrence of ischemic stroke.</p>
+</sec>
+<sec id="s0003">
+<label>1.3</label>
+<title>Methods</title>
+<p>A representative sample of 20 general practitioners (GPs) from West Scotland (WS) was included in this retrospective chart review. The GPs identified and included, in a systematic way, Ischemic stroke patients from their databases. Patients with less than one year of follow-up and those who suffered from Transient ischemic attack, haemorrhagic stroke or stroke with undetermined reasons were excluded. Ischemic stroke events that occurred between 2007 and 2008 were included and data extraction took place between November 2009 and January 2010.</p>
+<p>GPs extracted information from the patients&#x2019; medical records with regards to 1) patient characteristics (age, sex, occupation, living condition, medical history including stroke history, cardiovascular history and previous ischemic event), 2) pre-hospitalisation period first health care contacts, mode of arrival), 3) hospitalisation (type of hospital, first unit admitted to, units transferred to within hospital, imaging procedures, time between admission and treatment, type of treatment and length of stay hospital in the different units, severity scales), 4) One-year follow up post discharge (first place post discharge, re-hospitalisation, outpatient care sick leave, and changing occupation). Information in regards to arrival method, type of hospital, first unit admitted to, units transferred to within hospital, imaging procedures (CT scans, MRI, ultrasound, or cerebral angiogram) and time between admission and treatment, type of treatment and length of stay were documented in the hospital letter that was sent to the GPs from each treating hospital. In addition, patients&#x2019; care providers were contacted to complete missing information.</p>
+</sec>
+<sec id="s0004">
+<label>1.4</label>
+<title>Results</title>
+<p>A random sample of 20 general practitioners from a clinical research <italic>company</italic> network in West Scotland identified and recruited 101 ischemic stroke cases occurring between 2007 and 2008. Sampled patients were mostly living in an urban setting (92.1%), retired (74%) and females (52.5%) and were on average 65.6 &#x00B1;13.4 years of age. Cardiovascular history was prevalent in 29.7% of the patients and 14% of the strokes were recurrences (<xref ref-type="table" rid="t0001">Table 1</xref>). At the time of onset, almost all patients contacted a healthcare provider (96%), however, 45.4% of patients called their GP instead of calling emergency hotline. Eighty three patients were transported to a health care facility via emergency vehicle (54.5%), their individual car (22%) or other forms of transportation including taxis (3%).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Patient Characteristics</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"><bold>Characteristic</bold></th>
+<th align="left"><bold>N=101</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><bold>Age mean (SD) <sup>*</sup></bold></td>
+<td align="center">65.5 (13.4)</td>
+</tr>
+<tr>
+<td align="left"><bold>Males</bold></td>
+<td align="center">48 (47.5)</td>
+</tr>
+<tr>
+<td align="left"><bold>Urban</bold></td>
+<td align="center">93 (92.1)</td>
+</tr>
+<tr>
+<td align="left"><bold>Marital Status</bold>
+<list list-type="bullet">
+<list-item><p><bold>Married/Living with a partner</bold></p></list-item>
+<list-item><p>68 (67.3)</p></list-item>
+<list-item><p><bold>Single</bold></p></list-item>
+<list-item><p>12 (11.9)</p></list-item>
+<list-item><p><bold>Divorced/Separated</bold></p></list-item>
+<list-item><p>5 (5)</p></list-item>
+<list-item><p><bold>Missing</bold></p></list-item>
+<list-item><p>16 (15.8)</p></list-item>
+</list>
+</td>
+</tr>
+<tr>
+<td align="left"><bold>Current Place of Living</bold>
+<list list-type="bullet">
+<list-item><p><bold>Home</bold></p></list-item>
+<list-item><p>80 (79.2)</p></list-item>
+<list-item><p><bold>Living with Family</bold></p></list-item>
+<list-item><p>19 (18.8)</p></list-item>
+<list-item><p><bold>shelter accommodation</bold></p></list-item>
+<list-item><p>2 (2)</p></list-item>
+</list>
+</td>
+</tr>
+<tr>
+<td align="left"><bold>Employed at the time of Event</bold></td>
+<td align="center">26 (25.7)</td>
+</tr>
+<tr>
+<td align="left"><bold>Medical Conditions</bold></td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left"><bold>Stroke history</bold></td>
+<td align="center">14 (13.9)</td>
+</tr>
+<tr>
+<td align="left"><bold>At least one cardiovascular event</bold></td>
+<td align="center">30 (29.7)</td>
+</tr>
+<tr>
+<td align="left"><bold>Ischemic event</bold></td>
+<td align="center">3 (3)
+<list list-type="bullet">
+<list-item><p><bold>Myocardial infarction</bold></p></list-item>
+<list-item><p>5 (5)</p></list-item>
+<list-item><p><bold>Angina pectoris</bold></p></list-item>
+<list-item><p>4 (4)</p></list-item>
+<list-item><p><bold>Carotid stenosis</bold></p></list-item>
+<list-item><p>1 (1)</p></list-item>
+<list-item><p><bold>Atrial fibrillation</bold></p></list-item>
+<list-item><p>3 (3)</p></list-item>
+<list-item><p><bold>Other cardiovascular history</bold></p></list-item>
+<list-item><p>14 (14)</p></list-item>
+</list>
+</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><label>*</label><p>SD=standard deviation</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Pre-Hospitalisation phase</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">&#x00A0;</th>
+<th align="center"><bold>Total, N=101n(%)</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left" colspan="2"><bold>Type of health professional contacted at the time of Event</bold>
+<list list-type="bullet">
+<list-item><p><bold>General practitioner (referee)</bold></p></list-item>
+<list-item><p>46 (45.4)</p></list-item>
+<list-item><p><bold>NHS 24</bold></p></list-item>
+<list-item><p>9 (8.9)</p></list-item>
+<list-item><p><bold>A/E department</bold></p></list-item>
+<list-item><p>11 (10.8)</p></list-item>
+<list-item><p><bold>Other</bold></p></list-item>
+<list-item><p>30 (29.7)</p></list-item>
+<list-item><p><bold>Other/NHS 24</bold></p></list-item>
+<list-item><p>1 (1.0)</p></list-item>
+<list-item><p><bold>Missing</bold></p></list-item>
+<list-item><p>4 (4)</p></list-item>
+</list>
+</td>
+</tr>
+<tr>
+<td align="left" colspan="2"><bold>Mode of Arrival to Hospital</bold>
+<list list-type="bullet">
+<list-item><p><bold>Emergency ambulance</bold></p></list-item>
+<list-item><p>55 (54.5)</p></list-item>
+<list-item><p><bold>Individual car</bold></p></list-item>
+<list-item><p>22 (21.7)</p></list-item>
+<list-item><p><bold>Taxi</bold></p></list-item>
+<list-item><p>3 (3)</p></list-item>
+<list-item><p><bold>Other</bold></p></list-item>
+<list-item><p>2 (2)</p></list-item>
+<list-item><p><bold>Missing</bold></p></list-item>
+<list-item><p>19 (19)</p></list-item>
+</list>
+</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<sec id="s0004-1">
+<title>Hospitalisation</title>
+<p>Of the 101 patients, 89 (88%) were admitted to hospitals; specialised or university hospital (32.6%), general hospital (62%) and clinic or local hospital (2%). The first unit of admission was emergency unit for 59.6% and stroke unit for 19% of patients. The average length of stay in hospital was 11.8 days. During their hospitalisation, 46% of patients were transferred to the stroke unit. Compliant with NICE guidelines, 84% of the admitted patients received brain imaging such that, 50% had CT scan with or without contrast injection, 24% MRI and 32% cervical doppler ultrasound examination. Treatment was administered on average within 12.9 hours from admission and 23.6% of the patients received thrombolytic treatment. Other therapies such as re-adaptation care, physical therapy, and re-education were also common during hospitalisation (<xref ref-type="table" rid="t0003">Table 3</xref>).</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Hospitalisation and Healthcare resource utilisation at acute phase</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">&#x00A0;</th>
+<th align="center"><bold>Total, N<sup>*</sup>=89n(%)</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left" colspan="2"><bold>Hospitalisation</bold></td>
+</tr>
+<tr>
+<td align="left"><bold>Length of stay in Days(LOS) in hospital, mean (STD)</bold></td>
+<td align="center">11.8 (17.7)</td>
+</tr>
+<tr>
+<td align="left"><bold>Time in hours between admission and treatment, mean (STD)</bold></td>
+<td align="center">12.9 (5.8)</td>
+</tr>
+<tr>
+<td align="left" colspan="2"><bold>Type of Hospital</bold>
+<list list-type="bullet">
+<list-item><p><bold>Specialised hospital</bold></p></list-item>
+<list-item><p>29 (32.6)</p></list-item>
+<list-item><p><bold>General hospital</bold></p></list-item>
+<list-item><p>55 (61.8)</p></list-item>
+<list-item><p><bold>Clinic / local hospital</bold></p></list-item>
+<list-item><p>2 (2.2)</p></list-item>
+</list>
+</td>
+</tr>
+<tr>
+<td align="left" colspan="2"><bold>First hospital unit of admission</bold>
+<list list-type="bullet">
+<list-item><p><bold>Emergency unit</bold></p></list-item>
+<list-item><p>53 (59.6)</p></list-item>
+<list-item><p><bold>Stroke unit</bold></p></list-item>
+<list-item><p>17 (19.1)</p></list-item>
+<list-item><p><bold>Intensive care unit</bold></p></list-item>
+<list-item><p>1 (1.1)</p></list-item>
+<list-item><p><bold>Neurology unit</bold></p></list-item>
+<list-item><p>1 (1.1)</p></list-item>
+<list-item><p><bold>General medicine</bold></p></list-item>
+<list-item><p>5 (5.6)</p></list-item>
+<list-item><p><bold>Geriatrics</bold></p></list-item>
+<list-item><p>2 (2.2)</p></list-item>
+<list-item><p><bold>Cardiology</bold></p></list-item>
+<list-item><p>1 (1.1)</p></list-item>
+<list-item><p><bold>Others &#x2013; unit</bold></p></list-item>
+<list-item><p>9 (10.1)</p></list-item>
+</list>
+</td>
+</tr>
+<tr>
+<td align="left" colspan="2"><bold>Imaging Test</bold></td>
+</tr>
+<tr>
+<td align="left"><bold>number of imaging tests</bold></td>
+<td align="center">75 (84.3)</td>
+</tr>
+<tr>
+<td align="left" colspan="2"><bold>Type of Imaging Testing</bold>
+<list list-type="bullet">
+<list-item><p><bold>CT scan without contrast injection</bold></p></list-item>
+<list-item><p>28 (37.3)</p></list-item>
+<list-item><p><bold>CT scan with contrast injection</bold></p></list-item>
+<list-item><p>10 (13.3)</p></list-item>
+<list-item><p><bold>MRI</bold></p></list-item>
+<list-item><p>18 (24)</p></list-item>
+<list-item><p><bold>Cerebral Angiography angioscan or angioIRM</bold></p></list-item>
+<list-item><p>1 (1.3)</p></list-item>
+<list-item><p><bold>Cervical Doppler ultrasound examination</bold></p></list-item>
+<list-item><p>24 (32)</p></list-item>
+</list>
+</td>
+</tr>
+<tr>
+<td align="left"><bold>Thrombolysis Treatment</bold></td>
+<td align="center">21 (23.6)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><label>*</label><p>89 patients of the 101 were hospitalized;</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0004-2">
+<title>Follow-up Phase</title>
+<p>At discharge, patients&#x2019; pathways varied between transfers to their homes for 85.4%, home medical care (12%), rehabilitation centres (4.5%) and stayed with families or friends (4.5%). During the one year follow-up, 33.6% of patients were re-hospitalised and the mean length of stay was 15.1&#x00B1;29.5 days. Patients on average made 5.5 visits to GP, 6.46 visits to psychologist or psychiatrist and 1.2 visits to neurologists. Further, patients sought nursing care (10.9%), physical therapy (45.5%), occupational therapy (27.7%), speech therapy (12.9%) and professional caregivers (12%). Of the employed patients, 76.9% reported a sick leave (<xref ref-type="table" rid="t0004">Table 4</xref>). Death data was not available.</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4</label>
+<caption><title>Healthcare resource utilisation during Chronic Phase (1 year follow-up)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">&#x00A0;</th>
+<th align="center"><bold>N=101; n (%)</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left" colspan="2"><bold>First place after hospital discharge <sup>*</sup></bold>
+<list list-type="bullet">
+<list-item><p><bold>Home <sup>&#x2C61;</sup></bold></p></list-item>
+<list-item><p>76 (85.4)</p></list-item>
+<list-item><p><bold>Rehabilitation center <sup>&#x2C61;</sup></bold></p></list-item>
+<list-item><p>4 (4.5)</p></list-item>
+<list-item><p><bold>Home medical care <sup>&#x2C61;</sup></bold></p></list-item>
+<list-item><p>11 (12)</p></list-item>
+<list-item><p><bold>Staying with relative or friend <sup>&#x2C61;</sup></bold></p></list-item>
+<list-item><p>4 (4.5)</p></list-item>
+</list>
+</td>
+</tr>
+<tr>
+<td align="left" colspan="2"><bold>Mean Length of Stay in days</bold>
+<list list-type="bullet">
+<list-item><p><bold>Home</bold></p></list-item>
+<list-item><p>6.7 (1.1)</p></list-item>
+<list-item><p><bold>Rehabilitation centre</bold></p></list-item>
+<list-item><p>35 (27.4)</p></list-item>
+<list-item><p><bold>Staying with relative or friend</bold></p></list-item>
+<list-item><p>34.8 (57.1)</p></list-item>
+<list-item><p><bold>Home medical care</bold></p></list-item>
+<list-item><p>27.8 (51.6)</p></list-item>
+</list>
+</td>
+</tr>
+<tr>
+<td align="left"><bold>Rehospitalisation</bold></td>
+<td align="center">34 (33.6)</td>
+</tr>
+<tr>
+<td align="left"><bold>Rehospitalisation LOS days</bold></td>
+<td align="center">15.1 (29.5)</td>
+</tr>
+<tr>
+<td align="left" colspan="2"><bold>Health Care utilisation</bold>
+<list list-type="bullet">
+<list-item><p><bold>Outpatient Visits*</bold></p></list-item>
+<list-item><p>&#x00A0;</p></list-item>
+<list-item><p><bold>Psychologist and psychologist support visits*</bold></p></list-item>
+<list-item><p>18 (17.8)</p></list-item>
+<list-item><p><bold>Psychiatrist visits*</bold></p></list-item>
+<list-item><p>4 (3.9)</p></list-item>
+<list-item><p><bold>Psychotherapist visits*</bold></p></list-item>
+<list-item><p>4 (3.9)</p></list-item>
+<list-item><p><bold>Nursing care*</bold></p></list-item>
+<list-item><p>11 (10.9)</p></list-item>
+<list-item><p><bold>Physiotherapist visits*</bold></p></list-item>
+<list-item><p>46 (45.5)</p></list-item>
+<list-item><p><bold>Occupational therapy visits*</bold></p></list-item>
+<list-item><p>28 (27.7)</p></list-item>
+<list-item><p><bold>Speech therapy visits*</bold></p></list-item>
+<list-item><p>13 (12.9)</p></list-item>
+<list-item><p><bold>Mean number of neurologist visits <sup>$</sup></bold></p></list-item>
+<list-item><p>1.2 (1.5)</p></list-item>
+<list-item><p><bold>Mean number of General practitioner visits <sup>$</sup></bold></p></list-item>
+<list-item><p>5.5 (5.6)</p></list-item>
+<list-item><p><bold>Mean number of psychologist support visits <sup>$</sup></bold></p></list-item>
+<list-item><p>6.5 (4.9)</p></list-item>
+<list-item><p><bold>Mean number of Nursing care visits per week <sup>$</sup></bold></p></list-item>
+<list-item><p>3.3 (2.7)</p></list-item>
+<list-item><p><bold>Mean number of Physiotherapist visits per week <sup>$</sup></bold></p></list-item>
+<list-item><p>2 (1.4)</p></list-item>
+<list-item><p><bold>Mean number of Occupational therapy visits per week <sup>$</sup></bold></p></list-item>
+<list-item><p>1.9 (1.3)</p></list-item>
+<list-item><p><bold>Mean number of Speech therapy visits per week <sup>$</sup></bold></p></list-item>
+<list-item><p>1.5 (0.9)</p></list-item>
+</list>
+</td>
+</tr>
+<tr>
+<td align="left"><bold>Sick leave</bold></td>
+<td align="center">20 (76.9)</td>
+</tr>
+<tr>
+<td align="left"><bold>Changed occupation</bold></td>
+<td align="center">5 (19.2)</td>
+</tr>
+<tr>
+<td align="left"><bold>Change to part time job</bold></td>
+<td align="center">6 (23.0)</td>
+</tr>
+<tr>
+<td align="left" colspan="2"><bold>Caregiver Characteristics</bold>
+<list list-type="bullet">
+<list-item><p><bold>Caregiver</bold></p></list-item>
+<list-item><p>36 (35.6)</p></list-item>
+<list-item><p><bold>Professional</bold></p></list-item>
+<list-item><p>12 (33.3)</p></list-item>
+<list-item><p><bold>Personal</bold></p></list-item>
+<list-item><p>30 (29.7)</p></list-item>
+</list>
+</td>
+</tr>
+<tr>
+<td align="left"><bold>Still follow-up by the general practitioner</bold></td>
+<td align="center">19 (18.8)</td>
+</tr>
+<tr>
+<td align="left"><bold>Professional/Personal</bold></td>
+<td align="center">6 (16.7)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><label>*</label><p>including first place post event for non-hospitalized patients</p></fn>
+<fn><label>&#x2C61;</label><p>Proportion of hospitalized patients</p></fn>
+<fn><label>$</label><p>among patients with at least one visit</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+</sec>
+<sec id="s0005">
+<label>1.5</label>
+<title>Discussion</title>
+<p>To our knowledge, this is the first study that follows such a design to recruit ischemic stroke patients through general practitioners in WS. However, this approach known, as chart reviews, was used in other disease areas. For instance, a study with a similar design was conducted in Germany in which the authors extracted information on heart failure patient&#x2019;s medication from the hospital discharge letter, from the GPs via phone interviews and surveyed the patients to capture the current use during the 14 day follow up<sup><xref ref-type="bibr" rid="cit0017">17</xref></sup>.</p>
+<p>In addition, this study is the first to describe the characteristics of the patients and management during acute phases and assess and describe the management and healthcare resource utilisation post discharge during a 12 month follow up period. General practitioners usually manage Ischemic stroke patients in the long term post hospital discharge, and are well informed via hospital letter about their patients&#x2019; hospital stay, all procedures performed and treatment administered. They are also the referring physicians. These attributes allow GPs to identify and recruit patients as well as collect and report information during the pre-admission phase, hospital stay and post discharge of IS patients.</p>
+<p>Although the recruited sample of patients is relatively modest, this study described the pathways of patients after discharge and their disease management during all phases of their condition. Firstly, almost half of the patients (45.4%) contacted their GPs at the onset of symptoms instead of contacting the hotline for emergency. This can represent the lack of knowledge about stroke symptoms among the general population which stresses the need for initiating campaigns to raise awareness of stroke in the WS population. Also, this study documents that severity clinical scales such as the National Institutes of Health Stroke Scale (NHISS) might not be used during diagnosis of the IS patients and at discharge or at least not reported to GPs. Consistent with the guidelines stating that all patients should receive imaging procedures using either CT or MRI within 24 hours from admission, 84% of this population received at least one form of imaging. Additionally, consistent with the National Sentinel Stroke Audit 2009 Organisational Audit Report which reported an 89% hospitalisation rate of IS patients, the vast majority of the patients in this study were admitted to the hospital (88%). The mean length of stay among this sample was 11.8 days which is comparable to that estimated in DRG (i.e. 10.7 days), but lower than published data (23.7 days in the UK<sup><xref ref-type="bibr" rid="cit0018">18</xref></sup>; 27 days in Scotland<sup><xref ref-type="bibr" rid="cit0019">19</xref></sup>). During the one year follow post index stroke, 33% of the patients were hospitalised compared to 13.4% for the general population in Scotland (estimated for the 2009/2010 period using number of patients with hospital stays as the numerator and total Scottish population in 2010 as the denominator). This rate is slightly higher than what was reported in the USA and Europe which reported readmission rate to be somewhere between 20-27%<sup><xref ref-type="bibr" rid="cit0020">20</xref>;<xref ref-type="bibr" rid="cit0021">21</xref></sup>. IS patients suffer from several health problems such as falls, depression, deterioration of physical, social activities and other age related health problems. In addition, about 13% (CI, 10-16%) of stroke patients may suffer from another episode of stroke within the first year, a rate that is 15 times higher than the general populations<sup><xref ref-type="bibr" rid="cit0022">22</xref></sup>. All these factors can explain the high rates of rehospitalisation.</p>
+<p>Finally, even though the thrombolysis rate may not be accurate, this study highlights the fact that many patients who are eligible to receive the Thrombolysis within the recommended time window do not receive it. This approach has several limitations that should be mentioned. First, the selection method of patients may not ensure the generalisability of the patients, as GPs only included patients who were alive at the time of the study. Furthermore, some GPs did not have a database or electronic medical records for their patients and they recruited patients relying on their memory. Consequently, not all patient characteristics were consistent with the published literature. For instance, the mean age of this sample (65 years) was lower than that estimated by Langhorne et al (mean age 75) and by Lewsey et al (mean age for men was 71 and 76 among women). This age distribution may also explain the elevated rate of thrombolysis (23%) among our population compared to the national average (3% and 5% in Scotland for 2008 and 2009 respectively)<sup><xref ref-type="bibr" rid="cit0023">23</xref></sup>, as younger patients are more eligible for rt-PA and have a higher chance of benefitting from the treatment.</p>
+<p>In addition, death data was not reported due to the recruitment method of patients. Secondly, the selection of GPs from the network could explain the high rate of patients from an urban setting (92%), as it is more embedded in urban settings. Furthermore, the hospital letter received by GPs following hospital discharge does not include detailed information with regards to severity scales used to assess the condition of the patient at the acute phase. Moreover, severity scales were not reported in the charts. During the interviews, GPs informed us that severity indices are either used in the hospital but results are not released or they are used in stroke units only.</p>
+<p>In conclusion, although cost analysis was not conducted, we described to the greater detail the healthcare resource utilisation of IS patients post-discharge which is a major driver of economic burden in the long term care of IS patients.</p>
+</sec>
+<sec id="s0006">
+<title>Conflict of interest</title>
+<p>Patrice Verpillat is an employee of H. Lundbeck A/S, Julie Dorey and Samuel Aball&#x00E9;a are employees of Creativ-ceutical which received funding from H. Lundbeck A/S, Firas Dabbous is a PhD candidate at the University of Illinois at Chicago and Chantal Guilhaume-Goulant is from the University of Lyon. The authors have no other relevant affiliations or financial involvement with any organisation or entity with a financial interest in or financial conflict with the subject matter or materials discussed in the manuscript besides those disclosed.</p>
+</sec>
+<sec id="s0007">
+<title>Funding body agreements and policies</title>
+<p>This research was supported by of H. Lundbeck A/S</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>(1)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lawes</surname> <given-names>CM</given-names></string-name>, <string-name><surname>Vander</surname> <given-names>HS</given-names></string-name>, <string-name><surname>Rodgers</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Global burden of blood-pressure-related disease</article-title>, <year>2001</year>. <source><italic>Lancet</italic></source> <year>2008</year>;<volume>371</volume>:<fpage>1513</fpage>-<lpage>1518</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>(2)</label><mixed-citation publication-type="journal"><collab><italic>A Report from the &#x2018;Action Group on Stroke is a Catastrophic Disease&#x2019;. 2007</italic></collab>. <volume>28</volume>. <year>2007</year>. <comment>Ref Type: Online Source</comment></mixed-citation></ref>
+<ref id="cit0003"><label>(3)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shannon</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Stroke services have improved but remain overstretched</article-title>. <source><italic>BMJ</italic></source> <year>2004</year>;<volume>329</volume>:<fpage>476</fpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>(4)</label><mixed-citation publication-type="book"><collab>British Heart Foudation and the Stroke Association. British Heart Foudation and the Stroke Association</collab>. <source>Stroke statistics 2009</source>. <year>2009</year>. <comment>Ref Type: Online Source</comment></mixed-citation></ref>
+<ref id="cit0005"><label>(5)</label><mixed-citation publication-type="book"><collab>Stroke Association</collab>. <source>Stroke statistics</source>. <year>2013</year>. <comment>12-10-2014. Ref Type: Online Source</comment></mixed-citation></ref>
+<ref id="cit0006"><label>(6)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McCartney</surname> <given-names>G</given-names></string-name>, <string-name><surname>Russ</surname> <given-names>TC</given-names></string-name>, <string-name><surname>Walsh</surname> <given-names>D</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Explaining the excess mortality in Scotland compared with England: pooling of 18 cohort studies</article-title>. <source><italic>J Epidemiol Community Health</italic></source> <year>2014</year>.</mixed-citation></ref>
+<ref id="cit0007"><label>(7)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Saka</surname> <given-names>O</given-names></string-name>, <string-name><surname>McGuire</surname> <given-names>A</given-names></string-name>, <string-name><surname>Wolfe</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Cost of stroke in the United Kingdom</article-title>. <source><italic>Age Ageing</italic></source> <year>2009</year>;<volume>38</volume>:<fpage>27</fpage>-<lpage>32</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>(8)</label><mixed-citation publication-type="book"><collab>Royal college of Physicians</collab>. <source>National Clinical Guideline for Stroke</source>. <year>2012</year>. <comment>Ref Type: Online Source</comment></mixed-citation></ref>
+<ref id="cit0009"><label>(9)</label><mixed-citation publication-type="book"><collab>Department of Health</collab>. <source>National Stroke Strategy</source>. <publisher-name>Department of Health. National Stroke Strategy</publisher-name>. <comment>12-1-2007. Ref Type: Online Source</comment></mixed-citation></ref>
+<ref id="cit0010"><label>(10)</label><mixed-citation publication-type="book"><collab>NICE</collab>. <source>Stroke: Diagnosis and initial management of acute stroke and transient ischaemic attack (TIA)</source>. <comment>7-1-2008. Ref Type: Online Source</comment></mixed-citation></ref>
+<ref id="cit0011"><label>(11)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Deakin</surname> <given-names>CD</given-names></string-name>, <string-name><surname>Alasaad</surname> <given-names>M</given-names></string-name>, <string-name><surname>King</surname> <given-names>P</given-names></string-name>, <string-name><surname>Thompson</surname> <given-names>F</given-names></string-name></person-group>. <article-title>Is ambulance telephone triage using advanced medical priority dispatch protocols able to identify patients with acute stroke correctly?</article-title> <source><italic>Emerg Med J</italic></source> <year>2009</year>;<volume>26</volume>:<fpage>442</fpage>-<lpage>445</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>(12)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Harraf</surname> <given-names>F</given-names></string-name>, <string-name><surname>Sharma</surname> <given-names>AK</given-names></string-name>, <string-name><surname>Brown</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Lees</surname> <given-names>KR</given-names></string-name>, <string-name><surname>Vass</surname> <given-names>RI</given-names></string-name>, <string-name><surname>Kalra</surname> <given-names>L</given-names></string-name></person-group>. <article-title>A multicentre observational study of presentation and early assessment of acute stroke</article-title>. <source><italic>BMJ</italic></source> <year>2002</year>;<volume>325</volume>:<fpage>17</fpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>(13)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rothwell</surname> <given-names>PM</given-names></string-name>, <string-name><surname>Coull</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Giles</surname> <given-names>MF</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Change in stroke incidence, mortality, case-fatality, severity, and risk factors in Oxfordshire, UK from 1981 to 2004 (Oxford Vascular Study)</article-title>. <source><italic>Lancet</italic></source> <year>2004</year>;<volume>363</volume>:<fpage>1925</fpage>-<lpage>1933</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>(14)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stewart</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Dundas</surname> <given-names>R</given-names></string-name>, <string-name><surname>Howard</surname> <given-names>RS</given-names></string-name>, <string-name><surname>Rudd</surname> <given-names>AG</given-names></string-name>, <string-name><surname>Wolfe</surname> <given-names>CD</given-names></string-name></person-group>. <article-title>Ethnic differences in incidence of stroke: prospective study with stroke register</article-title>. <source><italic>BMJ</italic></source> <year>1999</year>;<volume>318</volume>:<fpage>967</fpage>-<lpage>971</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>(15)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Syme</surname> <given-names>PD</given-names></string-name>, <string-name><surname>Byrne</surname> <given-names>AW</given-names></string-name>, <string-name><surname>Chen</surname> <given-names>R</given-names></string-name>, <string-name><surname>Devenny</surname> <given-names>R</given-names></string-name>, <string-name><surname>Forbes</surname> <given-names>JF</given-names></string-name></person-group>. <article-title>Community-based stroke incidence in a Scottish population: the Scottish Borders Stroke Study</article-title>. <source><italic>Stroke</italic></source> <year>2005</year>;<volume>36</volume>:<fpage>1837</fpage>-<lpage>1843</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>(16)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McKevitt</surname> <given-names>C</given-names></string-name>, <string-name><surname>Coshall</surname> <given-names>C</given-names></string-name>, <string-name><surname>Tilling</surname> <given-names>K</given-names></string-name>, <string-name><surname>Wolfe</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Are there inequalities in the provision of stroke care? Analysis of an inner-city stroke register</article-title>. <source><italic>Stroke</italic></source> <year>2005</year>;<volume>36</volume>:<fpage>315</fpage>-<lpage>320</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>(17)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Scherer</surname> <given-names>M</given-names></string-name>, <string-name><surname>Sobek</surname> <given-names>C</given-names></string-name>, <string-name><surname>Wetzel</surname> <given-names>D</given-names></string-name>, <string-name><surname>Koschack</surname> <given-names>J</given-names></string-name>, <string-name><surname>Kochen</surname> <given-names>MM</given-names></string-name></person-group>. <article-title>Changes in heart failure medications in patients hospitalised and discharged</article-title>. <source><italic>BMC Fam Pract</italic></source> <year>2006</year>;<volume>7</volume>:<fpage>69</fpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>(18)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Langhorne</surname> <given-names>P</given-names></string-name>, <string-name><surname>Lewsey</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Jhund</surname> <given-names>PS</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Estimating the impact of stroke unit care in a whole population: an epidemiological study using routine data</article-title>. <source><italic>J Neurol Neurosurg Psychiatry</italic></source> <year>2010</year>;<volume>81</volume>:<fpage>1301</fpage>-<lpage>1305</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>(19)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lewsey</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Jhund</surname> <given-names>PS</given-names></string-name>, <string-name><surname>Gillies</surname> <given-names>M</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Age- and sex-specific trends in fatal incidence and hospitalized incidence of stroke in Scotland, 1986 to 2005</article-title>. <source><italic>Circ Cardiovasc Qual Outcomes</italic></source> <year>2009</year>;<volume>2</volume>:<fpage>475</fpage>-<lpage>483</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>(20)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Thorngren</surname> <given-names>M</given-names></string-name>, <string-name><surname>Westling</surname> <given-names>B</given-names></string-name>, <string-name><surname>Norrving</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Outcome after stroke in patients discharged to independent living</article-title>. <source><italic>Stroke</italic></source> <year>1990</year>;<volume>21</volume>:<fpage>236</fpage>-<lpage>240</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>(21)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sacco</surname> <given-names>RL</given-names></string-name>, <string-name><surname>Hauser</surname> <given-names>WA</given-names></string-name>, <string-name><surname>Mohr</surname> <given-names>JP</given-names></string-name></person-group>. <article-title>Hospitalized stroke in blacks and Hispanics in northern Manhattan</article-title>. <source><italic>Stroke</italic></source> <year>1991</year>;<volume>22</volume>:<fpage>1491</fpage>-<lpage>1496</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>(22)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Burn</surname> <given-names>J</given-names></string-name>, <string-name><surname>Dennis</surname> <given-names>M</given-names></string-name>, <string-name><surname>Bamford</surname> <given-names>J</given-names></string-name>, <string-name><surname>Sandercock</surname> <given-names>P</given-names></string-name>, <string-name><surname>Wade</surname> <given-names>D</given-names></string-name>, <string-name><surname>Warlow</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Long-term risk of recurrent stroke after a first-ever stroke. The Oxfordshire Community Stroke Project</article-title>. <source><italic>Stroke</italic></source> <year>1994</year>;<volume>25</volume>:<fpage>333</fpage>-<lpage>337</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>(23)</label><mixed-citation publication-type="book"><collab>Clinical Effectiveness and Evaluation Unit Royal College of Physicians of London</collab>. <source>National Sentinel Stroke Audit Phase II (clinical audit)</source> <year>2008</year>. <comment>4-1-2009. Ref Type: Online Source</comment></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

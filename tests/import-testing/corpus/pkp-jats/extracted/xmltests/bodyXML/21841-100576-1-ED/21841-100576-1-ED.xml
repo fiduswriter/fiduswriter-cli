@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21841-100576-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Studenters opplevelse av egen og andres bruk av b&#x00E6;rbar datamaskin i forelesninger</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Leiknes</surname>
+<given-names initials="H.">Halgeir</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>R&#x00F8;ise</surname>
+<given-names initials="T.">Tom</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Volden</surname>
+<given-names initials="F.">Frode</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001">H&#x00F8;gskolelektor innen elektrofag ved H&#x00F8;gskolen i Gj&#x00F8;vik e-post: <email>halgeir.leiknes@hig.no</email></aff>
+<aff id="aff0002">H&#x00F8;gskolelektor innen informatikkfag ved H&#x00F8;gskolen i Gj&#x00F8;vik e-post: <email>tom.roise@hig.no</email></aff>
+<aff id="aff0003">F&#x00F8;rstelektor innen mediedesign ved H&#x00F8;gskolen i Gj&#x00F8;vik e-post: <email>frode.volden@hig.no</email></aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="5"/>
+<table-count count="1"/>
+<ref-count count="8"/>
+<page-count count="10"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Sammendrag</title>
+<p>Denne studien har sett n&#x00E6;rmere p&#x00E5; studenters bruk av egen b&#x00E6;rbar datamaskin (heretter kalt PC) i en forelesningssituasjon. Vi har sett p&#x00E5; studenters begrunnelse for bruk og faktiske anvendelse av PC. Studien ble gjennomf&#x00F8;rt i to omganger med fire &#x00E5;rs mellomrom, der b&#x00E5;de PC-brukere og de som ikke brukte PC (ikke-brukere) svarte.</p>
+<p>Studenters bruk av PC fremst&#x00E5;r som et bevisst valg og flertallet av studenter velger &#x00E5; ikke benytte PC. Andelen som bruker PC har &#x00F8;kt noe, men &#x00F8;kningen kan i stor grad forklares med &#x00F8;kt tilgjengelighet av egen PC fra 2007 til 2011.</p>
+<p>Vi ser en klar tendens til at PC-brukerne og ikke-brukerne har ulik oppfatning av andelen faglig og ikke-faglig bruk av PC. Forskjellen best&#x00E5;r i at ikke-brukerne rapporterer langt mer ikke-faglig aktivitet. Resultatene indikerer at ikke-brukerne forstyrres langt mer av underholdningsrelatert PC bruk enn av faglig bruk og at de er sv&#x00E6;rt sensitiv for slik ikke-faglig bruk.</p>
+</sec>
+<sec id="s0002">
+<title>Innledning</title>
+<p>Studenters anvendelse av personlig datamaskin som hjelpemiddel i tilknytning til h&#x00F8;yere utdanning er i dag meget utbredt. &#x00D8;kningen i antall som har egen datamaskin og med internett tilgang har &#x00F8;kt fra 11 &#x0025; i 1997 til 87 &#x0025; i 2010 for de som tar kortere utdanninger ved universitet/h&#x00F8;gskole i Norge (SSB, <xref ref-type="bibr" rid="cit0008">2010</xref>). Innen de aller fleste studier benytter studenter datamaskinen til utarbeidelse og innlevering av studentarbeider. Mange utdanningsinstitusjoner har ogs&#x00E5; tatt i bruk undervisningsst&#x00F8;tteverkt&#x00F8;y (LMS- Learning Management Systems) som It&#x2019;s learning, Moodle og Fronter. Bruk av datamaskin er blitt en integrert del av studiedagen. Sv&#x00E6;rt mange studenter har egne b&#x00E6;rbare datamaskiner, og ved h&#x00F8;gskoler og universiteter har man i utstrakt grad tilgang til tr&#x00E5;dl&#x00F8;se nettverk som gir kontinuerlig aksess til internett og andre nettressurser.</p>
+<p>Studenters bruk av b&#x00E6;rbare datamaskiner ogs&#x00E5; i forelesninger er et fenomen som ser ut til &#x00E5; &#x00F8;ke i omfang. Mens man tidligere opplevde at enkeltstudenter brakte med seg PC inn i forelesningssalen, erfarer man ved h&#x00F8;gskoler og universiteter at en &#x00F8;kende og etter hvert betydelig andel av studentene aktivt anvender PC&#x2019;en mens de deltar p&#x00E5; forelesninger (Fried, <xref ref-type="bibr" rid="cit0005">2008</xref>). Studentene benytter ikke PC bare til faglige bruk, men driver multitasking med ikke faglig bruk (Fried, <xref ref-type="bibr" rid="cit0005">2008</xref>).</p>
+<p>Hvordan oppleves s&#x00E5; PC bruken av studentene? Mener de at PC h&#x00F8;rer hjemme i forelesningssalen, og i hvilken utstrekning benytter de seg av PC? Oppleves nytteverdien av &#x00E5; bruke PC i forelesningssituasjonen forskjellig for de som velger &#x00E5; benytte det sammenlignet med de som ikke benytter det, og hva brukes den b&#x00E6;rbare datamaskinen til av faglig og ikke-faglig karakter i forelesningssituasjonen? Opplever studentene at de p&#x00E5;virkes eller forstyrres av at andre benytter PC? Dette er sp&#x00F8;rsm&#x00E5;l som belyses n&#x00E6;rmere gjennom unders&#x00F8;kelsen.</p>
+</sec>
+<sec id="s0003">
+<title>Bakgrunn</title>
+<p>I h&#x00F8;yere utdanning er ideologien at studenter har hovedansvaret for egen l&#x00E6;ring. Hva de benytter den internettoppkoblede b&#x00E6;rbare PC&#x2019;en sin til under en forelesning, er da strengt tatt deres eget ansvar. Utdanningsinstitusjonens ansvar og oppgave vil i s&#x00E5; fall best&#x00E5; i &#x00E5; gi r&#x00E5;d om fornuftig bruk under forelesninger, eller ogs&#x00E5; &#x00E5; tilpasse undervisningen slik at studentene kan &#x00F8;ke utbyttet av PC-bruk. Problemet er imidlertid at en b&#x00E6;rbar PC, p&#x00E5; alt annet enn bakerste benk, ikke er en privatsak. Andre studenter vil se hva som foreg&#x00E5;r p&#x00E5; PC&#x2019;ene, og kan i slike situasjoner tenkes &#x00E5; bli b&#x00E5;de p&#x00E5;virket og forstyrret av dette. Det synes &#x00E5; v&#x00E6;re gjort f&#x00E5; studier av dette.</p>
+<p>For dagens studenter ser det ut til &#x00E5; v&#x00E6;re en selvf&#x00F8;lge &#x00E5; benytte sin b&#x00E6;rbare PC i ulike undervisningssituasjoner inkludert forelesninger. Tiltak for &#x00E5; hindre bruk vil derfor sjelden v&#x00E6;re et aktuelt tema. Utfordringen blir &#x00E5; finne tiltak som kan bidra til og optimalisere bruken av hjelpemidlene. For &#x00E5; kunne gi slike r&#x00E5;d trenges mer kunnskap om hvordan bruken av PC&#x2019;er oppleves i dag, b&#x00E5;de av brukerne og av studenter som ikke selv bruker PC under forelesninger.</p>
+<p>Vi har ikke funnet unders&#x00F8;kelser som spesifikt tar for seg studentenes egen opplevelse av PC-bruk i undervisningssituasjonen. Vi finner imidlertid mange studier som p&#x00E5;peker problemer omkring bruk, og effekter av bruken sett fra et faglig pedagogisk st&#x00E5;sted.</p>
+<p>I en studie gjennomf&#x00F8;rt blant de ansatte ved et regionalt amerikansk universitet (Brubaker, <xref ref-type="bibr" rid="cit0003">2006</xref>), fant man at et stort flertall av disse mente at bruk av internettoppkoblede PC&#x2019;er i undervisningssituasjonen distraherer studentene, og at deltagelse i diskusjoner i klassen p&#x00E5;virkes i negativ retning. Et flertall av respondentene i unders&#x00F8;kelsen sier ogs&#x00E5; at om det var mulig, ville de sl&#x00E5; av internettilgangen for studentene under forelesninger. Flere unders&#x00F8;kelser og debattinnlegg st&#x00F8;tter dette synet ((Adams, <xref ref-type="bibr" rid="cit0001">2006</xref>), (Bhayani, <xref ref-type="bibr" rid="cit0002">2006</xref>), (Cohen, <xref ref-type="bibr" rid="cit0004">2006</xref>)).</p>
+<p>Unders&#x00F8;kelser har v&#x00E6;rt gjort for &#x00E5; fors&#x00F8;ke og se p&#x00E5; mulige sammenhenger mellom akademiske prestasjoner og PC-bruk i klasserom/forelesningssaler. Forskere ved Cornell University ga studenter i to klasser b&#x00E6;rbare PC&#x2019;er som de ble bedt om &#x00E5; bruke gjennom semesteret (Grace-Martin and Gay, <xref ref-type="bibr" rid="cit0006">2001</xref>). Aktivitetene p&#x00E5; PC&#x2019;ene ble kontinuerlig logget over en 15-ukers periode, slik at man kunne sammenligne studentenes &#x201D;surfe-m&#x00F8;nster&#x201D; og deres endelige karakterer. F&#x00E5; statistisk signifikante sammenhenger ble funnet, men det ble p&#x00E5;vist en sammenheng mellom karakterer og &#x201D;i-klasserom-surfing&#x201D;. Studenter som var mye p&#x00E5; nettet under forelesninger presterte d&#x00E5;rligere til eksamen. De som var p&#x00E5; nettet ofte, men over korte tidsrom presterte imidlertid bedre. Dette indikerer at effekten av PC i klasserommet ikke er entydig verken i positiv eller negativ retning.</p>
+<p>Et forhold som p&#x00E5;pekes av flere er at dagens studenter p&#x00E5; mange omr&#x00E5;der skiller seg fra studenter for bare et ti&#x00E5;r siden. Dagens studenter er vokst opp med dataspill, er mer eller mindre alltid p&#x00E5; nett og alltid tilgjengelig p&#x00E5; mobiltelefon samtidig som de ser p&#x00E5; TV, leser avisen og gj&#x00F8;r lekser. Multi-taskerne forventer derfor en annen pedagogikk enn de som dagens pedagogikk er utviklet for. En del av dette er dr&#x00F8;ftet i karakteristikkene av en laptoper i (Lindroth, <xref ref-type="bibr" rid="cit0007">2010</xref>).</p>
+<p>Det synes &#x00E5; v&#x00E6;re ett fellestrekk ved mye av forskningen p&#x00E5; omr&#x00E5;det, at man har betraktet fenomenet fra pedagogens perspektiv. Det er pedagogens oppfatning av situasjonen i forelesningssalen som er kartlagt. Etter v&#x00E5;r oppfatning er det n&#x00E5; viktig &#x00E5; f&#x00E5; innblikk i fenomenet sett fra studentenes perspektiv, siden det tross alt er PC&#x2019;enes p&#x00E5;virkning p&#x00E5; dem som er avgj&#x00F8;rende for hvorvidt anvendelsen gir en positiv eller negativ effekt p&#x00E5; l&#x00E6;ringsutbyttet.</p>
+</sec>
+<sec id="s0004">
+<title>Metode</title>
+<p>For &#x00E5; f&#x00E5; innblikk i studentenes opplevelser knyttet til PC-bruk i forelesninger gjennomf&#x00F8;rte vi en sp&#x00F8;rreunders&#x00F8;kelse rett i etterkant av fire forelesninger ved h&#x00F8;gskolen i Gj&#x00F8;vik v&#x00E5;ren 2007. En tilsvarende unders&#x00F8;kelse ble gjennomf&#x00F8;rt h&#x00F8;sten 2011 til fire tilsvarende studentgrupper. Dette gjorde det mulig b&#x00E5;de &#x00E5; verifisere funn fra 2007 samt &#x00E5; se p&#x00E5; eventuelle endringer over tid.</p>
+<p>Sp&#x00F8;rreunders&#x00F8;kelsen besto av sp&#x00F8;rsm&#x00E5;l om respondentens alder, kj&#x00F8;nn og dataerfaring samt en serie utsagn omkring erfaringer og holdninger til bruk av PC i forelesningen. Det ble ogs&#x00E5; gitt en serie sp&#x00F8;rsm&#x00E5;l om hva de selv brukte PC til eller hva de observerte at andre gjorde p&#x00E5; sine PC&#x2019;er i forelesningen som nettopp ble avholdt. Svaralternativene var b&#x00E5;de i form av ja/nei, og i form av likert-type skalaer.</p>
+<p>Sp&#x00F8;rreskjemaet forel&#x00E5; i to versjoner, en som PC brukerne (de som brukte PC i den forelesningstimen som unders&#x00F8;kelsen ble utf&#x00F8;rt) besvarte og en som de som ikke brukte PC besvarte (ikke-brukerne). Sp&#x00F8;rsm&#x00E5;lene i de to versjonene av sp&#x00F8;rreskjemaet var direkte sammenlignbare, slik av forskjeller i observasjoner og holdninger mellom brukere og ikke-brukere direkte kan sammenlignes. Spesifikke sp&#x00F8;rsm&#x00E5;l ble bare stilt til en av gruppene.</p>
+<p>Sp&#x00F8;rreskjema ble utdelt helt p&#x00E5; slutten av en vanlig forelesningstime for at studentenes PC-bruk ikke skulle p&#x00E5;virkes av unders&#x00F8;kelsen. Sp&#x00F8;rreunders&#x00F8;kelsen ble b&#x00E5;de i 2007 og i 2011 gjennomf&#x00F8;rt i l&#x00F8;pet av tre virkedager, for &#x00E5; minimere risikoen for rykter om at noen foretok unders&#x00F8;kelser av deres PC bruk.</p>
+<p>Sp&#x00F8;rreunders&#x00F8;kelsen ble hvert av &#x00E5;rene gjennomf&#x00F8;rt i 4 forskjellige klasser uten signifikant overlapp av studenter. Klassene som ble bedt om &#x00E5; svare p&#x00E5; sp&#x00F8;rreunders&#x00F8;kelsen kom fra forskjellige studieretninger og fra de f&#x00F8;rste to &#x00E5;rskullene p&#x00E5; bachleor-niv&#x00E5;. Studieretningene var ingeni&#x00F8;rfag, mediefag og informatikk. Vi valget disse klassene fordi vi vet erfaringsmessig dette er studier hvor PC benyttes en del.</p>
+<p>For at alle studentene skulle ha lik informasjon om hva de skulle v&#x00E6;re med p&#x00E5; ble det utformet en introduksjonstekst som foreleseren leste h&#x00F8;yt for klassen idet sp&#x00F8;rreskjemaene ble utdelt fem minutter f&#x00F8;r timens slutt. Denne teksten gav studentene bakgrunnen for unders&#x00F8;kelsen, hva vi &#x00F8;nsket &#x00E5; f&#x00E5; innsikt i, at &#x00E5; svare er frivillig og at samtlige svar vil behandles anonymt. Data fra sp&#x00F8;rreunders&#x00F8;kelsen er i ettertid behandlet med programvaren IBM SPSS Statistics.</p>
+</sec>
+<sec id="s0005">
+<title>Resultater</title>
+<p>Unders&#x00F8;kelsene ble gjennomf&#x00F8;rt etter samme prosedyre og sp&#x00F8;rreskjema ble benyttet ved begge anledninger. I 2007 var det totalt 77 respondenter (21 kvinner), i 2011 var det 140 respondenter (49 kvinner). Begge &#x00E5;r ble unders&#x00F8;kelsen gjennomf&#x00F8;rt i 4 forskjellige, men sammenlignbare klasser/kurs. Ingen av gruppene som var med p&#x00E5; unders&#x00F8;kelsen hadde diskutert kj&#x00F8;reregler for PC bruk eller lignende.</p>
+<sec id="s0005-0001">
+<title>Omfang av og begrunnelse for PC-bruk</title>
+<p>Det var en &#x00F8;kning av andelen PC-brukere fra 2007 til 2011, men denne er ikke statistisk signifikant. I 2007 var andelen brukere 31,2 &#x0025;, i 2011 var andelen &#x00F8;kt til 39,3 &#x0025;. Endringen kan sannsynligvis forklares ved at flere i 2011 har tilgang til PC. De studentene som benyttet PC under forelesningen rapporterte signifikant mer daglig tid foran PC-en enn de som ikke brukte PC p&#x00E5; forelesningen (t&#x005F;5.3, p &#x003C; 0.01).</p>
+<p>Begge &#x00E5;r ble studentene som ikke anvendte PC spurt hvorfor de ikke gjorde det, og her registrerer vi en endring. I 2007 oppgav 10 av de ikke-brukende studentene (27,8 &#x0025;) hovedgrunnen til &#x00E5; v&#x00E6;re at de ikke hadde b&#x00E6;rbar PC. I 2011 var det kun 1 student (1,9 &#x0025;) som oppga denne grunnen. Dette kan tolkes i retning av at de studentene som n&#x00E5; ikke benytter PC gj&#x00F8;r dette ut fra et valg om det, og ikke fordi de ikke har PC tilgjengelig.</p>
+<fig id="f0001">
+<label>Figur 1:</label>
+<caption><title>Begrunnelser for ikke &#x00E5; bruke PC i forelesninger, 2007 mot 2011</title></caption>
+<graphic xlink:href="21841-100576-1-ED_F0001.jpg"/>
+</fig>
+<p>V&#x00E5;r unders&#x00F8;kelse viser at de studentene som ikke bruker PC oppgir redusert forelesningsverdi som en vesentlig grunn til ikke &#x00E5; benytte den. I v&#x00E5;r unders&#x00F8;kelse var det slik at de som ikke benyttet PC i forelesningen oppgir 75 &#x0025; at de til vanlig ogs&#x00E5; sjelden eller aldri benytter den i forelesninger. Av de som benyttet PC i forelesningen oppgir 74,7&#x0025; at de alltid eller ofte benytter PC i forelesninger. Dette viser at studentene i unders&#x00F8;kelsen som ikke brukte PC heller ikke til vanlig bruker PC i forelesningen. Det synes derfor &#x00E5; v&#x00E6;re to grupperinger av studenter vi her har unders&#x00F8;kt, nemlig de som vanligvis er PC-bruker og de som ikke er PC-brukere under forelesninger. N&#x00E5;r man ikke bruker PC er det ikke fordi man ikke har muligheten, men fordi de velger det bevisst.</p>
+</sec>
+<sec id="s0005-0002">
+<title>&#x00D8;nsker studentene aktiv bruk av PC i forelesninger?</title>
+<p>B&#x00E5;de brukere og ikke-brukere er i hovedsak positive til utsagnet: <italic>&#x201D;Jeg mener l&#x00E6;rerne ved HiG i st&#x00F8;rre grad b&#x00F8;r basere seg p&#x00E5; at studentene aktivt benytter PC under forelesninger</italic>&#x201D;. Samlet sett sier 60.5 &#x0025; av studentene seg helt eller delvis enig i dette utsagnet. Det er imidlertid ikke noe unisont krav fra studentene i denne unders&#x00F8;kelsen at det skal tilrettelegges bedre for bruk av PC i undervisningen, siden 39.5 &#x0025; faktisk sier seg helt eller delvis uenig i utsagnet. Vi finner det overraskende interessant at s&#x00E5;pass mange sier seg uenig i dette utsagnet. Dette sett i sammenheng med den store utbredelsen og p&#x00E5;virkning PCen har i dagens samfunn. Her finner vi en viss sammenheng mellom det &#x00E5; v&#x00E6;re PC-bruker p&#x00E5; den aktuelle forelesningen og holdningen til dette utsagnet (t&#x003D;4.97, p &#x003C;0.01). Ikke overraskende er PC-brukerne mer positive, men selv blant disse er 20.8 &#x0025; helt eller delvis uenig. Holdningene til dette har ikke endret seg fra 2007 til 2011.</p>
+<fig id="f0002">
+<label>Figur 2:</label>
+<caption><title>&#x00D8;nskes mer tilrettelegging for PC-bruk &#x2013; Ja(PC bruker), Nei (ikke-bruker)</title></caption>
+<graphic xlink:href="21841-100576-1-ED_F0002.jpg"/>
+</fig>
+</sec>
+<sec id="s0005-0003">
+<title>Hvordan benytter studentene PC-en under forelesningen?</title>
+<p>Brukere og ikke-brukere ble spurt om hva de brukte PC-en til eller hva de observerte av andres bruk, under forelesingen. Aktivitetene det kunne velges blant ble i analysen av dataene sl&#x00E5;tt sammen til kategoriene <italic>&#x201D;faglig bruk&#x201D;</italic>, og <italic>&#x201D;ikke-faglig bruk&#x201D;</italic>. Faglig bruk best&#x00E5;r av Fagets hjemmeside/LMS, kilder referert til under forelesning og &#x00F8;vrige fagrelaterte nettsider. Ikke-fagelig bruk best&#x00E5;r av nettaviser/nyheter, underholdning (YouTube, Humorsider etc.), generell surfing, e-post/Instant Messaging, og bruk av sosiale medier. For hver aktivitet kunne respondentene velge mellom tre niv&#x00E5;er av aktiviteten, ingenting &#x2013; litt &#x2013; mye.</p>
+<p>Grafen i <xref ref-type="fig" rid="f0003">figur 3</xref> viser en gjennomsnittlig sk&#x00E5;re fra 0(ingenting) til 2(mye) innen de 8 ulike faglige og ikke faglige kategoriene.</p>
+<fig id="f0003">
+<label>Figur 3</label>
+<caption><title>Sammenligning av oppgitt bruk og observert bruk</title></caption>
+<graphic xlink:href="21841-100576-1-ED_F0003.jpg"/>
+</fig>
+<p>Sk&#x00E5;rene for de to indeksene ble omgjort til z-sk&#x00E5;rer (<xref ref-type="fig" rid="f0004">figur 4</xref>) for at de lettere skal kunne sammenlignes. Z-sk&#x00E5;ren er hver enkelt sk&#x00E5;re uttrykt i avstand i standardavvik fra indeksens gjennomsnitt, og kompenserer dermed for at indeksene best&#x00E5;r av et forskjellig antall ledd.</p>
+<fig id="f0004">
+<label>Figur 4:</label>
+<caption><title>Faglig og ikke-faglig bruk rapportert av brukere(Ja) og ikke-brukere(Nei).</title></caption>
+<graphic xlink:href="21841-100576-1-ED_F0004.jpg"/>
+</fig>
+<p>Det er viktig &#x00E5; bemerke til <xref ref-type="fig" rid="f0003">figur 3</xref> og <xref ref-type="fig" rid="f0004">4</xref> at PC-brukeren kun uttaler seg om sin egen bruk (1 bruker), mens en som har observert andre sin PC-bruk gjerne kan ha sett mange ulike PC&#x2019;er. De relative forskjellene er likevel s&#x00E5; systematiske at vi kan bruke resultatene for &#x00E5; si at underholdningsbruk forstyrrer mer enn faglig bruk.</p>
+<p>Det vi ser av dataene er at brukere og ikke-brukere rapporterer det relative forholdet mellom faglig og ikke-faglig bruk helt forskjellig. Forskjellen er mindre n&#x00E5;r vi ser p&#x00E5; rapportert faglig bruk enn n&#x00E5;r det gjelder ikke-faglig bruk. Ikke-brukerne rapporterer vesentlig mer av ikke-faglig bruk (t&#x003D;-6.59, p &#x003C; 0.01). PC-brukerne rapporterer signifikant mer faglig bruk (t&#x003D;3.35, p &#x003C; 0.01). For &#x00F8;vrig rapporterte PC-brukere selv at de i hovedsak eller utelukkende, benyttet PC fagrelatert i den aktuelle forelesningen (81,9 &#x0025;).</p>
+<p>Her m&#x00E5; vi ta med at ikke-brukere kan basere sin vurdering p&#x00E5; observasjon av mange brukere, mens brukerne blir spurt om sin egen bruk.</p>
+<p>Vi finner en viss &#x00F8;kning i rapportert faglig bruk fra 2007 til 2011 (t&#x003D;3.28, p&#x003C; 0.01) bruker og ikke-brukere sett under ett, mens det for ikke&#x2013;faglig bruk har v&#x00E6;rt liten endring. Dette kan indikere at forelesere i noen grad har integrert PC-bruk i undervisningen.</p>
+<p>Basert p&#x00E5; dette tolker vi det som at sensitiviteten for ikke-faglig bruk under forelesninger er sv&#x00E6;rt h&#x00F8;y, og at dette potensielt er et sterkt distraksjonselement for forelesningsdeltagere som ikke selv benytter PC. Om vi rangerer de forskjellige elementene som inng&#x00E5;r i &#x201D;ikke-faglig bruk&#x201D; i forhold til hvor forskjellen mellom brukere og ikke-brukere er st&#x00F8;rst, er det vi har kalt &#x201D;Underholdning (film, YouTube, humorsider &#x2026;)&#x201D;, det som peker seg ut (t&#x003D;7,23, p&#x003D;&#x003C;0.01). N&#x00E5;r det gjelder forskjeller mellom brukere og ikke-brukeres rapportert bruk av e-post er det liten forskjell mellom disse. Dette tolker vi til at irrelevante aktiviteter blir lagt mer merke til enn mer diskrete aktiviteter som e-post.</p>
+<fig id="f0005">
+<label>Figur 5:</label>
+<caption><title>Forskjeller i rapportert underholdnings bruk(tv) og e-post bruk (th) fra brukere(Ja) og ikke-brukere (Nei)</title></caption>
+<graphic xlink:href="21841-100576-1-ED_F0005.jpg"/>
+</fig>
+<p>Et interessant funn i v&#x00E5;r unders&#x00F8;kelse er alts&#x00E5; at PC-brukerne systematisk oppgir h&#x00F8;yere grad av faglig PC-bruk og mindre &#x201D;&#x00F8;vrig&#x201D; PC bruk, enn det ikke PC-brukerne oppgir.</p>
+<p>Forskjellen p&#x00E5; ikke-brukere og brukeres rapporterte bruk er entydig for alle underkategorier innen faglig og ikke faglig bruk. Brukerne rapporterer gjennomg&#x00E5;ende mer faglig aktiviteter, mens ikke-brukerne rapporterer mer ikke faglig aktivitet. Vi har ikke noe grunnlag for &#x00E5; vite hvilke av disse observasjonene som er mest sanne, men det interessante er det relative forholdet mellom de to gruppene.</p>
+</sec>
+<sec id="s0005-0004">
+<title>Er PC bruk et forstyrrende element i forelesningen?</title>
+<p>Ikke-brukerne ble bedt om &#x00E5; forholde seg til noen utsagn ang&#x00E5;ende reaksjoner p&#x00E5; at medstudenter anvender PC under forelesningen. To av utsagnene var: <italic>&#x201D;Medstudenters PC-bruk p&#x00E5;virker ikke mitt utbytte&#x201D;</italic> og <italic>&#x201D;Underholdningsrelatert PC-bruk er sv&#x00E6;rt forstyrrende&#x201D;</italic>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Tabell 1:</label>
+<caption><title>Ikke brukeres reaksjon p&#x00E5; PC-bruk</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"></th>
+<th align="center"><bold>P&#x00E5;virker meg ikke</bold></th>
+<th align="center"><bold>Underholdningsbruk forstyrrer</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><bold>Uenig</bold></td>
+<td align="center">33 (24.4 &#x0025;)</td>
+<td align="center">23 (17.2 &#x0025;)</td>
+</tr>
+<tr>
+<td align="center"><bold>Delvis enig</bold></td>
+<td align="center">49 (36.3 &#x0025;)</td>
+<td align="center">44 (32.8 &#x0025;)</td>
+</tr>
+<tr>
+<td align="center"><bold>Helt enig</bold></td>
+<td align="center">53 (39.3 &#x0025;)</td>
+<td align="center">67 (50.0 &#x0025;)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Fordelingen av svarene p&#x00E5; disse utsagnene tolker vi som at ikke-brukerne generelt sett i liten grad forstyrres av PC bruk, men at de absolutt forstyrres av bruk som oppfattes som &#x201D;underholdningsbruk&#x201D;. Dette er et vesentlig poeng for &#x00E5; avklare spilleregler for bruk av PC i forelesninger.</p>
+</sec>
+</sec>
+<sec id="s0006">
+<title>Konklusjon</title>
+<p>Studien v&#x00E5;r viser at selv om studentene har mulighet til &#x00E5; bruke PC, s&#x00E5; velger flertallet &#x00E5; ikke gj&#x00F8;re dette. I den nyeste unders&#x00F8;kelsen fra 2011 var det kun en av 140 som ikke hadde PC, men likevel var det bare ca 40&#x0025; som benyttet PC i forelesningen. For disse studentene s&#x00E5; er hovedgrunnen at verdien p&#x00E5; forelesningen reduseres. Hverken blant brukere eller ikke-brukere er det noe unisont krav om en ytterligere tilrettelegging for PC bruk.</p>
+<p>Helt klare funn i unders&#x00F8;kelsen er at ikke-faglig bruk av PC i forelesningssituasjonen oppfattes som sv&#x00E6;rt forstyrrende av medstudenter og blir ogs&#x00E5; lagt godt merke til av de som ikke bruker PC. Faglig bruk av PC oppfattes i liten grad som forstyrrende av medstudenter.</p>
+<p>Basert p&#x00E5; funnene i unders&#x00F8;kelsen anbefaler vi at det b&#x00F8;r utarbeides retningslinjer for studenters bruk av PC i forelesningssituasjonen. En mer &#x00E5;pen debatt rundt bruk av PC i forelesninger er n&#x00F8;dvendig for &#x00E5; ivareta et godt l&#x00E6;ringsmilj&#x00F8;.</p>
+</sec>
+</body>
+<back>
+<ref-list id="referanser">
+<title>Referanser</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>ADAMS</surname>, <given-names>D</given-names></string-name></person-group>. <year>2006</year>. <article-title>Wireless laptops in the classroom (and the sesame street syndrome)</article-title>. <source><italic>Communications of the ACM</italic></source>, <volume>49</volume>, <fpage>25</fpage>-<lpage>27</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>BHAYANI</surname>, <given-names>P. D</given-names></string-name></person-group>. <year>2006</year>. <article-title>HLS debates laptops in class</article-title>. <source><italic>The Harvard Crimson Online Edition</italic></source>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="thesis"><person-group person-group-type="author"><string-name><surname>BRUBAKER</surname>, <given-names>A. T</given-names></string-name></person-group>. <year>2006</year>. <source><italic>Faculty perception of the impact of student laptop use in a wireless Internet environment on the classroom learning environment and teaching</italic></source>. <comment>Master thesis</comment>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>COHEN</surname>, <given-names>J. S</given-names></string-name></person-group>. <year>2006</year>. <article-title>E-slacking: It&#x0027;s laptop over lecture: When classes are less than riveting, graduate students are jumping online to shop and e-mail, but some professors are fighting back</article-title>. <source><italic>Chicago Tribune (IL)</italic></source>..</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>FRIED</surname>, <given-names>C. B</given-names></string-name></person-group>. <year>2008</year>. <article-title>In-Class laptop use and its effects on students learning</article-title>. <source><italic>Computeres &#x0026; Education</italic></source>, <volume>50</volume>, <fpage>906</fpage>-<lpage>904</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>GRACE-MARTIN</surname>, <given-names>M.</given-names></string-name> &#x0026; <string-name><surname>GAY</surname>, <given-names>G</given-names></string-name></person-group>. <year>2001</year>. <article-title>Web browsing, mobile computing and academic performance</article-title>. <source><italic>Educational Technology &#x0026; Society</italic></source>, <volume>4</volume>, <fpage>95</fpage>-<lpage>107</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>LINDROTH</surname>, <given-names>T.</given-names></string-name> <string-name><given-names>B.</given-names>, <surname>MAGNUS</surname></string-name></person-group> <year>2010</year>. <article-title>Laptopers in an educational practice. Promoting the personal learning situation</article-title>. <source><italic>Computers &#x0026; Education</italic></source> <volume>54</volume>, <fpage>311</fpage>-<lpage>320</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>SSB</surname>, <given-names>S. S.</given-names></string-name></person-group>-. <year>2010</year>. <source><italic>Norsk mediebarometer 2010</italic></source> [Online]. Available: <comment><ext-link ext-link-type="uri" xlink:href="http://www.ssb.no/medie/sa121/internett.pdf">http://www.ssb.no/medie/sa121/internett.pdf</ext-link></comment></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

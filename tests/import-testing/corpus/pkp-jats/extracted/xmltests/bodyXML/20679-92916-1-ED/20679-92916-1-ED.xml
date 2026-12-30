@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20679-92916-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>A novel radial water tread maze tracks age-related cognitive decline in mice.</article-title>
+</title-group>
+<contrib-group><contrib contrib-type="author">
+<name>
+<surname>Pettan-Brewer</surname>
+<given-names initials="C.">Christina</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Touch</surname>
+<given-names initials="D.V.">Dylan V</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wiley</surname>
+<given-names initials="J.C.">Jesse C</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hopkins</surname>
+<given-names initials="H.C.">Heather C</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Rabinovitch</surname>
+<given-names initials="P.S.">Peter S</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ladiges</surname>
+<given-names initials="W.C.">Warren C</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001">Department of Comparative Medicine, University of Washington, Seattle, WA, 98195 USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><label>*</label>Corresponding author: Dr. Warren C Ladiges, Department of Comparative Medicine, BOX 357190, School of Medicine, University of Washington, Seattle, WA 98195, Phone: (206) 685-3260, FAX: (206) 685-3006, <email>wladiges@u.washington.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-24"><day>24</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>There is currently no treatment and cure for age related dementia and cognitive impairment in humans. Mice suffer from age-related cognitive decline just as people do, but assessment is challenging because of cumbersome and at times stressful performance tasks. We developed a novel radial water tread (RWT) maze and tested male C57BL/6 (B6) and C57BL/6 x Balb/c F1 (CB6F1) mice at ages 4, 12, 20 and 28 months. B6 mice showed a consistent learning experience and memory retention that gradually decreased with age. CB6F1 mice showed a moderate learning experience in the 4 and 12 month groups, which was not evident in the 20 and 28 month groups. In conclusion, CB6F1 mice showed more severe age-related cognitive impariment compared to B6 mice and might be a suitable model for intervention studies. In addition, the RWT maze has a number of operational advantages compared to currently accepted tasks, and can be used to assess age-related cognition impairment in B6 and CB6F1 mice as early as 12 months of age.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>maze</kwd>
+<kwd>Mouse cognition</kwd>
+<kwd>maze</kwd>
+<kwd>Mouse cognition</kwd>
+<kwd>maze</kwd>
+<kwd>Mouse cognition</kwd>
+<kwd>maze</kwd>
+<kwd>Mouse cognition</kwd>
+<kwd>maze</kwd>
+<kwd>Mouse cognition</kwd>
+</kwd-group>
+<counts>
+<fig-count count="2"/>
+<table-count count="0"/>
+<ref-count count="7"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<label>1.</label><title>Introduction</title>
+<p>Decline in cognition is one of the major factors affecting quality of life in humans with increasing age. Memory impairment and dementia are assessed by a number of well-established procedures. Mice are used as models for aging research and suffer from age-related cognitive decline just as people do. However, assessment is challenging because of cumbersome and at times stressful testing conditions. Swimming is aversive to mice, and is the basis for the classic Morris water maze cognitive memory task described in many research publications [<xref ref-type="bibr" rid="cit0001">Barnes, 1979</xref>]. The swim test has been the gold standard for assessment of cognitive function in mice, but is difficult to set up in specific pathogen free facilities. The natural tendency of mice to escape bright light exposure is the basis for the Barnes radial maze behavioral test [<xref ref-type="bibr" rid="cit0005">Magnusson, 1998</xref>]. The Barnes maze requires visual cues to optimize the cognitive performance. We wanted to combine the aversive qualities of both tasks in a paradigm that had minimal interpretive disadvantages. We therefore developed a novel radial maze using a shallow layer of water requiring mice to wade to a dark escape hole containing a warm environment, food and drinking water as a positive reinforcement. Using this radial water tread (RWT) maze paradigm, we have shown that mice expressing mitochondrial catalase have improved cognition [<xref ref-type="bibr" rid="cit0002">Enns et al., 2009</xref>], and APP/Psen1 mutant mice (model for Alzheimer&#x2019;s disease) treated with phenylbutyrate maintain normal cognition with age compared to untreated mutant littermates that experience a severe decrease in cognitive ability with age [<xref ref-type="bibr" rid="cit0007">Wiley et al., 2011</xref>].We describe in this report the application of this novel cognitive paradigm in assessing the learning and memory capacity of two genetic wild type strains of mice at 4, 12, 20 and 28 months of age.</p>
+</sec>
+<sec id="s0002">
+<label>2.</label><title>Material and methods</title>
+<sec id="s0002-0001">
+<label>2.1</label><title>Experimental subjects</title>
+<p>C57BL/6 (B6) (N=93) and Balb/c x C57BL/6 F1 (CB6F1) (N=93) male mice were obtained from the NIA mouse contract colony (Charles River, USA) at age groups of 4, 12, 20, and 28 months. Mice were housed at the animal research facility at the University of Washington and provided free access to a standard rodent diet (PicoLab<sup>R</sup> Rodent Diet 20, Lab Diet, USA), water <italic>ad libitum</italic>, and acclimated for one week prior to testing. Animals were maintained throughout the study in a controlled environment (71F and 35% humidity) and a 12 h light/dark cycle, with behavioral tests conducted during the 12 h light cycle. All procedures were performed in accordance with protocols approved by the Animal Care and Use Committee at the University of Washington.</p>
+</sec>
+<sec id="s0002-0002">
+<label>2.2.</label><title>Cognitive assessment</title>
+<p>Mice were introduced into an approximately 30 inch circular galvanized metal enclosure with nine holes in the sides at regular intervals (<xref ref-type="fig" rid="f0001">Figure 1</xref>). One of the holes led to a dark &#x201C;safe box&#x201D; with a heating pad, food and gel. The escape route and the decoy holes extended back to similar distances before either terminating, or bending at a 90 degree angle to prevent direct visual determination of the escape route. A bright light was placed overhead, and about one inch of room-temperature fresh water added to the tank. The mice were introduced into the center of the enclosure which contained unique visual images and objects along the sides, to function as spatial cues for the animal. The mice were then required to find the escape route from the enclosure. The maze was always placed in the same location in the room and the experimenter was positioned in the same location and side during the entire experiment. The water in the tank was changed and the tank was cleaned and sterilized between each cage of mice to ensure consistency of environmental conditions. The animal was allowed to search for the correct escape exit for a 3 minute period, after which time, the animal was hand guided to the correct escape route in the first training days. Once the animal found the escape route, it was allowed to remain in the heated &#x201C;safe box&#x201D; for two minutes prior to engaging in the next training trial. Mice were excluded from the group experiments if there were no successful escapes within the first two days, which usually reflected a general lack of antipathy for the task conditions, and hence no motivation to perform the task. If the animals placed the anterior portion of their body into a false escape route and did not voluntarily re-initiate exploration behavior within 10 seconds, the animal was gently placed back in the center of the tank.</p>
+<fig id="f0001"><label>Figure 1</label><caption><title><bold>The radial water tread (RWT) maze is a low cost, low maintenance apparatus that is efficient to operate.</bold> The apparatus consists of a 30 inch circular galvanized enclosure with nine holes placed in the sides at regular intervals, as shown in (A) a photo and (B) a schematic drawing. The holes are rimmed with plastic pipe fittings. Eight of the holes are blocked and serve as decoys. One of the holes leads to a dark, escape &#x201C;safe box&#x201D; hosting a comforting heating pad, food and gel. All holes extend outward similar distances before either terminating, or bending at a 90 degree angle to prevent direct visual determination of the actual escape route. The tub is filled with about one inch of water pre-warmed to room temperature, and a bright light is positioned directly over the entire apparatus to provide the escape incentives.</title></caption>
+<graphic xlink:href="20679-92916-1-ED_F0001.jpg"/>
+</fig>
+<p>The animals were given three trials per training day during a period known as the acquisition phase which ran for 4 days. On day 5 and day 12, a probe trial was performed and the target exit was changed to a different location. The maze was rotated and re-adjusted so that the holes and the internal visual queues were still in the same positions as for the training days. Thus we employed a four day training period followed by the test days (probe trials) for shorter term and longer term memory evaluations (days 5 and 12 respectively).</p>
+</sec>
+<sec id="s0002-0003">
+<label>2.3.</label><title>Statistical analysis</title>
+<p>Numerical data was calculated using the Student&#x2019;s <italic>t</italic>-distribution and calculation of <italic>p</italic>-values.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<label>3.</label><title>Results and discussion</title>
+<p>B6 mice showed a consistent learning experience that decreased with each age group (<xref ref-type="fig" rid="f0002">Figure 2A</xref>). The average latency times during the four day acquisition phase were 1.6 min to 0.8 min for the 4, 12 and 20 month age groups and 2.1 min to 1.5 min in the 28 month age group. During the probe trial on day 5 there was a significant difference in memory between the 4 and 28 month groups, with average latency times of 0.2 min and 1.2 min, respectively. Average latency times for the day 12 probe trial were 0.2 min for 4 and 12 month groups, and 0.8 min and 1.2 min for 20 and 28 month groups. We thus showed that latency times for B6 mice were significantly different between the younger and older age groups in the acquisition phase as well as during the probe trials on days 5 and 12 with p-values significant at &#x003C; 0.001 for all data sets.</p>
+<fig id="f0002"><label>Figure 2</label><caption><title><bold>Learning and memory were moderately impaired with increasing age in B6 mice, but impairment was much more severe in CB6F1 mice with age.</bold> The data in figure 2 represent the average latency times of 3 trials each day during the acquisition phase (learning), and the day 5 and day 12 probe days (for shorter term and longer term memory assessment, respectively). All mice were males with 93 animals for each genotype and a range of 20 to 23 mice for each age cohort. (A) C57BL/6 (B6) mice demonstrated exquisite learning and shorter term and longer term memory retention at 4 months of age. Latency times increased with increasing age. P values were &#x2264; 0.001. (B) CB6F1 mice showed no significant learning ability and no memory retention at 28 months of age. The 4 and 12 month age groups did have decreased latency times for the acquisition and probes trials suggesting the strain has the ability to learn and retain memory at a young age. P values were &#x2264; 0.001.</title></caption>
+<graphic xlink:href="20679-92916-1-ED_F0002.jpg"/>
+</fig>
+<p>CB6F1 mice at younger ages showed a moderate acquired learning experience with average latency times of 2.0 min to 0.9 min in the 4 and 12 month groups in the acquisition phase (<xref ref-type="fig" rid="f0002">Figure 2B</xref>). However, learning was not evident in the 20 and 28 month groups with average latency times of 2.4 min to 1.8 min. During the probe trial on day 5, memory retention was evident in the two younger age groups with average latency times of 0.5 min and 0.9 min, respectively. The 28 month group had no evidence of memory retention. The day 12 probe trial for CB6F1 mice showed similar findings as the probe trial on day 5, with latency times of 0.3 min and 0.33 min for the two younger groups, respectively, and no evidence of memory retention in the 28 month group. Data sets were significant at p &#x003C; 0.001.</p>
+<p>Our aim was to establish a model of age-related memory decline in different mouse strains using a novel cognitive paradigm, the radial water tread (RWT) maze. The RWT maze bears some resemblance to the Morris water maze and the Barnes maze spatial memory tests. It was used because it is easy to set up and administer and limits the exposure of mice to sources of infection, and with less dependence on limited exercise tolerance (swimming) of old mice. Our data showing significant learning and memory impairment at old ages further validates the RWT maze as a useful screening paradigm for cognitive assessment in mice.</p>
+<p>B6 mice performed well in the RWT maze similar to previous reports in other spatial memory tasks. The data suggest that they were rapid learners during their young and adult life as has been previously reported [<xref ref-type="bibr" rid="cit0006">Mechan et al., 2009</xref>]. On the other hand, our data suggest that CB6F1 mice were much less efficient at learning than B6 mice with age, and had very little memory capacity at old age. Balb/c mice have been reported to show no apparent improvement during the acquisition learning phase [<xref ref-type="bibr" rid="cit0004">Koopmans et al., 2003</xref>], which is similar to our findings in old CB6F1 mice. Young CB6F1 mice showed some impairment in cognitive ability while old CB6F1 mice were more severely impaired suggesting that this strain might be useful to investigate intervention of age-related memory decline.</p>
+<p>An issue with cognition testing of old animals is whether existing disease conditions or impairments effecting mobility or sensory acuity might affect latency times. We feel confident that the data generated with the RWT maze is relevant because open field activity showed that CB6F1 mice, with extensive learning and memory impairments, were actually more active than B6 mice, especially at older ages, and they performed equally well on the rotarod apparatus. In addition, there was no difference in severity of cataracts with age in the two genotypes (manuscript in preparation). Therefore, it appears that these age-related physiological conditions did not skew the data generated by the RWT maze task.</p>
+<p>In conclusion, there is currently still no treatment and cure for age related dementia and cognitive impairment in humans, largely because the pathogenesis has not been fully understood. Mice are ideal for studying mechanisms of age-related memory impairment if the correct strain is selected. We emphasize the importance of using an efficient and productive cognitive assessment paradigm, and suggest that the RWT maze has a number of operational advantages compared to currently accepted tasks.</p>
+</sec>
+</body><back>
+<ack><title>Acknowledgements</title>
+<p>This study was supported by the Nathan Shock Center of Excellence in the Basic Biology of Aging at the University of Washington, grant number P30 AG013280.</p></ack>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Barnes</surname> <given-names>CA</given-names></string-name></person-group>. <article-title>Memory deficits associated with senescence: a neurophysiological and behavioral study in the rat</article-title>. <source><italic>J Comp Physiol Psychol</italic></source> <year>1979</year> <month>Feb</month>; <volume>93</volume>(<issue>1</issue>):<fpage>74</fpage>&#x2013;<lpage>104</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Enns</surname> <given-names>LC</given-names></string-name>, <string-name><surname>Morton</surname> <given-names>JF</given-names></string-name>, <string-name><surname>Treuting</surname> <given-names>PR</given-names></string-name>, <string-name><surname>Emond</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Wolf</surname> <given-names>NS</given-names></string-name>, <string-name><surname>Dai</surname> <given-names>DF</given-names></string-name>, <string-name><surname>McKnight</surname> <given-names>GS</given-names></string-name>, <string-name><surname>Rabinovitch</surname> <given-names>PS</given-names></string-name>, <string-name><surname>Ladiges</surname> <given-names>WC</given-names></string-name></person-group>. <article-title>Disruption of protein kinase A in mice enhances healthy aging</article-title><italic>.</italic> <source><italic>PLoS One</italic></source>. <year>2009</year> <month>Jun 18</month>; <volume>4</volume>(<issue>6</issue>):<fpage>e5963</fpage>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fouquet</surname> <given-names>C</given-names></string-name>, <string-name><surname>Petit</surname> <given-names>GH</given-names></string-name>, <string-name><surname>Auffret</surname> <given-names>A</given-names></string-name>, <string-name><surname>Gaillard</surname> <given-names>E</given-names></string-name>, <string-name><surname>Rovira</surname> <given-names>C</given-names></string-name>, <string-name><surname>Mariani</surname> <given-names>J</given-names></string-name></person-group>, <article-title>Rondi-Reig. Early detection of age-related memory deficits in individual mice</article-title>. <source><italic>Neurobiol Aging</italic></source> <year>2011</year> (<issue>32</issue>): <fpage>1881</fpage>&#x2013;<lpage>1895</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Koopmans</surname> <given-names>G</given-names></string-name>, <string-name><surname>Blokland</surname> <given-names>A</given-names></string-name>, <string-name><surname>van Nieuwenhuijzen</surname> <given-names>P</given-names></string-name>, <string-name><surname>Prickaerts</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Assessment of spatial learning abilities of mice in a new circular maze</article-title>. <source><italic>Physio and Behavior</italic></source> <year>2003</year> (<issue>79</issue>): <fpage>683</fpage>&#x2013;<lpage>693</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Magnusson</surname> <given-names>KR</given-names></string-name></person-group>. <article-title>Aging of glutamate receptors: correlations between binding and spatial memory performance in mice</article-title><italic>.</italic> <source><italic>Mech Ageing Dev</italic></source> <year>1998</year> <month>Sep 1</month>;<volume>104</volume>(<issue>3</issue>):<fpage>227</fpage>&#x2013;<lpage>48</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mechan</surname> <given-names>AO</given-names></string-name>, <string-name><surname>Wyss</surname> <given-names>A</given-names></string-name>, <string-name><surname>Rieger</surname> <given-names>H</given-names></string-name> and <string-name><surname>Mohajeri</surname> <given-names>MH</given-names></string-name></person-group>. <article-title>A comparison of learning and memory characteristics of young and middle-aged wild type mice in the IntelliCage</article-title>. <source><italic>J Neuroscience Meth</italic></source>. <year>2009</year> <volume>180</volume>:<fpage>43</fpage>&#x2013;<lpage>51</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wiley</surname>, <given-names>Jesse C</given-names></string-name>, <string-name><surname>Pettan-Brewer</surname>, <given-names>C</given-names></string-name> and <string-name><given-names>W</given-names> <surname>Ladiges</surname></string-name></person-group>. <article-title>Phenylbutyric Acid reduces amyloid plaques and rescues cognitive behavior in AD transgenic mice</article-title>. <source><italic>Aging Cell</italic></source>. <year>2011</year> <month>Jun</month>;<volume>10</volume>(<issue>3</issue>):<fpage>418</fpage>&#x2013;<lpage>28</lpage>.</mixed-citation></ref>
+</ref-list>
+</back></article>

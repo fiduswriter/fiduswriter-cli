@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">22585-100490-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Visual Mnemonics for serum protein electrophoresis</article-title>
+</title-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-09"><day>09</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="1"/>
+<table-count count="0"/>
+<ref-count count="2"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec>
+<title/>
+<p>Mnemonics are systems to improve and assist memory. These learning techniques are widely used in different settings, and its name derives from the Greek goddess of memory, Mnemosyne, daughter of Gaia and Uranus. Medicine learning is no exception for use of these tools (<xref ref-type="bibr" rid="cit0001">1</xref>). Mnemonics based in letters and word listings, however, have natural limitations because of the language used may not be of general knowledge and therefore not at general reach. On the other hand, visual Mnemonics may have a broader reach and be useful regardless of language or cultural background.</p>
+<p>Since its description and introduction to clinical practice, serum protein electrophoresis has been useful as a first-line test for serum albumin and globulins and to identify monoclonal gammopathies, agammaglobulinemia, polyclonal production of immunoglobulins and increase/decrease of other proteins (<xref ref-type="bibr" rid="cit0002">2</xref>). The electrophoresis drawing provided by laboratory shows five main protein fraction of serum. Nevertheless, it is sometimes difficult for students, residents, nurses and non specialized medical practitioners to remember and recognize these fractions. After dealing with this difficulty with medical students and residents, we propose here an easy to remember, visual mnemonics for this purpose. <xref ref-type="fig" rid="f0001">Figure 1</xref> (A) shows the schematic representation of a normal serum protein electrophoresis densitometric scanning with the albumin fraction alpha 1, alpha 2, beta and, gamma peaks. By holding the right hand as shown (B), we can recall the shape of the normal electrophoresis, from which we can derive changes in its profile indicating abnormality, mainly in clinically relevant gamma fraction (i.e a spike for monoclonal gammopathies, a broad peak for polyclonal gammopathies or absence for agammaglobulinemia) (<xref ref-type="bibr" rid="cit0002">2</xref>). Although this hand-aided outline is by no means a diagnostic mnemonics for itself, to recall the normal profile and the five main peaks of serum protein electrophoresis scanning is the first step to detect changes/anomalies and alert for further testing and diagnosis by proper techniques.</p>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption>
+<title>Right hand position for serum protein electrophoresis mnemonics</title></caption>
+<graphic xlink:href="22585-100490-1-CE_F0001.jpg"/>
+</fig>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>Reference:</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Yousaf</surname> <given-names>S</given-names></string-name>, <string-name><surname>Chaudhry</surname> <given-names>M.</given-names></string-name></person-group> <source>Mnemonics for Medical Undergraduates</source>. <publisher-loc>Knutsford, Cheshire WA16 8DX</publisher-loc>: <publisher-name>PasTest Ltd</publisher-name>; <year>2006</year>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>O&#x2019;Connell</surname> <given-names>TX</given-names></string-name>, <string-name><surname>Horita</surname> <given-names>TJ</given-names></string-name> and <string-name><surname>Kasravi</surname> <given-names>B.</given-names></string-name></person-group> <article-title>Understanding and interpreting serum protein electrophoresis</article-title>. <source>Am Fam Physician</source> <year>2005</year>; <volume>71</volume>: <fpage>105</fpage>&#x2013;<lpage>12</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

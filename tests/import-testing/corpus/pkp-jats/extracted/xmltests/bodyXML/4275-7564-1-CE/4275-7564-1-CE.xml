@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">4275-7564-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Keeping Learning Central: A Model for Implementing Emerging Technologies</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Willcockson</surname>
+<given-names initials="I.U.">Irmgard U.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Phelps</surname>
+<given-names initials="C.L.">Cynthia L.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">School of Health Information Sciences, University of Texas Health Science Center at Houston, Houston, TX</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Correspondence:</bold> Irmgard U. Willcockson, PhD, School of Health Information Sciences, University of Texas Health Science Center at Houston, 7000 Fannin Suite 600, Houston, TX 77030, Phone: (713) 500 &#x2013; 3627, Fax:(713) 500-3907, Email:<email>Irmgard.Willcockson@uth.tmc.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-09"><day>09</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Technology integration continues to be a challenge for health science faculty. While students expect emerging technologies to be used in the classroom, faculty members desire a strategic process to incorporate technology for the students&#x2019; benefit. We have developed a model that provides faculty a strategy for integrating emerging technologies into the classroom. The model is grounded in student learning and may be applied to any technology. We present the model alongside examples from faculty who have used it to incorporate technology into their health sciences classrooms.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords</title>
+<kwd>Technology Integration</kwd>
+<kwd>Emerging Technologies</kwd></kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="3"/>
+<ref-count count="16"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title/><p>Emerging technologies are more accessible, less expensive, and easier to learn than their predecessors. Nevertheless, incorporating them into education remains a challenge. Sometimes faculty members question the utility of new technologies and desire a strategic way to incorporate them into their classrooms that is effective, efficient, and worth their time and effort.</p>
+<p>Technology integration is an issue at all levels of education, from one learning activity in one classroom to institution-wide programs.1 <xref ref-type="table" rid="t0001">Table 1</xref> summarizes a number of technology integration models and compares them to eTIME, the emerging Technology Integration Model for Education we have developed. The first three columns provide the name of the model, a brief description, and the source. The next column indicates the level of education (for example individual lesson, curriculum) for which the model is suited. The next three columns indicate whether or not the model contains the learning problem, references learning theory and/or assists with technology selection. The last column indicates whether there appears to be a link between the previous three elements within the model. Several of the models do not address learning theory and an understanding of how people learn. In our view, this is a critical flaw of technology integration models when the end goal is student learning. Several other models lack a strong connection between the choice of a particular technology and learning outcomes. We believe faculty members will have more difficulty using these models to select a technology rationally.</p>
+<table-wrap id="t0001" orientation="portrait"><label>Table 1</label>
+<caption>
+<title>Comparison of Technology Integration Models</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Model</th>
+<th align="center">Brief Description of Model</th>
+<th align="center">Reference</th>
+<th align="center">Content Level</th>
+<th align="center">Problem</th>
+<th align="center">Learning Theory</th>
+<th align="center">Technology Selection Addressed</th>
+<th align="center">Comments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Assure</td>
+<td align="left">Analyze learners; state objectives; select media and materials; utilize media and materials; require learner participation; evaluate and revise</td>
+<td align="left">Heinich et al<xref ref-type="bibr" rid="cit0002"><sup>2</sup></xref></td>
+<td align="left">All</td>
+<td align="left">x</td>
+<td align="left"/>
+<td align="left"/>
+<td align="left">Technology selection not linked to learning problem</td>
+</tr>
+<tr>
+<td align="left">ICARE</td>
+<td align="left">Introduce; connect; apply; reflect; extend</td>
+<td align="left">Hoffman &#x0026; Ritchie<xref ref-type="bibr" rid="cit0003"><sup>3</sup></xref></td>
+<td align="left">Learning activity/ lesson</td>
+<td align="left">x</td>
+<td align="left"/>
+<td align="left">x</td>
+<td align="left">Technology selection not linked to learning problem</td>
+</tr>
+<tr>
+<td align="left">Generic</td>
+<td align="left">Considers pedagogy, social interaction and technology</td>
+<td align="left">Wang<xref ref-type="bibr" rid="cit0004"><sup>4</sup></xref></td>
+<td align="left">Learning activity/ lesson</td>
+<td align="left">x</td>
+<td align="left"/>
+<td align="left">x</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">Systematic Planning</td>
+<td align="left">Linear model consists of problem statement; learning objectives; technology; rationale; strategies; assessment and reflection</td>
+<td align="left">Wang &#x0026; Woo<xref ref-type="bibr" rid="cit0005"><sup>5</sup></xref></td>
+<td align="left">All</td>
+<td align="left">x</td>
+<td align="left"/>
+<td align="left">x</td>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">3D</td>
+<td align="left">Consists of information; technology and instructional design</td>
+<td align="left">Liu &#x0026; Johnson<xref ref-type="bibr" rid="cit0001"><sup>1</sup></xref></td>
+<td align="left">All</td>
+<td align="left">x</td>
+<td align="left"/>
+<td align="left">x</td>
+<td align="left">Technology selection not linked to learning problem or theory</td>
+</tr>
+<tr>
+<td align="left">RIPPLES</td>
+<td align="left">Considers resources; infrastructure; people; policies; learning; evaluation and support</td>
+<td align="left">Surrey<xref ref-type="bibr" rid="cit0006"><sup>6</sup></xref></td>
+<td align="left">All</td>
+<td align="left">x</td>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">SECTIONS</td>
+<td align="left">Considers students, ease of use and reliability; cost; teaching and learning; interactivity; organizational issues; novelty; speed</td>
+<td align="left">Bates &#x0026; Poole<xref ref-type="bibr" rid="cit0007"><sup>7</sup></xref></td>
+<td align="left">All</td>
+<td align="left">x</td>
+<td align="left">Partial</td>
+<td align="left">x</td>
+<td align="left">Technology selection not linked to learning theory</td>
+</tr>
+<tr>
+<td align="left">eTIME</td>
+<td align="right"/>
+<td align="left">Current Paper</td>
+<td align="left">Learning activity/ lesson</td>
+<td align="left">x</td>
+<td align="left">x</td>
+<td align="left">x</td>
+<td align="left">Technology selection linked tightly to learning theory and problem</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>In contrast, eTIME, the emerging Technology Integration Model for Education, explicitly includes the triad of problem, technology, and learning theory. We believe that matching the technology to the learning theory and the learning problem/goal is the critical first step in a strategic implementation effort. We have used eTIME each year in our technology in education course and have iteratively improved it to encompass the critical facets needed to consider when implementing a technology (<xref ref-type="fig" rid="f0001">Figure 1</xref>).</p>
+<fig id="f0001"><label>Figure 1</label>
+<caption>
+<title>The eTime Model.</title></caption>
+<graphic xlink:href="4275-7564-1-CE_F0001.jpg"/>
+</fig>
+<p>eTIME begins by creating a preliminary solution through consideration of technology, theory, and problem. Instructional design methods are then applied to arrive at the final implementation. Real-world examples from health science educators are used throughout the paper. At the end of the paper we present an easy to use &#x201C;pocket guide&#x201D; for health professionals who wish to strategically incorporate technology into teaching.</p></sec>
+<sec id="s0002">
+<title>To Arrive at a Preliminary Solution, consider these steps:</title>
+<sec id="s0002-0001">
+<title>Define a teaching or learning goal or problem to solve</title>
+<p>Each time you make a change to instruction, you either have an implicit goal you are trying to achieve or a problem to solve. Clearly state the goal or the problem for yourself before even considering the technology.</p>
+<p>For example, one of our projects has the goal of providing nutrition education for elementary school children in an after-school program.<xref ref-type="bibr" rid="cit0008"><sup>8</sup></xref> The curriculum initially relied heavily on instructor involvement and was difficult to implement and sustain. The problem was that children did not want to participate in a written curriculum after school because it was not fun and instructors were not interested in formal teaching in an after-school setting. Our solution was to design an online game to teach children about nutrition, solving both problems by making the learning fun and not heavily reliant on an instructor. (Other facets of the problem description included the content to be learned and how it might be taught. ) By stating the learning goal and/or the problem you can go forward with a clear focus, referring back to it during the many design and implementation decisions.</p></sec>
+<sec id="s0002-0002">
+<title>Consider Learning Theory</title>
+<p>Every faculty member holds some concepts about how to create a productive classroom environment. Yet many faculty members do not articulate their ideas or compare them to those of others. Perusing established learning theories will help faculty name the concepts they hold and point out other ideas that may be helpful. When considering how to incorporate a new technology into their classrooms, it is useful to review what constructs are successful in supporting student learning so that the best decisions can be made about adding a role for technology.</p>
+<p>A dental hygienist taking our technology in education course used Bandura&#x0027;s social learning theory as a theoretical foundation for her emerging technology project.<xref ref-type="bibr" rid="cit0009"><sup>9</sup></xref> She used streaming video to model patient care behaviors. By designing the video with social learning theory in mind, she tailored her actions in the video to encourage her students to imitate her behaviors. Grounding your technology selection in a theoretical framework will help you capitalize on others' best practices.</p></sec>
+<sec id="s0002-0003">
+<title>Match technology affordances to the problem</title>
+<p><italic>Affordance</italic> refers to the way a technology or software can be used and what it allows the user to do or not to do. All technologies have different affordances arising from their internal structure and functionalities. <xref ref-type="table" rid="t0002">Table 2</xref> lists several more established technologies along with some examples of their uses in education. For example, if your goal is for students to collaboratively create content, you may consider using a wiki. A wiki has the ability for all students to upload and contribute content in a format that is integrated and easily searchable. A wiki allows students to collaboratively edit content, but it would be a poor choice for real-time communication, for example, that may be another facet of collaboration.</p>
+<table-wrap id="t0002" orientation="portrait"><label>Table 2</label>
+<caption>
+<title>Emerging Technologies Table</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Technology</th>
+<th align="center">Description</th>
+<th align="center">Examples</th>
+<th align="center">Educational Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Blog</td>
+<td align="left">A website by one (or more) authors with entries made in reverse-chronological order</td>
+<td align="left">WordPress</td>
+<td align="left">Blogs can foster reflective learning and critical thinking by allowing students to make the changes in their thinking visible</td>
+</tr>
+<tr>
+<td align="left">Social Network</td>
+<td align="left">An online community that supports the sharing of your persona, information and ideas</td>
+<td align="left">Facebook<break/>MySpace<break/>LinkedIn<break/>Ning</td>
+<td align="left">Social networks can foster community and a sense of belonging, may also support communication to improve learning</td>
+</tr>
+<tr>
+<td align="left">Wiki</td>
+<td align="left">A website authored by a community, highly interlinked and searchable, easy to contribute to</td>
+<td align="left">Wetpaint</td>
+<td align="left">A class may use a wiki as a collaboratively created repository for the knowledge students are learning</td>
+</tr>
+<tr>
+<td align="left">Microblogging</td>
+<td align="left">A microblogging text tool that sends broadcasts of under 140 characters</td>
+<td align="left">Twitter</td>
+<td align="left">Microblogging is useful for providing real-time updates, short pieces of content or quiz questions to students</td>
+</tr>
+<tr>
+<td align="left">Serious Games</td>
+<td align="left">Electronic games that teach in addition to being fun and motivating</td>
+<td align="left">Whyville (both game and virtual world)<break/>Army of One</td>
+<td align="left">Games can be used by all age groups to teach a variety of health science content</td>
+</tr>
+<tr>
+<td align="left">Virtual Worlds</td>
+<td align="left">An online environment where you are represented by an avatar and you can explore and communicate with others in the world</td>
+<td align="left">Second Life<break/>World of Warcraft (both game and virtual world)</td>
+<td align="left">Virtual worlds are great for simulating physical
+environments for learning, such as simulating a doctor/patient interaction in
+a virtual clinic</td>
+</tr>
+<tr>
+<td align="left">Content Sharing</td>
+<td align="left"/>
+<td align="left">Flickr<break/>YouTube<break/>Podcast</td>
+<td align="left">Allows for easy uploading and sharing of visual and/or auditory content</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>On the other hand, if your goal is that students reflect on a series of learning experiences, a blog may be a more appropriate tool. A blog affords the learner a way to post or &#x201C;journal&#x201D; and allows others to comment on each entry. The posts are presented in reverse chronological order so students can collaboratively reflect on their most recent experiences or scroll down to go back in time for review.</p>
+<p>To determine technology affordances, look at the technology&#x0027;s functionality. <xref ref-type="table" rid="t0003">Table 3</xref> includes questions to think about related to both affordances and sustainability.</p>
+<table-wrap id="t0003" orientation="portrait"><label>Table 3</label>
+<caption>
+<title>Considerations around affordances and sustainability</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Category</th>
+<th align="center">Questions to Ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Affordances</td>
+<td align="left"><list id="l0001" list-type="bullet"><list-item><p>Is the technology synchronous or asynchronous?</p></list-item><list-item><p>Can it be accessed and used by few or many people?</p></list-item><list-item><p>Can it be loaded onto a mobile device or do you need a big screen?</p></list-item><list-item><p>Will the users need to download programs or is it a web application?</p></list-item></list></td>
+</tr>
+<tr>
+<td align="left">Sustainability</td>
+<td align="left"><list id="l0002" list-type="bullet"><list-item><p>How easy is it to update the learning material?</p></list-item><list-item><p>How widely used is this technology and who supports it? (In general, solutions supported by a user community or a large company are less likely to disappear than those created by small entrepreneurs.)</p></list-item><list-item><p>Can content be exported into another technology if your current solution is no longer supported?</p></list-item></list></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>There are several ways to lower entry and sustainability barriers. Working with a group of colleagues who are committed to trying a new technology can spread the workload and has the advantage of leveraging the skills within the group. Group strategies might include asking for help from someone who already successfully used a technology or adapting a technology that is already part of someone&#x0027;s personal life. Team-teaching presents special challenges and opportunities. If you team-teach with other faculty, their technology experience and comfort level are important and can be an asset or a barrier to successful implementation.</p>
+<p>An example of a technology being implemented based on its affordances was demonstrated by a dental faculty member in our technology course who created and evaluated the use of Flickr to share educational dental images.<xref ref-type="bibr" rid="cit0010"><sup>10</sup></xref> The project capitalized on this system&#x0027;s affordances of sharing images and of tagging images with information. Tagging adds keywords to images that allow searching. He created a standardized system for tagging the images to be useful for dental educators and shared this with his colleagues so they could tag, contribute images, and use the resources for teaching.</p>
+<p>In contrast, one of the nursing faculty in the course created a video to teach fundal height measurements and Leopold's maneuvers to nurses in the undergraduate program. While the video format allowed students to watch and listen to each step of this procedure, updating the video because of changing guidelines would be time-consuming and problematic, making sustainability fairly time- and cost-intensive. An alternative way to create the video would be to break it into short segments, thus allowing a single segment to be swapped out if needed. While initially more time-consuming to create and edit, it would have made the video easier to update in the future.</p>
+<p>As new technologies become available, questions regarding affordances and sustainability may have to be revisited. The act of changing technologies is never completely seamless; the best we can do is to minimize the disruption by choosing technologies today with an eye toward updating in the future.</p></sec></sec>
+<sec id="s0003">
+<title>To Arrive at the Final Implementation, also Consider these steps:</title>
+<sec id="s0003-0001">
+<title>Formulate behavioral learning objectives</title>
+<p>Explicitly stating your learning objectives will help frame the technology implementation and guide your evaluation. Learning objectives can fall in the cognitive, affective, and psychomotor domains.<xref ref-type="bibr" rid="cit0013"><sup>11</sup></xref><sup>-13</sup> Stated course objectives are one source of learning goals. Other sources include program outcomes or certification/licensing guidelines. Often, interpersonal skills, such as team collaboration, are not explicitly stated as part of course objectives but are nonetheless valid and important goals to achieve. Once you have explicit learning goals, these can be referred back to on an ongoing basis during the design and implementation decisions. These objectives will be measured during evaluation of the project and student learning.</p></sec>
+<sec id="s0003-0002">
+<title>Determine learner characteristics</title>
+<p>Taking the characteristics of your students into consideration is critical for the successful implementation of a new technology. There are a variety of factors that can have an impact on the success of your implementation, including students&#x2019; ability to access technologies, their comfort level with and preferences about technologies, and the classroom environment. Although the Pew Center for the Internet and American Life has many different questionnaires, no simple questionnaire applicable to the use of emerging technologies in education exists. An easy way to discover your students&#x2019; characteristics is to use a short survey, possibly hosted by one of the free survey websites. Important questions, along with age and gender, that we have used include the following: <disp-quote><p>What technology devices do you have access to? (Include technologies you are considering using, for example an MP3 player if you are considering podcasts)</p><p>Which technologies are you comfortable using? (Include technologies you are considering using, for example an MP3 player if you are considering podcasts)</p><p>Where do you learn the material? (Check all that apply) Home School Library Car Other</p><p>Do you have any barriers to using audio and video technology? Yes No If yes, please describe</p></disp-quote></p></sec></sec>
+<sec id="s0004">
+<title>After you've implemented, consider these steps:</title>
+<sec id="s0004-0001">
+<title>Evaluate the implementation</title>
+<p>Evaluation is an integral part of incorporating anything into the classroom. Kirkpatrick<xref ref-type="bibr" rid="cit0014"><sup>14</sup></xref> describes four sequential levels of evaluation, with information gained from each level informing the next level of evaluation. Level one focuses on participant reactions. Personal reflection, collegiate discussion, and perusal of students comments on course evaluations are other ways to gauge reaction. Valenza et al <xref ref-type="bibr" rid="cit0010"><sup>10</sup></xref> examined usage data and reactions from faculty participants. Level two assesses whether learning is different between two different conditions. For example, you might consider administering the same exam to a class using the technology and a class not using the technology and then compare exam performance. Orientale et al.<xref ref-type="bibr" rid="cit0015"><sup>15</sup></xref> compared physical exam performance of first year medical students who had access to videos of specific skills to the historical performance of previous medical school classes. Level three addresses whether the students can transfer the behavior, attitude, knowledge, and/or skills learned to a new situation. Level four addresses bottom line results. Level four outcomes might include performance on licensing exams, acceptance into residency programs, or publication of a peer-reviewed paper. Prokhorov et al.<xref ref-type="bibr" rid="cit0016"><sup>16</sup></xref> examined the impact of A Smoking Prevention Interactive Experience (ASPIRE) on smoking initiation, among other outcomes. In general, the time and energy required of the faculty member involved in evaluation increases with each level. However, performing at least a level-one evaluation is critical to inform the next iteration of technology implementation.</p>
+<p>Another component of technology evaluation is looking at usability. Sample questions that could be evaluated relate to use, success with technology, learning, learning efficiency and learning enjoyment.</p></sec></sec>
+<sec id="s0005">
+<title>Applying eTime to your teaching situation &#x2013; the Pocket Guide</title>
+<p>Many health science fields use concise pocket guides, or cards, to remind practitioners of the most important facts and considerations in a particular situation. In the same spirit, we have created a pocket guide to make applying eTIME easier. Box 1 summarizes the parts of the model using action items. These are presented in a linear list with the understanding that technology implementation is an iterative process that can start at any step prior to evaluation.</p>
+<boxed-text id="bt0001">
+<label>Box 1</label>
+<caption>
+<title>Pocket Guide to Implementing Technologies</title></caption>
+<p>&#x2003;* Define a learning goal or problem</p>
+<p>&#x2003;* Consider learning theory</p>
+<p>&#x2003;* Match technology affordance to the goal and theory</p>
+<p>&#x2003;* Formulate learning objectives</p>
+<p>&#x2003;* Determine learner characteristics</p>
+<p>&#x2003;* Evaluate the implementation</p>
+</boxed-text>
+</sec>
+<sec id="s0006">
+<title>Conclusion</title>
+<p>The goal of this paper was to give health sciences instructors a review of topics to consider before implementing technology in their classrooms. Students in our technology course, many of whom are faculty themselves, were able to use these points in creating technology-based learning projects for their students.</p>
+<p>In conclusion, we believe that learning needs to be at the center of any technology implementation. Using eTIME provides faculty with a strategic method for the successful implementation of new technologies into their classroom environment. It provides a framework for implementing and evaluating whatever technologies could emerge in the future.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>Robert Vogler helped develop and teach the first semester of the Emerging Technology course. We also want to acknowledge the students in the course.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Liu</surname> <given-names>L</given-names></string-name>, <string-name><surname>Johnson</surname> <given-names>L.</given-names></string-name></person-group> <chapter-title>A technology integration model and weak areas</chapter-title>. <source>Poster session presented at: Proceedings of the Hawaii International Conference on Education</source>; <year>2003</year> <month>Jan</month> <fpage>7-10</fpage>; <publisher-loc>Honolulu, HI</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Heinich</surname> <given-names>R</given-names></string-name>, <string-name><surname>Molenda</surname> <given-names>M</given-names></string-name>, <string-name><surname>Russell</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Smaldino</surname> <given-names>SE.</given-names></string-name></person-group> <source>Instructional media and technologies for learning</source>. <edition>7th ed.</edition> <publisher-loc>Englewood Cliffs (NJ)</publisher-loc>: <publisher-name>Prentice Hall</publisher-name>; <year>2001</year>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Hoffman</surname> <given-names>B</given-names></string-name>, <string-name><surname>Ritchie</surname> <given-names>D.</given-names></string-name></person-group> <chapter-title>Teaching and learning online: tools, templates, and training</chapter-title>. In: <person-group person-group-type="editor"><string-name><surname>McNeil</surname> <given-names>S</given-names></string-name>, <string-name><surname>Price</surname> <given-names>J</given-names></string-name>, <string-name><surname>Boger-Mehall</surname> <given-names>S</given-names></string-name>, <string-name><surname>Bernard</surname> <given-names>R</given-names></string-name>, <string-name><surname>Willis</surname> <given-names>J</given-names></string-name></person-group>, editors. <source>SITE 98: Society for Information Technology &#x0026; Teacher Education 9th International Conference; 1998 Mar 10-14</source>; <publisher-loc>Washington, DC. Charlottesville (VA)</publisher-loc>: <publisher-name>Association for the Advancement of Computing in Education</publisher-name>; <year>1998</year>. p. <fpage>113-7</fpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wang</surname> <given-names>Q.</given-names></string-name></person-group> <article-title>A generic model for guiding the integration of ICT into teaching and learning</article-title>. <source>Innovations Educ Teach Int</source>. <year>2008</year>;<volume>45</volume>:<fpage>411-19</fpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wang</surname> <given-names>Q</given-names></string-name>, <string-name><surname>Woo</surname> <given-names>HL.</given-names></string-name></person-group> <article-title>Systematic planning for ICT integration in topic learning</article-title>. <source>Educ Technol Soc</source>. <year>2007</year>;<volume>10</volume>:<fpage>148-56</fpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Surry</surname> <given-names>DW.</given-names></string-name></person-group> <chapter-title>A model for integrating instructional technology into higher education</chapter-title>. <chapter-title>Paper presented at: Validity and value in education research. 2002 annual meeting: American Educational Research Association</chapter-title>; <year>2002</year> <month>Apr</month> <fpage>1-5</fpage>; <publisher-loc>New Orleans, LA</publisher-loc>. <comment>Available from</comment>: <ext-link ext-link-type="uri" xlink:href="http://iphase.org/papers/aera021.pdf">http://iphase.org/papers/aera021.pdf</ext-link> (<comment>Archived by WebCite&#x00AE; at</comment> <ext-link ext-link-type="uri" xlink:href="http://www.webcitation.org/5lqkC5wl2">http://www.webcitation.org/5lqkC5wl2</ext-link>)</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Bates</surname> <given-names>AW</given-names></string-name>, <string-name><surname>Poole</surname> <given-names>G.</given-names></string-name></person-group> <source>Effective teaching with technology in higher education: foundations for success</source>. <publisher-loc>San Francisco (CA)</publisher-loc>: <publisher-name>Jossey-Bass</publisher-name>; <year>2003</year>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Perry</surname> <given-names>CL</given-names></string-name>, <string-name><surname>Stone</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Parcel</surname> <given-names>GS</given-names></string-name>, <string-name><surname>Ellison</surname> <given-names>RC</given-names></string-name>, <string-name><surname>Nader</surname> <given-names>PR</given-names></string-name>, <string-name><surname>Webber</surname> <given-names>LS</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>School-based cardiovascular health promotion: the child and adolescent trial for cardiovascular health (CATCH)</article-title>. <source>J Sch Health</source> <year>1990</year>;<volume>60</volume>:<fpage>406-13</fpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Bandura</surname> <given-names>A.</given-names></string-name></person-group> <source>Social learning theory</source>. <publisher-loc>Englewood Cliffs (NJ)</publisher-loc>: <publisher-name>Prentice Hall</publisher-name>;<year>1977</year>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Valenza</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Walji</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Creating a searchable digital dental radiography repository for patient care, teaching and research using an online photo management and sharing application</article-title>. <source>AMIA Annu Symp Proc</source>. <year>2007</year> <month>Oct</month> <volume>11</volume>:<fpage>1143</fpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Bloom</surname> <given-names>BS.</given-names></string-name></person-group> <chapter-title>Taxonomy of educational objectives: the classification of educational goals</chapter-title>. <source>Handbook 1, the cognitive domain</source>. <publisher-loc>New York</publisher-loc>: <publisher-name>David McKay</publisher-name>; <year>1956</year>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Krathwohl</surname> <given-names>DR</given-names></string-name>, <string-name><surname>Bloom</surname> <given-names>BS</given-names></string-name>, <string-name><surname>Masia</surname> <given-names>BB.</given-names></string-name></person-group> <chapter-title>Taxonomy of educational objectives: the classification of educational goals</chapter-title>. <source>Handbook 2: affective domain</source>. <publisher-loc>New York</publisher-loc>: <publisher-name>David McKay</publisher-name>; <year>1973</year>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Simpson</surname> <given-names>EJ.</given-names></string-name></person-group> <source>The Classification of educational objectives in the psychomotor domain: the psychomotor domain</source>. Vol. <volume>3</volume>. <publisher-loc>Washington, DC</publisher-loc>: <publisher-name>Gryphon House</publisher-name>; <year>1972</year>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Kirkpatrick</surname> <given-names>DL.</given-names></string-name></person-group> <source>Evaluating training programs: the four levels</source>. <publisher-loc>San Francisco (CA)</publisher-loc>: <publisher-name>Berrett-Koehler</publisher-name>; <year>1994</year>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Orientale</surname> <given-names>E</given-names> <suffix>Jr</suffix></string-name>, <string-name><surname>Kosowicz</surname> <given-names>L</given-names></string-name>, <string-name><surname>Alerte</surname> <given-names>A</given-names></string-name>, <string-name><surname>Pfeiffer</surname> <given-names>C</given-names></string-name>, <string-name><surname>Harrington</surname> <given-names>K</given-names></string-name>, <string-name><surname>Palley</surname> <given-names>J</given-names></string-name> <etal>et al.</etal></person-group> <article-title>Using web-based video to enhance physical exam skills in medical students</article-title>. <source>Fam Med.</source> <year>2008</year>;<volume>40</volume>:<fpage>471-6</fpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Prokhorov</surname> <given-names>AV</given-names></string-name>, <string-name><surname>Kelder</surname> <given-names>SH</given-names></string-name>, <string-name><surname>Shegog</surname> <given-names>R</given-names></string-name>, <string-name><surname>Murray</surname> <given-names>N</given-names></string-name>, <string-name><surname>Peters</surname> <given-names>R</given-names></string-name> Jr, <string-name><surname>Agurcia-Parker</surname> <given-names>C</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Impact of A Smoking Prevention Interactive Experience (ASPIRE), an interactive, multimedia smoking prevention and cessation curriculum for culturally diverse high-school students</article-title>. <source>Nicotine Tob Res.</source> <year>2008</year>;<volume>10</volume>:<fpage>1477-85</fpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

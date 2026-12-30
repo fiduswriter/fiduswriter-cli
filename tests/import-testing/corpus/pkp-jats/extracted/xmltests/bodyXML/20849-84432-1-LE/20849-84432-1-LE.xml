@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20849-84432-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>ICCH15 Proceedings</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Adverse health effects of experiencing food insecurity among Greenlandic school-children</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Birgit</surname>
+<given-names initials="N.">Niclasen</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Max</surname>
+<given-names initials="P.">Petzold</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Christina</surname>
+<given-names initials="W.S.">Warrer Schnohr</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001">MD, DrPH, Greenlandic Branch, National Institute of Public Health, University of Southern Denmark</aff>
+<aff id="aff0002">M.Sc., PhD, Akademistatistik - Centre for Applied Biostatistics, University of Gothenburg, Sweden</aff>
+<aff id="aff0003">M.Sc., PhD, Institute of Public Health, University of Copenhagen, Copenhagen, Denmark</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding author: Birgit Niclasen <addr-line>Box 7011, 3905 Nuussuaq, Greenland</addr-line></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Background: In vulnerable populations, food security in children has been found associated to negative health effects. Still, little is known about whether the negative health effects can be retrieved in children at the population level.</p>
+<p>Objective: To examine food insecurity reported by Greenlandic school-children as predictor for perceived health, physical symptoms and medicine use.</p>
+<p>Design: The study is based on the Greenlandic part of the Health Behaviour in School-aged Children survey. The 2010 survey included 2,254 students corresponding to 40% of all Greenlandic schoolchildren in grade 5 to 10. The participation rate in the participating schools was 65%. Food insecurity was measured as going to bed or to school hungry because there was no food at home.</p>
+<p>Results: Boys, the youngest children (11-12 year olds), and children from low affluence homes were at increased risk for food insecurity. Poor or fair self-rated health, medicine use last month, and physical symptoms during the last 6 months were all more frequent in children reporting food insecurity. Controlled for age, gender and family affluence OR for self rated health was 1.60 (95% CI 1.23-2.06, p&#x003C;0.001), for reporting physical symptoms 1.34 (95% CI 1.06-1.68, p=0.01), and for medicine use 1.79 (95% CI 1.42 &#x2013; 2.26, p&#x003C;0.001). Stratification on age groups suggested that children in different age groups experience different health consequences of food insecurity. The oldest children reported food insecurity less often and experienced less negative health effects compared to the younger children.</p>
+<p>Conclusions: All three measures of health were negatively associated to the occurrence of food insecurity in Greenlandic schoolchildren age 11 to 17. Food security must be seen as a public health issue of concern, and policies should be enforced to prevent food poverty particularly among boys, younger school-children and children from low affluent homes.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>Food insecurity</kwd>
+<kwd>hungry to bed</kwd>
+<kwd>adolescents</kwd>
+<kwd>Greenland</kwd>
+<kwd>HBSC</kwd>
+<kwd>self rated health</kwd>
+<kwd>medicine use</kwd>
+<kwd>symptoms</kwd></kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="0"/>
+<ref-count count="9"/>
+<page-count count="5"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>In the Arctic region, the issue of food insecurity is highly relevant. A concurrent finding within Arctic countries is that households with children and indigenous populations are at special risk(<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0005">5</xref>). In 2004, Canadian aboriginal households were 2.6 times more likely to report food insecurity compared to non-aboriginal households(<xref ref-type="bibr" rid="cit0006">6</xref>). In Nunavut, 49% of households reported not having enough to eat &#x201C;often&#x201D; or &#x201C;sometimes&#x201D; during the year prior to the study, compared to 7% for overall Canadian households(<xref ref-type="bibr" rid="cit0001">1</xref>). A very high prevalence of food insecurity has been found in Inuit households with children. In 2007&#x2013;2008, 31% of Inuit children in 16 Nunavut communities lived in moderate child food insecure homes while another 25% lived in severe child food insecure homes(<xref ref-type="bibr" rid="cit0003">3</xref>). In 2010, 27% of Alaskan households with children were food insecure compared to 19% of households in the United States(<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>Only few studies have investigated the effects of food insecurity, food shortage or hunger in the general child population, while most has included children that are especially vulnerable to food insecurity due to concomitant social deprivation (<xref ref-type="bibr" rid="cit0007">7</xref>-<xref ref-type="bibr" rid="cit0011">11</xref>). Despite addressing different set of correlates, taken together there is solid evidence in the international literature from vulnerable populations in rich countries, that food insecurity in children is associated with a range of adverse effects on health, development, academic performance, and behavioral or psychosocial problems. In Western countries, the health risks associated to food insecurity in children have been found to include e.g. greater odds of having health reported as &#x201C;fair/poor&#x201D; (versus &#x201C;excellent/good&#x201D;), greater odds of hospitalization since birth, increased rates of acute and chronic illness, lower health-related quality of life, but also experiencing more health complaints such as stomachaches and headaches (<xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0012">12</xref>-<xref ref-type="bibr" rid="cit0014">14</xref>). However, the relationships between food insecurity and children&#x2019;s health, behavior, and development seem to vary according to the child&#x2019;s age, gender, and ethnicity (<xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>-<xref ref-type="bibr" rid="cit0017">17</xref>).</p>
+<p>Most reports on food insecurity have been based on parental reports (<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0005">5</xref>, <xref ref-type="bibr" rid="cit0009">9</xref>). However, it is important also to study associations to food insecurity as perceived by the children themselves. Children are valid reporters of their own experiences, and they experience food insecurity differently from adults both in content and context(<xref ref-type="bibr" rid="cit0022">22</xref>). Children report about food insecurity based on their experiences of food insecurity flow and from the relational and resource contexts they encounter. Their responses are based on their personal experiences, such as worries about parental stress and hardships, feelings of anger and helplessness, and cognitive vigilance to monitor the household food situation(<xref ref-type="bibr" rid="cit0022">22</xref>, <xref ref-type="bibr" rid="cit0023">23</xref>).</p>
+<p>Since 2002 food insecurity in Greenlandic schoolchildren has been measured every four years as part of Greenland&#x2019;s participation in the international Health Behaviour in School-aged Children (HBSC) survey. In both 2002 and 2006, Greenland had the highest proportion of children among the more than 40 participating countries reporting food insecurity(<xref ref-type="bibr" rid="cit0018">18</xref>). In both 2006 and 2010, 17% reported experiencing going to bed hungry &#x201C;always&#x201D; or &#x201C;often&#x201D; while 69 % in 2002, 59% in 2006 and 68 % in 2010 reported it &#x201C;never&#x201D; happened to them(<xref ref-type="bibr" rid="cit0018">18</xref>-<xref ref-type="bibr" rid="cit0020">20</xref>). In Yukon, Canada, using HBSC 2010 data the highest proportion of children going to bed or to school hungry at least sometimes was found in rural boys in grade 6-8 (43%) and the lowest in rural girls in grade 9-10 (23%)(<xref ref-type="bibr" rid="cit0021">21</xref>), revealing figures close to Greenlandic ones.</p>
+<p>Given the probable adverse health effects of food insecurity found in other Western countries can be applied to the population of Greenlandic children, a major public health concern is identified due to the high proportion of affected children.</p>
+<p>The objective of this study was to examine food insecurity measured as reporting to go to bed or to school hungry because there was no food at home as predictor for perceived health, physical symptoms and medicine use in Greenlandic school-children.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>The study was based on data from the Greenlandic part of the Health Behaviour in School-aged Children (HBSC) survey including children aged 11 to 17 (grade 5 to 10). HBSC is a cross-national survey on child and adolescent health and health behaviour. The survey is performed every four years and includes more than 40 countries and regions in Europe, North America and Israel (<xref ref-type="bibr" rid="cit0024">24</xref>). Greenland has taken part in the HBSC since 1994. Data from the 2010 survey included 2,254 students corresponding to 40% of all Greenlandic schoolchildren in the included grades. The participation rate in the participating schools was 65%(<xref ref-type="bibr" rid="cit0018">18</xref>).</p>
+<p>Food insecurity was based on the answers to the following item: &#x201C;<italic>Some young people go to school or to bed hungry because there is not enough food at home. How often does this happen to you?&#x201D;</italic> with the response categories; &#x201C;Always&#x201D;, &#x201C;Often&#x201D;, &#x201C;Sometimes&#x201D;, and &#x201C;Never&#x201D;.</p>
+<p>Outcome variables were: Self rated health <italic>&#x201C;How would you say your health is?</italic> (&#x201C;Excellent&#x201D;, &#x201C;Good&#x201D;, &#x201C;Fair&#x201D;, or &#x201C;Poor&#x201D;), Physical symptoms <italic>&#x201D;In the last 6 months: how often have you had the following&#x2026;.?&#x201D;</italic> asked about headache, stomach-ache, and back ache (About every day, &#x201C;More than once a week&#x201D;, &#x201C;About every week&#x201D;; &#x201C;About every month&#x201D;, &#x201D;Rarely&#x201D;, or &#x201C;Never), and Medicine <italic>use &#x201C;During the last month, have you taken any medicine or tablets for the following?&#x201D;</italic> (&#x201C;No&#x201D;, &#x201C;Yes, once&#x201D;, or &#x201C;Yes, more than once&#x201D;) asked for headache, stomach-ache, difficulties in getting to sleep, nervousness, and something else.</p>
+<p>Socio-demographic variables were selected based on findings in the literature (<xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>-<xref ref-type="bibr" rid="cit0017">17</xref>). They included: Age, gender, urban/rural habitation, and household economic characteristics. Age was categorized as 11-12, 13-14, and 15-17 years old respectively. Habitations were categorized into towns and villages according to the present legal registration. Household economic characteristics were measured by the Family Affluence Scale (FAS). FAS include four items on material assets in the family: Own bedroom (no =1/ yes=2), family car (none=1/ one=2/ 2 or more=3), number of computers (none=1/ one=2/ 2 or more=3), and number of family holidays during the past year (none=1/ one=2/ 2 or more=3). The 10 point FAS scale was trichotomized into high (7-9 points), medium (<xref ref-type="bibr" rid="cit0004">4</xref>-<xref ref-type="bibr" rid="cit0006">6</xref>) and low (0-3) including 38.3%, 46.2%, and 15.5% of children respectively. FAS has been shown to be a valid measure of the family&#x2019;s socioeconomic position(<xref ref-type="bibr" rid="cit0025">25</xref>). The latest validation study showed a high agreement between students&#x2019; reports and their parents&#x2019; reports on the four FAS-items(<xref ref-type="bibr" rid="cit0026">26</xref>). In Greenland, FAS has been validated against adult information on the same items and was found to correlate well to socioeconomic position in adults(<xref ref-type="bibr" rid="cit0019">19</xref>).</p>
+<sec id="s0003">
+<title>Statistical procedures</title>
+<p>Descriptive statistics were used to describe the data characteristics. Chi<sup>2</sup> test was used to evaluate differences in proportions of self-rated health, physical symptoms, and medicine use by food poverty. Then, logistic regression models were built up in three steps. For the purpose of the analyses, dichotomous measures were constructed on the food poverty item (&#x201C;Always&#x201D; / &#x201C;Often&#x201D; + &#x201C;Sometimes&#x201D;+&#x201C;Never&#x201D;), on self-rated health (&#x201C;Fair&#x201D;+&#x201C;Poor&#x201D; / &#x201C;Excellent&#x201D;+&#x201C;Good&#x201D;), on physical symptoms (&#x201C;About every day&#x201D;+&#x201C;More than once a week&#x201D;+&#x201C;About every week&#x201D; / &#x201C;About every month&#x201D;+&#x201D;Rarely&#x201D;+&#x201C;Never), and on medicine use (&#x201C;No&#x201D; / &#x201C;Yes, once&#x201D;+&#x201C;Yes, more than once&#x201D;). First univariate analysis with good self-rated health, symptoms about every week or more often, and medicine use was performed. In a second step, the analysis was repeated controlled for age, gender, type of habitation, and FAS. In the third step, the analyses were split on age groups.</p>
+<p>As self-rated health, physical symptoms, and medicine use were found somewhat interrelated they were not included in the same model.</p>
+</sec>
+</sec>
+<sec id="s0004">
+<title>Results</title>
+<p>34.7% of the respondents reported to have suffered headache, stomachache or backache once or more than once within the past 6 months, 21.9% had used medicine the past month, and 18.4% reported fair or poor health.</p>
+<sec id="s0005">
+<title>Proportions reported experiencing hunger due to food shortage at home</title>
+<p>In total 37.7% of boys and 26.5% of girls reported having experienced to go to school or to bed hungry because there is not enough food at home &#x201C;sometimes&#x201D;, &#x201C;often&#x201D; or &#x201C;always&#x201D; (<xref ref-type="table" rid="t0001">Table 1</xref> - result for sometimes not shown).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Proportions of children experienced hunger due to food shortage at home shortage on self rated health, physical symptoms, medicine use and socio-demographic factors</title></caption>
+<table>
+<thead>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">Never (%)</td>
+<td align="center">Often or always (%)</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Gender (p&#x003C;0.001)</td>
+<td align="center">Boys<break/>Girls</td>
+<td align="center">62,3<break/>73,5</td>
+<td align="center">16,7<break/>9,3</td>
+</tr>
+<tr>
+<td align="left">Age (p=0.001)</td>
+<td align="center">11-12 years<break/>13-14 years<break/>15-17 years</td>
+<td align="center">65,3<break/>67,3<break/>72,3</td>
+<td align="center">17,0<break/>12,4<break/>9,4</td>
+</tr>
+<tr>
+<td align="left">FAS (p&#x003C;0.001)</td>
+<td align="center">Low<break/>Medium<break/>High</td>
+<td align="center">60,5<break/>71,4<break/>76,5</td>
+<td align="center">14,8<break/>12,0<break/>9,8</td>
+</tr>
+<tr>
+<td align="left">Type of habitation (p&#x003C;0.001)</td>
+<td align="center">Town<break/>Village</td>
+<td align="center">71,0<break/>58,2</td>
+<td align="center">10,6<break/>18,3</td>
+</tr>
+<tr>
+<td align="left">Self rated health (p&#x003C;0.001)</td>
+<td align="center">Good/excellent<break/>Fair/poor</td>
+<td align="center">70.0<break/>60.3</td>
+<td align="center">12.6<break/>13.9</td>
+</tr>
+<tr>
+<td align="left">Physical symptoms last 6 month (p=0.02)</td>
+<td align="center">About every week or more frequent<break/>Less than about every week</td>
+<td align="center">66.4<break/>71.3</td>
+<td align="center">11.2<break/>10.6</td>
+</tr>
+<tr>
+<td align="left">Medicine use last month (p&#x003C;0.001)</td>
+<td align="center">Yes<break/>No</td>
+<td align="center">64.1<break/>74.4</td>
+<td align="center">13.4<break/>9.1</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p><italic>Health effects:</italic> <italic>Self-rated health:</italic> More children who had experienced food insecurity reported fair or poor health (39.7% versus 30.0%, p&#x003C;0.001). <italic>Physical symptoms:</italic> Food insecure children more frequent had experienced one or more physical symptom weekly or more often (33.6% compared to 28.7%, p=0.02). <italic>Medicine use</italic> was more frequent in food insecure children, 25.6% compared to 35.9%, p&#x003C;0.001) (<xref ref-type="table" rid="t0001">Table 1</xref> &#x2013; result for sometimes not shown).</p>
+<p><italic>Socio-demographic factors:</italic> Highly significant differences between reporting experienced food insecurity &#x201C;never&#x201D; and reporting in &#x201C;sometimes&#x201D;, &#x201C;often&#x201D; or &#x201C;always&#x201D; for all the socio-demographic factors investigated. <italic>Gender:</italic> More boys than girls reported food insecurity &#x201C;sometimes&#x201D;, &#x201C;often&#x201D; or &#x201C;always&#x201D; (p&#x003C;0.001). <italic>Age:</italic> The younger children had experienced food insecurity more often than the older children (p&#x003C;0.001). <italic>FAS and type of habitation:</italic> The low FAS group children and children in villages did report food insecurity more often (p&#x003C;0.001 for both) (<xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+</sec>
+<sec id="s0006">
+<title>Multiple logistic regression</title>
+<p><italic>Self-rated health:</italic> Reporting poor self-rated health was significantly associated to experiencing food insecurity with an OR 1.54 (95% CI 1.21-1.95)(p&#x003C;0.001). When adjusting for age, gender, FAS, and type of habitation, the latter was found not significant and was excluded in subsequent analyses. Hence, in the final model controlling for age, gender and FAS, OR was attenuated to 1.60 (95% CI 1.23-2.06, p&#x003C;0.001) (<xref ref-type="table" rid="t0002">Table 2</xref>). When splitting the analyses on age group, both crude rates and rates adjusted for gender and FAS in the 11-12 year olds and the 13-14 year olds showed significant associations, while no association to self-rated health was found in the oldest children (<xref ref-type="table" rid="t0003">Table 3</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Association between reported hunger (sometimes, often or always) and health outcomes (OR (95% CI))</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">Self rated health (fair/poor)</td>
+<td align="center">Physical symptoms about every week or more frequent</td>
+<td align="center">Medicine use last month</td>
+</tr>
+<tr>
+<td align="left">Crude rates</td>
+<td align="center">Never<break/>Sometimes, often or always</td>
+<td align="center">1<break/>1.54 (1.21-1.95)<break/>(p&#x003C;0.001)</td>
+<td align="center">1<break/>1.26 (1.01-1.56)<break/>(p=0.04)</td>
+<td align="center">1<break/>1.62 (1.30-2.02)<break/>(p&#x003C;0.001)</td>
+</tr>
+<tr>
+<td align="left">Adjusted for socio-demographic factors (p&#x003C;0.001)</td>
+<td align="center">Never<break/>Sometimes, often or always</td>
+<td align="center">1<break/>1.60 (1.23-2.06)<break/>(p&#x003C;0.001)</td>
+<td align="center">1<break/>1.34 (1.06-1.68)<break/>(p=0.01)</td>
+<td align="center">1<break/>1.78 (1.42-2.26)<break/>(p&#x003C;0.001)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Association between reported hunger (sometimes, often or always) and health outcomes split on age group (OR (95% CI))</title></caption>
+<table>
+<thead>
+<tr>
+<td align="left">Age</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">Self rated health (good/excellent)</td>
+<td align="center">Physical symptoms about every week or more frequent</td>
+<td align="center">Medicine use last month</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">11 - 12 years</td>
+<td align="center">Crude rates</td>
+<td align="center">Never<break/>Sometimes, often or always</td>
+<td align="center">1<break/>1.73 (1.10-2.73)<break/>(p=0.02)</td>
+<td align="center">1<break/>1.19 (0.79-1.79)<break/>(p=0.40)</td>
+<td align="center">1<break/>1.84 (1.23-2.72)<break/>(p=0.003)</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="center">Adjusted for socio-demographic factors (p&#x003C;0.001)</td>
+<td align="center">Never<break/>Sometimes, often or always</td>
+<td align="center">1<break/>2.02 (1.24-3.29<break/>0.005)</td>
+<td align="center">1<break/>1.18 (0.78-1.80<break/>0.43)</td>
+<td align="center">1<break/>2.09 (1.37-3.18<break/>0.001)</td>
+</tr>
+<tr>
+<td align="left">13 - 14 years</td>
+<td align="center">Crude rates</td>
+<td align="center">Never<break/>Sometimes, often or always</td>
+<td align="center">1<break/>1.72 (1.16-2.54<break/>0.01)</td>
+<td align="center">1<break/>1.39 (0.96-2.02<break/>0.08)</td>
+<td align="center">1<break/>1.99 (1.31-2.77<break/>0.001)</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="center">Adjusted for socio-demographic factors (p&#x003C;0.001)</td>
+<td align="center">Never<break/>Sometimes, often or always</td>
+<td align="center">1<break/>1.76 (1.16-2.66<break/>0.01)</td>
+<td align="center">1<break/>1.53 (1.04-2.25<break/>0.03)</td>
+<td align="center">1<break/>2.04 (1.37-3.03)<break/>(p&#x003C;0.001)</td>
+</tr>
+<tr>
+<td align="left">15 - 17 years</td>
+<td align="center">Crude rates</td>
+<td align="center">Never<break/>Sometimes, often or always</td>
+<td align="center">1<break/>1.32 (0.87-2.02<break/>0.19)</td>
+<td align="center">1<break/>1.22 (0.84-1.76<break/>0.29)</td>
+<td align="center">1<break/>1.32 (0.88-1.97<break/>0.17)</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="center">Adjusted for socio-demographic factors (p&#x003C;0.001)</td>
+<td align="center">Never<break/>Sometimes, often or always</td>
+<td align="center">1<break/>1.10 (0.70-1.73<break/>0.68)</td>
+<td align="center">1<break/>1.24 (0.83-1.84<break/>0.29)</td>
+<td align="center">1<break/>1.53 (1.00-2.35<break/>0.05)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p><italic>Physical symptoms:</italic> More children reporting food insecurity had had one or more physical symptoms during the past month with an OR of 1.34 (95% CI 1.06-1.68, p=0.01). As seen for the self rated health, place of habitation was found not significant when adjusting for age, gender, FAS and place of habitation, and was excluded in subsequent analyses. Controlled for the other socio-demographic factors, OR was 1.26 (95% CI 1.01-1.56, p=0.04) (<xref ref-type="table" rid="t0002">Table 2</xref>). When splitting the analyses on age group only in the 13-14 year olds significant association were found for crude rates and controlled for gender and FAS (<xref ref-type="table" rid="t0003">Table 3</xref>).</p>
+<p><italic>Medicine use:</italic> As for the other outcome variables place of habitations showed no significance and was excluded. Both for crude rates and adjusted for socio-demographic factors highly significantly more children having experienced food insecurity had used medicine one or more times the last month with OR 1.62 (95% CI 1.30 &#x2013; 2.02, p&#x003C;0.001) and OR 1.79 (95% CI 1.42 &#x2013; 2.26, p&#x003C;0.001) respectively (<xref ref-type="table" rid="t0002">Table 2</xref>). Splitting the analyses on age group still revealed that significantly more children who had experienced food insecurity also had taken medicine during the past month. This was found for both crude and rates adjusted for socio-demographic factors. The findings were most pronounced in the two younger age groups, and crude rate in the 15-17 year olds was an exception from this pattern.</p>
+</sec>
+</sec>
+<sec id="s0007">
+<title>Discussion</title>
+<p>Food insecurity is a broad concept. On the individual level it includes not only the quality of food and food shortage but also physical, social and economic access to food as well as food preferences. Hunger on the other hand is the direct sense of the uneasy or painful sensation of not having enough to eat. Hunger is therefore regarded as a more severe form of food insecurity(<xref ref-type="bibr" rid="cit0027">27</xref>). Earlier validation work of the HBSC item of food insecurity found, that Greenlandic school children connected the item to &#x201C;being hungry in the daily life&#x201D; and &#x201C;wanting to eat&#x201D;, but not to wanting to lose weight. Although, the question that measures the children&#x2019;s perceptions of the home environment and has not been validated against de facto food availability in their home.</p>
+<p>Socio-demographic risk factors to food insecurity were revealed. Most of these were as earlier found in literature from Western countries. As in previous studies boys were in the present study found at increased risk of food insecurity (<xref ref-type="bibr" rid="cit0021">21</xref>, <xref ref-type="bibr" rid="cit0028">28</xref>). As earlier reported (<xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>-<xref ref-type="bibr" rid="cit0017">17</xref>) children living in villages and children from homes with a low family affluence were at risk for food insecurity analyzed by Chi<sup>2</sup> test. Although in the logistic regression model, type of habitation was not found to be be significant. This can be explained by the high correlation between low family affluence and place of living in Greenland where families in more remote areas generally have a lower family affluence.</p>
+<p>The youngest children more frequently reported having experienced food insecurity while previous studies have found that young children generally are protected from disrupted eating patterns and reduced food intake at much greater levels of food insecurity in the family than are older teenaged children(<xref ref-type="bibr" rid="cit0029">29</xref>). According to mothers&#x2019; narratives, when food becomes scarce, the mother employs a sequence of strategies to manage increasingly severe situations with an overall function of protecting children from hunger except in the most extreme situations(<xref ref-type="bibr" rid="cit0030">30</xref>). That the youngest schoolchildren in this study reported the highest prevalence of food shortage indicate that they are too old to be protected by their caregivers although still too young to find other sources to cover their needs. This is in consistence with data from interviews which have shown that older teenaged children in insecure families&#x2019; express more ways to cope with food insecurity at home than the younger children and how they help to protect their younger siblings from the effect of food shortage at home(<xref ref-type="bibr" rid="cit0023">23</xref>).</p>
+<p>Globally as well as among Arctic countries, low family affluence or poverty is the single most common cause of food insecurity(<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0016">16</xref>, <xref ref-type="bibr" rid="cit0017">17</xref>, <xref ref-type="bibr" rid="cit0031">31</xref>, <xref ref-type="bibr" rid="cit0032">32</xref>). Still, food insecurity is to a lesser extent also seen in high affluence families. Greenlandic children themselves pointed to food insecurity as connected to child neglect, and as more common in children living in villages, in homeless people, and in children whose parents had spent the money buying other things. This indicates that the ability to acquire food may not be converted into actual food acquisition in all families, and that other causes of food insecurity are relevant to examine. Previous studies have shown many risk factors to increase the risk of food insecurity among children. Generally, most of them are closely associated to poverty such as minority or immigrant status, low level of educational achievement for the parents, lone parent families, female headed households, and multiple child household(<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0016">16</xref>, <xref ref-type="bibr" rid="cit0017">17</xref>, <xref ref-type="bibr" rid="cit0029">29</xref>). However, as indicated by the children themselves, another relevant causal factor might be family management. A study among Irish and Canadian schoolchildren found a remarkable consistancy in observed relationships with food insecurity to family relations and family management: Highest odds of food poverty was found among children with poor communication with parents, high levels of television viewing, not eating dinner on weekdays, less than weekly tooth-brushing and risky behaviour such as nouse of seatbelts (<xref ref-type="bibr" rid="cit0028">28</xref>). Neglectful and chaotic households have also been associated with parental factors linked to food insecurity, including poor parental mental health, substance abuse, cognitive impairment, and limited social support(<xref ref-type="bibr" rid="cit0015">15</xref>).</p>
+<p>Perceived health, physical health complaints, and medicine use was chosen as outcomes because they were regarded as mirroring three different but interrelated health effects. Other studies have concluded that perceived health and health complains in children and adolescents are both signs of physical disease but also a reaction to stress full life events (<xref ref-type="bibr" rid="cit0028">28</xref>, <xref ref-type="bibr" rid="cit0032">32</xref>). Medicine use was chosen as a proxy for health because other studies has shown, that medicine use have a strong relation with perceived vulnerability and severity of health problems and medicine use has been associated with other health risk behaviors and poor self-rated health(<xref ref-type="bibr" rid="cit0033">33</xref>,<xref ref-type="bibr" rid="cit0034">34</xref>). As prescribed medicine is a public expense medicine use in Greenlandic children is not related to purchasing power within the family. Experiencing food insecurity at home was significantly associated to poorer health effects for all three proxy outcomes. The logistic regression showed both for crude rates and rates controlled for age, gender and FAS, that poorer health effects when reporting food insecurity. The association was strongest for self-rated health (OR 1.6) and medicine use (OR 1.8).</p>
+<p>The health effects of food insecurity were different for different age groups. The oldest children not only had the lowest proportion reporting food security, they also experienced less negative health effects compared with the younger children. For self-rated health and medicine use the 11-12 year olds and the 13-14 year olds had higher odds for negative health effects than the oldest children. While the 11-12 year olds reporting food insecurity had doubled their risk for poor or fair health (OR 2.0) and the OR in the 13-14 year olds was 1.8, the risk was not increased among the oldest children. The risk for medicine use the past month was doubled in both the 11-12 year olds and in the 13-14 year olds with OR 2.1 and OR 2.0 respectively, but only marginally increased in the oldest children (OR 1.5, p=0.05). Physical symptoms was only related to food insecurity in the 13-14 year olds with OR 1.5 (p=0.03) but not in the youngest and oldest children. These results suggest that children in different age-groups experience partly different health effects of food insecurity.</p>
+<sec id="s0008">
+<title>Limitation of the study</title>
+<p>The study is cross-sectional and therefore gives no possibility to analyze causality between food insecurity and health effects, especially bearing in mind that a reverse causation in this research area is most likely. Poverty has major impact on health and perception of health, and due to the close relationship between food insecurity and poverty causal relations to food insecurity alone are difficult to determine.</p>
+<p>There are methodological challenges in comparing findings on food insecurity across countries in the Arctic region. A study using a modification of the USDA measure found that 9% of adults in a small town in Northwest Greenland experienced food insecurity, while the same measure found 64% and 83% respectively in two Canadian Inuit villages (<xref ref-type="bibr" rid="cit0035">35</xref>). It is most likely, that large differences in access to food exist between Arctic countries and that these differences is related to differences in societal organization and in welfare policies including governmental subsidization of basic foods and transport. Still, the inconsistency between that nearly the same proportion of children report food poverty in the home in Northern Canada and Greenland(<xref ref-type="bibr" rid="cit0021">21</xref>) while large differences between adult reports on food insecurity have been found with another measure call for more investigations.</p>
+</sec>
+<sec id="s0009">
+<title>Conclusion</title>
+<p>The finding of an association between reporting food insecurity as measured by reporting having experienced to go to bed or to school hungry because there were no food at home and self-rated health, physical symptoms, and medicine use is concerning. Poor health in childhood might have long-term consequences which may continue throughout adulthood(<xref ref-type="bibr" rid="cit0032">32</xref>). The frequent occurrence of food insecurity should therefore be seen as an important public health issue. Structural interventions aiming to reduce the occurrence of food insecurity in schoolchildren such as subsidizing school meals have already been done in order to prevent immediate adverse effect e.g. malnutrition, poor concentration and poor school performance. However, findings suggest that characteristics of parents and households also might contribute to determine whether children&#x2019;s households become food insecure(<xref ref-type="bibr" rid="cit0015">15</xref>, <xref ref-type="bibr" rid="cit0028">28</xref>). If cognitive, behavioral, and emotional problems among food-insecure children share a common cause with food insecurity, interventions addressing children&#x2019;s food situations will fail to fully ameliorate poor developmental outcomes. Thus, a variety of social, economic, political and environmental factors must be considered when addressing food insecurity through policy instruments(<xref ref-type="bibr" rid="cit0015">15</xref>).</p>
+</sec>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>Literature</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chan</surname> <given-names>HM</given-names></string-name>, <string-name><surname>Fedliuk</surname> <given-names>K</given-names></string-name>, <string-name><surname>Hamilton</surname> <given-names>S</given-names></string-name>, <string-name><surname>Rostas</surname> <given-names>L</given-names></string-name>, <string-name><surname>Caughey</surname> <given-names>A</given-names></string-name>, <string-name><surname>Kuhnlein</surname> <given-names>H</given-names></string-name>, <etal>et al</etal></person-group>. <source>Food Security in Nunavut, Canada: Barriers and Recommendations. International Journal of Circumpolar Health</source>. <year>2006</year>;<volume>65</volume>(<issue>5</issue>):<fpage>416</fpage>-<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Coleman-Jensen</surname> <given-names>A</given-names></string-name>, <string-name><surname>Nord</surname> <given-names>M</given-names></string-name>, <string-name><surname>Andrews</surname> <given-names>M</given-names></string-name>, <string-name><surname>Carlson</surname> <given-names>S</given-names></string-name></person-group>. <source>Household Food Security in the United States in 2010: United States Department of Agriculture, Economic Research Service 2011</source>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Egeland</surname> <given-names>G</given-names></string-name>, <string-name><surname>Pacey</surname> <given-names>A</given-names></string-name>, <string-name><surname>Cao</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Sobol</surname> <given-names>I</given-names></string-name></person-group>. <source>Food insecurity among Inuit preschoolers: Nunavut Inuit Child Health Survey, 2007-2008. Canadian Medical Association Journal</source>. <year>2010</year>;<volume>182</volume>(<issue>3</issue>).</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Huet</surname> <given-names>C</given-names></string-name>, <string-name><surname>Rosol</surname> <given-names>R</given-names></string-name>, <string-name><surname>Egeland</surname> <given-names>GM</given-names></string-name></person-group>. <source>The Prevalence of Food Insecurity Is High and the Diet Quality Poor in Inuit Communities. J Nutr</source>. <year>2012</year>;<volume>142</volume>:<fpage>541</fpage>&#x2013;<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gundersen</surname> <given-names>C</given-names></string-name></person-group>. <source>Measuring the extent, depth, and severity of food insecurity: an application to American Indians in the USA. J Popul Econ</source>. <year>2008</year>;<volume>21</volume>:<fpage>191</fpage>&#x2013;<lpage>215</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Willows</surname> <given-names>ND</given-names></string-name>, <string-name><surname>Veugelers</surname> <given-names>P</given-names></string-name>, <string-name><surname>Raine</surname> <given-names>K</given-names></string-name>, <string-name><surname>Kuhle</surname> <given-names>S</given-names></string-name></person-group>. <source>Prevalence and sociodemographic risk factors related to household food security in Aboriginal peoples in Canada. Public Health Nutrition</source>. <year>2008</year>;<volume>12</volume>(<issue>8</issue>):<fpage>1150</fpage>&#x2013;<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cook</surname> <given-names>JT</given-names></string-name>, <string-name><surname>Frank</surname> <given-names>DA</given-names></string-name></person-group>. <source>Food Security, Poverty, and Human Development in the United States. Ann NY Acad Sci</source>. <year>2008</year>;<volume>1136</volume>:<fpage>193</fpage>&#x2013;<lpage>209</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ehrenstein</surname> <given-names>OSv</given-names></string-name>, <string-name><surname>Sundaram</surname> <given-names>R</given-names></string-name>, <string-name><surname>Nansel</surname> <given-names>T</given-names></string-name>, <string-name><surname>Gabhainn</surname> <given-names>SN</given-names></string-name>, <string-name><surname>Iannotti</surname> <given-names>RJ</given-names></string-name></person-group>, <source>editors. Self-reported Child Hunger in Relation to Socioeconomic Status in the U.S. and Across 36 Countries in the Health Behavior in School-Children study. Epidemiology; 2008</source>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dean</surname> <given-names>WR</given-names></string-name>, <string-name><surname>Sharkey</surname> <given-names>JR</given-names></string-name>. <string-name><surname>Food</surname> <given-names>insecurity</given-names></string-name></person-group>, <source>social capital and perceived personal disparity in a predominantly rural region of Texas: An individual-level analysis. Social Science &#x00A0; Medicine</source> <year>2011</year>(<volume>72</volume>):<fpage>1454</fpage> -<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gundersen</surname> <given-names>C</given-names></string-name>, <string-name><surname>Lohman</surname> <given-names>BJ</given-names></string-name>, <string-name><surname>Garasky</surname> <given-names>S</given-names></string-name>, <string-name><surname>Stewart</surname> <given-names>S</given-names></string-name>, <string-name><surname>Eisenmann</surname> <given-names>J</given-names></string-name></person-group>. <source>Food Security, Maternal Stressors, and Overweight Among Low-Income US Children: Results From the National Health and Nutrition Examination Survey (1999&#x2013;2002). Pediatrics 2008</source>. <year>2008</year>;<volume>122</volume>:<fpage>e529</fpage>&#x2013;<lpage>e40</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lent</surname> <given-names>MD</given-names></string-name>, <string-name><surname>Petrovic</surname> <given-names>LE</given-names></string-name>, <string-name><surname>Swanson</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Olson</surname> <given-names>CM</given-names></string-name></person-group>. <source>Maternal Mental Health and the Persistence of Food Insecurity in Poor Rural Families Journal of Health Care for the Poor and Underserved</source> <year>2009</year>;<volume>20</volume>:<fpage>645</fpage>&#x2013;<lpage>61</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rose-Jacobs</surname> <given-names>R</given-names></string-name>, <string-name><surname>Black</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Casey</surname> <given-names>PH</given-names></string-name>, <string-name><surname>Cook</surname> <given-names>JT</given-names></string-name>, <string-name><surname>Cutts</surname> <given-names>DB</given-names></string-name>, <string-name><surname>Chilton</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <source>Household Food Insecurity: Associations With At-Risk Infant and Toddler Development. Pediatrics</source>. <year>2008</year>;<volume>121</volume>(<issue>1</issue>):<fpage>65</fpage>-<lpage>72</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kursmarka</surname> <given-names>M</given-names></string-name>, <string-name><surname>Weitzman</surname> <given-names>M</given-names></string-name></person-group>. <source>Recent findings concerning childhood food insecurity. Current Opinion in Clinical Nutrition and Metabolic Care</source>. <year>2009</year>;<volume>12</volume>:<fpage>310</fpage>&#x2013;<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Huang</surname> <given-names>J</given-names></string-name>, <string-name><surname>Oshima</surname> <given-names>KMM</given-names></string-name>, <string-name><surname>Kim</surname> <given-names>Y</given-names></string-name></person-group>. <source>Does Food Insecurity Affect Parental Characteristics and Child Behavior? Testing Mediation Effects. Social Service Review</source>. <year>2010</year>(<issue>11</issue>):<fpage>391</fpage>-<lpage>401</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Belsky</surname> <given-names>DW</given-names></string-name>, <string-name><surname>Moffitt</surname> <given-names>TE</given-names></string-name>, <string-name><surname>Arseneault</surname> <given-names>L</given-names></string-name>, <string-name><surname>Melchior</surname> <given-names>M</given-names></string-name>, <string-name><surname>Caspi</surname> <given-names>A</given-names></string-name></person-group>. <source>Context and Sequelae of Food Insecurity in Children&#x2019;s Development. Am J Epidemiol</source>. <year>2010</year>;<volume>172</volume>:<fpage>809</fpage>&#x2013;<lpage>18</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fergurson</surname> <given-names>H</given-names></string-name></person-group>. <source>Inuit Food (In)Security in Canada: Assessing the Implications and Effectiveness of Policy. Queen&#x2019;s Policy Review</source>. <year>2011</year>;<volume>2</volume>(<issue>2</issue>):<fpage>54</fpage>-<lpage>79</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="web"><collab>Inuit Tapiriit Kanatami</collab>. <source>Social Determinants of Inuit Health in Canada: A discussion paper (draft)</source>. <ext-link ext-link-type="uri" xlink:href="http://www.itk.ca/publications/index.php">http://www.itk.ca/publications/index.php</ext-link>; <year>2007</year>.</mixed-citation></ref>
+<ref id="cit0018"><label>18</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Niclasen</surname> <given-names>BV</given-names></string-name>, <string-name><surname>Bjerregaard</surname> <given-names>P</given-names></string-name></person-group>, editors. <source>Folkesundhed blandt skoleb&#x00F8;rn [Public health in schoolchildren. Copenhagen: National Institute of Public Health, University of Southern Denmark; 2012</source>.</mixed-citation></ref>
+<ref id="cit0019"><label>19</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Niclasen</surname> <given-names>B</given-names></string-name>, <string-name><surname>L&#x00F8;ngaard</surname> <given-names>K</given-names></string-name>, <string-name><surname>Laursen</surname> <given-names>LK</given-names></string-name>, <string-name><surname>Schnohr</surname> <given-names>C</given-names></string-name></person-group>. <source>Sundhed p&#x00E5; toppen [Health on the top of the world]. Nuuk: Gr&#x00F8;nlands Hjemmestyre 2007</source>.</mixed-citation></ref>
+<ref id="cit0020"><label>20</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schnohr</surname> <given-names>C</given-names></string-name>, <string-name><surname>Pedersen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Alc&#x00F3;n</surname> <given-names>M</given-names></string-name>, <string-name><surname>Niclasen</surname> <given-names>B</given-names></string-name></person-group>. <source>Sundhed og helbred hos skoleb&#x00F8;rn i Gr&#x00F8;nland fra 1994 til 2002 [Health in Greenlandic schoolchildren from 1994 to 2002]. Nuuk: Gr&#x00F8;nlands Hjemmestyre 2005</source>.</mixed-citation></ref>
+<ref id="cit0021"><label>21</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Freeman</surname> <given-names>JG</given-names></string-name>, <string-name><surname>Saab</surname> <given-names>H</given-names></string-name>, <string-name><surname>King</surname> <given-names>M</given-names></string-name>, <string-name><surname>Gropp</surname> <given-names>K</given-names></string-name></person-group>. <source>Health and Health-Related Behaviours Among Young People in Yukon: Yokan Government 2011</source>.</mixed-citation></ref>
+<ref id="cit0022"><label>22</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fram</surname> <given-names>MS</given-names></string-name>, <string-name><surname>Frongillo</surname> <given-names>EA</given-names></string-name>, <string-name><surname>Jones</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Williams</surname> <given-names>RC</given-names></string-name>, <string-name><surname>Burke</surname> <given-names>MP</given-names></string-name>, <string-name><surname>DeLoach</surname> <given-names>KP</given-names></string-name>, <etal>et al</etal></person-group>. <source>Children Are Aware of Food Insecurity and Take Responsibility for Managing Food Resources. J Nutr</source> <year>2011</year>;<volume>141</volume>:<fpage>1114</fpage>&#x2013;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nielsen</surname> <given-names>SL</given-names></string-name>, <string-name><surname>Wulff</surname> <given-names>S</given-names></string-name></person-group>. <source>B&#x00F8;rn med afsavn. Interviewunders&#x00F8;gelse med b&#x00F8;rn og for&#x00E6;ldre i familier med knap &#x00F8;konomi. Nuuk: MIPI2007</source>.</mixed-citation></ref>
+<ref id="cit0024"><label>24</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Currie</surname> <given-names>C</given-names></string-name>, <string-name><surname>Gabhainn</surname> <given-names>SN</given-names></string-name>, <string-name><surname>Godeau</surname> <given-names>E</given-names></string-name>, <string-name><surname>Roberts</surname> <given-names>C</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>R</given-names></string-name>, <string-name><surname>Currie</surname> <given-names>D</given-names></string-name></person-group>. <source>Inequalities in Young People&#x2019;s Health. HBSC International Report from the 2005/2006 survey. Copenhagen: WHO Regional Office for Europe 2008</source>.</mixed-citation></ref>
+<ref id="cit0025"><label>25</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Currie</surname> <given-names>C</given-names></string-name>, <string-name><surname>Molcho</surname> <given-names>M</given-names></string-name>, <string-name><surname>Boyce</surname> <given-names>W</given-names></string-name>, <string-name><surname>Holstein</surname> <given-names>BE</given-names></string-name>, <string-name><surname>Torsheim</surname> <given-names>T</given-names></string-name>, <string-name><surname>Richter</surname> <given-names>M</given-names></string-name></person-group>. <source>Researching health inequalities in adolescents: the development of the Health Behaviour in School-aged Children (HBSC) Family Affluence Scale. Soc Sci Med</source>. <year>2008</year>;<volume>66</volume>:<fpage>1429</fpage>-<lpage>36</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Andersen</surname> <given-names>A</given-names></string-name>, <string-name><surname>Kr&#x00F8;lner</surname> <given-names>R</given-names></string-name>, <string-name><surname>Currie</surname> <given-names>C</given-names></string-name>, <string-name><surname>Dallago</surname> <given-names>L</given-names></string-name>, <string-name><surname>Kololo</surname> <given-names>H</given-names></string-name>, <string-name><surname>Mazur</surname> <given-names>J</given-names></string-name>, <etal>et al</etal></person-group>. <source>Family affluence among 11-year-olds: international study of agreement between children&#x2019;s and parents&#x2019; reports. J Epidemiol Community Health</source>. <year>2008</year>;<volume>62</volume>:<fpage>1092</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><label>27</label><mixed-citation publication-type="book"><collab>Food and Agriculture Organization of the United Nations (FAO)</collab>. <source>The State of Food Insecurity in the World</source> <year>2001</year>. <publisher-loc>Rome</publisher-loc>: <publisher-name>FAO2002</publisher-name>.</mixed-citation></ref>
+<ref id="cit0028"><label>28</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Molcho</surname> <given-names>M</given-names></string-name>, <string-name><surname>Gabhainn</surname> <given-names>SN</given-names></string-name>, <string-name><surname>Kelly</surname> <given-names>C</given-names></string-name>, <string-name><surname>Friel</surname> <given-names>S</given-names></string-name>, <string-name><surname>Kelleher</surname> <given-names>C</given-names></string-name></person-group>. <source>Food poverty and health among schoolchildren in Ireland: findings from the Health Behaviour in School-Aged Children (HBSC) study. Public Health Nutrition</source>. <year>2007</year>;<volume>10</volume>(<issue>4</issue>):<fpage>364</fpage>-<lpage>70</lpage>.</mixed-citation></ref>
+<ref id="cit0029"><label>29</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nord</surname> <given-names>M</given-names></string-name>, <string-name><surname>Hopwood</surname> <given-names>H</given-names></string-name></person-group>. <source>Recent Advances in Nutritional Sciences Recent Advances Provide Improved Tools for Measuring Children&#x2019;s Food Security. The Journal of Nutrition</source>. <year>2007</year>;<volume>137</volume>:<fpage>533</fpage>&#x2013;<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><label>30</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Radimer</surname> <given-names>KL</given-names></string-name>, <string-name><surname>Olson</surname> <given-names>CM</given-names></string-name>, <string-name><surname>Greene</surname> <given-names>J</given-names></string-name>, <string-name><surname>Campbell</surname> <given-names>C</given-names></string-name>, <string-name><surname>Habicht</surname> <given-names>JP</given-names></string-name></person-group>. <source>Understanding hunger and developing indicators to assess it in women and children. J Nutr Educ</source>. <year>1992</year>;<volume>24</volume>(<supplement>Suppl 1</supplement>):<fpage>S36</fpage>&#x2013;<lpage>44</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><label>31</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pinstrup-Andersen</surname> <given-names>P</given-names></string-name></person-group>. <source>Food security: definition and measurement. Food Security</source>. <year>2009</year>;<volume>1</volume>:<fpage>5</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0032"><label>32</label><mixed-citation publication-type="journal"><collab>World Health Organization</collab>. <source>Addressing the socioeconomic determinants of healthy eating habits and physical activity levels among adolescents: Report from the 2006 HBSC/WHO Forum. Copenhagen: WHO Regional Office for Europe 2006</source>.</mixed-citation></ref>
+<ref id="cit0033"><label>33</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bush</surname> <given-names>PJ</given-names></string-name>, <string-name><surname>Iannotti</surname> <given-names>RJ</given-names></string-name></person-group>. <source>A children&#x2019;s health belief model. Med Care</source> <year>1990</year>; <volume>28</volume>: <fpage>69</fpage>&#x2013;<lpage>86</lpage>.</mixed-citation></ref>
+<ref id="cit0034"><label>34</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Andersen</surname> <given-names>A</given-names></string-name>, <string-name><surname>Holsten</surname> <given-names>BE</given-names></string-name>, <string-name><surname>Hansen</surname> <given-names>EH</given-names></string-name></person-group>. <source>Is medicine use in adolescence risk behaviour? Cross-sectional survey of school-aged children from 11 to 15. J Adolesc Health</source> <year>2006</year>; <volume>39</volume>: <fpage>362</fpage>&#x2013;<lpage>366</lpage>.</mixed-citation></ref>
+<ref id="cit0035"><label>35</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Goldhar</surname> <given-names>C</given-names></string-name>, <string-name><surname>Ford</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Berrang-Ford</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Prevalence of food insecurity in a Greenlandic community and the importance of social, economic and environmental stressors</article-title>. <source>Int J Circumpolar Health</source>. <year>2010</year>;<volume>69</volume>(<issue>3</issue>):<fpage>285</fpage>-<lpage>303</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

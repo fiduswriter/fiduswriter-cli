@@ -1,0 +1,386 @@
+# Fidus Writer import test report (`cli-rs`)
+
+Generated: 2026-12-30T09:03:45.662Z
+
+Engine: standalone Rust `fidusconvert` binary (embeds `@fiduswriter/document` 0.3.47, `fiduswriter-cli-rs` 0.1.31)
+
+## Summary
+
+| Corpus | Files | Imported OK | Failed | Success | Mean text recall (body + bibliography) | Median recall | Files with warnings |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| iypt | 65 | 64 | 1 | 98.5% | 0.9982 | 1.0000 | 0 |
+| odt-derived | 495 | 495 | 0 | 100.0% | 0.9992 | 1.0000 | 0 |
+| pkp-jats | 498 | 498 | 0 | 100.0% | 0.9987 | 1.0000 | 0 |
+| **All** | **1058** | **1057** | **1** | **99.9%** | **0.9989** | **1.0000** | **0** |
+
+Recall compares lowercase alphanumeric tokens extracted independently from the source file (body + foot/endnotes) with tokens in the imported Fidus document plus its bibliography database (reference-list paragraphs that the importer moves into `bibliography.json` therefore count as retained). It is a loss indicator, not a strict accuracy score: formula subscripts or field-code text can lower it slightly even when the visible text survived.
+
+### Corpus composition
+
+- **pkp-jats** — 498 original author `.docx` manuscripts from the PKP XML Markup Evaluation Corpus (paired with JATS XML output). 331 legacy `.doc` files in the same archive are not imported directly by Fidus Writer's DOCX filter. One upstream DOCX is a corrupt/truncated archive.
+- **iypt** — 64 original `.docx` and 1 original `.odt` files from the IYPT Proceedings Book submission archive (submissions, revisions, reviewer answers). One upstream DOCX is a corrupt/truncated archive.
+- **odt-derived** — 495 `.odt` files produced by converting the PKP `.docx` files with LibreOffice headless (3 of 498 conversions failed in LibreOffice). These are *derived* ODT files, not original author ODT submissions; they exercise the ODT importer on the same real-world article content.
+
+
+See `corpus/README.md` for source URLs, licenses and download notes.
+
+## Feature preservation matrix
+
+For each feature the table shows: files whose source contains it / files where the imported Fidus document still contains at least one instance (any) / files where the imported count is at least the source count (full) / files where the imported count is 0 (lost). Some counts are not 1:1 (e.g. split tables, merged headings), so treat “partial” as a signal to inspect examples.
+
+| Feature | Files with feature | Preserved (any) | Preserved (>= source) | Lost (0) | Partial | Examples lost/partial |
+|---|---:|---:|---:|---:|---:|---|
+| Headings | 272 | 272 | 271 | 0 | 1 | pkp-jats/extracted/xmltests/bodyDocx/25946-142373-1-AT.docx (22/23) |
+| Tables | 323 | 323 | 323 | 0 | 0 |  |
+| Images | 332 | 332 | 329 | 0 | 3 | odt-derived/6366-17296-2-RV.odt (3/4)<br>pkp-jats/extracted/xmltests/bodyDocx/24442-123268-1-LE.docx (10/11)<br>pkp-jats/extracted/xmltests/bodyDocx/25120-135583-1-LE.docx (4/6) |
+| Footnotes/endnotes | 99 | 99 | 96 | 0 | 3 | odt-derived/28479-159698-1-LE.odt (1/2)<br>pkp-jats/extracted/xmltests/bodyDocx/28479-159698-1-LE.docx (1/2)<br>pkp-jats/extracted/xmltests/bodyDocx/6373-17346-1-CE.docx (14/15) |
+| Equations / math objects | 42 | 42 | 42 | 0 | 0 |  |
+| Comments / annotations | 60 | 0 | 0 | 60 | 0 | odt-derived/10494-34636-4-RV.odt<br>odt-derived/15761-53375-1-AT.odt<br>odt-derived/16145-53256-1-AT.odt |
+| Tracked insertions/deletions | 91 | 91 | 43 | 0 | 48 | pkp-jats/extracted/xmltests/bodyDocx/10494-34636-4-RV.docx (69/92)<br>pkp-jats/extracted/xmltests/bodyDocx/14870-51016-1-ED.docx (108/147)<br>pkp-jats/extracted/xmltests/bodyDocx/15761-53375-1-AT.docx (13/16) |
+| Citation fields | 108 | 106 | 106 | 2 | 0 | pkp-jats/extracted/xmltests/bodyDocx/10494-34636-4-RV.docx<br>pkp-jats/extracted/xmltests/bodyDocx/21757-99169-1-CE.docx |
+| List items | 434 | 434 | 429 | 0 | 5 | pkp-jats/extracted/xmltests/bodyDocx/17507-53247-3-RV.docx (8/12)<br>pkp-jats/extracted/xmltests/bodyDocx/22622-105638-1-ED.docx (16/17)<br>pkp-jats/extracted/xmltests/bodyDocx/25433-129292-2-RV.docx (29/30) |
+| Hyperlinks | 701 | 679 | 633 | 22 | 46 | iypt/2010_13_Shrieking_rod_Georgia_AB_v1.docx<br>iypt/2010_13_Shrieking_rod_Georgia_AB_v2.docx (3/4)<br>iypt/2010_17_Kelvin's_dropper_Georgia_AB_v1.docx |
+| Text boxes / frames | 96 | n/a | n/a | n/a | n/a | No direct Fidus counter; see examples and text recall/warnings |
+| Header/footer parts | 533 | n/a | n/a | n/a | n/a | No direct Fidus counter; see examples and text recall/warnings |
+| Charts | 21 | n/a | n/a | n/a | n/a | No direct Fidus counter; see examples and text recall/warnings |
+| SmartArt | 5 | n/a | n/a | n/a | n/a | No direct Fidus counter; see examples and text recall/warnings |
+| Embedded OLE objects | 52 | n/a | n/a | n/a | n/a | No direct Fidus counter; see examples and text recall/warnings |
+
+## Import failures
+
+| Error | Files | Examples |
+|---|---:|---|
+| Import failed: Corrupted zip: can't find end of central directory | 1 | iypt/2011_8_Domino_amplifier_Iran_ATZ_answers.docx |
+
+### Failing files
+
+| File | Format | Error |
+|---|---|---|
+| iypt/2011_8_Domino_amplifier_Iran_ATZ_answers.docx | docx | Import failed: Corrupted zip: can't find end of central directory |
+
+## Importer warnings
+
+No console warnings were emitted.
+
+## Text preservation
+
+| Recall bucket | Files |
+|---|---:|
+| 1.000 (exact token match) | 745 |
+| 0.995–0.999 (minor) | 238 |
+| 0.98–0.995 | 68 |
+| 0.90–0.98 | 6 |
+| < 0.90 | 0 |
+| 0 (no body text imported) | 0 |
+
+### Worst text-recall files
+
+| File | Format | Recall | Missing token samples | Flags |
+|---|---|---:|---|---|
+| odt-derived/21627-92393-2-LE.odt | odt | 0.9674 | oxford×8, global×7, justice×7, university×7, press×7, and×4 | text_loss, headers_footers_dropped |
+| pkp-jats/extracted/xmltests/bodyDocx/21684-110178-1-ED.docx | docx | 0.9706 | et×16, al×16, 2003×6, ramus×3, shaywitz×2, snowling×2 | text_loss, comments_missing, tracked_changes_partial |
+| odt-derived/21520-91213-1-LE.odt | odt | 0.9745 | 0×23, 11×6, no×5, unalakleet×4, 18×3, 14×2 | text_loss |
+| odt-derived/24442-123268-1-LE.odt | odt | 0.9759 | a×5, and×4, the×3, has×3, of×2, with×2 | text_loss, headers_footers_dropped |
+| odt-derived/14409-42195-1-CE.odt | odt | 0.9759 | for×14, garmanns×10, sommer×8, og×4, 2009×4, av×3 | text_loss, hyperlinks_partial, headers_footers_dropped |
+| pkp-jats/extracted/xmltests/bodyDocx/25247-134882-1-LE.docx | docx | 0.9759 | 4×7, 12×7, 7×5, 2×3, 5×3, 11×3 | text_loss |
+| pkp-jats/extracted/xmltests/bodyDocx/22761-101296-3-RV.docx | docx | 0.9814 | 9×4, 2×3, 15×3, 7×2, 12×2, 18×2 | text_loss_minor, hyperlinks_missing, headers_footers_dropped |
+| odt-derived/23742-116783-1-SP.odt | odt | 0.9827 | 9×2, 14×2, 1×1, 2×1, 18×1, 4×1 | text_loss_minor, comments_missing, hyperlinks_partial, headers_footers_dropped |
+| pkp-jats/extracted/xmltests/bodyDocx/27561-164297-1-ED.docx | docx | 0.9837 | et×8, al×8, schraw×5, dennison×4, 1994×4, moshman×2 | text_loss_minor, tracked_changes_partial, headers_footers_dropped |
+| odt-derived/29276-167378-1-LE.odt | odt | 0.9858 | 2×1, 1×1, 3×1, 4×1, 5×1, 6×1 | text_loss_minor |
+| iypt/2011_1_Adhesive_tape_Iran_HA_HG_v1.docx | docx | 0.9859 | of×4, technology×2, school×2, engineering×2, i×2, r×2 | text_loss_minor, textboxes_present |
+| iypt/2011_13_Light_bulb_Iran_RMN_ATZ_v3.docx | docx | 0.9859 | of×2, engineering×2, university×2, i×2, r×2, iran×2 | text_loss_minor, textboxes_present |
+| pkp-jats/extracted/xmltests/bodyDocx/21085-86774-1-LE.docx | docx | 0.9860 | 9×6, 6×6, 11×6, 1×5, 4×4, 2×4 | text_loss_minor, headers_footers_dropped |
+| pkp-jats/extracted/xmltests/bodyDocx/27279-152300-1-ED.docx | docx | 0.9862 | preventive×2, additionally×1, 3×1, 1×1, predicting×1, environmental×1 | text_loss_minor, headers_footers_dropped, charts_present |
+| odt-derived/29204-166678-1-LE.odt | odt | 0.9862 | 1×1, 2×1, 3×1, 4×1, 6×1, 7×1 | text_loss_minor |
+| pkp-jats/extracted/xmltests/bodyDocx/29204-166678-1-LE.docx | docx | 0.9862 | 1×1, 2×1, 3×1, 4×1, 6×1, 7×1 | text_loss_minor |
+| pkp-jats/extracted/xmltests/bodyDocx/16145-53256-1-AT.docx | docx | 0.9866 | 2010×6, chaudoir×3, fisher×3, 2007×3, ragins×3, 2008×3 | text_loss_minor, comments_missing, tracked_changes_partial, hyperlinks_missing |
+| pkp-jats/extracted/xmltests/bodyDocx/22803-101926-2-RV.docx | docx | 0.9869 | type×2, mental×2, global×2, as×1, this×1, disease×1 | text_loss_minor, tracked_changes_partial |
+| pkp-jats/extracted/xmltests/bodyDocx/26612-141786-2-RV.docx | docx | 0.9869 | et×9, al×9, farther×2, 2003×1, reeves×1, 1999×1 | text_loss_minor, tracked_changes_partial |
+| pkp-jats/extracted/xmltests/bodyDocx/19081-65498-1-CE.docx | docx | 0.9871 | 23×3, 35×3, 8×2, 26×2, 40×2, 36×2 | text_loss_minor, headers_footers_dropped |
+| iypt/2011_5_Car_Iran_PZN_RMN_HA_v1.docx | docx | 0.9879 | i×3, r×3, iran×3, of×2, engineering×2, sharif×2 | text_loss_minor, textboxes_present |
+| pkp-jats/extracted/xmltests/bodyDocx/28374-165121-1-ED.docx | docx | 0.9884 | 7×7, 11×5, 3×3, 5×3, 9×3, 1×2 | text_loss_minor, textboxes_present, headers_footers_dropped |
+| pkp-jats/extracted/xmltests/bodyDocx/20593-83931-1-LE.docx | docx | 0.9884 | 16×3, 17×3, 8×1, 5×1, 20×1, 3×1 | text_loss_minor, headers_footers_dropped, ole_objects_present |
+| iypt/2011_3_Bouncing_flame_Iran_RMN_HA_RA_v3.docx | docx | 0.9885 | of×4, school×3, i×3, r×3, iran×3, technology×2 | text_loss_minor, textboxes_present, ole_objects_present |
+| pkp-jats/extracted/xmltests/bodyDocx/27882-155014-2-LE.docx | docx | 0.9889 | et×27, al×27, greene×3, kuhn×2, bisson×2, shen×1 | text_loss_minor, comments_missing, headers_footers_dropped |
+| pkp-jats/extracted/xmltests/bodyDocx/28457-159363-2-RV.docx | docx | 0.9891 | 17×4, 25×2, 16×2, 20×2, 3×1, 18×1 | text_loss_minor, hyperlinks_partial |
+| pkp-jats/extracted/xmltests/bodyDocx/25820-133210-2-RV.docx | docx | 0.9891 | first×1, harbouringa×1, injecting×1, drug×1, howthe×1, full×1 | text_loss_minor, tracked_changes_partial, headers_footers_dropped |
+| pkp-jats/extracted/xmltests/bodyDocx/18701-63288-1-CE.docx | docx | 0.9891 | 6×3, 1×2, 2×2, 17×2, 9×2, 5×1 | text_loss_minor, headers_footers_dropped |
+| pkp-jats/extracted/xmltests/bodyDocx/27584-154347-1-ED.docx | docx | 0.9896 | ford×3, cloitre×3, theall×2, x×2, van×1, herman×1 | text_loss_minor, headers_footers_dropped |
+| odt-derived/27434-158730-1-ED.odt | odt | 0.9899 | medicine×5, supervision×2, teaching×2, assessment×2, team×1, internal×1 | text_loss_minor, headers_footers_dropped, ole_objects_present |
+| pkp-jats/extracted/xmltests/bodyDocx/20443-79509-1-LE.docx | docx | 0.9900 | 1×2, 8×1, 6×1, 16×1, 18×1, 7×1 | text_loss_minor, comments_missing, hyperlinks_missing, headers_footers_dropped |
+| odt-derived/18447-57991-2-RV.odt | odt | 0.9906 | 3×2, 33×2, 5×2, 16×2, 32×2, 1×1 | text_loss_minor, textboxes_present |
+| pkp-jats/extracted/xmltests/bodyDocx/18447-57991-2-RV.docx | docx | 0.9906 | 3×2, 33×2, 5×2, 16×2, 32×2, 1×1 | text_loss_minor, textboxes_present |
+| odt-derived/6373-17346-1-CE.odt | odt | 0.9906 | the×5, of×4, and×2, at×2, 1×1, new×1 | text_loss_minor, headers_footers_dropped |
+| iypt/2011_5_Car_Iran_PZN_RMN_HA_v6.docx | docx | 0.9910 | i×3, r×3, iran×3, of×2, engineering×2, sharif×2 | text_loss_minor, textboxes_present |
+| pkp-jats/extracted/xmltests/bodyDocx/21067-86628-1-LE.docx | docx | 0.9911 | 15×3, 1×2, 5×2, 6×2, 18×2, 29×2 | text_loss_minor |
+| odt-derived/18148-59273-1-LE.odt | odt | 0.9914 | 1×1, 2×1, 3×1, 4×1, 5×1, 6×1 | text_loss_minor |
+| pkp-jats/extracted/xmltests/bodyDocx/27388-154068-1-CE.docx | docx | 0.9914 | 2×3, 4×1 | text_loss_minor, hyperlinks_partial |
+| pkp-jats/extracted/xmltests/bodyDocx/27434-158730-1-ED.docx | docx | 0.9914 | 2×3, supervision×2, 25×2, team×1, interns×1, well×1 | text_loss_minor, hyperlinks_partial, headers_footers_dropped, charts_present |
+| iypt/2011_1_Adhesive_tape_Iran_HA_HG_v2.docx | docx | 0.9914 | of×4, technology×2, school×2, engineering×2, i×2, r×2 | text_loss_minor, textboxes_present, ole_objects_present |
+
+## Issue / loss flag summary
+
+| Flag | Files | Examples |
+|---|---:|---|
+| headers_footers_dropped | 533 | iypt/2011_1_Adhesive_tape_Austria_KE_v1.docx<br>odt-derived/10358-39795-1-LE.odt<br>odt-derived/10494-34636-4-RV.odt<br>odt-derived/10611-55310-1-LE.odt |
+| textboxes_present | 96 | iypt/2010_1_Electromagnetic_cannon_Iran_SZ_HG_v1.docx<br>iypt/2010_1_Electromagnetic_cannon_Iran_SZ_HG_v2.docx<br>iypt/2010_13_Shrieking_rod_Georgia_AB_v2.docx<br>iypt/2010_16_Rotating_spring_Iran_RMN_v3.docx |
+| text_loss_minor | 68 | iypt/2010_16_Rotating_spring_Iran_RMN_v3.docx<br>iypt/2011_1_Adhesive_tape_Iran_HA_HG_v1.docx<br>iypt/2011_1_Adhesive_tape_Iran_HA_HG_v2.docx<br>iypt/2011_13_Light_bulb_Iran_RMN_ATZ_v3.docx |
+| comments_missing | 60 | odt-derived/10494-34636-4-RV.odt<br>odt-derived/15761-53375-1-AT.odt<br>odt-derived/16145-53256-1-AT.odt<br>odt-derived/18636-67025-3-ED.odt |
+| ole_objects_present | 52 | iypt/2010_16_Rotating_spring_Iran_RMN_v3.docx<br>iypt/2010_6_Ice_Belarus_SK_s2_v1.docx<br>iypt/2010_6_Ice_Belarus_SK_s2_v2.docx<br>iypt/2010_6_Ice_Belarus_SK_v1.docx |
+| tracked_changes_partial | 48 | pkp-jats/extracted/xmltests/bodyDocx/10494-34636-4-RV.docx<br>pkp-jats/extracted/xmltests/bodyDocx/14870-51016-1-ED.docx<br>pkp-jats/extracted/xmltests/bodyDocx/15761-53375-1-AT.docx<br>pkp-jats/extracted/xmltests/bodyDocx/16145-53256-1-AT.docx |
+| hyperlinks_partial | 46 | iypt/2010_13_Shrieking_rod_Georgia_AB_v2.docx<br>iypt/2010_17_Kelvin's_dropper_Georgia_AB_v2.docx<br>iypt/2010_4_Soap_film_Georgia_AB_v2.docx<br>odt-derived/11584-47256-1-CE.odt |
+| hyperlinks_missing | 22 | iypt/2010_13_Shrieking_rod_Georgia_AB_v1.docx<br>iypt/2010_17_Kelvin's_dropper_Georgia_AB_v1.docx<br>iypt/2010_4_Soap_film_Georgia_AB_v1.docx<br>odt-derived/21612-98013-1-ED.odt |
+| charts_present | 21 | iypt/2011_13_Light_bulb_Russia_AK_v1.docx<br>iypt/2011_13_Light_bulb_Russia_AK_v2.docx<br>pkp-jats/extracted/xmltests/bodyDocx/17469-52685-3-RV.docx<br>pkp-jats/extracted/xmltests/bodyDocx/20218-76797-3-RV.docx |
+| text_loss | 6 | odt-derived/14409-42195-1-CE.odt<br>odt-derived/21520-91213-1-LE.odt<br>odt-derived/21627-92393-2-LE.odt<br>odt-derived/24442-123268-1-LE.odt |
+| lists_partial | 5 | pkp-jats/extracted/xmltests/bodyDocx/17507-53247-3-RV.docx<br>pkp-jats/extracted/xmltests/bodyDocx/22622-105638-1-ED.docx<br>pkp-jats/extracted/xmltests/bodyDocx/25433-129292-2-RV.docx<br>pkp-jats/extracted/xmltests/bodyDocx/25583-130783-1-ED.docx |
+| smartart_present | 5 | pkp-jats/extracted/xmltests/bodyDocx/21114-86979-1-LE.docx<br>pkp-jats/extracted/xmltests/bodyDocx/21201-87643-1-LE.docx<br>pkp-jats/extracted/xmltests/bodyDocx/22875-106385-1-CE.docx<br>pkp-jats/extracted/xmltests/bodyDocx/27008-145765-1-LE.docx |
+| footnotes_endnotes_partial | 3 | odt-derived/28479-159698-1-LE.odt<br>pkp-jats/extracted/xmltests/bodyDocx/28479-159698-1-LE.docx<br>pkp-jats/extracted/xmltests/bodyDocx/6373-17346-1-CE.docx |
+| images_partial | 3 | odt-derived/6366-17296-2-RV.odt<br>pkp-jats/extracted/xmltests/bodyDocx/24442-123268-1-LE.docx<br>pkp-jats/extracted/xmltests/bodyDocx/25120-135583-1-LE.docx |
+| citation_fields_missing | 2 | pkp-jats/extracted/xmltests/bodyDocx/10494-34636-4-RV.docx<br>pkp-jats/extracted/xmltests/bodyDocx/21757-99169-1-CE.docx |
+| invalid_input_file | 1 | iypt/2011_8_Domino_amplifier_Iran_ATZ_answers.docx |
+| headings_partial | 1 | pkp-jats/extracted/xmltests/bodyDocx/25946-142373-1-AT.docx |
+
+## Details by loss category
+
+### Files whose input archive is corrupt/invalid (1 files)
+
+| File | Details |
+|---|---|
+| iypt/2011_8_Domino_amplifier_Iran_ATZ_answers.docx | Import failed: Corrupted zip: can't find end of central directory |
+
+### Noticeable text loss (recall < 0.98) (6 files)
+
+| File | Recall | Missing token samples |
+|---|---:|---|
+| odt-derived/14409-42195-1-CE.odt | 0.9759 | for×14, garmanns×10, sommer×8, og×4, 2009×4, av×3 |
+| odt-derived/21520-91213-1-LE.odt | 0.9745 | 0×23, 11×6, no×5, unalakleet×4, 18×3, 14×2 |
+| odt-derived/21627-92393-2-LE.odt | 0.9674 | oxford×8, global×7, justice×7, university×7, press×7, and×4 |
+| odt-derived/24442-123268-1-LE.odt | 0.9759 | a×5, and×4, the×3, has×3, of×2, with×2 |
+| pkp-jats/extracted/xmltests/bodyDocx/21684-110178-1-ED.docx | 0.9706 | et×16, al×16, 2003×6, ramus×3, shaywitz×2, snowling×2 |
+| pkp-jats/extracted/xmltests/bodyDocx/25247-134882-1-LE.docx | 0.9759 | 4×7, 12×7, 7×5, 2×3, 5×3, 11×3 |
+
+### Some images lost (3 files)
+
+| File | Source → Fidus counts |
+|---|---|
+| odt-derived/6366-17296-2-RV.odt | 4 → 3 |
+| pkp-jats/extracted/xmltests/bodyDocx/24442-123268-1-LE.docx | 11 → 10 |
+| pkp-jats/extracted/xmltests/bodyDocx/25120-135583-1-LE.docx | 6 → 4 |
+
+### Some footnotes/endnotes lost (3 files)
+
+| File | Source → Fidus counts |
+|---|---|
+| odt-derived/28479-159698-1-LE.odt | 2 → 1 |
+| pkp-jats/extracted/xmltests/bodyDocx/28479-159698-1-LE.docx | 2 → 1 |
+| pkp-jats/extracted/xmltests/bodyDocx/6373-17346-1-CE.docx | 15 → 14 |
+
+### Comments lost (60 files)
+
+| File | Source → Fidus counts |
+|---|---|
+| odt-derived/10494-34636-4-RV.odt | 11 → 0 |
+| odt-derived/15761-53375-1-AT.odt | 6 → 0 |
+| odt-derived/16145-53256-1-AT.odt | 6 → 0 |
+| odt-derived/18636-67025-3-ED.odt | 6 → 0 |
+| odt-derived/18842-62462-1-LE.odt | 1 → 0 |
+| odt-derived/18968-63868-1-LE.odt | 3 → 0 |
+| odt-derived/19837-72822-1-LE.odt | 6 → 0 |
+| odt-derived/20443-79509-1-LE.odt | 1 → 0 |
+| odt-derived/21132-87770-1-AT.odt | 1 → 0 |
+| odt-derived/21684-110178-1-ED.odt | 1 → 0 |
+| odt-derived/23165-107790-1-AT.odt | 5 → 0 |
+| odt-derived/23479-111521-1-AT.odt | 2 → 0 |
+| odt-derived/23742-116783-1-SP.odt | 1 → 0 |
+| odt-derived/23833-112741-1-CE.odt | 3 → 0 |
+| odt-derived/24270-124454-1-AT.odt | 3 → 0 |
+| odt-derived/24546-122374-1-ED.odt | 11 → 0 |
+| odt-derived/24839-122802-2-RV.odt | 2 → 0 |
+| odt-derived/25141-126565-2-ED.odt | 22 → 0 |
+| odt-derived/25322-128082-1-CE.odt | 1 → 0 |
+| odt-derived/25550-131631-1-AT.odt | 3 → 0 |
+| odt-derived/25783-135785-1-AT.odt | 6 → 0 |
+| odt-derived/25860-134991-1-AT.odt | 6 → 0 |
+| odt-derived/25867-133746-1-LE.odt | 1 → 0 |
+| odt-derived/25946-142373-1-AT.odt | 5 → 0 |
+| odt-derived/26876-146260-1-AT.odt | 2 → 0 |
+… and 35 more (see issues JSON).
+
+### Citation fields lost (2 files)
+
+| File | Source → Fidus counts |
+|---|---|
+| pkp-jats/extracted/xmltests/bodyDocx/10494-34636-4-RV.docx | 3 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/21757-99169-1-CE.docx | 29 → 0 |
+
+### Some list formatting lost (5 files)
+
+| File | Source → Fidus counts |
+|---|---|
+| pkp-jats/extracted/xmltests/bodyDocx/17507-53247-3-RV.docx | 12 → 8 |
+| pkp-jats/extracted/xmltests/bodyDocx/22622-105638-1-ED.docx | 17 → 16 |
+| pkp-jats/extracted/xmltests/bodyDocx/25433-129292-2-RV.docx | 30 → 29 |
+| pkp-jats/extracted/xmltests/bodyDocx/25583-130783-1-ED.docx | 10 → 8 |
+| pkp-jats/extracted/xmltests/bodyDocx/27579-160751-1-LE.docx | 10 → 4 |
+
+### Hyperlinks lost (22 files)
+
+| File | Source → Fidus counts |
+|---|---|
+| iypt/2010_13_Shrieking_rod_Georgia_AB_v1.docx | 1 → 0 |
+| iypt/2010_17_Kelvin's_dropper_Georgia_AB_v1.docx | 1 → 0 |
+| iypt/2010_4_Soap_film_Georgia_AB_v1.docx | 1 → 0 |
+| odt-derived/21612-98013-1-ED.odt | 5 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/16145-53256-1-AT.docx | 54 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/18204-56301-1-LE.docx | 12 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/18642-60600-1-LE.docx | 13 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/19000-70021-1-CE.docx | 25 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/19713-71392-2-RV.docx | 14 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/20241-76952-1-CE.docx | 11 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/20443-79509-1-LE.docx | 19 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/20919-85285-1-LE.docx | 15 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/20960-85609-1-LE.docx | 14 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/22484-103832-1-ED.docx | 38 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/22761-101296-3-RV.docx | 41 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/23417-108380-2-RV.docx | 49 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/23575-110933-2-ED.docx | 17 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/25322-128082-1-CE.docx | 4 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/26552-141200-1-CE.docx | 6 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/27459-157691-1-ED.docx | 16 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/27633-151858-1-LE.docx | 17 → 0 |
+| pkp-jats/extracted/xmltests/bodyDocx/27840-162541-3-ED.docx | 36 → 0 |
+
+### Files with headers/footers (not imported) (533 files)
+
+| File | Source → Fidus counts |
+|---|---|
+| iypt/2011_1_Adhesive_tape_Austria_KE_v1.docx | headers_footers_dropped |
+| odt-derived/10358-39795-1-LE.odt | headers_footers_dropped |
+| odt-derived/10494-34636-4-RV.odt | headers_footers_dropped |
+| odt-derived/10611-55310-1-LE.odt | headers_footers_dropped |
+| odt-derived/11905-51532-1-CE.odt | headers_footers_dropped |
+| odt-derived/12169-49963-1-LE.odt | headers_footers_dropped |
+| odt-derived/12236-39909-1-ED.odt | headers_footers_dropped |
+| odt-derived/14409-42195-1-CE.odt | headers_footers_dropped |
+| odt-derived/14784-50749-1-ED.odt | headers_footers_dropped |
+| odt-derived/14870-51016-1-ED.odt | headers_footers_dropped |
+| odt-derived/15761-53375-1-AT.odt | headers_footers_dropped |
+| odt-derived/15896-57002-1-CE.odt | headers_footers_dropped |
+| odt-derived/16744-48271-2-RV.odt | headers_footers_dropped |
+| odt-derived/17217-50465-4-RV.odt | headers_footers_dropped |
+| odt-derived/17218-64803-1-ED.odt | headers_footers_dropped |
+| odt-derived/17361-52215-3-RV.odt | headers_footers_dropped |
+| odt-derived/17469-52685-3-RV.odt | headers_footers_dropped |
+| odt-derived/18204-56301-1-LE.odt | headers_footers_dropped |
+| odt-derived/18381-62869-1-ED.odt | headers_footers_dropped |
+| odt-derived/18414-57398-1-LE.odt | headers_footers_dropped |
+| odt-derived/18424-60401-2-ED.odt | headers_footers_dropped |
+| odt-derived/18562-59548-1-LE.odt | headers_footers_dropped |
+| odt-derived/18578-59656-1-LE.odt | headers_footers_dropped |
+| odt-derived/18615-60217-1-LE.odt | headers_footers_dropped |
+| odt-derived/18642-60600-1-LE.odt | headers_footers_dropped |
+… and 508 more (see issues JSON).
+
+### Files with text boxes / frames (96 files)
+
+| File | Source → Fidus counts |
+|---|---|
+| iypt/2010_1_Electromagnetic_cannon_Iran_SZ_HG_v1.docx | textboxes_present |
+| iypt/2010_1_Electromagnetic_cannon_Iran_SZ_HG_v2.docx | textboxes_present |
+| iypt/2010_13_Shrieking_rod_Georgia_AB_v2.docx | textboxes_present |
+| iypt/2010_16_Rotating_spring_Iran_RMN_v3.docx | textboxes_present |
+| iypt/2010_4_Soap_film_Georgia_AB_v2.docx | textboxes_present |
+| iypt/2010_6_Ice_Belarus_SK_s2_v1.docx | textboxes_present |
+| iypt/2010_6_Ice_Belarus_SK_s2_v2.docx | textboxes_present |
+| iypt/2010_6_Ice_Belarus_SK_v1.docx | textboxes_present |
+| iypt/2010_9_Sticky_water_Belarus_SK_v1.docx | textboxes_present |
+| iypt/2011_1_Adhesive_tape_Austria_KE_v3.docx | textboxes_present |
+| iypt/2011_1_Adhesive_tape_Belarus_SK_v2.docx | textboxes_present |
+| iypt/2011_1_Adhesive_tape_Belarus_SK_v4.docx | textboxes_present |
+| iypt/2011_1_Adhesive_tape_Iran_HA_HG_v1.docx | textboxes_present |
+| iypt/2011_1_Adhesive_tape_Iran_HA_HG_v2.docx | textboxes_present |
+| iypt/2011_11_Fingerprints_Croatia_KK_v2.docx | textboxes_present |
+| iypt/2011_11_Fingerprints_Croatia_KK_v3.docx | textboxes_present |
+| iypt/2011_12_Levitating_spinner_Iran_ATZ_RMN_v1.docx | textboxes_present |
+| iypt/2011_12_Levitating_spinner_Iran_ATZ_RMN_v2.docx | textboxes_present |
+| iypt/2011_13_Light_bulb_Croatia_KK_v2.docx | textboxes_present |
+| iypt/2011_13_Light_bulb_Iran_RMN_ATZ_v3.docx | textboxes_present |
+| iypt/2011_13_Light_bulb_Russia_AK_v1.docx | textboxes_present |
+| iypt/2011_13_Light_bulb_Russia_AK_v2.docx | textboxes_present |
+| iypt/2011_15_Slow_descent_Iran_HA_RMN_v1.docx | textboxes_present |
+| iypt/2011_15_Slow_descent_Iran_HA_RMN_v2.docx | textboxes_present |
+| iypt/2011_3_Bouncing_flame_Iran_RMN_HA_RA_v3.docx | textboxes_present |
+… and 71 more (see issues JSON).
+
+### Files with charts (21 files)
+
+| File | Source → Fidus counts |
+|---|---|
+| iypt/2011_13_Light_bulb_Russia_AK_v1.docx | charts_present |
+| iypt/2011_13_Light_bulb_Russia_AK_v2.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/17469-52685-3-RV.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/20218-76797-3-RV.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/20470-79873-1-LE.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/20960-85609-1-LE.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/21086-86780-1-LE.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/21166-87450-1-LE.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/21229-87942-1-LE.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/21233-88002-1-LE.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/21836-105680-1-ED.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/21841-100576-1-ED.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/25181-131339-1-ED.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/25290-138866-1-ED.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/25310-128220-2-ED.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/25508-131214-2-ED.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/25856-140782-1-ED.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/27279-152300-1-ED.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/27434-158730-1-ED.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/28764-162671-3-RV.docx | charts_present |
+| pkp-jats/extracted/xmltests/bodyDocx/5252-11228-1-ED.docx | charts_present |
+
+### Files with SmartArt (5 files)
+
+| File | Source → Fidus counts |
+|---|---|
+| pkp-jats/extracted/xmltests/bodyDocx/21114-86979-1-LE.docx | smartart_present |
+| pkp-jats/extracted/xmltests/bodyDocx/21201-87643-1-LE.docx | smartart_present |
+| pkp-jats/extracted/xmltests/bodyDocx/22875-106385-1-CE.docx | smartart_present |
+| pkp-jats/extracted/xmltests/bodyDocx/27008-145765-1-LE.docx | smartart_present |
+| pkp-jats/extracted/xmltests/bodyDocx/5845-14573-1-LE.docx | smartart_present |
+
+### Files with OLE/embedded objects (52 files)
+
+| File | Source → Fidus counts |
+|---|---|
+| iypt/2010_16_Rotating_spring_Iran_RMN_v3.docx | ole_objects_present |
+| iypt/2010_6_Ice_Belarus_SK_s2_v1.docx | ole_objects_present |
+| iypt/2010_6_Ice_Belarus_SK_s2_v2.docx | ole_objects_present |
+| iypt/2010_6_Ice_Belarus_SK_v1.docx | ole_objects_present |
+| iypt/2010_9_Sticky_water_Belarus_SK_v1.docx | ole_objects_present |
+| iypt/2011_1_Adhesive_tape_Austria_KE_v1.docx | ole_objects_present |
+| iypt/2011_1_Adhesive_tape_Austria_KE_v3.docx | ole_objects_present |
+| iypt/2011_1_Adhesive_tape_Belarus_SK_v2.docx | ole_objects_present |
+| iypt/2011_1_Adhesive_tape_Belarus_SK_v4.docx | ole_objects_present |
+| iypt/2011_1_Adhesive_tape_Croatia_NB_v1.docx | ole_objects_present |
+| iypt/2011_1_Adhesive_tape_Croatia_NB_v2.docx | ole_objects_present |
+| iypt/2011_1_Adhesive_tape_Iran_HA_HG_v2.docx | ole_objects_present |
+| iypt/2011_11_Fingerprints_Croatia_KK_v2.docx | ole_objects_present |
+| iypt/2011_11_Fingerprints_Croatia_KK_v3.docx | ole_objects_present |
+| iypt/2011_13_Light_bulb_Croatia_KK_v2.docx | ole_objects_present |
+| iypt/2011_13_Light_bulb_Russia_AK_v1.docx | ole_objects_present |
+| iypt/2011_13_Light_bulb_Russia_AK_v2.docx | ole_objects_present |
+| iypt/2011_3_Bouncing_flame_Iran_RMN_HA_RA_v3.docx | ole_objects_present |
+| iypt/2011_4_Breaking_spaghetti_Belarus_SK_s2_v1.docx | ole_objects_present |
+| iypt/2011_4_Breaking_spaghetti_Belarus_SK_s2_v2.docx | ole_objects_present |
+| iypt/2011_4_Breaking_spaghetti_Belarus_SK_v1.docx | ole_objects_present |
+| iypt/2011_5_Car_Belarus_SK_v1.docx | ole_objects_present |
+| iypt/2011_5_Car_Belarus_SK_v3.docx | ole_objects_present |
+| iypt/2011_5_Car_Croatia_NB_v2.docx | ole_objects_present |
+| odt-derived/19281-70091-1-ED.odt | ole_objects_present |
+… and 27 more (see issues JSON).
+
+## Notes on interpretation
+
+- “Text recall” measures text tokens retained in the Fidus document plus its bibliography database. Structural/semantic losses (headings, tables, images, equations, citations, comments, tracked changes, text boxes, headers/footers, charts, OLE objects) are reported by the feature matrix and flags.
+- The source probe parses OOXML/ODF independently from the importer, so a missing feature means the source really contains that construct; it does not mean the importer is guaranteed to be able to represent it in Fidus Writer.
+- Token recall can be slightly below 1.0 because of subscript/superscript concatenation, field-code text or whitespace handling in either the probe or the importer; inspect missing-token samples before treating a small delta as data loss.

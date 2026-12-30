@@ -1,0 +1,170 @@
+﻿Title: Convection and waves on small Earth and deep Atmosphere
+
+Authors: Semane and Bechtold
+
+Tellus A, MS ID:25151, Revision 1
+
+
+We thank the reviewer for his/her thorough review and highly appreciate the valuable comments and suggestions, which significantly contributed to improving our mansuscript. Please find a detailed response to each questions/comments point by point below in bold italics.
+
+
+
+
+Recommendation: Minor Revisions
+
+
+
+The authors have addressed my concerns, so that the paper should be
+
+acceptable for publication if the minor concerns raised below.
+
+Mainly, I would suggest that two points that come out in the responses
+
+to the referees be emphasized more explicitly in the text:
+
+
+
+ - The invariance of the velocity scale U if the Rossby number is
+
+    preserved under the scaling.  
+
+
+We have added the following sentences in L85 and L95:
+
+L85: $U$ is invariant under rescalings that have $\gamma_{\rm R}= \gamma_{\rm \Omega}$. 
+L95: $U$ is only conserved when both $La$ and one of $Ro$
+or $Ri$ are conserved.
+
+- The equivalence of the DARE, RAVE/hypohydrostatic and DASY systems 
+
+    is not necessarily preserved once the model's physical parameterizations
+
+    are included.  Quoting from Pauluis et al (2006, sec. 2.5, p. 491): "While 
+
+    the three rescalings in Sect. 2.2 are mathematically equivalent for the
+
+    compressible Navier-Stokes equation with prescribed forcings, they
+
+    do differ as far as the implementation of the physical processes
+
+    is concerned."
+
+It might be worth including that quote in the paper itself.  Either
+
+way, I would suggesting mentioning the issues with rescaling the
+
+physical parameterizations after talking about mathematical
+
+equivalence on line 56.  
+
+
+We have added the following sentence in L55-59:
+The equivalence of the DARE, RAVE/hypohydrostatic and DASY systems 
+is not necessarily preserved once the model's physical parameterizations are included as noted by ~\cite{Paul06} in sec. 2.5, p. 491: ``While the three rescalings in Sect. 2.2 are mathematically equivalent for the compressible Navier-Stokes equation with prescribed forcings, they do differ as far as the implementation of the physical processes is concerned.''
+
+
+
+
+Minor comments (l73 means line 73):
+
+
+
+l5: Remove "the" before "Kuang et al's"
+
+
+done in L5,
+
+
+l70:  I would suggest giving more information in the first sentence
+
+here.  Replace "as follows" with "the Rossby and Richardson numbers,
+
+$Ro$ and $Ri$, respectively."
+
+
+done in L76.
+
+
+l82: Mention explicitly that U is invariant under rescalings that have
+
+gamma_R=gamma_Omega.
+
+
+done in L85.
+
+
+l89: Mention explicitly that the Richardson number is invariant under
+
+the scalings in (1)-(3).
+
+
+done in L81-82.
+
+
+l125-128:  The phrasing here is confusing.  First, the paper asserts 
+
+that the forcing is unchanged and then describes how the forcing is 
+
+changed.  I understand that the divergence of the radiative flux is 
+
+unchanged after g and the fluxes are re-scaled, but it could be more 
+
+clearly expressed. Either leave out the sentence starting "Indeed, …", 
+
+or move it to the end of the paragraph and explain that the divergence 
+
+of the radiative flux is unchanged after the combined rescalings.
+
+
+Done in L127-130.
+
+
+l159: Suggested rewording: "An ideal prototype for exploring the
+
+effects of these rescalings on moist convection and its interactions
+
+with the large-scale flow is the Aqua planet."
+
+
+Done in L161-162.
+
+
+l201: Could you comment on whether the precipitation in the
+
+midlatitudes is captured by the rescalings?  It appears so in the
+
+lat-lon plots, but I'm not sure.  While it's not necessary to add a
+
+figure with zonal-mean profiles of precipitation, a note could be added 
+
+to say how the mid-latitude precipitation changes (or not) under 
+
+the different scalings.
+
+
+
+
+We have added the followwing sentences:
+Furthermore, the realism of the midlatitude (precipitation) scaling for DARE and DASY can be conveniently verified by comparing the zonal mean temperature and moisture biases with respect to the reference. The results (not shown) show a very good agreement for DASY while for DARE the zonal mean temperature and moisture field correspond to the reference for latitudes beyond 30$^\circ$.
+
+
+figs 2 and 4: While I am reluctant to ask that the figures be remade, 
+
+might it be possible to label the subpanels (as in figures 1
+
+and 3), so that one can tell the panels apart without the caption?
+
+
+
+Done.
+
+fig 3: Replace "DASE" with "DASY" in the label to panel d).
+
+
+Done.
+
+
+fig 5: Thanks for adding this figure, I appreciate it.
+
+
+Thank you very much.

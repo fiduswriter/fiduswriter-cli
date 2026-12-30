@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">22101-96574-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The State of Alaska&#x0027;s Early Experience with Institutionalization of Health Impact Assessment</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Anderson</surname>
+<given-names initials="P.">P</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Yoder</surname>
+<given-names initials="S.">S</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Fogels</surname>
+<given-names initials="E.">E</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Krieger</surname>
+<given-names initials="G.">G</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>McLaughlin</surname>
+<given-names initials="J.">J</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">State of Alaska</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-10-28"><day>28</day><month>10</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<sec>
+<title>Background</title>
+<p>Many nations routinely include health impact assessments (HIA) in public policy decisions. Institutionalization of HIA formally integrates health considerations into a governmental decision making process. We describe an example of institutionalization in the United States through Alaska&#x0027;s early experience with institutionalization of HIA.</p>
+</sec>
+<sec>
+<title>Literature review</title>
+<p>HIA arose from a series of health conferences in the 1970s that affirmed the importance of &#x201C;health for all.&#x201D; A number of key milestones eventually defined HIA as a unique field of impact assessment. There are several approaches to institutionalization, but the most common context in the U.S. is through the National Environmental Policy Act (NEPA). NEPA formed the basis for the earliest HIAs in Alaska.</p>
+</sec>
+<sec>
+<title>Program Description</title>
+<p>Early HIAs in Alaska led to conferences, working groups, a state guidance document, and the institutionalization of an HIA program within the Department of Health and Social Services in 2010. A medical epidemiologist staffs the program, which utilizes contractors to meet rising demand for HIA. The HIA program has sustainable funding from the state budget and from the state&#x0027;s natural resources permitting process. The HIA document is the main deliverable, but the program performs other tasks, including field work and technical reviews. The HIA program works closely with host of collaborative partners.</p>
+</sec>
+<sec>
+<title>Conclusion</title>
+<p>Alaska&#x0027;s institutionalized HIA program benefits from sustainable funding that promotes continuous quality improvement and involves the program in the entire life cycle of a development project. The program structure adapts well to variations in work flow and supports a host of quality control activities. Currently, the program focuses on HIAs for natural resource development projects.</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key Words:</title>
+<kwd>Health impact assessment</kwd>
+<kwd>institutionalization</kwd>
+<kwd>Alaska</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="22"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>BACKGROUND</title>
+<p>Health Impact Assessment (HIA) is a &#x201C;combination of procedures, methods and tools by which a policy, program, or project may be judged as to its potential effects on the health of a population, and the distribution of those effects within the population&#x201D;.<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> Institutionalization of HIA means that HIA has become a systematic part of the decision-making process.<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup> The institutionalization of HIA is advanced in Australia, Canada, and the European Union, where many governments require HIA for natural resource development projects, urban planning projects, or public policy decisions.</p>
+<p>Comparatively, the institutionalization of HIA is slower in the United States. A variety of groups have completed HIAs for urban planning actions, policy formation, and the permitting of large-scale natural resource development projects.<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup> Most HIAs in the U.S. are grant-funded, but some federal agencies have made HIA a &#x201C;best practice&#x201D; and a few states have taken steps towards HIA legislation.<sup><xref ref-type="bibr" rid="cit0004">4</xref></sup> Institutionalization of HIA remains a topic of national discussion and an option considered by some state and local governments. Where state and federal agencies do maintain HIA capacity, the work is primarily grant funded and/or project-specific.</p>
+<p>Several key institutions such as the US Centers for Disease Control and Prevention (CDC), the Health Impact Project (Robert Wood Johnson Foundation and The Pew Charitable Trusts), and the University of California, Los Angeles (UCLA) continue to stimulate tremendous growth in HIA capacity throughout the United States.</p></sec>
+<sec id="s0002">
+<title>HIA AND INSTITUTIONALIZATION</title>
+<p>Reiner Banken located the origins of HIA in a declaration of &#x201C;health for all&#x201D; at the International Conference on Primary Health Care in Almaty, Kazakhstan in 1978 (formerly Alma-Ata, Kazakh Soviet Socialist Republic). Since that time, a series of milestones have been recognized as markers for the development of Health Impact Assessment as a unique field of study and work.</p>
+<p>Since 2000, HIA practice has rapidly expanded and produced several international standards, national guidance documents, and the eventual institutionalization of HIA in some countries.<sup><xref ref-type="bibr" rid="cit0005">5</xref></sup></p>
+<p>Institutionalization of HIA may be accomplished by a variety of means that include (a) &#x201C;proposing HIA as a useful, easy and powerful tool to decision makers (b) implementing administrative frameworks that bind different institutions, and (c) creating legal frameworks that function as permanent rules.&#x201D; <sup><xref ref-type="bibr" rid="cit0005">5</xref></sup></p>
+<p>The U.S. National Environmental Protection Act of 1969 (NEPA) requires that federal agencies prepare a statement of environmental impacts (EIA/EIS) whenever a proposed development project could significantly affect the human environment in an area under their jurisdiction. NEPA is an example of how an impact assessment process can become rapidly institutionalized through legal frameworks. While many federal agencies may have some jurisdiction for a given project, one federal agency serves as the lead that oversees the EIS process and has the final record of decision. The consideration of human health impacts is a required component of the EIS, but this component has been largely discounted in the past, prompting the felt need for a more dedicated and comprehensive process to address human health &#x2014; the HIA.</p></sec>
+<sec id="s0003">
+<title>INSTITUTIONALIZATION OF HIA IN THE UNITED STATES</title>
+<p>In the United States, some of the initial HIA literature describes how HIA might be institutionalized within NEPA, particularly in states like Alaska that contain large reserves of natural resource wealth. Several authors have traced the history of the NEPA process in the U.S. and concluded that human health was not carefully considered in early EIA/EIS documents, even though the documents were considered legally acceptable.<sup><xref ref-type="bibr" rid="cit0006">6</xref></sup>,<sup><xref ref-type="bibr" rid="cit0007">7</xref></sup> Environmental topics related to wildlife, water quality, and air quality received lengthy treatment while public health was often limited to a small section of the overall document. By 2007, Wernham had described the first HIA integrated into the NEPA process for proposed oil and gas development in Alaska&#x0027;s North Slope region.<sup><xref ref-type="bibr" rid="cit0008">8</xref></sup> Numerous U.S. states, including Alaska, have pursued a range of approaches to institutionalization, including administrative and more compulsory legal frameworks.<sup><xref ref-type="bibr" rid="cit0009">9</xref></sup></p></sec>
+<sec id="s0004">
+<title>INSTITUTIONALIZATION OF HIA IN ALASKA&#x2019;S STATE GOVERNMENT</title>
+<p>In 2008, early work in Alaska culminated with an HIA conference that gathered experts from federal agencies, CDC, state and local government, regional health corporations, the Alaska Native Tribal Health Consortium, and respected national and international HIA practitioners. Conference attendees established a working group that developed an HIA toolkit to provide technical guidance for HIA practice in Alaska (available at: <ext-link ext-link-type="uri" xlink:href="www.epi.alaska.gov/hia">www.epi.alaska.gov/hia</ext-link>). Working group participants also identified the need for one agency to maintain and update the HIA toolkit, respond to public feedback, and develop Alaska&#x0027;s capacity for HIA. In response to this need and with support from partners, the Alaska Department of Health and Social Services (DHSS) established an HIA program in July 2010. The HIA program exists within the Alaska Section of Epidemiology. HIA is not legally required in Alaska, but is increasingly viewed as a &#x201C;best-practices&#x201D; approach to natural resource development in the state.</p>
+<sec id="s0004-0001">
+<title>Purpose</title>
+<p>The purpose of the Alaska HIA program is to ensure that large-scale resource development projects are designed to maximize the positive health benefits, and to minimize the negative health impacts to all Alaskans.</p></sec>
+<sec id="s0004-0002">
+<title>Staff</title>
+<p>A full-time medical epidemiologist serves as the HIA program manager and is supported by one part-time administrative staff and a master&#x0027;s degree level epidemiologist supported by CDC and the Council of State and Territorial Epidemiologists (CSTE).</p></sec>
+<sec id="s0004-0003">
+<title>State Guidance Document</title>
+<p>The HIA program maintains the <italic>HIA Toolkit</italic> (<ext-link ext-link-type="uri" xlink:href="www.epi.alaska.gov">www.epi.alaska.gov</ext-link>), which describes the history of HIA in the state and provides guidance for topics such as stakeholder engagement, best data practices, subsistence research, and the correct use of health data. HIA practitioners can reference the toolkit as they prepare documents, plan field work, and provide editorial comments. The HIA program invites stakeholder comments on the HIA toolkit and will update the document periodically to reflect the most current practice standards.</p></sec>
+<sec id="s0004-0004">
+<title>Funding</title>
+<p>HIA work is funded through financial agreements made during the NEPA process.  Under NEPA, a designated federal agency is responsible for preparing an Environmental Impact Statement (EIS) for a proposed development project on federal lands. In Alaska, this is the most common context for performing an HIA. Applicants often coordinate their state permits through a financial agreement with the Office of Project Management and Permitting (OPMP) in the Alaska Department of Natural Resources (DNR). If the HIA program is asked to perform an HIA on a NEPA project, the HIA is funded through a reimbursable service agreement with DNR&#x0027;s OPMP. While this is the primary funding source for the HIA program, some programmatic work is also partly supported by state general funds.</p></sec>
+<sec id="s0004-0005">
+<title>Work Flow</title>
+<p>The HIA program manages the large work flow needs through the support of an HIA contractor. This arrangement is highly scalable, removes the need for expansion of government, and provides the program with a deep pool of HIA expertise. HIA contractors gather data, execute field work, review literature, prepare documents, and respond to comments as a part of the NEPA process. The HIA program manager oversees this work and facilitates relationships between the contractors and the many stakeholders for the project. The HIA program also reviews work products from its own contractors and other contractors who perform HIA in Alaska.</p></sec>
+<sec id="s0004-0006">
+<title>Work Products</title>
+<p>Currently, the HIA program produces a &#x201C;standalone HIA,&#x201D; which becomes an appendix to the larger EIS document. An EIS contractor references the standalone HIA to write the public health sections of the EIS. This allows the HIA to organize all data, public comments, impacts, and recommendations by widely accepted health effect categories (HECs) that systematically address a set of health outcomes and determinants. A standalone document consolidates the data, comments, analyses, and conclusions all into one comprehensive document. A standalone HIA is not a requirement of the program, but rather is one approach to simplify the research and writing of an EIS that adequately addresses human health.</p>
+<p>The HIA program is careful not to take wholesale positions &#x201C;for or against&#x201D; projects; rather, it provides decision makers with a forecast of potential health impacts that are most likely to occur if the proposed project were permitted. The HIA does explore mitigation strategies, but mitigations are ultimately determined by the NEPA/EIS process.</p></sec>
+<sec id="s0004-0007">
+<title>Partnerships</title>
+<p>The HIA program collaborates closely with a wide network of stakeholders, including federal, state, local, and tribal agencies, as well as project proponents and community councils.</p>
+<p>Regional Alaska Native health entities such as the Yukon-Kuskokwim Health Corporation and the North Slope Borough Department of Health and Social Services join with the HIA Program to review HIA documents, coordinate field work, and educate the public regarding HIAs being performed in their respective communities. The HIA program also relies heavily on health data from the Alaska Native Tribal Health Consortium (ANTHC) and maintains close working relationships with ANTHC staff and researchers.</p>
+<p>Collaborations with applicants start during baseline data collection through meetings that convey important HIA findings and updates. Applicants assist the HIA team with field visits to their facilities and share valuable information gained from their community engagement work. While applicants exchange information with the HIA program, they do not edit work products from the HIA program during this period unless the document is also reviewed by the public.</p>
+<p>Collaboration with federal agencies and the cooperating agencies in the NEPA process (typically the state agencies, tribal governments, and local governments) occurs through weekly project updates and community scoping meetings that are part of the NEPA process. Cooperating agencies also travel with the HIA program for some community visits to integrate the health team into the NEPA process.</p>
+<p>Collaboration with state agencies such as the departments of Environmental Conservation, Fish and Game, Natural Resources, and Transportation also occurs though a wide variety of venues. For example, the HIA program manager participates in the weekly OPMP meetings, and functions as part of the Department of Natural Resources&#x2019; large mine permitting team, and as a departmental liaison for the State Pipeline Coordinators Office (SPCO). Work with the other state agencies is typically more project-specific.</p></sec></sec>
+<sec id="s0005">
+<title>CONCLUSION</title>
+<p>In Alaska, HIA work is a systematic part of the impact analysis and permitting process for large-scale natural resource development projects. One major advantage of the program is that it has sustainable funding, primarily through the state&#x0027;s permitting process. Sustainable funding means that the HIA program can be involved from early project exploration to the project operation period. Consistent financial support also allows for continuous quality improvement in HIA program policies, the HIA toolkit, data gathering methods, and stakeholder communication practices. Sustainable funding also allows simultaneous involvement with a variety of projects that could combine in ways that intensify expected health benefits or negative health consequences for Alaskans.</p>
+<p>Another advantage of the program is its flexibility. The HIA program currently oversees assessment work on numerous large-scale natural resource development projects at various stages of exploration and permitting. The demand for HIA project management, field work, and technical services varies greatly depending on the project stage. The use of contractors provides a highly skilled resource that creates a small governmental footprint and provides flexible capacity to meet varying demands.</p>
+<p>Quality assurance is another advantage of the HIA program. The program assures HIA quality through a formal guidance document (the HIA toolkit), internal review, subject matter expert reviews, and public comment/response cycles. The HIA program also assures quality through technical review of NEPA documents under consideration by the large mine permitting team (LMPT) or the state pipeline coordinators office (SPCO). </p>
+<p>Current HIA work in Alaska is limited to large natural resource development projects. The program has yet to work on HIAs related to public policy changes or urban planning proposals. The small size of the HIA program also limits its range of services and limits the program&#x0027;s ability to support a number of HIA educational and research activities needed in the state.</p>
+<p>The institutionalization process in Alaska has produced several lessons that may benefit others interested in formalizing the use of HIA.</p>
+<p>The NEPA process provides an excellent context for HIA because it prioritizes transparency, streamlines community engagement, integrates field research efforts, and supplies key technical information for the HIA.</p>
+<table-wrap orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Some early milestones in HIA (1981-2000)<sup><xref ref-type="bibr" rid="cit0010">10</xref></sup></title></caption>
+<table>
+<thead>
+<tr>
+<td align="left">1981</td>
+<td align="center">Establishment of PEEM (Panel of Experts in Environmental Management for vector control) by WHO, FAO, and UNEP.</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">1984</td>
+<td align="left">Start of the HIA component as part of annual EIA training at the Centre for Environmental Impact Assessment and Management in Aberdeen (partly sponsored by WHO Europe). Annual sessions continued up to the beginning of the 1990s.</td>
+</tr>
+<tr>
+<td align="left">1986</td>
+<td align="left">WHO meeting on the Health and Safety component of environmental impact assessment.<sup><xref ref-type="bibr" rid="cit0011">11</xref></sup></td>
+</tr>
+<tr>
+<td align="left">1988</td>
+<td align="left">Analysis of the methodological and substantive issues affecting human health considerations by the Monitoring and Assessment Research Centre, London.<sup><xref ref-type="bibr" rid="cit0012">12</xref></sup></td> 
+</tr>
+<tr>
+<td align="left">1989</td>
+<td align="left">First edition of the Guidelines for forecasting the vector-borne disease implications of water resources development by PEEM.<sup><xref ref-type="bibr" rid="cit0013">13</xref></sup></td>
+</tr>
+<tr>
+<td align="left">1991</td>
+<td align="left">Survey on HIA/EIA practice in Canada.<sup><xref ref-type="bibr" rid="cit0014">14</xref></sup></td>
+</tr>
+<tr>
+<td align="left">1992</td>
+<td align="left">Handbook for practitioners on environmental and health impact assessment of development projects .<sup><xref ref-type="bibr" rid="cit0015">15</xref></sup></td>
+</tr>
+<tr>
+<td align="left">1992</td>
+<td align="left">Asian Development Bank guidelines for the health impact assessment of development projects.<sup><xref ref-type="bibr" rid="cit0016">16</xref></sup></td>
+</tr>
+<tr>
+<td align="left">1993</td>
+<td align="left">Quebec framework for HIA/EIA, including a section on social impact assessment<sup><xref ref-type="bibr" rid="cit0017">17</xref></sup>.</td>
+</tr>
+<tr>
+<td align="left">1994</td>
+<td align="left">Australian national framework for environment and health impact assessment.<sup><xref ref-type="bibr" rid="cit0018">18</xref></sup></td>
+</tr>
+<tr>
+<td align="left">1994</td>
+<td align="left">Publication of the German framework on HIA/EIA .<sup><xref ref-type="bibr" rid="cit0019">19</xref></sup></td>
+</tr>
+<tr>
+<td align="left">1997</td>
+<td align="left">Update on HIA in the Environmental Assessment Sourcebook of the World Bank.<sup><xref ref-type="bibr" rid="cit0020">20</xref></sup></td>
+</tr>
+<tr>
+<td align="left">1998</td>
+<td align="left">Publication on health and environmental impact assessment by the British Medical Association.<sup><xref ref-type="bibr" rid="cit0021">21</xref></sup></td>
+</tr>
+<tr>
+<td align="left">1998</td>
+<td align="left">HIA section at the International Association for Impact Assessment.</td>
+</tr>
+<tr>
+<td align="left">1999</td>
+<td align="left">Gothenburg Consensus Paper on HIA.</td>
+</tr>
+<tr>
+<td align="left">2000</td>
+<td align="left">The Canadian handbook on health impact assessment &#x2013; a work in progress.<sup><xref ref-type="bibr" rid="cit0022">22</xref></sup></td>
+</tr>
+<tr>
+<td align="left">2000</td>
+<td align="left">Memorandum of understanding between the International Association for Impact Assessment and the World Health Organization.</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<list list-type="bullet">
+<list-item><p>An HIA Toolkit can provide useful guidance for practitioners, a transparent basis for quality assurance, and an avenue for stakeholder input to improve the HIA process.</p></list-item>
+<list-item><p>Institutionalization has produced interdependent activity between tribal, state, and federal entities, and also advances efforts to promote public health.</p></list-item>
+<list-item><p>Institutionalization has promoted public awareness of health issues and increases health knowledge among decision makers.</p></list-item>
+</list>
+<p>In summary, HIA work has become a systematic part of the impact analysis and permitting process in Alaska for large-scale natural resource development projects. The State of Alaska&#x0027;s model might be useful to other governments who wish to institutionalize HIAs within their respective agencies.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="web"><collab>World Health Organization</collab>. <chapter-title>Health Impact Assessment: Definitions of HIA</chapter-title>. <comment><ext-link ext-link-type="uri" xlink:href="http://www.who.int/hia/about/defin/en/">http://www.who.int/hia/about/defin/en/</ext-link> (cited Nov 14, 2012)</comment>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Wismar</surname> <given-names>M</given-names></string-name>, <string-name><surname>Blau</surname> <given-names>J</given-names></string-name> <etal>et. Al</etal></person-group>. <chapter-title>Chapter 12: Implementing and institutionalizing health impact assessment in Europe in Health in All Policies: Prospects and Potentials</chapter-title>. <source>Finland Ministry of Social Affairs and Health</source>, <year>2006</year>. <fpage>231</fpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="web"><collab>Health Impact Project</collab>. <source>HIA in the United States: Supporting Healthier communities in all regions of the country</source>. <comment><ext-link ext-link-type="uri" xlink:href="http://healthimpactproject.org/hia/us">http://healthimpactproject.org/hia/us</ext-link> (cited Nov 14, 2012)</comment>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="web"><collab>Massachusetts Department of Transportation.</collab> <source>Healthy transportation compact.</source> <comment><ext-link ext-link-type="uri" xlink:href="http://www.massdot.state.ma.us/GreenDOT/HealthyTransportationCompact.aspx">http://www.massdot.state.ma.us/GreenDOT/HealthyTransportationCompact.aspx</ext-link> (cited Nov 14, 2012)</comment>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="web"><collab>Canadian handbook on health impact assessment</collab>, <source>volume 1: the basics.</source> <publisher-loc>Ottawa</publisher-loc>, <publisher-name>Health Canada</publisher-name>; <year>1999</year>.<comment>Available from: <ext-link ext-link-type="uri" xlink:href="http://publications.gc.ca/collections/Collection/H46-2-99-235E-1.pdf">http://publications.gc.ca/collections/Collection/H46-2-99-235E-1.pdf</ext-link></comment></mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Steinemann</surname> <given-names>A</given-names></string-name></person-group> (<year>2000</year>) <article-title>Rethinking human health impact assessment.</article-title> <source>Environmental Impact Assessment Review</source> <volume>20</volume>:<fpage>627</fpage>&#x2013;<lpage>645</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cole</surname> <given-names>B</given-names></string-name>, <string-name><surname>Wilhelm</surname> <given-names>M</given-names></string-name>, <string-name><surname>Long</surname> <given-names>P</given-names></string-name>, <string-name><surname>Fielding</surname> <given-names>J</given-names></string-name>, <string-name><surname>Kominski</surname> <given-names>G.</given-names></string-name></person-group> <article-title>Prospects for health impact assessment in the United States: new and improved environmental impact assessment or something different?.</article-title> <source>Journal of Health Politics, Policy, and Law.</source> <year>2004</year>; <volume>29</volume>(<issue>6</issue>):<fpage>1153</fpage>&#x2013;<lpage>1186</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wernham</surname>, <given-names>A.</given-names></string-name></person-group> <article-title>Inupiat Health and Proposed Alaskan Oil Development: Results of the First Integrated HIA/EIS for Proposed Oil Development on Alaskas North Slope.</article-title> <source>EcoHealth</source>. <year>2007</year>; <volume>4</volume>:<fpage>500-513</fpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="web"><collab>Developing a sustainable</collab>, <source>self-supporting HIA program: models and frequently asked questions.</source> <comment>Available from: <ext-link ext-link-type="uri" xlink:href="http://www.healthimpactproject.org/project/opportunities/developing-a-sustainable-self-supporting-hia-program-models-and-frequently-asked-questions">http://www.healthimpactproject.org/project/opportunities/developing-a-sustainable-self-supporting-hia-program-models-and-frequently-asked-questions</ext-link></comment></mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Banken</surname> <given-names>R.</given-names></string-name></person-group> <source>Strategies for Institutionalizing HIA.</source> <publisher-loc>Brussels, Belgium</publisher-loc>: <publisher-name>European Center for Health Policy</publisher-name>; <year>2001</year>. <chapter-title>Health Impact Assessment Discussion Papers</chapter-title>, No. <volume>1</volume>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="other"><collab>Health and safety component of environmental impact assessment Report on a WHO meeting.</collab> <source>Copenhagen, WHO Regional Office for Europe</source>; <year>1987</year> <comment>(document ICP/RUD 004/m01; Environmental Health Series, No. 15)</comment>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Go</surname> <given-names>FC.</given-names></string-name></person-group> <source>Environmental impact assessment &#x2013; an analysis of the methodological and substantive issues affecting human health considerations.</source> <publisher-loc>London</publisher-loc>, <publisher-name>Monitoring and Assessment Research Centre, King&#x0027;s College, University of London</publisher-name>; <year>1988</year></mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Birley</surname> <given-names>MH.</given-names></string-name></person-group> <source>Guidelines for forecasting the vector-borne disease implications of water resources development.</source> <publisher-loc>Geneva</publisher-loc>, <publisher-name>World Health Organization</publisher-name>; <year>1991</year> <comment>(document WHO/CWS/91.1; PEEM Guidelines Series, No. 2)</comment>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Davies</surname> <given-names>K.</given-names></string-name></person-group> <article-title>Health and environmental impact assessment in Canada.</article-title> <source>Canadian Journal of Public Health.</source> <year>1991</year>; <volume>82</volume>: <fpage>19</fpage>&#x2013;<lpage>21</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="book"><person-group person-group-type="editor"><string-name><surname>Turnbull</surname> <given-names>RGH</given-names></string-name></person-group>, Ed. <source>Environmental and health impact assessment of development projects. A handbook for practitioners.</source> <publisher-loc>New York</publisher-loc>, <publisher-name>Elsevier Science</publisher-name>; <year>1992</year>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="book"><source>Guidelines for the health impact assessment of development projects.</source> <publisher-loc>Manila</publisher-loc>, <publisher-name>Asian Development Bank</publisher-name>; <year>1992</year>.</mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="book"><collab>Cahier 3</collab>: <chapter-title>Introduction &#x00E0; l&#x0027;&#x00E9;valuation des impacts sociaux.</chapter-title> In: <source>&#x00C9;valuation des impacts des grands projets sur la sant&#x00E9;. Cahiers d&#x2019;introduction &#x00E0; l&#x2019;&#x00E9;valuation des impacts sur la sant&#x00E9;.</source> <publisher-loc>Montreal</publisher-loc>, <publisher-name>Quebec Environmental Health Committee</publisher-name>; <year>1993</year>.</mixed-citation></ref>
+<ref id="cit0018"><label>18</label><mixed-citation publication-type="book"><collab>National framework for environmental and health impact assessment.</collab> <publisher-loc>Canberra</publisher-loc>, <publisher-name>National Health and Medical Research Council</publisher-name>; <year>1994</year>.</mixed-citation></ref>
+<ref id="cit0019"><label>19</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fehr</surname> <given-names>R</given-names></string-name>, <string-name><surname>Kobusch</surname> <given-names>AB.</given-names></string-name></person-group> <article-title>Von der Umwelt- zur Gesundheitsvertr&#x00E4;glichkeitspr&#x00FC;fung: Ideal w&#x00E4;re ein integriertesKonzept .</article-title> <source>Forschung Aktuell-TU Berlin.</source> <year>1994</year>; <volume>11</volume>(<issue>45&#x2013;47</issue>): <fpage>94</fpage>&#x2013;<lpage>97</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20</label><mixed-citation publication-type="book"><collab>British Medical Association.</collab> <source>Health and environmental impact assessment: an integrated approach.</source> <publisher-loc>London</publisher-loc>, <publisher-name>Earthscan Publications</publisher-name>; <year>1998</year>.</mixed-citation></ref>
+<ref id="cit0021"><label>21</label><mixed-citation publication-type="book"><collab>Health impact assessment: main concepts and suggested approach</collab> <chapter-title>(Gothenburg Consensus Paper)</chapter-title>. <publisher-loc>Copenhagen</publisher-loc>, <publisher-name>WHO Regional Office for Europe</publisher-name>; <fpage>1999</fpage>. <comment>Available from: <ext-link ext-link-type="uri" xlink:href="http://www.who.dk/hs/ECHP/impact/index.htm">http://www.who.dk/hs/ECHP/impact/index.htm</ext-link>.</comment></mixed-citation></ref>
+<ref id="cit0022"><label>22</label><mixed-citation publication-type="web"><source>The Canadian handbook on health impact assessment &#x2013; a work in progress.</source> <publisher-loc>Ottawa</publisher-loc>, <publisher-name>Health Canada</publisher-name>; <year>2000</year>. <comment>Available from: <ext-link ext-link-type="uri" xlink:href="http://www.hcsc.gc.ca/ehp/ehd/oeha/hia/index.htm">http://www.hcsc.gc.ca/ehp/ehd/oeha/hia/index.htm</ext-link></comment></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">26913-144866-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Minimal experimental requirements for definition of extracellular vesicles and their functions: a Position Statement from the International Society for Extracellular Vesicles</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>L&#x00F6;tvall</surname>
+<given-names initials="J.">Jan</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hill</surname>
+<given-names initials="A.F.">Andrew F.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hochberg</surname>
+<given-names initials="F.">Fred</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Buz&#x00E1;s</surname>
+<given-names initials="E.I.">Edit I.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Di Vizio</surname>
+<given-names initials="D.">Dolores</given-names>
+</name>
+<xref ref-type="aff" rid="aff0005"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Gardiner</surname>
+<given-names initials="C.">Christopher</given-names>
+</name>
+<xref ref-type="aff" rid="aff0006"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Song Gho</surname>
+<given-names initials="Y.">Yong</given-names>
+</name>
+<xref ref-type="aff" rid="aff0007"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Kurochkin</surname>
+<given-names initials="I.V.">Igor V.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0008"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Mathivanan</surname>
+<given-names initials="S.">Suresh</given-names>
+</name>
+<xref ref-type="aff" rid="aff0009"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Quesenberry</surname>
+<given-names initials="P.">Peter</given-names>
+</name>
+<xref ref-type="aff" rid="aff0010"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Sahoo</surname>
+<given-names initials="S.">Susmita</given-names>
+</name>
+<xref ref-type="aff" rid="aff0011"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Tahara</surname>
+<given-names initials="H.">Hidetoshi</given-names>
+</name>
+<xref ref-type="aff" rid="aff0012"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wauben</surname>
+<given-names initials="M.H.">Marca H.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0013"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Witwer</surname>
+<given-names initials="K.W.">Kenneth W.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0014"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Th&#x00E9;ry</surname>
+<given-names initials="C.">Clotilde</given-names>
+</name>
+<xref ref-type="aff" rid="aff0015"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Krefting Research Centre, University of Gothenburg, G&#x00F6;teborg, Sweden</aff>
+<aff id="aff0002"><label>2</label>The University of Melbourne, Melbourne, Australia</aff>
+<aff id="aff0003"><label>3</label>Neurosurgery, University of California at San Diego</aff>
+<aff id="aff0004"><label>4</label>Semmelweis University, Budapest, Hungary</aff>
+<aff id="aff0005"><label>5</label>Cedars-Sinai Medical Center, Los Angeles, USA</aff>
+<aff id="aff0006"><label>6</label>University of Oxford, Oxford, UK</aff>
+<aff id="aff0007"><label>7</label>Pohang University of Science and Technology, Pohang, Republic of Korea</aff>
+<aff id="aff0008"><label>8</label>Bioinformatics Institute, Singapore, Singapore</aff>
+<aff id="aff0009"><label>9</label>Department of Biochemistry, La Trobe University, Melbourne, Australia</aff>
+<aff id="aff0010"><label>10</label>The Warren Alpert Medical School of Brown University, Providence, USA</aff>
+<aff id="aff0011"><label>11</label>Mount Sinai, New York USA</aff>
+<aff id="aff0012"><label>12</label>Hiroshima University, Hiroshima, Japan</aff>
+<aff id="aff0013"><label>13</label>Utrecht University, Utrecht, The Netherlands</aff>
+<aff id="aff0014"><label>14</label>Johns Hopkins School of Medicine, Baltimore, USA</aff>
+<aff id="aff0015"><label>15</label>INSERM U932, Institut Curie, Paris, France.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Correspondence to: <email>clotilde.thery@curie.fr</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-09"><day>09</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Secreted membrane-enclosed vesicles, collectively called &#x201C;extracellular vesicles&#x201D; (EVs), which include exosomes, ectosomes, microvesicles, microparticles, apoptotic bodies and other EV subsets, encompass a very rapidly growing scientific field in biology and medicine. Importantly, it is currently technically challenging to obtain a totally pure EV fraction free from non-vesicular components for functional studies, and therefore there is a need to establish guidelines for analyses of these vesicles and reporting of scientific studies on EV biology. Here the International Society for Extracellular Vesicles (ISEV) provide researchers with a minimal set of biochemical, biophysical and functional standards that should be utilized to attribute any specific biological cargo or functions to EVs.</p>
+</abstract>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="21"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Over the last decade, there has been a rapid growth in studies of secreted membrane vesicles, collectively called Extracellular Vesicles (EVs). Publications in high impact journals have proposed exciting functional roles of EVs. In particular, the knowledge that EVs can shuttle functional nucleic acids between cells (mRNA, miRNA or other RNA species) has fundamentally changed the thinking about gene regulation, as the EVs can regulate the recipient cell at a post-transcriptional level (<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0003">3</xref>).</p>
+<p>However, the extracellular milieu is more complex as several body fluids (especially serum/plasma) harbor extracellular RNA (exRNA) in other non-EV carriers including protein complexes (AGO2) (<xref ref-type="bibr" rid="cit0004">4</xref>) and lipoproteins (HDL and LDL (<xref ref-type="bibr" rid="cit0005">5</xref>)) . Separation of these non-vesicular entities from EV is not fully achieved by common EV isolation protocols, including centrifugation protocols or commercial kits that claim EV or &#x00AB;exosome&#x00BB; isolation/purification. Also, the composition of recovered EVs vary vastly according to the protocols used (<xref ref-type="bibr" rid="cit0006">6</xref>-<xref ref-type="bibr" rid="cit0008">8</xref>). In particular, polymer-based methods to precipitate EVs (used by some commercial kits) do not exclusively isolate EVs, and are likely to co-isolate other molecules, including RNA-protein complexes. Consequently, there is a need to determine the distinct contribution of EVs in any experiment that describes the molecular content or the functional consequences of the isolated material.</p>
+<p>We recognize that different experimental systems, sources of biological specimens, investigator&#x0027;s experience and instrumentation used all contribute to the heterogeneity of published protocols and the interpretation of results. A framework for providing data and attributing functions to EVs was discussed by the Executive Committee of the International Society for Extracellular Vesicles (ISEV), a group of scientists with collective long-term expertise in the field of EV biology. Here we propose a series of criteria, based on current best-practice, that represent the minimal characterization of EVs that should be reported by investigators. Adoption of these criteria should aid researchers in planning studies as well as reporting their results. In addition we suggest appropriate controls that should be included in EV-related studies. These controls should support conclusions regarding the functions of EVs and their relationship to physiologic and pathologic mechanisms.</p>
+<p>The term &#x201C;exosomes&#x201D; is the most commonly used word to designate any type of EV (<xref ref-type="fig" rid="f0001"><bold>Figure 1</bold></xref>), and this has become a &#x201C;buzz term&#x201D; for EV-related science. The actual meaning of this word, however, is not universally accepted (see letter by S.J. Gould and G. Raposo (<xref ref-type="bibr" rid="cit0009">9</xref>)). Many publications specify that exosomes are formed in endosomal multivesicular compartments and are secreted when these compartments fuse with the plasma membrane. However, the isolated material generally studied contains a mixture of EVs. Unfortunately the field of EV research has not matured to the point that we can propose a list of EV-specific &#x201C;markers&#x201D; that distinguish subsets of EVs from each other, for example EVs produced via budding from the cell membrane, or produced via endosomal compartments.</p>
+<fig id="f0001"><label>Figure 1</label>
+<caption>
+<title>: Comparative evolution of the use of different terms for EVs in the literature. An advanced search was performed in PubMed at the end of December 2013 to find, for each year of publication, all articles using the given term (singular or plural) as text word: exosome(s), microvesicles, oncosome(s), ectosome(s), prostasome(s), matrix/calcifying vesicle(s). Year of final publication (and not advanced online date) of articles in English (and not other languages) was taken into account. Manual elimination of articles describing non-EV-related work was performed for exosome(s) (RNA-excision machinery), and microvesicle(s) (intracellular secretory vesicles). Use of the term microparticle(s) could not be reliably evaluated, since it is massively used to refer to non-vesicle-related particles. Notably, from 2004 onwards, the term &#x201C;exosome&#x201D; has become the most often used <bold>in</bold> published articles describing EVs, whereas the term &#x201C;extracellular vesicles&#x201D;, chosen as generic term at creation of ISEV in september 2011, is steadily growing. This figure is not intended to show expansion of the EV field as compared to other fields, since numbers are not normalised to the total number of scientific medico-biological publications per year.</title></caption>
+<graphic xlink:href="26913-144866-1-CE_F0001.jpg"/>
+</fig>
+<p>The criteria we provide here can be used by researchers to guide them in discriminating EV from non-EV components. These criteria will be updated with improvements in the current &#x2018;state of the art&#x2019;, and we would hope to eventually be able to provide specific markers and characteristics of EV subtypes. In the meantime, readers can also refer to two detailed Position Papers of ISEV published in 2013, listing recommendations on EV isolation (<xref ref-type="bibr" rid="cit0010">10</xref>) and EV/exRNA analysis (<xref ref-type="bibr" rid="cit0011">11</xref>).</p></sec>
+<sec id="s0002">
+<title>Minimal requirements to claim the presence of EVs in isolates</title>
+<p>One of the first criteria to qualify EVs is that they are isolated from extracellular fluids, i.e. from conditioned cell culture medium or body fluids. Importantly, collection of the EV-containing fluid must be gentle, limiting cell disruption. Mechanical disruption of cells or tissues can result in isolation of vesicles that originate from the intracellular compartments, which obviously would reduce the purity of EVs. Therefore, the term &#x201C;EVs&#x201D; may not be appropriate for materials isolated in such ways.</p>
+<p>Since there is currently no consensus on a &#x201C;gold-standard&#x201D; method to isolate and/or purify EVs, it cannot be claimed that there is an &#x201C;optimal&#x201D; method that should be uniformly used. The reader should be aware that the methods that are most efficient probably depend on 1) the specific scientific question asked, and 2) on the downstream applications utilized. However, we urge researchers to describe in details the methods used for EV isolation, to allow interpretation and replication by other researchers. Further, we also suggest a format of characteristics of EVs that should be analysed and then provided in publication.</p>
+<sec id="s0002-0001">
+<title>1) General characterization of EVs</title>
+<p>A general overview of the protein composition of each EV preparation should be provided, at least in a first publication, including description or quantitation of components not necessarily expected to be present on or in EVs (see <xref ref-type="table" rid="t0001">Table 1</xref>). Although numerous proteomic analyses have highlighted proteins commonly found in exosome preparations, it is becoming clear that these do not represent &#x201C;exosome-specific&#x201D; markers but rather &#x201C;exosome-enriched&#x201D; proteins, as different subsets of secreted EVs contain many common markers. However, the relative proportions of different proteins seem to vary in the different types of EVs. Therefore, we suggest that investigators report the amount of <bold><italic>several</italic></bold> proteins (three or more) in at least a <bold><italic>semi-quantitative</italic></bold> manner in any EV preparation, including EV isolates from body fluids or obtained from secreting cells <italic>in vitro</italic>. The proteins described and characterized should be proteins <bold><italic>expected</italic></bold> to be present in the EVs of interest, especially transmembrane proteins and cytosolic proteins with membrane-binding capacity (<xref ref-type="table" rid="t0001">table 1</xref>, group 1 and 2). Additionally, the level of presence of proteins <bold><italic>not expected</italic></bold> to be enriched in EVs of endosomal origin should also be determined (<xref ref-type="table" rid="t0001">Table 1</xref>, group 3). This description will cast light on the extent of co-isolation of EVs of different intracellular origins and nature in the isolates (<xref ref-type="table" rid="t0001">Table 1</xref>). Furthermore, investigators can compare their protein isolates with those described in other EVs, by searches within databases (EVpedia and Vesiclepedia (<xref ref-type="bibr" rid="cit0012">12</xref>,<xref ref-type="bibr" rid="cit0013">13</xref>)).</p>
+<table-wrap id="t0001" orientation="portrait"><label>Table 1</label>
+<caption>
+<title><bold>Different categories of proteins and their expected presence in EV isolates, including some examples (non exclusive).</bold> At least one protein of each category 1, 2 and 3 should be quantified in the EV preparations. EV-association of proteins of category 4 should be demonstrated by other means (Italics: official gene names, * denotes different possible family members)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">1- Transmembrane or lipid bound extracellular proteins <break/>Argues presence of a membrane in the isolate</th>
+<th align="center">2- Cytosolic proteins<break/>With membrane- or receptor-binding capacity</th>
+<th align="center">3- Intracellular Proteins<break/>Associated with compartments other than plasma membrane or endosomes</th>
+<th align="center">4- Extracellular proteins<break/>binding specifically or non-specifically to membranes, co-isolating with EVs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Present or enriched in EVs/exosomes</td>
+<td align="left">Present or enriched in EVs/exosomes</td>
+<td align="left">Absent or under-represented in EVs/exosomes, but present in other types of EVs</td>
+<td align="left">Variable association with EVs</td>
+</tr>
+<tr>
+<td align="left">Examples: -Tetraspanins (<italic>CD9</italic>, <italic>CD63</italic>, <italic>CD81</italic>)<break/>-Integrins (<italic>ITG**</italic>) or cell adhesion molecules <italic>(*CAM*</italic>)<break/>-Growth factor receptors<break/>-heterotrimeric G proteins (<italic>GNA**</italic>)<break/>-Phosphatidylserine-binding <italic>MFGE8</italic>/lactadherin</td>
+<td align="left">Examples: Endosome or membrane-binding proteins (<italic>TSG101</italic>, annexins=<italic>ANXA*</italic>, Rabs=<italic>RAB*</italic>)<break/>- signal transduction or scaffolding proteins (syntenin)<break/></td>
+<td align="left">Examples: Endoplasmic Reticulum (Grp94=<italic>HSP90B1</italic>, calnexin=<italic>CANX</italic>)<break/>-Golgi (<italic>GM130</italic>)<break/>-mitochondria (cytochrome C=<italic>CYC1</italic>)<break/>-nucleus (histones=<italic>HIST*H*)</italic><break/>-argonaute/RISC complex (<italic>AGO*</italic>)</td>
+<td align="left">Examples:<break/>-Acetylcholinesterase (<italic>ACHE</italic>)<break/>-serum albumin<break/>-extracellular matrix (fibronectin = <italic>FN1</italic>, collagen=<italic>COL*A*</italic>)<break/>-soluble secreted proteins (cytokines, growth factors, Matrix MetalloProteinases =<italic>MMP*</italic>)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Analytic approaches can include Western blots (WB), flow cytometry (FACS), or global proteomic analysis using mass spectrometry techniques to define transmembrane proteins. We recommend that analyses should be performed in a semi-quantitative manner, for example using intensity analysis of Western blot signals, or specific mean fluorescence intensity as compared to isotype control in FACS. When EVs secreted <italic>in vitro</italic> by cultured cells are analysed, their composition should ideally be <bold><italic>compared with that of the secreting cells</italic></bold>, to determine level of enrichment of the EV components. This is <bold><italic>not possible for biological fluid-derived EVs</italic></bold>, as these are produced by a vast array of cells in the tissues. In that case, we recommend that reports include the relative proportion of different EV-associated proteins.</p>
+<p><xref ref-type="table" rid="t0001">Table 1</xref> lists the different categories and examples of proteins whose presence/absence should be simultaneously analysed. Caution should be taken when using the enzymatic activity of proteins to indirectly determine the concentration of vesicles in any sample. An example of this is acetylcholinesterase (ACHE), a GPI-anchored protein localized in the membrane of reticulocytes, which is present in multiple membrane-anchored and non-membrane-anchored secreted forms also in other cells (<xref ref-type="bibr" rid="cit0014">14</xref>). While the activity of ACHE has been used as a marker of EVs released by reticulocytes, the use of this (or any other proteins in which activity can be measured) require confirmation of the presence of the protein by Western blotting or functional inhibition by a specific enzyme inhibitor, as well as the recognition that these do not represent specific markers of EVs or exosomes (<xref ref-type="table" rid="t0001">Table 1</xref>, group 4). Therefore, their use should be restricted to cases where it is not possible to use other quantitative measures as described above, and the reasons for using them should be clearly justified.</p>
+<p>Given the variable quality of commercial and home-made antibodies used for quantitation studies, appropriate <bold><italic>negative controls</italic></bold> should also be used and their results should be presented. These controls are best provided in the first reports utilizing these antibodies. Ideally, the signal obtained in EVs should be compared to signals obtained from the biological fluid or conditioned medium depleted of EVs (i.e. recovered after the isolation procedure) and/or from complete medium non-conditioned by cells but processed for EV purification as conditioned medium. The reader should be aware that the supernatant (e.g. after a 70 minute) post-ultracentrifugation still contains significant quantities of remaining EVs (<xref ref-type="bibr" rid="cit0015">15</xref>). The Methods section of reports should also contain details of the antibodies used (source, catalog number, dilution) and conditions of preparations of the samples, (e.g. reducing/non-reducing conditions for Western blot, an important issue to analyse some tetraspanins).</p></sec>
+<sec id="s0002-0002">
+<title>2) Characterization of single vesicles</title>
+<p>We recommend characterization of single vesicles within a mixture to be performed, to provide an <bold><italic>indication of the heterogeneity</italic></bold> of the EV preparation studied. As a general rule, at least two different technologies should be utilized to characterize individual EVs. For electron microscopy (Transmission EM) or atomic force microscopy (AFM), images should show a <bold><italic>wide field</italic></bold> encompassing multiple vesicles in addition to close-up images of single vesicles. For larger vesicles such as apoptotic bodies, cytospins and/or immunofluorescent images may be presented to provide an overview of vesicles isolated; again not focusing on a single vesicle. <bold><italic>Size distribution</italic></bold> measurements of EVs, such as nanoparticle-tracking analysis, dynamic light scattering, resistive pulse sensing, or high resolution flow cytometry provide diameters of a large number of vesicles. However, the values acquired with these techniques should be compared with TEM, AFM, or other microscopy techniques, since they do not distinguish particles from membrane-enclosed vesicles of similar size.</p></sec></sec>
+<sec id="s0003">
+<title>Studies of the functional activity of EVs: Recommendations for Controls</title>
+<p>When <italic>in vitro</italic> functional studies are performed with isolated EVs, a <bold><italic>quantitative analysis</italic></bold> of the dose:function relationship should be presented. This dose-response curve should be supplemented by data on the volume of starting fluid and/or the number of producing cells used to isolate the range of functional EVs.</p>
+<p>It is important to make use of systematic <bold><italic>negative controls</italic></bold> which should exhibit minimal functional effects. These may include &#x201D;mock&#x201D; EVs obtained from culture medium that has not been conditioned by the cells of interest (but incubated at 37&#x00B0;C as if used in culture); or the fluid remaining after the EV isolation (for body fluids and conditioned medium). These controls provide insights into the &#x201C;background&#x201D; functional activity or signal and possibly the proportion of functional &#x201C;activity&#x201D; present in the soluble vs EV-associated components of the isolated fluid. Clearly there is value to negative controls being performed at concentrations of negative EVs approximating those of functional EVs. Fetal calf serum EVs and their protein and RNA cargo can influence measurements (<xref ref-type="bibr" rid="cit0016">16</xref>,<xref ref-type="bibr" rid="cit0017">17</xref>). Thus there should be efforts to perform studies in the absence of the serum-derived EVs. In this regard it should be noted that 70 minutes of high speed centrifugation is insufficient to remove EV RNA cargo in fetal calf serum (<xref ref-type="bibr" rid="cit0018">18</xref>).</p>
+<p>The ISEV Executive Committee remains concerned about the future reporting of functional changes ascribed to specific single or small clusters of molecules (protein, RNA or other) associated to EVs. This will increasingly be important, as EV biomarkers, EV therapeutics and fundamental mechanisms of EV function are brought to clinical utility or claimed in patent protection drafts. <bold><italic>Demonstration of association</italic></bold> of these molecules to EVs should therefore be provided for such use. Some proteins (<xref ref-type="table" rid="t0001">Table 1</xref>, group 4), but also different RNA species (<xref ref-type="bibr" rid="cit0005">5</xref>), have been variably described as co-isolated with EVs, but may not necessarily be harbored in EVs. For instance, MMP9 has been described as secreted with EVs (<xref ref-type="bibr" rid="cit0019">19</xref>,<xref ref-type="bibr" rid="cit0020">20</xref>) or, conversely, as a soluble non-EV associated molecule (<xref ref-type="bibr" rid="cit0021">21</xref>).</p>
+<p>A direct approach to prove association of these molecules to EVs can be fractionation of the EV preparation using density gradients. Such separation should be followed by qPCR or other biochemical detection methods, and the functional moiety and/or biomarker cluster should be co-fractionated with the transmembrane or EV-enriched cytosolic protein used to characterize EVs (<xref ref-type="table" rid="t0001">Table 1</xref>). Thus the functional activity should be resident within defined density gradient fractions specifically containing the EV proteins. Importantly, we are aware that some density gradients often used may alter or impede functional tests performed.</p>
+<p>An alternative approach to link functional activity, or specific molecules, with isolated EVs may be based upon antibody-mediated capture or depletion of EVs from the biofluid or conditioned medium. The antibodies used should be specific for the transmembrane protein of the characterized EVs. In these studies, depleted preparations will have lost functional activity, whereas the antibody-captured EVs should retain it (if proper and non-destructive elution from the capturing beads is technically possible). We realize that EVs with functional activity but without the transmembrane protein also exist, and thus would not be depleted nor captured with this approach.</p>
+<p>Another approach would include the use of fluorescent labels of EVs incubated with target cells. Unstained EVs and non-EV dye materials and aggregates must be eliminated with appropriate technology when this method is used. As EVs elicit their function by binding to, fusion with, or uptake into recipient cells, it could be possible to determine a functional activity in fluorescent cells (EV-associated cells) vs non-fluorescent cells.</p>
+<p><bold><italic>In the absence of any of the above proposed controls</italic></bold>, investigators may still conclude that an extracellular functional activity exists and affects recipient cells, but <bold><italic>the specific EV nature of this function should not be claimed</italic></bold>.</p></sec>
+<sec id="s0004">
+<title>Conclusion</title>
+<p>The EV field is rapidly expanding and becoming increasingly complex, especially as it overlaps with the even newer field of exRNA-mediated communication. A generic biological standard of EVs, or of &#x201C;exosomes&#x201D;, would be very useful as a baseline to compare EV preparations obtained by individual laboratories, and we are aware that European and US networks of researchers are working towards a generic biological standard of EVs and of &#x201C;exosomes&#x201D;. When available, these standards may provide both comparative EV preparative data and could support inter-laboratory comparisons. However, such standards are not yet available, due to the lack of universal or unequivocally specific markers of EVs, a situation linked to the fact that the content of EVs is probably highly context-dependent. Such tools will therefore only become available with increased knowledge of the core composition and, perhaps, core functions, of EVs recovered from diverse sources. Nonetheless, to harmonize research practice in the field of EV research, and to ensure an acceptable level of data comparability, we herein propose that technical and experimental information is provided in significant detail in any published scientific article, and that the characterization include <italic>a minimal</italic> set of proof of the EV-relationship to the observations reported. We hope that the minimal requirements presented in this editorial therefore will increase awareness of all researchers for potential confounders in their EV-related results, and thus help editors and reviewers of journals other than <italic>J Extracell Vesicles</italic>, less specialized in EVs, to better assess and promote advances in the exceptionally promising field of EV research.</p></sec>
+<sec id="s0005">
+<title>Declaration of any potential and actual, future and past interests and/or relationship:</title>
+<p><italic>JL</italic>: Co-owner of patents from 2006 and 2012 (approved and pending) for using exosomes as therapeutics. <italic>AFH</italic>: Co-owner of patent (pending) for using exosomal miRNA as a biomarker; shareholder in D-Gen Ltd. <italic>DDV</italic>: Inventor of two patents on EVs as circulating biomarkers of cancer (pending). <italic>YSG:</italic> Inventor of patents for using EVs as therapeutics, diagnostics and vaccines; founder of Aeon Medix and own stock in the company; sponsored research agreements with AmorePacific. <italic>IK</italic>: Co-inventor of a technology for purification of exosomes licensed to Cell Guidance Systems Ltd that uses it for manufacturing Exo-spin&#x2122; kits. <italic>SS</italic>: Co-inventor of a patent (pending) on the use of exosomes as therapeutics in cardiovascular diseases. Sponsored research agreements with Baxter Healthcare and NeoStem.<italic> HT</italic>: Founder of MiRTeL, and own stock in the company. <italic>MHW</italic>: Collaborative research agreement with Friesland Campina on bovine milk EVs and with BD Biosciences on high resolution flow cytometry of EVs, and partnership between Technology Foundation STW, Utrecht University, and Danone Nutricia research on EV-based biomarker profiling in human breast milk.<italic> KWW</italic>: Scientific research agreement with AgriSciX, Inc. <italic>Other authors</italic>: Declare no significant relationships or conflicts</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Ackowledgements.</title>
+<p>We thank J. Kowal, C. L&#x00E4;sser, C. Neri and M. Tkach, and for critical comments on this editorial.</p>
+</ack>
+<ref-list id="reference">
+<title>References:</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mittelbrunn</surname>, <given-names>M.</given-names></string-name> and <string-name><surname>Sanchez-Madrid</surname>, <given-names>F.</given-names></string-name></person-group> (<year>2012</year>) <article-title>Intercellular communication: diverse structures for exchange of genetic information</article-title>. <source><italic>Nat Rev Mol Cell Biol</italic></source>, <volume>13</volume>, <fpage>328</fpage>&#x2013;<lpage>335</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Boon</surname>, <given-names>R.A.</given-names></string-name> and <string-name><surname>Vickers</surname>, <given-names>K.C.</given-names></string-name></person-group> (<year>2013</year>) <article-title>Intercellular transport of microRNAs</article-title>. <source><italic>Arteriosclerosis, thrombosis, and vascular biology</italic></source>, <volume>33</volume>, <fpage>186</fpage>&#x2013;<lpage>192</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>van der Grein</surname>, <given-names>S.G.</given-names></string-name> and <string-name><surname>Nolte-'t Hoen</surname>, <given-names>E.N.</given-names></string-name></person-group> (<year>2014</year>) <article-title>"Small Talk" in the Innate Immune System via RNA-Containing Extracellular Vesicles.</article-title> <source><italic>Frontiers in immunology</italic></source>, <volume>5</volume>, <fpage>542</fpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Arroyo</surname>, <given-names>J.D.</given-names></string-name>, <string-name><surname>Chevillet</surname>, <given-names>J.R.</given-names></string-name>, <string-name><surname>Kroh</surname>, <given-names>E.M.</given-names></string-name>, <string-name><surname>Ruf</surname>, <given-names>I.K.</given-names></string-name>, <string-name><surname>Pritchard</surname>, <given-names>C.C.</given-names></string-name>, <string-name><surname>Gibson</surname>, <given-names>D.F.</given-names></string-name>, <string-name><surname>Mitchell</surname>, <given-names>P.S.</given-names></string-name>, <string-name><surname>Bennett</surname>, <given-names>C.F.</given-names></string-name>, <string-name><surname>Pogosova-Agadjanyan</surname>, <given-names>E.L.</given-names></string-name>, <string-name><surname>Stirewalt</surname>, <given-names>D.L.</given-names></string-name> <etal>et al</etal></person-group>. (<year>2011</year>) <article-title>Argonaute2 complexes carry a population of circulating microRNAs independent of vesicles in human plasma</article-title>. <source><italic>Proc Natl Acad Sci U S A</italic></source>, <volume>108</volume>, <fpage>5003</fpage>&#x2013;<lpage>5008</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vickers</surname>, <given-names>K.C.</given-names></string-name>, <string-name><surname>Palmisano</surname>, <given-names>B.T.</given-names></string-name>, <string-name><surname>Shoucri</surname>, <given-names>B.M.</given-names></string-name>, <string-name><surname>Shamburek</surname>, <given-names>R.D.</given-names></string-name> and <string-name><surname>Remaley</surname>, <given-names>A.T.</given-names></string-name></person-group> (<year>2011</year>) <article-title>MicroRNAs are transported in plasma and delivered to recipient cells by high-density lipoproteins</article-title>. <source><italic>Nat Cell Biol</italic></source>, <volume>13</volume>, <fpage>423</fpage>&#x2013;<lpage>433</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kalra</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Adda</surname>, <given-names>C.G.</given-names></string-name>, <string-name><surname>Liem</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Ang</surname>, <given-names>C.S.</given-names></string-name>, <string-name><surname>Mechler</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Simpson</surname>, <given-names>R.J.</given-names></string-name>, <string-name><surname>Hulett</surname>, <given-names>M.D.</given-names></string-name> and <string-name><surname>Mathivanan</surname>, <given-names>S.</given-names></string-name></person-group> (<year>2013</year>) <article-title>Comparative proteomics evaluation of plasma exosome isolation techniques and assessment of the stability of exosomes in normal human blood plasma</article-title>. <source><italic>Proteomics</italic></source>, <volume>13</volume>, <fpage>3354</fpage>&#x2013;<lpage>3364</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Van Deun</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Mestdagh</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Sormunen</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Cocquyt</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>Vermaelen</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Vandesompele</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Bracke</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>De Wever</surname>, <given-names>O.</given-names></string-name> and <string-name><surname>Hendrix</surname>, <given-names>A.</given-names></string-name></person-group> (<year>2014</year>) <article-title>The impact of disparate isolation methods for extracellular vesicles on downstream RNA profiling</article-title>. <source><italic>J Extracell Vesicles</italic></source>, <volume>3</volume>, doi:<pub-id pub-id-type="doi">10.3402/jev.v3403.24858.</pub-id></mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zonneveld</surname>, <given-names>M.I.</given-names></string-name>, <string-name><surname>Brisson</surname>, <given-names>A.R.</given-names></string-name>, <string-name><surname>van Herwijnen</surname>, <given-names>M.J.</given-names></string-name>, <string-name><surname>Tan</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>van de Lest</surname>, <given-names>C.H.</given-names></string-name>, <string-name><surname>Redegeld</surname>, <given-names>F.A.</given-names></string-name>, <string-name><surname>Garssen</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Wauben</surname>, <given-names>M.H.</given-names></string-name> and <string-name><surname>Nolte-'t Hoen</surname>, <given-names>E.N.</given-names></string-name></person-group> (<year>2014</year>) <article-title>Recovery of extracellular vesicles from human breast milk is influenced by sample collection and vesicle isolation procedures</article-title>. <source><italic>J Extracell Vesicles</italic></source>, <volume>3</volume>, doi:<pub-id pub-id-type="doi">10.3402/jev.v3403.24215</pub-id>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gould</surname>, <given-names>S.J.</given-names></string-name> and <string-name><surname>Raposo</surname>, <given-names>G.</given-names></string-name></person-group> (<year>2013</year>) <article-title>As we wait: coping with an imperfect nomenclature for extracellular vesicles</article-title>. <source><italic>J Extracell Vesicles</italic></source>, <volume>2</volume>, doi:<pub-id pub-id-type="doi">10.3402/jev.v3402i3400.20389</pub-id>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Witwer</surname>, <given-names>K.W.</given-names></string-name>, <string-name><surname>Buz&#x00E1;s</surname>, <given-names>E.I.</given-names></string-name>, <string-name><surname>Bemis</surname>, <given-names>L.T.</given-names></string-name>, <string-name><surname>Bora</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>L&#x00E4;sser</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>L&#x00F6;tvall</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Nolte-&#x2018;t Hoen</surname>, <given-names>E.N.</given-names></string-name>, <string-name><surname>Piper</surname>, <given-names>M.G.</given-names></string-name>, <string-name><surname>Sivaraman</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Skog</surname>, <given-names>J.</given-names></string-name><etal> et al.</etal></person-group> (<year>2013</year>) <article-title>Standardization of sample collection, isolation and analysis methods in extracellular vesicle research</article-title>. <source><italic>J Extracell Vesicles</italic></source>, <volume>2</volume>, doi:<pub-id pub-id-type="doi">10.3402/jev.v3402i3400.20360</pub-id>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hill</surname>, <given-names>A.F.</given-names></string-name>, <string-name><surname>Pegtel</surname>, <given-names>D.M.</given-names></string-name>, <string-name><surname>Lambertz</surname>, <given-names>U.</given-names></string-name>, <string-name><surname>Leonardi</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>O'Driscoll</surname>, <given-names>L.</given-names></string-name>, <string-name><surname>Pluchino</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Ter-Ovanesyan</surname>, <given-names>D.</given-names></string-name> and <string-name><surname>Nolte-'t Hoen</surname>, <given-names>E.N.</given-names></string-name></person-group> (<year>2013</year>) <article-title>ISEV position paper: extracellular vesicle RNA analysis and bioinformatics</article-title>. <source><italic>J Extracell Vesicles</italic></source>, <volume>2</volume>, doi:<pub-id pub-id-type="doi">10.3402/jev.v3402i3400.22859</pub-id>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kim</surname>, <given-names>D.K.</given-names></string-name>, <string-name><surname>Lee</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Kim</surname>, <given-names>S.R.</given-names></string-name>, <string-name><surname>Choi</surname>, <given-names>D.S.</given-names></string-name>, <string-name><surname>Yoon</surname>, <given-names>Y.J.</given-names></string-name>, <string-name><surname>Kim</surname>, <given-names>J.H.</given-names></string-name>, <string-name><surname>Go</surname>, <given-names>G.</given-names></string-name>, <string-name><surname>Nhung</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Hong</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Jang</surname>, <given-names>S.C.</given-names></string-name><etal> et al.</etal></person-group> (<year>2014</year>) <article-title>EVpedia: A Community Web Portal for Extracellular Vesicles Research</article-title>. <source><italic>Bioinformatics</italic></source>, doi:<pub-id pub-id-type="doi">10.1093/bioinformatics/btu1741</pub-id>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kalra</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Simpson</surname>, <given-names>R.J.</given-names></string-name>, <string-name><surname>Ji</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Aikawa</surname>, <given-names>E.</given-names></string-name>, <string-name><surname>Altevogt</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Askenase</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Bond</surname>, <given-names>V.C.</given-names></string-name>, <string-name><surname>Borr&#x00E0;s</surname>, <given-names>F.E.</given-names></string-name>, <string-name><surname>Breakefield</surname>, <given-names>X.</given-names></string-name>, <string-name><surname>Budnik</surname>, <given-names>V.</given-names></string-name><etal> et al.</etal></person-group> (<year>2012</year>) <article-title>Vesiclepedia: A Compendium for Extracellular Vesicles with Continuous Community Annotation</article-title>. <source><italic>PLoS Biol</italic></source>, <volume>10</volume>, <fpage>e1001450</fpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Meshorer</surname>, <given-names>E.</given-names></string-name> and <string-name><surname>Soreq</surname>, <given-names>H.</given-names></string-name></person-group> (<year>2006</year>) <article-title>Virtues and woes of AChE alternative splicing in stress-related neuropathologies</article-title>. <source><italic>Trends in neurosciences</italic></source>, <volume>29</volume>, <fpage>216</fpage>&#x2013;<lpage>224</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cvjetkovic</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Lotvall</surname>, <given-names>J.</given-names></string-name> and <string-name><surname>Lasser</surname>, <given-names>C.</given-names></string-name></person-group> (<year>2014</year>) <article-title>The influence of rotor type and centrifugation time on the yield and purity of extracellular vesicles</article-title>. <source><italic>J Extracell Vesicles</italic></source>, <volume>3</volume>, doi:<pub-id pub-id-type="doi">10.3402/jev.v3403.23111.</pub-id></mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Thery</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Amigorena</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Raposo</surname>, <given-names>G.</given-names></string-name> and <string-name><surname>Clayton</surname>, <given-names>A.</given-names></string-name></person-group> (<year>2006</year>) <article-title>Isolation and characterization of exosomes from cell culture supernatants and biological fluids</article-title>. <source><italic>Curr Protoc Cell Biol</italic></source>, <volume>Chapter 3</volume>, <comment>Unit 3 22.</comment></mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ochieng</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Pratap</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Khatua</surname>, <given-names>A.K.</given-names></string-name> and <string-name><surname>Sakwe</surname>, <given-names>A.M.</given-names></string-name></person-group> (<year>2009</year>) <article-title>Anchorage-independent growth of breast carcinoma cells is mediated by serum exosomes</article-title>. <source><italic>Exp Cell Res</italic></source>, <volume>315</volume>, <fpage>1875</fpage>&#x2013;<lpage>1888</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shelke</surname>, <given-names>G.V.</given-names></string-name>, <string-name><surname>Lasser</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Gho</surname>, <given-names>Y.S.</given-names></string-name> and <string-name><surname>Lotvall</surname>, <given-names>J.</given-names></string-name></person-group> (<year>2014</year>) <article-title>Importance of exosome depletion protocols to eliminate functional and RNA-containing extracellular vesicles from fetal bovine serum.</article-title> <source><italic>J Extracell Vesicles</italic></source>, <volume>3</volume>, doi:<pub-id pub-id-type="doi">10.3402/jev.v3403.24783.</pub-id></mixed-citation></ref>
+<ref id="cit0019"><label>19</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Di Vizio</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Morello</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Dudley</surname>, <given-names>A.C.</given-names></string-name>, <string-name><surname>Schow</surname>, <given-names>P.W.</given-names></string-name>, <string-name><surname>Adam</surname>, <given-names>R.M.</given-names></string-name>, <string-name><surname>Morley</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Mulholland</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Rotinen</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Hager</surname>, <given-names>M.H.</given-names></string-name>, <string-name><surname>Insabato</surname>, <given-names>L.</given-names></string-name><etal> et al.</etal></person-group> (<year>2012</year>) <article-title>Large oncosomes in human prostate cancer tissues and in the circulation of mice with metastatic disease</article-title>. <source><italic>Am J Pathol</italic></source>, <volume>181</volume>, <fpage>1573</fpage>&#x2013;<lpage>1584</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ginestra</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Monea</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Seghezzi</surname>, <given-names>G.</given-names></string-name>, <string-name><surname>Dolo</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>Nagase</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Mignatti</surname>, <given-names>P.</given-names></string-name> and <string-name><surname>Vittorelli</surname>, <given-names>M.L.</given-names></string-name></person-group> (<year>1997</year>) <article-title>Urokinase plasminogen activator and gelatinases are associated with membrane vesicles shed by human HT1080 fibrosarcoma cells</article-title>. <source><italic>J Biol Chem,</italic></source> <volume>272</volume>, <fpage>17216</fpage>&#x2013;<lpage>17222</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bobrie</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Krumeich</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Reyal</surname>, <given-names>F.</given-names></string-name>, <string-name><surname>Recchi</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Moita</surname>, <given-names>L.F.</given-names></string-name>, <string-name><surname>Seabra</surname>, <given-names>M.C.</given-names></string-name>, <string-name><surname>Ostrowski</surname>, <given-names>M.</given-names></string-name> and <string-name><surname>Thery</surname>, <given-names>C.</given-names></string-name></person-group> (<year>2012</year>) <article-title>Rab27a supports exosome-dependent and -independent mechanisms that modify the tumor microenvironment and can promote tumor progression</article-title>. <source><italic>Cancer research</italic></source>, <volume>72</volume>, <fpage>4920</fpage>&#x2013;<lpage>4930</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20169-76684-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Training on handover of patient care within UK medical schools</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Gordon</surname>
+<given-names initials="M.">Morris</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Faculty of Health and social care, University of Salford, Salford, UK</aff>
+<aff id="aff0002"><label>2</label>Department of Paediatrics, Blackpool Victoria Hospital, Blackpool, UK</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Contact information</bold>: Dr Morris Gordon, Mary Seacole Building, MS 3.46, Frederick Road Campus, University of Salford, Greater Manchester, M6 6PU, Email: <email>morris@betterprescribing.com</email>, Phone ++44 7816 687 791</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-05"><day>05</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<sec>
+<title>Background</title>
+<p>Much evidence exists to demonstrate that poor handover can directly impact patient safety. There have been calls for formal education on handover, but evidence to guide intervention design and implementation is limited. It is unclear how undergraduate medical schools are tackling this issue and what barrier or facilitators exist to handover education. We set out to determine curriculum objectives, teaching and assessment methods, as well as institutional attitudes towards handover within UK medical schools.</p>
+</sec>
+<sec>
+<title>Methods</title>
+<p>A descriptive, non-experimental, cross-sectional study design was used. A locally developed online questionnaire survey was sent to all UK Medical Schools, after piloting. Descriptive statistics were calculated for closed ended responses and free text responses were analysed using a grounded theory approach, with constant comparison taking place through several stages of analysis.</p>
+</sec>
+<sec>
+<title>Results</title>
+<p>50% of UK medical schools took part in the study. 9 schools (56%) reported having curriculum outcomes for handover. Significant variations in the teaching and assessment employed were found. Qualitative analysis yielded 4 key themes: The importance of handover as education issue, when to educate on handover, the need for further provision of teaching and the need for validated assessment tools to support handover education.</p>
+</sec>
+<sec>
+<title>Conclusions</title>
+<p>Whilst undergraduate medical schools recognised handover as an important education issue, they don&#x2019;t feel they should have ultimately responsibility for training in this area and as such are responding in varying ways. Undergraduate medical educators should seek to reach consensus as to the extent of provision they will offer. Weaknesses in the literature regarding how to design such education have exacerbated the problem, but the contemporaneous and growing published evidence base should be employed by educators to address this issue.</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author"><title>Keywords:</title><kwd>Handover. Handoff</kwd><kwd>patient safety</kwd><kwd>non-technical skills</kwd><kwd>undergraduate medical education</kwd></kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="22"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background</title>
+<p>Handover or handoff can be defined as the passing of responsibility and information, both in varying quantities, between shifts or locations. Handover has been identified as a vulnerable period in the care process during which information may be lost, distorted or misinterpreted (<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0003">3</xref>) and this can directly impact patient safety (<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0005">5</xref>). Recent global moves to reduce working hours amongst medical staff, along with reconfigurations in services have increased the frequency and complexity of Handover (<xref ref-type="bibr" rid="cit0006">6</xref>). There is much published work discussing ways to improve handover, mostly focussing on systems to manage information, such as standardised proformas (<xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0008">8</xref>) or electronic handover systems (<xref ref-type="bibr" rid="cit0009">9</xref>,<xref ref-type="bibr" rid="cit0010">10</xref>), although there is a corresponding paucity of evidence as to their effectiveness (<xref ref-type="bibr" rid="cit0006">6</xref>).</p>
+<p>There have been calls for formal education on handover (<xref ref-type="bibr" rid="cit0011">11</xref>) and work has started to clarify competencies for training (<xref ref-type="bibr" rid="cit0012">12</xref>). In addition, handover is increasingly being recognised within graduate curriculum, with examples in the UK (<xref ref-type="bibr" rid="cit0013">13</xref>) and USA (<xref ref-type="bibr" rid="cit0014">14</xref>). The published research on handover has tended to not be highly concerned with education (<xref ref-type="bibr" rid="cit0015">15</xref>), with only 10% of handover improvement projects being categorised as involving teaching or training. A recently completed a systematic review of educational interventions to improve handover (<xref ref-type="bibr" rid="cit0016">16</xref>) that found a paucity of research investigating this issue, although this field is growing rapidly. Limited evidence was found to demonstrate that skills can be transferred into the workplace and none that they can improve patient outcomes. More importantly and is often the case with evidence synthesis in medical education, a lack of published work describing the theoretical underpinning or pedagogical foundations of interventions was discovered. Educators are left with the problem of enhancing provision with limited evidence to guide how to do so, even if evidence suggests that such education can be effective.</p>
+<p>Given this lack of evidence and the clear need for handover education of some description, undergraduate medical education institutions are also being expected to train and assess elements of handover of care. However, the current state of this training within medical schools, the type of education being offered and how assessments are being made, remains unclear,</p>
+<p>We set out to determine the current state of handover training within undergraduate medical schools in the UK and institutional attitudes to identify any common facilitators or barriers to handover education.</p></sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>A descriptive, non-experimental, cross-sectional study design was used. An online questionnaire survey was employed. The Questionnaire was be developed locally for this study and piloted before its delivery by email using the online service &#x2018;Surveymonkey&#x2019;. It consisted of mainly closed questions, with some open ended questions to gather qualitative data. Key educational personnel within each school in the UK were contacted and a single respondent identified to be invited to take part. Therefore, the whole population sample of UK Medical Schools was invited to participate.</p>
+<p>Descriptive statistics for closed ended responses were compiled and analysed. Free text responses were analysed using a grounded theory approach [17]. Anonymous responses were compiled and coded for key items. The analysis proceeded through three stages, consisting of open, axial and selective coding, with constant comparison taking place throughout each phase [18]. Each stage provided categories that could be used to explore the themes of the data and further inform the next stage of analysis.</p></sec>
+<sec id="s0003">
+<title>Results</title>
+<sec id="s0003-0001">
+<title>Response rate</title>
+<p>19 of the 32 UK medical schools invited to participate responded (14 from England, 3 from Scotland and 1 each from Ireland and Wales). Of these, 3 schools declined to take part, with 2 reporting that school policy dictated they could not complete such studies and 1 school asking for local ethical approval. An ethics application was made, but no response was received at 12 weeks and so this was abandoned. This left a sample of 16 (50%) of UK medical schools, with each country in the UK represented.</p></sec>
+<sec id="s0003-0002">
+<title>Curriculum</title>
+<p>9 schools (56%) reported having curriculum aims, objectives or outcomes regarding the ability for graduates to handover, whilst the remaining schools had none. Handover was reported to be addressed from semester 1 in one school, but within the final year of the course in the remaining schools. Patient safety was mentioned by several respondents as the driver for including handover in the curriculum.</p></sec>
+<sec id="s0003-0003">
+<title>Teaching and assessment methods</title>
+<p>As half the schools did not recognise handover within their curriculum, there was no provision. Amongst the remaining schools, there was considerable variation in methods. This has been summarised in <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait"><label>Table 1.</label>
+<caption><title>Teaching and assessment methods reported amongst the 16 undergraduate Medical Schools studied.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Teaching methods</th>
+<th align="center">No of institutions</th>
+<th align="center">Assessment</th>
+<th align="center">No of institutions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Observation during training</td>
+<td align="char" char=".">16</td>
+<td align="left">Objective structured Clinical exam</td>
+<td align="char" char=".">5</td>
+</tr>
+<tr>
+<td align="left">Communication skills courses</td>
+<td align="char" char=".">6</td>
+<td align="left">Ward based direct assessment</td>
+<td align="char" char=".">4</td>
+</tr>
+<tr>
+<td align="left">Case based discussions</td>
+<td align="char" char=".">5</td>
+<td align="left">Communication skills exam</td>
+<td align="char" char=".">2</td>
+</tr>
+<tr>
+<td align="left">Reflective exercises</td>
+<td align="char" char=".">3</td>
+<td align="left">Reflective exercises</td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left">Lectures</td>
+<td align="char" char=".">3</td>
+<td align="left">Written assignments</td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left">E-learning</td>
+<td align="char" char=".">3</td>
+<td align="left">Online assessment</td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left">Problem based learning</td>
+<td align="char" char=".">2</td>
+<td align="left">Review of logbook</td>
+<td align="char" char=".">1</td>
+</tr>
+<tr>
+<td align="left">Ward simulation exercise</td>
+<td align="char" char=".">1</td>
+<td align="left">Ward simulation exercise</td>
+<td align="char" char=".">1</td>
+</tr>
+</tbody>
+</table>
+</table-wrap></sec>
+<sec id="s0003-0004">
+<title>Institutional view on Handover education</title>
+<p>13 schools (81%) felt that handover needs specific training and that it is an important educational issue. 14 schools (88%) agreed that they would like to see more published educational research on handover. However, 81% did not agree that handover is an important issue for undergraduate education.</p></sec>
+<sec id="s0003-0005">
+<title>Free text responses and themes</title>
+<p>There were 223 items recorded in the open phase of coding. As analysis proceeded through the axial phase of coding, a number of themes were synthesised into a theme map (<xref ref-type="fig" rid="f0001">Figure 1</xref>). At the selective level of analysis, this led to the four key themes below:-</p>
+<fig id="f0001"><label>Figure 1.</label>
+<caption><title>Map of key themes at the axial level of data analysis</title></caption>
+<graphic xlink:href="20169-76684-1-CE_F0001.jpg"/>
+</fig>
+<list list-type="order">
+<list-item><p><italic>Handover as a key educational issue:</italic> Responders overwhelmingly agreed that handover is an increasingly important issue, identifying the drivers already mentioned. In particular, patient safety was the unifying area of alignment.</p></list-item>
+<list-item><p><italic>When to educate on handover:</italic> The majority of institutions felt that handover should be an educational objective for early graduate or &#x2018;on the job&#x2019; training and that it did not sit well in a busy undergraduate programme.</p></list-item>
+<list-item><p><italic>Need for further development of teaching:</italic> Despite the views above, most schools felt they should be developing more interventions and were doing so.</p></list-item>
+<list-item><p><italic>Requirement for formal assessment tools:</italic> A lack of validated assessment tools was a key concern expressed, although most schools were currently assessing handover through existing methods.</p></list-item></list></sec></sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>This is the first study to examine education in the area of handover over a large sample of institutions. The key finding is ambivalence amongst UK undergraduate schools regarding this issue. They strongly agree handover education is important and are compelled to develop teaching in this area, but they also strongly expressed the view that this is an issue that should be dealt with within postgraduate training. As a result of these conflicting views, schools are responding in varying ways, with significant difference in the provision being offered. Halve of schools are essentially not addressing handover education at present. The other half are using a range of teaching and assessment methods, again with no consensus. It is worth noting that no institution reported alignment with any conceptual frameworks or theoretical models when discussing handover training and this is probably the only unifying finding of this study. This most probably reflects the weaknesses in the literature already identified, but clearly is concerning as the effectiveness of any provision made will be impacted by this lack of appropriate theoretical alignment or underpinning.</p>
+<p>The view that handover education should occur in the postgraduate training is at odds with an identified model (<xref ref-type="bibr" rid="cit0016">16</xref>), which views handover not as a free standing issue, but built on expertise in a range of generic skills (<xref ref-type="bibr" rid="cit0016">16</xref>). These three overlapping areas are: 1) information transfer and systems of managing information; 2) responsibility and accountability; 3) Elements in place to facilitate handover within the healthcare environment, such as teamwork and leadership. This skill set frames handover education as both a technical and non-technical skill (<xref ref-type="bibr" rid="cit0019">19</xref>). As such, these skills should be acquired from the very start of undergraduate training. It may be appropriate to address the specific issue of handover information management systems within the postgraduate setting, but skills in team working, communication and professionalism are key areas that should be addressed before graduation, both in the context of handover education, as well as part of the generic non-technical skill set all graduates require. Work using the handover educational model in this way (<xref ref-type="bibr" rid="cit0020">20</xref>) to design undergraduate teaching has begun and suggests its application is appropriate and pedagogically sound.</p>
+<p>The key barrier to development of handover education therefore does not seem to be the lack of literature or evidence on the issue, but a lack of consensus amongst undergraduate medical institutions as to the extent of provision they must offer. Whilst it is outside of the scope of this work to suggest what form that provision should take, it is clear the lack of consensus is impacting students, who almost certainly do not have a uniform set of skills. It seems reasonable to suspect this problem is not unique to the UK and is likely to reflect a global issue surrounding a relatively new issue in medical education.</p>
+<p>The current concern regarding a lack of formalised and validated tools for handover education is a valid one and must be addressed. This is clearly is difficult as there is not even consensus regarding competencies in this area (<xref ref-type="bibr" rid="cit0012">12</xref>), although recently the first tool for assessing handover has been reported in the literature (<xref ref-type="bibr" rid="cit0021">21</xref>). This tool is based on the mini-clinical encounter exercise work based assessment and whilst not formally validated, offers an interesting development to educators.</p>
+<p>Additionally, the issue of effectiveness of developments in handover education must also be considered. Even though this is the focus of most existing literature, it has been poorly answered, this outcomes limited to those demonstrating changes in attitudes or knowledge and skills, with minimal demonstrating changes in behaviour. Whilst the goal of handover education is clearly focussed on improving patient safety, there is no evidence that handover education, evidence based or otherwise, is able to actually improve the safety of patients (<xref ref-type="bibr" rid="cit0022">22</xref>). Any future work aimed at designing, implementing and assessing undergraduate handover education must attempt to address this issue.</p>
+<p>There are some key limitations to these findings that must be considered, mostly regarding risk of bias. This study was based in the UK only and whilst a large sample was included, there is the possibility of a bias amongst interested respondents. Additionally, acceptability bias amongst respondents may also limit the usefulness of some of these findings. Lastly, the qualitative data analysis could be influenced by the single author&#x2019;s views and personal biases.</p></sec>
+<sec id="s0005">
+<title>Conclusions</title>
+<p>Whilst undergraduate medical schools recognised handover as an important education issue, they don&#x2019;t feel they should have ultimately responsibility for training in this area and as such are responding in varying ways. Undergraduate medical educators should seek to reach consensus as to the extent of provision they will offer. Weaknesses in the literature regarding how to design such education have exacerbated the problem, but the contemporaneous and growing published evidence base should be employed by educators to address this issue.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Philibert</surname> <given-names>I.</given-names></string-name></person-group> <article-title>Use of strategies from high-reliability organisations to the patient hand-off by resident Physicians: practical implications</article-title>. <source>Qual Saf Health Care</source>. <year>2009</year>;<volume>18</volume>:<fpage>261</fpage>&#x2013;<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Borowitz</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Waggoner-Fountain</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Bass</surname> <given-names>EJ</given-names></string-name> and <string-name><surname>Sledd</surname> <given-names>RM.</given-names></string-name></person-group> <article-title>Adequacy of information transferred at resident sign-out (inhospital handover of care): a prospective survey</article-title>. <source>Qual Saf Health Care</source> <year>2008</year>;17:<fpage>6</fpage>&#x2013;<lpage>10</lpage>. </mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Horwitz</surname> <given-names>LI</given-names></string-name>, <string-name><surname>Krumholz</surname> <given-names>HM</given-names></string-name>, <string-name><surname>Green</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Huot</surname> <given-names>SJ.</given-names></string-name></person-group> <article-title>Transfers of Patient Care Between House Staff on Internal Medicine Wards</article-title>. <source>A National Survey. Arch Intern Med</source>. <year>2006</year>;<volume>166</volume>:<fpage>1173</fpage>&#x2013;<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="book"><person-group person-group-type="author"><collab>British Medical Association</collab></person-group>. <source>Safe Handover: Safe Patients</source>. <publisher-loc>London</publisher-loc>:<year>2004</year>. </mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Arora</surname> <given-names>V</given-names></string-name>, <string-name><surname>Johnson</surname> <given-names>J</given-names></string-name>, <string-name><surname>Lovinger</surname> <given-names>D</given-names></string-name>, <string-name><surname>Humphrey</surname> <given-names>HJ</given-names></string-name>, <string-name><surname>Meltzer</surname> <given-names>DO.</given-names></string-name></person-group> <article-title>Communication failures in patient sign-out and suggestions for improvement: a critical incident analysis</article-title> <source>Qual Saf Health Care</source> <year>2005</year>;<volume>14</volume>:<fpage>401</fpage>&#x2013;<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Riesenberg</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Jaeger</surname> <given-names>J</given-names></string-name>, <string-name><surname>Padmore</surname> <given-names>JS</given-names></string-name></person-group><article-title>. Resident&#x2019;s and attending physicians handoffs: A systematic review of the literature</article-title>. <source>Acad Med</source>. <year>2009</year>;<volume>84</volume>:<fpage>1775</fpage>&#x2013;<lpage>87</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ferran</surname> <given-names>NA</given-names></string-name>, <string-name><surname>Metcalfe</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>O'Doherty</surname> <given-names>D.</given-names></string-name></person-group> <article-title>Standardised proformas improve patient handover: Audit of trauma handover practice</article-title>. <source>Patient Saf Surg</source>. <year>2008</year>;<volume>2</volume>:<fpage>24</fpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bhabra</surname> <given-names>G</given-names></string-name>, <string-name><surname>Mackieth</surname> <given-names>S</given-names></string-name>, <string-name><surname>Montiero</surname> <given-names>P</given-names></string-name>, <string-name><surname>Pothier</surname> <given-names>D.</given-names></string-name></person-group> <article-title>An experimental comparison of handover methods</article-title>. <source>Ann R Coll Surg Engl</source>. <year>2007</year>;<volume>89</volume>:<fpage>298</fpage>&#x2013;<lpage>300</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cheah</surname> <given-names>LP</given-names></string-name>, <string-name><surname>Amott</surname> <given-names>DH</given-names></string-name>, <string-name><surname>Pollard</surname> <given-names>J</given-names></string-name>, <string-name><surname>Watters</surname> <given-names>DAK.</given-names></string-name></person-group> <article-title>Electronic medical handover: towards safer medical care</article-title>. <source>MJA</source>. <year>2005</year>;183:<fpage>369</fpage>&#x2013;<lpage>72</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Raptis</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Fernandes</surname> <given-names>C</given-names></string-name>, <string-name><surname>Chua</surname> <given-names>W</given-names></string-name>, <string-name><surname>Boulos</surname> <given-names>PB.</given-names></string-name></person-group> <article-title>Electronic software significantly improves quality of handover in a London teaching hospital</article-title>. <source>Health Informatics J</source>. <volume>15</volume>(<issue>3</issue>):<fpage>191</fpage>&#x2013;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cleland</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Ross</surname> <given-names>S</given-names></string-name>, <string-name><surname>Miller</surname> <given-names>SC.</given-names></string-name> <string-name><surname>Patey</surname> <given-names>R.</given-names></string-name></person-group> <article-title>"There is a chain of Chinese whispers &#x2026;": empirical data support the call to formally teach handover to prequalification doctors</article-title>  <source>Qual Saf Health Care</source> <year>2009</year>;<volume>18</volume>:<fpage>267</fpage>&#x2013;<lpage>71</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Arora</surname> <given-names>VM</given-names></string-name>, <string-name><surname>Johnson</surname> <given-names>JK</given-names></string-name>,<string-name><surname>Meltzer</surname> <given-names>DO</given-names></string-name>, <string-name><surname>Humphrey</surname> <given-names>HJ.</given-names></string-name></person-group> <article-title>A theoretical framework and competency-based approach to improving handoffs</article-title>. <source>Qual Saf Health Care</source> <year>2008</year>;17;<fpage>11</fpage>&#x2013;<lpage>14</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><collab>Royal College of Paediatric and Child Health</collab></person-group>. <source>Curriculum</source>. <comment>Cited 20th November</comment> <year>2012</year>. <comment>Available at Available from: (Archived by WebCite&#x00AE; at</comment> <ext-link ext-link-type="uri" xlink:href="http://www.webcitation.org/6CL7tP7nP">http://www.webcitation.org/6CL7tP7nP</ext-link> ).</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><collab>Accreditation Council for Graduate Medical Education</collab></person-group>. <source>Advancing Education in Interpersonal and Communication Skills: An educational resource from the ACGME Outcome Project</source>. <comment>Available at</comment> <ext-link ext-link-type="uri" xlink:href="http://www.uwmedicine.org/education/md-program/curriculum-renewal/working-groups/documents/advancing-education-in-interpersonal-and-communication-skills-acgme.pdf">http://www.uwmedicine.org/education/md-program/curriculum-renewal/working-groups/documents/advancing-education-in-interpersonal-and-communication-skills-acgme.pdf</ext-link> [<comment>Accessed 20th November</comment>, <year>2012</year>].</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jeffcott</surname> <given-names>SA</given-names></string-name>, <string-name><surname>Evans</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Cameron</surname> <given-names>PA</given-names></string-name>, <string-name><surname>Chin</surname> <given-names>GSM</given-names></string-name>, <string-name><surname>JIbrahim</surname> <given-names>JE.</given-names></string-name></person-group> <article-title>Improving measurement in clinical handover</article-title>. <source>Qual Saf Health Care</source> <year>2009</year>;<volume>18</volume>:<fpage>272</fpage>&#x2013;<lpage>7.</lpage></mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gordon</surname> <given-names>M</given-names></string-name>, <string-name><surname>Findley</surname> <given-names>R.</given-names></string-name></person-group> <article-title>Educational interventions to improve handover: A systematic Review</article-title>. <source>Medical Education</source> <year>2010</year>;<volume>44</volume>(<issue>s3</issue>):<fpage>116.</fpage></mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Patton</surname> <given-names>MQ.</given-names></string-name></person-group> <source>Qualitative Research and Evaluation Methods</source>, <edition>3rd edn</edition>. <publisher-loc>Thousand Oaks, CA</publisher-loc>: <publisher-name>Sage Publications</publisher-name> <year>2002</year>.</mixed-citation></ref>
+<ref id="cit0018"><label>18</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Strauss</surname> <given-names>AL</given-names></string-name>, <string-name><surname>Corbin</surname> <given-names>JM.</given-names></string-name></person-group> <source>Basics of Qualitative Research: Procedures and Techniques for Generating Grounded Theory</source>, <edition>2nd edn</edition>. <publisher-loc>Thousand Oaks, CA</publisher-loc>: <publisher-name>Sage Publications</publisher-name> <year>1998</year>;<fpage>1</fpage>&#x2013;<lpage>396</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gordon</surname> <given-names>M.</given-names></string-name></person-group> <source>Improving Handover of Care in Gastroenterology to Enhance Patient Safety: A Model for Education Gastroenterology Vol. 142, Issue 5, Supplement 1</source>, Page <fpage>S</fpage>&#x2013;<lpage>741</lpage></mixed-citation></ref>
+<ref id="cit0020"><label>20</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Darbyshire</surname> <given-names>D</given-names></string-name>, <string-name><surname>Gordon</surname> <given-names>M</given-names></string-name>, <string-name><surname>Baker</surname> <given-names>P.</given-names></string-name></person-group> <article-title>Teaching handover of care to medical students. Accepted and IN PRESS</article-title>. <source>Clinical Teacher</source></mixed-citation></ref>
+<ref id="cit0021"><label>21</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Farnan</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Paro</surname> <given-names>JOA</given-names></string-name>, <string-name><surname>Rodriguez</surname> <given-names>RM</given-names></string-name>, <string-name><surname>Reddy</surname> <given-names>ST</given-names></string-name>, <string-name><surname>Horwitz</surname> <given-names>LI</given-names></string-name>, <string-name><surname>Johnson</surname> <given-names>JK</given-names></string-name>, <string-name><surname>Arora</surname> <given-names>VM.</given-names></string-name></person-group> <article-title>Hand-off Education and Evaluation: Piloting the Observed Simulated Hand-off Experience (OSHE)</article-title>. <source>J Gen Intern Med</source>. <year>2010</year>;<volume>25</volume>(<issue>2</issue>):<fpage>129</fpage>&#x2013;<lpage>34</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cohen</surname> <given-names>MD</given-names></string-name>, <string-name><surname>Hilligoss</surname> <given-names>PB.</given-names></string-name></person-group> <article-title>The published literature on handoffs in hospitals: deficiencies identified in an extensive review</article-title>. <source><italic>Qual Saf Health Care</italic> Epub ahead of print April 8</source>, <year>2010</year> doi:<pub-id pub-id-type="doi">10.1136/qshc.2009.033480</pub-id>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

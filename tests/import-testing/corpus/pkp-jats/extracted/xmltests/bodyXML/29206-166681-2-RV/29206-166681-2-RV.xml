@@ -1,0 +1,551 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">29206-166681-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>New Delhi metallo-&#x03B2;-lactamase (NDM) and OXA-48 carbapenemases in Gram-negative bacilli isolates in Libya</article-title>
+<alt-title>NDM and OXA-48 in Gram-negative bacilli in Libya</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Kraiem</surname>
+<given-names initials="A.G.">Abdulmajeed Ghanem</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Zorgani</surname>
+<given-names initials="A.">Abdulaziz</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002">2</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Elahmer</surname>
+<given-names initials="O.">Omar</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003">3</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hammami</surname>
+<given-names initials="A.">Adnene</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004">4</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Chaabene</surname>
+<given-names initials="B.M">Basma Mnif</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004">4</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ghenghesh</surname>
+<given-names initials="K.S.">Khalifa Sifaw</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004">4</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hammami</surname>
+<given-names initials="A.">Adnene</given-names>
+</name>
+<xref ref-type="aff" rid="aff0005">5</xref>
+<xref ref-type="corresp" rid="an0001">&#x002A;</xref>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Postgradaute Academy, Tripoli, Libya</aff>
+<aff id="aff0002"><sup>2</sup>Department of Microbiology and Immunology, Faculty of Medicine, University of Tripoli, Tripoli, Libya</aff>
+<aff id="aff0003"><sup>3</sup>National Libyan Center for Infectious Diseases Prevention and Control, Tripoli, Libya</aff>
+<aff id="aff0004"><sup>4</sup>CHU Habib Bourguiba, Facult&#x00E9; de M&#x00E9;decine,&#x00A0;Avenue Elferdaous, Sfax, Tunisie</aff>
+<aff id="aff0005"><sup>5</sup>El-Nakheel Compound, El-Sherouk City, Cairo, Egypt</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">&#x002A;Correspondence to: Prof. Khalifa Sifaw Ghenghesh, MSc, PhD, DipBact El-Nakheel Compound, Building 12, El-Sherouk City, Suez Road, Cairo, Egypt Email: <email>ghenghesh&#x005F;micro@yahoo.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="11"/>
+<page-count count="8"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>To the Editor</title>
+<p>Carbapenems (i.e., ertapenem, imipenem, meropenem, and doripenem) are second line antimicrobials reserved to treat serious infections including those caused by extended-spectrum &#x03B2;-lactamses (ESBLs)-producing Gram-negative bacilli (GNB). ESBLs mediate resistance among GNB to &#x03B2;-lactam drugs including third generation cephalosporins. Emergence of carbapenemases-producing GNB (mainly <italic>Acinetobacter baumanii</italic>, <italic>Pseudomonas aeruginosa</italic> and member of the family <italic>Enterobacteriaceae</italic>) in the last decade is a serious health problem globally. Carbapenemases are members of three molecular groups of &#x03B2;-lactamases, Ambler class A, B (i.e. metallo &#x03B2;-lactamases [MBLs]) and D (i.e. oxacillinases) (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>). Recently, the novel carbapenemase New Delhi MBL (NDM) has been reported for the first time from Tunisia in <italic>K. pneumoniae</italic> isolated from a female patient transferred from Libya (<xref ref-type="bibr" rid="cit0003">3</xref>). However, there is little information regarding genes associated with carbapenem-resistance among GNB in Libya.</p>
+<p>Included in the study eight GNB isolates that are resistant to at least one carbapenem (i.e. ertapenem) obtained in 2013 and 2014 from different clinical specimens from patients at the time an infection occurred. Patients were aged between 10 to 87 years (mean&#x003D;37.1 yrs). Information about patients and their isolated organisms included in the study are shown in <xref ref-type="table" rid="t0001">Table 1</xref>. In this investigation, clinical specimens were collected under approved ethical standards and the study was reviewed and approved by the Academy of Graduate Studies, Tripoli, Libya.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Information about patients and their isolated organisms</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Patient</th>
+<th align="center">Gender</th>
+<th align="center">Age (years)</th>
+<th align="center">Hospital/Department&#x002A;</th>
+<th align="center">Hospital admission</th>
+<th align="center">Specimen</th>
+<th align="center">Organism isolated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td align="center">Male</td>
+<td align="center">30</td>
+<td align="center">TMC/ICU</td>
+<td align="center">Inpatient</td>
+<td align="center">Endotracheal tube tip</td>
+<td align="center"><italic>Acinetobacter baumannii</italic></td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Female</td>
+<td align="center">57</td>
+<td align="center">TMC/GSICU</td>
+<td align="center">Inpatient</td>
+<td align="center">Suction tip</td>
+<td align="center"><italic>Acinetobacter baumannii</italic></td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Female</td>
+<td align="center">46</td>
+<td align="center">TMC/ICU</td>
+<td align="center">Inpatient</td>
+<td align="center">Sputum</td>
+<td align="center"><italic>Pseudomonas aeruginosa</italic></td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Male</td>
+<td align="center">25</td>
+<td align="center">BPSH/ICU</td>
+<td align="center">Inpatient</td>
+<td align="center">Wound swab</td>
+<td align="center"><italic>Pseudomonas putida</italic></td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">Male</td>
+<td align="center">10</td>
+<td align="center">BPSH</td>
+<td align="center">Outpatient</td>
+<td align="center">Wound swab</td>
+<td align="center"><italic>Escherichia coli</italic></td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">Male</td>
+<td align="center">87</td>
+<td align="center">TMC</td>
+<td align="center">Outpatient</td>
+<td align="center">Ear swab</td>
+<td align="center"><italic>Klebsiella pneumoniae</italic></td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">Female</td>
+<td align="center">42</td>
+<td align="center">TMC/Endo</td>
+<td align="center">Inpatient</td>
+<td align="center">Bedsore swab</td>
+<td align="center"><italic>Klebsiella pneumoniae</italic></td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">Male</td>
+<td align="center">30</td>
+<td align="center">TMC/GSICU</td>
+<td align="center">Inpatient</td>
+<td align="center">Wound swab</td>
+<td align="center"><italic>Enterobacter gergoviae</italic></td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>&#x002A;</label><p>TMC&#x003D;Tripoli Medical Center, BPSH&#x003D;Burn and Pediatric Surgery Hospital, ICU&#x003D;Intensive Care Unit, GSICU&#x003D;General Surgical ICU, OP&#x003D;Outpatient, Endo&#x003D;Endocrinology.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>All specimens were cultured on blood agar and MacConkey agar plates and incubated at 37<sup>o</sup>C for 24-48 hours. Isolated organisms were identified to the species level and tested for their susceptibility to a variety of antimicrobial agents by the BD Phoenix Automated Microbiology System (PAMS, MSBD Biosciences, Sparks Md, USA) as recommended by the manufacturer. PAMS provides antimicrobial susceptibility (AST) results as susceptible (S), intermediate susceptible (I) and resistant (R) and are interpreted according to Clinical and Laboratory Standards Institute criteria (<xref ref-type="bibr" rid="cit0004">4</xref>). Quality control strains used included <italic>Escherichia coli</italic> ATCC 25922, <italic>Klebsiella.pneumoniae</italic> ATCC 700603 and <italic>Pseudomonas aeruginosa</italic> ATCC 27853. Furthermore, six of the GNB isolates were tested phenotypically for the production of MBLs by the MIC Test Strip MBL strips (Liofilchem, Rosetodegli Abruzzi, Italy) as recommended by the manufacturer.</p>
+<p>All eight isolates were examined for genes codifying ESBLs <italic>bla</italic><sub>CTX-M</sub>, <italic>bla</italic><sub>GES</sub>, <italic>bla</italic><sub>VEB</sub>, <italic>bla</italic><sub>PER</sub> and <italic>bla</italic><sub>BES</sub> and carbapenemases <italic>bla</italic><sub>KPC</sub>, <italic>bla</italic><sub>VIM</sub>, <italic>bla</italic><sub>NDM</sub> and <italic>bla</italic><sub>OXA-48</sub> by polymerase chain reaction (PCR) using primers and conditions described previously (<xref ref-type="bibr" rid="cit0005">5</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>). In addition, both <italic>A. baumanii</italic> isolates were further tested for carbapenemases genes <italic>bla</italic><sub>OXA-23-like</sub>, <italic>bla</italic><sub>OXA-24/40-like</sub>, <italic>bla</italic><sub>OXA-143-like</sub>, <italic>bla</italic><sub>OXA-51-like</sub> and <italic>bla</italic><sub>OXA-58-like</sub> using PCR as above.</p>
+<p>All <italic>A. baumanii</italic> and <italic>Pseudomonas</italic> sp. isolates were resistant to the three carbapenems as well as to nearly all other antimicrobials tested. Only colisitin showed excellent activity against GNB isolates investigated (100&#x0025; susceptible) followed by amikacin (50&#x0025; susceptible). Furthermore, all organisms were multidrug resistant (MDR, resistance to three or more antimicrobial groups). <xref ref-type="table" rid="t0002">Table 2</xref> shows the antimicrobial susceptibility of the investigated GNB isolates.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Antimicrobial susceptibility and metallo-&#x03B2;-lactamases of Gram-negative bacilli isolates from different clinical specimens in Tripoli, Libya</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="center" rowspan="2">No.</td>
+<td align="center" rowspan="2">Organism</td>
+<td align="center" colspan="16">Antimicrobial agent<sup>1</sup></td>
+<td align="center" rowspan="2">MBLs<sup>2</sup></td>
+</tr>
+<tr>
+<td align="center">AM</td>
+<td align="center">CN</td>
+<td align="center">EP</td>
+<td align="center">IP</td>
+<td align="center">MP</td>
+<td align="center">CX</td>
+<td align="center">CR</td>
+<td align="center">CT</td>
+<td align="center">CZ</td>
+<td align="center">CP</td>
+<td align="center">AN</td>
+<td align="center">PT</td>
+<td align="center">TS</td>
+<td align="center">CF</td>
+<td align="center">LF</td>
+<td align="center">CL</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center"><italic>Acinetobacter baumannii</italic></td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">+</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center"><italic>Acinetobacter baumannii</italic></td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">ND</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center"><italic>Pseudomonas aeruginosa</italic></td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">I</td>
+<td align="center">I</td>
+<td align="center">I</td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">+</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center"><italic>Pseudomonas putida</italic></td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">S</td>
+<td align="center">S</td>
+<td align="center">+</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center"><italic>Escherichia coli</italic></td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center"><italic>Klebsiella Pneumoniae</italic></td>
+<td align="center">S</td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">+</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center"><italic>Klebsiella pneumoniae</italic></td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">I</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center"><italic>Enterobacter gergoviae</italic></td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">R</td>
+<td align="center">R</td>
+<td align="center">S</td>
+<td align="center">ND</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0002"><label>1</label><p>AK&#x003D;Amikacin, CN&#x003D;Gentamicin, EP&#x003D;Ertapenem, IP&#x003D;Imipenem, MP&#x003D;Meropenem, CX&#x003D;Cefoxitin, CR&#x003D;Cefuroxime, CT&#x003D;Ceftriaxone, CZ&#x003D;Ceftazidime, CP&#x003D;Cefepime, AN&#x003D;Aztronam, PT&#x003D;Pipracillin-Tazobactam, TS&#x003D;Trimethoprim-sulfamethoxazole, CF&#x003D;Ciprofloxacin, LF&#x003D;Levofloxacin, CL&#x003D;Colisitin. S&#x003D;Susceptible, I&#x003D;Intermediate Susceptible, R&#x003D;Resistant.</p></fn>
+<fn id="tfn0003"><label>2</label><p>MTLs&#x003D; Metalo &#x03B2;-lactamases tested phenotypically, &#x002B;&#x003D;Positive, -&#x003D;Negative, ND&#x003D;Not done.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Of the ESBLs genes examined <italic>bla</italic><sub>CTX-M</sub> was detected in one <italic>K. pneumoniae</italic> and in <italic>Enterobacter gergoviae</italic> isolate and <italic>bla</italic><sub>GES</sub> in <italic>Ps. aeruginosa</italic> isolate. Other ESBLs genes examined were not detected in all 8 GNB isolates. Of the carbapenemases genes investigated, <italic>bla</italic><sub>NDM</sub> was detected in one <italic>K. pneumoniae</italic>, <italic>bla</italic><sub>OXA-48</sub> in <italic>Ent</italic>. <italic>gergoviae</italic> and in another <italic>K. pneumoniae</italic> isolate. On the other hand, carbapenemase gene <italic>bla</italic><sub>KPC</sub> was not detected in all isolates investigated. <xref ref-type="table" rid="t0003">Table 3</xref> shows ESBLs and carbapenemases codifying genes in GNB isolates from Tripoli, Libya.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Extended-spectrum &#x03B2;-lactamases(ESBLs) and carbapenemases codifying genes in Gram-negative bacilli from Tripoli, Libya</title></caption>
+<table>
+<tbody>
+<tr>
+<td rowspan="2" align="center">No.</td>
+<td rowspan="2" align="center">Organism</td>
+<td colspan="2" align="center">ESBLs genes<sup>1</sup></td>
+<td colspan="5" align="center">Carbapenemases genes<sup>1,2</sup></td>
+</tr>
+<tr>
+<td align="center"><italic>bla</italic><sub>CTX-M</sub></td>
+<td align="center"><italic>bla</italic><sub>GES</sub></td>
+<td align="center"><italic>bla</italic><sub>NDM</sub></td>
+<td align="center"><italic>bla</italic><sub>VIM</sub></td>
+<td align="center"><italic>bla</italic><sub>OXA-48</sub></td>
+<td align="center"><italic>bla</italic><sub>OXA-23-like</sub></td>
+<td align="center"><italic>bla</italic><sub>OXA-51-like</sub></td>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center"><italic>Acinetobacter baumannii</italic></td>
+<td align="center">N<sup>&#x002A;</sup></td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">P<sup>&#x002A;</sup></td>
+<td align="center">P</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center"><italic>Acinetobacter baumannii</italic></td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">P</td>
+<td align="center">P</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center"><italic>Pseudomonas aeruginosa</italic></td>
+<td align="center">N</td>
+<td align="center">P</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">ND</td>
+<td align="center">ND</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center"><italic>Pseudomonas putida</italic></td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">P</td>
+<td align="center">N</td>
+<td align="center">ND</td>
+<td align="center">ND</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center"><italic>Escherichia coli</italic></td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">ND</td>
+<td align="center">ND</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center"><italic>Klebsiella Pneumoniae</italic></td>
+<td align="center">P</td>
+<td align="center">N</td>
+<td align="center">P</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">ND</td>
+<td align="center">ND</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center"><italic>Klebsiella pneumoniae</italic></td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">P</td>
+<td align="center">ND</td>
+<td align="center">ND</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center"><italic>Enterobacter gergoviae</italic></td>
+<td align="center">P</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">N</td>
+<td align="center">P</td>
+<td align="center">ND<sup>&#x002A;</sup></td>
+<td align="center">ND</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0004"><label>1</label><p>ESBLs genes <italic>bla</italic><sub>VEB</sub>, <italic>bla</italic><sub>PER</sub> and <italic>bla</italic><sub>BES</sub> and carbapenemase gene <italic>bla</italic><sub>KPC</sub> were not detected in all 8 isolates tested.</p></fn>
+<fn id="tfn0005"><label>2</label><p>Carbapenemases genes <italic>bla</italic><sub>OXA-24/40-like</sub>, <italic>bla</italic><sub>OXA-58-like</sub> and <italic>bla</italic><sub>OXA-143</sub> were not detected in both <italic>A</italic>. <italic>baumanii</italic> isolates examined.</p></fn>
+<fn id="tfn0006"><label>&#x002A;</label><p>N&#x003D;negative, P&#x003D;positive, ND&#x003D;not done.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Oxacillinases (OXA) are mainly present in <italic>Acinetobacter</italic> sp. (<xref ref-type="bibr" rid="cit0007">7</xref>) and some of them are intrinsic to the organism (e.g. OXA-51) while others are acquired (e.g. OXA-23). <italic>bla</italic><sub>OXA-23-like</sub> and <italic>bla</italic><sub>OXA-51-like</sub> were found in both <italic>A. baumanii</italic> isolates tested. There were no previous reports from Libya on these genes in <italic>A. baumanii</italic>. However, Hammerum et al. reported OXA-23-producing <italic>A. baumannii</italic>, in three patients transferred from Libya to Denmark (<xref ref-type="bibr" rid="cit0008">8</xref>).</p>
+<p>On the other hand, we identified OXA-48 in one <italic>K. pneumoniae</italic> as well as in <italic>Ent. gergoviae</italic> isolate. Kocsis et al. reported <italic>K. pneumoniae</italic> harbouring OXA-48 carbapenemase in a Libyan refugee in Italy (<xref ref-type="bibr" rid="cit0009">9</xref>). In addition, several studies reported OXA-48 carbapenemase producing <italic>K. pneumoniae</italic> in patients transferred from Libya to neighboring and European countries (e.g. Tunisia, Denmark, and Slovenia) (<xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0010">10</xref>, <xref ref-type="bibr" rid="cit0011">11</xref>). However, reports of <italic>bla</italic><sub>OXA-48</sub>-positive <italic>K. pneumonia</italic> and <italic>Ent. gergoviae</italic> from Libya are lacking.</p>
+<p><italic>bla</italic><sub>CTX-M</sub> and <italic>bla</italic><sub>NDM</sub> were both detected in <italic>Klebsiella pneumoniae</italic> isolated from an ear swab from a female outpatient with ear infection. This isolates was also positive for MBLs by the phenotypic method used (<xref ref-type="table" rid="t0002">Table 2</xref>). <italic>K. pneumoniae</italic> harboring <italic>bla</italic><sub>NDM</sub> have not been reported from Libya in the past.</p>
+<p>Genes codifying ESBLs and carbapenemases tested were not detected in <italic>E. coli</italic> isolate. However, the organism was ESBL-positive phenotypically (data not shown) which may suggest that other ESBLs not investigated in this work might be responsible for its resistance to the third generation cephalosporin.</p>
+<p>In conclusion, to the authors&#x2019; knowledge this is the first report of <italic>K. pneumoniae</italic> harboring <italic>bla</italic><sub>NDM,</sub> and <italic>bla</italic><sub>CTX-M</sub>, <italic>K. pneumoniae</italic> harboring <italic>bla</italic><sub>OXA-48</sub> and <italic>Ent. gergoviae</italic> harboring <italic>bla</italic><sub>OXA-48</sub> and <italic>bla</italic><sub>CTX-M</sub>, from Libya. Emergence of MDR GNB harboring genes codifying carbapenemases undoubtly will limit the use of carbapenems in treating serious infectious in Libya. Unfortunately, the continuing military conflict will worsen the problem of MDR also in the nearby countries.</p>
+</sec>
+</body>
+<back>
+<ref-list id="readings">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ambler</surname> <given-names>RP</given-names></string-name></person-group>. <article-title>The structure of beta-lactamases</article-title>. <source>Philos Trans R Soc Lond B Biol Sci</source>. <year>1980</year>. <volume>289</volume>: <fpage>321</fpage>-<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bush</surname> <given-names>K</given-names></string-name>, <string-name><surname>Jacoby</surname> <given-names>GA</given-names></string-name></person-group>. <article-title>Updated functional classification of beta-lactamases</article-title>. <source>Antimicrob Agents Chemother</source>. <year>2010</year>. <volume>54</volume>: <fpage>969</fpage>-<lpage>76</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nasr</surname> <given-names>AB</given-names></string-name>, <string-name><surname>Decr&#x00E9;</surname> <given-names>D</given-names></string-name>, <string-name><surname>Compain</surname> <given-names>F</given-names></string-name>, <string-name><surname>Genel</surname> <given-names>N</given-names></string-name>, <string-name><surname>Barguellil</surname> <given-names>F</given-names></string-name>, <string-name><surname>Arlet</surname> <given-names>G</given-names></string-name></person-group>, <article-title>Emergence of NDM-1 in Association with OXA-48 in <italic>Klebsiella pneumoniae</italic> from Tunisia</article-title>. <source>Antimicrob Agents Chemother</source>. <year>2013</year>; <volume>57</volume>: <fpage>4089</fpage>-<lpage>90</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="book"><collab>Clinical and Laboratory Standards Institute</collab>. <article-title>Performance standards for antimicrobial susceptibility testing</article-title>. <source>Twenty-first informational supplement</source>. <comment>Document M100-S22</comment>. <publisher-loc>Wayne, PA</publisher-loc>. <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dallenne</surname> <given-names>C</given-names></string-name>, <string-name><surname>Da Costa</surname> <given-names>A</given-names></string-name>, <string-name><surname>Decr&#x00E9;</surname> <given-names>D</given-names></string-name>, <string-name><surname>Favier</surname> <given-names>C</given-names></string-name>, <string-name><surname>Arlet</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Development of a set of multiplex PCR assays for the detection of genes encoding important beta-lactamases in <italic>Enterobacteriaceae</italic></article-title>. <source>J Antimicrob Chemother</source>. <year>2010</year>; <volume>65</volume>: <fpage>490</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Povilonis</surname> <given-names>J</given-names></string-name>, <string-name><surname>Seputiene</surname> <given-names>V</given-names></string-name>, <string-name><surname>Krasauskas</surname> <given-names>R</given-names></string-name>, <string-name><surname>Juskaite</surname> <given-names>R</given-names></string-name>, <string-name><surname>Miskinyte</surname> <given-names>M</given-names></string-name>, <string-name><surname>Suziedelis</surname> <given-names>K</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Spread of carbapenem-resistant <italic>Acinetobacter baumannii</italic> carrying a plasmid with two genes encoding OXA-72 carbapenemase in Lithuanian hospitals</article-title>. <source>J Antimicrob Chemother</source>. <year>2013</year>; <volume>68</volume>: <fpage>1000</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Walther-Rasmussen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Hoiby</surname> <given-names>N</given-names></string-name></person-group>. <article-title>OXA-type carbapenemases</article-title>. <source>J Antimicrob Chemother</source>. <year>2006</year>; <volume>57</volume>: <fpage>373</fpage>-<lpage>83</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hammerum</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Larsen</surname> <given-names>AR</given-names></string-name>, <string-name><surname>Hansen</surname> <given-names>F</given-names></string-name>, <string-name><surname>Justesen</surname> <given-names>US</given-names></string-name>, <string-name><surname>Friis-Moller</surname> <given-names>A</given-names></string-name>, <string-name><surname>Lemming</surname> <given-names>LE</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Patients transferred from Libya to Denmark carried OXA-48-producing <italic>Klebsiella pneumoniae</italic>, NDM-1-producing <italic>Acinetobacter baumannii</italic> and meticillin-resistant <italic>Staphylococcus aureus</italic></article-title>. <source>Int J Antimicrob Agents</source>. <year>2012</year>; <volume>40</volume>: <fpage>191</fpage>-<lpage>2</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kocsis</surname> <given-names>E</given-names></string-name>, <string-name><surname>C. Savio</surname> <given-names>C</given-names></string-name>, <string-name><surname>Piccoli</surname> <given-names>M</given-names></string-name>, <string-name><surname>Cornaglia</surname> <given-names>G</given-names></string-name>, <string-name><surname>Mazzariol</surname> <given-names>A</given-names></string-name></person-group>. <article-title><italic>Klebsiella pneumoniae</italic> harbouring OXA-48 carbapenemase in a Libyan refugee in Italy</article-title>. <source>Clin Microbiol Infect</source>. <year>2013</year>; <volume>19</volume>: <fpage>E409</fpage>-<lpage>11</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lafeuille</surname> <given-names>E</given-names></string-name>, <string-name><surname>Decr&#x00E9;</surname> <given-names>D</given-names></string-name>, <string-name><surname>Mahjoub-Messai</surname> <given-names>F</given-names></string-name>, <string-name><surname>Bidet</surname> <given-names>P</given-names></string-name>, <string-name><surname>Arlet</surname> <given-names>G</given-names></string-name>, <string-name><surname>Bingen</surname> <given-names>E</given-names></string-name></person-group>. <article-title>OXA-48 carbapenemase-producing <italic>Klebsiella pneumoniae</italic> isolated from Libyan patients</article-title>. <source>Microb Drug Resist</source>. <year>2013</year>; <volume>19</volume>: <fpage>491</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pir&#x015B;</surname> <given-names>M</given-names></string-name>, <string-name><surname>Andlovic</surname> <given-names>A</given-names></string-name>, <string-name><surname>Cerar</surname> <given-names>T</given-names></string-name>, <string-name><surname>&#x017D;ohar-&#x010C;retnik</surname> <given-names>T</given-names></string-name>, <string-name><surname>Kobola</surname> <given-names>L</given-names></string-name>, <string-name><surname>Kolman</surname> <given-names>J</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>A case of OXA-48 carbapenemase producing <italic>Klebsiella pneumoniae</italic> in a patient transferred to Slovenia November 2011</article-title>. <source>Euro Surveill</source>. <year>2011</year>; <volume>16</volume>: <fpage>20042</fpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

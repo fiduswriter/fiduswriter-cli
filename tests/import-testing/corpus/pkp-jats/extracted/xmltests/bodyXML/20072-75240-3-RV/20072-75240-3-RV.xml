@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20072-75240-3-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>An Interventional Pilot Study on Obesity among Low Income Patients Using a Computer-based Weight Management Module</article-title>
+</title-group>
+<contrib-group><contrib contrib-type="author">
+<name>
+<surname>Doering</surname>
+<given-names initials="T.">Tracey</given-names>
+</name>
+<degrees>M.D</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Harwell</surname>
+<given-names initials="S.">Susan</given-names>
+</name>
+<degrees>M.D</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Fassler</surname>
+<given-names initials="C.">Cheryl</given-names>
+</name>
+<degrees>M.D</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Burr</surname>
+<given-names initials="K.">Kesley</given-names>
+</name>
+<degrees>M.D</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hewitt</surname>
+<given-names initials="S.">Sara</given-names>
+</name>
+<degrees>R.N</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Trabue</surname>
+<given-names initials="C.">Christopher</given-names></name>
+<degrees>M.D</degrees>
+</contrib>
+<aff id="aff0001">Department of Medicine, University of Tennessee Health Science Center, Baptist Hospital, Nashville, Tennessee, USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><label>*</label><bold>Corresponding author</bold>: Christopher Trabue, M.D. University of Tennessee Health Science Center, Baptist Hospital ,2000 Church Street, Nashville, Tennessee, 37236, Ph. 615-284-5167, Fax 615-284-5984, E-mail: <email>chris.trabue@baptisthospital.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-24"><day>24</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<p>Primary care physicians infrequently address lifestyle modification with their obese patients, among whom those of lower economic means are disproportionately represented. To enhance patients&#x2019; access to education on lifestyle modification, a clinic-based computer kiosk was installed at our residency clinic for the purpose of healthy lifestyle education. While posttest scores improved and were maintained after completion of lifestyle modification education, BMI was essentially unaffected. Computer-based education without intensive counseling on lifestyle modification appears ineffective in reducing BMI amongst obese patients of lower economic means. ACO-sponsored health coaching may represent a potential means by which intensive counseling is accomplished among such patients.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title><kwd>obesity</kwd><kwd>weight management</kwd><kwd>low income</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="14"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>Obesity has emerged as an epidemic of monumental proportion over the past decade with an estimated one third of U.S. adults meeting the definition of obesity (BMI &#x2265; 30) (<xref ref-type="bibr" rid="cit0001">1</xref>). In order to effectively combat this growing problem, guidelines have been developed to aid primary care physicians which include counseling on lifestyle modification (<xref ref-type="bibr" rid="cit0002">2</xref>). However, there are data suggesting that relatively few primary care physicians address this issue with their obese patients (<xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0004">4</xref>). Obesity disproportionately affects patients of lower economic means, many of whom are unable to afford structured weight loss programs, pharmacotherapy, or surgery which are the most effective means to achieve weight loss (<xref ref-type="bibr" rid="cit0005">5</xref>). In order to improve access to education and lifestyle modification among our obese patients of lower economic means, we implemented a computer-based weight management program and studied its efficacy.</p>
+</sec>
+<sec id="s0002">
+<title>METHODS</title>
+<p>We conducted a quasi-experimental pilot study of 24 obese patients, examining the effect of computer-based, weight management training on weight and body-mass index (BMI). The study was conducted at a community-based, University of Tennessee-affiliated internal medicine residency clinic which provides primary care to an underserved population of patients of limited economic means. 68% of those enrolled either had no insurance or Medicaid. Inclusion was limited to adult patients with BMI &#x2265; 30 who were at the contemplation stage or higher of behavioral change, and exclusion was based primarily on ability to safely exercise. Patients were identified during clinic visits and enrolled by internal medicine residents, faculty, and a nurse manager. Eligible patients were referred to an on-site computer kiosk provided through a grant from the National Library of Medicine (NLM). An online pretest of five questions was administered, followed by an NLM MedlinePlus<sup>&#x00AE;</sup> educational program on weight management, and finally a post-test of five questions. The program was designed in like manner to other MedlinePlus<sup>&#x00AE;</sup> modules at a 3rd grade reading level and was accompanied by audio to accommodate illiterate patients (<xref ref-type="bibr" rid="cit0006">6</xref>). Educational material presented via the module concerned lifestyle modification involving healthy diet and exercise (<xref ref-type="table" rid="t0001">Table 1</xref>) (<xref ref-type="bibr" rid="cit0007">7</xref>). Additional five question posttests were administered at one and three months. The weight of each patient was recorded at the start of the study and again at the three month visit. This study was approved by the institutional review board of the University of Tennessee Health Science Center.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label><caption><title>MedlinePlus<sup>&#x00AE;</sup> Weight Management Tutorial Summary</title></caption>
+<table>
+<tbody><tr><td align="left"><list list-type="bullet"><list-item><p>Section 1 &#x2013; Why We Gain Weight</p>
+<list list-type="bullet"><list-item><p>Basic information on energy, metabolism, and calorie content of various food types (carobohydrates, fat, protein)</p></list-item></list></list-item>
+<list-item><p>Section 2 &#x2013; Benefits of Losing Weight</p>
+<list list-type="bullet"><list-item><p>Summary of health benefits</p></list-item>
+<list-item><p>Improved quality of life</p></list-item></list></list-item>
+<list-item><p>Section 3 &#x2013; How to Lose Weight</p>
+<list list-type="bullet"><list-item><p>Reducing calories consumed</p></list-item>
+<list-item><p>Increasing calories metabolized</p></list-item></list></list-item>
+<list-item><p>Section 4 &#x2013; Tips for Starting</p>
+<list list-type="bullet"><list-item><p>Improving eating habits with emphasis on variety, fruits and vegetables, and low fat content</p></list-item>
+<list-item><p>Increasing frequency and quality of exercise with tips on how to incorporate exercise into a daily work schedule</p></list-item></list></list-item></list></td>
+</tr></tbody></table>
+</table-wrap>
+</sec>
+<sec id="s0003">
+<title>RESULTS</title>
+<p>24 patients were enrolled with a mean BMI of 43.84 (Obesity Class III). All 24 patients completed the pretest, educational training module, and posttest; 22 and 17 patients completed one and three month post-testing, respectively. The mean pretest/immediate posttest scores improved from 2.92 to 3.96 following completion of the program, and this improvement was essentially maintained at one and three months (3.73, 3.75). A &#x2265; 5% weight loss was achieved in only 3 of 24 patients (13%). Mean and median BMI changes were negligible (&#x2212;0.10, &#x2212;0.44) and there was no correlation in test performance and weight loss (<xref ref-type="fig" rid="f0001">Figure 1</xref>).</p>
+<fig id="f0001"><label>Figure 1</label><caption><title>Relationship between mean BMI and test scores over a three month period before and after kiosk weight management training</title></caption>
+<graphic xlink:href="20072-75240-3-RV_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0004">
+<title>DISCUSSION</title>
+<p>This pilot study suggests non-efficacy of computer-based education alone on lifestyle modification leading to weight loss among obese patients. While somewhat disappointing, our findings are emblematic of clinicians&#x2019; struggles with how to approach weight loss in the primary care setting. Lifestyle modification has been associated with modest weight loss and there are data which support the institution of weight loss programs or counseling in the primary care setting (8&#x2013;11). Furthermore, in 2012, the U.S. Preventive Services Task Force released a recommendation statement espousing lifestyle intervention as a grade B recommendation with an expected weight loss of 1.5 &#x2013; 5 kg or 4% of baseline weight at 12 months (<xref ref-type="bibr" rid="cit0012">12</xref>). However, these studies incorporate intensive intervention with routine longitudinal follow-up and program maintenance (12 - 26 sessions annually in some) in order to be effective. Such programs are mainly supported by research and governmental funding and are difficult to implement and maintain in a private practice setting, where reimbursement for such services is lacking.</p>
+<p>This small pilot study has significant limitations involving its design and scope, and therefore, caution must be used in interpreting the results. However, the goal was to favorably impact the low income population that the clinic serves where obesity is particularly problematic and resources to address it are lacking. While an automated process to educate patients on lifestyle modification has significant appeal, routine and intensive counseling must also accompany education in order to be effective (<xref ref-type="bibr" rid="cit0009">9</xref>, <xref ref-type="bibr" rid="cit0010">10</xref>, <xref ref-type="bibr" rid="cit0012">12</xref>).</p>
+<p>With the advent of the accountable care organization (ACO) as a part of the Affordable Care Act of 2009, health coaching has emerged as an innovative strategy to achieve long term change with regards to lifestyle modification (<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>). A health coach is a healthcare professional who works closely with patients and their physicians in implementing a plan of comprehensive lifestyle improvement. This may very well become an avenue for which meaningful and sustained weight loss is attained among obese patients and could supplant other less effective interventions.</p>
+</sec>
+</body><back>
+<ack><title>ACKNOWLEGEMENTS</title>
+<p>This study was funded in part by the National Library of Medicine, National Institutes of Health, Department of Health and Human Services, under Contract No. N01-LM-6-3502 with the University of Maryland, Baltimore, which provided the computer kiosk.</p></ack>
+<ref-list id="references"><title>REFERENCES</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Flegal</surname> <given-names>KM</given-names></string-name>, <string-name><surname>Carroll</surname> <given-names>MD</given-names></string-name>, <string-name><surname>Ogden</surname> <given-names>CL</given-names></string-name>, <string-name><surname>Curtin</surname> <given-names>LR.</given-names></string-name></person-group> <article-title>Prevalence and trends in obesity among US adults, 1999&#x2013;2008</article-title>. <source>JAMA</source>. <year>2010</year>;<volume>303</volume>(<issue>3</issue>):<fpage>235</fpage>&#x2013;<lpage>41</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Snow</surname> <given-names>V</given-names></string-name>, <string-name><surname>Barry</surname> <given-names>P</given-names></string-name>, <string-name><surname>Fitterman</surname> <given-names>N</given-names></string-name>, <string-name><surname>Qaseem</surname> <given-names>A</given-names></string-name>, <string-name><surname>Weiss</surname> <given-names>K.</given-names></string-name></person-group> <article-title>Pharmacologic and surgical management of obesity in primary care: a clinical practice guideline from the American College of Physicians</article-title>. <source>Ann Intern Med</source>. <year>2005</year>;<volume>142</volume>(<issue>7</issue>):<fpage>525</fpage>&#x2013;<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Galuska</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Will</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Serdula</surname> <given-names>MK</given-names></string-name>, <string-name><surname>Ford</surname> <given-names>ES.</given-names></string-name></person-group> <article-title>Are health care professionals advising obese patients to lose weight?</article-title> <source>JAMA</source>. <year>1999</year>;<volume>282</volume>(<issue>16</issue>):<fpage>1576</fpage>&#x2013;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vickers</surname> <given-names>KS</given-names></string-name>, <string-name><surname>Kircher</surname> <given-names>KJ</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>MD</given-names></string-name>, <string-name><surname>Petersen</surname> <given-names>LR</given-names></string-name>, <string-name><surname>Rasmussen</surname> <given-names>NH.</given-names></string-name></person-group> <article-title>Health behavior counseling in primary care: provider-reported rate and confidence</article-title>. <source>Fam Med</source>. <year>2007</year>;<volume>39</volume>(<issue>10</issue>):<fpage>730</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McLaren</surname> <given-names>L.</given-names></string-name></person-group> <article-title>Socioeconomic status and obesity</article-title>. <source>Epidemiol Rev</source>. <year>2007</year>;<volume>29</volume>:<fpage>29</fpage>&#x2013;<lpage>48</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Teolis</surname> <given-names>MG.</given-names></string-name></person-group> <article-title>A MedlinePlus Kiosk Promoting Health Literacy</article-title>. <source>J Consum Health Internet</source>. <year>2010</year>;<volume>14</volume>(<issue>2</issue>):<fpage>126</fpage>&#x2013;<lpage>37</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="other"><article-title>Weight Management: Medline Plus Interactive Health Tutorial from the Patient Education Institute</article-title>. <publisher-name>Patient Education Institute</publisher-name>; <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Huerta</surname> <given-names>S</given-names></string-name>, <string-name><surname>Li</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Li</surname> <given-names>HC</given-names></string-name>, <string-name><surname>Hu</surname> <given-names>MS</given-names></string-name>, <string-name><surname>Yu</surname> <given-names>CA</given-names></string-name>, <string-name><surname>Heber</surname> <given-names>D.</given-names></string-name></person-group> <article-title>Feasibility of a partial meal replacement plan for weight loss in low-income patients</article-title>. <source>Int J Obes Relat Metab Disord</source>. <year>2004</year>;<volume>28</volume>(<issue>12</issue>):<fpage>1575</fpage>&#x2013;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nanchahal</surname> <given-names>K</given-names></string-name>, <string-name><surname>Townsend</surname> <given-names>J</given-names></string-name>, <string-name><surname>Letley</surname> <given-names>L</given-names></string-name>, <string-name><surname>Haslam</surname> <given-names>D</given-names></string-name>, <string-name><surname>Wellings</surname> <given-names>K</given-names></string-name>, <string-name><surname>Haines</surname> <given-names>A</given-names></string-name></person-group><bold>.</bold> <article-title>Weight-management interventions in primary care: a pilot randomised controlled trial</article-title>. <source>Br J Gen Pract</source>. <year>2009</year>;<volume>59</volume>(<issue>562</issue>):<fpage>e157</fpage>&#x2013;<lpage>66</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Noel</surname> <given-names>PH</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>CP</given-names></string-name>, <string-name><surname>Bollinger</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Pugh</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Copeland</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Tsevat</surname> <given-names>J</given-names></string-name></person-group>, <etal>et al.</etal> <article-title>Intensity and duration of obesity-related counseling: association with 5-Year BMI trends among obese primary care patients</article-title>. <source>Obesity (Silver Spring)</source>. <year>2012</year>;<volume>20</volume>(<issue>4</issue>):<fpage>773</fpage>&#x2013;<lpage>82</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wadden</surname> <given-names>TA</given-names></string-name>, <string-name><surname>Volger</surname> <given-names>S</given-names></string-name>, <string-name><surname>Sarwer</surname> <given-names>DB</given-names></string-name>, <string-name><surname>Vetter</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Tsai</surname> <given-names>AG</given-names></string-name>, <string-name><surname>Berkowitz</surname> <given-names>RI</given-names></string-name></person-group>, <etal>et al.</etal> <article-title>A two-year randomized trial of obesity treatment in primary care practice</article-title>. <source>N Engl J Med</source>. <year>2011</year>;<volume>365</volume>(<issue>21</issue>):<fpage>1969</fpage>&#x2013;<lpage>79</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Moyer</surname> <given-names>VA.</given-names></string-name></person-group> <article-title>Screening for and management of obesity in adults: U.S. Preventive Services Task Force recommendation statement</article-title>. <source>Ann Intern Med</source>. <year>2012</year>;<volume>157</volume>(<issue>5</issue>):<fpage>373</fpage>&#x2013;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="other"><person-group person-group-type="author"><string-name><surname>Buckley</surname> <given-names>PT.</given-names></string-name></person-group> <article-title>Health Coaching Plays Role in the ACO HealthLeaders Media</article-title>; <year>2011</year>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Leahey</surname> <given-names>TM</given-names></string-name>, <string-name><surname>Wing</surname> <given-names>RR.</given-names></string-name></person-group> <article-title>A Randomized Controlled Pilot Study Testing Three Types of Health Coaches for Obesity Treatment: Professional, Peer, and Mentor</article-title>. <source>Obesity (Silver Spring)</source>. <year>2012</year>.</mixed-citation></ref>
+</ref-list>
+</back></article>

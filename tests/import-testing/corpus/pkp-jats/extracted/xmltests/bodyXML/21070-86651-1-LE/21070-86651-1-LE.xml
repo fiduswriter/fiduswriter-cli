@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21070-86651-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>HPV Vaccines for Circumpolar Health: Summary of plenary session, &#x201C;Opportunities for Prevention: Global HPV Vaccine&#x201D; and &#x201C;Human Papillomavirus Prevention:  The Nordic Experience&#x201D;</article-title>
+</title-group>
+<contrib-group><contrib contrib-type="author">
+<name>
+<surname>Dunne</surname>
+<given-names initials="E.F.">Eileen F.</given-names>
+</name>
+<degrees>MD, MPH</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Koch</surname>
+<given-names initials="A.">Anders</given-names>
+</name>
+<degrees>MD, PhD, MPH</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Division of STD Prevention, National Center for HIV/AIDS, Viral Hepatitis, STD and TB Prevention</aff>
+<aff id="aff0002"><label>2</label>Department of Epidemiology Research, Statens Serum Institut, Copenhagen, Denmark</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Correspondance: Eileen F. Dunne MD, MPH, 1600 Clifton Rd, MS E-02, Atlanta, GA 30333, Phone: 404-639-6184, Fax: 404-639-8610</corresp>
+<fn id="an0002"><p>Conflict of Interest:  The authors report no conflict of interest</p></fn>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-24"><day>24</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>In this publication, we provide an overview of the presentations titled, &#x201C;Opportunities for Prevention: Global HPV Vaccine&#x201D; and &#x201C;Human Papillomavirus Prevention:  The Nordic Experience&#x201D; as a part of the 15<sup>th</sup> International Congress on Circumpolar Health, held  in Anchorage, Alaska, on August 8, 2012.  We provide an overview of HPV, HPV vaccines and policy as well as the Nordic experience with HPV vaccine introduction.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key Words</title>
+<kwd>HPV vaccine</kwd>
+<kwd>Nordic countries</kwd>
+<kwd>Circumpolar Health</kwd>
+<kwd>HPV</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="19"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title>Human papillomavirus</title>
+<p>Human Papillomavirus (HPV) is a common infection and is species specific. There are over 100 HPV types, 40 of which infect the mucosa, including the genital mucosa.  The virus is composed of an outer capsid protein (L1 and L2 proteins) enclosing a small 8 kilobyte double stranded, circular, DNA.  The capsid proteins will self-assemble into empty capsid shells when produced in cell culture.  These empty capsid shells, or virus like particles (VLPs), resemble wild type virus but contain no infectious material. This unique property of the capsid proteins was essential for vaccine development as the proteins provide an antigen with conformational epitopes.  Animal models were fortunately available to facilitate vaccine development.  Production of bovine papillomavirus VLPs and cottontail rabbit papillomavirus VLPs demonstrated that response to these proteins prevented infection and disease in these animals [<xref ref-type="bibr" rid="cit0001">1</xref>].</p>
+<p>HPV infection results in a variety of diseases and cancers.  Low-risk, or non-oncogenic types, cause genital warts and a condition called recurrent respiratory papillomatosis (RRP) in which warts grow in the throat and/or respiratory tract.  High-risk, or oncogenic types, cause a variety of cancers, and pre-cancers.  Oncogenic HPV types cause virtually all cervical cancers (CC), and subset of vaginal, vulvar, anal, penile, and oropharyngeal cancers [<xref ref-type="bibr" rid="cit0002">2</xref>].  For most of these cancers, there are no prevention strategies.  Secondary prevention for CC includes CC screening with the Pap test, or other methods.  CC has been a cancer that has decreased in industrialized countries over decades, but in many parts of the world including Africa, India and South America it is still a substantial problem.  Worldwide, the ability to implement comprehensive CC screening is limited due to resource and infrastructure needs for this program.  Over &#x00BD; million CC cases cause 250,000 deaths each year throughout the world [<xref ref-type="bibr" rid="cit0003">3</xref>].</p>
+</sec>
+<sec id="s0002">
+<title>HPV vaccines</title>
+<p>There are two prophylactic HPV vaccines available, and these vaccines have similarities and differences. The two vaccines are bivalent vaccine (Cervarix) and quadrivalent vaccine (Gardasil) (<xref ref-type="table" rid="t0001">Table 1</xref>).  Both vaccines are made with VLPs but the vaccines have differences in how the VLPs are manufactured, which VLPs are included,  and the adjuvants.  Gardasil prevents HPV types 16, 18, 6 and 11 infection (two HPV types that cause CC, and two others that prevent genital warts) and Cervarix prevents HPV types 16, 18 infection (two HPV types that cause CC).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label><caption><title>HPV vaccines</title></caption>
+<table>
+<thead>
+<tr><th align="left"></th>
+<th align="center"><bold>Quadrivalent</bold> (Gardasil)</th>
+<th align="center"><bold>Bivalent</bold> (Cervarix)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left"><bold>Manufacturer</bold></td>
+<td align="char" char=".">Merck</td>
+<td align="char" char=".">GlaxoSmithKline</td>
+</tr>
+<tr><td align="left"><bold>VLP Types</bold></td>
+<td align="char" char=".">6, 11, 16, 18</td>
+<td align="char" char=".">16, 18</td>
+</tr>
+<tr><td align="left"><bold>Dose of protein</bold></td>
+<td align="char" char=".">20/40/40/20 &#x00B5;g</td>
+<td align="char" char=".">20/20 &#x00B5;g</td>
+</tr>
+<tr><td align="left"><bold>Producer cells</bold></td>
+<td align="char" char="."><italic>Saccharomyces cerevisiae</italic> (yeast)</td>
+<td align="char" char="."><italic>Baculovirus infected Trichoplusiani</italic> insect cell line</td>
+</tr>
+<tr><td align="left"><bold>Adjuvant</bold></td>
+<td align="char" char=".">AAHS: 225 &#x00B5;g amorphous aluminum hydroxyphosphate sulfate</td>
+<td align="char" char=".">AS04: 500 &#x00B5;g aluminum hydroxide 50 &#x00B5;g 3-<italic>O</italic>-desacyl-4&#x2019;- monophosphoryl lipid A</td>
+</tr>
+<tr><td align="left"><bold>Schedule (IM)</bold></td>
+<td align="char" char=".">3 dose series</td>
+<td align="char" char=".">3 dose series</td>
+</tr></tbody></table>
+<table-wrap-foot>
+<fn id="tfn0001a"><p>VLP &#x2013; virus-like particle</p></fn>
+<fn id="tfn0001b"><p>IM &#x2013; intramuscular</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Both vaccines have been shown in clinical trials to have high efficacy (&#x003E;95%) for prevention of cervical pre-cancers (4, 5). One vaccine, Gardasil, has been found to have high efficacy for prevention of genital warts, anal pre-cancers, and vulvar/vaginal pre-cancers (4, 6).  In the United States, either vaccine is recommended for females (Cervarix and Gardasil) and one vaccine is recommended for males (Gardasil).  The duration of antibody response and efficacy is being followed for both vaccines, but to date there is no evidence of waning of immune response or efficacy through 6-10 years.  The vaccines are very safe and were studied in &#x003E;50,000 persons throughout the world pre-licensure.  As of June 2012, over 46 million doses of quadrivalent vaccine had been distributed in the U.S.  The main adverse reactions of vaccination have included pain, swelling and redness at the injection site.</p>
+</sec>
+<sec id="s0003">
+<title>HPV vaccine implementation</title>
+<p>In 2009, WHO published a position paper on recommendations for HPV vaccine worldwide and suggested the most appropriate target group (9-13 year-old girls), that HPV vaccine should not divert resources from effective CC screening programs, and HPV vaccine should be introduced as a part of a coordinated strategy for CC prevention [<xref ref-type="bibr" rid="cit0007">7</xref>]. HPV vaccine has been primarily implemented in settings such as Western Europe, United States, Canada, and Australia but in December of 2011, GAVI opened the window for funding which will make way for increased implementation worldwide [<xref ref-type="bibr" rid="cit0008">8</xref>].  The revolving fund has included HPV vaccine which will facilitate implementation in PAHO countries [<xref ref-type="bibr" rid="cit0009">9</xref>].</p>
+<p>Areas in the circumpolar region implementing vaccine include United States (Alaska), Canada, Russia, and Nordic countries.  These countries and regions vary as far as infrastructure and support for vaccination, and whether vaccine is included in the public program.  These settings all have indigenous populations with important challenges to health care access including rural location and language barriers.  Alaska has an HPV vaccine program similar to other parts of the U.S., and has specific evaluations in place to monitor vaccine impact through collaborations with South Central Foundation and the Artic Investigations Program (AIP), Centers for Disease Control.  These activities include monitoring long term immunogenicity, evaluating HPV types in cancers from Alaska Natives, and evaluating impact of vaccination on HPV types.   In Canada, HPV vaccine has been introduced and recommendations vary by province.  Activities in Canada that will be unique and important to worldwide implementation include evaluations of less than 3 dose vaccine efficacy and immunogenicity.</p>
+</sec>
+<sec id="s0004">
+<title>The Nordic experience</title>
+<p>Among the six Nordic countries,(Denmark, Sweden, Norway, Finland, Iceland, and Greenland), five have implemented HPV vaccine.  However, the primary approaches, and which vaccine used, have varied.  We describe the Nordic experience based on a recent publication reviewing HPV vaccine programs in the region [<xref ref-type="bibr" rid="cit0010">10</xref>]. The Nordic countries are characterized by being relatively wealthy, having mainly publicly financed health systems, with high coverage of vaccination. In addition, the Nordic countries have an effective CC screening program, which has resulted in decreases in the incidence of CC. Despite an effective screening program, there is an important burden of CC in these settings. Rates of CC vary significantly among the Nordic countries with Greenland having the highest incidence (25 per 100,000, age-standardized rate by World Standard Population, ASW) [<xref ref-type="bibr" rid="cit0010">10</xref>] followed by Denmark, Norway, Iceland, Sweden, and Finland (4 per 100,000 ASW) [<xref ref-type="bibr" rid="cit0011">11</xref>]. Compared with other European countries, Denmark has higher rates of CC, and Finland lower rates.&#x0009;</p>
+<p>Denmark was the first Nordic country to introduce HPV vaccine into the standard childhood vaccination program, offering quadrivalent vaccine (Gardasil) since January 2009 for girls aged 12 years with a catch-up program for girls aged 13 through 15 years.  In support of this program was a health technology report from 2007 that showed that a rapid decrease in HPV 16 and 18 infections could be expected after such a program. In focus group interviews, parents and young persons had positive attitudes towards HPV vaccination, with the cancer vaccine prevention aspect being important, while the risk of sexual disinhibition was not reported as being important. There was concern of inequality of health given the high cost of vaccine if not included in a free public vaccination program. Vaccination of boys was demonstrated to double the expenses but have only moderate effect on incidence of CC due to herd immunity.  In Denmark, there was strong public support to introduce the HPV vaccine, in particular from organizations such as the Danish Cancer Society. This resulted in the decision to also include older women born from 1985-1992 in the catch-up program in 2012.</p>
+<p>Greenland in general follows a similar program to the Danish childhood vaccination program, but the Greenland HPV vaccination program started later. In addition to having the highest incidence of CC among the Nordic countries Greenland has a high incidence of sexually transmitted diseases. As of 2007, vaccination with the quadrivalent vaccine (Gardasil) for both sexes was planned, but a re-evaluation in 2008 changed the decision to include only girls; the program that was initiated in 2008 was directed to girls aged 12 years with a catch-up vaccination of girls aged 13 through 15 years. There was no substantial public debate on HPV vaccination.</p>
+<p>In Norway, the HPV vaccination program was recommended in 2007, and introduced in 2009 with quadrivalent vaccine (Gardasil) given to girls at ages 11-12 years. A catch-up program was considered, but not decided upon.  In contrast to Denmark and Greenland, there was some media concern about vaccine safety and even allegations of corruption against the Norwegian Cancer Registry and the expert group advising the Norwegian Public Health Institute. There were public concerns about inequality of access to vaccination, if this vaccine was not included in the public program. The Norwegian Gynecological Society advocated in favor of the vaccine program.</p>
+<p>In Iceland a report in favor of public HPV vaccination was published in 2007 and bivalent vaccine (Cervarix) was first introduced in 2010 directed to girls aged 12 or 13 years, and later to only girls aged 12 years. There was no public debate on HPV vaccination, probably as a result of the financial crisis and other competing public priorities.</p>
+<p>In Sweden, a consensus conference in 2006, and a cost-effectiveness report in 2008, recommended HPV vaccination to girls aged 10 through 12 years, as well as a catch-up program through age 18 years. However, the Swedish Council on Health Technology raised concerns of vaccine safety. Despite this, in 2008 a decision was made to introduce vaccine in 2010. The first public tender amounted to 3.5 million Euros for Cervarix and 5.3 million Euros for Gardasil, but protests from gynecologists against non-protection from genital warts and a legal appeal by Merck on the tender, resulted in a new tender in 2011 favoring Gardasil. This, in contrast, led GSK to make a legal appeal, but by November 2011 a national program using Gardasil for girls aged 11-12 years was started.</p>
+<p>Finland has the lowest rates of CC in Europe which may have played a role in their considerations of HPV vaccination. In 2008, an advisory committee was established that by 2011 recommended an HPV vaccine program for girls aged 11 or 12 years as well as a catch-up program for girls aged 13 through 15 years. The program was endorsed in 2011 by the National Institute of Health and Welfare, but a final decision about the program was postponed until 2014. Factors influencing the decision not to immediately introduce the vaccine included effectiveness of CC screening, no demonstration of the ability of the vaccine to prevent cancer, lack of Finnish data on vaccine cost-effectiveness as well as burden of HPV infections, and finally, lack of funding. A number of organizations including the National Council of Women, the Finnish Cancer Society, the Finnish Association of Midwives, and the Finnish Association of Gynecologists recommended introduction of a HPV vaccine but to date there is no public program.</p>
+<p>A summary of the HPV vaccine programs in Nordic countries is included (<xref ref-type="table" rid="t0002">Table 2</xref>).  In Denmark, vaccine coverage rates for girls born 1993-98 were 86-90% for the first dose of vaccine, similar to measles vaccine coverage rates given at the same age; 76-83% had completed all three doses of the vaccine [<xref ref-type="bibr" rid="cit0012">12</xref>]. In Norway, vaccination for girls born in 1998 was 79% for vaccine initiation and 70% for all three doses [<xref ref-type="bibr" rid="cit0013">13</xref>]. For Sweden, vaccine coverage of girls aged 13-17 until 2011 was 30% (while not in the public program) [<xref ref-type="bibr" rid="cit0014">14</xref>]; a web-based questionnaire in 2012 showed 80-100% initiation of vaccine in more than 80% of schools with inclusion in the public vaccination program [<xref ref-type="bibr" rid="cit0015">15</xref>]. HPV vaccine coverage rates in other European countries are generally lower than Nordic countries: for school based vaccination in the UK and Scotland, coverage rates were 76% [<xref ref-type="bibr" rid="cit0016">16</xref>] and 90% [<xref ref-type="bibr" rid="cit0017">17</xref>] for three doses of vaccine; for Slovenia 49% [<xref ref-type="bibr" rid="cit0018">18</xref>]; and the Netherlands 50% [<xref ref-type="bibr" rid="cit0019">19</xref>].</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label><caption><title>Summary of HPV vaccine programs in the Nordic countries</title></caption>
+<table>
+<thead>
+<tr><th align="left"></th>
+<th align="center">Start Year</th>
+<th align="center">Target Ages in Years</th>
+<th align="center">Administration</th>
+<th align="center">Vaccine</th>
+<th align="center">Cost through public program</th>
+<th align="center">Vaccine register</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left">Denmark</td>
+<td align="char" char=".">R: 2009 C: 2008</td>
+<td align="char" char=".">R: 12 C: 13-15 + 20-28</td>
+<td align="char" char=".">Medical Home</td>
+<td align="char" char=".">Gardasil</td>
+<td align="char" char=".">Free</td>
+<td align="char" char=".">Planned</td>
+</tr>
+<tr><td align="left">Greenland</td>
+<td align="char" char=".">R: 2008 C: 2009</td>
+<td align="char" char=".">R: 12 C: 13-15</td>
+<td align="char" char=".">Mixed</td>
+<td align="char" char=".">Gardasil</td>
+<td align="char" char=".">Free</td>
+<td align="char" char=".">Partly</td>
+</tr>
+<tr><td align="left">Norway</td>
+<td align="char" char=".">R: 2009</td>
+<td align="char" char=".">R: 12</td>
+<td align="char" char=".">School</td>
+<td align="char" char=".">Gardasil</td>
+<td align="char" char=".">Free</td>
+<td align="char" char=".">Yes</td>
+</tr>
+<tr><td align="left">Iceland</td>
+<td align="char" char=".">R, C: 2011-2012</td>
+<td align="char" char=".">R: 12 C: 13</td>
+<td align="char" char=".">School</td>
+<td align="char" char=".">Cervarix</td>
+<td align="char" char=".">Free</td>
+<td align="char" char=".">Yes</td>
+</tr>
+<tr><td align="left">Sweden</td>
+<td align="char" char=".">R: 2011</td>
+<td align="char" char=".">R: 11-12</td>
+<td align="char" char=".">School</td>
+<td align="char" char=".">Gardasil</td>
+<td align="char" char=".">R: Free</td>
+<td align="char" char=".">Yes</td>
+</tr>
+<tr><td align="left">Finland</td>
+<td align="char" char=".">Not decided</td>
+<td align="char" char=".">-</td>
+<td align="char" char=".">-</td>
+<td align="char" char=".">-</td>
+<td align="char" char=".">-</td>
+<td align="char" char=".">-</td>
+</tr></tbody></table>
+<table-wrap-foot>
+<fn id="tfn0002a"><p>R=Routine C=Catch up</p></fn>
+<fn id="tfn0002b"><label>*</label><p>From Sander BB,&#x00A0;Rebolj M,&#x00A0;Valentiner-Branth&#x00A0;P,&#x00A0;Lynge&#x00A0;E. Introduction of human papillomavirus vaccination in Nordic countries. Vaccine.&#x00A0;2012 30:1425-33.</p>
+</fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Vaccine prices varied substantially between the countries and from first to second tenders in each country. Greenland and Sweden obtained vaccines at lower cost than Denmark, as Denmark was the first country to introduce the vaccine.</p>
+<p>In summary, there are numerous lessons learned from HPV vaccine considerations in Nordic countries. In spite of similar culture and health systems, there are marked differences in HPV vaccination strategies, priorities, debate and concerns. Vaccine introduction generally was supported <underline>f</underline>irst in countries with higher CC rates; first introduction in the high-incidence countries of Denmark and Greenland, and still awaiting introduction in the low incidence country of Finland. Both the quadrivalent vaccine (Gardasil) and the bivalent vaccine (Cervarix) have been used, although use of the quadrivalent vaccine is more common. There are varying vaccine coverage rates from satisfactory in Denmark to less satisfactory in Norway. Purchasing prices have varied substantially between countries and year of purchase, with later tenders being markedly cheaper than first tenders. There were differences in public debate over vaccination, with a lively debate in Denmark and Norway and no debate in Greenland and Iceland. Public voices ranged from request for vaccination in Denmark to concern about vaccine safety in Norway. Health professionals were active in the debate, most in favor, although there was some concern by health professionals in Norway.  There are many interested parties including the Danish Cancer Society lobbying for HPV vaccine programs and mass media; in Denmark HPV vaccination became a political issue in the Parliament. Vaccine manufacturers in particular have been highly active in the debate in these settings, lobbying, making public complaints, and filing lawsuits. Public support for HPV vaccination in the Nordic countries include reasons such as protection against cancer, and reduction in social inequality in health with a public program; potential sexual disinhibition from vaccination has been of little concern.    Because of the varied approaches and issues, the experience of Nordic countries may be useful for other jurisdictions considering vaccine implementation.</p>
+</sec>
+</body><back>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="report"><person-group person-group-type="author"><string-name><surname>Breitburd</surname> <given-names>F</given-names></string-name>, <string-name><surname>Kirnbauer</surname> <given-names>R</given-names></string-name>, <string-name><surname>Hubbert</surname> <given-names>NL</given-names></string-name>, <string-name><surname>Nonnenmacher</surname> <given-names>B</given-names></string-name>, <string-name><surname>Trin-Dinh-Desmarquet</surname> <given-names>C</given-names></string-name>, <string-name><surname>Orth</surname> <given-names>G</given-names></string-name>, <string-name><surname>Schiller</surname> <given-names>JT</given-names></string-name>, <string-name><surname>Lowy</surname> <given-names>DR</given-names></string-name></person-group>. <chapter-title>Immunization with Virus like Particles from Cottontail Rabbit Papillomavirus (CRPV) Can Protect against Experimental CRPV Infection J Virology</chapter-title> <year>1995</year>;<volume>69</volume>(<issue>6</issue>):<fpage>3959</fpage>&#x2013;<lpage>63</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><collab>CDC</collab>. <article-title>Human Papillomavirus Associated Cancers&#x2014;United States 2004-2008</article-title>. <source>MMWR</source> <year>2012</year>;<volume>61</volume>(<issue>15</issue>);<fpage>258</fpage>&#x2013;<lpage>261</lpage>. <ext-link ext-link-type="uri" xlink:href="http://http:\\www.cdc.gov/mmwr/preview/mmwrhtml/mm6115a2.htm">http://www.cdc.gov/mmwr/preview/mmwrhtml/mm6115a2.htm</ext-link></mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="other"><collab>GLOBACAN 2008 Estimates</collab>. <comment>Accessed October 29</comment>, <year>2012</year> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.gavialliance.org/support/apply/">http://www.gavialliance.org/support/apply/</ext-link></mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><collab>The FUTURE II Study Group</collab>. <article-title>Quadrivalent vaccine against human papillomavirus to prevent high-grade cervical lesions</article-title>. <source>N Engl J Med</source> <year>2007</year>;<volume>356</volume>(<issue>19</issue>):<fpage>1915</fpage>&#x2013;<lpage>1927</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Paavonen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Naud</surname> <given-names>P</given-names></string-name>, <string-name><surname>Salmeron</surname> <given-names>J</given-names></string-name></person-group>, et al. <article-title>Efficacy of human papillomavirus (HPV)-16/18 AS04-adjuvanted vaccine against cervical infection and precancer caused by oncogenic HPV types (PATRICIA): final analysis of a double-blind, randomised study in young women</article-title>. <source>Lancet</source> <year>2009</year>;<volume>374</volume>:<fpage>301</fpage>&#x2013;<lpage>14</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Giuliano</surname> <given-names>AR</given-names></string-name>, <string-name><surname>Palefsky</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Goldstone</surname> <given-names>S</given-names></string-name>, <string-name><surname>Moreira</surname> <given-names>ED Jr</given-names></string-name></person-group>, et al. <article-title>Efficacy of Quadrivalent HPV Vaccine against HPV infection and disease in males</article-title>. <source>NEJM</source>. <year>2011</year>;<volume>364</volume>:<fpage>401</fpage>&#x2013;<lpage>411</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="other"><collab>WHO HPV vaccine recommendations</collab>. <comment>Accessed 10/12/2012</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.who.int/wer/2009/wer8415.pdf">http://www.who.int/wer/2009/wer8415.pdf</ext-link></mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="other"><collab>GAVI funding for HPV vaccine</collab>. <comment>Acessed October 29, 2012:</comment>  <ext-link ext-link-type="uri" xlink:href="http://http:\\www.gavialliance.org/support/apply/">http://www.gavialliance.org/support/apply/</ext-link></mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><collab>CDC</collab>.  <article-title>Progress Toward Implementation of HPV Vaccination&#x2014;The Americas&#x2014;2006-2010</article-title>. <source>MMWR</source> <year>2011</year>;<volume>60</volume>(<issue>40</issue>):<fpage>1382</fpage>&#x2013;<lpage>1384</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sander</surname> <given-names>BB</given-names></string-name>, <string-name><surname>Rebolj</surname> <given-names>M</given-names></string-name>, <string-name><surname>Valentiner-Branth</surname> <given-names>P</given-names></string-name>, <string-name><surname>Lynge</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Introduction of human papillomavirus vaccination in Nordic countries</article-title>. <source>Vaccine</source>. <year>2012</year>;<volume>30</volume>(<issue>8</issue>):<fpage>1425</fpage>&#x2013;<lpage>33</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Engholm</surname> <given-names>G</given-names></string-name>, <string-name><surname>Ferlay</surname> <given-names>J</given-names></string-name>, <string-name><surname>Christensen</surname> <given-names>N</given-names></string-name>, <string-name><surname>Gjerstorff</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Johannesen</surname> <given-names>TB</given-names></string-name>, <string-name><surname>Klint</surname> <given-names>&#x00E5;</given-names></string-name></person-group>, et al. (<year>2011</year>). <chapter-title>NORDCAN: Cancer incidence, mortality, prevalence and survival in the Nordic Countries, Version 4.0. Association of the Nordic Cancer Registries, Danish Cancer Society</chapter-title>. <comment>Available from:</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.ancr.nu">http://www.ancr.nu</ext-link> [<comment>last accessed 26.08.11</comment>].</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><collab>Statens Serum Institut</collab>. <article-title>HPV vaccination, Coverage 2011</article-title>. <source>EPI-NEWS</source> <year>2012</year>; <comment>22:30 May 2012. Available from:</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.ssi.dk/English/News/EPI-NEWS/2012/No%2022%20-%202012.aspx">http://www.ssi.dk/English/News/EPI-NEWS/2012/No%2022%20-%202012.aspx</ext-link> [<comment>last accessed 12.08.12</comment>].</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="report"><collab>Norwegian Institute of Public Health</collab>. <chapter-title>&#x00E5;rsrapport for HPV-vaksine I barnevaksinasjonsprogrammet 2011 [in Norwegian: Yearly report for HPV vaccination in the childhood vaccination program]</chapter-title>. <year>2012</year>:<fpage>1</fpage>&#x2013;<lpage>4</lpage>. <comment>Available from:</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.fhi.no/dokumenter/7be0dcf494.pdf">http://www.fhi.no/dokumenter/7be0dcf494.pdf</ext-link> [<comment>last accessed 12.08.12</comment>].</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="report"><collab>Smittskyddsinstitutet</collab>. <chapter-title>&#x00F6;vervakning af HPV-vaccination I Sverige [in Swedish: Surveillance of HPV infection in Greenland]</chapter-title>. <year>2012</year>:<fpage>1</fpage>&#x2013;<lpage>34</lpage>. <comment>Available from</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.smittskyddsinstitutet.se/upload/Publikationer/overvakning-av-HPV-vaccination-i-Sverige-2012-15-9.pdf">http://www.smittskyddsinstitutet.se/upload/Publikationer/overvakning-av-HPV-vaccination-i-Sverige-2012-15-9.pdf</ext-link> [<comment>last accessed 12.08.12</comment>].</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="report"><collab>Smittskyddsinstitutet</collab>. <chapter-title>Resultat av en webbaserad enk&#x00E4;tunders&#x00F6;kning avseende HPV-vaccination inom skolh&#x00E4;lsov&#x00E5;rden av flickor f&#x00F6;dda 1999 och 2000 fram till 2012-05-23 [In Swedish: Results of a web based enquiry on HPV vaccination through the school health service to girls born 1999 and 2000 until May 23, 2012]</chapter-title>. <year>2012</year>:<fpage>1</fpage>&#x2013;<lpage>4</lpage>. <comment>Available at</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.smittskyddsinstitutet.se/upload/PDF-filer/sammanstallning_hpvenkat_smi.pdf">http://www.smittskyddsinstitutet.se/upload/PDF-filer/sammanstallning_hpvenkat_smi.pdf</ext-link> [<comment>last accessed 12.08.12</comment>].</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="report"><collab>The Information Services Division. Provisional HPV Immunisation</collab>. <chapter-title>Uptake Statistics Year 3 of the HPV Immunisation Program</chapter-title> (<year>2010/11</year>). <comment>Available from:</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.isdscotland.scot.nhs.uk/Health-Topics/Child-Health/Publications/2011-03-24/110324-HPV-Immunsation-Report.pdf?16874331236">http://www.isdscotland.scot.nhs.uk/Health-Topics/Child-Health/Publications/2011-03-24/110324-HPV-Immunsation-Report.pdf?16874331236</ext-link> [<comment>last accessed 02.09.11</comment>].</mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="report"><collab>Department of Health</collab>. <chapter-title>Annual HPV vaccine coverage in England in</chapter-title> <year>2009/2010</year>. <comment>Available from:</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.dh.gov.uk/prod_consum_dh/groups/dh_digitalassets/documents/digitalasset/dh_123826.pdf">http://www.dh.gov.uk/prod_consum_dh/groups/dh_digitalassets/documents/digitalasset/dh_123826.pdf</ext-link> [<comment>last accessed 02.09.11</comment>].</mixed-citation></ref>
+<ref id="cit0018"><label>18</label><mixed-citation publication-type="other"><collab>Institut za varovanje zdravja Republike Slovenije</collab>. <article-title>Precepljenost (delez cepljenih) deklic 6. razredov OS s 3 odmerki cepiva proti HPV, solsko leto 2009/20010 [Immunization (vaccination coverage) of girls in the 6th grade of elementary school with three doses of the vaccine against HPV, school year 2009/2010]</article-title>. <comment>Available from:</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.ivz.si/Mp.aspx?">http://www.ivz.si/Mp.aspx?</ext-link> ni=201&#x0026;pi=5&#x0026; 5 id=1399&#x0026; 5 PageIndex=0&#x0026; 5 groupId=322&#x0026; 5 news Category=&#x0026; 5 action=ShowNewsFull&#x0026;pl=201-5.0. [<comment>last accessed 08.09.11</comment>.</mixed-citation></ref>
+<ref id="cit0019"><label>19</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rondy</surname> <given-names>M</given-names></string-name>, <string-name><surname>van Lier</surname> <given-names>A</given-names></string-name>, <string-name><surname>van de Kassteele</surname> <given-names>J</given-names></string-name>, <string-name><surname>Rust</surname> <given-names>L</given-names></string-name>, <string-name><surname>de Melker</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Determinants for HPV vaccine uptake in the Netherlands: A multilevel study</article-title>. <source>Vaccine</source> <year>2010</year>;<volume>28</volume>:<fpage>2070</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+</ref-list>
+</back></article>

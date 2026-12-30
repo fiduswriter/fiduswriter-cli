@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5845-14573-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Review article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Unravelling future research: An analysis of emergent literature in Open Innovation</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Calida</surname>
+<given-names initials="B.">Behnido</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hester</surname>
+<given-names initials="P.">Patrick</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>All with the National Centers for System of Systems Engineering/Department of Systems Engineering and Engineering Management, Old Dominion University, Norfolk, Virginia, USA 23529 <email>bcalida@odu.edu</email></aff>
+<aff id="aff0002"><sup>2</sup>All with the National Centers for System of Systems Engineering/Department of Systems Engineering and Engineering Management, Old Dominion University, Norfolk, Virginia, USA 23529 <email>pthester@odu.edu</email></aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2010-07-30"><day>30</day><month>07</month><year>2010</year></date>
+<date date-type="rev-recd" iso-8601-date="2010-10-25"><day>25</day><month>10</month><year>2010</year></date>
+<date date-type="accepted" iso-8601-date="2010-11-18"><day>18</day><month>11</month><year>2010</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<p>Breakthrough discoveries and productive collaborations are crucially important for successful open innovation, fuelling rapid generation of scientific knowledge, making synthesis and analysis of this information difficult. Improved methods for identifying research gaps and emergent conceptual themes across open innovation research are necessary. The purposes of the study are i) to present a novel methodological approach which utilizes centering resonance analysis (CRA) as its core text clustering engine to establish relationships and thematic patterns among diverse scientific literature pertaining to open innovation; ii) to demonstrate this methodology in an open innovation context; iii) to validate this approach; and iv) to discuss the extensibility of the provided methodology to other contexts. Results show that thematic threads are consistent with recognized innovation research work, as well as highlight new threads that may be crucial in shaping future research perspectives. The authors believe that much can be gained from the proposed approach and from the use of computer-based tools to aid in the rapid development of the field of open innovation and its integration to wider-focused research on innovation.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>open innovation</kwd>
+<kwd>clustering analysis</kwd>
+<kwd>literature review</kwd>
+<kwd>future research</kwd>
+</kwd-group>
+<counts>
+<fig-count count="2"/>
+<table-count count="3"/>
+<ref-count count="17"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The maturation of relevant open innovation themes is expected to benefit the shaping of the future and emerging direction of R&#x0026;D enterprises (Enkel et al., 2009). This poses a significant challenge as there may be disparate sources of knowledge relevant to the open innovation field. The main contention of this paper is to draw out meaningful themes utilizing an integrated methodology to help capture thematic patterns from a highly dynamic topical domain. This is to acknowledge that the research as well as the practice domains of open innovation and the associated areas like entrepreneurship, among others, is expected to actively advance and continually evolve. Chesbrough (<xref ref-type="bibr" rid="cit0004">2003</xref>) outlined several reasons behind the decreased reliance on the closed innovation paradigm and the movement towards open innovation. First, the mobility and availability of a highly educated and skilled workforce has increased exponentially in recent decades. To that end, significant knowledge resides externally to large research enterprises. Further, when individuals transition between organizations, their inherent knowledge transfers with them, thereby necessitating intra-enterprise communication. Second, increased venture capital availability translates into enterprises, both large and small, having capital to perform cutting edge R&#x0026;D. Gone is the time when only large R&#x0026;D enterprises were able to accomplish significant R&#x0026;D breakthroughs. Further, greater availability of funding means a shortened development window for many R&#x0026;D enterprises, thereby increasing competition between organizations with an eye on maintaining a leading edge research advantage. Finally, the entire supply chain involved in an R&#x0026;D enterprise has become increasingly important to maximize collective innovation capability, a paradigm shift which naturally encourages open innovation between an R&#x0026;D enterprise and other members of its supply chain.</p>
+<p>In the wake of a movement towards open innovation, contemporary R&#x0026;D enterprises have undergone significant changes in recent years. First, a paradigm shift has occurred at the science research policy levels (Kwa, <xref ref-type="bibr" rid="cit0013">2006</xref>; Waterton, <xref ref-type="bibr" rid="cit0017">2007</xref>), resulting in reforms that have increased collaboration between scientists and promoted research of an interdisciplinary nature, thereby implicitly encouraging open innovation. This paradigm shift has created a movement towards Mode-2 science, as described by Gibbons et al. (<xref ref-type="bibr" rid="cit0011">1994</xref>), away from traditional knowledge production. Typically, the contrast is on the scale of doing research where normal research (Mode 1) are within the confines of a single discipline while post-normal research (Mode-2) are becoming more interdisciplinary in nature (Ibid, p. 9). These changes take place at a time when research organizations are evolving from the traditional structure. The second significant change is the development of technologies that allow for enhanced data and technology sharing computational and organizational resource mechanisms, seamlessly integrated into the daily lives of R&#x0026;D scientists&#x2019; operating both inter- and intra-enterprise (Committee Facilitating Interdisciplinary Research, <xref ref-type="bibr" rid="cit0005">2004</xref>, pp. 182-184; Graversen, Schmidt, &#x0026; Langberg, <xref ref-type="bibr" rid="cit0012">2005</xref>; Abramo, D&#x2019;Angelo, &#x0026; Caprasecca, <xref ref-type="bibr" rid="cit0001">2009</xref>). Further, the ever-increasing need for instant results has accelerated the pace of R&#x0026;D, resulting in a need for scientists to discover new and novel methods for knowledge discovery and development.</p>
+<p>Another realization that pushes further our argument is the observed cognitive limitations that persist in workplaces (Sparrow, <xref ref-type="bibr" rid="cit0016">1999</xref>). Even the most well-versed and proficient manager or scientist has practical cognitive constraints which limit the ability to read, synthesize and understand relevant scientific discoveries and potentially related research. The aforementioned cognitive capabilities, while impressive, lag behind the staggering pace at which new information is produced. Further, the organization, as a collective, assimilates this information at a pace unlikely to be matched by an individual. This rapid accumulation of knowledge, driven by the need for an organization to remain at the forefront of its discipline in order to retain its competitive advantage further exacerbates the problem. Through the context of open innovation and discovery, surely there must be an answer to the problem of knowledge accumulation and synthesis. What potential approaches might be utilized to determine potential leverage points across diverse research endeavors both inter- and intra-enterprise? How can the identification of these leverage points be validated within the research context in which they reside? Most importantly to the organization, how will the identification of these leverage points help an organization to enhance its competitive edge in the increasingly global R&#x0026;D market?</p>
+<p>This study presents one such approach that will assist in highlighting potential interrelationships between groups of functionally independent research, specifically in the context of open innovation research. The main hypothesis of this study is that there are cogent open innovation themes that are otherwise undetected and, further, can possibly be exposed and made explicit. To support the evaluation of this hypothesis, the objectives of this study are i) to present an integrated framework for conceptual data mining to be used in exploring commonalities and identifying clusters in divergent sets of textual data; ii) to demonstrate this methodology in an open innovation context; iii) to validate this approach; and iv) to discuss the extensibility of the provided methodology in other contexts. To this end, the study is divided into the following sections. The study first reviews relevant research pertaining to data mining and textual analysis that combine centering resonance analysis, a new linguistic computational algorithm developed by Corman et al. (<xref ref-type="bibr" rid="cit0006">2002</xref>), and more traditional quantitative clustering analysis techniques. A generalizable methodology is then developed, which can be applied to several areas of the research process. This study specifically focuses on the analysis of open innovation literature and the utility generated by the proposed approach. The results of the study are then validated using an expert-driven validation approach. Finally, the study concludes with a discussion of the implications of the proposed methodology on open innovation and where this approach may be utilized in other phases of the research process.</p>
+</sec>
+<sec id="s0002">
+<title>Theoretical Background</title>
+<p>This section will consider, in turn, a discussion of data intelligence prospects for improved open innovation, a brief overview of content analysis methods, and, finally, some foundational background on the application of <italic>centering resonance analysis</italic> to textual data, in order to provide a theoretical foundation for the framework proposed in this study.</p>
+<sec id="s0003">
+<title>Better intelligence prospects for open innovation</title>
+<p>Technological advances and advanced computing algorithms have helped to decrease the reliance on the task of hypothesis formation historically prescribed to human investigators. Conceptually, the concept of utilizing computational approaches to perform a literature analysis has been proven to be both useful and novel (Bray, <xref ref-type="bibr" rid="cit0002">2001</xref>). The primary hindrance to employing a computational approach to literature analysis has been the lack of comprehension on the part of computers to understand the intricacies of the implications, linkages and relevance of literature both within a document and across documents. Initially, however, the question of what this development may mean in the area of open innovation should be addressed.</p>
+<p>There are several reasons as to why improved intelligence and analysis can be useful in aiding organizations in employing an open innovation model for R&#x0026;D. A systematic approach to drawing linkages between seemingly disparate research will aid researchers whose aforementioned cognitive limitations prevent them from assimilating the entirety of literature available. Further, a repeatable approach will help to demystify the traditionally closely guarded process of knowledge discovery and synthesis, thereby implicitly encouraging open innovation between enterprises willing and able to share their findings and discoveries in the interest of mutual benefit. Once a systematic approach has been developed, many other applications can be explored, including: i) identifying linkages between research projects and programs within an R&#x0026;D enterprise, ii) identifying possible linkages between R&#x0026;D enterprises, thereby presenting opportunities for knowledge sharing in the spirit of open innovation, and iii) improving business intelligence within an enterprise, helping an organization to maximize its R&#x0026;D potential by identifying strengths, weaknesses, opportunities, and challenges.</p>
+</sec>
+<sec id="s0004">
+<title>Overview of related content analysis methods</title>
+<p>Content analysis, described by Krippendorff (<xref ref-type="bibr" rid="cit0014">2004</xref>, p. 18) as &#x201C;a research technique for making replicable and valid inferences from texts (or other meaningful matter) to the contexts of their use&#x201D;, has several advantages, chiefly, its objectivity. Management research, which has a strong grounding in values and attitudes, and has social science derivatives, must employ repeat methodologies which avoid subjective biases (Duriau, Reger &#x0026; Pfarrer, <xref ref-type="bibr" rid="cit0008">2007</xref>). Additionally, content analysis can be performed utilizing unstructured input data, a feature which is very useful given the diverse nature of scientific input likely to be employed in a given literature review process.</p>
+<p>There are four main approaches to content analysis, as outlined by Neuendorff (<xref ref-type="bibr" rid="cit0015">2002</xref>): descriptive, inferential, psychometric, and predictive. The first two, as stressed by Neuendorff, are not empirically founded; descriptive approaches limit conclusions to that which is under study, while inferential content analysis is subject to bias and therefore, less scientifically rigorous and desirable. Psychometric content analysis, extends &#x201C;beyond simple inference in that the measures are validated against external standards&#x201D; (Ibid, p. 54), is increasing in popularity, while predictive content analysis is used to forecast particular outcomes for the analyzed material.</p>
+<p>While there is recognition as to the approaches of content analysis in use today, there is debate as to whether or not this tool is a qualitative or quantitative tool (see Ibid, p. 87). Duriau et al. (2007) see content analysis as existing at the intersection of the quantitative and qualitative realms. For the purposes of this analysis, the initial software-based data analysis and collection is taken to be quantitative analysis, whereas the latter stages of subjective data interpretation are taken to be qualitative and envisioned as inputs to a decision support system.</p>
+<p>Centering resonance analysis (CRA) is a recent and relatively sophisticated type of content analysis methodology. It goes beyond simple content analysis by identifying the most crucial words in a text document and linking these words in a network. These linkages help to organize the words holistically by looking at the influences of these words in the larger document based on the word location within the document (Corman, Kuhn, McPhee and Dooley, <xref ref-type="bibr" rid="cit0007">2002</xref>). With each specific linkage identified, useful meaning can be designated where the CRA technique benefits from foundational linguistics and network theories to posit accurate representation of the textual concept. Unlike other content text analysis methodologies that rely on frequency counts of words or phrases, CRA considers a word to have more influence within a text, depicting the prominence of its relationship to other words, if it links other words together in the network text and assists in assembling meaningful groups of text. For these reasons, CRA appears to be the most appropriate method for text analysis.</p>
+<p>CRA is a three step process, consisting of selection, linking, and indexing. First, selection categorizes text in terms of patterns connecting them. Compilation of these words and their underlying connections across all utterances in the text yields a CRA network depiction of the text. Next, the linking step converts word sequences into networks of relationships between words. An article found as a result of a scientific literature review containing is analyzed with CRA grouping the words into noun phrases and combining these phrases to form utterances. Accumulating links over a set of utterances comprising a text (or series of texts that are the result of a literature review) yields a symmetric, valued, undirected network whose nodes represent the center-related words. Finally, indexing analyzes the network to determine relative node (word) influence.</p>
+<p>CRA results can be interpreted in a number of different ways. These may include: i) investigation of a particular author in a field to determine how the author&#x2019;s works are related to other existing research; ii) identification of clusters of research to determine the underlying themes of a particular field about which you little or no knowledge, perhaps in an effort to speak the language of a particular field or familiarize yourself with the important literature; iii) examining a seminal study in a field in order to determine how other research in the field relates and has furthered this early work, iv) comparing and contrasting existing research in an effort to gain insight; v) observation of gaps in research, thereby identifying opportunities for future innovation, vi) assessment of the prevalence of a particular method or theme in research; and vii) understanding existing research to leverage findings to enhance efficacy of new research initiatives within an enterprise.</p>
+</sec>
+</sec>
+<sec id="s0005">
+<title>Methodology</title>
+<sec id="s0006">
+<title>Overview of the method</title>
+<p>Following the work presented in Calida and Hester (<xref ref-type="bibr" rid="cit0003">2010</xref>), the methodology is shown in <xref ref-type="fig" rid="f0001">Fig. 1</xref> which features a three-stage study approach using CRA cluster analysis as an integrated aspect of a typical literature review research process.</p>
+<fig id="f0001">
+<label>Figure 1</label>
+<caption><title>Simplified 3-stage method overview</title></caption>
+<graphic xlink:href="5845-14573-1-LE_F0001.jpg"/>
+</fig>
+<p>Stage 1 consists of data generation and pre-processing. A literature review process is typically undertaken by performing a search in a library database using research relevant keywords, thereby identifying a set of potentially relevant articles. A digital copy of the full text of each article is then retrieved, excluding those that are simply a book review or editorial and thus, irrelevant. This pool of articles is considered the text for the literature review process. All baseline articles must then be converted to ASCII text files. This pre-formats the articles in order to enable the next step in the clustering process. One of the purposes of this research is to demonstrate the methodology within the context of open innovation. Targeting this open innovation context, Stage 1 proceeds with data generation and pre-processing of scholarly research text data that is focused on recent developments in the open innovation topical domain. The articles that were used for the literature search were focused on journal titles that are considered at the research landscape forefront, and which highlight strategic growth, long-range planning, entrepreneurship, and e-learning technology dimensions. Specifically, the journals that were searched included <italic>R&#x0026;D Management</italic>, <italic>Forecasting</italic>, <italic>Technology Analysis and Strategic Management</italic> journals.</p>
+<p>In stage 2, each ASCII text file is subjected to cluster analysis. Cluster text analysis is performed using two parallel modes, one being through the use of computer software, and the other utilizing experts. Articles are automatically processed using computer software in a textual analysis program. The automated clustering analysis was performed using Crawdad, an analytical software tool developed specifically to conduct CRA. Using the software, a network map of the words for each article is generated and then assigned influence values ranging from [0,1]. An influence score of 0.01 is considered significant, while a score above 0.05 is considered very significant (Corman and Dooley, 2006). The software-based clustering process features thematic analysis using an integrated exploratory factor analysis (EFA) step. The different themes that emerged consisted of distinctly coherent sets of words that were quantitatively processed within the EFA step that included a built-in principal component analysis with varimax rotation. These meaningful sets of words were used as a starting point to develop a descriptive cluster name, useful in coding a specific emergent theme. Individual words have an influence value within each identified thematic cluster. To better compare the influence values for each theme, the influence values for each word were summed by theme, given a clustering resonance value, and then grouped by its journal title source. Beyond the level of 0.01 where a value has significance, the software produces relative values that eventually will be used as a basis of comparison for this specific literature review study.</p>
+<p>In order to ensure experimental control and subsequent validation, experts manually cluster articles from the baseline set using his/her subjective judgement to identify common thematic elements present in the articles. Comparison of the two approaches is undertaken in Stage 3. Validation should typically be compared with an expert-based study of similar information. The themes that were extracted from the literature using CRA can be compared to the themes (and their descriptions) which were summarized in a recent work by Fredberg et al. (2008). The baseline work cited featured a comprehensive literature review of open innovation and mentioned the following open innovation themes in literature namely as follows:</p>
+<list list-type="bullet">
+<list-item><p>The notion of open innovation</p></list-item>
+<list-item><p>Business models</p></list-item>
+<list-item><p>Organizational design and boundaries of the firm</p></list-item>
+<list-item><p>Leadership and culture</p></list-item>
+<list-item><p>Tools and technologies</p></list-item>
+<list-item><p>IP, patenting and appropriation</p></list-item>
+<list-item><p>Industrial dynamics and manufacturing</p></list-item>
+</list>
+<p>Using a &#x201C;Finder&#x201D; built-in function in the text analysis software, a similar CRA map was generated for the above listed themes and their associated descriptions. The &#x201C;Finder&#x201D; command treats each one of the above generated CRA networks as a full-text query and ranks other CRA networks produced in the previous cluster analysis for closeness to that query, enabling the user to perform a full text search. Finder produces an output window showing the files most resonant with the query, ranked from highest to lowest.</p>
+</sec>
+<sec id="s0007">
+<title>Requirement Considerations for Data Preconditioning and Cluster Analysis Procedure</title>
+<p>Word resonance is important to consider when analyzing CRA network structures. It provides a general measure of the mutual relevance of two texts. The more frequently two texts use the same words, especially in similarly influential positions, the higher the underlying resonance of those words and thus, the more prominent are those words in the underlying text&#x2019;s structure and message. Computer software helps to make this process repeatable and objective, as individual biases influence the reliability and repeatability of the process.</p>
+<p>CRA analyzes the raw information present in text, determining how literature sources are interrelated and grouping them into clusters based on topical similarities. All assessment of relationships between literature sources are not predetermined by the user or the software, thereby ensuring that the software mimics the natural process undertaken by researchers, scientists and program managers in subjectively identifying relationships between multiple sources of information. Relationships may exist based on the analyst&#x2019;s perspective or experience, the underlying method in the work, historical context of the work, results, or language used.</p>
+<p>The resulting textual network clustering establishes conceptual linkages between different literature sources using textual frequency, location and relevance within the text. Clustering results may be verified and validated by comparing the two modes of clustering undertaken in Stage 2. Clustering results may be compared in terms of the themes identified and membership of the themes. Validation should be undertaken to compare the results both across experts and between the experts and the software. It should be noted that, once the method has been validated for a significant number of literature reviews, the expert-intensive steps can be removed from the proposed process. This enables the advantages described earlier in the study to be fully realized, namely, the analysis and synthesis of large amounts of information, unable to be analyzed by a human-only system.</p>
+</sec>
+</sec>
+<sec id="s0008">
+<title>Results and Discussion</title>
+<sec id="s0009">
+<title>Stage 1: Pre-clustering Step</title>
+<p>The search, using open innovation as the input search query and limited to all content published from 2009 to July 2010, yielded 94 articles. The complete reference list of the source samples used is listed in Appendix 1. From these articles, 91 literature articles remained after discarding 3 articles that were editorial in nature. The breakdown of each article used in this literature review is shown in <xref ref-type="table" rid="t0001">Table 1</xref>. The contents of each identified article are then converted to an ASCII text file, digitally stored in a specified file folder. The converted files are then subjected to clustering analysis in Stage 2.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Summary of Stage 1: Data generation and pre-processing</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Journal Title</th>
+<th align="center">Article Count</th>
+<th align="center">Search input query:</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Technology Analysis and Strategic Management</td>
+<td align="char" char=".">47</td>
+<td align="left">(&#x2018;open&#x2019; AND &#x2018;innovation&#x2019;; Inclusive years: 2009-July 2010)</td>
+</tr>
+<tr>
+<td align="left">Foresight</td>
+<td align="char" char=".">14</td>
+</tr>
+<tr>
+<td align="left">R&#x0026;D Management</td>
+<td align="char" char=".">30</td>
+</tr>
+<tr>
+<td align="left">Article Pool Total</td>
+<td align="char" char=".">91</td>
+<td align="left">&#160;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0010">
+<title>Stage 2: Clustering step and theme development</title>
+<p>As an example, one of the network maps for one of the eventual themes identified and its most influential words are shown <xref ref-type="fig" rid="f0002">Figure 2</xref> (only very significant words are shown). Corresponding network maps for each of the themes identified were generated and analyzed in the same way. The settings in the software were configured to identify the 250 most influential words that commonly appeared in at least two or more of the articles in the literature pool. The goal was to detect which words appear to be the most important words across the specified literature. These influential words will be utilized in the later analysis when thematic factors are formulated.</p>
+<fig id="f0002">
+<label>Figure 2</label>
+<caption><title>Example CRA network map and word-influence value table</title></caption>
+<graphic xlink:href="5845-14573-1-LE_F0002.jpg"/>
+</fig>
+<p>Each of the emergent themes and their corresponding resonance values are shown in <xref ref-type="table" rid="t0002">Table 2</xref>. Note that all the combined influence values (or resonance) per thematic cluster show values more than 0.01, indicating that the suggested clustering solution is significant. Noteworthy is the observation that the clusters with the largest within-cluster resonance are authored by the same set of authors and appearing in a single journal. Understandably, there is matching resonance between words having higher influence values since specific authors use specific texts or groups of texts under a specific and consistent meaningful context in each instance. The rest of the thematic clusters, however, despite having a smaller within-cluster resonance value, are distributed across different authors and between at least two different journal titles. It is interesting to highlight that despite heterogeneity in authorship and publication source, each of the identified articles demonstrates how widespread and diverse the notion, application and ideas related to open innovation have become.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Ten emergent thematic clusters in recent open innovation literature</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">CLUSTER DESCRIPTION (NUMBER)</th>
+<th align="left">Reference Article (by Author name, Year)</th>
+<th align="left">WITHIN-CLUSTER RESONANCE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Directionality of open innovation technology transactions (1)</td>
+<td align="left">Lichtenhaler and Ernst, 2009; Lichtenhaler, 2009</td>
+<td align="char" char=".">0.3200</td>
+</tr>
+<tr>
+<td align="left">Notional trends in open innovation research (2)</td>
+<td align="left">Enkel, Gassman and Chesbrough, <xref ref-type="bibr" rid="cit0009">2009</xref>; Enkel and Gassman, 2010; Gassman, Enkel and Chesbrough, 2010</td>
+<td align="char" char=".">0.2121</td>
+</tr>
+<tr>
+<td align="left">Role of tools and technologies in open innovation (3)</td>
+<td align="left">Richardson, 2009a; Richardson, 2009b</td>
+<td align="char" char=".">0.1632</td>
+</tr>
+<tr>
+<td align="left">State of Play in the Futures Field (SoPiFF) project: Metascanning methodology (4)</td>
+<td align="left">May, 2009; Slaughter and Riedy, 2009; Slaughter, 2009</td>
+<td align="char" char=".">0.1423</td>
+</tr>
+<tr>
+<td align="left">Knowledge and technology transfer Indicators: Issues and Considerations (5)</td>
+<td align="left">Chatenier et al., 2010; Barbolla and Corredera, 2009; Bosch-Sijtsema and Postma, 2010; Bounken and Winkler, 2010; Glod, Duprel and Keenan, 2009; Quintas et al., 2009; Tijssen, 2009</td>
+<td align="char" char=".">0.0578</td>
+</tr>
+<tr>
+<td align="left">Empirical accounts of futures and foresight planning in firms, businesses, and industries (6)</td>
+<td align="left">Forge et al., 2009; Bows et al., 2009; Cozzens et al., 2010, Elliot, 2009; Havas, 2009; Jenssen, 2009; Jorgensen and Jorgensen, 2009; Kim and Wilemon, 2009; Konnola et al., 2009; Lawrence, 2009; Misuraca, 2009; Salo et al., 2009; Vecchiato and Roveda, 2010</td>
+<td align="char" char=".">0.0442</td>
+</tr>
+<tr>
+<td align="left">Institutional and societal theories, frameworks and models of open innovation (7)</td>
+<td align="left">Allarakhia et al., 2010; Papenhausen, 2009; Grimaldi, 2009; Harty, 2010; Knie and Hard, 2010; Knockaert et al., 2010; Nahuis, 2009; Savory, 2009</td>
+<td align="char" char=".">0.0416</td>
+</tr>
+<tr>
+<td align="left">Enhancing technology-based competitive advantage in multi-national industries through open innovation (8)</td>
+<td align="left">Ebner et al., 2009; Ili et al., 2010; Lamastra, 2009, Rohrbeck et al., 2009; Rohrbeck, 2010; Sieg et al., 2010; Stuermer et al., 2010; Bradfield and El-sayed, 2009; Hemphill, 2010; Pantzar and Shove, 2010; Rohrbeck et al., 2010</td>
+<td align="char" char=".">0.0410</td>
+</tr>
+<tr>
+<td align="left">Inter-organizational knowledge flows, collaboration and organizational learning networks (9)</td>
+<td align="left">Asakawa et al., 2010; Aylen, 2010; Chiang and Hung, 2010; Chiaroni et al., 2010; Haussler, 2010; Holmes and Smart, 2009; Keupp and Gassman, 2009; Neyer et al., 2009; Sofka and Grimpe, 2010; Wincent et al., 2010; Lee et al., 2010; Paananen, 2009; Siedlok et al., 2010</td>
+<td align="char" char=".">0.0409</td>
+</tr>
+<tr>
+<td align="left">Conceptual challenges and applicability of emergent open innovation mechanisms and tools: Outsourcing, technology roadmapping, weak signal analysis (10)</td>
+<td align="left">Fichter, 2009; Hughes and Wareham, 2010; Leung, 2010; Mueller-Seitz and Reger, 2009; Raasch et al., 2009; Schiele, 2010; Anthony, 2009; Daim et al., 2009; Dasgupta and Sanyal, 2009; Karlsen et al., 2010; Piirainen and Lindqvist, 2010; Rosel, 2010; Thal and Heuck, 2009; Duin and Hartigh, 2009; Ekins and Hughes, 2009; Gerdsri et al., 2010; Glassey,, 2009; Hanna and Daim, 2009; Heiskansen et al., 2010; Ho and Chen, 2009; Maquira-Marin et al., 2009; March-Chorda et al., 2009; McIvor et al., 2010; Reiner et al., 2009; Rossel, 2009; Thal and Bedingfield, 2010; Treyer, 2009; Weber et al., 2009; Yoon, 2010</td>
+<td align="char" char=".">0.0282</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>As shown in <xref ref-type="table" rid="t0002">Table 2</xref>, the different emergent themes identified from a narrowed down pool of recent open innovation articles may be clustered according to the following themes:</p>
+<list list-type="bullet">
+<list-item><p>Directionality of open innovation technology transactions</p></list-item>
+<list-item><p>Notional trends in open innovation research</p></list-item>
+<list-item><p>Role of Tools and technologies in open innovation</p></list-item>
+<list-item><p>State of Play in the Futures Field (SoPiFF) project: Metascanning methodology</p></list-item>
+<list-item><p>Knowledge and technology transfer Indicators: Issues and Considerations</p></list-item>
+<list-item><p>Empirical accounts of futures and foresight planning in firms, businesses, and industries</p></list-item>
+<list-item><p>Institutional and societal theories, frameworks and models of open innovation</p></list-item>
+<list-item><p>Enhancing technology-based competitive advantage through open innovation</p></list-item>
+<list-item><p>Inter-organizational knowledge flows, collaboration and organizational learning networks</p></list-item>
+<list-item><p>Conceptual challenges and applicability of emergent open innovation mechanisms and tools: Outsourcing, technology roadmapping, weak signal analysis</p></list-item>
+</list>
+</sec>
+<sec id="s0011">
+<title>Stage 3: Validation</title>
+<p>To analyze the validity of each suggested thematic cluster, the key themes identified in the baseline literature is analyzed with the ones produced using the methodology in this study. <xref ref-type="table" rid="t0003">Table 3</xref> presents the themes identified here in contrast with the corresponding theme from Fredberg et al. (<xref ref-type="bibr" rid="cit0010">2008</xref>) that is most resonant with each, and their resonance value. These thematic comparisons can be grouped according to the following cases:</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Comparison of present themes to reference (Fredberg et al., 2008)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Themes presented in this study</th>
+<th align="left">Highest resonance reference theme</th>
+<th align="left">Resonance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Directionality of open innovation technology transactions (1)</td>
+<td align="left">Industrial dynamics and manufacturing</td>
+<td align="char" char=".">0.0235</td>
+</tr>
+<tr>
+<td align="left">Notional trends in open innovation research (2)</td>
+<td align="left">The notion of open innovation</td>
+<td align="char" char=".">0.0185</td>
+</tr>
+<tr>
+<td align="left">Role of tools and technologies in open innovation (3)</td>
+<td align="left">Tools and technologies</td>
+<td align="char" char=".">0.0644</td>
+</tr>
+<tr>
+<td align="left">State of Play in the Futures Field (SoPiFF) project: Metascanning methodology (4)</td>
+<td align="left">Leadership and culture</td>
+<td align="char" char=".">0.0239</td>
+</tr>
+<tr>
+<td align="left">Knowledge and technology transfer Indicators: Issues and Considerations (5)</td>
+<td align="left">Tools and technologies</td>
+<td align="char" char=".">0.0129</td>
+</tr>
+<tr>
+<td align="left">Empirical accounts of futures and foresight planning in firms, businesses, and industries (6)</td>
+<td align="left">The notion of open innovation</td>
+<td align="char" char=".">0.0362</td>
+</tr>
+<tr>
+<td align="left">Institutional and societal theories, frameworks and models of open innovation (7)</td>
+<td align="left">Business models</td>
+<td align="char" char=".">0.0004</td>
+</tr>
+<tr>
+<td align="left">Enhancing technology-based competitive advantage in multi-national industries through open innovation (8)</td>
+<td align="left">Industrial dynamics and manufacturing</td>
+<td align="char" char=".">0.0359</td>
+</tr>
+<tr>
+<td align="left">Inter-organizational knowledge flows, collaboration and organizational learning networks (9)</td>
+<td align="left">Organizational design and boundaries of the firm</td>
+<td align="char" char=".">0.0276</td>
+</tr>
+<tr>
+<td align="left">Conceptual challenges and applicability of emergent open innovation mechanisms and tools: Outsourcing, technology roadmapping, weak signal analysis (10)</td>
+<td align="left">Business models</td>
+<td align="char" char=".">0.0363</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<list list-type="bullet">
+<list-item><p>Case 1 - A high resonance value (>0.05) implies a some strong coherence in thematic meanings between two clusters;</p></list-item>
+<list-item><p>Case 2 &#x2013; A resonance value of between 0.01 and 0.05 indicates a significant coherence in thematic meanings between two clusters;</p></list-item>
+<list-item><p>Case 3 - Clusters may not match significantly with another cluster (no resonance value above 0.01).</p></list-item>
+</list>
+<p>An example of Case 1 is the strong resonance between Cluster 3 and the &#x201C;Tools and technologies&#x201D; cluster identified by Fredberg et al. (2008). In this instance, the specific clusters share a thematic similarity, indicating a strong alignment in their over-all discourse and meaning. This indicates, given that the focus of this study&#x2019;s literature review is on more recent literature, that the theme of tools and technologies is still a relevant area of literature with respect to open innovation. An example of Case 2 is indicated by the resonance indicating a significant coherence between Cluster 4 and the &#x201C;Leadership and culture&#x201D; cluster in the reference study. This indicates that there is likely similarity between the two themes, and their associated literature sources. Case 3 is indicated by Cluster 7, which only has a very weak resonance (0.0004) with the &#x201C;Business models&#x201D; case. This may be interpreted as a new application area, hence research is still too narrow and focused and older literature has little commonality with this emerging field. Note that in four instances, themes identified in this the reference study matched significantly with two themes presented in this study (e.g. &#x201C;Industrial dynamics and manufacturing&#x201D; had a significant resonance with Clusters 1 and 8). This may indicate a thematic overlap in the themes presented in this study. Additionally, the &#x201C;IP, patenting and appropriation&#x201D; cluster from the reference literature did not resonate with any of the newly identified clusters. This may be due to a paucity of studies on prevailing conceptual research threads, indicating a departure from this area as a possibly emergent and crucial theme in the continually evolving open innovation literature. Overall, the comparisons cited above show many strong linkages between the baseline conducted by acknowledged experts in the field and the CRA-driven literature review performed in this study. This is suggests that the integrated methodology developed in this study, employing the described CRA-based technique, is valid and useful for literature-based analysis in the context of open innovation.</p>
+</sec>
+</sec>
+<sec id="s0012">
+<title>Conclusions</title>
+<p>At the rate that new knowledge is produced, corresponding scientific literature is created at a staggering pace. The analysis and synthesis of this information can be aided by using an integrated literature review methodology featuring centering resonance analysis (CRA) as its core text clustering engine. Resultant research themes were compared with a review of open innovation literature performed by Fredberg et al. in 2008. While the usefulness of new clustering techniques such as CRA extends beyond what was presented in this paper, one of the contributions and the main focus of this work is to draw out clear emergent research streams (i.e. such as the case of open innovation as a distinct, yet widely speculated new paradigm) that will most likely redefine the future research perspectives on open innovation and entrepreneurship research. Though tangential, another unique contribution, in any case, is the demonstration of how the methodology/technique was able to identify meaningful similar/related themes on disparately different sources of innovation and entrepreneurship literature. As open innovation is still an emerging field, new literature can be compared with the literature themes proposed by Fredberg et al. (or those presented in this study) to determine commonalities with existing thematic constructs. Further, in the event that little resonance is discovered with existing literature themes, the methodology assists in identifying novel research that represents a departure from existing thematic concentrations of open innovation. Lastly, any prospective concurrence of the results was validated against literature reviews and analyses undertaken by experts. While thorough validation remains to be undertaken, the authors believe much can gained from the use of computer-based tools to aid in the rapid development of the field of open innovation and its integration to wider-focused research on innovation.</p>
+</sec>
+</body>
+<back>
+<sec id="a0001">
+<label>Appendix 1</label>
+<title>Complete list of articles used in the literature review (grouped by journal source titles)</title>
+<sec id="a0002">
+<title>R&#x0026;D Management Journal</title>
+<p>Allarakhia, M., Kilgour, D. M., &#x0026; Fuller, J. D. (2010). Modelling the incentive to participate in open source biopharmaceutical innovation. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(1), 50-66.</p>
+<p>Asakawa, K., Nakamura, H., &#x0026; Sawada, N. (2010). Firms&#x2019; open innovation policies, laboratories&#x2019; external collaborations, and laboratories&#x2019; R&#x0026;D performance. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(2), 109-123.</p>
+<p>Aylen, J. (2010). Open versus closed innovation: development of the wide strip mill for steel in the United States during the 1920s. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(1), 67-80.</p>
+<p>Chatenier, E. D., Verstegen, J. A. A. M., Biemans, H. J. A., Mulder, M., &#x0026; Omta, O. S. W. F. (2010). Identification of competencies for professionals in open innovation teams. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(3), 271-280.</p>
+<p>Chiang, Y., &#x0026; Hung, K. (2010). Exploring open search strategies and perceived innovation performance from the perspective of inter-organizational knowledge flows. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(3), 292-299.</p>
+<p>Chiaroni, D., Chiesa, V., &#x0026; Frattini, F. (2010). Unravelling the process from Closed to Open Innovation: evidence from mature, asset-intensive industries. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(3), 222-245.</p>
+<p>Ebner, W., Leimeister, J. M., &#x0026; Krcmar, H. (2009). Community engineering for innovations: the ideas competition as a method to nurture a virtual community for innovations. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(4), 342-356.</p>
+<p>Enkel, E., &#x0026; Gassmann, O. (2010). Creative imitation: exploring the case of cross-industry innovation. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(3), 256-270.</p>
+<p>Enkel, E., Gassmann, O., &#x0026; Chesbrough, H. (2009). Open R&#x0026;D and open innovation: exploring the phenomenon. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(4), 311-316.</p>
+<p>Fichter, K. (2009). Innovation communities: the role of networks of promotors in Open Innovation. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(4), 357-371.</p>
+<p>Gassmann, O., Enkel, E., &#x0026; Chesbrough, H. (2010). The future of open innovation. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(3), 213-221.</p>
+<p>Holmes, S., &#x0026; Smart, P. (2009). Exploring open innovation practice in firm-nonprofit engagements: a corporate social responsibility perspective. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(4), 394-409.</p>
+<p>Hughes, B., &#x0026; Wareham, J. (2010). Knowledge arbitrage in global pharma: a synthetic view of absorptive capacity and open innovation. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(3), 324-343.</p>
+<p>H&#x00E4;ussler, C. (2010). The economics of knowledge regulation: an empirical analysis of knowledge flows. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(3), 300-309.</p>
+<p>Ili, S., Albers, A., &#x0026; Miller, S. (2010). Open innovation in the automotive industry. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(3), 246-255.</p>
+<p>Keupp, M. M., &#x0026; Gassmann, O. (2009). Determinants and archetype users of open innovation. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(4), 331-341.</p>
+<p>Lamastra, C. R. (2009). Software innovativeness. A comparison between proprietary and Free/Open Source solutions offered by Italian SMEs. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(2), 153-169.</p>
+<p>Leung, F. (2010). New paradigms for the future: keynote perspectives from The R&#x0026;D Management Conference 2008. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(1), 4-9.</p>
+<p>Lichtenthaler, U. (2009). Outbound open innovation and its effect on firm performance: examining environmental influences. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(4), 317-330.</p>
+<p>Lichtenthaler, U., &#x0026; Ernst, H. (2009). Opening up the innovation process: the role of technology aggressiveness. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(1), 38-54.</p>
+<p>M&#x00FC;ller-Seitz, G., &#x0026; Reger, G. (2009). Is open source software living up to its promises? Insights for open innovation management from two open source software-inspired projects. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(4), 372-381.</p>
+<p>Neyer, A., Bullinger, A. C., &#x0026; Moeslein, K. M. (2009). Integrating inside and outside innovators: a sociotechnical systems perspective. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(4), 410-419.</p>
+<p>Raasch, C., Herstatt, C., &#x0026; Balka, K. (2009). On the open design of tangible goods. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(4), 382-393.</p>
+<p>Rohrbeck, R. (2010). Harnessing a network of experts for competitive advantage: technology scouting in the ICT industry. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(2), 169-180.</p>
+<p>Rohrbeck, R., H&#x00F6;lzle, K., &#x0026; Gem&#x00FC;nden, H. G. (2009). Opening up for competitive advantage How Deutsche Telekom creates an open innovation ecosystem. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(4), 420-430.</p>
+<p>Schiele, H. (2010). Early supplier integration: the dual role of purchasing in new product development. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(2), 138-153.</p>
+<p>Sieg, J. H., Wallin, M. W., &#x0026; Krogh, G. V. (2010). Managerial challenges in open innovation: a study of innovation intermediation in the chemical industry. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(3), 281-291.</p>
+<p>Sofka, W., &#x0026; Grimpe, C. (2010). Specialized search and innovation performance; evidence across Europe. <italic>R&#x0026;D Management</italic>, <italic>40</italic>(3), 310-323.</p>
+<p>Stuermer, M., Spaeth, S., &#x0026; Krogh, G. V. (2009). Extending private-collective innovation: a case study. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(2), 170-191.</p>
+<p>Wincent, J., Anokhin, S., &#x0026; Boter, H. (2009). Network board continuity and effectiveness of open innovation in Swedish strategic small-firm networks. <italic>R&#x0026;D Management</italic>, <italic>39</italic>(1), 55-67.</p>
+</sec>
+<sec id="a0003">
+<title>Foresight</title>
+<p>Anthony, M. (2009). Futures research at the frontiers of mind. <italic>Foresight</italic>, <italic>11</italic>(1), 61-80.</p>
+<p>Daim, T., Basoglu, N., Dursun, O., Saritas, O., &#x0026; Gerdsri, P. (2009). A comprehensive review of Turkish technology foresight project. <italic>Foresight</italic>, <italic>11</italic>(1), 21-42.</p>
+<p>Dasgupta, S., &#x0026; Sanyal, D. (2009). Bridge to the future: connect your strategies in an interconnected world. <italic>Foresight</italic>, <italic>11</italic>(1), 81-93.</p>
+<p>Forge, S., Blackman, C., &#x0026; Lindmark, S. (2009). Plastic promises: the disruptive potential of OLEDs and e-paper for the European display industry. <italic>Foresight</italic>, <italic>11</italic>(3), 28-44.</p>
+<p>Karlsen, J. E., &#x00D8;verland, E. F., &#x0026; Karlsen, H. (2010). Sociological contributions to futures&#x2019; theory building. <italic>Foresight</italic>, <italic>12</italic>(3), 59-72.</p>
+<p>May, G. H. (2009). Foresight and futures in Europe: an overview. <italic>Foresight</italic>, <italic>11</italic>(5), 57-67.</p>
+<p>Papenhausen, C. (2009). A cyclical model of institutional change. <italic>Foresight</italic>, <italic>11</italic>(3), 4-13.</p>
+<p>Piirainen, K., &#x0026; Lindqvist, A. (2010). Enhancing business and technology foresight with electronically mediated scenario process. <italic>Foresight</italic>, <italic>12</italic>(2), 16-37.</p>
+<p>Richardson, J. (2009a). Indispensable to sound strategy: trust and confidence in the planner. <italic>Foresight</italic>, <italic>11</italic>(3), 56-66.</p>
+<p>Richardson, J. G. (2009b). Uncertainty, the critical basis of risk management. <italic>Foresight</italic>, <italic>11</italic>(6), 42-55.</p>
+<p>Rossel, P. (2010). Making anticipatory systems more robust. <italic>Foresight</italic>, <italic>12</italic>(3), 72-85.</p>
+<p>Slaughter, R. (2009). The state of play in the futures field: a metascanning overview. <italic>Foresight</italic>, <italic>11</italic>(5), 6-20.</p>
+<p>Slaughter, R., &#x0026; Riedy, C. (2009). Understanding and resolving the global problematique: assessing the balance between progressive and socially conservative foresight. <italic>Foresight</italic>, <italic>11</italic>(5), 21-39.</p>
+<p>Thal, A.E., &#x0026; Heuck, W. D. (2010). Military technology development: a future-based approach using scenarios. <italic>Foresight</italic>, <italic>12</italic>(2), 49-65.</p>
+</sec>
+<sec id="a0004">
+<title>Technology Analysis &#x0026; Strategic Management</title>
+<p>Barbolla, A. M. B., &#x0026; Corredera, J. R. C. (2009). Critical factors for success in university&#x2013;industry research projects. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(5), 599-616.</p>
+<p>Bosch-Sijtsema, P. M., &#x0026; Postma, T. J. B. M. (2010). Governance factors enabling knowledge transfer in interorganisational development projects. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(5), 593-608.</p>
+<p>Bouncken, R. B., &#x0026; Winkler, V. A. (2010). National and cultural diversity in transnational innovation teams. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(2), 133-151.</p>
+<p>Bows, A., Anderson, K., &#x0026; Mander, S. (2009). Aviation in turbulent times. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(1), 17-37.</p>
+<p>Bradfield, R., &#x0026; El-Sayed, H. (2009). Four scenarios for the future of the pharmaceutical industry. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(2), 195-212.</p>
+<p>Cozzens, S., Gatchair, S., Kang, J., Kim, K., Lee, H. J., Ord&#x00F3;&#x00F1;ez, G., &#x0026; Porter, A. (2010). Emerging technologies: quantitative identification and measurement. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(3), 361-376.</p>
+<p>van der Duin, P. A., &#x0026; den Hartigh, E. (2009). Keeping the balance: exploring the link of futures research with innovation and strategy processes. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(3), 333-351.</p>
+<p>Ekins, P., &#x0026; Hughes, N. (2009). The prospects for a hydrogen economy (1): hydrogen futures. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(7), 783-803.</p>
+<p>Elliott, D. (2009). Marine renewables: a new innovation frontier. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(2), 267-275.</p>
+<p>Gerdsri, N., Assakul, P., &#x0026; Vatananan, R. S. (2010). An activity guideline for technology roadmapping implementation. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(2), 229-242.</p>
+<p>Glassey, O. (2009). Exploring the weak signals of starts-ups as a folksonomic system. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(3), 321-332.</p>
+<p>Glod, F., Duprel, C., &#x0026; Keenan, M. (2009). Foresight for science and technology priority setting in a small country: the case of Luxembourg. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(8), 933-951.</p>
+<p>Grimaldi, G. (2009). Ideas, errors and the commercialisation of valuable knowledge. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(6), 699-710.</p>
+<p>Hanna, R., &#x0026; Daim, T. U. (2009). Managing offshore outsourcing in the software industry. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(7), 881-897.</p>
+<p>Harty, C. (2010). Implementing innovation: designers, users and actor-networks. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(3), 297-315.</p>
+<p>Havas, A. (2009). Universities and the emerging new players: building futures for higher education. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(3), 425-443.</p>
+<p>Heiskanen, E., Hyysalo, S., Kotro, T., &#x0026; Repo, P. (2010). Constructing innovative users and user-inclusive innovation communities. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(4), 495-511.</p>
+<p>Hemphill, T. A. (2010). Pharmaceutical patent expropriation and technology strategy: strategic options to compulsory licensing. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(1), 19-41.</p>
+<p>Ho, J. C., &#x0026; Chen, J. (2009). Forecasting VoWLAN technology for the Taiwan mobile telecommunication industry. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(2), 213-232.</p>
+<p>Jenssen, S. (2009). Foresight and governance: how good can it get? The case of stakeholder image construction in a municipal vision project. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(8), 971-986.</p>
+<p>J&#x00F8;rgensen, M. S., &#x0026; J&#x00F8;rgensen, U. (2009). Green technology foresight of high technology: a social shaping of technology approach to the analysis of hopes and hypes. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(3), 363-379.</p>
+<p>Kim, J., &#x0026; Wilemon, D. (2009). An empirical investigation of complexity and its management in new product development. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(4), 547-564.</p>
+<p>Knie, A., &#x0026; H&#x00E5;rd, M. (2010). Innovation &#x2013; the endless frontier: historical modes of engineering science. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(4), 433-445.</p>
+<p>Knockaert, M., Spithoven, A., &#x0026; Clarysse, B. (2010). The knowledge paradox explored: what is impeding the creation of ICT spin-offs? <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(4), 479-493.</p>
+<p>K&#x00F6;nn&#x00F6;l&#x00E4;, T., Ahlqvist, T., Eerola, A., Kivisaari, S., &#x0026; Koivisto, R. (2009). Management of foresight portfolio: analysis of modular foresight projects at contract research organisation. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(3), 381-405.</p>
+<p>Lawrence, P. (2009). Meeting the challenge of aviation emissions: an aircraft industry perspective. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(1), 79-92.</p>
+<p>Lee, K., Ohta, T., &#x0026; Kakehi, K. (2010). Formal boundary spanning by industry liaison offices and the changing pattern of university&#x2013;industry cooperative research: the case of the University of Tokyo. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(2), 189-206.</p>
+<p>Maqueira-Mar&#x00ED;n, J. M., Bruque-C&#x00E1;mara, S., &#x0026; Moyano-Fuentes, J. (2009). What does grid information technology really mean? Definitions, taxonomy and implications in the organisational field. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(4), 491-513.</p>
+<p>March-Chord&#x00E0;, I., Yag&#x00FC;e-Perales, R. M., &#x0026; Seoane-Trigo, R. (2009). Asymmetric behaviour of biotechnology business patterns in Spain. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(6), 765-782.</p>
+<p>McIvor, R., Humphreys, P., &#x0026; McKittrick, A. (2010). Integrating the critical success factor method into the business process outsourcing decision. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(3), 339-360.</p>
+<p>Misuraca, G. C. (2009). e-Government 2015: exploring m-government scenarios, between ICT-driven experiments and citizen-centric implications. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(3), 407-424.</p>
+<p>Nahuis, R. (2009). The rise and fall of self-service in Amsterdam trams: user&#x2013;technology relations in a case of service innovation. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(2), 233-247.</p>
+<p>Paananen, M. (2009). Exploring the relationships between knowledge sources in the innovation process: evidence from Finnish innovators. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(6), 711-725.</p>
+<p>Pantzar, M., &#x0026; Shove, E. (2010). Understanding innovation in practice: a discussion of the production and re-production of Nordic Walking. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(4), 447-461.</p>
+<p>Quint&#x00E1;s, M. A., V&#x00E1;zquez, X. H., Garc&#x00ED;a, J. M., &#x0026; Caballero, G. (2009). International generation of technology: an assessment of its intensity, motives and facilitators. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(6), 743-763.</p>
+<p>Reiner, G., Natter, M., &#x0026; Drechsler, W. (2009). Life cycle profit &#x2013; reducing supply risks by integrated demand management. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(5), 653-664.</p>
+<p>Rohrbeck, R., Steinhoff, F., &#x0026; Perder, F. (2010). Sourcing innovation from your customer: how multinational enterprises use Web platforms for virtual customer integration. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(2), 117-131.</p>
+<p>Rossel, P. (2009). Weak signals as a flexible framing space for enhanced management and decision-making. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(3), 307-320.</p>
+<p>Salo, A., Brummer, V., &#x0026; K&#x00F6;nn&#x00F6;l&#x00E4;, T. (2009). Axes of balance in foresight &#x2013; reflections from FinnSight 2015. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(8), 987-1001.</p>
+<p>Savory, C. (2009). Building knowledge translation capability into public-sector innovation processes. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(2), 149-171.</p>
+<p>Siedlok, F., Smart, P., &#x0026; Gupta, A. (2010). Convergence and reorientation via open innovation: the emergence of nutraceuticals. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(5), 571-592.</p>
+<p>Thal, A. E., &#x0026; Bedingfield, J. D. (2010). Successful project managers: an exploratory study into the impact of personality. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(2), 243-259.</p>
+<p>Tijssen, R. J. W. (2009). Internationalisation of pharmaceutical R&#x0026;D: how globalised are Europe&#x2019;s largest multinational companies? <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(7), 859-879.</p>
+<p>Treyer, S. (2009). Changing perspectives on foresight and strategy: from foresight project management to the management of change in collective strategic elaboration processes. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(3), 353-362.</p>
+<p>Vecchiato, R., &#x0026; Roveda, C. (2010). Foresight in corporate organisations. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(1), 99-112.</p>
+<p>Weber, K. M., Kubeczko, K., Kaufmann, A., &#x0026; Grunewald, B. (2009). Trade-offs between policy impacts of future-oriented analysis: experiences from the innovation policy foresight and strategy process of the City of Vienna. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>21</italic>(8), 953-969.</p>
+<p>Yoon, B. (2010). Strategic visualisation tools for managing technological information. <italic>Technology Analysis &#x0026; Strategic Management</italic>, <italic>22</italic>(3), 377-397.</p>
+</sec>
+</sec>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Abramo</surname>, <given-names>G.</given-names></string-name>, <string-name><surname>D&#x2019;Angelo</surname>, <given-names>C.A.</given-names></string-name>, &#x0026; <string-name><surname>Caprasecca</surname>, <given-names>A</given-names></string-name></person-group>. (<year>2009</year>). <article-title>Allocative efficiency in public research funding: Can bibliometrics help?</article-title> <source><italic>Research Policy</italic></source>, <volume>38</volume>, <fpage>206</fpage>-<lpage>215</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bray</surname>, <given-names>D</given-names></string-name></person-group>. (<year>2001</year>). <article-title>Reasoning for results</article-title>. <source><italic>Nature</italic></source>, <volume>412</volume>(<issue>6850</issue>), <fpage>863</fpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Calida</surname>, <given-names>B</given-names></string-name>. &#x0026; <string-name><surname>Hester</surname>, <given-names>P.T</given-names></string-name></person-group>. (<year>2010</year>). <article-title>Unraveling emergent research: Approach and validation of possible commonalities between diverse R&#x0026;D portfolios</article-title>. <conf-name>Proceedings of R&#x0026;D Management Conference</conf-name>, <conf-loc>Manchester, UK</conf-loc>, <conf-date>June 30-July 2</conf-date>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Chesbrough</surname>, <given-names>H</given-names></string-name></person-group>. (<year>2003</year>). <source><italic>Open innovation: the new imperative for creating and profiting from technology</italic></source>. <publisher-loc>Boston, MA</publisher-loc>: <publisher-name>Harvard Business School Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="book"><collab>Committee on Facilitating Interdisciplinary Research, National Academy of Sciences, National Academy of Engineering, Institute of Medicine</collab>. (<year>2004</year>). <source><italic>Facilitating interdisciplinary research</italic></source>. <publisher-loc>Washington, D.C.</publisher-loc>: <publisher-name>The National Academies Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Corman</surname>, <given-names>S</given-names></string-name>. &#x0026; <string-name><surname>Dooley</surname>, <given-names>K</given-names></string-name></person-group>. (<year>2006</year>). <source><italic>Crawdad text anaysis system 2.0</italic></source>, <publisher-name>Crawdad Technologies, LLC.</publisher-name>, <publisher-loc>Chandler, AZ</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Corman</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Kuhn</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>McPhee</surname>, <given-names>R</given-names></string-name>. &#x0026; <string-name><surname>Dooley</surname>, <given-names>K</given-names></string-name></person-group>. (<year>2002</year>). <article-title>Studying complex discursive systems: Centering resonance analysis of communication</article-title>. <source><italic>Human Communication Research</italic></source>, <volume>28</volume>(<issue>2</issue>), <fpage>157</fpage>-<lpage>206</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Duriau</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>Reger</surname>, <given-names>R</given-names></string-name>. &#x0026; <string-name><surname>Pfarrer</surname>, <given-names>M</given-names></string-name></person-group>. (<year>2007</year>). <article-title>A content analysis of the content analysis literature in organization studies: Research themes, data sources and methodological refinements</article-title>. <source><italic>Organizational Research Methods</italic></source>, <volume>10</volume>(<issue>1</issue>), <fpage>5</fpage>-<lpage>34</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Enkel</surname>, <given-names>E.</given-names></string-name>, <string-name><surname>Gassmann</surname>, <given-names>O.</given-names></string-name>, &#x0026; <string-name><surname>Chesbrough</surname>, <given-names>H</given-names></string-name></person-group>. (<year>2009</year>). <article-title>Open R&#x0026;D and open innovation: exploring the phenomenon</article-title>. <source><italic>R&#x0026;D Management</italic></source>, <volume>39</volume>(<issue>4</issue>), <fpage>311</fpage>-<lpage>316</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Fredberg</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Elmquist</surname>, <given-names>M</given-names></string-name>. &#x0026; <string-name><surname>Ollila</surname>, <given-names>S</given-names></string-name></person-group>. (<year>2008</year>). <source><italic>Managing open innovation: Present findings and future directions</italic></source>. <publisher-name>Chalmers University of Technology</publisher-name>, <publisher-loc>Sweden</publisher-loc>: <publisher-name>Vinnova</publisher-name>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Gibbons</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Limoges</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Nowotny</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Schwartzman</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Scott</surname>, <given-names>P</given-names></string-name>. &#x0026; <string-name><surname>Trow</surname>, <given-names>M</given-names></string-name></person-group>. (<year>1994</year>).<source><italic>The new production of knowledge: the dynamics of science and research in contemporary societies</italic></source>, <publisher-name>Sage Publications</publisher-name>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Graversen</surname>, <given-names>E.K.</given-names></string-name>, <string-name><surname>Schmidt</surname>, <given-names>E.K</given-names></string-name>. &#x0026; <string-name><surname>Langberg</surname>, <given-names>K</given-names></string-name></person-group>. (<year>2005</year>). <article-title>Dynamic research environments: a development model</article-title>. <source><italic>The International Journal of Human Resource Management</italic></source>, <volume>16</volume>(<issue>8</issue>), <fpage>1498</fpage>&#x2013;<lpage>1511</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kwa</surname>, <given-names>C</given-names></string-name></person-group>. (<year>2006</year>). <article-title>Speaking to Science: The programming of interdisciplinary research through informal science-policy interactions</article-title>. <source><italic>Science and Public Policy</italic></source>, <volume>33</volume>(<issue>6</issue>), <fpage>457</fpage>-<lpage>467</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Krippendorff</surname>, <given-names>K</given-names></string-name></person-group>. (<year>2004</year>). <source><italic>Content analysis: An introduction to its methodology</italic></source>. (<edition>2nd ed</edition>.), <publisher-name>Sage Publications</publisher-name>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Neuendorff</surname>, <given-names>K</given-names></string-name></person-group>. (<year>2002</year>). <source><italic>The content analysis guidebook</italic></source>. <publisher-name>Sage Publications</publisher-name>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sparrow</surname>, <given-names>P</given-names></string-name></person-group>. (<year>1999</year>). <article-title>Strategy and Cognition: Understanding the Role of Management Knowledge Structures, Organizational Memory and Information Overload</article-title>. <source><italic>Creativity and Innovation Management</italic></source>, <volume>8</volume>(<issue>2</issue>), <fpage>140</fpage>-<lpage>148</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Waterton</surname>, <given-names>C</given-names></string-name></person-group>. (<year>2005</year>). <article-title>Scientists boundary work: Scientists&#x2019; conceptions of the boundaries between their own research and policy</article-title>. <source><italic>Science and Public Policy</italic></source>, <volume>32</volume>(<issue>6</issue>), <fpage>435</fpage>-<lpage>444</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

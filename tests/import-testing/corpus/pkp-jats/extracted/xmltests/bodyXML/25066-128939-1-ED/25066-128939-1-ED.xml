@@ -1,0 +1,1004 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">25066-128939-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Title</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<p><italic>Background</italic>: Pediatric trauma system development in Alaska is complicated by a vast geographic coverage area, wide regional variations in environment and culture, and a lack of available published data.</p>
+<p><italic>Objective:</italic> To provide a detailed description of pediatric trauma mechanisms, high-risk injury patterns, and outcomes in Alaska.</p>
+<p><italic>Design</italic>: This retrospective study included all children aged 17 years or younger in the State of Alaska Trauma Registry database admitted with traumatic injury between 2001 and 2011. Each injury record was reviewed individually and assigned a mechanism based on Centers for Disease Control E-codes. Geographic definitions were based on existing Emergency Medical Services regions. Mechanisms were compared by geographic region, patient demographics, injury characteristics, and outcome. Subgroup analysis of fatal injuries was performed to identify causes of death.</p>
+<p><italic>Results</italic>: Of 5,547 patients meeting inclusion criteria, the most common mechanisms of injury were falls (39%), motor vehicle collisions (10%), and all-terrain vehicle (ATV) accidents (9%). The overall case fatality rate was 2%. Mechanisms with the greatest risk of death were gunshot wounds (21%), pedestrians struck by motorized vehicles (9%), and motor vehicle collisions (5%). These three mechanisms accounted for 15% of injuries but 60% of deaths in the overall cohort. Injury patterns involving combined central nervous system (CNS) and torso injuries were unusual but especially lethal, occurring in 3% of patients but carrying a case fatality rate of 18%. Although the distribution of mechanisms was generally similar for each geographic region, ATV and snowmobile injuries were significantly more common in remote areas (23% remote vs. 7% non-remote, p&#x003C;0.0001).</p>
+<p><italic>Conclusions</italic>: Mechanisms of pediatric trauma in Alaska have widely varying impacts on outcome and show some variation by region. Highest-risk mechanisms include gunshot wounds and motorized vehicle-related accidents. Prevention efforts should give special attention to CNS injury prevention, ATV and snowmobile safety in remote areas, and optimization of management of multisystem trauma. Further studies should investigate predictors of outcome in greater detail.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>Alaska</kwd>
+<kwd>injury</kwd>
+<kwd>epidemiology</kwd>
+<kwd>youth</kwd>
+<kwd>resource utilization</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="5"/>
+<ref-count count="15"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>Trauma system development in Alaska is complicated by great distances, extremes of climate and terrain, and a large proportion of residents living in very rural and remote areas. Injuries remain a common cause of death for Alaskan children, especially those of Alaska Native ethnicity, for whom approximately 58% of deaths are injury-related (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>). A team from the American College of Surgeons Committee on Trauma recently evaluated Alaska&#x2019;s trauma system, recommending more intensive study of pediatric trauma care needs with a goal of establishing a pediatric trauma center of excellence (<xref ref-type="bibr" rid="cit0003">3</xref>). Since 1992, all injuries that are admitted to some level of medical care have been entered into a statewide trauma registry (<xref ref-type="bibr" rid="cit0004">4</xref>). However, little has been published regarding mechanisms and outcomes of trauma in Alaskan children. The purpose of this study was describe specific mechanisms of injury in this population, with respect to their frequency, demographics, corresponding high-risk injury patterns, and outcomes.</p>
+</sec>
+<sec id="s0002">
+<title>METHODS</title>
+<p>All records for children age 0 to 17 years who were injured between January 2001 and December 2011 were obtained from the Alaska Trauma Registry. Records were excluded if they were non-trauma mechanisms (hanging, foreign body aspiration/ingestion, poisoning, toxin exposure, and isolated drowning), trivial injuries (Injury Severity Score [ISS] less than or equal to 1), isolated burn or cold injuries, or had an undefined injury location (n=2).</p>
+<p>Registry variables of interest included patient age, sex, ethnicity, location and timing of injury occurrence, alcohol or drug use within six hours of injury, a brief narrative description of the injury, highest ISS, Center for Disease Control and Prevention (CDC) injury E-code, and up to nine International Classification of Diseases, Ninth Revision, Clinical Modification (ICD-9) diagnosis codes. Geographic regions of injury occurrence were classified into four groups based on the Alaska Emergency Medical Services system as follows: Anchorage/Matanuska-Susitna (Mat-Su), Fairbanks (North Star Borough), Southeast Alaska, and Remote (Aleutian-Pribilof, Bristol Bay, Copper River, Kenai, Kodiak, North Slope, Northwest Arctic, Norton Sound, Rural Interior, and Yukon-Kuskokwim).</p>
+<p>The precise mechanism of each injury was determined by the CDC E-code from the registry. The brief narrative description of each injury was compared to the assigned E-code to verify accuracy. Any discrepancies were resolved by modifying the E-code to match the narrative description. Intent (i.e. accidental vs. non-accidental) was often unknown or equivocally documented; consequently, no attempt was made to separate mechanisms by intent. Mechanisms were initially grouped as blunt or penetrating (gunshot wound, stab/cut/impalement). Blunt injuries were further categorized as motor vehicle-related or not motor vehicle-related. Motor vehicle-related mechanisms consisted of motor vehicle occupant (driver or passenger in an on-road vehicle), motorcycle/dirt bike (driver or passenger on 2-wheeled vehicle), all-terrain vehicle (driver or passenger on 3- or 4- wheeled off-road vehicle), snowmobile or snowmachine (driver or passenger), bicycle vs. motorized vehicle (struck by any motorized vehicle while riding a bicycle), and pedestrian vs. motorized vehicle (struck by any motorized vehicle while walking). Non motor vehicle-related mechanisms were bicycle (rider or passenger), fall, sports-related (occurring in the context of a defined game or sport), struck by a person or non-motorized object, sledding, animal-related, and other (rare mechanisms not elsewhere classifiable; including water transport, explosion, airplane, strain/overexertion, and nonspecific abuse/neglect). Due to the frequency and wide variety of falls, these were subcategorized by whether the fall was from a skateboard, a building, skis or snowboard, playground equipment, or other.</p>
+<p>Variables used to describe injury characteristics, resource utilization, and outcome included ISS, presence of ISS of 15 or greater (severe injury), number of hospital days, total hospital charges, mortality, and a composite of death or permanent disability (unfavorable outcome). Permanent disability is defined in the registry as the patient not being expected to ever return to a pre-injury level of function, based on the most recent hospital discharge notes.</p>
+<p>High-risk injury patterns were defined based on ICD-9 codes. These patterns consisted of central nervous system (CNS) injury (800-804, 851-854, 870), injury to thoracic or abdominal organs (860-869), pelvic fracture (808), and vascular injury (900-904). Since these high-risk injury patterns typically require surgical evaluation, they have previously been described as &#x201C;surgical diagnoses&#x201D; (<xref ref-type="bibr" rid="cit0005">5</xref>). In order to maintain consistency of terminology with previous studies, extremity fractures and skin/soft tissue injuries were not considered to be high-risk diagnoses. Patients with high-risk injuries were grouped into three subcategories to better define the injury pattern: CNS, non-CNS (thoracoabdominal organ injury, pelvic fracture, and/or vascular disruption) and combined CNS and non-CNS injuries.</p>
+<p>Mechanisms of injury were compared by geographic region, patient age group, injury severity, probability of producing a high-risk injury pattern, resource utilization, and outcome. Subset analysis was performed on fatalities to evaluate the frequency of high-risk injury patterns, with a goal of elucidating causes of death. Univariate and bivariate statistics were calculated using chi-square and Kruskal--Wallis tests for categorical and continuous variables, respectively. All statistical analyses were performed using SAS 9.2 (SAS Institute, Cary, NC).</p>
+</sec>
+<sec id="s0003">
+<title>RESULTS</title>
+<p>A total of 5,547 records met inclusion criteria. <xref ref-type="table" rid="t0001">Table 1</xref> shows demographics and mechanisms of injury for the overall cohort and stratified by geographic area. The distribution of ethnicity varied significantly by geographic area. Children of Alaska Native/American Indian ethnicity constituted 19% and 20% of those injured in the Fairbanks and Anchorage areas respectively, but 65% of those injured in Remote areas (p&#x003C;0.0001). Recent alcohol use was significantly more prevalent in remote versus urban communities (6% vs. 3%, p=0.0005). Overall, the most common mechanisms of injury were non-specific falls (26%), motor vehicle occupants (10%), and ATVs (9%). Animal-related injuries were relatively rare, with only 69 occurrences (1% of all injuries) reported over the 11 year study period. Their frequency did not differ by geographic area. Non-motor vehicle-related mechanisms tended to be uniformly distributed across geographic areas. The only exceptions were falls from skis or snowboards, which were slightly less prevalent in remote communities, and injuries resulting from being struck by a person or object, which were slightly more prevalent (p&#x003C;0.05 for both).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Demographics and injury mechanisms, stratified by Emergency Medical Services geographic regions</title></caption>
+<table border="1">
+<thead>
+<tr>
+<th align="left">&#160;</th>
+<th align="left">Overall (n=5547)</th>
+<th align="left">Anchorage / Mat-Su (n=2498)</th>
+<th align="left">Fairbanks (n=507)</th>
+<th align="left">Southeast (n=442)</th>
+<th align="left">Remote (n=2100)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Age, years</td>
+<td align="char" char=".">12 (6-15)</td>
+<td align="char" char=".">12 (6-15)</td>
+<td align="char" char=".">12 (5-15)</td>
+<td align="char" char=".">12 (6-15)</td>
+<td align="char" char=".">12 (6-15)</td>
+</tr>
+<tr>
+<td align="left">Female sex</td>
+<td align="char" char=".">1869 (34)</td>
+<td align="char" char=".">803 (32)</td>
+<td align="char" char=".">169 (33)</td>
+<td align="char" char=".">169 (38)</td>
+<td align="char" char=".">728 (35)</td>
+</tr>
+<tr>
+<td align="left" colspan="6">Ethnicity&#x2020;</td>
+</tr>
+<tr>
+<td align="left">Alaska Native/American Indian</td>
+<td align="char" char=".">2148 (39)</td>
+<td align="char" char=".">504 (20)</td>
+<td align="char" char=".">97 (19)</td>
+<td align="char" char=".">175 (40)</td>
+<td align="char" char=".">1372 (65)</td>
+</tr>
+<tr>
+<td align="left">Other</td>
+<td align="char" char=".">441 (8)</td>
+<td align="char" char=".">348 (14)</td>
+<td align="char" char=".">41 (8)</td>
+<td align="char" char=".">23 (5)</td>
+<td align="char" char=".">29 (1)</td>
+</tr>
+<tr>
+<td align="left">Unknown</td>
+<td align="char" char=".">24 (&#x003C;1)</td>
+<td align="char" char=".">104 (4)</td>
+<td align="char" char=".">20 (4)</td>
+<td align="char" char=".">24 (5)</td>
+<td align="char" char=".">127 (6)</td>
+</tr>
+<tr>
+<td align="left">White</td>
+<td align="char" char=".">2683 (48)</td>
+<td align="char" char=".">1542 (62)</td>
+<td align="char" char=".">349 (69)</td>
+<td align="char" char=".">220 (50)</td>
+<td align="char" char=".">572 (27)</td>
+</tr>
+<tr>
+<td align="left">Recent alcohol use&#x2020;</td>
+<td align="char" char=".">253 (5)</td>
+<td align="char" char=".">86 (3)</td>
+<td align="char" char=".">19 (4)</td>
+<td align="char" char=".">23 (5)</td>
+<td align="char" char=".">125 (6)</td>
+</tr>
+<tr>
+<td align="left">Recent drug use</td>
+<td align="char" char=".">184 (3)</td>
+<td align="char" char=".">84 (3)</td>
+<td align="char" char=".">11 (2)</td>
+<td align="char" char=".">21 (5)</td>
+<td align="char" char=".">68 (3)</td>
+</tr>
+<tr>
+<td align="left" colspan="6">Penetrating mechanisms</td>
+</tr>
+<tr>
+<td align="left">Gunshot wound</td>
+<td align="char" char=".">116 (2)</td>
+<td align="char" char=".">54 (2)</td>
+<td align="char" char=".">7 (1)</td>
+<td align="char" char=".">3 (1)</td>
+<td align="char" char=".">52 (2)</td>
+</tr>
+<tr>
+<td align="left">Stab, cut, or impalement</td>
+<td align="char" char=".">66 (1)</td>
+<td align="char" char=".">29 (1)</td>
+<td align="char" char=".">11 (2)</td>
+<td align="char" char=".">5 (1)</td>
+<td align="char" char=".">24 (1)</td>
+</tr>
+<tr>
+<td align="left" colspan="6">Blunt mechanisms</td>
+</tr>
+<tr>
+<td align="left" colspan="6">Motor vehicle-related</td>
+</tr>
+<tr>
+<td align="left">Motor vehicle occupant&#x2020;</td>
+<td align="char" char=".">529 (10)</td>
+<td align="char" char=".">277 (11)</td>
+<td align="char" char=".">58 (11)</td>
+<td align="char" char=".">59 (13)</td>
+<td align="char" char=".">135 (6)</td>
+</tr>
+<tr>
+<td align="left">Motorcycle/dirt bike&#x2020;</td>
+<td align="char" char=".">183 (3)</td>
+<td align="char" char=".">77 (3)</td>
+<td align="char" char=".">26 (5)</td>
+<td align="char" char=".">9 (2)</td>
+<td align="char" char=".">71 (3)</td>
+</tr>
+<tr>
+<td align="left">All-terrain vehicle&#x2020;</td>
+<td align="char" char=".">486 (9)</td>
+<td align="char" char=".">120 (5)</td>
+<td align="char" char=".">29 (6)</td>
+<td align="char" char=".">22 (5)</td>
+<td align="char" char=".">315 (15)</td>
+</tr>
+<tr>
+<td align="left">Snowmachine&#x2020;</td>
+<td align="char" char=".">254 (5)</td>
+<td align="char" char=".">58 (2)</td>
+<td align="char" char=".">15 (3)</td>
+<td align="char" char=".">5 (1)</td>
+<td align="char" char=".">176 (8)</td>
+</tr>
+<tr>
+<td align="left">Bicycle vs. motorized vehicle</td>
+<td align="char" char=".">86 (2)</td>
+<td align="char" char=".">47 (2)</td>
+<td align="char" char=".">11 (2)</td>
+<td align="char" char=".">10 (2)</td>
+<td align="char" char=".">18 (1)</td>
+</tr>
+<tr>
+<td align="left">Pedestrian vs. motorized vehicle</td>
+<td align="char" char=".">201 (4)</td>
+<td align="char" char=".">90 (4)</td>
+<td align="char" char=".">7 (3)</td>
+<td align="char" char=".">18 (4)</td>
+<td align="char" char=".">86 (4)</td>
+</tr>
+<tr>
+<td align="left" colspan="6">Not motor vehicle-related</td>
+</tr>
+<tr>
+<td align="left">Bicycle</td>
+<td align="char" char=".">374 (7)</td>
+<td align="char" char=".">192 (8)</td>
+<td align="char" char=".">32 (6)</td>
+<td align="char" char=".">26 (6)</td>
+<td align="char" char=".">124 (6)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from skateboard</td>
+<td align="char" char=".">92 (2)</td>
+<td align="char" char=".">57 (2)</td>
+<td align="char" char=".">4 (1)</td>
+<td align="char" char=".">6 (1)</td>
+<td align="char" char=".">25 (1)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from building</td>
+<td align="char" char=".">139 (3)</td>
+<td align="char" char=".">66 (3)</td>
+<td align="char" char=".">12 (2)</td>
+<td align="char" char=".">11 (2)</td>
+<td align="char" char=".">50 (2)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from skis/snowboard&#x2020;</td>
+<td align="char" char=".">197 (4)</td>
+<td align="char" char=".">131 (5)</td>
+<td align="char" char=".">23 (5)</td>
+<td align="char" char=".">19 (4)</td>
+<td align="char" char=".">24 (1)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from playground equipment</td>
+<td align="char" char=".">250 (5)</td>
+<td align="char" char=".">110 (4)</td>
+<td align="char" char=".">18 (4)</td>
+<td align="char" char=".">20 (5)</td>
+<td align="char" char=".">102 (5)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; other</td>
+<td align="char" char=".">1464 (26)</td>
+<td align="char" char=".">645 (26)</td>
+<td align="char" char=".">142 (28)</td>
+<td align="char" char=".">138 (31)</td>
+<td align="char" char=".">539 (26)</td>
+</tr>
+<tr>
+<td align="left">Sports</td>
+<td align="char" char=".">414 (7)</td>
+<td align="char" char=".">200 (8)</td>
+<td align="char" char=".">48 (9)</td>
+<td align="char" char=".">34 (8)</td>
+<td align="char" char=".">132 (6)</td>
+</tr>
+<tr>
+<td align="left">Struck by person or object (non-motorized) &#x2020;</td>
+<td align="char" char=".">358 (6)</td>
+<td align="char" char=".">188 (8)</td>
+<td align="char" char=".">31 (9)</td>
+<td align="char" char=".">27 (6)</td>
+<td align="char" char=".">112 (5)</td>
+</tr>
+<tr>
+<td align="left">Sledding</td>
+<td align="char" char=".">108 (2)</td>
+<td align="char" char=".">60 (2)</td>
+<td align="char" char=".">14 (3)</td>
+<td align="char" char=".">12 (3)</td>
+<td align="char" char=".">22 (1)</td>
+</tr>
+<tr>
+<td align="left">Animal-related</td>
+<td align="char" char=".">69 (1)</td>
+<td align="char" char=".">34 (1)</td>
+<td align="char" char=".">4 (1)</td>
+<td align="char" char=".">3 (1)</td>
+<td align="char" char=".">28 (1)</td>
+</tr>
+<tr>
+<td align="left">Other*</td>
+<td align="char" char=".">161 (3)</td>
+<td align="char" char=".">63 (3)</td>
+<td align="char" char=".">18 (4)</td>
+<td align="char" char=".">15 (3)</td>
+<td align="char" char=".">65 (3)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p>Data presented as N (%) and median (interquartile range) for categorical and continuous variables, respectively. &#x2020;Statistically significant difference between regions (p&#x003C;0.05) on chi-square and Kruskal-Wallis tests for categorical and continuous variables, respectively. *Other category includes water transport, explosion, airplane crash, strain/overexertion, and abuse/neglect not elsewhere classifiable</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Motor vehicle-related mechanisms showed geographic variations. In urban regions, ATV and snowmobile injuries constituted 7-9% of the cohort, while in small rural regions they made up 23% (p&#x003C;0.0001). Conversely, motor vehicle occupants made up 11-13% of the cohort in urbanized areas but only 6% in small rural regions (p&#x003C;0.0001).</p>
+<p>Mechanisms of injury varied significantly by age group, as demonstrated in <xref ref-type="table" rid="t0002">Table 2</xref>. Non-specific falls were a common mechanism in all age groups, but their frequency declined with increasing age, from 52% in very young children (age 0-4) to 11% among older adolescents age 15-17. In young school-age children (age 5-9), falls from playground equipment were common, accounting for 13% of injuries. Sports (11%) and bicycle (10%) injuries were more prevalent among young adolescents age 10-14. Mechanisms involving operating or riding motorized vehicles predominated among older adolescents, accounting for 45% of injuries. Sports-related injuries (12%) were the most common non-motor vehicle-related mechanism in the older adolescent age group. Although penetrating mechanisms were relatively rare across all age groups, gunshot wounds accounted for 66 injuries (4%) among older adolescents.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Mechanisms of injury, by age group&#x2020;</title></caption>
+<table border="1">
+<thead>
+<tr>
+<th align="left">&#160;</th>
+<th align="char" char=".">0-4 years (n=1074)</th>
+<th align="char" char=".">5-9 years (n=1113)</th>
+<th align="char" char=".">10-14 years (n=1726)</th>
+<th align="char" char=".">15-17 years (n=1628)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left" colspan="5">Penetrating mechanisms</td>
+</tr>
+<tr>
+<td align="left">Gunshot wound</td>
+<td align="char" char=".">4 (&#x003C;1)</td>
+<td align="char" char=".">8 (1)</td>
+<td align="char" char=".">37 (2)</td>
+<td align="char" char=".">66 (4)</td>
+</tr>
+<tr>
+<td align="left">Stab, cut, or impalement</td>
+<td align="char" char=".">12 (1)</td>
+<td align="char" char=".">10 (1)</td>
+<td align="char" char=".">14 (1)</td>
+<td align="char" char=".">30 (2)</td>
+</tr>
+<tr>
+<td align="left" colspan="5">Blunt mechanisms</td>
+</tr>
+<tr>
+<td align="left" colspan="5">Motor vehicle-related</td>
+</tr>
+<tr>
+<td align="left">Motor vehicle occupant</td>
+<td align="char" char=".">50 (9)</td>
+<td align="char" char=".">59 (5)</td>
+<td align="char" char=".">91 (5)</td>
+<td align="char" char=".">328 (20)</td>
+</tr>
+<tr>
+<td align="left">Motorcycle/dirt bike</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">8 (1)</td>
+<td align="char" char=".">93 (5)</td>
+<td align="char" char=".">82 (5)</td>
+</tr>
+<tr>
+<td align="left">All-terrain vehicle</td>
+<td align="char" char=".">19 (2)</td>
+<td align="char" char=".">58 (5)</td>
+<td align="char" char=".">208 (12)</td>
+<td align="char" char=".">201 (12)</td>
+</tr>
+<tr>
+<td align="left">Snowmachine</td>
+<td align="char" char=".">8 (1)</td>
+<td align="char" char=".">21 (2)</td>
+<td align="char" char=".">88 (5)</td>
+<td align="char" char=".">136 (8)</td>
+</tr>
+<tr>
+<td align="left">Bicycle vs. motorized vehicle</td>
+<td align="char" char=".">4 (&#x003C;1)</td>
+<td align="char" char=".">20 (2)</td>
+<td align="char" char=".">43 (2)</td>
+<td align="char" char=".">19 (1)</td>
+</tr>
+<tr>
+<td align="left">Pedestrian vs. motorized vehicle</td>
+<td align="char" char=".">55 (5)</td>
+<td align="char" char=".">57 (5)</td>
+<td align="char" char=".">46 (3)</td>
+<td align="char" char=".">42 (3)</td>
+</tr>
+<tr>
+<td align="left" colspan="5">Not motor vehicle-related</td>
+</tr>
+<tr>
+<td align="left">Bicycle</td>
+<td align="char" char=".">13 (1)</td>
+<td align="char" char=".">58 (5)</td>
+<td align="char" char=".">176 (10)</td>
+<td align="char" char=".">65 (4)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from skateboard</td>
+<td align="char" char=".">2 (&#x003C;1)</td>
+<td align="char" char=".">7 (1)</td>
+<td align="char" char=".">47 (3)</td>
+<td align="char" char=".">36 (2)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from building</td>
+<td align="char" char=".">70 (7)</td>
+<td align="char" char=".">34 (3)</td>
+<td align="char" char=".">24 (1)</td>
+<td align="char" char=".">11 (1)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from skis/snowboard</td>
+<td align="char" char=".">1 (&#x003C;1)</td>
+<td align="char" char=".">18 (2)</td>
+<td align="char" char=".">97 (6)</td>
+<td align="char" char=".">81 (5)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from playground equipment</td>
+<td align="char" char=".">46 (4)</td>
+<td align="char" char=".">141 (13)</td>
+<td align="char" char=".">57 (3)</td>
+<td align="char" char=".">6 (&#x003C;1)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; other</td>
+<td align="char" char=".">559 (52)</td>
+<td align="char" char=".">393 (35)</td>
+<td align="char" char=".">339 (20)</td>
+<td align="char" char=".">172 (11)</td>
+</tr>
+<tr>
+<td align="left">Sports</td>
+<td align="char" char=".">7 (1)</td>
+<td align="char" char=".">22 (2)</td>
+<td align="char" char=".">190 (11)</td>
+<td align="char" char=".">195 (12)</td>
+</tr>
+<tr>
+<td align="left">Struck by person or object (non-motorized)</td>
+<td align="char" char=".">147 (14)</td>
+<td align="char" char=".">53 (5)</td>
+<td align="char" char=".">68 (4)</td>
+<td align="char" char=".">90 (6)</td>
+</tr>
+<tr>
+<td align="left">Sledding</td>
+<td align="char" char=".">7 (1)</td>
+<td align="char" char=".">39 (4)</td>
+<td align="char" char=".">42 (2)</td>
+<td align="char" char=".">20 (1)</td>
+</tr>
+<tr>
+<td align="left">Animal-related</td>
+<td align="char" char=".">13 (1)</td>
+<td align="char" char=".">23 (2)</td>
+<td align="char" char=".">25 (1)</td>
+<td align="char" char=".">8 (&#x003C;1)</td>
+</tr>
+<tr>
+<td align="left">Other*</td>
+<td align="char" char=".">57 (5)</td>
+<td align="char" char=".">22 (2)</td>
+<td align="char" char=".">41 (2)</td>
+<td align="char" char=".">40 (2)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p>Data presented as N (%).&#x2020;All mechanisms demonstrated statistically significant variation by age group (p&#x003C;0.05) on chi-square test. *Other category includes water transport, explosion, airplane, strain/overexertion, and abuse/neglect not elsewhere classifiable</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p><xref ref-type="table" rid="t0003">Table 3</xref> compares mechanisms by injury severity, resource utilization, and outcome. In general, penetrating and motor vehicle-related mechanisms carried greater impact than non-motor vehicle-related mechanisms. Gunshot wounds tended to be high severity injuries (ISS>=15 in 30%), required the longest hospital stay (median 4 days) and hospital charges (median $24,100), and carried the highest risk of fatality (21%) or unfavorable outcome (26%). In contrast, falls from playground equipment were low severity events (ISS>=15 in 2%) and carried minimal risk of death (0%) or unfavorable outcome (1%). The mechanisms tending to result in higher severity and greater risk of poor outcome among non-motor vehicle-related mechanisms were falls from buildings, animal-related injuries, and being struck by a person or non-motorized object.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Comparison of mechanisms by injury severity, resource utilization, and outcome&#x2020;</title></caption>
+<table border="1">
+<thead>
+<tr>
+<th align="left">&#160;</th>
+<th align="left">Injury Severity Score (ISS)</th>
+<th align="left">ISS>=15</th>
+<th align="left">Hospital days</th>
+<th align="left">Hospital charges, thousands of $US</th>
+<th align="left">Death</th>
+<th align="left">Unfavorable outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left" colspan="7">Penetrating</td>
+</tr>
+<tr>
+<td align="left">Gunshot wound</td>
+<td align="char" char=".">9 (4-16)</td>
+<td align="char" char=".">34 (30)</td>
+<td align="char" char=".">4 (1-8)</td>
+<td align="char" char=".">24.1 (10.2-52.9)</td>
+<td align="char" char=".">24 (21)</td>
+<td align="char" char=".">30 (26)</td>
+</tr>
+<tr>
+<td align="left">Stab, cut, or impalement</td>
+<td align="char" char=".">4 (4-9)</td>
+<td align="char" char=".">4 (6)</td>
+<td align="char" char=".">2 (1-5)</td>
+<td align="char" char=".">12.7 (6.5-29.5)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left" colspan="7">Blunt</td>
+</tr>
+<tr>
+<td align="left" colspan="7">Motor vehicle-related</td>
+</tr>
+<tr>
+<td align="left">Motor vehicle occupant</td>
+<td align="char" char=".">9 (5-17)</td>
+<td align="char" char=".">153 (30)</td>
+<td align="char" char=".">3 (1-6)</td>
+<td align="char" char=".">16.9 (8.1-38.8)</td>
+<td align="char" char=".">28 (5)</td>
+<td align="char" char=".">73 (14)</td>
+</tr>
+<tr>
+<td align="left">Motorcycle/dirt bike</td>
+<td align="char" char=".">5 (4-9)</td>
+<td align="char" char=".">25 (14)</td>
+<td align="char" char=".">2 (1-5)</td>
+<td align="char" char=".">14.2 (7.3-30.7)</td>
+<td align="char" char=".">2 (1)</td>
+<td align="char" char=".">13 (7)</td>
+</tr>
+<tr>
+<td align="left">All-terrain vehicle</td>
+<td align="char" char=".">5 (4-9)</td>
+<td align="char" char=".">58 (12)</td>
+<td align="char" char=".">2 (1-4)</td>
+<td align="char" char=".">11.3 (4.8-23.3)</td>
+<td align="char" char=".">10 (2)</td>
+<td align="char" char=".">20 (4)</td>
+</tr>
+<tr>
+<td align="left">Snowmachine</td>
+<td align="char" char=".">5 (4-9)</td>
+<td align="char" char=".">21 (8)</td>
+<td align="char" char=".">2 (1-4)</td>
+<td align="char" char=".">9.8 (4.2-25.4)</td>
+<td align="char" char=".">1 (&#x003C;1)</td>
+<td align="char" char=".">5 (2)</td>
+</tr>
+<tr>
+<td align="left">Bicycle vs. motorized vehicle</td>
+<td align="char" char=".">9 (8.5-14)</td>
+<td align="char" char=".">15 (18)</td>
+<td align="char" char=".">3 (1-6)</td>
+<td align="char" char=".">17.4 (7.8-38.8)</td>
+<td align="char" char=".">3 (3)</td>
+<td align="char" char=".">11 (13)</td>
+</tr>
+<tr>
+<td align="left">Pedestrian vs. motorized vehicle</td>
+<td align="char" char=".">9 (4-13)</td>
+<td align="char" char=".">39 (20)</td>
+<td align="char" char=".">2 (1-4)</td>
+<td align="char" char=".">12.0 (4.8-26.8)</td>
+<td align="char" char=".">18 (9)</td>
+<td align="char" char=".">23 (11)</td>
+</tr>
+<tr>
+<td align="left" colspan="7">Not motor vehicle-related</td>
+</tr>
+<tr>
+<td align="left">Bicycle</td>
+<td align="char" char=".">4 (4-9)</td>
+<td align="char" char=".">27 (8)</td>
+<td align="char" char=".">1 (1-3)</td>
+<td align="char" char=".">9.0 (4.6-19.1)</td>
+<td align="char" char=".">3 (1)</td>
+<td align="char" char=".">6 (2)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from skateboard</td>
+<td align="char" char=".">4 (4-9)</td>
+<td align="char" char=".">5 (5)</td>
+<td align="char" char=".">1 (1-2)</td>
+<td align="char" char=".">9.5 (6.4-14.3)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from building</td>
+<td align="char" char=".">5 (4-10)</td>
+<td align="char" char=".">22 (16)</td>
+<td align="char" char=".">1 (1-3)</td>
+<td align="char" char=".">10.3 (4.9-21.1)</td>
+<td align="char" char=".">1 (1)</td>
+<td align="char" char=".">6 (4)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from skis/snowboard</td>
+<td align="char" char=".">4 (4-9)</td>
+<td align="char" char=".">13 (7)</td>
+<td align="char" char=".">1 (1-3)</td>
+<td align="char" char=".">9.9 (6.3-21.2)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">3 (2)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from playground equipment</td>
+<td align="char" char=".">4 (4-5)</td>
+<td align="char" char=".">4 (2)</td>
+<td align="char" char=".">1 (1-2)</td>
+<td align="char" char=".">7.0 (4.1-12.4)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">2 (1)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; other</td>
+<td align="char" char=".">4 (4-9)</td>
+<td align="char" char=".">79 (6)</td>
+<td align="char" char=".">1 (1-2)</td>
+<td align="char" char=".">7.5 (4.1-13.5)</td>
+<td align="char" char=".">5 (&#x003C;1)</td>
+<td align="char" char=".">25 (2)</td>
+</tr>
+<tr>
+<td align="left">Sports</td>
+<td align="char" char=".">4 (4-4)</td>
+<td align="char" char=".">18 (5)</td>
+<td align="char" char=".">1 (1-2)</td>
+<td align="char" char=".">10.4 (5.5-18.8)</td>
+<td align="char" char=".">1 (&#x003C;1)</td>
+<td align="char" char=".">3 (1)</td>
+</tr>
+<tr>
+<td align="left">Struck by person or object (non-motorized)</td>
+<td align="char" char=".">4 (4-9)</td>
+<td align="char" char=".">49 (15)</td>
+<td align="char" char=".">2 (1-3)</td>
+<td align="char" char=".">8.4 (4.3-17.8)</td>
+<td align="char" char=".">10 (3)</td>
+<td align="char" char=".">21 (6)</td>
+</tr>
+<tr>
+<td align="left">Sledding</td>
+<td align="char" char=".">8 (4-9)</td>
+<td align="char" char=".">7 (7)</td>
+<td align="char" char=".">2 (1-4)</td>
+<td align="char" char=".">13.0 (5.6-27.6)</td>
+<td align="char" char=".">2 (2)</td>
+<td align="char" char=".">7 (6)</td>
+</tr>
+<tr>
+<td align="left">Animal-related</td>
+<td align="char" char=".">9 (4-10)</td>
+<td align="char" char=".">9 (13)</td>
+<td align="char" char=".">2 (1-6)</td>
+<td align="char" char=".">16.7 (6.9-43.0)</td>
+<td align="char" char=".">2 (3)</td>
+<td align="char" char=".">5 (7)</td>
+</tr>
+<tr>
+<td align="left">Other*</td>
+<td align="char" char=".">4 (4-9)</td>
+<td align="char" char=".">12 (8)</td>
+<td align="char" char=".">1 (1-3)</td>
+<td align="char" char=".">6.8 (3.4-19.6)</td>
+<td align="char" char=".">6 (4)</td>
+<td align="char" char=".">14 (9)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p>Data presented as N (%) and median (interquartile range) for categorical and continuous variables, respectively. &#x2020;All variables demonstrated statistically significant variation by mechanism (p&#x003C;0.05) on chi-square and Kruskal-Wallis tests for categorical and continuous variables, respectively.*Other category includes water transport, explosion, airplane, strain/overexertion, and abuse/neglect not elsewhere classifiable</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Frequencies of high-risk injury patterns, for the entire cohort and for each mechanism individually, are provided in <xref ref-type="table" rid="t0004">Table 4</xref>. The most common high-risk pattern was CNS injury (21% of all injuries), followed by abdominal organ injury (8%). Mechanisms most likely to produce a CNS injury included being struck by a person or non-motorized object (39%), motor vehicle occupant (38%), and bicycle vs. motorized vehicle (28%). Thoracic and abdominal organ injuries were most prevalent among motor vehicle occupants, stab wounds, and gunshot wounds. Pelvic fractures were uncommon, but had their highest prevalence among pedestrians struck by motorized vehicles (10%). Vascular injuries were generally rare among blunt mechanisms. The only exception was animal-related injuries, for which the prevalence was 6%, comparable to the 9% and 6% prevalence among stab wounds and gunshot wounds, respectively. Combined CNS and non-CNS injury patterns occurred most frequently in motor vehicle occupants (13%), bicycle vs. motorized vehicle (7%), and pedestrian vs. motorized vehicle (7%).</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4</label>
+<caption><title>Comparison of mechanisms by prevalence of high-risk injury patterns&#x2020;</title></caption>
+<table border="1">
+<thead>
+<tr>
+<th align="left" rowspan="2"></th>
+<th align="left" rowspan="2">Central nervous system (CNS) injury</th>
+<th align="center" colspan="4">Non-CNS torso injury</th>
+<th align="left" rowspan="2">Combined CNS &#x0026; non-CNS injury</th>
+</tr>
+<tr>
+<th align="left">Thoracic organ</th>
+<th align="left">Abdominal/ pelvic organ</th>
+<th align="left">Pelvic fracture</th>
+<th align="left">Vascular disruption</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Overall</td>
+<td align="char" char=".">1179 (21)</td>
+<td align="char" char=".">323 (6)</td>
+<td align="char" char=".">435 (8)</td>
+<td align="char" char=".">133 (2)</td>
+<td align="char" char=".">39 (1)</td>
+<td align="char" char=".">142 (3)</td>
+</tr>
+<tr>
+<td align="left" colspan="7">Penetrating</td>
+</tr>
+<tr>
+<td align="left">Gunshot wound</td>
+<td align="char" char=".">27 (23)</td>
+<td align="char" char=".">22 (19)</td>
+<td align="char" char=".">17 (15)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7 (6)</td>
+<td align="char" char=".">2 (2)</td>
+</tr>
+<tr>
+<td align="left">Stab, cut, or impalement</td>
+<td align="char" char=".">5 (8)</td>
+<td align="char" char=".">14 (21)</td>
+<td align="char" char=".">11 (17)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">6 (9)</td>
+<td align="char" char=".">1 (2)</td>
+</tr>
+<tr>
+<td align="left" colspan="7">Blunt</td>
+</tr>
+<tr>
+<td align="left" colspan="7">Motor vehicle-related</td>
+</tr>
+<tr>
+<td align="left">Motor vehicle occupant</td>
+<td align="char" char=".">202 (38)</td>
+<td align="char" char=".">112 (21)</td>
+<td align="char" char=".">114 (22)</td>
+<td align="char" char=".">49 (9)</td>
+<td align="char" char=".">5 (1)</td>
+<td align="char" char=".">69 (13)</td>
+</tr>
+<tr>
+<td align="left">Motorcycle/dirt bike</td>
+<td align="char" char=".">24 (13)</td>
+<td align="char" char=".">14 (8)</td>
+<td align="char" char=".">25 (14)</td>
+<td align="char" char=".">4 (2)</td>
+<td align="char" char=".">3 (2)</td>
+<td align="char" char=".">5 (3)</td>
+</tr>
+<tr>
+<td align="left">All-terrain vehicle</td>
+<td align="char" char=".">124 (26)</td>
+<td align="char" char=".">36 (7)</td>
+<td align="char" char=".">39 (8)</td>
+<td align="char" char=".">20 (4)</td>
+<td align="char" char=".">4 (1)</td>
+<td align="char" char=".">10 (2)</td>
+</tr>
+<tr>
+<td align="left">Snowmobile</td>
+<td align="char" char=".">44 (17)</td>
+<td align="char" char=".">15 (6)</td>
+<td align="char" char=".">14 (6)</td>
+<td align="char" char=".">10 (4)</td>
+<td align="char" char=".">2 (1)</td>
+<td align="char" char=".">4 (2)</td>
+</tr>
+<tr>
+<td align="left">Bicycle vs. motorized vehicle</td>
+<td align="char" char=".">24 (28)</td>
+<td align="char" char=".">15 (17)</td>
+<td align="char" char=".">7 (8)</td>
+<td align="char" char=".">8 (9)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">6 (7)</td>
+</tr>
+<tr>
+<td align="left">Pedestrian vs. motorized vehicle</td>
+<td align="char" char=".">48 (24)</td>
+<td align="char" char=".">29 (14)</td>
+<td align="char" char=".">25 (12)</td>
+<td align="char" char=".">20 (10)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">14 (7)</td>
+</tr>
+<tr>
+<td align="left" colspan="7">Not motor vehicle-related</td>
+</tr>
+<tr>
+<td align="left">Bicycle</td>
+<td align="char" char=".">67 (18)</td>
+<td align="char" char=".">4 (1)</td>
+<td align="char" char=".">49 (13)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1 (&#x003C;1)</td>
+<td align="char" char=".">4 (1)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from skateboard</td>
+<td align="char" char=".">14 (15)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">3 (3)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from building</td>
+<td align="char" char=".">48 (35)</td>
+<td align="char" char=".">9 (6)</td>
+<td align="char" char=".">6 (4)</td>
+<td align="char" char=".">2 (1)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7 (5)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from skis/snowboard</td>
+<td align="char" char=".">10 (5)</td>
+<td align="char" char=".">5 (3)</td>
+<td align="char" char=".">26 (13)</td>
+<td align="char" char=".">7 (4)</td>
+<td align="char" char=".">1 (1)</td>
+<td align="char" char=".">2 (1)</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; from playground equipment</td>
+<td align="char" char=".">16 (6)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">5 (2)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">3 (1)</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left">Fall &#x2013; other</td>
+<td align="char" char=".">287 (20)</td>
+<td align="char" char=".">12 (1)</td>
+<td align="char" char=".">25 (2)</td>
+<td align="char" char=".">3 (&#x003C;1)</td>
+<td align="char" char=".">2 (&#x003C;1)</td>
+<td align="char" char=".">3 (&#x003C;1)</td>
+</tr>
+<tr>
+<td align="left">Sports</td>
+<td align="char" char=".">36 (9)</td>
+<td align="char" char=".">8 (2)</td>
+<td align="char" char=".">26 (6)</td>
+<td align="char" char=".">4 (1)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left">Struck by person or object (non-motorized)</td>
+<td align="char" char=".">139 (39)</td>
+<td align="char" char=".">9 (3)</td>
+<td align="char" char=".">24 (7)</td>
+<td align="char" char=".">3 (1)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">6 (2)</td>
+</tr>
+<tr>
+<td align="left">Sledding</td>
+<td align="char" char=".">21 (19)</td>
+<td align="char" char=".">5 (5)</td>
+<td align="char" char=".">7 (6)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">2 (2)</td>
+</tr>
+<tr>
+<td align="left">Animal-related</td>
+<td align="char" char=".">17 (25)</td>
+<td align="char" char=".">6 (9)</td>
+<td align="char" char=".">6 (9)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">4 (6)</td>
+<td align="char" char=".">2 (3)</td>
+</tr>
+<tr>
+<td align="left">Other*</td>
+<td align="char" char=".">26 (16)</td>
+<td align="char" char=".">8 (5)</td>
+<td align="char" char=".">6 (4)</td>
+<td align="char" char=".">3 (2)</td>
+<td align="char" char=".">1 (1)</td>
+<td align="char" char=".">5 (3)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p>Data presented as N(%).&#x2020;All injury patterns demonstrated statistically significant variation by mechanism (p&#x003C;0.05) on chi-square test.*Other category includes water transport, explosion, airplane crash, strain/overexertion, and abuse/neglect not elsewhere classifiable.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p><xref ref-type="table" rid="t0005">Table 5</xref> shows the prevalence of high-risk injury patterns among children who died of their injuries. The most common pattern among fatalities was CNS injury (73%), followed by thoracic organ injury (28%). Combined CNS and non-CNS injuries were present in 22% of fatalities.</p>
+<table-wrap id="t0005" orientation="portrait">
+<label>Table 5</label>
+<caption><title>Prevalence of high-risk injury patterns among fatalities</title></caption>
+<table border="1">
+<thead>
+<tr>
+<th align="left">High-risk injury pattern</th>
+<th align="left">Frequency among fatalities (n=116)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Central nervous system (CNS) injury</td>
+<td align="char" char=".">85 (73)</td>
+</tr>
+<tr>
+<td align="left">Non-CNS torso injury</td>
+<td align="left">&#160;</td>
+</tr>
+<tr>
+<td align="left">Thoracic organ</td>
+<td align="char" char=".">32 (28)</td>
+</tr>
+<tr>
+<td align="left">Abdominal/ pelvic organ</td>
+<td align="char" char=".">20 (17)</td>
+</tr>
+<tr>
+<td align="left">Pelvic fracture</td>
+<td align="char" char=".">7 (6)</td>
+</tr>
+<tr>
+<td align="left">Vascular disruption</td>
+<td align="char" char=".">5 (4)</td>
+</tr>
+<tr>
+<td align="left">Combined CNS + non-CNS injury</td>
+<td align="char" char=".">26 (22)</td>
+</tr>
+<tr>
+<td align="left">Data presented as N (%).</td>
+<td align="left">&#160;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>DISCUSSION</title>
+<p>This study provides an extensive overview of the largest cohort of pediatric trauma patients in Alaska to date. Mechanisms of injury varied widely across different demographics. As expected in such a large and geographically diverse state as Alaska, injury mechanisms reflect the characteristics of their respective geographic areas. More off-road than on-road motorized vehicle injuries occurred in remote areas, a finding consistent with previous studies (<xref ref-type="bibr" rid="cit0006">6</xref>). Age group distributions are similar to the rest of the United States (<xref ref-type="bibr" rid="cit0007">7</xref>). The high prevalence of CNS injury among pediatric trauma victims as a whole, and especially among fatalities, highlight the high impact of pediatric CNS injury demonstrated in other populations (<xref ref-type="bibr" rid="cit0008">8</xref>).</p>
+<p>This study&#x2019;s findings are expected to be useful in both public health and clinical medical practice. Armed with the knowledge of which mechanisms are most common and which have the greatest impact on resource utilization and outcome, Alaskan public health officials can better focus their resources on primary and secondary prevention. The frequency and morbidity of motor vehicle-related injuries supports the ongoing need for safety education programs and vehicle-appropriate protective equipment use such as seatbelts, car seats, and helmets. Such programs should reflect the makeup of the community, placing greater emphasis on off-road vehicle use in rural areas. Though uncommon, the high morbidity and mortality associated with gunshot wounds in the pediatric population underscores the need for ongoing prevention efforts for firearm injuries (<xref ref-type="bibr" rid="cit0009">9</xref>). The &#x201C;struck by person or non-motorized object&#x201D; mechanism likely includes a large proportion of non-accidental trauma, accounting for the very high proportion of CNS injuries (39%) produced by this mechanism. Previous studies have demonstrated that morbidity of non-accidental trauma exceeds that of accidental trauma (<xref ref-type="bibr" rid="cit0010">10</xref>, <xref ref-type="bibr" rid="cit0011">11</xref>). Although not specifically addressed by this study, interpersonal violence and substance abuse are endemic problems in Alaska that require ongoing attention and further study (<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>). The combined CNS and non-CNS injury pattern occurred in only 3% of the overall cohort but was present in 22% of fatalities, reinforcing the danger this pattern poses and the need for effective prevention and treatment strategies.</p>
+<p>Clinical practitioners who care for pediatric trauma patients may find it valuable to understand which injury patterns a given mechanism is likely to produce. Knowledge of pre-test probabilities for specific injuries may facilitate more judicious use of imaging modalities in the trauma workup for a given mechanism. More focused use of radiographic imaging could also help decrease problematic ionizing radiation exposure in children (<xref ref-type="bibr" rid="cit0014">14</xref>), while better correlation of mechanism of injury with the prevalence of high-risk injury patterns may facilitate triage and transfer decisions. This is especially relevant for head trauma in remote areas where limited diagnostic modalities are available and emergent air transport itself carries relatively high risk (<xref ref-type="bibr" rid="cit0015">15</xref>). The need for evidence-based trauma guidelines appropriate to Alaska&#x2019;s unique environment has long been recognized by the state trauma committee. In 2003, the committee convened a Head Trauma Guideline Task Force to develop clinical guidelines for computed tomography scanning, neurotrauma consultation, and transfer for head-injured adults and children (unpublished document).</p>
+<p>The findings of this study are subject to some limitations. Registry data may suffer from incomplete or equivocal documentation, resulting in information bias. To minimize information bias, each record was manually verified against its narrative description to ensure accurate and precise E-code assignment. Since the distinction between accidental and non-accidental injury was often equivocally documented, categorization was done by objective mechanism alone, with no attempt made to distinguish mechanisms by intent. The quality of state registry data could potentially be improved by more rigorous categorization of injury intent in the future. Survival bias may also influence the results. Since deaths in the field are not routinely entered into the registry, some very severe injuries may have been excluded from analysis.</p>
+<p>Despite its limitations, this large series serves as an important reference and a starting point for future studies in this population. More detailed analyses of motorized vehicle injuries are needed to delineate patterns of protective equipment use, such as seatbelts and helmets. High-risk injury patterns should be more closely evaluated to define better predictors of occurrence and possible mitigating factors, such as the accessibility of timely and appropriate trauma care. Such data will provide valuable guidance as Alaska&#x2019;s pediatric trauma system continues to be developed and refined.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Berger</surname> <given-names>LR</given-names></string-name>, <string-name><surname>Wallace</surname> <given-names>LJ</given-names></string-name>, <string-name><surname>Bill</surname> <given-names>NM</given-names></string-name></person-group>. <article-title>Injuries and injury prevention among indigenous children and young people</article-title>. <source>Pediatr Clin North Am</source>. <year>2009</year>;<volume>56</volume>(<issue>6</issue>):<fpage>1519</fpage>-<lpage>37</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hamilton</surname> <given-names>BE</given-names></string-name>, <string-name><surname>Hoyert</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Martin</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Strobino</surname> <given-names>DM</given-names></string-name>, <string-name><surname>Guyer</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Annual summary of vital statistics: 2010-2011</article-title>. <source>Pediatrics</source>. <year>2013</year>;<volume>131</volume>(<issue>3</issue>):<fpage>548</fpage>-<lpage>58</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="web"><collab>American College of Surgeons Committee on Trauma</collab>. <source>Trauma System Consultation, State of Alaska</source>, <source>2008</source>. <ext-link ext-link-type="uri" xlink:href="http://dhss.alaska.gov/dph/Emergency/Documents/trauma/ASC-Trauma-Recs.pdf">http://dhss.alaska.gov/dph/Emergency/Documents/trauma/ASC-Trauma-Recs.pdf</ext-link> (cited May 30, 2014).</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kilkenny</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Moore</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Simonsen</surname> <given-names>BL</given-names></string-name>, <string-name><surname>Johnson</surname> <given-names>MS</given-names></string-name></person-group>. <article-title>The Alaska Trauma Registry</article-title>. <source>Alaska Med</source>. <year>1992</year>;<volume>34</volume>(<issue>3</issue>):<fpage>127</fpage>-<lpage>34</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tepas</surname> <given-names>JJ</given-names>, <suffix>3rd</suffix></string-name>, <string-name><surname>Frykberg</surname> <given-names>ER</given-names></string-name>, <string-name><surname>Schinco</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Pieper</surname> <given-names>P</given-names></string-name>, <string-name><surname>DiScala</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Pediatric trauma is very much a surgical disease</article-title>. <source>Ann Surg</source>. <year>2003</year>;<volume>237</volume>(<issue>6</issue>):<fpage>775</fpage>-<lpage>80</lpage>; discussion <fpage>80</fpage>-<lpage>1</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Landen</surname> <given-names>MG</given-names></string-name>, <string-name><surname>Middaugh</surname> <given-names>J</given-names></string-name>, <string-name><surname>Dannenberg</surname> <given-names>AL</given-names></string-name></person-group>. <article-title>Injuries associated with snowmobiles, Alaska, 1993-1994</article-title>. <source>Public Health Rep</source>. <year>1999</year>;<volume>114</volume>(<issue>1</issue>):<fpage>48</fpage>-<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Borse</surname> <given-names>NN</given-names></string-name>, <string-name><surname>Gilchrist</surname> <given-names>J</given-names></string-name>, <string-name><surname>Dellinger</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Rudd</surname> <given-names>RA</given-names></string-name>, <string-name><surname>Ballesteros</surname> <given-names>MF</given-names></string-name>, <string-name><surname>Sleet</surname> <given-names>DA</given-names></string-name></person-group>. <article-title>Unintentional childhood injuries in the United States: key findings from the CDC childhood injury report</article-title>. <source>J Safety Res</source>. <year>2009</year>;<volume>40</volume>(<issue>1</issue>):<fpage>71</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Keenan</surname> <given-names>HT</given-names></string-name>, <string-name><surname>Bratton</surname> <given-names>SL</given-names></string-name></person-group>. <article-title>Epidemiology and outcomes of pediatric traumatic brain injury</article-title>. <source>Dev Neurosci</source>. <year>2006</year>;<volume>28</volume>(<issue>4-5</issue>):<fpage>256</fpage>-<lpage>63</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Newgard</surname> <given-names>CD</given-names></string-name>, <string-name><surname>Kuppermann</surname> <given-names>N</given-names></string-name>, <string-name><surname>Holmes</surname> <given-names>JF</given-names></string-name>, <string-name><surname>Haukoos</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Wetzel</surname> <given-names>B</given-names></string-name>, <string-name><surname>Hsia</surname> <given-names>RY</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Gunshot injuries in children served by emergency services</article-title>. <source>Pediatrics</source>. <year>2013</year>;<volume>132</volume>(<issue>5</issue>):<fpage>862</fpage>-<lpage>70</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Roaten</surname> <given-names>JB</given-names></string-name>, <string-name><surname>Partrick</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Nydam</surname> <given-names>TL</given-names></string-name>, <string-name><surname>Bensard</surname> <given-names>DD</given-names></string-name>, <string-name><surname>Hendrickson</surname> <given-names>RJ</given-names></string-name>, <string-name><surname>Sirotnak</surname> <given-names>AP</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Nonaccidental trauma is a major cause of morbidity and mortality among patients at a regional level 1 pediatric trauma center</article-title>. <source>J Pediatr Surg</source>. <year>2006</year>;<volume>41</volume>(<issue>12</issue>):<fpage>2013</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Deans</surname> <given-names>KJ</given-names></string-name>, <string-name><surname>Minneci</surname> <given-names>PC</given-names></string-name>, <string-name><surname>Lowell</surname> <given-names>W</given-names></string-name>, <string-name><surname>Groner</surname> <given-names>JI</given-names></string-name></person-group>. <article-title>Increased morbidity and mortality of traumatic brain injury in victims of nonaccidental trauma</article-title>. <source>J Trauma Acute Care Surg</source>. <year>2013</year>;<volume>75</volume>(<issue>1</issue>):<fpage>157</fpage>-<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Blum</surname> <given-names>RW</given-names></string-name>, <string-name><surname>Harmon</surname> <given-names>B</given-names></string-name>, <string-name><surname>Harris</surname> <given-names>L</given-names></string-name>, <string-name><surname>Bergeisen</surname> <given-names>L</given-names></string-name>, <string-name><surname>Resnick</surname> <given-names>MD</given-names></string-name></person-group>. <article-title>American Indian--Alaska Native youth health</article-title>. <source>JAMA</source>. <year>1992</year>;<volume>267</volume>(<issue>12</issue>):<fpage>1637</fpage>-<lpage>44</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hill</surname> <given-names>R</given-names></string-name>, <string-name><surname>Wells</surname> <given-names>RS</given-names></string-name>, <string-name><surname>Andon</surname> <given-names>H</given-names></string-name>, <string-name><surname>Ballew</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Non-fatal injury hospitalizations among Alaska natives, 1994--1999: results from the Alaska Trauma Registry</article-title>. <source>Alaska Med</source>. <year>2004</year>;<volume>46</volume>(<issue>2</issue>):<fpage>37</fpage>-<lpage>48</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Goske</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Applegate</surname> <given-names>KE</given-names></string-name>, <string-name><surname>Bulas</surname> <given-names>D</given-names></string-name>, <string-name><surname>Butler</surname> <given-names>PF</given-names></string-name>, <string-name><surname>Callahan</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Coley</surname> <given-names>BD</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Image Gently: progress and challenges in CT education and advocacy</article-title>. <source>Pediatr Radiol</source>. <year>2011</year>;<volume>41</volume> <supplement>Suppl 2</supplement>:<fpage>461</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><collab>Centers for Disease Control and Prevention (CDC)</collab>. <article-title>Factors associated with pilot fatalities in work-related aircraft crashes--Alaska, 1990-1999</article-title>. <source>Morb Mortal Wkly Rep</source>. <year>2002</year>;<volume>51</volume>(<issue>16</issue>):<fpage>347</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

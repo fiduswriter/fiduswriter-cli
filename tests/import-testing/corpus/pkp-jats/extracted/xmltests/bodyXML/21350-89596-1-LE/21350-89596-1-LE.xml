@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21350-89596-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The frequency of HLA alleles in a population of Inuit women of northern Quebec</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Metcalfe</surname>
+<given-names initials="S.">Stephanie</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Roger</surname>
+<given-names initials="M.">Michel</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004">4</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Faucher</surname>
+<given-names initials="M.C.">Marie-Claude</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004">4</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Coutl&#x00E9;e</surname>
+<given-names initials="F.">Fran&#x00E7;ois</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002">2</xref>
+<xref ref-type="aff" rid="aff0004">4</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Franco</surname>
+<given-names initials="E.L.">Eduardo L.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001">1</xref>
+<xref ref-type="aff" rid="aff0002">2</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Brassard</surname>
+<given-names initials="P.">Paul</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001">1</xref>
+<xref ref-type="aff" rid="aff0003">3</xref>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Departments of Epidemiology, Biostatistics and Occupational Health</aff>
+<aff id="aff0002"><sup>2</sup>Oncology</aff>
+<aff id="aff0003"><sup>3</sup>Medicine</aff>
+<aff id="aff0004"><sup>4</sup>McGill University, Montreal Canada and Department of Microbiology, Centre Hospitalier de l&#x2019;Universit&#x00E9; de Montr&#x00E9;al Montreal Canada.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Dr. Paul Brassard <email>paul.brassard@mcgill.ca</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2016-02-29"><day>29</day><month>02</month><year>2016</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold><italic>Background:</italic></bold> Human leukocyte antigen (HLA) alleles code for proteins that are involved in the recognition of foreign antigens and activation of the immune system. The frequency of HLA alleles vary across different populations. <bold><italic>Objective:</italic></bold> To describe the frequency of HLA alleles in a population of Inuit women of Nunavik, Quebec, Canada. <bold><italic>Design:</italic></bold> A cohort of women was recruited from four different communities between January 2002 and December 2007. HLA-B*07, HLA-DQB1*03, DQB1*06:02, DRB1*13 and DRB1*15:01alleles were typed by PCR sequence-specific primers (PCR-SSP) and HLA-E and G alleles were type by DNA sequencing procedures. <bold><italic>Results:</italic></bold> We obtained data on 524 participants. The most frequent HLA alleles in this population were HLA-E*01:03, HLA-G*01:04:01, and HLA-DQB1*03 and they were found in 89%, 75% and 94% of the population, respectively. <bold><italic>Conclusions:</italic></bold> We established the frequency of select HLA alleles a population of Inuit women of Nanavik, Quebec and compared them to other Canadian populations.</p>
+</abstract>
+<counts>
+<fig-count count="1"/>
+<table-count count="3"/>
+<ref-count count="18"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Nunavik is the arctic and sub-arctic region of Northern Quebec, Canada. For 4,000 years this region has been inhabited by nomads, the first residents of Nunavik travelled from Asia to North America via the Bering Strait. The Inuit people are descendants of the Thule, who appeared in the western part of Northern Canada around 1000 AD. The earliest archaeological evidence of the Thule people in Nunavik dates back to around the 13<sup>th</sup> century. (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>) Today, Nunavik&#x2019;s population of 11,000 lives in 14 communities along the coast of Hudson Bay, Hudson Straight, and Ungava Bay. Ninety percent of the population of Nunavik self-identifies as Inuit. This population is not only geographically isolated but has a unique cultural and sociodemographic make-up. (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0003">3</xref>) (<xref ref-type="fig" rid="f0001">Figure 1</xref>)</p>
+<fig id="f0001">
+<label>Figure 1:</label>
+<caption><title>The location of Nunavik, Quebec in North America</title></caption>
+<graphic xlink:href="21350-89596-1-LE_F0001.jpg"/>
+</fig>
+<p>Human leukocyte antigens (HLA) are part of the major histocompatibility complex (MHC) in humans. The HLA family of genes code for cell surface proteins, which present antigens (foreign or self) to immune cells, and other proteins involved in internal processing of antigens. (<xref ref-type="bibr" rid="cit0004">4</xref>-<xref ref-type="bibr" rid="cit0006">6</xref>) HLA class I proteins include HLA-A, B, C, E, F, and G and are expressed on all nucleated cells. Class II proteins include HLA-DP, DQ, and DR and are expressed on immune cells (lymphocytes and macrophages). (<xref ref-type="bibr" rid="cit0004">4</xref>)</p>
+<p>HLA genes are highly polymorphic allowing HLA proteins to bind to and present a variety of antigenic proteins to immune cells. (<xref ref-type="bibr" rid="cit0004">4</xref>) Determining which HLA alleles are present in a population (and their frequencies) could provide insights into the origin of Native American groups, the evolution of HLA polymorphisms (a point in a DNA sequence where there is variation), and the population&#x2019;s genetic susceptibility to disease. Polymorphisms in various HLA genes have been linked with susceptibility to viral infections such as HPV, HIV, HBV and HCV. (<xref ref-type="bibr" rid="cit0004">4</xref>-<xref ref-type="bibr" rid="cit0008">8</xref>) It is hypothesised that individuals with HLA polymorphisms with a higher binding affinity to a particular viral antigen are better at clearing the infection.</p>
+<p>An allele is an alternative form or version of a gene. An individual&#x2019;s genotype is the two alleles inherited for a particular gene. If an individual is homozygous for a gene both their alleles are the same and if they are heterozygous they have two different versions of the allele. A haplotype is a set of DNA polymorphisms along a chromosome that tend to be inherited together. (<xref ref-type="bibr" rid="cit0009">9</xref>) HLA alleles are named in this way: HLA&#x2013;locus name*allele number. The first two numbers after the asterix (*) are the allele number and any numbers after that are the allele subtype. (<xref ref-type="bibr" rid="cit0010">10</xref>) For example HLA-G*01:04:01, 01 is the allele number and 04:01 is the allele subtype.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>The data used for this analysis was taken from a prospective cohort of Inuit women used to study the prevalence, incidence and determinants of human papillomavirus (HPV) infection. Details of this study have been previously published. (<xref ref-type="bibr" rid="cit0011">11</xref>) Nurse practitioners systematically asked women aged 15-69 presenting for a regularly scheduled Pap test at a clinic in one of the four participating communities between January 2002 and December 2007 if they wanted to participate. All eligible women provided written consent and ethics approval was obtained from the McGill Institutional Review Board and the Tulattavik Health Center.</p>
+<p>At enrolment cervical specimens were collected and used for HLA typing. Low-resolution typing was used to determine the presence of HLA-B*07 and four class II alleles: HLA-DQB1*03, DQB1*06:02, DRB1*13, and DRB1*15:01 (these alleles were associated with cervical cancer in previous literature and were chosen a priori). They were typed using a PCR technique that used sequence-specific primers (PCR-SSP), according to a well-established procedure where pairs of oligonucleotides were used as primers for amplification of the HLA alleles. (<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>) Class I HLA-E and G alleles were typed using high resolution DNA typing and therefore all of the alleles present in the population were captured. HLA-G and HLA-E alleles were determined through direct DNA sequencing of the nucleotide regions encompassing the HLA-E exon 3 (218bp) and HLA-G exons 2-4 (1718bp) using purified DNA from cervical samples. (<xref ref-type="bibr" rid="cit0014">14</xref>)</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>The study population comprised 524 women. The most common class I and II alleles were HLA-E*01:03 and HLA-DQB1*03 which were found in 89.3% and 94.2% of women, respectively. HLA-B*07, DQB1*06:02, DRB1*13, and DRB1*15:01 were all found in less than 5% of the women in this population. (<xref ref-type="table" rid="t0001">Table 1</xref>) <xref ref-type="table" rid="t0002">Table 2</xref> shows the HLA haplotypes of the five alleles which were chosen a priori (HLA-B*07, DQB1*03, DQB1*06:02, DRB1*13, DRB1*15:01). None of these haplotypes were present in more than 5% of the population.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>The frequency of HLA alleles, both the frequency of women with the allele (N=524) and for HLA-G and E the frequency of alleles in the population (N=1048)</title></caption>
+<table>
+<thead>
+<tr>
+<th rowspan="2" valign="bottom">HLA Allele</th>
+<th colspan="3" valign="bottom">Frequency of women with HLA allele</th>
+<th colspan="3" valign="bottom">Frequency of the HLA alleles in the population</th>
+</tr>
+<tr>
+<th>n</th>
+<th>N*</th>
+<th>%</th>
+<th>n</th>
+<th>N</th>
+<th>%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left" valign="bottom">HLA-B*07</td>
+<td align="center">23</td>
+<td align="center">514</td>
+<td align="center">4.47</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-E*01:01</td>
+<td align="center">293</td>
+<td align="center">524</td>
+<td align="center">55.92</td>
+<td align="center">343</td>
+<td align="center">1048</td>
+<td align="center">32.73</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-E*01:03</td>
+<td align="center">468</td>
+<td align="center">524</td>
+<td align="center">89.31</td>
+<td align="center">693</td>
+<td align="center">1048</td>
+<td align="center">66.13</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-G*01:01:01</td>
+<td align="center">278</td>
+<td align="center">524</td>
+<td align="center">52.86</td>
+<td align="center">328</td>
+<td align="center">1048</td>
+<td align="center">31.30</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-G*01:01:02</td>
+<td align="center">146</td>
+<td align="center">524</td>
+<td align="center">28.82</td>
+<td align="center">159</td>
+<td align="center">1048</td>
+<td align="center">15.17</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-G*01:01:03</td>
+<td align="center">11</td>
+<td align="center">524</td>
+<td align="center">2.10</td>
+<td align="center">11</td>
+<td align="center">1048</td>
+<td align="center">1.05</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-G*01:01:08</td>
+<td align="center">4</td>
+<td align="center">524</td>
+<td align="center">0.76</td>
+<td align="center">4</td>
+<td align="center">1048</td>
+<td align="center">0.38</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-G*01:03</td>
+<td align="center">4</td>
+<td align="center">524</td>
+<td align="center">0.76</td>
+<td align="center">4</td>
+<td align="center">1048</td>
+<td align="center">0.38</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-G*01:04:01</td>
+<td align="center">399</td>
+<td align="center">524</td>
+<td align="center">75.38</td>
+<td align="center">526</td>
+<td align="center">1048</td>
+<td align="center">50.19</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-G*01:06</td>
+<td align="center">13</td>
+<td align="center">524</td>
+<td align="center">2.48</td>
+<td align="center">14</td>
+<td align="center">1048</td>
+<td align="center">1.34</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-G*01:07</td>
+<td align="center">1</td>
+<td align="center">524</td>
+<td align="center">0.19</td>
+<td align="center">1</td>
+<td align="center">1048</td>
+<td align="center">0.10</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-DQB1*03</td>
+<td align="center">486</td>
+<td align="center">516</td>
+<td align="center">94.19</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-DQB1*06:02</td>
+<td align="center">19</td>
+<td align="center">523</td>
+<td align="center">3.63</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-DRB1*13</td>
+<td align="center">25</td>
+<td align="center">532</td>
+<td align="center">4.70</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left" valign="bottom">HLA-DRB1*15:01</td>
+<td align="center">20</td>
+<td align="center">527</td>
+<td align="center">3.80</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+<td align="center">&#x00A0;</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><label>*</label><p>The denominator is not always consistent because some of the specimens could not be tested by PCR.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>The frequency of women with HLA haplotypes (N=524)</title></caption>
+<table>
+<thead>
+<tr>
+<th>HLA Haplotype</th>
+<th>n</th>
+<th>N*</th>
+<th>%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">B*07-DQB1*03</td>
+<td align="center">18</td>
+<td align="center">494</td>
+<td align="center">3.64</td>
+</tr>
+<tr>
+<td align="left">B*07-DQB1*06:02</td>
+<td align="center">8</td>
+<td align="center">479</td>
+<td align="center">1.67</td>
+</tr>
+<tr>
+<td align="left">B*07-DRB1*13</td>
+<td align="center">1</td>
+<td align="center">510</td>
+<td align="center">0.20</td>
+</tr>
+<tr>
+<td align="left">B*07-DRB1*15:01</td>
+<td align="center">8</td>
+<td align="center">502</td>
+<td align="center">1.59</td>
+</tr>
+<tr>
+<td align="left">DQB1*03-DQB1*06:02</td>
+<td align="center">13</td>
+<td align="center">505</td>
+<td align="center">2.57</td>
+</tr>
+<tr>
+<td align="left">DQB1*03-DRB1*13</td>
+<td align="center">15</td>
+<td align="center">511</td>
+<td align="center">2.94</td>
+</tr>
+<tr>
+<td align="left">DQB1*03-DRB1*15:01</td>
+<td align="center">14</td>
+<td align="center">507</td>
+<td align="center">2.76</td>
+</tr>
+<tr>
+<td align="left">DQB1*06:02-DRB1*13</td>
+<td align="center">1</td>
+<td align="center">517</td>
+<td align="center">0.19</td>
+</tr>
+<tr>
+<td align="left">DRB1*15:01-DQB1*06:02</td>
+<td align="center">19</td>
+<td align="center">511</td>
+<td align="center">3.72</td>
+</tr>
+<tr>
+<td align="left">DRB1*15:01-DRB1*13</td>
+<td align="center">1</td>
+<td align="center">520</td>
+<td align="center">0.19</td>
+</tr>
+<tr>
+<td align="left">B*07-DRB1*15:01-DQB1*06:02</td>
+<td align="center">8</td>
+<td align="center">487</td>
+<td align="center">1.64</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><label>*</label><p>The denominator is not always consistent because some of the specimens could not be amplified.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Two HLA-E alleles and eight HLA-G alleles were found in the population of Nunavik. HLA-E*01:01, the wild type allele, made up 32.7% of the alleles in the population and HLA-E*01:03 made up 66.2%. The most common HLA-G alleles were: HLA-G*01:04:01 (50.4%), G*01:01:01 (31.4%), and G*01:01:02 (15.2%). (<xref ref-type="table" rid="t0001">Table 1</xref>) 47.9% of the HLA-G alleles in this population were from the wild type HLA-G*01:01 lineage (includes HLA-G*01:01:01, G*01:01:02, G*01:01:03, and G*01:01:08). <xref ref-type="table" rid="t0003">Table 3</xref> shows the frequencies of the genotypes of HLA-G*01:01:01, G*01:01:02, and G*01:04:01.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3:</label>
+<caption><title>The frequency of the homozygous and heterozygous genotypes for the three most common HLA-G alleles (N=524)</title></caption>
+<table>
+<thead>
+<tr>
+<th>HLA-Genotype</th>
+<th>n</th>
+<th>N</th>
+<th>%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">G*01:01:01</td>
+<td>&#x00A0;</td>
+<td>&#x00A0;</td>
+<td>&#x00A0;</td>
+</tr>
+<tr>
+<td align="right">Homozygous</td>
+<td align="right">51</td>
+<td align="right">524</td>
+<td align="right">9.73</td>
+</tr>
+<tr>
+<td align="right">Heterozygous</td>
+<td align="right">227</td>
+<td align="right">524</td>
+<td align="right">43.32</td>
+</tr>
+<tr>
+<td align="right">Absent</td>
+<td align="right">244</td>
+<td align="right">524</td>
+<td align="right">46.56</td>
+</tr>
+<tr>
+<td align="left">G*01:01:02</td>
+<td>&#x00A0;</td>
+<td>&#x00A0;</td>
+<td>&#x00A0;</td>
+</tr>
+<tr>
+<td align="right">Homozygous</td>
+<td align="right">8</td>
+<td align="right">524</td>
+<td align="right">1.53</td>
+</tr>
+<tr>
+<td align="right">Heterozygous</td>
+<td align="right">138</td>
+<td align="right">524</td>
+<td align="right">26.34</td>
+</tr>
+<tr>
+<td align="right">Absent</td>
+<td align="right">376</td>
+<td align="right">524</td>
+<td align="right">71.76</td>
+</tr>
+<tr>
+<td align="left">G*01:04:01</td>
+<td>&#x00A0;</td>
+<td>&#x00A0;</td>
+<td>&#x00A0;</td>
+</tr>
+<tr>
+<td align="right">Homozygous</td>
+<td align="right">131</td>
+<td align="right">524</td>
+<td align="right">25.00</td>
+</tr>
+<tr>
+<td align="right">Heterozygous</td>
+<td align="right">268</td>
+<td align="right">524</td>
+<td align="right">51.15</td>
+</tr>
+<tr>
+<td align="right">Absent</td>
+<td align="right">125</td>
+<td align="right">524</td>
+<td align="right">23.85</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>This is the first known study to determine the frequency of HLA alleles in the Inuit of Nunavik, Quebec. A study by Leffell <italic>et al</italic>. investigated the frequency of HLA alleles in the Yup&#x2019;ik Inuit population of Alaska in which HLA-B*07:02, DRB1*15:01, DRB1*13:01 and DQB1*06:02 were present in less than 2% of the population and DQB1*03:01 had a frequency 61.7%. (<xref ref-type="bibr" rid="cit0015">15</xref>) On the basis of the distribution of these five alleles, the Yup&#x2019;ik population of Alaska and the Inuits of Nunavik are somewhat similar. Unfortunately, the Alaskan study did not type for HLA-E or G.</p>
+<p>In women living in Montreal, Quebec, the HLAB*07, HLA-DQB1*06:02, DRB1*13, and DRB1*15:01 alleles were all more frequent than in Nunavik. In two Montreal populations, their frequencies were 15%, 20%, 20%, and 23%, respectively. (<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0016">16</xref>) HLA-DQB1*03 was found in around 60% of the Montreal populations, whereas it was found in almost all of the Inuit women (94%). The reported haplotypes of these five alleles were again found in a greater proportion of the Montreal population than the Nunavik population. (<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0016">16</xref>)</p>
+<p>The HLA-G*01:01:01 and HLA-G*01:01:02 alleles were prevalent in Montreal women (45% and 24%), but HLA-G*01:04:01 (which was the most prevalent HLA-G allele in Nunavik, 50%) made up only 9% of the alleles in the population. (<xref ref-type="bibr" rid="cit0017">17</xref>) 21%, 7% and 2% of the Montreal population had homozygous HLA-G*01:01:01, G*01:01:02, and G*01:04:01 genotypes, respectively, and 46%, 34% and 14% had heterozygous G*01:01:01, G*01:01:02, and G*01:04:01 genotypes, respectively. (<xref ref-type="bibr" rid="cit0017">17</xref>) The Nunavik Inuit women had lower percentage of both heterozygote and homozygote HLA-G*01:01:01 and G*01:01:02 genotypes than the Montreal women. The heterozygote and homozygote and G*01:04:01 genotypes were found in 51% and 25% of the Nunavik population, a much greater proportion than in the Montreal population. (<xref ref-type="bibr" rid="cit0017">17</xref>)</p>
+<p>A study by Matte <italic>et al.</italic> compiled the frequencies of the HLA-G allele from ten populations around the world. (<xref ref-type="bibr" rid="cit0018">18</xref>) The most common alleles found were HLA-G*01:01:01, G*01:01:02, and G*01:04:01. In comparison, the Nunavik population had lower frequency of HLA-G*01:01:01 and G*01:01:02 and a higher frequency of HLA-G*01:04:01 than the majority of the populations that Matte <italic>et al.</italic> studied. In all populations but one the most frequent allele was G*01:01:01 (in the German/Croatian population HLA-G*01:01:02 was the most frequent allele). (<xref ref-type="bibr" rid="cit0018">18</xref>) In the Inuit population of Nunavik, the most common allele was HLA-G*01:04:01 (50%) which makes it unique among these populations.</p>
+<p>Limitations to this study include the possibility of regional differences of HLA frequencies within Nunavik territory and non-random recruitment. In conclusion, the frequency of HLA alleles in Nunavik, Quebec is different from that found in other Canadian populations and other populations around the world. Two alleles in particular, HLA-G*01:04:01 and HLA-DQB1*03 (found in 76% and 94% of individuals, respectively) were found more frequently in the Nunavik population than in other populations which have been studied. Clinical significance of these findings in terms of potential impact on HPV prevalence or persistence will be subsequently explored. These regional variations could have impact on disease outcome including not only HPV but also other morbidities such as autoimmune disorders and vaccine efficacy..</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="web"><collab>Association NT. About Nunavik</collab>. <year>2010</year>; <comment>Available from: <ext-link ext-link-type="uri" xlink:href="http://www.nunavik-tourism.com/">http://www.nunavik-tourism.com/</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="web"><source>Qu&#x00E9;bec OtsotGo. Nunavik: Adventure awaits!</source>; <comment>Available from: <ext-link ext-link-type="uri" xlink:href="http://www.bonjourquebec.com/qc-en/nunavik0.html">http://www.bonjourquebec.com/qc-en/nunavik0.html</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Canada</surname> <given-names>S</given-names></string-name></person-group>. <source>Aboriginal Population Profile Region du Nunavik</source>. <year>2006</year>; <comment>Available from: <ext-link ext-link-type="uri" xlink:href="http://www12.statcan.ca/census-recensement/2006/dp-pd/prof/92-594/details/page.cfm?Lang=E&#x0026;Geo1=HR&#x0026;Code1=2417&#x0026;Geo2=PR&#x0026;Code2=24&#x0026;Data=Count&#x0026;SearchText=Region%20du%20Nunavik&#x0026;SearchType=Begins&#x0026;SearchPR=01&#x0026;B1=All&#x0026;GeoLevel=PR&#x0026;GeoCode=2417">http://www12.statcan.ca/census-recensement/2006/dp-pd/prof/92-594/details/page.cfm?Lang=E&#x0026;Geo1=HR&#x0026;Code1=2417&#x0026;Geo2=PR&#x0026;Code2=24&#x0026;Data=Count&#x0026;SearchText=Region%20du%20Nunavik&#x0026;SearchType=Begins&#x0026;SearchPR=01&#x0026;B1=All&#x0026;GeoLevel=PR&#x0026;GeoCode=2417</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hildesheim</surname> <given-names>A</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>SS</given-names></string-name></person-group>. <article-title>Host and viral genetics and risk of cervical cancer: a review</article-title>. <source>Virus Res. [Review]</source>. <year>2002</year> Nov;<volume>89</volume>(<issue>2</issue>):<fpage>229</fpage>-<lpage>40</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chattopadhyay</surname> <given-names>K</given-names></string-name></person-group>. <article-title>A comprehensive review on host genetic susceptibility to human papillomavirus infection and progression to cervical cancer</article-title>. <source>Indian J Hum Genet</source>. <year>2011</year> Sep;<volume>17</volume>(<issue>3</issue>):<fpage>132</fpage>-<lpage>44</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>de Araujo Souza</surname> <given-names>PS</given-names></string-name>, <string-name><surname>Sichero</surname> <given-names>L</given-names></string-name>, <string-name><surname>Maciag</surname> <given-names>PC</given-names></string-name></person-group>. <article-title>HPV variants and HLA polymorphisms: the role of variability on the risk of cervical cancer</article-title>. <source>Future Oncol. [Review]</source>. <year>2009</year> Apr;<volume>5</volume>(<issue>3</issue>):<fpage>359</fpage>-<lpage>70</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zhang</surname> <given-names>SY</given-names></string-name>, <string-name><surname>Gu</surname> <given-names>HX</given-names></string-name>, <string-name><surname>Li</surname> <given-names>D</given-names></string-name>, <string-name><surname>Yang</surname> <given-names>SF</given-names></string-name>, <string-name><surname>Zhong</surname> <given-names>ZH</given-names></string-name>, <string-name><surname>Li</surname> <given-names>XK</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Association of human leukocyte antigen polymorphism with hepatitis B virus infection and genotypes</article-title>. <source>Jpn J Infect Dis. [Research Support, Non-U.S. Gov&#x2019;t]</source>. <year>2006</year> Dec;<volume>59</volume>(<issue>6</issue>):<fpage>353</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cangussu</surname> <given-names>LO</given-names></string-name>, <string-name><surname>Teixeira</surname> <given-names>R</given-names></string-name>, <string-name><surname>Campos</surname> <given-names>EF</given-names></string-name>, <string-name><surname>Rampim</surname> <given-names>GF</given-names></string-name>, <string-name><surname>Mingoti</surname> <given-names>SA</given-names></string-name>, <string-name><surname>Martins-Filho</surname> <given-names>OA</given-names></string-name>, <etal>et al</etal></person-group> <article-title>HLA class II alleles and chronic hepatitis C virus infection</article-title>. <source>Scand J Immunol. [Research Support, Non-U.S. Gov&#x2019;t]</source>. <year>2011</year> Sep;<volume>74</volume>(<issue>3</issue>):<fpage>282</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="web"><collab>Institute NHGR</collab>. <source>Talking Glossary of Genetic Terms</source>. <comment>Available from: <ext-link ext-link-type="uri" xlink:href="http://www.genome.gov/glossary/index.cfm">http://www.genome.gov/glossary/index.cfm</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="web"><collab>Institute ANR</collab>. <source>HLA nomenclature</source>. <year>2012</year>; <comment>Available from: <ext-link ext-link-type="uri" xlink:href="http://hla.alleles.org/announcement.html">http://hla.alleles.org/announcement.html</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hamlin-Douglas</surname> <given-names>LK</given-names></string-name>, <string-name><surname>Coutlee</surname> <given-names>F</given-names></string-name>, <string-name><surname>Roger</surname> <given-names>M</given-names></string-name>, <string-name><surname>Franco</surname> <given-names>EL</given-names></string-name>, <string-name><surname>Brassard</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Prevalence and age distribution of human papillomavirus infection in a population of Inuit women in Nunavik, Quebec</article-title>. <source>Cancer Epidemiol Biomarkers Prev. [Research Support, Non-U.S. Gov&#x2019;t]</source>. <year>2008</year> Nov;<volume>17</volume>(<issue>11</issue>):<fpage>3141</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bunce</surname> <given-names>M</given-names></string-name>, <string-name><surname>O&#x2019;Neill</surname> <given-names>CM</given-names></string-name>, <string-name><surname>Barnardo</surname> <given-names>MC</given-names></string-name>, <string-name><surname>Krausa</surname> <given-names>P</given-names></string-name>, <string-name><surname>Browning</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Morris</surname> <given-names>PJ</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Phototyping: comprehensive DNA typing for HLA-A, B, C, DRB1, DRB3, DRB4, DRB5 &#x0026; DQB1 by PCR with 144 primer mixes utilizing sequence-specific primers (PCR-SSP)</article-title>. <source>Tissue Antigens</source>. <year>1995</year> Nov;<volume>46</volume>(<issue>5</issue>):<fpage>355</fpage>-<lpage>67</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mahmud</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Robinson</surname> <given-names>K</given-names></string-name>, <string-name><surname>Richardson</surname> <given-names>H</given-names></string-name>, <string-name><surname>Tellier</surname> <given-names>PP</given-names></string-name>, <string-name><surname>Ferenczy</surname> <given-names>AS</given-names></string-name>, <string-name><surname>Roger</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group> <article-title>HLA polymorphisms and cervical human Papillomavirus infection in a cohort of Montreal University students</article-title>. <source>J Infect Dis. [Research Support, Non-U.S. Gov&#x2019;t]</source>. <year>2007</year> Jul 1;<volume>196</volume>(<issue>1</issue>):<fpage>82</fpage>-<lpage>90</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ferguson</surname> <given-names>R</given-names></string-name>, <string-name><surname>Ramanakumar</surname> <given-names>AV</given-names></string-name>, <string-name><surname>Richardson</surname> <given-names>H</given-names></string-name>, <string-name><surname>Tellier</surname> <given-names>PP</given-names></string-name>, <string-name><surname>Coutlee</surname> <given-names>F</given-names></string-name>, <string-name><surname>Franco</surname> <given-names>EL</given-names></string-name>, <etal>et al</etal></person-group> <article-title>Human leukocyte antigen (HLA)-E and HLA-G polymorphisms in human papillomavirus infection susceptibility and persistence</article-title>. <source>Hum Immunol. [Research Support, Non-U.S. Gov&#x2019;t]</source>. <year>2011</year> Apr;<volume>72</volume>(<issue>4</issue>):<fpage>337</fpage>-<lpage>41</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Leffell</surname> <given-names>MS</given-names></string-name>, <string-name><surname>Fallin</surname> <given-names>MD</given-names></string-name>, <string-name><surname>Erlich</surname> <given-names>HA</given-names></string-name>, <string-name><surname>Fernandez-Vijna</surname> <given-names>M</given-names></string-name>, <string-name><surname>Hildebrand</surname> <given-names>WH</given-names></string-name>, <string-name><surname>Mack</surname> <given-names>SJ</given-names></string-name>, <etal>et al</etal></person-group> <article-title>HLA antigens, alleles and haplotypes among the Yup&#x2019;ik Alaska natives: report of the ASHI Minority Workshops, Part II</article-title>. <source>Hum Immunol. [Research Support, U.S. Gov&#x2019;t, P.H.S.]</source>. <year>2002</year> Jul;<volume>63</volume>(<issue>7</issue>):<fpage>614</fpage>-<lpage>25</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ades</surname> <given-names>S</given-names></string-name>, <string-name><surname>Koushik</surname> <given-names>A</given-names></string-name>, <string-name><surname>Duarte-Franco</surname> <given-names>E</given-names></string-name>, <string-name><surname>Mansour</surname> <given-names>N</given-names></string-name>, <string-name><surname>Arseneau</surname> <given-names>J</given-names></string-name>, <string-name><surname>Provencher</surname> <given-names>D</given-names></string-name>, <etal>et al</etal></person-group> <article-title>Selected class I and class II HLA alleles and haplotypes and risk of high-grade cervical intraepithelial neoplasia</article-title>. <source>Int J Cancer. [Research Support, Non-U.S. Gov&#x2019;t]</source>. <year>2008</year> Jun 15;<volume>122</volume>(<issue>12</issue>):<fpage>2820</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ferguson</surname> <given-names>R</given-names></string-name>, <string-name><surname>Ramanakumar</surname> <given-names>AV</given-names></string-name>, <string-name><surname>Koushik</surname> <given-names>A</given-names></string-name>, <string-name><surname>Coutlee</surname> <given-names>F</given-names></string-name>, <string-name><surname>Franco</surname> <given-names>E</given-names></string-name>, <string-name><surname>Roger</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Human leukocyte antigen G polymorphism is associated with an increased risk of invasive cancer of the uterine cervix</article-title>. <source>Int J Cancer</source>. <year>2011</year> Nov 18.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Matte</surname> <given-names>C</given-names></string-name>, <string-name><surname>Lacaille</surname> <given-names>J</given-names></string-name>, <string-name><surname>Zijenah</surname> <given-names>L</given-names></string-name>, <string-name><surname>Ward</surname> <given-names>B</given-names></string-name>, <string-name><surname>Roger</surname> <given-names>M</given-names></string-name></person-group>. <article-title>HLA-G and HLA-E polymorphisms in an indigenous African population. The ZVITAMBO Study Group</article-title>. <source>Hum Immunol. [Research Support, Non-U.S. Gov&#x2019;t]</source>. <year>2000</year> Nov;<volume>61</volume>(<issue>11</issue>):<fpage>1150</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

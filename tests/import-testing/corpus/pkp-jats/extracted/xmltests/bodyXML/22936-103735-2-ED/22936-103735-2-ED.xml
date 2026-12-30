@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">22936-103735-2-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>CLINICAL RESEARCH ARTICLE</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>A study of prognostic factors in Chinese patients with diabetic foot ulcers</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Aiping</surname>
+<given-names initials="W.">Wang</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Xinjuan</surname>
+<given-names initials="S.">Sun</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wei</surname>
+<given-names initials="W.">Wang</given-names>
+</name>
+<degrees>MD</degrees>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Kechun</surname>
+<given-names initials="J.">Jiang</given-names>
+</name>
+<degrees>MD</degrees>
+</contrib>
+<aff id="aff0001">Department of Endocrinology, 454 Hospital of PLA, Nanjing, Jiangsu Province, China.</aff>
+<aff id="aff0002">These authors have equal contribution to this work</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Objective:</bold> Few studies have identified factors as predictors of clinical prognosis of patients with diabetic foot ulcers (DFUs), especially of Chinese patients. In the present study we assessed the prognostic factors of Chinese patients with DFUs.</p>
+<p><bold>Methods and Materials:</bold> This was a retrospective study (January 2009 to January 2011) of 194 DFUs occurred at an inpatient population at PLA 454 Hospital in Nanjing, China, to determine the prognostic influential factors of DFUs in Chinese patients. All of the studied patients were grouped into an amputation group, a non-healing group and the cured group according to the clinical prognosis. Patient parameters, including gender, age, smoking habits, education level, family history of diabetes mellitus, past medical history and duration of foot lesions and complications, ankle-brachial index (ABI), transcutaneous oxygen pressure (TcPO<sub>2</sub>), urinary albumin/creatinine ratio (Alb/Cr), fundus oculi, electrocardiogram, DFU characteristics, bacterial nature and neuropathy were cross-studied among the 3 groups.</p>
+<p><bold>Results:</bold> Compared with the other 2 groups, the amputation group showed a higher number of males, older in age, lower ABI and TcPO2 levels, higher Wagner wound grading and size, and significantly higher urinary Alb/Cr ratio, blood urea nitrogen, serum creatinine, white blood cell count and erythrocyte sedimentation rate. Compared to the cured group (162 patients), more patients with an older age, smoking, family history of diabetes mellitus, past medical history of foot ulcerations, lower ABI and TcPO2 levels, higher urine Alb/Cr ratio and serum creatinine were found in the non-healing group. Regression analysis was used to study the correlation between various factors and clinical prognosis and the results were as following: age, Wagner wound classification and heel ulcerations were negatively correlated to the DFU prognosis while the female population, ABI and TcPO<sub>2</sub> were positively correlated with DFU prognosis.</p>
+<p><bold>Conclusion:</bold> In this retrospective study, we conclude that the DFU prognosis may be related to age, gender, wound location (heel), Wagner wound classification, ABI and TcPO<sub>2</sub> levels in the Chinese population.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>Chinese</kwd>
+<kwd>diabetic foot ulcers</kwd>
+<kwd>prognosis</kwd>
+<kwd>ankle brachial index</kwd>
+<kwd>Wagner wound classification</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="18"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>It is well known that the risk of non-traumatic amputations is higher in the diabetic population than in those patients without diabets and that amputation itself could present as a major factor of disability among patients with diabetes mellitus. In addition, identifying the prognostic factors for diabetic foot ulcers (DFUs) and thereby reducing the risk of amputation in the diabetic population presents with an inevitable challenge for physicians and surgeons treating diabetic foot related complications. In one study, Hamalainen et al. (<xref ref-type="bibr" rid="cit0001">1</xref>)presumed that males, past medical history of foot ulcers, glycated hemoglobin A1c, proteinuria, duration of diabetes mellitus, and smoking were the risk factors of amputation (<xref ref-type="bibr" rid="cit0001">1</xref>), while another study showed that the tendency for amputation was more obvious in the right lower limb (<xref ref-type="bibr" rid="cit0002">2</xref>). However, few clinical research data were related to prognostic factors of DFUs in Chinese patients.</p>
+</sec>
+<sec id="s0002">
+<title>Methods and Materials</title>
+<p>Diabetic patients with foot ulcers hospitalized between January 2009 and January 2011 were followed up for 1 year. According to the clinical prognosis, the patients with DFUs were divided into 3 groups: the amputation Group (above the ankle amputation), the non-healing group (DFU did not heal for at least one year, but no need for amputation) and the cured group (continuous live epithelial covering all previous wounds) (<xref ref-type="bibr" rid="cit0003">3</xref>).</p>
+<p>All 3 groups of patients were interviewed respectively for the following factors: gender, age, educational level, biochemical indicators, foot ulcer severity, etc. Wagner grading was adopted to assess the DFU severity; American Image J-ij133-jdk15 software was used to calculate the DFU area; DFU was classified by the ulcer area site [front foot (toe tips to the metatarsal head), midfoot (metatarsal head to Chopart&#x2019;s joint) and hindfoot (the area closest to the Chopart&#x2019;s joint)](<xref ref-type="bibr" rid="cit0004">4</xref>); English Huntleigh MD2 diabetes screening and diagnosis box was applied to vessel evaluation; transcutaneous oxygen pressure (TcPO2) was tested by multi-channel TcPO2 analyzer TCM400 from radiometer company; neuropathy condition was assessed with the World Health Organization criteria (4 tests: pain, touch, vibratory sense and Achilles tendon reflexes. No less than 3 abnormal were defined as positive)&#xFF1B;education level was defined as: 0-illiterate, 1-primary school, 2-middle schools, and 3-undergraduate and above. Comprehensive treatment program included glycemic control, antibiotic therapy, surgical debridement, microcirculation improvement, neurotropic therapy, and support treatment.</p>
+<p>Statistical analysis: Statistical Product and Service Solutions(SPSS) 16.0 software was adopted for quantitative analysis purposes. One-way ANOVA and two-tailed Student t-tests were used in our statistical analysis; P-value &#x003C; 0.05 was considered statistically significant; frequency data were examined by X<sup>2</sup> test; continuity data were analyzed with multiple linear stepwise regression, to determine the statistically significant factors of DFUs prognosis among all potentially relevant factors being tested; multiple regression variables inclusion criteria were P&#x003C;0.1, where exclusion criteria were P&#x003E; 0.15.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>Of the 194 patients with DFUs whom were recruited in this study, the average age was 67.00 &#x00B1; 12.26 years old, where 110 patients were males and 84 were females. Twelve patients were classified in the amputation group, consisting 6.19% of all patients and being all males with an average age of 78.00 &#x00B1; 8.74 years old. Results for the other 2 groups were as following: the non-healing group (20 patients, 10.31% of all studied patients, 60% males, mean age 71.10 &#x00B1; 9.28 years), and the cured group (162 patients, 83.5 % of all studied patients, 48.15% males, mean age 65.63 &#x00B1; 12.37 years). There were no differences among all 3 groups in terms of the education level or diabetes duration. Although the cured group had less patients with family history of diabetes and lower smoking rate, there was no statistically significant differences as shown in <bold><xref ref-type="table" rid="t0001">Table 1</xref>.</bold></p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<table>
+<thead>
+<tr>
+<td></td>
+<td align="center">Major Amputaion</td>
+<td align="center">nonhealing</td>
+<td align="center">healing</td>
+<td align="center">Total</td>
+<td align="center"><italic>P</italic>-value</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Nunber(%)</td>
+<td>12(6 19%)</td>
+<td>20(10.21%)##</td>
+<td>162(83.60%)</td>
+<td>194(100%)</td>
+<td>0.005</td>
+</tr>
+<tr>
+<td align="left">male(no)</td>
+<td>12(100%)</td>
+<td>12(60%)</td>
+<td>78(48.15%)*##</td>
+<td>102(52.58%)</td>
+<td>0.003</td>
+</tr>
+<tr>
+<td align="left">Age</td>
+<td>78.001&#x00B1;8.74</td>
+<td>71.10&#x00B1;9.28</td>
+<td>65.63&#x00B1;12.37*#</td>
+<td>67.00&#x00B1;12.26</td>
+<td>0.029</td>
+</tr>
+<tr>
+<td align="left">(mean [SD] years) Smoker (%)</td>
+<td>50.00</td>
+<td>40.00</td>
+<td>20.99#</td>
+<td>24.74</td>
+<td>0.053</td>
+</tr>
+<tr>
+<td align="left">Education(mean(SD])</td>
+<td>2.00&#x00B1;1.27</td>
+<td>1.70&#x00B1;1.01</td>
+<td>1.54&#x00B1;1.11</td>
+<td>2.00&#x00B1;1.11</td>
+<td>0.579</td>
+</tr>
+<tr>
+<td align="left">Duration of diabetes</td>
+<td>6.00&#x00B1;3.85</td>
+<td>9.22&#x00B1;2.92</td>
+<td>9.99&#x00B1;6.55</td>
+<td>9.78&#x00B1;6.75</td>
+<td>0.364</td>
+</tr>
+<tr><td colspan="2">(mean [SD] years) Family history of 4abetes(%)</td>
+<td>50.00</td>
+<td>60.00</td>
+<td>27.16#</td>
+<td>31.96</td>
+<td>0.069</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>*</label><p>Legend:Major Amputation comparing with others, P&#xFF1C;0.05</p></fn>
+<fn id="tfn0002"><label>**</label><p>P&#xFF1C;0.01;nonhealing comparing with healing</p></fn>
+<fn id="tfn0003"><label>#</label><p>P&#xFF1C;0.05</p></fn>
+<fn id="tfn0004"><label>##</label><p>P&#xFF1C;0.01</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>The amputation group was distinctive for having shorter diabetic foot disease duration, more common DFU history, higher Wagner classification level, larger ulcer area, more common heel ulcers, lower ABI and acrotarsium TcPO2 and higher proportion of positive bacteria (but no significant differences from the non-healing group). Compared to the cured group, the non-healing group had more common history of DFU, lower ABI and acrotarsium TcPO2, but no significant differences in terms of Wagner classification, ulcer area or site as shown <bold>in <xref ref-type="table" rid="t0002">Table 2</xref>.</bold> However, the urine Alb/Cr, blood urea nitrogen, serum creatinine, white blood cell count and erythrocyte sedimentation rate were significantly different among the 3 groups as shown in <bold><xref ref-type="table" rid="t0003">Table 3</xref>.</bold></p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>The clinical characteristics of diabetic foot ulcers</title></caption>
+<table>
+<thead>
+<tr>
+<td></td>
+<td align="center">Major Amputaion</td>
+<td align="center">nonhealing</td>
+<td align="center">healing</td>
+<td align="center">Total</td>
+<td align="center"><italic>P</italic>-value</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Duration of DFU</td>
+<td>5.67&#x00B1;3.03</td>
+<td>34.20&#x00B1;12.08**</td>
+<td>15.08&#x00B1;11.79</td>
+<td>16.36&#x00B1;6.74</td>
+<td>0.046</td>
+</tr>
+<tr>
+<td align="left">(mean [SD] weeks) History of DFU(%)</td>
+<td>66.67</td>
+<td>60</td>
+<td>27.16*</td>
+<td>32.99</td>
+<td>0.021</td>
+</tr>
+<tr>
+<td align="left">Wagner grade</td>
+<td>3.67&#x00B1;1.36</td>
+<td>2.50&#x00B1;1.08*</td>
+<td>2.73&#x00B1;0.90*</td>
+<td>2.76&#x00B1;0.97</td>
+<td>0.046</td>
+</tr>
+<tr>
+<td align="left">Area of ulcers</td>
+<td>33.65&#x00B1;24.21</td>
+<td>13.70&#x00B1;4.49**</td>
+<td>12.98&#x00B1;8.97**</td>
+<td>14.34&#x00B1;10.16</td>
+<td>0.510</td>
+</tr>
+<tr>
+<td align="left">(mean [SD] cm2) Sites of foot ulcers 0.105 Fore(no.)</td>
+<td>4</td>
+<td>10</td>
+<td>102</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td align="left">Mid(no.)</td>
+<td>2</td>
+<td>6</td>
+<td>42</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Hind(no.)</td>
+<td>6</td>
+<td>6</td>
+<td>18</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td align="left">ABI(mean [SD])</td>
+<td>0.45&#x00B1;0.25</td>
+<td>0.73&#x00B1;0.19*</td>
+<td>0.91&#x00B1;0.26**</td>
+<td>0.86&#x00B1;0.28</td>
+<td>0.000</td>
+</tr>
+<tr>
+<td align="left">TcPO2</td>
+<td>32.83&#x00B1;18.30</td>
+<td>46.50&#x00B1;18.06*</td>
+<td>61.11&#x00B1;21.16**#</td>
+<td>57.86&#x00B1;21.97</td>
+<td>0.002</td>
+</tr>
+<tr>
+<td align="left">(mean [SD]mmHg) Gram-Positive bacteria(%)</td>
+<td>66.67</td>
+<td>50.00</td>
+<td>39.51*</td>
+<td>42.27</td>
+<td>0.073</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><label>*</label><p>Legend:Major Amputation comparing with others, P&#xFF1C;0.05</p></fn>
+<fn id="tfn0002a"><label>**</label><p>P&#xFF1C;0.01;nonhealing comparing with healing</p></fn>
+<fn id="tfn0003a"><label>#</label><p>P&#xFF1C;0.05</p></fn>
+<fn id="tfn0004a"><label>##</label><p>P&#xFF1C;0.01</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>The clinical features of clabetic foot patients</title></caption>
+<table>
+<thead>
+<tr>
+<td></td>
+<td align="center">Major Amputaion</td>
+<td align="center">nonhealing</td>
+<td align="center">healing</td>
+<td align="center">Total</td>
+<td align="center"><italic>P</italic>-value</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Electrocardiogram (l+)(%)</td>
+<td>83.33</td>
+<td>60.00</td>
+<td>62.96</td>
+<td>63.95</td>
+<td>0.591</td>
+</tr>
+<tr>
+<td align="left">Retinopathy (1+)(%)</td>
+<td>66.67</td>
+<td>40.00</td>
+<td>46.68</td>
+<td>46.39</td>
+<td>0.565</td>
+</tr>
+<tr>
+<td align="left">Neuropahy(l+)(%)</td>
+<td>66.67</td>
+<td>60.00</td>
+<td>53.09</td>
+<td>54.64</td>
+<td>08.12</td>
+</tr>
+<tr>
+<td align="left">systolic blood pressure (mean (SDJmmHg)</td>
+<td>135.83 &#x00B1;17 44</td>
+<td>139.5012651</td>
+<td>134.101 1845</td>
+<td>13591 1920</td>
+<td>0 700</td>
+</tr>
+<tr>
+<td align="left">Diastolic blood pressure (mean (SDJmmHg)</td>
+<td>75831 11 14</td>
+<td>79901 11 21 76</td>
+<td>531 1049</td>
+<td>77 051 1054</td>
+<td>0621</td>
+</tr>
+<tr>
+<td align="left">Fatting glucose (mean (SD)mmol/L)</td>
+<td>825&#x00B1;4.12</td>
+<td>10 0114 79 8</td>
+<td>5H408</td>
+<td>86514 14</td>
+<td>0 547</td>
+</tr>
+<tr>
+<td align="left">HbAlc(mean (SD)%)</td>
+<td>1010&#x00B1;2 21</td>
+<td>9481 146 9</td>
+<td>87 1 2 50</td>
+<td>9 801 2 38</td>
+<td>0 857</td>
+</tr>
+<tr>
+<td align="left">Unne Alb/cr 2 (mean (SD)mmol/L)</td>
+<td>&#x25BA;91 831 194 79</td>
+<td>159 201 106 50*</td>
+<td>&#x2022;64 4014200""</td>
+<td>&#x2022;88 24 1 53 23</td>
+<td>0 000</td>
+</tr>
+<tr>
+<td align="left">BUM (mean [SDJmmd/L;</td>
+<td>> 14 331 8 04</td>
+<td>7 2212 70-</td>
+<td>6 801 3 00**</td>
+<td>86514 14</td>
+<td>0000</td>
+</tr>
+<tr>
+<td align="left">Cr(mean (SD)mmol/L) 2</td>
+<td>79 831206 50</td>
+<td>198101 12259</td>
+<td>109 03168 00"*</td>
+<td>* 129 031 98 64</td>
+<td>0 000</td>
+</tr>
+<tr>
+<td align="left">TP(mean (SDJmmol/L)</td>
+<td>55421809</td>
+<td>619214 42</td>
+<td>63 1816 67"</td>
+<td>62 571678</td>
+<td>0 023</td>
+</tr>
+<tr>
+<td align="left">ALB (mean [SD]mmol/L)</td>
+<td>33 221 5 14</td>
+<td>354617 35</td>
+<td>35 0215 13</td>
+<td>34 951 535</td>
+<td>0 698</td>
+</tr>
+<tr>
+<td align="left">TG(mean (SD]mmol/L)</td>
+<td>127 1 076</td>
+<td>1 1910 33</td>
+<td>1 161063</td>
+<td>12110 72</td>
+<td>0913</td>
+</tr>
+<tr>
+<td align="left">TCH(mean (SD)mmol/L)</td>
+<td>4 581 149</td>
+<td>4 38 1 0 71</td>
+<td>4 02H09</td>
+<td>4 101 109</td>
+<td>0318</td>
+</tr>
+<tr>
+<td align="left">WBC ( * 10?) 1</td>
+<td>118317 17</td>
+<td>9101343</td>
+<td>7 811 341*</td>
+<td>819H08</td>
+<td>0030</td>
+</tr>
+<tr>
+<td align="left">N (mean (SDJ%) 6</td>
+<td>6 371669</td>
+<td>64 931 14 35</td>
+<td>66 061 13 38</td>
+<td>65 961 13 07</td>
+<td>0 965</td>
+</tr>
+<tr>
+<td align="left">Hb (mean (SDJg) 9C</td>
+<td>1331 1947</td>
+<td>110 70 1 27 89</td>
+<td>110 92122 6:</td>
+<td>l 10962123 32</td>
+<td>0112</td>
+</tr>
+<tr>
+<td align="left">ESR(mean (SD]aa/h) 79</td>
+<td>&#x2022;00 1 28 54</td>
+<td>38 20 1 23 69*</td>
+<td>35231 1985</td>
+<td>J* 38 25123 15</td>
+<td>0000</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001b"><label>*</label><p>Legend:Major Amputation comparing with others, P&#xFF1C;0.05</p></fn>
+<fn id="tfn0002b"><label>**</label><p>P&#xFF1C;0.01;nonhealing comparing with healing</p></fn>
+<fn id="tfn0003b"><label>#</label><p>P&#xFF1C;0.05</p></fn>
+<fn id="tfn0004b"><label>##</label><p>P&#xFF1C;0.01</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>After adjusting (for prognosis), we used the multiple linear stepwise regression analysis to determine the factors that contribute to the prognosis. The results suggested that age[OR=-0.269,CI=(-0.021)-(-0.003),P&#x003C;0.01],Wagner classification [OR=-0.262,CI=(-0.261)-(-0.037),P&#x003C;0.01]and heel ulcers [OR=-0.210,CI=(-0.301)-(-0.008),P&#xFF1C;0.05] were negatively correlated to DFUs prognosis; female(OR=0.319,CI=0.142-0.579,P&#x003C;0.01),ABI(OR=0.424,CI=0.467-1.188,P&#xFF1C;0.01) and the acrotarsium TcPO2(OR=0.357,CI=0.004-0.014,P&#xFF1C;0.01) were positively correlated with DFUs prognosis.</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>In 2011, Chinese Diabetes Society studies have shown that Chinese diabetic foot disease accounted for 12.4% of the hospitalized patients with diabetes in 2010 with a high amputation rate of 7.3%, where amputation rates caused by diabetes accounted for 28.2% of all amputations and 41.5% of non-traumatic amputations, which stands first on the non-traumatic amputation list (<xref ref-type="bibr" rid="cit0005">5</xref>). Diabetic foot complications have become the main reason for amputation among diabetic patients (<xref ref-type="bibr" rid="cit0006">6</xref>). Our paper analyzes the factors that may be related to the Chinese DFUs patient prognosis as following:</p>
+</sec>
+<sec id="s0005">
+<title>Age and its relation to DFUs patient prognosis</title>
+<p>This study showed that the DFUs patient&#x2019;s prognosis was worsen with age (P = 0.029). Age was the risk factor of amputation, the risk factor of systemic atherosclerosis (ASO), and also the risk factor of peripheral vascular disease (PVD) among diabetic patients(<xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0008">8</xref>). About 3% diabetic patients in their 60&#x2019;s had PVD, where the percentage was more than 20% for patients over the age of 75 (<xref ref-type="bibr" rid="cit0009">9</xref>). The role of age influence in lower extremity vascular disease is not yet clear, but it is highly possible that vascular biological dynamics change is related with passage of time, low-density lipoprotein cholesterol, blood pressure, smoking, blood glucose that have sustained damage on blood vessels, which will eventually lead to vascular ASO (<xref ref-type="bibr" rid="cit00010">10</xref>).</p>
+</sec>
+<sec id="s0006">
+<title>Gender and its relation to DFUs patient prognosis.</title>
+<p>This study demonstrated that the male DFUs patient&#x2019;s prognosis was worse (P = 0.003). It is worth mentioning that all six cases in the amputation group were males. The latest research also showed that the average age of amputated male patients was 10 years earlier than that for their female counterparts; moreover, infection and repeated amputation were also more severe for men (<xref ref-type="bibr" rid="cit00011">11</xref>). Previous smoking habits, height and increased weight leading to foot over-pressure were also possible factors (<xref ref-type="bibr" rid="cit00012">12</xref>). Moreover, wound found in females may have healed better due to the existence of estrogen receptor &#x03B2;, while male androgen was considered harmful for wound healing (<xref ref-type="bibr" rid="cit00013">13</xref>).</p>
+</sec>
+<sec id="s0007">
+<title>Wagner classification and its relation to DFUs patient prognosis.</title>
+<p>This study showed that in the amputation group, Wagner classification was significantly higher than the cured group, with an average higher grading of three levels. This finding supported that severe foot infections in the amputation group was one of the risk factors that caused amputation (<xref ref-type="bibr" rid="cit00014">14</xref>). A recent Indian study surveyed 94 patients with diabetic foot disease during September 2009 and December 2010. The survey showed that among the 32 cases, 34% had amputations (including major and minor amputations) which 93.8% of them had a Wagner classification of no less than level 3 (<xref ref-type="bibr" rid="cit00015">15</xref>).</p>
+</sec>
+<sec id="s0008">
+<title>Heel ulcer and its relation to DFUs patient prognosis.</title>
+<p>This study found that heel ulcers were cumulative to 6 in 12 cases, which accounted for 50% of the major amputees, was significantly higher than that of the cured patients. Among all DFUs patients, heel ulcer was one of the most serious and common risk factors that led to higher amputation(<xref ref-type="bibr" rid="cit00016">16</xref>). Some of the possible reasons were attributed to the relatively fixed structure, the existence of diabetic neuropathy, heel structure deformity, formation of peripheral ASO which led to arterial ischemia and that local and systemic treatment requirement caused treatment difficulties, then as a result, the recovery rate was only about 40% (<xref ref-type="bibr" rid="cit00017">17</xref>).</p>
+</sec>
+<sec id="s0009">
+<title>ABI and acrotarsium TcPO2 and its relation to DFUs patient prognosis.</title>
+<p>This study showed that ABI (0.45 &#x00B1; 0.25) and TcPO2 (32.83 &#x00B1; 18.30) in the amputation group were significantly lower than that in the other 2 groups. Multiple regression analysis suggested that ABI and dorsum TcPO2 were positively correlated to DFUs prognosis.</p>
+<p>Macroangiopathy and high ASO rates were common among diabetic foot patients, however, only possible vascular disease caused by multiple stenosis ASO which resulted in no neovascularization was a risk factor of amputation, where ASO patients whose peripheral outflow tract was reserved, could avoid high amputation rates via vascular by-pass operation or percutaneous transluminal angioplasty&#xFF08;PTA&#xFF09; (<xref ref-type="bibr" rid="cit00017">17</xref>). Armstrong et al found that the amputation rate in patients with ischemic infection was 90 times higher than that of non-ischemic infected wound patients. Blood flow problems caused by peripheral vascular diseases form the basis of determining the anti-infection effect and the ultimate cure of the diabetic foot (<xref ref-type="bibr" rid="cit00018">18</xref>).</p>
+<p>In this study, we indirectly illustrated that for diabetic foot patients, if vascular occlusion in lower extremities existed without enough collateral formation, it may eventually lead to reducing foot tissue oxygen supply, which then caused wound infection control difficulty and poor wound healing. In this study, the One-way ANOVA analysis revealed that patients in the amputation group generally had low total protein levels, high blood urea nitrogen, high creatinine levels, high white blood cell count and high erythrocyte sedimentation rate. The cured group manifested as low smoking rate, less previous podiatric and family history of diabetes, smaller ulcer area, and a tendency of low blood urea nitrogen and creatinine levels. However, multiple regression analysis indicated that there was no significant correlation between these factors and the prognosis. The regression results also suggested that gram-positive bacteria invasion was not related to prognosis, but that in the amputation group was significant different from that in the cured Group (66.67% vs. 39.51%, P&#x003C; 0.05).</p>
+<p>In conclusion, the Chinese DFUs patient&#x2019;s prognosis was related to age, gender, Wagner wound classification, presence of heel ulcers, ABI and the acrotarsium TcPO2. In clinical practice, medical personnel should pay high attention to and actively evaluate these indexes, which may contribute to better and standardized treatment in DFUs.</p>
+</sec>
+<sec id="s0010">
+<title>Conflict of interest</title>
+<p>This work by the authors was supported by a Research Fund of 454 Hospital of PLA (No. 10Z014).</p>
+</sec>
+</body>
+<back>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>H&#x00E4;m&#x00E4;l&#x00E4;inen</surname> <given-names>H</given-names></string-name>, <string-name><surname>R&#x00F6;nnemaa</surname> <given-names>T</given-names></string-name>, <string-name><surname>Halonen</surname> <given-names>JP</given-names></string-name>, <string-name><surname>Toikka</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Factors predicting lower extremity amputations in patients with type 1 or type 2 diabetes mellitus: a population-based 7-year follow-up study</article-title>. <source>J Intern Med</source> <year>1999</year>; <volume>246</volume>: <fpage>97</fpage>-<lpage>103</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Coxon</surname> <given-names>JP</given-names></string-name>, <string-name><surname>Gallen</surname> <given-names>IW</given-names></string-name></person-group>. <article-title>Laterality of lower limb amputation in diabetic patients: retrospective audit</article-title>. <source>BMJ</source> <year>1999</year>; <volume>318</volume>: <fpage>367</fpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Uccioli</surname> <given-names>L</given-names></string-name>, <string-name><surname>Gandini</surname> <given-names>R</given-names></string-name>, <string-name><surname>Giurato</surname> <given-names>L</given-names></string-name>, <string-name><surname>Fabiano</surname> <given-names>S</given-names></string-name>, <string-name><surname>Pampana</surname> <given-names>E</given-names></string-name>, <string-name><surname>Spallone</surname> <given-names>V</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Long-term outcomes of diabetic patients with critical limb ischemia followed in a tertiary referral diabetic foot clinic. Diabetes Care</article-title>. <year>2010</year>; <volume>33</volume>: <fpage>977</fpage>-<lpage>82</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Arag&#x00F3;n-S&#x00E1;nchez</surname> <given-names>J</given-names></string-name>, <string-name><surname>Quintana-Marrero</surname> <given-names>Y</given-names></string-name>, <string-name><surname>L&#x00E1;zaro-Mart&#x00ED;nez</surname> <given-names>JL</given-names></string-name>, <string-name><surname>Hern&#x00E1;ndez-Herrero</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Garc&#x00ED;a-Morales</surname> <given-names>E</given-names></string-name>, <string-name><surname>Beneit-Montesinos</surname> <given-names>JV</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Necrotizing soft-tissue infections in the feet of patients with diabetes: outcome of surgical treatment and factors associated with limb loss and mortality. Int J Low Extrem Wounds</article-title> <year>2009</year>; <volume>8</volume>: <fpage>141</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wang</surname> <given-names>AH</given-names></string-name>, <string-name><surname>Xu</surname> <given-names>ZR</given-names></string-name>, <string-name><surname>Ji</surname> <given-names>LN</given-names></string-name></person-group>. <article-title>Clinical characteristics and medical costs of diabetics with amputation at central urban hospitals in China</article-title>. <source>Zhonghua Yi Xue Za Zhi</source> <year>2012</year>; <volume>92</volume>: <fpage>224</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Li</surname> <given-names>X</given-names></string-name>, <string-name><surname>Xiao</surname> <given-names>T</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Gu</surname> <given-names>H</given-names></string-name>, <string-name><surname>Liu</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Jiang</surname> <given-names>Y</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Incidence, risk factors for amputation among patients with diabetic foot ulcer in a Chinese tertiary hospital</article-title>. <source>Diabetes Res Clin Pract</source> <year>2011</year>; <volume>93</volume>: <fpage>26</fpage>-<lpage>30</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kravos</surname> <given-names>A</given-names></string-name>, <string-name><surname>Bubnic-Sotosek</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Ankle-brachial index screening for peripheral artery disease in asymptomatic patients between 50 and 70 years of age</article-title>. <source>J Int Med Res</source> <year>2009</year>; <volume>37</volume>: <fpage>1611</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Urbonaviciene</surname> <given-names>G</given-names></string-name>, <string-name><surname>Shi</surname> <given-names>GP</given-names></string-name>, <string-name><surname>Urbonavicius</surname> <given-names>S</given-names></string-name>, <string-name><surname>Henneberg</surname> <given-names>EW</given-names></string-name>, <string-name><surname>Lindholt</surname> <given-names>JS</given-names></string-name></person-group>. <article-title>Higher cystatin C level predicts long-term mortality in patients with peripheral arterial disease. Atherosclerosis</article-title> <year>2011</year>; <volume>216</volume>: <fpage>440</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ikem</surname> <given-names>R</given-names></string-name>, <string-name><surname>Ikem</surname> <given-names>I</given-names></string-name>, <string-name><surname>Adebayo</surname> <given-names>O</given-names></string-name>, <string-name><surname>Soyoye</surname> <given-names>D</given-names></string-name></person-group>. <article-title>An assessment of peripheral vascular disease in patients with diabetic foot ulcer. Foot (Edinb)</article-title> <year>2010</year>; <volume>20</volume>: <fpage>114</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit00010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sniderman</surname> <given-names>AD</given-names></string-name>, <string-name><surname>Lawler</surname> <given-names>PR</given-names></string-name>, <string-name><surname>Williams</surname> <given-names>K</given-names></string-name>, <string-name><surname>Thanassoulis</surname> <given-names>G</given-names></string-name>, <string-name><surname>de Graaf</surname> <given-names>J</given-names></string-name>, <string-name><surname>Furberg</surname> <given-names>CD</given-names></string-name></person-group>. <article-title>The causal exposure model of vascular disease. Clin Sci (Lond)</article-title> <year>2012</year>; <volume>122</volume>: <fpage>369</fpage>-<lpage>73</lpage>.</mixed-citation></ref>
+<ref id="cit00011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Alvarsson</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sandgren</surname> <given-names>B</given-names></string-name>, <string-name><surname>Wendel</surname> <given-names>C</given-names></string-name>, <string-name><surname>Alvarsson</surname> <given-names>M</given-names></string-name>, <string-name><surname>Brismar</surname> <given-names>K</given-names></string-name></person-group>. <article-title>A retrospective analysis of amputation rates in diabetic patients: can lower extremity amputations be further prevented?Cardiovasc Diabetol</article-title> <year>2012</year>; <volume>11</volume>: <fpage>18</fpage>.</mixed-citation></ref>
+<ref id="cit00012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Boyko</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Ahroni</surname> <given-names>JH</given-names></string-name>, <string-name><surname>Stensel</surname> <given-names>V</given-names></string-name>, <string-name><surname>Alvarsson</surname> <given-names>M</given-names></string-name>, <string-name><surname>Brismar</surname> <given-names>K</given-names></string-name></person-group>. <article-title>A prospective study of risk factors for diabetic foot ulcer. The seattle diabetic foot study. Diabetes Care</article-title> <year>1999</year>; <volume>22</volume>: <fpage>1036</fpage>-<lpage>1042</lpage>.</mixed-citation></ref>
+<ref id="cit00013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gilliver</surname> <given-names>SC</given-names></string-name>, <string-name><surname>Ashcroft</surname> <given-names>GS</given-names></string-name></person-group>. <article-title>Sex steroids and cutaneous wound healing: the contrasting influences of estrogens and androgens. Climacteric</article-title> <year>2007</year>; <volume>10</volume>: <fpage>276</fpage>-<lpage>288</lpage>.</mixed-citation></ref>
+<ref id="cit00014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Adam</surname> <given-names>KM</given-names></string-name>, <string-name><surname>Mahmoud</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Mahadi</surname> <given-names>SI</given-names></string-name>, <string-name><surname>Widatalla</surname> <given-names>AH</given-names></string-name>, <string-name><surname>Shawer</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Ahmed</surname> <given-names>ME</given-names></string-name></person-group>. <article-title>Extended leg infection of diabetic foot ulcrs: risk factors and outcome. J Wound Care</article-title> <year>2011</year>; <volume>20</volume>: <fpage>440</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit00015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yekta</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Pourali</surname> <given-names>R</given-names></string-name>, <string-name><surname>Nezhadrahim R&#xFF0C;Ravanyar</surname> <given-names>L</given-names></string-name>, <string-name><surname>Ghasemi-Rad</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Clinical and behavioral factors associated with management outcome in hospitalized patients with diabetic foot ulcer</article-title>. <source>Diabetes Metab Syndr Obes</source> <year>2011</year>; <volume>4</volume>: <fpage>371</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit00016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Younes</surname> <given-names>NA</given-names></string-name>, <string-name><surname>Albsoul</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Awad</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Diabetic heel ulcers: a major risk factor for lower extremity amputation</article-title>. <source>Ostomy Wound Manage</source> <year>2004</year>; <volume>50</volume>: <fpage>50</fpage>-<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="cit00017"><label>17</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Miyajima</surname> <given-names>S</given-names></string-name>, <string-name><surname>Shirai</surname> <given-names>A</given-names></string-name>, <string-name><surname>Yamamoto</surname> <given-names>S</given-names></string-name>, <string-name><surname>Okada</surname> <given-names>N</given-names></string-name>, <string-name><surname>Matsushita</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Risk factors for major limb amputations in diabetic foot gangrene patients</article-title>. <source>Diabetes Res Clin Pract</source> <year>2006</year>; <volume>71</volume>: <fpage>272</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit00018"><label>18</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Lavery</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Harkless</surname> <given-names>LB</given-names></string-name></person-group>. <article-title>Validation of a diabetic wound classification system. The contribution of depth, infection, and ischemia to risk of amputation. Diabetes Care</article-title> <year>1998</year>; <volume>21</volume>: <fpage>855</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

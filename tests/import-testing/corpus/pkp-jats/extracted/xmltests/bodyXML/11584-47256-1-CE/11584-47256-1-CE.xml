@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">11584-47256-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Fatal Meningococcemia</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Tabacco</surname>
+<given-names initials="J.">J.</given-names>
+</name>
+<degrees>MPH MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Suniega</surname>
+<given-names initials="E.">E.</given-names>
+</name>
+<degrees>MSIII</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Sarabchi</surname>
+<given-names initials="F.">F.</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Mitsani</surname>
+<given-names initials="D.">D.</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">Memorial Hospital, Baltimore MD</aff>
+<aff id="aff0002">John Patrick Tabacco MPH MD, 1201 W. Mt. Royal Ave, Baltimore, MD 21217, (240)498-8282</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><email>JohnTabacco@gmail.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-10-20"><day>20</day><month>10</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="2"/>
+<table-count count="0"/>
+<ref-count count="22"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>&#x201C;No other infection so quickly slays.&#x201D; The truth behind this quote, which was found in Herrick&#x2019;s 1919 article entitled &#x201C;Extrameningeal meningococcal infections,&#x201D; remains as valid today as it was when he stated it more than 90 years ago, as few other bacterial species (besides <italic>Neisseria meningitidis</italic>) have since been found to have the capacity to kill healthy patients in less than 24 hours (<xref ref-type="bibr" rid="cit0001">1</xref>). Although the descriptive history of meningococcal disease dates back to the 16<sup>th</sup> century, the historical origin of acute adrenal apoplexy, the so-called &#x201C;Waterhouse-Friderichsen syndrome,&#x201D; (WFS) a rare form of acute, rapidly-progressing, fulminant meningococcemia with bilateral adrenal gland hemorrhage, lies in a pre-antibiotic and pre-technological era (<xref ref-type="bibr" rid="cit0002">2</xref>). During the late 19<sup>th</sup> century as microscopy, culturing techniques, and schemes for pathogen classification were initially being developed, medicine relied upon relatively few diagnostic tools, was largely observational, and communication between most scientists was limited (<xref ref-type="bibr" rid="cit0003">3</xref>). It was during this time when reports of &#x2018;catastrophic bacterial syndromes&#x2019; were first illustrated. Time has revealed many of these observations to be early clinical encounters with <italic>Neisseria meningitidis</italic>.</p>
+<p>Arthur Voelcker reported the first description of acute adrenal apoplexy in a two year-old English girl in 1894 (<xref ref-type="bibr" rid="cit0004">4</xref>). Subsequently, independent case reports with analogous observations were made between 1898 and 1901 by Garrod and Drysdale (<xref ref-type="bibr" rid="cit0005">5</xref>), Andrewes (<xref ref-type="bibr" rid="cit0006">6</xref>), Talbot (<xref ref-type="bibr" rid="cit0007">7</xref>), Blaker and Bailey (<xref ref-type="bibr" rid="cit0008">8</xref>), and Little (who was the first author to elaborate on a hypothesis that involved acute Addison&#x2019;s disease and the action of then-unknown cortisol) (<xref ref-type="bibr" rid="cit0009">9</xref>). Furthermore, two detailed articles about acute adrenal apoplexy in children appeared in <italic>The Lancet</italic>, authored by Langmead in 1904 (<xref ref-type="bibr" rid="cit0010">10</xref>) and Andrewes (the first person that was able to isolate <italic>N. meningitidis</italic> from the blood of an affected patient) (<xref ref-type="bibr" rid="cit0011">11</xref>) in 1906, prior to that which was written about a similar case report by Rupert Waterhouse in 1911 (<xref ref-type="bibr" rid="cit0012">12</xref>).</p>
+<p>A change in the epidemiology of WFS, from a pediatric disease that was almost exclusively reported in English children to a worldwide disease that could affect patients of all ages, first began to occur around 1914 in World War I-related military training camps (<xref ref-type="bibr" rid="cit0003">1</xref>, 3). After many early authors had theorized about the etiology of suprarenal apoplexy (most commonly with relation to an elusive toxin or infection (especially smallpox)), McLagen and Cooke definitively determined <italic>N. meningitidis</italic> to be the causative organism of this disease in 1916 (<xref ref-type="bibr" rid="cit0013">13</xref>). Carl Friderichsen published an article in the Danish literature about two pediatric cases of acute adrenal apoplexy in 1917, and a review article encompassing information from 28 such cases in the German literature in 1918, and was the first author to emphasize the importance of adrenal cortical insufficiency in the pathogenesis of suprarenal apoplexy (<xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>). In 1933, &#x201C;Waterhouse-Friderichsen syndrome&#x201D; was officially named (for currently unknown reasons) as a unique disease entity by Eduard Glanzmann, while he was giving a presentation on the subject (<xref ref-type="bibr" rid="cit0016">16</xref>). By the time that Friderichsen wrote his second review article about WFS in 1955 in the English literature, a wealth of information about its epidemiology, pathogenesis, diagnosis, and treatment (especially with respect to sulfonamides, penicillin G, chloramphenicol, and synthetic corticosteroids) had been discovered (<xref ref-type="bibr" rid="cit0017">17</xref>). Since the mid-1950&#x2019;s, further advances in knowledge about meningococcal disease and WFS have been achieved.</p>
+<p>Interestingly, within the past six years, a case of both Waterhouse-Friderichsen syndrome and fulminant meningococcemia have presented to Union Memorial Hospital. Both cases presented in markedly different fashions, differed in microbiologic serogrouping, and showed minimal histopathologic similarities. However, they ultimately achieved the same outcome through two different pathological pathways. The following case reports illustrate two mechanisms through which <italic>N. Meningitidis</italic> may pathogenize a host, both leading to complete cardiovascular collapse in less than 12 hours.</p>
+</sec>
+<sec id="s0002">
+<title>CASE REPORT ONE:</title>
+<p>A 46 year old male bus driver with past medical history of obstructive sleep apnea presented to an emergency department in Baltimore Maryland in early July, 2011 at approximately 1:00 pm, complaining of sudden onset severe, left sided chest pain, shortness of breath, back pain, chills, and one episode of a non witnessed seizure with loss of consciousness as he was preparing to depart on his bus route early in the morning. The patient denied any prodrome to presenting symptoms, stating he had felt fine the day prior. He denied sick contacts.</p>
+<p>His temperature upon admission was 101.1, blood pressure was 126/71 mmHg, and heart rate was 96 BPM. He was an obese, well developed male who was ill looking. He was alert and oriented with no nuchal rigidity. Lungs were clear and no cardiac murmurs were auscultated. No abdominal or flank tenderness was noted. No rashes, petechiae or purpura were noted. Neurological exam was non focal.</p>
+<p>Significant laboratory values were: WBC: 3.8 k/UL, PMN: 90.9%, troponin: 0.057 ng/ml, Hgb: 12.8 gm/dL, PLT: 198K/UL, BUN: 12, Cr: 0.68, CK: 189. ECG showed non specific T wave abnormalities.</p>
+<p>Chest Radiograph revealed questionable lower lobe infiltrate and piperacillin- tazobactam was started empirically. Chest CT was negative for Pulmonary embolism.</p>
+<p>At 7: 45 pm, while in the ER, the patient began to hemodynamically decompensate as blood pressure dropped to 80/60 mmHg . The patient was given 2 liters of normal saline and was moved to the Intensive Care Unit. Cardiopulmonary arrest occured at approximately 8:45 pm. Cardiopulmonary resuscitation was started and intubation was attempted but failed and pulse was unable to be established. Approximately 8 hours after presenting to the Emergency room the patient was pronounced dead.</p>
+<p>At 8:00 am on the following morning, morphology of blood cultures returned as Gram negative diplococci, with speciation later to return as Neisseria meningitides serogroup Y.</p>
+<p>Later autopsy revealed myocarditis (<xref ref-type="fig" rid="f0001">figure 1</xref>) Final diagnosis was fulminant meningococcemia.</p>
+<fig id="f0001"><label>figure 1.</label><caption><title>Myocarditis</title></caption><graphic xlink:href="11584-47256-1-CE_F0001.jpg"/></fig>
+</sec>
+<sec id="s0003">
+<title>CASE REPORT TWO:</title>
+<p>A 19 year old male college student was brought into the emergency department by ambulance at approximately 1:00 am on October 26<sup>th</sup> 2005. The patient believed that he was having an &#x201C;allergic reaction to Chinese food&#x201D; that he had consumed an hour prior to developing the presenting symptoms of hot flashes, shortness of breath, lightheadedness, generalized weakness and myalgia.</p>
+<p>On physical exam he was alert, pale, clammy, tachycardic, normotensive and afebrile. There was no rash. The patient was treated initially for a presumed allergic reaction. On subsequent re- evaluation at 7am and 8 am, he remained tachycardic with no improvement of symptoms. Initial laboratory workup was significant for a WBC: 2.2 k/UL, Hgb: 12.1 gr/dl, PLT: 35 K/UL, bandemia of 36%, non-anion gap metabolic acidosis (CO2: 16 mmol/L); Urine toxicology screen was negative.</p>
+<p>Approximately 5 hours later, the patient developed restlessness, diaphoresis and became disoriented. Blood cultures were sent and broad spectrum intravenous antibiotics were started. He was sent to the Intensive Care Unit. At 9:45 am he became hypotensive, failed to respond to fluid resuscitation and went into a state of pulseless electrical activity. Cardiopulmonary resusitation continued for 45 minutes and patient was pronounced dead at 10:30 am, less than 9 hours from time of presentation.</p>
+<p>The following day, blood cultures grew gram negative diplococci later speciated as Neisseria meningitidis serogroup B. Review of school records showed that he had been vaccinated with the menigococcal vaccine.</p>
+<p>On autopsy, there was macroscopic bilateral areas of adrenal hemorrhage consistent with Waterhouse-Friderichsen syndrome (<xref ref-type="fig" rid="f0002">figure 2</xref>) as well as florid conjunctival petechiae and bilateral subconjuntival hemorrhage. Myocarditis was noted.</p>
+<fig id="f0002"><label>figure 2.</label><caption><title>Adenal cortex hemorrhage</title></caption><graphic xlink:href="11584-47256-1-CE_F0002.jpg"/></fig>
+</sec>
+<sec id="s0004">
+<title>DISCUSSION</title>
+<p><italic>Neisseia meningitides</italic> is a gram negative aerobic diplococcus that colonizes human nasopharynx in up to 10% of the population  (<xref ref-type="bibr" rid="cit0018">18</xref>). Humans are the sole reservoir for this pathogen which is spread by physical contact or by inhalation of respiratory droplets (<xref ref-type="bibr" rid="cit0018">18</xref>). Infections in industrialized countries occur sporadically or in outbreaks, tend to exhibit seasonality (late winter &#x2013; early spring) and are observed mainly in crowded settings such as schools or military camps where transmission is readily facilitated.There are thirteen antigenically distinct serogroups of N. meningitides. Serogroups B, C and Y account for the majority of disease in the United States whose annual incidence amounts to 1000 cases (<xref ref-type="bibr" rid="cit0019">19</xref>).</p>
+<p>Neisseria meningitis is the second most common pathogen of community acquired meningitis (<xref ref-type="bibr" rid="cit0019">19</xref>) but meningococcal disease can present with extremely rapidly developing fatal outcomes in the absence of meningitis as in our two cases. Our second case is an example of Waterhouse-Friderichsen syndrome with extensive adrenal hemorrhages; a catastrophic development in a septic patient. Our first case had a similar clinical course but without the adrenal hemmorage. This autopsy result surprised us, but serves to point out the unique virulence of this organism, as well as illustrating the important point that myocarditis during N. Meningococcus infections increases the mortality of this destructive pathogen.</p>
+<p>Meningococcus posseses an array of characteristics that serve to evade the host immune response, rendering havoc in individual cases (<xref ref-type="bibr" rid="cit0020">20</xref>). First structural components of its service display molecular mimicry of host cells(<xref ref-type="bibr" rid="cit0020">20</xref>). Second the organism employs genetic transformation- reuptake of DNA from other bacteria in the environment along with iron scavenging and chelation to a binding human lactoferrin that selects for survival and commensal state and allows for rapid multiplication and outer membrane proteins which promote attachment and host invasion (<xref ref-type="bibr" rid="cit0021">21</xref>). The unique structure of the outer membrane liposaccharide leads to bleb formation and release of potent endotoxin that quickly achieves high blood stream levels readily culminating in clinical sepsis (<xref ref-type="bibr" rid="cit0021">21</xref>). Finally the inner bacterial capsule is well known to display resistance to complement phagocyte mediated lysis (<xref ref-type="bibr" rid="cit0022">22</xref>).</p>
+<p>One hundred years ago Waterhouse reported a disease that was humbling in its ferocity. A century has passed and our understanding is at a rewardable depth. We are equally impressed (and humbled) today.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references"><title>REFERENCES</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Herrick</surname>, <given-names>W.</given-names></string-name></person-group> <article-title>Extrameningeal meningococcus infections</article-title>. <source>Archives of Internal Medicine</source>, <year>1919</year>, <volume>23</volume>: <fpage>409</fpage>&#x2013;<lpage>418</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Manchanda</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>Gupta</surname>, <given-names>S.</given-names></string-name>, &#x0026; <string-name><surname>Bhalla</surname>, <given-names>P.</given-names></string-name></person-group> <article-title>Meningococcal disease: History, epidemiology, pathogenesis, clinical manifestations, diagnosis, antimicrobial susceptibility and prevention</article-title>. <source>Indian Journal of Medical Microbiology</source>, <year>2006</year>, <volume>24</volume>: <fpage>7</fpage>&#x2013;<lpage>19</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Cartwright</surname>, <given-names>K.</given-names></string-name></person-group> <source><italic>Handbook of Meningococcal Disease. Infection Biology, Vaccination, Clinical Management</italic></source>. <publisher-loc>Weinheim</publisher-loc>: <publisher-name>Wiley</publisher-name>, <year>2006</year>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Voelcker</surname>, <given-names>A.</given-names></string-name></person-group> <article-title>(Abstract of post-mortem report, no title)</article-title>.<source>Middlesex Hospital Rep Med Surg Path Registrars</source>, <year>1894</year>, <fpage>278</fpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Archibald</surname>, <given-names>G.</given-names></string-name> &#x0026; <string-name><surname>Drysdale</surname>, <given-names>J.</given-names></string-name></person-group> <source>Transactions of the Pathological Society</source>, <publisher-loc>London</publisher-loc>, <year>1898</year>, <volume>49</volume>, <fpage>257</fpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Andrewes</surname>, <given-names>F.</given-names></string-name></person-group> <source>Transactions of the Pathological Society</source>, <publisher-loc>London</publisher-loc>, <year>1898</year>, <volume>49</volume>, <fpage>259</fpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="report"><person-group person-group-type="author"><string-name><surname>Talbot</surname>, <given-names>E.</given-names></string-name></person-group> <article-title>St. Bartholomew&#x2019;s Hospital Reports</article-title>, <year>1900</year>, <volume>36</volume>, <fpage>207</fpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Blaker</surname>, <given-names>P.</given-names></string-name> &#x0026; <string-name><surname>Bailey</surname>, <given-names>B.</given-names></string-name></person-group> <article-title>On Some Cases of Haemorrhage into the Skin and Suprarenal Capsules</article-title>. <source>The British Medical Journal</source>, <year>1901</year>, <volume>2, 2115</volume>: <fpage>75</fpage>&#x2013;<lpage>77</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Little</surname>, <given-names>E.</given-names></string-name></person-group> <article-title>Cases of purpura, ending fatally, associated with hemorrhage into the suprarenal capsules</article-title>. <source>The British Journal of Dermatology</source>, <year>1901</year>, <volume>13</volume>: <fpage>445</fpage>&#x2013;<lpage>467</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Langmead</surname>, <given-names>F.</given-names></string-name></person-group> <article-title>On three cases of suprarenal apoplexy in children</article-title>. <source>The Lancet</source>, <month>May 28</month>, <year>1904</year>, <volume>163</volume>: <fpage>1496</fpage>&#x2013;<lpage>1498</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Andrewes</surname>, <given-names>F.</given-names></string-name></person-group> <article-title>A case of acute meningococcal septicaemia</article-title>. <source>The Lancet</source>, <year>1906</year>, <volume>1</volume>: <fpage>1172</fpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Waterhouse</surname>, <given-names>R.</given-names></string-name></person-group> <article-title>A case of suprarenal apoplexy</article-title>. <source>The Lancet</source>, <month>March 4</month>, <year>1911</year>, <volume>177</volume>: <fpage>577</fpage>&#x2013;<lpage>578.</lpage></mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McLagen</surname>, <given-names>P.</given-names></string-name> &#x0026; <string-name><surname>Cooke</surname>, <given-names>W.</given-names></string-name></person-group> <article-title>The fulminating type of cerebrospinal fever: pathology and cause of death</article-title>. <source>The Lancet</source>, <year>1916</year>, <volume>2</volume>: <fpage>1054</fpage>&#x2013;<lpage>1055</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Friderichsen</surname>, <given-names>C.</given-names></string-name></person-group> <article-title>Binyreaopoleski hos Smaaborn</article-title>. <source>Ugeskrift for Laeger</source>, <year>1917</year>, <volume>79</volume>: <fpage>1817</fpage>&#x2013;<lpage>1826</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Friderichsen</surname>, <given-names>C.</given-names></string-name></person-group> <article-title>Nebennierenapoplexie bei kleinen Kindern</article-title>. <source>Jahrbuch fur Kinderhilkunde</source>, <year>1918</year>, <volume>87</volume>: <fpage>109</fpage>&#x2013;<lpage>125</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Glanzmann</surname>, <given-names>E.</given-names></string-name></person-group> <article-title>Beitrag zur Klinik, Hamatologie und Pathologie des Syndroms von Waterhouse-Friderichsen</article-title>. <source>Jahrbuch fur Kinderheilkunde</source>. <year>1933</year>, <volume>139</volume>: <fpage>49</fpage>&#x2013;<lpage>63</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Friderichsen</surname>, <given-names>C.</given-names></string-name></person-group> <article-title>Waterhouse-Friderichsen syndrome</article-title>. <source>Acta Endocronologica</source>, <year>1955</year>, <volume>18</volume>: <fpage>482</fpage>&#x2013;<lpage>492</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rosenstein</surname>, <given-names>M M.D.</given-names></string-name>, <string-name><surname>Perkins</surname>, <given-names>B M.D.</given-names></string-name>, <string-name><surname>Stephens</surname>, <given-names>S M.D.</given-names></string-name>, <string-name><surname>Popovic</surname>, <given-names>T.</given-names> <suffix>Ph.D., M.D.</suffix></string-name> and <string-name><surname>James</surname> <given-names>M.</given-names></string-name> <string-name><surname>Hughes</surname>, <given-names>M.D.</given-names></string-name></person-group> <source>N Engl J Med</source> <year>2001</year>; <volume>344</volume>:<fpage>1378</fpage>&#x2013;<lpage>1388</lpage> <month>May 3, 2001</month></mixed-citation></ref>
+<ref id="cit0019"><label>19</label><mixed-citation publication-type="report"><person-group person-group-type="author"><collab>CDC</collab></person-group>. <article-title>Active Bacterial Core Surveillance Report, Emerging Infections Program Network, Neisseria meningitides</article-title>, <year>1997-2009</year> <ext-link ext-link-type="uri" xlink:href="http://www.cdc.gov/abcs/reports-findings/survreports/mening09.html">http://www.cdc.gov/abcs/reports-findings/survreports/mening09.html</ext-link></mixed-citation></ref>
+<ref id="cit0020"><label>20</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mandell</surname>, <given-names>G. MD</given-names></string-name>, <string-name><surname>Bennett</surname>, <given-names>J. MD, MACP</given-names></string-name>, <string-name><surname>Dolin</surname> <given-names>R. MD.</given-names></string-name></person-group> <source>Mandell, Douglas, and Bennett's Principles and Practice of Infectious Diseases</source>, <edition>7th Edition</edition>, <year>2010</year></mixed-citation></ref>
+<ref id="cit0021"><label>21</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Helena</surname> <given-names>Lo</given-names></string-name>, <string-name><given-names>Tang</given-names> <surname>Christoph</surname></string-name>, <string-name><given-names>Exley</given-names> <surname>Rachel</surname></string-name></person-group>, <article-title>Mechanisms of Avoidance of Host Immunity by Neisseria meningitides and its Effect on Vaccine Development</article-title> <source>Lancet Infect Dis</source>. <year>2009</year> <month>Jul</month>; <volume>9</volume>(<issue>7</issue>):<fpage>418</fpage>&#x2013;<lpage>27</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chamot-Rooke</surname> <given-names>J</given-names></string-name>, <string-name><surname>Mikaty</surname> <given-names>G</given-names></string-name>, <string-name><surname>Malosse</surname> <given-names>C</given-names></string-name>, <etal>et. Al</etal></person-group> <article-title>Post Translational Modification of Pili Upon Cell Contact Triggers N. Meningitidis Dissemination</article-title>. <source>Science</source>. <year>2011</year> <month>Feb11</month>; <volume>331</volume>:<fpage>778</fpage>&#x2013;<lpage>82</lpage></mixed-citation></ref></ref-list>
+</back>
+</article>

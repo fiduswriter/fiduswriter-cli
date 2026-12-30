@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">28378-164490-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Short communication</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Incidence of syphilis in Greenland 2010-2014. The beginning of a new epidemic?</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Albertsen</surname>
+<given-names initials="N.">Nadja</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Mulvad</surname>
+<given-names initials="G.">Gert</given-names>
+</name>
+<degrees>MD GP</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Pedersen</surname>
+<given-names initials="M.L.">Michael Lynge</given-names>
+</name>
+<degrees>MD GP PhD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Queen Ingrid Health Care Centre, Nuuk, Greenland</aff>
+<aff id="aff0002"><sup>2</sup>Greenland Centre of Health Research, Institute of Nursing and Health Science, University of Greenland</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Nadja Albertsen Queen Ingrid Health Care Center Box 3333 3900 Nuuk Greenland <email>naal@peqqik.gl</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><italic>Objective:</italic> To estimate the incidence of syphilis from 2010-2014 and to assess whether or not contact tracing has been performed.</p>
+<p><italic>Study design:</italic> observational cross-sectional study.</p>
+<p><italic>Method:</italic> Data on reported cases was collected from the national register of the Chief Medical Officer in Greenland. Unreported cases were found by searching the electronic medical record system for patients who had received an electronic prescription of either Benzathine penicillin, Doxycycline or Tetracycline. Medical records were reviewed to verify the diagnosis of syphilis and to evaluate if contact tracing had been performed.</p>
+<p><italic>Results:</italic> 94 cases of syphilis (51 males and 43 females) with a median age of 27 years (20-40) were included. The incidence of syphilis in Greenland has increased from zero cases in 2010 to 95.7 per 100.000 inhabitants in 2014 affecting mainly young people. Contact tracing was performed in 80.9 &#x0025; (76/94) of the cases.</p>
+<p>Conclusion: Syphilis has re-occurred in Greenland and a new epidemic may be underway. Sustained awareness of treatment, contact tracing, monitoring and preventive initiatives are desirable.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>syphilis</kwd>
+<kwd>sexual transmitted diseases</kwd>
+<kwd>venereal diseases</kwd>
+<kwd>contact tracing</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="7"/>
+<page-count count="6"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction:</title>
+<p>For decades, sexually transmitted diseases like gonorrhoea and chlamydia has been highly incident in Greenland (<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0006">6</xref>). Syphilis has been present in Greenland since at least the 1970&#x2019;s, with the first known epidemic reaching 746 cases in 1976. A second epidemic was seen in 1987 with 658 known cases (<xref ref-type="bibr" rid="cit0002">2</xref>), followed by a decline in incidence. For a number of years approximately one case was reported each year (<xref ref-type="bibr" rid="cit0003">3</xref>).</p>
+<p>In the past few years, local outbreaks have been observed and in 2012 syphilis was made individually reportable to the Chief Medical Officer (CMO) in Greenland. However, the actual incidence of syphilis remains unknown as well as contact tracing habits among health care professionals.</p>
+<p>The aim of this study was to estimate the incidence of syphilis from 2010-2014 and to assess whether or not contact tracing has been performed.</p>
+</sec>
+<sec id="s0002">
+<title>Methods:</title>
+<p>This study was conducted as an observational cross-sectional study based on register information and review of the electronic medical record system in Greenland. Data on reported cases from 2010-2014 were collected from the national register of the CMO in Greenland and unreported cases were found by searching the electronic medical report system for patients who had received an electronic prescription of either Benzathine penicillin, Doxycycline or Tetracycline between 2010 - 2014. All medical records were reviewed in order to identify patients treated for syphilis. If the diagnosis of syphilis was recorded in the medical record of the case, the case was included as a case of syphilis and if it was stated that contact tracing had been performed it was included as such.</p>
+<p>The incidence was estimated using the background population as of January 1<sup>st</sup> 2014.</p>
+<p>The ethics committee for medical research in Greenland approved the study.</p>
+</sec>
+<sec id="s0003">
+<title>Results:</title>
+<p>In total, 82 cases of syphilis were reported from the CMO. Three cases were excluded: one case was registered twice, one was only treated prophylactically as a primary contact, and one was registered incorrectly, as he/she had been treated for gonorrhoea, not syphilis. The search of the electronic medical record system resulted in 1,770 patients prescribed with either Benzathine penicillin, Doxycycline or Tetracycline. Of these, 66 had been diagnosed with syphilis out of which 51 cases were already reported from the CMO. This means that 15 cases had not been reported to the CMO by the health care professionals involved, indicating a rate of underreporting at 16 &#x0025; (15/94).</p>
+<p>In total, 94 cases (51 males and 43 females) with a median age of 27 years (20-40) were included. No cases were diagnosed twice. The incidences are shown in <xref ref-type="table" rid="t0001">table 1</xref>. The highest incidence was observed in 2014. Median age among males were higher than among females (p&#x003C;0.001). The number of towns affected increased from one in 2011 to seven in both 2013 and 2014. In 80.9 &#x0025; (76/94) of the cases contact tracing had been done and 33.0 &#x0025; (31/94) of the cases were diagnosed by contact tracing.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Gender specific annual incidence of syphilis in Greenland per 100.000 inhabitants including 95&#x0025; confidence intervals and absolute numbers.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Gender</th>
+<th align="center">Males</th>
+<th align="center">Females</th>
+<th align="center">P**</th>
+<th align="center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Median age years</td>
+<td align="char" char=".">33</td>
+<td align="char" char=".">22</td>
+<td align="left">P&#x003C;0.001</td>
+<td align="char" char=".">27</td>
+</tr>
+<tr>
+<td align="left">(Quartiles)</td>
+<td align="char" char=".">(22-44)</td>
+<td align="char" char=".">(19-30)</td>
+<td align="left"></td>
+<td align="char" char=".">(20-40)</td>
+</tr>
+<tr>
+<td align="left">Year</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="char" char=".">2010</td>
+<td align="left">no*</td>
+<td align="left">no*</td>
+<td align="left">-</td>
+<td align="left">no*</td>
+</tr>
+<tr>
+<td align="char" char=".">2011</td>
+<td align="char" char=".">6.7</td>
+<td align="char" char=".">3.7</td><td align="left">0.631</td><td align="left">5.3</td>
+</tr>
+<tr>
+<td align="char" char=".">(95 % CI)</td>
+<td align="char" char=".">(0-15.7)</td><td align="left">(0-11.0)</td><td align="left"></td><td align="left">(0-11.2)</td>
+</tr>
+<tr>
+<td align="left">(n/N)</td>
+<td align="char" char=".">(2/29,730)</td><td align="left">(1/26,552)</td><td align="left"></td><td align="left">(3/56,282)</td>
+</tr>
+<tr>
+<td align="char" char=".">2012</td><td align="left">19.5</td><td align="left">22.6</td><td align="left">0.624</td><td align="left">19.5</td>
+</tr>
+<tr>
+<td align="char" char=".">(95 % CI)</td><td align="left">(3.4-30.3)</td><td align="left">(6.7-38.5)</td><td align="left"></td><td align="left">(9.2-29.9)</td>
+</tr>
+<tr>
+<td align="left">(n/N)</td><td align="left">(5/29,730)</td>
+<td align="char" char=".">(6/26,552)</td>
+<td align="left"></td>
+<td align="char" char=".">(11/56,282)</td>
+</tr>
+<tr>
+<td align="char" char=".">2013</td><td align="left">50.4</td><td align="left">64.0</td><td align="left">0.500</td><td align="left">56.85</td>
+</tr>
+<tr>
+<td align="char" char=".">(95 % CI)</td>
+<td align="char" char=".">(32.5-68.8)</td>
+<td align="char" char=".">(45.8-82.3)</td>
+<td align="left"></td>
+<td align="char" char=".">(43.9-69.8)</td>
+</tr>
+<tr>
+<td align="left">(n/N)</td><td align="left">(15/29,730)</td><td align="left">(17/26,552)</td><td align="left"></td><td align="left">(32/56,282)</td>
+</tr>
+<tr>
+<td align="char" char=".">2014</td><td align="left">97.5</td><td align="left">71.6</td><td align="left">0.292</td><td align="left">85.3</td>
+</tr>
+<tr>
+<td align="char" char=".">(95 % CI)</td><td align="left">(92.0-103.1)</td>
+<td align="char" char=".">(54.4-88.7)</td><td align="left"></td><td align="left">(76.0-94.5)</td>
+</tr>
+<tr>
+<td align="left">(n/N)</td>
+<td align="char" char=".">(29/29,730)</td>
+<td align="char" char=".">(19/26,552)</td>
+<td align="left"></td>
+<td align="char" char=".">(48/56,282)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001">
+<label>*</label>
+<p>no cases observed.</p>
+</fn>
+<fn id="tfn0002">
+<label>**</label>
+<p>Chi-test or Mann-Whitney-test</p>
+</fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion:</title>
+<p>The incidence of syphilis in Greenland has increased from zero cases in 2010 to 85.3 per 100.000 inhabitants in 2014, despite contact tracing being performed in 80.9 &#x0025; of the cases. In comparison, the incidence of syphilis in Denmark was 6.25 per 100,000 inhabitants in 2013 (<xref ref-type="bibr" rid="cit0003">3</xref>). The reported incidence most likely represents a minimum national incidence since it cannot be excluded that some cases have neither been reported to the CMO nor have received an electronic prescription. Obviously, also subclinical and undiagnosed infections were not included. The incidence is highest among young people, who also have the highest incidence of gonorrhoea and chlamydia, which indicates high-risk sexual behaviour. Therefore, it is most urgent to stop the spread of syphilis. Increased awareness on symptoms, testing, treatment and contact tracing among health care professionals is needed. A national strategy based on an updated and re-implemented syphilis guideline, close centralised monitoring of both new cases, contract tracing and after-treatment blood tests and feedback to clinicians is to be considered.</p>
+<p>Involving the family and other resource persons in the management of the disease is desirable as a supplement to individual antibiotic treatment. Rising a free and unprejudiced public debate on sexual habits involving teenagers and young people may provide prevention.</p>
+</sec>
+<sec id="s0005">
+<title>Conflict of interest:</title>
+<p>None</p>
+</sec>
+</body>
+<back>
+<ref-list id="references"><title>References:</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>From</surname> <given-names>E.</given-names></string-name></person-group> <article-title>Some aspects of venereal diseases in Greenland</article-title>. <source>Br J Vener Dis</source>. <year>1980</year>;<volume>56</volume>(<issue>2</issue>):<fpage>65</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Misfeldt</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Decline in VD Rates in Greenland</article-title>. <source>The Success of an Interventions Strategy? Arctic Med Res</source>. <year>1994</year>:<volume>53</volume>(<issue>2</issue>):<fpage>718</fpage>-<lpage>721</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="web"><collab>Statistics Greenland. Sexually transmitted diseases by diseases, age, location, time and sex</collab>. <comment><ext-link ext-link-type="uri" xlink:href="http://bank.stat.gl/Dialog/varval.asp?ma&#x003D;SUELSKS1&#x0026;ti&#x003D;Sexually&#x002B;transmitted&#x002B;dieasees&#x002B;by&#x002B;dieasees&#x0025;2C&#x002B;age&#x0025;2C&#x002B;place&#x0025;2C&#x002B;time&#x002B;and&#x002B;sex&#x0026;path&#x003D;../Database/Greenland/Health/National&#x0025;20Board&#x0025;20of&#x0025;20Health/&#x0026;lang&#x003D;1">http://bank.stat.gl/Dialog/varval.asp?ma&#x003D;SUELSKS1&#x0026;ti&#x003D;Sexually&#x002B;transmitted&#x002B;dieasees&#x002B;by&#x002B;dieasees&#x0025;2C&#x002B;age&#x0025;2C&#x002B;place&#x0025;2C&#x002B;time&#x002B;and&#x002B;sex&#x0026;path&#x003D;../Database/Greenland/Health/National&#x0025;20Board&#x0025;20of&#x0025;20Health/&#x0026;lang&#x003D;1</ext-link></comment> (<comment>Cited June 1, 2015</comment>)</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pedersen</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Clausen-Dichow</surname> <given-names>P</given-names></string-name>, <string-name><surname>Poulsen</surname> <given-names>P</given-names></string-name>, <string-name><surname>Nyborg</surname> <given-names>H</given-names></string-name>, <string-name><surname>Jensen</surname> <given-names>JS.</given-names></string-name></person-group> <article-title>Low prevalence of ciprofloxacin-resistant Neisseria gonorrhoeae in Nuuk, Greenland</article-title>. <source>Sex Transm Dis</source>. <year>2013</year> <comment>Aug</comment>;<volume>40</volume>(<issue>8</issue>):<fpage>639</fpage>-<lpage>40</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author">Gesink <string-name><surname>Law</surname> <given-names>D</given-names></string-name>, <string-name><surname>Rink</surname> <given-names>E</given-names></string-name>, <string-name><surname>Mulvad</surname> <given-names>G</given-names></string-name>, <string-name><surname>Koch</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Sexual health and sexually transmitted infections in the North American Arctic</article-title>. <source>Emerg Infect Dis</source>. <year>2008</year> <comment>Jan</comment>;<volume>14</volume>(<issue>1</issue>):<fpage>4</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rink</surname> <given-names>E</given-names></string-name>, <string-name><surname>Montgomery-Andersen</surname> <given-names>R</given-names></string-name>, <string-name><surname>Anastario</surname> <given-names>M.</given-names></string-name></person-group> <article-title>The effectiveness of an education intervention to prevent chlamydia infection among Greenlandic youth</article-title>. <source>Int J STD AIDS</source>. <year>2015</year> <comment>Feb</comment>;<volume>26</volume>(<issue>2</issue>):<fpage>98</fpage>-<lpage>106</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="web"><collab>Statens Serum Institut. EPI-NYT</collab>. <comment>Syfilis</comment> <year>2013</year>. <comment><ext-link ext-link-type="uri" xlink:href="http://www.ssi.dk/Aktuelt/Nyhedsbreve/EPI-NYT/2014/Uge&#x0025;2034&#x0025;20-&#x0025;202014.aspx">http://www.ssi.dk/Aktuelt/Nyhedsbreve/EPI-NYT/2014/Uge&#x0025;2034&#x0025;20-&#x0025;202014.aspx</ext-link></comment> (<comment>cited April 8, 2015</comment>).</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

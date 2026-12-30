@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">7796-24748-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>DeFrosting Professional Development: Reconceptualising Teaching using Social Learning Technologies</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Cochrane</surname>
+<given-names initials="T.">Thomas</given-names>
+</name>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Narayan</surname>
+<given-names initials="V.">Vickel</given-names>
+</name>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Thomas Cochrane E-mail: <email>tcochrane@unitec.ac.nz</email></corresp>
+<corresp id="an0002">Vickel Narayan E-mail: <email>vnarayan@unitec.ac.nz</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2016-02-29"><day>29</day><month>02</month><year>2016</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><italic>In this paper we discuss the impact of redesigning a lecturer professional development course with the aim of embedding a community of practice model supported by the use of mobile web 2.0 technologies. This approach was based upon a model developed to support thirty mlearning projects between 2006 and 2010, which also informed the institutions&#x2019; new elearning strategy developed in 2009. Participating lecturers were brought into the course as participants in an intentional community of practice (COP) investigating the pedagogical application of social learning theories and frameworks, facilitated by the course lecturers who took on the role of technology stewards guiding the COP in the appropriation of mobile web 2.0. Three examples of participants&#x2019; journeys of discovery throughout the course are highlighted to illustrate the impact of this approach to professional development. Reflections on the first 2010 iteration of the course are then used to inform the following iterations in 2011</italic>.</p>
+</abstract>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>In the 2010 movie &#x201C;Kick-Ass&#x201D; (Vaughn <xref ref-type="bibr" rid="cit0019">2010</xref>) Nicholas Cage plays a fanatic vigilante (Damon Macready) fighting crime and training his daughter to do likewise through experiential learning. Cage fires a round of a pistol at his character&#x2019;s daughter (Mindy) wearing a bullet-proof vest:</p>
+<disp-quote>
+<p>&#x201C;(Mindy) Daddy I&#x2019;m scared</p>
+<p>(Damon) Come on Mindy, Honey, be a big girl now, there&#x2019;s nothing to be afraid of.</p>
+<p>(Mindy) Is it gonna hurt bad?</p>
+<p>(Damon) Only for a second sugar. A handgun bullet travels at more than?</p>
+<p>(Mindy) 700 miles an hour.</p>
+<p>(Damon) So at close range the force is going to take you off your feet for sure, but it&#x2019;s really no more painful than a punch in the chest.</p>
+<p>(Mindy) I hate getting punched in the chest.</p>
+<p>(Damon) You&#x2019;re going to be fine baby doll.</p>
+<p><italic>Shot</italic></p>
+<p>(Damon) How was that? Not so bad, kinda fun huh? Now you know how it feels, you won&#x2019;t be scared when some chunky asshole pulls a glock.&#x201D; (Vaughn <xref ref-type="bibr" rid="cit0019">2010</xref>)</p>
+</disp-quote>
+<p>In a similar way to Cage&#x2019;s Kick-Ass character, the researchers&#x2019; developed the Social Learning Technologies (SLT) course as an experiential learning environment for the participants, while informed by a graduate-level critique and reflection upon emergent learning theory. The goal was to provide participants with a model and experience of both a community of practice (COP) and enabling mobile web 2.0 tools that they could then continue to develop within their own teaching and learning contexts after the completion of the course. This was underpinned by a rigorous investigation of social learning theories and frameworks throughout the course, and scaffolding the experiential learning via the establishment of the course as a supportive community of practice.</p>
+</sec>
+<sec id="s0002">
+<title>Development of the social learning technologies course</title>
+<p>The Graduate Diploma of Higher Education (GDHE) is one of the institution&#x2019;s primary methods of lecturer professional development. However the learning technologies paper of the GDHE had become dated and antiquated. The authors were tasked with redeveloping this paper and bringing it into alignment with the institution&#x2019;s new elearning strategy.</p>
+</sec>
+<sec id="s0003">
+<title>The Context</title>
+<p>Unitec is New Zealand&#x2019;s largest polytechnic and is in the process of differentiating itself from New Zealand&#x2019;s eight Universities by the roll-out of a distinctive pedagogical approach termed the Living Curriculum and exemplified in the institution&#x2019;s new elearning strategy.</p>
+</sec>
+<sec id="s0004">
+<title>The COP model for professional development</title>
+<p>A COP model was developed (Cochrane <xref ref-type="bibr" rid="cit0003">2007</xref>; Cochrane &#x0026; Kligyte <xref ref-type="bibr" rid="cit0005">2007</xref>) to support the implementation of over thirty mlearning projects managed and implemented in partnership with a variety of lecturers by the authors between 2006 and 2010, and has become a core element of the institutions&#x2019; new elearning strategy (Cochrane <xref ref-type="bibr" rid="cit0004">2010</xref>). The 2006 to 2010 research was interested in bringing about sustainable and transferable pedagogical change that would benefit lecturers and students, transforming pedagogy from a face-to-face classroom based instructivist paradigm to a context bridging social constructivist paradigm. Mobile web 2.0 tools were used as a catalyst for this pedagogical change. To achieve this goal, the second problem was creating an implementation approach that did not rely upon (or never go beyond) already techno-savvy (&#x2018;geek&#x2019;) lecturers, but was capable of supporting and scaffolding the average lecturer to become confident integrating innovative technologies into their curriculum. Rather than relying upon a series of workshops, the sustained engagement of a community of practice was found to achieve significant ontological shifts for both lecturers&#x2019; conceptions of teaching, and students&#x2019; conceptions of what it means to be a learner.</p>
+</sec>
+<sec id="s0005">
+<title>Research Methodology</title>
+<p>A participatory action research methodology was used for evaluating the impact of the redesigned SLT course, which was embedded within the roll-out of the institution&#x2019;s new elearning strategy, developed with strategic input from the authors of this paper. All SLT students signed ethics consent forms and an acceptable use policy relating to the use of the mobile web 2.0 tools throughout the course. The 2010 SLT class began with nine enrolling students with two students withdrawing in the first week of the course due to time constraints, leaving a small but committed class of seven students, and two facilitating lecturers. The course participants were expected to have a wifi capable laptop computer for use during the course. The one student who did not have access to a laptop was supplied with a netbook for use throughout the course. Additionally, all of the course students were supplied with an iPhone 4 for use during the course, allowing them to experience the affordances of mobile web 2.0. The introductory session of the course established the core collaboration tools used to enable the COP to operate beyond the face-to-face sessions, including: Twitter (including a course hashtag), personal Blogs, a group wiki page (<ext-link ext-link-type="uri" xlink:href="http://ctliwiki.unitec.ac.nz/index.php/SocialLearningTechnologies">http://ctliwiki.unitec.ac.nz/index.php/SocialLearningTechnologies</ext-link>), Gmail and associated Google Apps, and a course Moodle hub where students added their web 2.0 contact details to their Moodle profiles. The Moodle LMS (Learning Management System) was therefore used as a scaffold while students established their own PLE (Personal Learning Environment) consisting of a mashup of web 2.0 tools.</p>
+</sec>
+<sec id="s0006">
+<title>Data Collection and Triangulation</title>
+<p>Data collection consisted of:</p>
+<list list-type="order">
+<list-item><p>Beginning of course surveys of lecturers and students, to establish current practice, expertise and experience.</p></list-item>
+<list-item><p>Post-course surveys and focus group, to measure the impact of the mobile web 2.0 environment, and identify emergent themes.</p></list-item>
+<list-item><p>Lecturer and student reflections via their own blogs and eportfolios throughout the course, collated via RSS feeds. The research used the technologies that were an integral part of the redesigned course assessment, such as participant blog posts, peer blog comments, and VODCast reflections to capture data on the progression and impact of mobile web 2.0 on the participants&#x2019; learning experience.</p></list-item>
+</list>
+</sec>
+<sec id="s0007">
+<title>Communities of Practice</title>
+<p>&#x2018;Communities of Practice&#x2019; (COP) is a social learning theory. The concepts were proposed by Lave and Wenger (<xref ref-type="bibr" rid="cit0014">1991</xref>), while studying the apprenticeship model of learning. Wenger (<xref ref-type="bibr" rid="cit0021">1998</xref>) later further developed the concepts, and then simplified the concepts for wider contexts: &#x201C;Communities of practice are formed by people who engage in a process of collective learning in a shared domain of human endeavour&#x201D; (Wenger <xref ref-type="bibr" rid="cit0022">2005</xref> p. 1). Though not originally intended as a pedagogical strategy or teaching technique, rather an analytical viewpoint on learning (Lave &#x0026; Wenger <xref ref-type="bibr" rid="cit0014">1991</xref>), the concepts of communities of practice have found popularity within educational contexts. The main differences between traditional teacher-directed (didactic) educational environments and communities of practice are: an emphasis on inventiveness with a continual evolution of ideas and direction of the community (Brown <xref ref-type="bibr" rid="cit0001">2006</xref>), a lack of hierarchy (Head &#x0026; Dakers <xref ref-type="bibr" rid="cit0008">2005</xref>, Langelier <xref ref-type="bibr" rid="cit0012">2005</xref>), and teachers take on the role of expert mentor (A. Herrington, Herrington, Kervin, &#x0026; Ferry <xref ref-type="bibr" rid="cit0010">2006</xref>) rather than delivery of content.</p>
+<p>The SLT course was designed as an intentional COP. Wenger&#x2019;s (<xref ref-type="bibr" rid="cit0022">2005</xref>) definition of communities of practice &#x201C;allows for, but does not assume, intentionality&#x201D; (p. 1). While communities of practice often form organically and spontaneously, they can also be created intentionally and cultivated for specific purposes. Intentional communities of practice share the same characteristics as organic communities of practice, but have at their core a plan.</p>
+<p>One of the key concepts developed out of communities of practice has been the importance of &#x201C;technology stewards&#x201D; (Wenger, White, &#x0026; Smith <xref ref-type="bibr" rid="cit0023">2009</xref>, Wenger, White, Smith, &#x0026; Rowe <xref ref-type="bibr" rid="cit0024">2005</xref>) within COPs to guide the use of technologies supporting the COP. Within the context of the SLT course, the course lecturers took on the role of technology stewards, attempting to model the pedagogical use of mobile web 2.0 as part of a collaborative partnership with the course students.</p>
+</sec>
+<sec id="s0008">
+<title>Social Learning Theory and Frameworks</title>
+<p>The SLT course was explicitly founded upon a social constructivist pedagogy (Vygotsky <xref ref-type="bibr" rid="cit0020">1978</xref>) and focused upon students investigating related pedagogical theory and frameworks and the appropriation of web 2.0 tools to implement these theories and frameworks within their pedagogical practice. These included both established and emerging theories and frameworks such as: communities of practice (Lave &#x0026; Wenger <xref ref-type="bibr" rid="cit0014">1991</xref>), the conversational framework (Laurillard <xref ref-type="bibr" rid="cit0013">2001</xref>), learner-generated content and learner-generated contexts (Luckin, et al. <xref ref-type="bibr" rid="cit0015">2008</xref>, Luckin, et al. <xref ref-type="bibr" rid="cit0016">2010</xref>), authentic learning (A. Herrington &#x0026; Herrington <xref ref-type="bibr" rid="cit0009">2007</xref>, J. Herrington &#x0026; Oliver <xref ref-type="bibr" rid="cit0011">2000</xref>), connectivism (Siemens <xref ref-type="bibr" rid="cit0018">2004</xref>), and activity theory (Engestrom <xref ref-type="bibr" rid="cit0006">1987</xref>).</p>
+<p>Links were provided to educational research organisations that publish regular reports and RSS feeds to new resources, thus keeping the course &#x2018;readings&#x2019; up to date rather than reliant upon rapidly aging set texts. These included:</p>
+<list list-type="bullet">
+<list-item><p>Educause, 7 Things You Should Know About Series (<ext-link ext-link-type="uri" xlink:href="http://www.educause.edu/7Things">http://www.educause.edu/7Things</ext-link>)</p></list-item>
+<list-item><p>JISC reports [<ext-link ext-link-type="uri" xlink:href="http://www.jisc.ac.uk/publications.aspx">http://www.jisc.ac.uk/publications.aspx</ext-link>]</p></list-item>
+<list-item><p>New Consortium reports [<ext-link ext-link-type="uri" xlink:href="http://www.nmc.org/publications">http://www.nmc.org/publications</ext-link>]</p></list-item>
+<list-item><p>Educause Resources [<ext-link ext-link-type="uri" xlink:href="http://www.educause.edu/resources">http://www.educause.edu/resources</ext-link>]</p></list-item>
+<list-item><p>Becta [<ext-link ext-link-type="uri" xlink:href="http://research.becta.org.uk/">http://research.becta.org.uk/</ext-link>]</p></list-item>
+</list>
+</sec>
+<sec id="s0009">
+<title>Redesigning the GDHE SLT Paper</title>
+<p>The redesign of the GDHE Learning Technologies paper into the new Social Learning Technologies (SLT) paper was a collaborative process by the two authors during 2009. The final course was approved late 2009 and ran for the first time in semester two of 2010 with the two authors as the course lecturers.</p>
+</sec>
+<sec id="s0010">
+<title>Course outline: 2009 vs 2010</title>
+<p>The original Learning Technologies paper centred round the course participants creating a resource for their students to use, i.e. teacher-generated content. The redesigned SLT course focused upon modelling the use of mobile web 2.0 tools as a catalyst for pedagogical transformation, leading to the participants&#x2019; developing their own theory and experience-informed teaching and learning framework. This framework was to establish links between new and emerging learning technologies and social learning theories, and then became the basis from which they developed student-centred learning activities for their context, i.e. enabling student-generated content and student-generated learning contexts. Table 1 outlines the key differences in the redesign of the SLT paper.</p>
+<table-wrap orientation="portrait">
+<table>
+<tr>
+<th align="left">&#160;</th>
+<th align="left">Old LT course</th>
+<th align="left">New SLT course</th>
+</tr>
+<tr>
+<td align="left">Design</td>
+<td align="left">Prescribed course resources (Book and printed journal articles provided to learners in class)</td>
+<td align="left">Open &#x2013; students determine appropriateness of the content according to discipline, their own contexts and learning technologies chosen</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">Only theory</td>
+<td align="left">Applied theory</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">Exploring potential use of learning technologies</td>
+<td align="left">Exploring potential use of technology and applied within the learner&#x2019;s own context</td>
+</tr>
+<tr>
+<td align="left">Facilitation</td>
+<td align="left">Focus on individuals in class (learning alone)</td>
+<td align="left">Focus on the community and the role the individuals play in the community (learning together &#x2013; collaboration, co-creation, peer-feedback and communication)</td>
+</tr>
+<tr>
+<td align="left">&#160;</td>
+<td align="left">Emphasis on strategies for delivery of content (passive learning strategies)</td>
+<td align="left">Emphasis on active learning, learner-generated content and authentic learning</td>
+</tr>
+<tr>
+<td align="left">Learning context control by the teacher</td>
+<td align="left">Learning context determined by the needs on the community and individuals</td>
+</tr>
+<tr>
+<td align="left">Assessment</td>
+<td align="left">Two separate assessments</td>
+<td align="left">Assessments embedded within the learning process, each building on the other</td>
+</tr>
+<tr>
+<td align="left">Department involved in teaching the course</td>
+<td align="left">Lecturers from the education department</td>
+<td align="left">Academic advisors from Te Puna Ako (Learning and Teaching Development Unit)</td>
+</tr>
+</table>
+</table-wrap>
+<p>The SLT course ran over the period of a semester, with six three-hour long face-to-face sessions. <xref ref-type="fig" rid="f0001">Figure 1</xref> illustrates the structure of the course, within the framework of an intentional community of practice.</p>
+<fig id="f0001">
+<label>Figure 1:</label>
+<caption><title>Outline of the SLT course</title></caption>
+<graphic xlink:href="7796-24748-1-LE_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0011">
+<title>Results</title>
+<p>This section discusses the findings of the research into the impact on the professional development of the participants resulting from the design of the SLT course around an experiential community of practice.</p>
+</sec>
+<sec id="s0012">
+<title>2010 Participant Profile</title>
+<p>The bulk of the participants in the course were from the vocational training departments at Unitec, including: Boat Building, Automotive, Carpentry, and Electrical trades. The students were skilled tradesmen, but not necessarily skilled teachers, and most had limited experience of integrating technology into their teaching practice, but were keen to explore the potential beneficial impact for their students. The participants&#x2019; ages ranged from 29 to 59, with an initial enrolling cohort of seven male and two female participants.</p>
+</sec>
+<sec id="s0013">
+<title>Student Surveys</title>
+<p>The beginning of course student survey provided data on students&#x2019; previous experience.</p>
+<fig id="f0002">
+<label>Figure 2:</label>
+<caption><title>SLT students&#x2019; previous technology experience</title></caption>
+<graphic xlink:href="7796-24748-1-LE_F0002.jpg"/>
+</fig>
+<p><xref ref-type="fig" rid="f0002">Figure 2</xref> indicates that while the SLT participants all had computer and Internet access, and the majority owned a cellphone, most of their web experience had previously been as consumers of information and media rather than producers. There was minimal use of interactive web 2.0 technologies prior to the course, with those that were already engaging in web 2.0 having previously worked with the authors on projects.</p>
+<p>The students&#x2019; responses to the end of course survey were overwhelmingly positive about their experience of mobile web 2.0 during the course.</p>
+</sec>
+<sec id="s0014">
+<title>Transformational Journeys</title>
+<p>The key goal of the course was for the lecturers to model the pedagogical use of mobile web 2.0 tools embedded within an intentional community of practice comprised of the course lecturers and the course students. The course students were then guided to apply their experience to create a personal framework for authentic experiential learning within their own teaching contexts. This represented a significant process of reconceptionalising the participants&#x2019; notions of identity and agency within teaching, i.e. an ontological shift. For many lecturers this will require an &#x2018;ontological shift&#x2019; in their understanding of what it means to teach, and can represent a fundamental challenge to the lecturer&#x2019;s understanding of self within the context of the nature of teaching and learning. An &#x2018;ontological shift&#x2019; is &#x201C;the re-assignment or re-categorizing of an instance from one ontological category to another&#x201D; (Chi &#x0026; Hausmann, <xref ref-type="bibr" rid="cit0002">2003</xref>, p. 432), or simply put, a reconceptualisation. This shift involves a reconceptualisation of lecturers&#x2019; understanding of teaching and learning from their prior experience to understandings built upon the foundation of learning theory such as social constructivism. This ontological shift can take significant time as lecturers reconceptualise and develop new and appropriate forms of assessment, collaboration, and communication strategies. For several of the course students the course facilitated an ontological shift from tradesman to teacher. Examples of the impact of the SLT course on participating students are discussed in the following sections.</p>
+</sec>
+<sec id="s0015">
+<title>Boat Building Lecturer 1</title>
+<p>This participant became a key peer mentor and driver for the group. He helped establish a real sense of community, encouraged the group to try and contextualise their learning, and he modelled collaborative discussion and critique using a range of technologies. For example, he initially experimented with creating personal reflective VODCasts and then extended the concept to establish Skype video call discussions between the SLT students, screen captured these, and shared them on YouTube as examples of critical reflection upon the theoretical pedagogical frameworks (<ext-link ext-link-type="uri" xlink:href="http://www.youtube.com/watch?v=BPLYQIRSVhU">http://www.youtube.com/watch?v=BPLYQIRSVhU</ext-link>).</p>
+<p>The social collaboration built into the SLT course was very important for the participant&#x2019;s transformational journey, as he expressed in a blog post, contextualised using boating terminology:</p>
+<disp-quote>
+<p>&#x201C;The fog is still at sea level. But I&#x2019;m hearing others sounding off, so there is hope out there. Some are still at a distance but I can feel that others are close by. I think at last I&#x2019;m starting to get my mind around what links might look like. The links I&#x2019;m starting to see are those that are between emerging learning technologies (Web 2.0 and stuff) and social learning theories.&#x201D; (SLT student blog post 2010)</p>
+</disp-quote>
+<p>The experience of the SLT course impacted this lecturer&#x2019;s own teaching practice by enabling him to form a theoretical foundation for his approach to teaching based upon social constructivism that he has explicitly implemented with his students in 2011 <ext-link ext-link-type="uri" xlink:href="http://www.youtube.com/watch?v=qoJEggkvygw">http://www.youtube.com/watch?v=qoJEggkvygw</ext-link>.</p>
+</sec>
+<sec id="s0016">
+<title>Carpentry Lecturer 1</title>
+<p>This participant synthesised his experience as a student on the SLT course and his own teaching practice to create innovative ideas for use with his own students. His goal in participating in the SLT course was to explore how to more closely link the theory and practical components of his carpentry course by getting his students involved in capturing, sharing and critiquing their practical on-site work via short videos recorded on their camera phones and uploaded to their blogs. He enjoyed the experience of the course:</p>
+<disp-quote>
+<p>&#x201C;This has been a very interesting course and I have gained a lot from my peers, Vickel, Thom and the readings. Also getting the chance to use the iPhone has been a real learning curve and an eye opener to what we could possibly achieve with our students and some interesting thoughts about empowering student ownership and responsibility. I have enjoyed experimenting with different web 2.0 tools and having the opportunity to participate as a student and also facilitation possibilities from a teacher&#x2019;s perspective.&#x201D; (SLT student blog post 2010)</p>
+</disp-quote>
+<p>By the end of the course this participant also demonstrated a new level of critical pedagogical reflection:</p>
+<disp-quote>
+<p>&#x201C;Key new knowledge gained for me is Vygotsky&#x2019;s zone of proximal Development and the fundamentals that almost feel specific to our learners, although I realize it is for a wider community. This is an important aspect to our frame work, understanding where we are, where we need to be, and what we can build on to eventual empowering students negotiation and enquiry.&#x201D; (SLT student blog post 2010)</p>
+</disp-quote>
+<p>The experience of the SLT course impacted this lecturer&#x2019;s own teaching practice in 2011 by enabling him to conceptualize ways of integrating mobile web 2.0 tools into the context of bridging the theory and practice of building onto the building site with his students. This led to the design and building of a portable &#x2018;eshed&#x2019; for theory lessons on site <ext-link ext-link-type="uri" xlink:href="http://www.youtube.com/watch?v=-tEDxHcV-4w">http://www.youtube.com/watch?v=-tEDxHcV-4w</ext-link>.</p>
+</sec>
+<sec id="s0017">
+<title>Boat Building Lecturer 2</title>
+<p>This participant began the SLT course with the least previous experience of computing and web 2.0 of all of the 2010 participants. Initially he was dubious of the benefit or applicability of mobile web 2.0 to his teaching context. However, during the process of investigative reading around theoretical frameworks for educational technology, he experienced a &#x2018;eureka&#x2019; moment: a dawning of how the combination of reading social constructivist theory, his SLT experience, and his previous teaching experience aligned to create a deeper understanding of teaching and learning. The participant reflected upon what brought about this eureka moment in a blog post:</p>
+<disp-quote>
+<p>&#x201C;Where did the learning finally happen? Was it in a societal environmental? You bet it was, the daily collegiate banter between colleagues in the SLT group and staff that just get into it, with lunchtime discussions, items of interest being distributed freely, online bog posts from a variety of educationalists and tutors, suggested readings that then promoted surfing wider topics and views, all had a hand in it. Has web 2.0 tools played a role? Of course.&#x201D; (SLT student blog post 2010)</p>
+</disp-quote>
+<p>Following this experience this participant became an educational technology evangelist, to the point of buying his own iPad and iPhone, and presenting his transformational journey using his brand new iPad at a subsequent minisymposium organized by the researchers (<ext-link ext-link-type="uri" xlink:href="http://www.youtube.com/watch?v=zGEquKzzMyU&#x0026;feature=feedf">http://www.youtube.com/watch?v=zGEquKzzMyU&#x0026;feature=feedf</ext-link>). The experience of the SLT course impacted this lecturer&#x2019;s own teaching practice by providing him with a foundation to conceptualise how his own students could utilize iPod Touches to record and document their learning via blog-based eportfolios in 2011.</p>
+</sec>
+<sec id="s0018">
+<title>Discussion</title>
+<p>While the number of participants in the 2010 SLT course was small with a 2010 cohort of six students (although average for the GDHE courses in general), the results are indicative of those observed by the researchers&#x2019; throughout over thirty mlearning projects using the developed intentional community of practice support model between 2006 and 2010. The SLT course serves as an example of the impact of mobile web 2.0 integration supported by COPs involving over fifty lecturers, from thirteen different Departments at Unitec.</p>
+<p>The authors redesigned the course around a social constructivist pedagogy that leveraged several emergent learning frameworks. Creating the foundation and circumstances for pedagogical transformation was the goal. This transformation is aptly described by the Learner-generated contexts group and the concept of bridging the Pedagogy-Andragogy-Heutagogy (PAH) continuum. Luckin et al. (<xref ref-type="bibr" rid="cit0016">2010</xref>) argue that Heutagogy (student-directed learning) need not be the domain of post-graduate research students only, and propose the concept of learner-generated contexts as a framework to help achieve this. Garnett (<xref ref-type="bibr" rid="cit0007">2010</xref>) describes the process of this transformation of lecturer&#x2019;s reconception of pedagogy in three steps following the PAH continuum: moving from Pedagogy (teacher-directed) to Andragogy (student-centred, student-generated content), and towards Heutagogy (student-directed or negotiated learning).</p>
+<list list-type="order">
+<list-item><p>The ability to understand how to use their subject for teaching, that is an effective <italic>pedagogy</italic></p></list-item>
+<list-item><p>To understand how to manage the learning environment they are working in and treat each learner as an individual, that is the <italic>andragogy</italic> of learning relationships</p></list-item>
+<list-item><p>Then having learnt how to manage the learning process related to their subject they then turned their control over to their learners, enabling the <italic>heutagogy</italic>of creativity to kick in (Garnett, <xref ref-type="bibr" rid="cit0007">2010</xref>)</p></list-item>
+</list>
+<p>Achieving this reconception takes significant time, involving sustained engagement.</p>
+</sec>
+<sec id="s0019">
+<title>Sustained Engagement Leading to Ontological Shifts</title>
+<p>The case study illustrates that creating sustained engagement around the integration of mobile web 2.0 tools supported by communities of practice can facilitate ontological shifts among the participants. Two key issues around reconceptualising teaching and learning representing ontological shifts in the participants&#x2019; understanding were identified:</p>
+<list list-type="order">
+<list-item><p>Shifting lecturers from pedagogy to heutagogy, reconceptualising teaching as proposed by Luckin et al. (<xref ref-type="bibr" rid="cit0015">2008</xref>; <xref ref-type="bibr" rid="cit0016">2010</xref>) and McLoughlin and Lee (<xref ref-type="bibr" rid="cit0017">2008</xref>).</p></list-item>
+<list-item><p>Shifting students beyond their previous experience, reconceptualising learning, and using the mobile web 2.0 tools to engage students via a focus upon student-generated content and student-generated contexts.</p></list-item>
+</list>
+<p>There were certain elements of the SLT course that the participants found harder than others. For example: the participants took a while to get used to using correct referencing and bibliographic tools, particularly within the context of blogging. This was important to underpin the course experience with graduate level critical thinking. Some students took a while to get into the swing of using Twitter for communicating, with several &#x2018;lurking&#x2019; until a momentum developed, and then they became quite engaged by using Twitter once a community had been established around its use in the course, effectively moving from legitimate peripheral participation to full participation in the core of the COP.</p>
+<p>The &#x2018;intentionality&#x2019; of the SLT community of practice was embedded in the course design and assessment activities, with the authors purposely building the course as a learning experience. In contrast to an organic COP active participation in the course COP was mandated as an assessed activity. However, this intentional COP kick-started the participants&#x2019; experience of COP formation, and has led to the organic development of a continued community of practice of the course graduates. As the majority of 2010 SLT students were located within the same faculty, these SLT graduates have continued to build their own COP after the end of the SLT course, inviting their peers to join this COP. The 2010 graduates have also taken a keen interest in the 2011 iteration of the course: joining in Twitter conversations with the 2011 participants, and offering links to resources and even technology support for the 2011 cohort, effectively becoming brokers of their own transformational journeys.</p>
+</sec>
+<sec id="s0020">
+<title>Participant Feedback Informing 2011 Implementation</title>
+<p>Feedback was gathered from a variety of sources from the 2010 participants, including: analysis of participants&#x2019; blog posts, a face-to-face debrief between each participant and the course lecturers at the end of the course, final student surveys, and feedback elicited by an independent course reviewer after the course had finished via email and personal phone call interviews with participants.</p>
+<p>Feedback indicated that some participants initially felt a bit thrown in the deep end with the new learning experience represented by the SLT course and the embedded use of mobile web 2.0 tools. However, by the end of the course, feedback from the students indicated they were &#x201C;no longer fearful&#x201D; of trying new technologies. Some participants suggested adding extra scaffolding of the mobile web 2.0 tools via extra drop-in tutorials (these were offered during the course, but no one took up the offer). Bridging the other GDHE courses into the SLT course was also suggested. The integration of elements of the SLT course throughout the rest of the GDHE is one of the goals of the authors.</p>
+</sec>
+<sec id="s0021">
+<title>Limitations</title>
+<p>As an assessed course, the researchers attempted to model an intentional community of practice as far as possible without the assessment becoming the core driver for participation. The SLT course was designed to provide students with an experience of social constructivist learning, underpinned by reflection upon sound pedagogical theory, and enabled by mobile web 2.0 technologies. As such we (as the &#x2018;teachers&#x2019;) of the course attempted to model this approach in our facilitation of the course, for example: we used alternative web 2.0 tools for in class presentations including Prezi (<ext-link ext-link-type="uri" xlink:href="hhtp://www.prezi.com">hhtp://www.prezi.com</ext-link>), we used web 2.0 communication tools such as Twitter for remote and in-class brainstorming, and we modelled the pedagogical use of Blogs and moblogging in our own practice. These helped the students conceptualise how to use these tools in their own practice. However this generally required significant time and reflection by the students, for whom the &#x2018;lights came on&#x2019; near the end of the course.</p>
+<p>We also allowed a certain amount of negotiation with the students around the course goals and assessment activities (as far as the redesigned course descriptor would allow) &#x2013; allowing the COP that developed to be unique to the participants, which students tended to find a new experience.</p>
+</sec>
+<sec id="s0022">
+<title>Conclusions</title>
+<p>The SLT course demonstrates the transformative impact of a community of practice model of lecturer professional development. The 2010 course graduates have now become technology stewards within their own departments, effectively drawing in their peers from the periphery of the SLT community of practice and forming spin-off COPs within their own departments. Scaffolding the integration of mobile and social technologies within the SLT COP involved a range of approaches, including modelling by technology stewards, peer mentoring, and the utilisation of flexible technologies beyond the face-to-face contact. As Nicholas Cage stated &#x201C;Now you know how it feels, you won&#x2019;t be scared&#x201D; (Vaughn <xref ref-type="bibr" rid="cit0019">2010</xref>).</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Brown</surname>, <given-names>J. S</given-names></string-name></person-group>. (<year>2006</year>). <article-title>New Learning Environments for the 21st Century: Exploring the Edge</article-title>. <source><italic>Change, September/October</italic></source>, <fpage>18</fpage>-<lpage>24</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Chi</surname>, <given-names>M.</given-names></string-name>, &#x0026; <string-name><surname>Hausmann</surname>, <given-names>R</given-names></string-name></person-group>. (<year>2003</year>). <article-title>Do Radical Discoveries Require Ontological Shifts?</article-title> In <person-group person-group-type="editor"><string-name><given-names>L.</given-names> <surname>Shavinina</surname></string-name> &#x0026; <string-name><given-names>R.</given-names> <surname>Sternberg</surname></string-name></person-group> (Eds.), <source><italic>International Handbook on Innovation</italic></source> (<volume>Vol. 3</volume>, pp. <fpage>430</fpage> - <lpage>444</lpage>). <publisher-loc>New York</publisher-loc>: <publisher-name>Elsevier Science Ltd</publisher-name>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Cochrane</surname>, <given-names>T</given-names></string-name></person-group>. (<year>2007</year>, <day>16-19</day> <month>October</month>). <source><italic>Moving Mobile Mainstream: Using Communities of Practice to Develop Educational Technology Literacy in Tertiary Academics</italic></source>. Paper presented at the <conf-name>MLearn 2007 - Making the Connections 6th International Conference on Mobile Learning</conf-name>, <conf-loc>Melbourne Exhibition Centre, Melbourne</conf-loc>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cochrane</surname>, <given-names>T</given-names></string-name></person-group>. (<year>2010</year>). <article-title>Beyond the Yellow Brick Road: Mobile web 2.0 informing a new institutional elearning strategy</article-title>. <source><italic>Special Issue &#x2018;The Transformational Impact of Learning technology&#x2019; of ALT-J, Research in Learning Technology</italic></source>, <volume>18</volume>(<issue>3</issue>), <fpage>221</fpage>&#x2013;<lpage>231</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Cochrane</surname>, <given-names>T.</given-names></string-name>, &#x0026; <string-name><surname>Kligyte</surname>, <given-names>G</given-names></string-name></person-group>. (<year>2007</year>, <day>11-14</day> <month>June</month>). <source><italic>Dummies2Delight: Using Communities of Practice to develop educational technology literacy in tertiary academics</italic></source>. Paper presented at the <conf-name>JISC online conference: Innovating eLearning, JISC online conference</conf-name>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Engestrom</surname>, <given-names>Y</given-names></string-name></person-group>. (<year>1987</year>). <source><italic>Learning by expanding: An activity-theoretical approach to developmental research</italic></source>. <publisher-loc>Helsinki</publisher-loc>: <publisher-name>Orienta-Konsultit</publisher-name>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Garnett</surname>, <given-names>F</given-names></string-name></person-group>. (<year>2010</year>, <day>18</day>th <month>November</month>). <article-title>Heutagogy and The Craft of Teaching</article-title>. <source><italic>The Heutagogic Archives</italic></source> <comment>Retrieved 19th November, 2010, from <ext-link ext-link-type="uri" xlink:href="http://heutagogicarchive.wordpress.com/2010/11/18/heutagogy-the-craft-of-teaching/#more-340">http://heutagogicarchive.wordpress.com/2010/11/18/heutagogy-the-craft-of-teaching/#more-340</ext-link></comment></mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Head</surname>, <given-names>G.</given-names></string-name>, &#x0026; <string-name><surname>Dakers</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2005</year>). <article-title>Verillon&#x2019;s Trio and Wenger&#x2019;s Community: Learning in Technology Education</article-title>. <source><italic>International Journal of Technology and Design Education</italic></source>, <volume>15</volume>, <fpage>33</fpage>-<lpage>46</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Herrington</surname>, <given-names>A.</given-names></string-name>, &#x0026; <string-name><surname>Herrington</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2007</year>). <article-title>Authentic mobile learning in higher education</article-title>. Paper presented at the <conf-name>AARE 2007 International Educational Research Conference</conf-name>, <conf-loc>Fremantle, Australia</conf-loc>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Herrington</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Herrington</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Kervin</surname>, <given-names>L.</given-names></string-name>, &#x0026; <string-name><surname>Ferry</surname>, <given-names>B</given-names></string-name></person-group>. (<year>2006</year>). <article-title>The design of an online community of practice for beginning teachers</article-title>. <source><italic>Contemporary Issues in Technology and Teacher Education</italic></source>, <volume>6</volume>(<issue>1</issue>). <comment>Retrieved from <ext-link ext-link-type="uri" xlink:href="http://www.citejournal.org/vol6/iss1/general/article1.cfm">http://www.citejournal.org/vol6/iss1/general/article1.cfm</ext-link></comment></mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Herrington</surname>, <given-names>J.</given-names></string-name>, &#x0026; <string-name><surname>Oliver</surname>, <given-names>R</given-names></string-name></person-group>. (<year>2000</year>). <article-title>An instructional design framework for authentic learning environments</article-title>. <source><italic>Educational Technology Research and Development</italic></source>, <volume>48</volume>(<issue>3</issue>), <fpage>23</fpage>-<lpage>48</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Langelier</surname>, <given-names>L</given-names></string-name></person-group>. (<year>2005</year>). <source><italic>Working, Learning and Collaborating in a Network: Guide to the implementation and leadership of intentional communities of practice</italic></source>. <publisher-loc>Quebec City</publisher-loc>: <publisher-name>CEFIRO (Recherche et &#x00C9;tudes de cas collection)</publisher-name>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Laurillard</surname>, <given-names>D</given-names></string-name></person-group>. (<year>2001</year>). <source><italic>Rethinking University Teaching: a framework for the effective use of educational technology</italic></source> (<edition>Second ed</edition>.). <publisher-loc>London</publisher-loc>: <publisher-name>Routledge</publisher-name>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Lave</surname>, <given-names>J.</given-names></string-name>, &#x0026; <string-name><surname>Wenger</surname>, <given-names>E</given-names></string-name></person-group>. (<year>1991</year>). <source><italic>Situated Learning: Legitimate peripheral participation</italic></source>. <publisher-loc>Cambridge</publisher-loc>: <publisher-name>Cambridge University Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Luckin</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Clark</surname>, <given-names>W.</given-names></string-name>, <string-name><surname>Garnett</surname>, <given-names>F.</given-names></string-name>, <string-name><surname>Whitworth</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Akass</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Cook</surname>, <given-names>J.</given-names></string-name>, <etal>et al</etal></person-group>. (<year>2008</year>). <source>Learner Generated Contexts: a framework to support the effective use of technology to support learning</source>. <comment>Retrieved 5 November, 2008, from <ext-link ext-link-type="uri" xlink:href="http://api.ning.com/files/Ij6j7ucsB9vgb11pKPHU6LKMGQQkR-YDVnxruI9tBGf1Q-eSYUDv-Mil6uWqX4F1jYA1PUkZRXvbxhnxuHusyL1lRXVrBKnO/LGCOpenContextModelning.doc">http://api.ning.com/files/Ij6j7ucsB9vgb11pKPHU6LKMGQQkR-YDVnxruI9tBGf1Q-eSYUDv-Mil6uWqX4F1jYA1PUkZRXvbxhnxuHusyL1lRXVrBKnO/LGCOpenContextModelning.doc</ext-link></comment></mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Luckin</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Clark</surname>, <given-names>W.</given-names></string-name>, <string-name><surname>Garnett</surname>, <given-names>F.</given-names></string-name>, <string-name><surname>Whitworth</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Akass</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Cook</surname>, <given-names>J.</given-names></string-name>, <etal>et al</etal></person-group>. (<year>2010</year>). <article-title>Learner-Generated Contexts: A Framework to Support the Effective Use of Technology for Learning</article-title>. In <person-group person-group-type="editor"><string-name><given-names>M.</given-names> <surname>Lee</surname></string-name> &#x0026; <string-name><given-names>C.</given-names> <surname>McLoughlin</surname></string-name></person-group> (Eds.), <source><italic>Web 2.0-Based E-Learning: Applying Social Informatics for Tertiary Teaching</italic></source> (pp. <fpage>70</fpage>-<lpage>84</lpage>). <publisher-loc>Hershey, PA</publisher-loc>: <publisher-name>IGI Global</publisher-name>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>McLoughlin</surname>, <given-names>C.</given-names></string-name>, &#x0026; <string-name><surname>Lee</surname>, <given-names>M</given-names></string-name></person-group>. (<year>2008</year>). <source><italic>Mapping the digital terrain: New media and social software as catalysts for pedagogical change</italic></source>. Paper presented at the <conf-name>ASCILITE Melbourne 2008</conf-name>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Siemens</surname>, <given-names>G</given-names></string-name></person-group>. (<year>2004</year>). <article-title>Connectivism: A Learning Theory for the Digital Age</article-title>. <source><italic>eLearnspace</italic></source>, (<day>12</day> <month>December</month>). <comment>Retrieved from <ext-link ext-link-type="uri" xlink:href="http://www.elearnspace.org/Articles/connectivism.htm">http://www.elearnspace.org/Articles/connectivism.htm</ext-link></comment></mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Vaughn</surname>, <given-names>M</given-names></string-name></person-group>. (Writer). (<year>2010</year>). <source>Kick-Ass [Film]</source>. <comment>In A. Bohling (Producer)</comment>. <publisher-loc>London, England</publisher-loc>: <publisher-name>Universal</publisher-name>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Vygotsky</surname>, <given-names>L</given-names></string-name></person-group>. (<year>1978</year>). <source><italic>Mind in Society</italic></source>. <publisher-loc>Cambridge, MA</publisher-loc>: <publisher-name>Harvard University Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Wenger</surname>, <given-names>E</given-names></string-name></person-group>. (<year>1998</year>). <source><italic>Communities of Practice: Learning, Meaning, and Identity</italic></source>. <publisher-loc>Cambridge</publisher-loc>: <publisher-name>Cambridge University Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Wenger</surname>, <given-names>E</given-names></string-name></person-group>. (<year>2005</year>). <source>Communities of Practice: a brief introduction</source>. (17 July). <comment>Retrieved from <ext-link ext-link-type="uri" xlink:href="http://www.ewenger.com/theory/index.htm">http://www.ewenger.com/theory/index.htm</ext-link></comment></mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Wenger</surname>, <given-names>E.</given-names></string-name>, <string-name><surname>White</surname>, <given-names>N.</given-names></string-name>, &#x0026; <string-name><surname>Smith</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2009</year>). <source><italic>Digital Habitats: stewarding technology for communities</italic></source>. <publisher-loc>Portland, Oregon</publisher-loc>: <publisher-name>CPsquare</publisher-name>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Wenger</surname>, <given-names>E.</given-names></string-name>, <string-name><surname>White</surname>, <given-names>N.</given-names></string-name>, <string-name><surname>Smith</surname>, <given-names>J.</given-names></string-name>, &#x0026; <string-name><surname>Rowe</surname>, <given-names>K</given-names></string-name></person-group>. (<year>2005</year>). <article-title>Technology for Communities</article-title>. In <person-group person-group-type="editor"><string-name><given-names>L.</given-names> <surname>Langelier</surname></string-name></person-group> (Ed.), <source><italic>Working, Learning and Collaborating in a Network: Guide to the implementation and leadership of intentional communities of practice</italic></source> (pp. <fpage>71</fpage>-<lpage>94</lpage>). <publisher-loc>Quebec City</publisher-loc>: <publisher-name>CEFIRO</publisher-name>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

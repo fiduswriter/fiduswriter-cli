@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">28168-156876-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The Microbiome in Autism Spectrum Disorder</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Frye</surname>
+<given-names initials="R.E.">Richard E.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Slattery</surname>
+<given-names initials="J.">John</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001">Arkansas Children&#x2019;s Hospital Research Institute, Little Rock, AR USA</aff>
+<aff id="aff0002">University of Arkansas for Medical Sciences, Little Rock, AR USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Richard E. Frye, M.D., Ph.D., F.A.A.N., F.A.A.P., F.M.A.P.S. Autism Research Program Arkansas Children&#x0027;s Hospital Research Institute, Slot 512-41B, 13 Children&#x0027;s Way, Little Rock, AR 72202 USA. Office Phone: 501-364-4662 Office Fax: 501-978-6483 Email: <email>REFrye@uams.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="20"/>
+<page-count count="6"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Autism spectrum disorder (ASD) is a devastating neurodevelopmental disorder currently estimated to affect 1 in 68 individuals in the United States [<xref ref-type="bibr" rid="cit0001">1</xref>]. The biological underpinnings of ASD are unclear at this time. Although research has concentrated on genetics [<xref ref-type="bibr" rid="cit0002">2</xref>], single gene defects and chromosomal abnormalities only account for a minority of ASD case [<xref ref-type="bibr" rid="cit0003">3</xref>]. An increasing number of research studies support evidence for underlying physiological disturbances, including mitochondrial dysfunction, immune dysregulation, and oxidative stress [<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0005">5</xref>] which may be pathophysiological hallmarks of a very complex disease process that contribute, at least in part, to medical comorbidities associated with ASD and as well as core and associated ASD symptoms. Furthermore, it is becoming clear that the internal environment of affected individuals as well as disturbances from the external environment (e.g., biome, diet, toxicants) play a significant role in the development of ASD, although the exact mechanisms behind these influences and how they contribute to a complex phenotypic expression of ASD is unclear at this time [<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>]. To this end it is essential to have a broad consideration of factors that could cause and/or contribute to the development of ASD.</p>
+<p>One interesting aspect of ASD, and perhaps a clue to the putative etiological factors at play, is the medical conditions associated with ASD. One of the most prevalent reported medical conditions is gastrointestinal (GI) disorders [<xref ref-type="bibr" rid="cit0007">7</xref>]. Not only are GI symptoms very prevalent, but many parents report significant improvements with change in diet. Parallel to the increasing awareness of the GI system and diet in relation to ASD, the general scientific and medical communities have been recognizing that the trillions of microbes that inhabit the human digestive tract, the so-called enteric microbiome, may influence host physiology, including the immune system and metabolism [<xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0009">9</xref>], and may play a major role in modulating normal brain developmental as well as directly modulating behavior [<xref ref-type="bibr" rid="cit0010">10</xref>-<xref ref-type="bibr" rid="cit0012">12</xref>]. This has resulted in studies more closely investigating the possible involvement of the enteric microbiome in ASD [<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>].</p>
+<p>To accelerate the dissemination of knowledge, a worldwide collaboration between leaders in this field was held on Thursday, June 26<sup>th</sup> 2014 at the <italic>1<sup>st</sup> International Symposium on the Microbiome in Health and Disease with a Special Focus on Autism</italic> (<ext-link ext-link-type="uri" xlink:href="http://www.microbiome-autism.com">www.microbiome-autism.com</ext-link>). The symposium included clinicians, research scientists, and parents of children with ASD (See <xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Presentation at the 1<sup>st</sup> International Symposium on the Microbiome in Health and Disease with a Special Focus on Autism</title></caption>
+<graphic xlink:href="28168-156876-1-LE_T0001.jpg"/>
+<table>
+<thead>
+<tr>
+<th align="left">Time</th>
+<th align="center">Speaker</th>
+<th align="center">Presentation Title</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="char" char="."><bold>8:00-8:15</bold></td>
+<td align="left">Richard Frye, M.D., Ph.D.</td>
+<td align="left">Introduction to the Symposium</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>8:15-8:30</bold></td>
+<td align="left">John Rodakis, B.S.</td>
+<td align="left">An autistic child&#x2019;s response to antibiotics: An N of 1 Case</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>8:30-9:30</bold></td>
+<td align="left">Carl Cerneglia, Ph.D.</td>
+<td align="left">Microbiome and the Environment</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>9:45-10:45</bold></td>
+<td align="left">Emma Allen-Vercoe, Ph.D.</td>
+<td align="left">The human gut microbiota: forgotten organ, important ally.</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>10:45-11:45</bold></td>
+<td align="left">Tore Midtvedt, Ph.D.</td>
+<td align="left">The Gut and the Brain: A Scandinavian way of approaching autism</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>11:45-12:45</bold></td>
+<td align="left">William Parker, Ph.D.</td>
+<td align="left">The (Potential) Role of Fauna and Flora Disruption in the Human Body as Constituents to the Development of Autism</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>1:30-2:30</bold></td>
+<td align="left">Jim Adams, Ph.D. and Rosa Krajmalnik-Brown, Ph.D.</td>
+<td align="left">Gut Bacteria in Children with Autism</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>2:30-3:30</bold></td>
+<td align="left">Derrick MacFabe, M.D.</td>
+<td align="left">Gut Bacterial Metabolites as Possible Environmental Triggers of Autism Spectrum Disorder</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>3:45-4:45</bold></td>
+<td align="left">Richard Frye, M.D., Ph.D.</td>
+<td align="left">The Influence of Microbiome Metabolites on Mitochondrial Function in Children with Autism Spectrum Disorder</td>
+</tr>
+<tr>
+<td align="char" char="."><bold>4:45-5:45</bold></td>
+<td align="left">Susan Swedo, M.D.</td>
+<td align="left">PANDAS/PANS and the Microbiome</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Important highlights from the symposium are documented within seven manuscripts in this special issue of <italic>Microbial Ecology in Health and Disease</italic> along with this introduction and concluding remarks by Dr. Tore Midtvedt, the editor-in-chief of the journal.</p>
+<p>Two papers provide interesting perspectives on the microbiome with respect to health and disease, particularly commenting on how the microbiome may have changed because of self-imposed societal changes in environmental exposures and diet. Drs Toh and Allen-Vercoe provide a nice introduction to the microbiome and the recent realization of its importance and then comment on common changes in medicine and lifestyles which may lead to a decrease in microbial diversity, potentially leading to chronic disease such as ASD [<xref ref-type="bibr" rid="cit0015">15</xref>]. Drs Bilbo, Nevison, and Parker then point out how the microbial flora as well as the fauna have changed because of modern Western culture, possibly leading to a rise in immune dysregulation and autoimmune disease, particularly commenting on the &#x2018;Biome Depletion&#x2019; theory of immune disease [<xref ref-type="bibr" rid="cit0016">16</xref>]. They nicely point out the connections with ASD through immune abnormalities associated with ASD.</p>
+<p>Three papers more directly address the relationship of the microbiome to ASD. A group of leaders in the microbiota changes association with ASD from Arizona State University provide an excellent summary of the research connecting ASD with GI disorders and changes in the enteric microbiome [<xref ref-type="bibr" rid="cit0013">13</xref>]. They provide unique and original data supporting the notion that the Western diet has resulted in a shift in the microbiome composition. In another review article, leaders in the field of abnormalities in mitochondrial function and propionic acid in relation to ASD discuss the significance of mitochondrial disorders in ASD with respect to GI symptoms and how enteric bacteria may induce or contribute to this association. A discussion of possible treatment approaches is outlined in light of the evidence reviewed [<xref ref-type="bibr" rid="cit0017">17</xref>]. Lastly, a parent describes his journey to better understand the connection between the enteric microbiome and ASD after he observed a dramatic positive response to antibiotic treatment in his son with ASD [<xref ref-type="bibr" rid="cit0018">18</xref>]. This latter paper emphasizes the importance and limitations of careful individual case observations.</p>
+<p>Beyond the theoretical aspect of the connection between the microbiome and ASD, there must be careful attention paid to the methods to studying this connection. This is extremely important for advancing the scientific and clinical evidence of this work. Two papers take on this point and outline the approaches and challenges ahead for this field. A group of well-known leaders discuss the use of large-cohort longitudinal studies to remove important sources of variation with examples from ongoing scientific studies, such as the American Gut Project, which are attempting to study the microbiome systematically [<xref ref-type="bibr" rid="cit0019">19</xref>]. As an extension of the <italic>1<sup>st</sup> International Symposium on the Microbiome in Health and Disease with a Special Focus on Autism</italic>, a workshop aimed at outlining the challenges and approaches for conducting clinical trials focusing on systematically manipulating the enteric microbiome in individuals with ASD was held [<xref ref-type="bibr" rid="cit0020">20</xref>]. This workshop included the symposium participants as well as other stakeholders and focused on better understanding the therapeutic potential of this research. The workshop produced important guidelines for consideration when conducting therapeutic trials in individuals with ASD. Together these papers demonstrate the large-scale challenges that will be necessary to overcome in order to better understand the human enteric microbiome and the challenges that revolve around possible ways to manipulate the enteric microbiome with the hope that systematic manipulation can improve health and combat disease.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>[1]</label><mixed-citation publication-type="journal"><collab>Developmental Disabilities Monitoring Network Surveillance Year Principal I, Centers for Disease C, Prevention</collab>. <article-title>Prevalence of autism spectrum disorder among children aged 8 years - autism and developmental disabilities monitoring network, 11 sites, United States, 2010. MMWR Surveill Summ</article-title> <year>2014</year>;<volume>63</volume>: <fpage>1</fpage>-<lpage>21</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>[2]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rossignol</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Frye</surname> <given-names>RE.</given-names></string-name></person-group> <article-title>A review of research trends in physiological abnormalities in autism spectrum disorders: immune dysregulation, inflammation, oxidative stress, mitochondrial dysfunction and environmental toxicant exposures</article-title>. <source>Mol Psychiatry</source> <year>2012</year>;<volume>17</volume>: <fpage>389</fpage>-<lpage>401</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>[3]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schaefer</surname> <given-names>GB</given-names></string-name>, <string-name><surname>Mendelsohn</surname> <given-names>NJ</given-names></string-name></person-group>, <article-title>Professional P, Guidelines C. Clinical genetics evaluation in identifying the etiology of autism spectrum disorders: 2013 guideline revisions</article-title>. <source>Genet Med</source> <year>2013</year>;<volume>15</volume>: <fpage>399</fpage>-<lpage>407</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>[4]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Frye</surname> <given-names>RE</given-names></string-name>, <string-name><surname>James</surname> <given-names>SJ.</given-names></string-name></person-group> <article-title>Metabolic pathology of autism in relation to redox metabolism</article-title>. <source>Biomark Med</source> <year>2014</year>;<volume>8</volume>: <fpage>321</fpage>-<lpage>30</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>[5]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rossignol</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Frye</surname> <given-names>RE.</given-names></string-name></person-group> <article-title>Evidence linking oxidative stress, mitochondrial dysfunction, and inflammation in the brain of individuals with autism</article-title>. <source>Front Physiol</source> <year>2014</year>;<volume>5</volume>: <fpage>150</fpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>[6]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rossignol</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Genuis</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Frye</surname> <given-names>RE.</given-names></string-name></person-group> <article-title>Environmental toxicants and autism spectrum disorders: a systematic review</article-title>. <source>Transl Psychiatry</source> <year>2014</year>;<volume>4</volume>: <fpage>e360</fpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>[7]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chaidez</surname> <given-names>V</given-names></string-name>, <string-name><surname>Hansen</surname> <given-names>RL</given-names></string-name>, <string-name><surname>Hertz-Picciotto</surname> <given-names>I.</given-names></string-name></person-group> <article-title>Gastrointestinal Problems in Children with Autism, Developmental Delays or Typical Development</article-title>. <source>J Autism Dev Disord</source> <year>2013</year>;<volume>44</volume>: <fpage>1117</fpage>-<lpage>27</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>[8]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Holmes</surname> <given-names>E</given-names></string-name>, <string-name><surname>Li</surname> <given-names>JV</given-names></string-name>, <string-name><surname>Marchesi</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Nicholson</surname> <given-names>JK.</given-names></string-name></person-group> <article-title>Gut microbiota composition and activity in relation to host metabolic phenotype and disease risk</article-title>. <source>Cell Metab</source> <year>2012</year>;<volume>16</volume>: <fpage>559</fpage>-<lpage>64</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>[9]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nicholson</surname> <given-names>JK</given-names></string-name>, <string-name><surname>Holmes</surname> <given-names>E</given-names></string-name>, <string-name><surname>Kinross</surname> <given-names>J</given-names></string-name>, <string-name><surname>Burcelin</surname> <given-names>R</given-names></string-name>, <string-name><surname>Gibson</surname> <given-names>G</given-names></string-name>, <string-name><surname>Jia</surname> <given-names>W</given-names></string-name>, <string-name><surname>Pettersson</surname> <given-names>S.</given-names></string-name></person-group> <article-title>Host-gut microbiota metabolic interactions</article-title>. <source>Science</source> <year>2012</year>;<volume>336</volume>: <fpage>1262</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>[10]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Diaz Heijtz</surname> <given-names>R</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>S</given-names></string-name>, <string-name><surname>Anuar</surname> <given-names>F</given-names></string-name>, <string-name><surname>Qian</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Bjorkholm</surname> <given-names>B</given-names></string-name>, <string-name><surname>Samuelsson</surname> <given-names>A</given-names></string-name>, <string-name><surname>Hibberd</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Forssberg</surname> <given-names>H</given-names></string-name>, <string-name><surname>Pettersson</surname> <given-names>S.</given-names></string-name></person-group> <article-title>Normal gut microbiota modulates brain development and behavior</article-title>. <source>Proc Natl Acad Sci U S A</source> <year>2011</year>;<volume>108</volume>: <fpage>3047</fpage>-<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>[11]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Borre</surname> <given-names>YE</given-names></string-name>, <string-name><surname>Moloney</surname> <given-names>RD</given-names></string-name>, <string-name><surname>Clarke</surname> <given-names>G</given-names></string-name>, <string-name><surname>Dinan</surname> <given-names>TG</given-names></string-name>, <string-name><surname>Cryan</surname> <given-names>JF.</given-names></string-name></person-group> <article-title>The impact of microbiota on brain and behavior: mechanisms &#x0026; therapeutic potential</article-title>. <source>Adv Exp Med Biol</source> <year>2014</year>;<volume>817</volume>: <fpage>373</fpage>-<lpage>403</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>[12]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Borre</surname> <given-names>YE</given-names></string-name>, <string-name><surname>O&#x0027;Keeffe</surname> <given-names>GW</given-names></string-name>, <string-name><surname>Clarke</surname> <given-names>G</given-names></string-name>, <string-name><surname>Stanton</surname> <given-names>C</given-names></string-name>, <string-name><surname>Dinan</surname> <given-names>TG</given-names></string-name>, <string-name><surname>Cryan</surname> <given-names>JF.</given-names></string-name></person-group> <article-title>Microbiota and neurodevelopmental windows: implications for brain disorders</article-title>. <source>Trends Mol Med</source> <year>2014</year>;<volume>20</volume>: <fpage>509</fpage>-<lpage>18</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>[13]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Krajmalnik-Brown</surname> <given-names>R</given-names></string-name>, <string-name><surname>Lozupone</surname> <given-names>C</given-names></string-name>, <string-name><surname>Kang</surname> <given-names>DW</given-names></string-name>, <string-name><surname>Adams</surname> <given-names>JB.</given-names></string-name></person-group> <article-title>Gut bacteria in children with autism spectrum disorders: challenges and promise of studying how a complex community influences a complex disease</article-title>. <source>Microb Ecol Health Dis</source> <year>2015</year>;<volume>26</volume>: <fpage>26914</fpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>[14]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Williams</surname> <given-names>BL</given-names></string-name>, <string-name><surname>Hornig</surname> <given-names>M</given-names></string-name>, <string-name><surname>Buie</surname> <given-names>T</given-names></string-name>, <string-name><surname>Bauman</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Cho Paik</surname> <given-names>M</given-names></string-name>, <string-name><surname>Wick</surname> <given-names>I</given-names></string-name>, <string-name><surname>Bennett</surname> <given-names>A</given-names></string-name>, <string-name><surname>Jabado</surname> <given-names>O</given-names></string-name>, <string-name><surname>Hirschberg</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Lipkin</surname> <given-names>WI.</given-names></string-name></person-group> <article-title>Impaired carbohydrate digestion and transport and mucosal dysbiosis in the intestines of children with autism and gastrointestinal disturbances</article-title>. <source>PLoS One</source> <year>2011</year>;<volume>6</volume>: <fpage>e24585</fpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>[15]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Toh</surname> <given-names>MC</given-names></string-name>, <string-name><surname>Allen-Vercoe</surname> <given-names>E.</given-names></string-name></person-group> <article-title>The human gut microbiota with reference to autism spectrum disorder: considering the whole as more than a sum of its parts</article-title>. <source>Microb Ecol Health Dis</source> <year>2015</year>;<volume>26</volume>: <fpage>26309</fpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>[16]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bilbo</surname> <given-names>SD</given-names></string-name>, <string-name><surname>Nevison</surname> <given-names>CD</given-names></string-name>, <string-name><surname>Parker</surname> <given-names>W.</given-names></string-name></person-group> <article-title>A model for the induction of autism in the ecosystem of the human body: the anatomy of a modern pandemic?</article-title> <source>Microb Ecol Health Dis</source> <year>2015</year>;<volume>26</volume>: <fpage>26253</fpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>[17]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Frye</surname> <given-names>RE</given-names></string-name>, <string-name><surname>Rose</surname> <given-names>S</given-names></string-name>, <string-name><surname>Slattery</surname> <given-names>J</given-names></string-name>, <string-name><surname>Macfabe</surname> <given-names>D.</given-names></string-name></person-group> <article-title>The Gut and Mitochondrial Function In Autism Spectrum Disorder</article-title>. <source>Microbial Ecology in Health &#x0026; Disease</source> <year>2015</year>;<fpage>2015</fpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>[18]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rodakis</surname> <given-names>J.</given-names></string-name></person-group> <article-title>An n&#x003D;1 case report of a child with autism improving on antibiotics and a father&#x0027;s quest to understand what it may mean</article-title>. <source>Microb Ecol Health Dis</source> <year>2015</year>;<volume>26</volume>: <fpage>26382</fpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>[19]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McDonald</surname> <given-names>D</given-names></string-name>, <string-name><surname>Hornig</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lozupone</surname> <given-names>C</given-names></string-name>, <string-name><surname>Debelius</surname> <given-names>J</given-names></string-name>, <string-name><surname>Gilbert</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Knight</surname> <given-names>R.</given-names></string-name></person-group> <article-title>Towards large-cohort comparative studies to define the factors influencing the gut microbial community structure of ASD patients</article-title>. <source>Microb Ecol Health Dis</source> <year>2015</year>;<volume>26</volume>: <fpage>26555</fpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>[20]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Frye</surname> <given-names>RE</given-names></string-name>, <string-name><surname>Slattery</surname> <given-names>J</given-names></string-name>, <string-name><surname>MacFabe</surname> <given-names>DF</given-names></string-name>, <string-name><surname>Allen-Vercoe</surname> <given-names>E</given-names></string-name>, <string-name><surname>Parker</surname> <given-names>W</given-names></string-name>, <string-name><surname>Rodakis</surname> <given-names>J</given-names></string-name>, <string-name><surname>Adams</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Krajmalnik-Brown</surname> <given-names>R</given-names></string-name>, <string-name><surname>Bolte</surname> <given-names>E</given-names></string-name>, <string-name><surname>Kahler</surname> <given-names>S</given-names></string-name>, <string-name><surname>Jennings</surname> <given-names>J</given-names></string-name>, <string-name><surname>James</surname> <given-names>J</given-names></string-name>, <string-name><surname>Cerniglia</surname> <given-names>CE</given-names></string-name>, <string-name><surname>Midtvedt</surname> <given-names>T.</given-names></string-name></person-group> <article-title>Approaches to studying and manipulating the enteric microbiome to improve autism symptoms</article-title>. <source>Microbial Ecology in Health &#x0026; Disease</source> <year>2015</year>;<volume>26</volume>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

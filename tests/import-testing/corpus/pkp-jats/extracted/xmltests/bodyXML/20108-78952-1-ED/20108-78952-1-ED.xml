@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20108-78952-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Original Research</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Prevalence and management of patients using medication targeting obstructive lung disease. A cross-sectional study in primary healthcare in Greenland.</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Olsen</surname>
+<given-names initials="S.">Sequssuna</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Jarb&#x00F8;l</surname>
+<given-names initials="D.E.">Dorte Ejg</given-names>
+</name>
+<degrees>MD, PhD</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Mette</surname>
+<given-names initials="K.">Kofoed</given-names>
+</name>
+<degrees>MD</degrees>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Abildskov</surname>
+<given-names initials="K.">Kim</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Pedersen</surname>
+<given-names initials="M.L.">Michael Lynge</given-names>
+</name>
+<degrees>MD, PhD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Queen Ingrid Health Care Centre in Nuuk, Box 3333, 3900 Nuuk. Greenland</aff>
+<aff id="aff0002"><sup>2</sup>Research Unit of General Practice, Institute of Public Health, University of Southern Denmark</aff>
+<aff id="aff0003"><sup>3</sup>Greenland Centre for Health Research, Nuuk, Greenland</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Sequssuna Olsen, Box 3333, 3900 Nuuk, Greenland E-mail: <email>seol@peqqik.gl</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<sec>
+<title>Objective</title>
+<p>The aim of this study was to estimate the prevalent use of drugs targeting obstructive lung diseases among adults aged 50 or above in Greenland and to assess the use of spirometry testing among these medication users.</p>
+</sec>
+<sec>
+<title>Study design</title>
+<p>Observational cross-sectional study based on reviews of electronic medical records.</p>
+</sec>
+<sec>
+<title>Methods</title>
+<p>The study was performed in the six largest primary healthcare clinics in Greenland, representing approximately 67.0&#x0025; of the population in Greenland. Adults aged 50 years or above, who had at least one electronically prescribed drug targeting obstructive lung diseases within a 15-month time interval, were identified. We assessed whether a spirometry test was registered in their medical records within previous two- and four-year periods.</p>
+</sec>
+<sec>
+<title>Results</title>
+<p>A total of 565 persons were identified. This corresponds to a prevalent medication use of 6.1&#x0025; (565/9023) among adults aged 50 years or above. Among these medication users 14.1&#x0025; (80/565) had a spirometry test performed within two years. Within the four-year period this increased to 17.9&#x0025; (101/565).</p>
+</sec>
+<sec>
+<title>Conclusion</title>
+<p>The use of medication targeting obstructive lung diseases in Greenland among adults aged 50 years or above is common. However, spirometry testing among medication users is low and interventions aiming to increase focus on spirometry testing should be integrated in the primary healthcare system.</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>Greenland</kwd>
+<kwd>Inuit</kwd>
+<kwd>Arctic</kwd>
+<kwd>chronic obstructive lung disease</kwd>
+<kwd>primary health care</kwd>
+<kwd>quality</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="20"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Obstructive lung diseases like asthma and chronic obstructive pulmonary disease are common chronic conditions, and international guidelines recommend spirometry as the gold standard for diagnosing chronic obstructive lung disease(<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>Adults being treated with medication targeting obstructive lung disease should initially have spirometry performed to distinguish between their symptoms being due to obstructive lung disease or other illnesses, also giving respiratory symptoms. Guidelines recommend that patients with obstructive lung disease are monitored with spirometry testing, enabling adequate medication adjustments. Both the Global Initiative for Asthma (GINA) and the Global Initiative for Chronic Obstructive Lung Disease (GOLD) guidelines recommend spirometry at least annually, although asthma patients, who are monitored according to symptom severity, often need more frequent testing (<xref ref-type="bibr" rid="cit0001">1</xref>).</p>
+<p>Several studies have demonstrated a gap between recommendations and actual practice in the primary healthcare system. Patients are diagnosed with asthma and COPD without spirometry testing (<xref ref-type="bibr" rid="cit0003">3</xref>-<xref ref-type="bibr" rid="cit0005">5</xref>) and they are not monitored adequately (<xref ref-type="bibr" rid="cit0006">6</xref>). Studies have also shown that patients are prescribed medication targeted obstructive lung disease without spirometry testing (<xref ref-type="bibr" rid="cit0007">7</xref>-<xref ref-type="bibr" rid="cit0008">8</xref>) and without any diagnosis registered (<xref ref-type="bibr" rid="cit0009">9</xref>).</p>
+<p>Greenland has a high prevalence of smokers (<xref ref-type="bibr" rid="cit0010">10</xref>) and we hypothesise that the prevalence of obstructive lung disease, especially COPD, is high due to this risk factor. The prevalence of obstructive lung disease in Greenland is, however, unknown and regional differences are not assessed. Also, there are no studies assessing what proportion of the population are using medication targeting obstructive lung disease or to what extent these medication users are monitored with spirometry.</p>
+<p>The aim of this study was to estimate the prevalent use of medication targeting obstructive lung disease among adults aged 50 years or above in different towns in Greenland and to assess the use of spirometry testing among these medication users.</p>
+</sec>
+<sec id="s0002">
+<title>Material and method</title>
+<sec id="s0002-0001">
+<title>Setting</title>
+<p>Greenland is a big country covering an area of over two million km2 and is thus the world&#x2019;s largest island. The country is sparsely populated with approximately 56.000 inhabitants, mostly of Inuit origin, spread over a wide area along the coast. There are 18 towns and around 60 minor settlements (<xref ref-type="bibr" rid="cit0011">11</xref>-<xref ref-type="bibr" rid="cit0012">12</xref>).</p>
+<p>All electronically prescriptions are generated at the local health care center (<xref ref-type="bibr" rid="cit0013">13</xref>). Patients with obstructive lung disease are seen and controlled in their local health care center. Patients with more severe obstructive lung disease can be referred to travelling specialist in internal medicine. However, also the medical records from these consultations are included and kept in the EMR</p>
+</sec>
+<sec id="s0002-0002">
+<title>Study population</title>
+<p>The study was designed as a cross-sectional study of the population in the six largest towns in Greenland, representing 67.0&#x0025; of the entire population. Observational data were collected retrospectively through the prescription module part of the EMR system, implemented in the Greenland primary healthcare system. The criteria for inclusion were adults aged 50 or above having medication targeting obstructive lung disease prescribed electronically within a period of 15 months prior to the time of data extraction. Drugs for obstructive lung disease were defined as drugs with the Anatomical Therapeutic Chemical (ATC) code R03. The electronic identification was done for each of the six healthcare clinics from November 2010 to April 2011. Information about age and gender was obtained for the study population.</p>
+</sec>
+<sec id="s0002-0003">
+<title>Spirometry testing</title>
+<p>Among all users of medication targeting obstructive lung disease, a further review of their medical records was performed. We registered if a spirometry measurement was recorded in the EMR within the previous two (after 1 January 2009) or four years (after 1 January 2007. We also registered if the diagnosis of chronic obstructive pulmonary disease (COPD) was recorded since spirometry is mandatory in the diagnosis of COPD. No information about diagnosis of other obstructive lung diseases was not recorded in this study.</p>
+</sec>
+<sec id="s0002-0004">
+<title>Analysis and statistics</title>
+<p>The prevalent use of medication targeting obstructive lung disease among adults aged 50 or above was estimated, using the background population as of 1 January 2011 (<xref ref-type="bibr" rid="cit0014">14</xref>). The proportion of medication users having a spirometry test performed within a two- and four-year period was recorded.</p>
+<p>Chi-square tests were used to compare frequencies between the six towns with regard to medication use and spirometry registration. P-value at 0.05 was used as level of significance. Estimates were calculated with 95&#x0025; confidence intervals.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>The study included the six largest towns in Greenland, representing 67.0&#x0025; (37.940/56.615) of the entire population of Greenland. A total of 9.023 persons aged 50 or above were living in the towns (4.993 males and 4.030 females).</p>
+<p>A total of 565 people (565/9.023) of the population aged 50 or above received an electronic prescription for R03 medication in the 15-month time interval. This corresponds to a prevalent medication use of 6.3&#x0025; (95&#x0025; CI:5.8-6.8). The prevalence differed significantly between the six towns (P&#x003C;0.01), <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Prevalence of use of medication targeting obstructive lung disease among subjects aged 50 years or above in six towns in Greenland and spirometry testing among these medication users</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Town</th>
+<th align="center">Nuuk</th>
+<th align="center">Sisimiut</th>
+<th align="center">Ilulissat</th>
+<th align="center">Qaqortoq</th>
+<th align="center">Maniit-soq</th>
+<th align="center">Aasiaat</th>
+<th align="center">Total</th>
+<th align="center">P value<sup><xref ref-type="fn" rid="tfn0001">*</xref></sup></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Prevalence of medication use within a 15 month interval</td>
+<td align="char" char=".">6.9 % (258/3725)</td>
+<td align="char" char=".">6.0 % (87/1452)</td>
+<td align="char" char=".">5.8 % (68/1171)</td>
+<td align="char" char=".">5.5 % (51/935)</td>
+<td align="char" char=".">4.2 % (39/920)</td>
+<td align="char" char=".">4.6 % (62/820)</td>
+<td align="char" char=".">6.3 % (565/9023)</td>
+<td align="char" char=".">&#x003C;0.01</td>
+</tr>
+<tr>
+<td align="center">Spirometry registered within 2 years</td>
+<td align="char" char=".">13.6 % (35/258)</td>
+<td align="char" char=".">4.6 % (4/87)</td>
+<td align="char" char=".">30.8 % (21/68)</td>
+<td align="char" char=".">11.8 % (6/51)</td>
+<td align="char" char=".">2.6 % (1/39)</td>
+<td align="char" char=".">21 % (13/62)</td>
+<td align="char" char=".">14.1 % (80/565)</td>
+<td align="char" char=".">0.01</td>
+</tr>
+<tr>
+<td align="center">Spirometry registered within 4 years</td>
+<td align="char" char=".">14 % (36/258)</td>
+<td align="char" char=".">9.2 % (8/87)</td>
+<td align="char" char=".">33.8 % (23/68)</td>
+<td align="char" char=".">15.7 % (8/51)</td>
+<td align="char" char=".">2.6 % (1/39)</td>
+<td align="char" char=".">40.3 % (25/62)</td>
+<td align="char" char=".">16.3 % (101/565)</td>
+<td align="char" char=".">&#x003C;0.01</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>*</label><p>Chi-square tests</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>The use of medication targeting obstructive lung disease varied significantly between gender (P &#x003C;0.001); among females 9.1&#x0025; (95&#x0025; CI: 8.2-9.9), (365/4.030) received R03 medication, whereas among males only 4.0&#x0025; (95&#x0025; CI: 3.5-4.5), (200/4.993) received this type of medication.</p>
+<p>Among medication users, the percentage of patients having a spirometry test performed within two and four years was 14.1&#x0025; (80/565) and 17.9&#x0025; (101/565), respectively. The proportion of medication users with a spirometry test performed varied significantly between the six towns (P&#x003C;0.01), <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<p>In total 214 (145 females and 69 males) had the COPD diagnosis registered in their medical record, corresponding to 37.9&#x0025; (214/565) of persons with a prescription for R03 medication. Among the patients with the COPD diagnosis, 25.2&#x0025; (54/214) and 31.8&#x0025; (68/214) had spirometry test performed within 2 and 4 years, respectively. The proportion of patients with asthma was not accessed in this study.</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>The prevalence of patients treated with medication for obstructive lung disease among adults aged 50 years or above in Greenland was 6.1&#x0025;, indicating a frequent use. However, only 17.9&#x0025; of these medication users had spirometry performed within 4 years, thus demonstrating a limited use of spirometry in the primary healthcare system in Greenland.</p>
+<sec id="s0004-0001">
+<title>Prevalence in other studies</title>
+<p>A study conducted by Montes et al. (<xref ref-type="bibr" rid="cit0007">7</xref>) examined the use of bronchodilators and corticosteroids in five Latin American cities. Spirometry was conducted, and it was registered if subjects had a history of spirometry testing. A prevalence at 6.5&#x0025; of the patients reported use of any bronchodilator or corticosteroid in the previous 12 months. Among medication users 37.5&#x0025; (135/360) reported a history of spirometry testing. Our study demonstrated an almost identical prevalence of patients treated with medication targeting obstructive lung disease but a lower spirometry rate among medication users.</p>
+<p>The data from Montes et al. suggest a similar widespread practice of drug prescribing for obstructive lung disease based on symptoms and not properly evaluated with spirometry testing. Montes et al. also demonstrated that the majority of patients receiving bronchodilators and/or corticosteroids had no airway obstruction when tested with spirometry. Whether similar findings exist in Greenland would be relevant to investigate.</p>
+<p>Our study showed that the prevalence of patients prescribed drugs for obstructive lung disease differed with regard to gender, with a higher prevalence among women. Similar results were seen in the study by Montes et al. the difference may partly be explained by a well known higher prevalence of asthma among adult women than among adult men (<xref ref-type="bibr" rid="cit0015">15</xref>) and partly by a more frequent contact to the primary health care system for women compared to men in Greenland (<xref ref-type="bibr" rid="cit0016">16</xref>).</p>
+<p>The prevalence of patients prescribed drugs for obstructive lung disease within the six towns in Greenland varied considerably. The reason for this is unclear. It could be caused by a difference in the symptomatology, the frequency of use of primary health care, the occurrence of obstructive lung diseases or a difference in the awareness of the disease in the six different healthcare centres in Greenland. Our study showed that among patients, who had been prescribed medication for obstructive lung disease, 37.9&#x0025; had the diagnosis of COPD registered in their medical record. Among patients with COPD only 31.6&#x0025; had spirometry testing within 4 years. Similar findings were seen in the PLATINO study, where 34.0&#x0025; of the patients with COPD had been tested with spirometry prior to the diagnosis (<xref ref-type="bibr" rid="cit0017">17</xref>). In a Swedish study conducted by Arne et al. (<xref ref-type="bibr" rid="cit0018">18</xref>), only 59.3&#x0025; of the patients with COPD diagnosis had spirometry data in their medical records. It suggests a widespread underutilisation of spirometry among patients with COPD.</p>
+<p>In a Danish study conducted by Lange et al. (<xref ref-type="bibr" rid="cit0006">6</xref>) the quality of the COPD care in general practice in Denmark was assessed. In total 124 general practitioners participated in the two cross-sectional surveys. The study examined the quality of COPD management in general practice before and after the doctors had participated in a specific COPD education programme. The results showed an improvement in registered spirometry tests from 52.7&#x0025; to 71.4&#x0025;. Our study showed that a spirometry test was registered in 25.2&#x0025; of patients with a COPD diagnosis, demonstrating an area for improvement in the primary healthcare system in Greenland.</p>
+</sec>
+<sec id="s0004-0002">
+<title>Strengths and weaknesses</title>
+<p>The strength of this study is that it covered 67.0&#x0025; of the entire population of Greenland. The data recorded from primary healthcare clinics in the six towns were used to identify the prevalence of users of drugs targeting obstructive lung disease and the use of spirometry tests. The benefits of the EMR system were the possibility of using a standardised search tool and the possibility of including all patients with contact to the healthcare system in the six towns. With this method it is possible to monitor and correlate the outcomes for further reinvestigation.</p>
+<p>A possible disadvantage of the method is that some clinicians issue handwritten prescriptions, not using the EMR, and we may therefore underestimate the prevalence of medication users. However, handwritten prescriptions are assumed to be infrequently used, because the EMR system is incorporated in the physicians&#x2019; daily contact with the patient.</p>
+<p>It can not be excluded that some patients have the drugs prescribed without filling the prescription. This would potentially overestimate the prevalence of medication users. However primary non-compliance is considered small (<xref ref-type="bibr" rid="cit0019">19</xref>), and furthermore, prescription medication in the Greenlandic health care system is free of charge and delivered directly at the health care clinic.</p>
+<p>A clear limitation in this study is that the international classification of primary diagnosis (ICPC-2) is not used on a regularly basis in Greenland. Thus, we had to rely on diagnosis recorded in the text. For this reason we only looked at the diagnosis of COPD where spirometry testing is mandatory and consequently we do not have information about other obstructive lung diseases.</p>
+<p>With regard to underestimating spirometry testing it is possible that some clinicians do not register spirometry testing. However, physcians are required by law to keep medical records. Another cause of possible underestimation of spirometry testing could have arisen because we retrospectively assessed if spirometry was performed when medication was prescribed. For first-time users of obstructive lung disease medication a prospective assessment could have captured more spirometry testing. It is, however, assumed only to be the case for a minor group of patients, and therefore not considered to be a significant problem.</p>
+</sec>
+</sec>
+<sec id="s0005">
+<title>Conclusion and perspective</title>
+<p>The use of drugs for obstructive airway diseases in Greenland among adults aged 50 years or above is common. However, the use spirometry testing among medication users is low, and interventions aiming to increase focus on spirometry testing should be integrated in the primary healthcare system.</p>
+<p>The population of Greenland has a high prevalence of cigarette smokers (<xref ref-type="bibr" rid="cit0010">10</xref>) and therefore it must be assumed that the healthcare system faces a major challenge in managing the burden of COPD. Substantial improvements must be considered in order to diagnose, treat and monitor the disease.</p>
+<p>Similar to the suggestions of the study on treatment and monitoring of hypertension in Greenland (<xref ref-type="bibr" rid="cit0020">20</xref>), a national strategy is recommended based on guidelines, use of electronic drug prescription, spirometry testing and smoking status recording annually in order to improve the quality of care.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgement</title>
+<sec>
+<title>Conflicts of interest and funding</title>
+<p>The authors have not received any funding or benefits from industry or elsewhere to conduct this study.</p>
+</sec>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rabe</surname> <given-names>KF</given-names></string-name>, <string-name><surname>Hurd</surname> <given-names>S</given-names></string-name>, <string-name><surname>Anzueto</surname> <given-names>A</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Global strategy for the diagnosis, management, and prevention of chronic obstructive pulmonary disease: GOLD executive summary</article-title>. <source>Am J Respir Crit Care Med</source> <year>2007</year>;<volume>176</volume>(<issue>6</issue>):<fpage>532</fpage>-<lpage>555</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bateman</surname> <given-names>ED</given-names></string-name>, <string-name><surname>Hurd</surname> <given-names>SS</given-names></string-name>, <string-name><surname>Barnes</surname> <given-names>PJ</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Global strategy for asthma management and prevention: GINA executive summary</article-title>. <source>Eur Respir J</source> <year>2008</year>;<volume>31</volume>(<issue>1</issue>):<fpage>143</fpage>-<lpage>178</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Weidinger</surname> <given-names>P</given-names></string-name>, <string-name><surname>Nilsson</surname> <given-names>JL</given-names></string-name>, <string-name><surname>Lindblad</surname> <given-names>U</given-names></string-name></person-group>. <article-title>Adherence to diagnostic guidelines and quality indicators in asthma and COPD in Swedish primary care</article-title>. <source>Pharmacoepidemiol Drug Saf</source> <year>2009</year>;<volume>18</volume>(<issue>5</issue>):<fpage>393</fpage>-<lpage>400</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Buffels</surname> <given-names>J</given-names></string-name>, <string-name><surname>Degryse</surname> <given-names>J</given-names></string-name>, <string-name><surname>Heyrman</surname> <given-names>J</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Office spirometry significantly improves early detection of COPD in general practice: the DIDASCO Study</article-title>. <source>Chest</source> <year>2004</year>;<volume>125</volume>(<issue>4</issue>):<fpage>1394</fpage>-<lpage>1399</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Arne</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lisspers</surname> <given-names>K</given-names></string-name>, <string-name><surname>Stallberg</surname> <given-names>B</given-names></string-name> <etal>et al</etal></person-group>. <article-title>How often is diagnosis of COPD confirmed with spirometry?</article-title> <source>Respir Med</source> <year>2010</year>;<volume>104</volume>(<issue>4</issue>):<fpage>550</fpage>-<lpage>556</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lange</surname> <given-names>P</given-names></string-name>, <string-name><surname>Rasmussen</surname> <given-names>FV</given-names></string-name>, <string-name><surname>Borgeskov</surname> <given-names>H</given-names></string-name> <etal>et al</etal></person-group>. <article-title>The quality of COPD care in general practice in Denmark: the KVASIMODO study</article-title>. <source>Prim Care Respir J</source> <year>2007</year>;<volume>16</volume>(<issue>3</issue>):<fpage>174</fpage>-<lpage>181</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Montes de</surname> <given-names>OM</given-names></string-name>, <string-name><surname>Talamo</surname> <given-names>C</given-names></string-name>, <string-name><surname>Perez-Padilla</surname> <given-names>R</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Use of respiratory medication in five Latin American cities: The PLATINO study</article-title>. <source>Pulm Pharmacol Ther</source> <year>2008</year>;<volume>21</volume>(<issue>5</issue>):<fpage>788</fpage>-<lpage>793</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kofoed</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Christensen</surname> <given-names>RD</given-names></string-name>, <string-name><surname>S&#x00F8;ndergard</surname> <given-names>J</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Lack of spirometry use in Danish patients initiating medication targeting obstructive lung disease</article-title>. <source>Respir Med</source> <year>2012</year>;<volume>106</volume>:<fpage>1743</fpage>-<lpage>1748</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Joish</surname> <given-names>VN</given-names></string-name>, <string-name><surname>Brady</surname> <given-names>E</given-names></string-name>, <string-name><surname>Stockdale</surname> <given-names>W</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Evaluating diagnosis and treatment patterns of COPD in primary care</article-title>. <source>Treat Respir Med</source> <year>2006</year>;<volume>5</volume>(<issue>4</issue>):<fpage>283</fpage>-<lpage>293</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="web"><collab>Befolkningsunders&#x00F8;gelsen i Gr&#x00F8;nland 2005-2007</collab>. <article-title>[The population study in Greenland 2005-2007]</article-title> In <person-group person-group-type="author"><string-name><surname>Danish. Bjerregaard</surname> <given-names>P</given-names></string-name>, <string-name><surname>Dahl-Petersen</surname> <given-names>IK</given-names></string-name></person-group>, Eds. <source>Statens Institut for Folkesundhed Gr&#x00F8;nlandstidsskrift nr 18</source>. available from <comment><ext-link ext-link-type="uri" xlink:href="http://www.si-folkesundhed.dk/upload/befolkningsunders&#x0025;C3&#x0025;B8gelsen&#x005F;1&#x005F;002.pdf">http://www.si-folkesundhed.dk/upload/befolkningsunders&#x0025;C3&#x0025;B8gelsen&#x005F;1&#x005F;002.pdf</ext-link></comment></mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="web"><source>Greenland briefly</source>. <comment>(In Danish) [internet]</comment>. <publisher-loc>Nuuk</publisher-loc>: <publisher-name>Gr&#x00F8;nlands selvstyre departement for boliger, infrastruktur og trafik</publisher-name>. <comment>[cited 2011 nov 2]</comment>. Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://www.climategreenland.gl./files/pdf/Gr&#x00F8;nland&#x002B;og&#x002B;klimaet&#x002B;kort&#x002B;fortalt&#x005F;rettet-pdf">http://www.climategreenland.gl./files/pdf/Gr&#x00F8;nland&#x002B;og&#x002B;klimaet&#x002B;kort&#x002B;fortalt&#x005F;rettet-pdf</ext-link></comment></mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Szathmary</surname> <given-names>EJ</given-names></string-name></person-group>. <article-title>MtDNA and the peopling of the Americas</article-title>. <source>Am J Hum Genet</source> <year>1993</year>;<volume>53</volume>:<fpage>793</fpage>-<lpage>799</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="web"><collab>Sundhedsv&#x00E6;senets &#x00E5;rsberetning</collab>. <article-title>(In Danish) [internet]. Nuuk: Gr&#x00F8;nlands selvstyre departement for sundhed</article-title>. <comment>[cited 2012 aug 30]</comment>. Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://peqqik.gl/Publikationer/Aarsberetninger/~/media/DS/PDF&#x0025;20filer/DS/&#x0025;C3&#x0025;85rsberetninger/Sundhedsv&#x0025;C3&#x0025;A6senets&#x0025;20&#x0025;C3&#x0025;A5rsberetning&#x0025;202007.ashx">http://peqqik.gl/Publikationer/Aarsberetninger/~/media/DS/PDF&#x0025;20filer/DS/&#x0025;C3&#x0025;85rsberetninger/Sundhedsv&#x0025;C3&#x0025;A6senets&#x0025;20&#x0025;C3&#x0025;A5rsberetning&#x0025;202007.ashx</ext-link></comment></mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="web"><collab>Statistics Greenland</collab>. <article-title>Population January 1st in districts by time, region, residence, age, sex and place of birth</article-title>. <comment>[cited 2012 Aug 30]</comment>. Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://bank.stat.gl/database/Gr&#x00F8;nland/Befolkning/Folketal/Folketal.asp">http://bank.stat.gl/database/Gr&#x00F8;nland/Befolkning/Folketal/Folketal.asp</ext-link></comment></mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kynyk</surname> <given-names>J</given-names></string-name>, <string-name><surname>Mastronarde</surname> <given-names>J</given-names></string-name>, <string-name><surname>McCallister</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Asthma, the sex difference</article-title>. <source>Current Opinion in Pulmonary Medicine</source> <year>2011</year>:<volume>17</volume>:<fpage>6</fpage>-<lpage>11</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pedersen</surname> <given-names>M</given-names></string-name>, <string-name><surname>Rolskov</surname> <given-names>A</given-names></string-name>, <string-name><surname>Jacobsen</surname> <given-names>JL</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Frequent use of primary health care service in Greenland: an opportunityfor undiagnosed disease case-finding</article-title>. <source>Int J Circumpolar Health</source> <year>2012</year>;<volume>71</volume>:<fpage>18431</fpage></mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Talam&#x00F3;</surname> <given-names>C</given-names></string-name>, <string-name><surname>de Oca</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Halbert</surname> <given-names>R</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Diagnostic labeling of COPD in five Latin American cities</article-title>. <source>Chest</source> <year>2007</year>;<volume>131</volume>:<fpage>60</fpage>&#x2013;<lpage>67</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Arne</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lisspers</surname> <given-names>K</given-names></string-name>, <string-name><surname>Stallberg</surname> <given-names>B</given-names></string-name> <etal>et al</etal></person-group>. <article-title>How often is diagnosis of COPD confirmed with spirometry?</article-title> <source>Respir Med</source> <year>2010</year>;<volume>104</volume>(<issue>4</issue>):<fpage>550</fpage>-<lpage>556</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tobi</surname> <given-names>H</given-names></string-name>, <string-name><surname>van den Heuvel</surname> <given-names>NJ</given-names></string-name>, <string-name><surname>de Jong-van den Berg</surname> <given-names>LT</given-names></string-name></person-group>. <article-title>Does uncollected medication reduce the validity of pharmacy dispensing data?</article-title> <source>Pharmacoepidemiol Drug Saf</source> <year>2004</year>;<volume>13</volume>:<fpage>497</fpage>-<lpage>500</lpage></mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bundgaard</surname> <given-names>M</given-names></string-name>, <string-name><surname>Jarb&#x00F8;l</surname> <given-names>DE</given-names></string-name>, <string-name><surname>Paulsen</surname> <given-names>MS</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Prevalence of the use of anithypertensive medications in Greenland. A study of quality of care amongst patients treated with antihypertensive drugs</article-title>. <source>Int J Circumpolar Health</source> <year>2012</year>;<volume>71</volume>:<fpage>18834</fpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

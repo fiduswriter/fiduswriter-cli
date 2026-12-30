@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">18637-60552-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Rodent-borne diseases in Thailand: targeting rodent carriers and risky habitats</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Herbreteau</surname>
+<given-names initials="V.">Vincent</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bordes</surname>
+<given-names initials="F.">Fr&#x00E9;d&#x00E9;ric</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Jittapalapong</surname>
+<given-names initials="S.">Sathaporn</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Supputamongkol</surname>
+<given-names initials="Y.">Yupin</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Morand</surname>
+<given-names initials="S.">Serge</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="aff" rid="aff0005"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Espace-Dev, IRD, Maison de la t&#x00E9;l&#x00E9;d&#x00E9;tection, Montpellier, France</aff>
+<aff id="aff0002"><label>2</label>Institut des Sciences de l'Evolution, CNRS-UM2, CC65, Universit&#x00E9; de Montpellier2, 34095 Montpellier, France</aff>
+<aff id="aff0003"><label>3</label>Faculty of Veterinary Sciences, Kasetsart University, Bangkok, Thailand.</aff>
+<aff id="aff0004"><label>4</label>Siriraj Hospital, Mahidol University, Bangkok, Thailand</aff>
+<aff id="aff0005"><label>5</label>UR22 AGIRs, CIRAD, Campus International de Baillarguet, 34398 Montpellier, France</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Corresponding author</bold> Serge Morand, Institut des Sciences de l'Evolution, UMR CNRS-RD-UM2, CC65, Universit&#x00E9; de Montpellier 2, F-34095 Montpellier, France, Tel +33 (0)6 88 50 57 13, <email>serge.morand@univ-montp2.fr</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-05"><day>05</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>We developed a simple method to target rodent reservoirs in Thailand by using published studies screening microparasites in rodents from Thailand. Microparasite richness was correlated with both rodent sample size and pathogens' screening effort. The residual variation of this correlation helps at identifying major rodent reservoirs and potential risky habitats.</p>
+</abstract>
+<kwd-group kwd-group-type="author"><title>Key words:</title><kwd>microparasite richness</kwd><kwd>rodents</kwd><kwd>Southeast Asia</kwd><kwd>zoonosis</kwd><kwd>habitat</kwd><kwd>prioritization</kwd></kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="42"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background</title>
+<p>Targeting reservoirs of zoonotic diseases is a challenge particularly in countries presenting high biodiversity. Comparative analysis, which aims at investigating ecological and evolutionary patterns among species, may help at indentifying wildlife reservoirs using published studies.</p></sec>
+<sec id="s0002">
+<title>Introduction</title>
+<p>We aim at presenting a simple way to prioritize reservoir species in relation to their capacity to carry multiple agents of potential diseases. We illustrate this simple method with rodent-borne diseases in Thailand, a country that showed major outbreaks of several rodent-borne diseases in the past years (<xref ref-type="bibr" rid="cit0001">1</xref>). We focused on rodents as carriers, vectors or reservoirs of numerous zoonotic diseases, notably microparasites (<xref ref-type="bibr" rid="cit0002">2</xref>). Thailand presents the advantage to harbour a rich biodiversity, although at threat (<xref ref-type="bibr" rid="cit0003">3</xref>), and to have been quite intensively surveyed for rodent-borne diseases. Using published surveys investigating rodent-borne diseases in rodents in this country we aim at identifying the major rodent species reservoirs, at least in term of their capacity to host multiple pathogens. For this, we first investigate the relationship between the pathogen species richness observed among rodent species and the screening effort and, second, we use the residual variations of this relationship to prioritize rodents and evaluate the potential risky habitats.</p></sec>
+<sec id="s0003">
+<title>Materials and methods</title>
+<p>We compiled surveys of microparasites investigated in rodents trapped in Thailand (from 27 references given in supplementary appendix)<italic>.</italic> The data comprise a total of 17,358 rodents from 18 species of murine rodents that have been investigated for a total of 10 microparasites (<xref ref-type="table" rid="t0001">Table 1</xref>). The microparasites were viruses, bacteria and protozoans. Viruses were: Hantaviruses, Lymphocytic choriomeningitis virus (family <italic>Arenaviridae</italic>, genus <italic>Arenavirus</italic>), Rabies virus and Hepatitis E virus. These viruses are directly transmitted between rodent hosts and are all major pathogens of humans. Three bacteria were investigated: <italic>Leptopsira spp.</italic> agents of leptospirosis,<italic> Bartonella spp.</italic> agents of bartonellosis and <italic>Orientia tsutsugamushi</italic>, the agent of scrub typhus. <italic>Bartonella</italic> sp. and <italic>Orientia tsutsugamushi</italic> are arthropod- borne agents, whereas <italic>Leptospira</italic> <italic>spp.</italic> are indirectly transmitted via contact with water or soils contaminated by urine of infected rodents. From the three protozoans, only <italic>Toxoplasma gondii</italic> can infect humans whereas <italic>Trypanosoma spp.</italic> and <italic>Babesia spp</italic>. infect livestock and more rarely humans. Altogether 1,716 rodents (10%) have been found positive for at least one pathogen. Microparasite richness was defined as the number of pathogen species for which each rodent species was found positive.</p>
+<table-wrap id="t0001" orientation="portrait"><label>Table 1.</label>
+<caption><title>Survey of infection by microparasites (viruses, bacteria, protozoans) of rodent species in Thailand, with number of positive individuals and number of investigated individuals between brackets (see references in supplementary materials)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Species</th>
+<th align="center"><italic>Leptospira spp.</italic></th>
+<th align="center"><italic>Orientia spp.</italic></th>
+<th align="center"><italic>Bartonella Spp.</italic></th>
+<th align="center">Hanta virus</th>
+<th align="center">Herpes virus</th>
+<th align="center">LCM virus</th>
+<th align="center">Rabies virus</th>
+<th align="center"><italic>Toxoplasma gondii</italic></th>
+<th align="center"><italic>Trypanosoma spp.</italic></th>
+<th align="center"><italic>Babesia spp.</italic></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><italic>Bandicota indica</italic></td>
+<td align="char" char=".">102 (1006)</td>
+<td align="char" char=".">101 (755)</td>
+<td align="char" char=".">12 (167)</td>
+<td align="char" char=".">60 (932)</td>
+<td align="char" char=".">3 (164)</td>
+<td align="char" char=".">20 (166)</td>
+<td align="char" char=".">0 (276)</td>
+<td align="char" char=".">1 (37)</td>
+<td align="char" char=".">11 (192)</td>
+<td align="char" char=".">17 (30)</td>
+</tr>
+<tr>
+<td align="left"><italic>Bandicota savilei</italic></td>
+<td align="char" char=".">12 (464)</td>
+<td align="char" char=".">52 (189)</td>
+<td align="char" char=".">2 (33)</td>
+<td align="char" char=".">3 (197)</td>
+<td align="char" char=".">2 (12)</td>
+<td align="char" char=".">5 (14)</td>
+<td align="char" char=".">0 (17)</td>
+<td align="char" char=".">0 (11)</td>
+<td align="char" char=".">13 (64)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Berylmys berdmorei</italic></td>
+<td align="char" char=".">0 (6)</td>
+<td align="char" char=".">2 (9)</td>
+<td align="char" char=".">5 (20)</td>
+<td align="char" char=".">0 (12)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">0 (3)</td>
+<td align="char" char=".">0 (4)</td>
+<td align="char" char=".">1 (23)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Berylmys bowersi</italic></td>
+<td align="char" char="."/>
+<td align="char" char=".">0 (9)</td>
+<td align="char" char="."/>
+<td align="char" char=".">0 (5)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">0 (5)</td>
+<td align="char" char=".">0 (3)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Leopoldamys edwardsi</italic></td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">0 (23)</td>
+<td align="char" char=".">2 (16)</td>
+<td align="char" char=".">4 (10)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Maxomys surifer</italic></td>
+<td align="char" char="."/>
+<td align="char" char=".">0 (19)</td>
+<td align="char" char=".">8 (33)</td>
+<td align="char" char=".">0 (6)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">1 (150)</td>
+<td align="char" char=".">2 (38)</td>
+<td align="char" char=".">6 (22)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Mus caroli</italic></td>
+<td align="char" char=".">0 (6)</td>
+<td align="char" char=".">0 (69)</td>
+<td align="char" char=".">0 (5)</td>
+<td align="char" char=".">0 (67)</td>
+<td align="char" char=".">0 (6)</td>
+<td align="char" char=".">0 (3)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Mus cervicolor</italic></td>
+<td align="char" char=".">0 (12)</td>
+<td align="char" char=".">0 (17)</td>
+<td align="char" char=".">1 (2)</td>
+<td align="char" char=".">0 (85)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">0 (1)</td>
+<td align="char" char=".">0 (13)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Mus musculus</italic></td>
+<td align="char" char=".">0 (4)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">0 (2)</td>
+<td align="char" char="."/>
+<td align="char" char=".">0 (3)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Mus cookii</italic></td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">0 (40)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">0 (1)</td>
+<td align="char" char=".">0 (17)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Niviventer fulvescens</italic></td>
+<td align="char" char="."/>
+<td align="char" char=".">1 (4)</td>
+<td align="char" char=".">0 (8)</td>
+<td align="char" char=".">0 (10)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">0 (11)</td>
+<td align="char" char=".">0 (13)</td>
+<td align="char" char=".">0 (2)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Rattus andamanensis</italic></td>
+<td align="char" char="."/>
+<td align="char" char=".">1 (12)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">0 (1)</td>
+<td align="char" char=".">0 (7)</td>
+<td align="char" char=".">1 (3)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Rattus argentiventer</italic></td>
+<td align="char" char=".">6 (102)</td>
+<td align="char" char=".">5 (23)</td>
+<td align="char" char="."/>
+<td align="char" char=".">0 (107)</td>
+<td align="char" char=".">15 (31)</td>
+<td align="char" char=".">1 (9)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">4 (62)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Rattus exulans</italic></td>
+<td align="char" char=".">48 (1242)</td>
+<td align="char" char=".">20 (465)</td>
+<td align="char" char=".">1 (71)</td>
+<td align="char" char=".">24 (667)</td>
+<td align="char" char=".">0 (3)</td>
+<td align="char" char=".">3 (47)</td>
+<td align="char" char=".">0 (1)</td>
+<td align="char" char=".">1 (79)</td>
+<td align="char" char=".">22 (266)</td>
+<td align="char" char=".">0 (17)</td>
+</tr>
+<tr>
+<td align="left"><italic>Rattus losea</italic></td>
+<td align="char" char=".">6 (86)</td>
+<td align="char" char=".">82 (638)</td>
+<td align="char" char=".">2 (24)</td>
+<td align="char" char=".">1 (119)</td>
+<td align="char" char=".">0 (10)</td>
+<td align="char" char=".">0 (2)</td>
+<td align="char" char=".">0 (4)</td>
+<td align="char" char=".">0 (1)</td>
+<td align="char" char=".">3 (12)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Rattus norvegicus</italic></td>
+<td align="char" char=".">179 (860)</td>
+<td align="char" char=".">11 (36)</td>
+<td align="char" char="."/>
+<td align="char" char=".">26 (309)</td>
+<td align="char" char=".">22 (48)</td>
+<td align="char" char=".">17 (54)</td>
+<td align="char" char=".">0 (1)</td>
+<td align="char" char=".">0 (34)</td>
+<td align="char" char=".">1 (14)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Rattus tanezumi</italic></td>
+<td align="char" char=".">107 (1858)</td>
+<td align="char" char=".">542 (2284)</td>
+<td align="char" char=".">7 (73)</td>
+<td align="char" char=".">21 (900)</td>
+<td align="char" char=".">5 (74)</td>
+<td align="char" char=".">3 (69)</td>
+<td align="char" char=".">0 (139)</td>
+<td align="char" char=".">11 (256)</td>
+<td align="char" char=".">7 (143)</td>
+<td align="char" char="."/>
+</tr>
+<tr>
+<td align="left"><italic>Rattus tiomanicus</italic></td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">0 (97)</td>
+<td align="char" char=".">26 (105)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+<td align="char" char=".">0 (2)</td>
+<td align="char" char="."/>
+<td align="char" char="."/>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>We used information on main habitats of rodents following Jittapalapong <italic>et al</italic>. (<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0005">5</xref>), Ivanova <italic>et al.</italic> (<xref ref-type="bibr" rid="cit0006">6</xref>) and Suntsov et al. (<xref ref-type="bibr" rid="cit0007">7</xref>): forests, dry lands near forests, non-flooded lands, paddy fields and irrigated/flooded agricultural lands, houses.</p></sec>
+<sec id="s0004">
+<title>Results</title>
+<p>Total host sample size varies widely among rodent species, from 5683 <italic>Rattus tanezumi</italic> to 9 <italic>Mus musculus</italic>. This last species was removed from the analysis due to its low sample size. This great variability can be explained by the variability in abundance of each species but also by unequal sampling among habitats. All rodent species have not been screened for all selected microparasites, with number of pathogens investigated varying according among rodent species (<xref ref-type="table" rid="t0001">Table 1</xref>). The detection of microparasites then depends on both the pathogens' screening effort (number of pathogens tested) and the host sampling size (number of individual hosts trapped and tested for a given microparasite).</p>
+<p>Using multiple regression analysis between microparasite richness and host sample size and pathogens' screening effort as independent variables, we found that microparasite species richness was positively related to both independent variables (P &#x003C; 0.0001, host sample size being log transformed). By investigating the residual variations among rodent hosts (<xref ref-type="fig" rid="f0001">Fig.1B</xref>), we show that several rodent species harboured more pathogens than that was expected by the regression model (i.e. positive residual values), particularly <italic>Rattus adamanensis, Bandicota savilei, R. argentiventer</italic> and <italic>R. norvegicus</italic>. Two species appeared to harbour less pathogen species than expected by the regression model (i.e. negative residuals values): <italic>Mus cervicolor</italic> and <italic>M. caroli</italic>.</p>
+<fig id="f0001"><label>Figure 1.</label>
+<caption><title>Residual values in microparasite richness, corrected for rondent sample size and pathogens' screening effort, positively sorted according (A) to rodent species and (B) to habitats. High positive values of residuals in microparasite richness indicate higher species diversity of microparasites than expected by the regression modelling and can help at identifying &#x201C;good&#x201D; rodent carriers of pathogens or risky habitats, at least in term of high diversity of pathogens than can be encountered herein.</title></caption>
+<graphic xlink:href="18637-60552-1-CE_F0001.jpg"/>
+</fig>
+<p>Similar reasoning on habitats suggests that higher pathogen richness than expected from correlation with sampling effort (i.e. positive residual values) are found in non-flooded lands, forests and paddy fields.</p></sec>
+<sec id="s0005">
+<title>Conclusions</title>
+<p>We have developed here a simple method for prioritizing/targeting rodents that are best carriers of rodent-borne diseases, in a sense that they harbour more pathogen species that expected on the basis of the relationship between pathogen richness and sampling effort. Controlling sampling effort in comparative analysis is usual as pathogen/parasite richness is highly correlated with the efforts done to sample their hosts. However, host sample size is also often positively correlated with some host features such as host density or host geographical range (<xref ref-type="bibr" rid="cit0008">8</xref>). A host living in high density and a wide geographical range is more sampled than a host living in low density and on restricted range. As parasite/pathogen richness is found correlated with host density and/or host geographical range (<xref ref-type="bibr" rid="cit0009">9</xref>-<xref ref-type="bibr" rid="cit0010">10</xref>), there are potential confounding effects between these host features and the sampling effort to detect these parasites/pathogens. Here, rather to determine the potential determinants of pathogen richness in rodents, which is a difficult task due to the lack of knowledge on many life traits of the species living in Southeast Asia, we used the residual variations of the pathogen richness / sampling effort relationship. Then, high residuals values mean high pathogen richness whatever the explaining factor. Interestingly, our results suggest some rodent species that are not commonly investigated to target for pathogen screening or surveillance such as <italic>R. adamanensis</italic> or <italic>B. savilei</italic>.</p>
+<p>The second result suggest that non-flooded lands and forests should be more taken into caution, whereas much surveys focused on paddy rice fields and households, although for obvious reasons. There is growing empirical evidence that some ecosystems are prone to alter or improve parasite transmissions (<xref ref-type="bibr" rid="cit0011">11</xref>-<xref ref-type="bibr" rid="cit0013">13</xref>). The recent study of Duffy et al. (<xref ref-type="bibr" rid="cit0014">14</xref>) emphasizes that ecosystems with high productivity (and then high host densities) could select hosts for being more resistant to infections to limit epidemics and parasite transmission but also less fecund (due to trade &#x2013;offs between reproduction and immunity) compare to host living in ecosystems with low productivity. Assuming the reality of differences in pathogen richness between rodent species and the various habitats, our results call for future studies in Asian ecosystems to improve the processes prone to explain such patterns.</p>
+<p>Finally the simple method developed here based on known research effort in pathogens' screening of wildlife can present some interest in surveillance prioritization (<xref ref-type="bibr" rid="cit0015">15</xref>) by allocating wildlife surveillance effort to specific rodent species in specific habitats.</p>
+</sec>
+</body>
+<back>
+<ack><title>Acknowledgements</title>
+<p>This study is supported by the French ANR Biodiversity ANR 07 BDIV 012, project CERoPath, &#x201C;Community Ecology of Rodents and their Pathogens in a changing environment&#x201D;.</p>
+</ack>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sejvar</surname> <given-names>J</given-names></string-name>, <string-name><surname>Tangkanakul</surname> <given-names>W</given-names></string-name>, <string-name><surname>Ratanasang</surname> <given-names>P</given-names></string-name>, <string-name><surname>Dowell</surname> <given-names>SF</given-names></string-name>, <string-name><surname>Sangjun</surname> <given-names>N</given-names></string-name>, <string-name><surname>Bragg</surname> <given-names>S</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>An outbreak of leptospirosis, Thailand--the importance of the laboratory</article-title>. <source>Southeast Asian J Trop Med Public Health</source> <year>2005</year>;<volume>36</volume>:<fpage>289</fpage>&#x2013;<lpage>95</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Meerburg</surname> <given-names>BG</given-names></string-name>, <string-name><surname>Singleton</surname> <given-names>GR</given-names></string-name>, <string-name><surname>Kijlstra</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Rodent-borne diseases and their risks for public health</article-title>. <source>Critic Rev Microb</source> <year>2009</year>:<fpage>1</fpage>&#x2013;<lpage>50</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sodhi</surname> <given-names>NS</given-names></string-name>, <string-name><surname>Koh</surname> <given-names>LP</given-names></string-name>, <string-name><surname>Brook</surname> <given-names>BW</given-names></string-name>, <string-name><surname>Ng</surname> <given-names>PKL.</given-names></string-name></person-group> <article-title>Southeast Asian biodiversity: an impending disorder</article-title>. <source>TREE</source> <year>2004</year>;<volume>9</volume>:<fpage>654</fpage>&#x2013;<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jittapalapong</surname> <given-names>S</given-names></string-name>, <string-name><surname>Inpankaew</surname> <given-names>T</given-names></string-name>, <string-name><surname>Sarataphan</surname> <given-names>N</given-names></string-name>, <string-name><surname>Herbreteau</surname> <given-names>V</given-names></string-name>, <string-name><surname>Hugot</surname>, <given-names>JP</given-names></string-name>, <string-name><surname>Morand</surname> <given-names>S</given-names></string-name> <etal>et al.</etal></person-group> <article-title>Molecular detection of divergent trypanosomes among rodents of Thailand</article-title>. <source>Infection Gen Evol</source> <year>2008</year>;<volume>8</volume>: <fpage>445</fpage>&#x2013;<lpage>49</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jittapalapong</surname> <given-names>S</given-names></string-name>, <string-name><surname>Sarataphan</surname> <given-names>N</given-names></string-name>, <string-name><surname>Maruyama</surname> <given-names>S</given-names></string-name>, <string-name><surname>Hugot</surname> <given-names>JP</given-names></string-name>, <string-name><surname>Morand</surname> <given-names>S</given-names></string-name>, <string-name><surname>Herbreteau</surname> <given-names>V.</given-names></string-name></person-group> <article-title>Seroprevalence of <italic>Toxoplasma gondii</italic> infections of rodents in Thailand</article-title>. <source>Vector-Borne Zoonot Dis</source> <year>2011</year>;<volume>11</volume>:<fpage>231</fpage>&#x2013;<lpage>37</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ivanova</surname> <given-names>S</given-names></string-name>, <string-name><surname>Herbreteau</surname> <given-names>V</given-names></string-name>, <string-name><surname>Blasdell</surname> <given-names>K</given-names></string-name>, <string-name><surname>Chaval</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Buchy</surname> <given-names>P</given-names></string-name>, <string-name><surname>Guillard</surname> <given-names>B</given-names></string-name> <etal>et al.</etal></person-group> <article-title><italic>Leptospira</italic> and rodents in Cambodia: environmental determinants of infection</article-title>. <source>Am J Trop Med Hyg</source> <year>2012</year>; (<comment>in press</comment>).</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Suntsov</surname> <given-names>VV</given-names></string-name>, <string-name><surname>Ly</surname> <given-names>TVH</given-names></string-name>, <string-name><surname>Adler</surname> <given-names>GH.</given-names></string-name></person-group> <article-title>Distribution of rodents along a gradient of disturbance on the Tay Nguyen Plateau of southern Vietnam</article-title>. <source>Mammalia</source> <year>2003</year> <volume>67</volume>:<fpage>379</fpage>&#x2013;<lpage>83</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gu&#x00E9;gan</surname> <given-names>JF</given-names></string-name>, <string-name><surname>Kennedy</surname> <given-names>CR.</given-names></string-name></person-group> <article-title>Parasite richness/ sampling effort/host range: the fancy three-piece jigsaw puzzle.</article-title> <source>Parasitol Today</source> <year>1996</year>;<volume>12</volume>:<fpage>367</fpage>&#x2013;<lpage>70</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Poulin</surname> <given-names>R</given-names></string-name>, <string-name><surname>Morand</surname> <given-names>S.</given-names></string-name></person-group> <article-title>The diversity of parasites</article-title>. <source>Quart Rev Biol</source> <year>2000</year>;<volume>75</volume>: <fpage>277</fpage>&#x2013;<lpage>93</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bordes</surname> <given-names>S</given-names></string-name>, <string-name><surname>Morand</surname> <given-names>S.</given-names></string-name></person-group> <article-title>The impact of multiple infections on wild animal hosts: a review</article-title>. <source>Infect Ecol Epidemiol</source> <year>2011</year>;<volume>1</volume>:<fpage>7346</fpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cottontail</surname> <given-names>VM</given-names></string-name>, <string-name><surname>Wellinghausen</surname> <given-names>N</given-names></string-name>, <string-name><surname>Kalko</surname> <given-names>EKV.</given-names></string-name></person-group> <article-title>Habitat fragmentation and haemoparasites in the common fruit bat, <italic>Artibeus jamaicensis</italic> (Phyllostomidae) in a tropical lowland forest in Panam&#x00E1;</article-title>. <source>Parasitology</source> <year>2009</year>;<volume>136</volume>:<year>1133-45</year>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gillespie</surname> <given-names>TR</given-names></string-name>, <string-name><surname>Chapman</surname>, <given-names>CA.</given-names></string-name></person-group> <article-title>Forest fragmentation, the decline of an endangered primate and changes in hot parasite interactions relative to an unfragmented forest</article-title>. <source>Am J Primatol</source> <year>2008</year>;<volume>70</volume>:<fpage>222</fpage>&#x2013;<lpage>30</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rohr</surname> <given-names>J</given-names></string-name>, <string-name><surname>Schotthoefer</surname>, <given-names>AM</given-names></string-name>, <string-name><surname>Raffel</surname>, <given-names>TR</given-names></string-name>, <string-name><surname>Carrick</surname>, <given-names>HJ</given-names></string-name>, <string-name><surname>Halstead</surname> <given-names>N</given-names></string-name>, <string-name><surname>Hoverman</surname> <given-names>J</given-names></string-name> <etal>et al.</etal></person-group> <article-title>Agrochemicals increase trematode infections in a declining amphibian species</article-title>. <source>Nature</source>. <year>2008</year> <volume>455</volume>:<fpage>1235</fpage>&#x2013;<lpage>39</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Duffy</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Ochs</surname> <given-names>JH</given-names></string-name>, <string-name><surname>Penczykowski</surname> <given-names>RM</given-names></string-name>, <string-name><surname>Civitello</surname> <given-names>DJ</given-names></string-name>, <string-name><surname>Klausmeir</surname> <given-names>CA</given-names></string-name>, <string-name><surname>Hall</surname> <given-names>SR.</given-names></string-name></person-group> <article-title>Ecological context influences epidemic size and parasite driven evolution</article-title>. <source>Science</source> <year>2012</year>;<volume>335</volume>:<fpage>1636</fpage>&#x2013;<lpage>38</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McIntyre</surname> <given-names>KM</given-names></string-name>, <string-name><surname>Hawkes</surname> <given-names>I</given-names></string-name>, <string-name><surname>Waret-Szkuta</surname> <given-names>A</given-names></string-name>, <string-name><surname>Morand</surname> <given-names>S</given-names></string-name>, <string-name><surname>Baylis</surname> <given-names>M.</given-names></string-name></person-group> <article-title>The H-Index as a quantitative indicator of the relative impact of human diseases</article-title>. <source>PLoS ONE</source>. <year>2011</year>;<volume>6</volume>: <fpage>e19558</fpage>.</mixed-citation></ref>
+</ref-list>
+<sec>
+<title>Supplemental file</title>
+<p><bold>References for the data on microparasites in rodents</bold></p>
+</sec>
+<ref-list><title>Hantaviruses</title>
+<ref id="cit0019"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Blasdell</surname> <given-names>K</given-names></string-name>, <string-name><surname>Cosson</surname> <given-names>JF</given-names></string-name>, <string-name><surname>Chaval</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Herbreteau</surname> <given-names>V</given-names></string-name>, <string-name><surname>Douangboupha</surname> <given-names>B</given-names></string-name>, <string-name><surname>Jittapalapong</surname> <given-names>S</given-names></string-name>, <string-name><surname>Lundqvist</surname> <given-names>A</given-names></string-name>, <string-name><surname>Hugot</surname> <given-names>JP</given-names></string-name>, <string-name><surname>Morand</surname> <given-names>S</given-names></string-name>, <string-name><surname>Buchy</surname>, <given-names>P</given-names></string-name></person-group> <article-title>Rodent-borne Hantaviruses in Cambodia, Laos PDR and Thailand</article-title>. <source>EcoHealth</source> <year>2012</year> [<comment>ahead of print</comment>].</mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Elwell</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Ward</surname> <given-names>GS</given-names></string-name>, <string-name><surname>Tingpalapong</surname> <given-names>M</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Serologic evidence of Hantaan-like virus in rodents and man in Thailand</article-title>. <source>Southeast Asian J Trop Med Pub Health</source> <year>1985</year>; <volume>6</volume>:<fpage>349</fpage>&#x2013;<lpage>354</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>LeDuc</surname> <given-names>JW</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>GA</given-names></string-name>, <string-name><surname>Childs</surname> <given-names>JE</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Global survey of antibody to Hantaan-related viruses among peridomestic rodents</article-title>. <source>Bullletin of the World Health Organization</source> <year>1986</year>;<volume>64</volume>:<fpage>139</fpage>&#x2013;<lpage>144</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nitatpattana</surname> <given-names>N</given-names></string-name>, <string-name><surname>Chauvancy</surname> <given-names>G</given-names></string-name>, <string-name><surname>Dardaine</surname> <given-names>J</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Serological study of hantavirus in the rodent population of Nakhon Pathom and Nakhon Ratchasima provinces Thailand</article-title>. <source>Southeast Asian J Trop Med Pub Health</source> <year>2000a</year>; <volume>31</volume>:<fpage>277</fpage>&#x2013;<lpage>282</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nitatpattana</surname> <given-names>N</given-names></string-name>, <string-name><surname>Chauvancy</surname> <given-names>G</given-names></string-name>, <string-name><surname>Jumronsawat</surname> <given-names>K</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Preliminary study on potential circulation of arenaviruses in the rodent population of Nakhon Pathom Province, Thailand and their medical importance in an evoluating environment</article-title>. <source>Southeast Asian J Trop Med Pub Health</source> <year>2000b</year> <volume>31</volume>:<fpage>62</fpage>&#x2013;<lpage>65</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nitatpattana</surname> <given-names>N</given-names></string-name>, <string-name><surname>Henrich</surname> <given-names>T</given-names></string-name>, <string-name><surname>Palabodeewat</surname> <given-names>S</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Hantaan virus antibody prevalence in rodent populations of several provinces of north-eastern Thailand</article-title>. <source>Trop Med Int Health</source> <year>2002</year>; <volume>7</volume>:<fpage>1</fpage>&#x2013;<lpage>6</lpage></mixed-citation></ref>
+<ref id="cit0025"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pattamadilok</surname> <given-names>S</given-names></string-name>, <string-name><surname>Lee</surname> <given-names>BH</given-names></string-name> <string-name><surname>Kumperasart</surname>, <given-names>K</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Geographical distribution of hantaviruses in Thailand and potential human health significance of Thailand virus</article-title>. <source>Am J Trop Med Hyg</source> <year>2006</year>; <volume>75</volume>:<fpage>994</fpage>&#x2013;<lpage>1002</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tantivanich</surname> <given-names>S</given-names></string-name>, <string-name><surname>Ayuthaya</surname> <given-names>PI</given-names></string-name>, <string-name><surname>Usawattanakul</surname> <given-names>W</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Hantaanvirus among urban rats ` from a slum area in Bangkok</article-title>. <source>Southeast Asian J Trop Med Public Health</source> <year>1992</year>; <volume>23</volume>:<fpage>504</fpage>&#x2013;<lpage>509</lpage></mixed-citation></ref>
+</ref-list>
+<ref-list><title>Arenaviruses</title>
+<ref id="cit0028"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nitatpattana</surname> <given-names>N</given-names></string-name>, <string-name><surname>Chauvancy</surname> <given-names>G</given-names></string-name>, <string-name><surname>Jumronsawat</surname> <given-names>K</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Preliminary study on potential circulation of arenaviruses in the rodent population of Nakhon Pathom Province, Thailand and their medical importance in an evoluating environment</article-title>. <source>Southeast Asian J Trop Med Pub Health</source> <year>2000b</year> <volume>31</volume>:<fpage>62</fpage>&#x2013;<lpage>65</lpage>.</mixed-citation></ref>
+</ref-list>
+<ref-list><title>Rabies Virus</title>
+<ref id="cit0030"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brown</surname> <given-names>JL</given-names></string-name>, <string-name><surname>Tingpalapong</surname> <given-names>M</given-names></string-name>, <string-name><surname>Andrews</surname> <given-names>WK.</given-names></string-name></person-group> <article-title>Serological survey of feral rodents in Thailand for evidence of rabies virus infection</article-title> <source>J Wild Dis</source> <year>1979</year>; <volume>15</volume>:<fpage>601</fpage>&#x2013;<lpage>606</lpage>.</mixed-citation></ref>
+</ref-list>
+<ref-list><title>Hepatite E Virus</title>
+<ref id="cit0032"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Schmidt-Chanasit</surname> <given-names>J</given-names></string-name> <etal>et al.</etal></person-group> <chapter-title>Evidence for Hepatitis E Virus infection among rodents in Thailand</chapter-title>. In: <source>MEEGID VIII</source>, <year>2006</year>; <publisher-loc>Bangkok</publisher-loc></mixed-citation></ref>
+</ref-list>
+<ref-list><title>Leptospirosis</title>
+<ref id="cit0034"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bunnag</surname> <given-names>T</given-names></string-name>, <string-name><surname>Potha</surname> <given-names>U</given-names></string-name>, <string-name><surname>Thirachandra</surname> <given-names>S</given-names></string-name>, <string-name><surname>Impand</surname> <given-names>P.</given-names></string-name></person-group> <article-title>Leptospirosis in man and rodents in North and Northeast Thailand</article-title>. <source>South Asian J Trop Med Pub Health</source> <year>1983</year>; <volume>14</volume>:<fpage>481</fpage>&#x2013;<lpage>487</lpage>.</mixed-citation></ref>
+<ref id="cit0035"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Doungchawee</surname> <given-names>G</given-names></string-name>, <string-name><surname>Phulsuksombat</surname> <given-names>D</given-names></string-name>, <string-name><surname>Naigowi</surname> <given-names>P</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Survey of leptospirosis of small mammals in Thailand</article-title>. <source>Southeast Asian J Trop Med Pub Health</source> <year>2005</year>; <volume>36</volume>:<fpage>1516</fpage>&#x2013;<lpage>1522</lpage>.</mixed-citation></ref>
+<ref id="cit0036"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Imvithaya</surname> <given-names>A</given-names></string-name>, <string-name><surname>Warachit</surname> <given-names>P</given-names></string-name>, <string-name><surname>Naigowit</surname> <given-names>P</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Survey of Host Reservoir of Rodent-Borne</article-title></mixed-citation></ref>
+<ref id="cit0037"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kositanont</surname> <given-names>U</given-names></string-name>, <string-name><surname>Naigowit</surname> <given-names>P</given-names></string-name>, <string-name><surname>Imvithaya</surname> <given-names>A</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Prevalence of antibodies to <italic>Leptospira</italic> serovars in rodents and shrews trapped in low and high endemic areas in Thailand</article-title>. <source>J Med <italic>Ass</italic> Thailand</source> <year>2003</year>; <volume>86</volume>:<fpage>136</fpage>&#x2013;<lpage>142</lpage>.</mixed-citation></ref>
+<ref id="cit0038"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Phulsuksombati</surname> <given-names>D</given-names></string-name>, <string-name><surname>Sangjun</surname> <given-names>N</given-names></string-name>, <string-name><surname>Khoprasert</surname> <given-names>Y</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Leptospires in rodent, northeastern region 1999-2000</article-title>. <year>2001</year>; <volume>10</volume>:<fpage>516</fpage>&#x2013;<lpage>525</lpage>.</mixed-citation></ref>
+<ref id="cit0039"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Phulsuksombati</surname> <given-names>D</given-names></string-name>, <string-name><surname>Tangkanakul</surname> <given-names>W</given-names></string-name>, <string-name><surname>Sangjun</surname> <given-names>N</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Isolation of leptospires from rodents in Nakhonratchasima province</article-title>. <source>J Health Sc</source> <year>1999</year>; <volume>8</volume>:<fpage>360</fpage>&#x2013;<lpage>369</lpage>.</mixed-citation></ref>
+<ref id="cit0040"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wangroongsarb</surname> <given-names>P</given-names></string-name>, <string-name><surname>Petkanchanapong</surname> <given-names>W</given-names></string-name>, <string-name><surname>Yasaeng</surname> <given-names>S</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Survey of leptospirosis among rodents in epidemic areas of Thailand</article-title>. <source>J Trop Med Parasitol</source> <year>2002</year>; <volume>25</volume>:<fpage>55</fpage>&#x2013;<lpage>58</lpage>.</mixed-citation></ref>
+</ref-list>
+<ref-list><title>Bartonella spp.</title>
+<ref id="cit0042"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Castle</surname> <given-names>KT</given-names></string-name>, <string-name><surname>Kosoy</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lerdthusnee</surname> <given-names>K</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Prevalence and diversity of Bartonella in rodents of northern Thailand: a comparison with Bartonella in rodents from southern China</article-title>. <source>Am J Trop Med Hyg</source> <year>2004</year>; <volume>70</volume>: <fpage>429</fpage>&#x2013;<lpage>433</lpage>.</mixed-citation></ref>
+<ref id="cit0043"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Saisongkorh</surname> <given-names>W</given-names></string-name>, <string-name><surname>Wootta</surname> <given-names>W</given-names></string-name>, <string-name><surname>Sawanpanyalert</surname> <given-names>P</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>&#x201C;Candidatus Bartonella thailandensis&#x201D;: A new genotype of Bartonella identified from rodents</article-title>. <source>Vet Microb</source> <year>2009</year></mixed-citation></ref>
+</ref-list>
+<ref-list><title>Orientia tsutsugamushi</title>
+<ref id="cit0045"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Coleman</surname> <given-names>RE</given-names></string-name>, <string-name><surname>Taweesak</surname> <given-names>M</given-names></string-name>, <string-name><surname>Linthicum</surname> <given-names>KT</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Occurrence of Orientia tsutsugamushi in small mammals from Thailand</article-title>. <source>Am J Trop Med Hyg</source> <year>2003</year>; <volume>69</volume>:<fpage>519</fpage>&#x2013;<lpage>524</lpage>.</mixed-citation></ref>
+<ref id="cit0046"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Strickman</surname> <given-names>D</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>CD</given-names></string-name>, <string-name><surname>Kevin</surname> <given-names>D</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Pathology of Rickettsia tsutsugamushi infection in Bandicota savilei, a natural host in Thailand</article-title>. <source>Am J Trop Med Hyg</source> <year>1994</year>; <volume>51</volume>:<fpage>416</fpage>&#x2013;<lpage>423</lpage>.</mixed-citation></ref>
+</ref-list>
+<ref-list><title>Trypanosoma spp.</title>
+<ref id="cit0048"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dantrakool</surname> <given-names>A</given-names></string-name>, <string-name><surname>Somboon</surname> <given-names>P</given-names></string-name>, <string-name><surname>Hashimoto</surname> <given-names>T</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Identification of a New Type of Babesia Species in Wild Rats (Bandicota indica) in Chiang Mai Province, Thailand</article-title>. <source>J Clin Microb</source> <year>2004</year>; <volume>42</volume>:<fpage>850</fpage>&#x2013;<lpage>854</lpage>.</mixed-citation></ref>
+<ref id="cit0049"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jittapalapong</surname> <given-names>S</given-names></string-name>, <string-name><surname>Inpankaew</surname> <given-names>T</given-names></string-name>, <string-name><surname>Sarataphan</surname> <given-names>N</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Molecular detection of divergent trypanosomes among rodents of Thailand</article-title>. <source>Infection, Genetics and Evolution</source> <year>2008</year>; <volume>8</volume>:<fpage>445</fpage>&#x2013;<lpage>449</lpage></mixed-citation></ref>
+<ref id="cit0050"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Milocco</surname> <given-names>C</given-names></string-name>, <string-name><surname>Kamyingkird</surname> <given-names>K</given-names></string-name>, <string-name><surname>Desquesnes</surname> <given-names>M</given-names></string-name>, <string-name><surname>Jittapalapong</surname> <given-names>S</given-names></string-name>, <string-name><surname>Herbreteau</surname> <given-names>V</given-names></string-name>, <string-name><surname>Chaval</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Douangboupha</surname> <given-names>B</given-names></string-name>, <string-name><surname>Morand</surname> <given-names>S</given-names></string-name></person-group> <article-title>(2012) Molecular demonstration of Trypanosoma evansi and Trypanosoma lewisi DNA in wild rodents from Cambodia, Lao PDR and Thailand</article-title>. <source>Transboundary and Emerging Diseases</source> (<year>in press</year>)</mixed-citation></ref>
+</ref-list>
+<ref-list><title>Babesia spp.</title>
+<ref id="cit0052"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dantrakool</surname> <given-names>A</given-names></string-name>, <string-name><surname>Somboon</surname> <given-names>P</given-names></string-name>, <string-name><surname>Hashimoto</surname> <given-names>T</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>(2004) Identification of a New Type of Babesia Species in Wild Rats (Bandicota indica) in Chiang Mai Province</article-title>, <source>Thailand. J Clin Microb</source> <year>2004</year>; <volume>42</volume>:<fpage>850</fpage>&#x2013;<lpage>854</lpage>.</mixed-citation></ref>
+</ref-list>
+<ref-list><title>Toxoplasma gondii</title>
+<ref id="cit0054"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jittapalapong</surname> <given-names>S</given-names></string-name>, <string-name><surname>Sarataphan</surname> <given-names>N</given-names></string-name>, <string-name><surname>Maruyama</surname> <given-names>S</given-names></string-name>, <string-name><surname>Hugot</surname> <given-names>JP</given-names></string-name>, <string-name><surname>Morand</surname> <given-names>S</given-names></string-name>, <string-name><surname>Herbreteau</surname> <given-names>V</given-names></string-name></person-group> <article-title>(2011) Seroprevalence of Toxoplasma gondii infections of rodents in Thailand</article-title>. <source>Vector-Borne Zoonot Dis</source> <volume>11</volume>:<fpage>231</fpage>&#x2013;<lpage>237</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

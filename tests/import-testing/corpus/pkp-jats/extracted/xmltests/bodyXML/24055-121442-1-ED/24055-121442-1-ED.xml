@@ -1,0 +1,444 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">24055-121442-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Title</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<p><bold>Objective:</bold> Our objective was to search the scientific literature to determine the best practice approaches for treating hypertension in hemodialysis patients, a population for whom specific guidelines is not currently available. The therapeutic algorithm proposes a stepwise approach to evaluating a hemodialysis patient admitted to the hospital for hypertensive urgency, which physicians may benefit from until further research is completed.</p>
+<p><bold>Methods:</bold> The literature search was conducted using PubMed (Medline). Articles selected were limited to humans and the English language.</p>
+<p><bold>Results:</bold> We identified eight management modalities including: short-daily and nocturnal dialysis, sodium restriction, sodium profiling, anti-hypertensive medications, sympathetic denervation, bilateral nephrectomy and bioimpedance spectroscopy. Each methodology was incorporated into the algorithm to optimize patient care.</p>
+<p><bold>Discussion</bold> The algorithm presented suggests a linear approach to patient care, but treatment modalities are not necessarily mutually exclusive and additional factors, such as patient compliance and individual health status should be taken into account.</p>
+</abstract>
+<counts>
+<fig-count count="1"/>
+<table-count count="4"/>
+<ref-count count="11"/>
+<page-count count="8"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Patients with hypertension (HTN) are often asymptomatic, but the consequences, if left untreated, may be devastating. The Kidney Disease: Improving Global Outcomes (KDIGO) provides national guidelines in clinical practice for blood pressure control in the non-dialysis dependent chronic kidney disease population. However, clearly defined guidelines are not available for hypertensive patients in the hemodialysis (HD) population. For practicing physicians, the absence of a specific protocol may present challenges in managing hemodialysis patients admitted to the hospital for hypertensive urgency. Thus, the goal of the present paper was to conduct a literature search and identify specific interventions for this patient population. Although additional studies are needed to adequately draw therapeutic conclusions, the proposed algorithm serves as a summary of the recommendations presented in current literature.</p>
+<p>Whether a patient is in an early stage of kidney disease or has progressed to end-stage renal disease and is dependent on dialysis, maintaining blood pressure continues to play a critical role. A systematic review and meta-analysis of randomized controlled trials published in 2009 reported that blood pressure lowering treatment was associated with a reduced risk of cardiovascular events, all-cause mortality and cardiovascular mortality in dialysis patients.<sup><xref ref-type="bibr" rid="cit0004">4</xref></sup></p>
+<p>Hemodialysis provides better volume control in end-stage renal disease patients by achieving a patient&#x2019;s dry weight, defined as the post-dialysis body mass at which the patient neither retains excess fluid nor experiences symptoms of hypotension. Even with hemodialysis, however, nearly 50-60&#x0025; of patients continue to suffer from hypertension<sup><xref ref-type="bibr" rid="cit0005">5</xref></sup>. As such, additional strategies to reduce blood pressure should be implemented alongside the dialysis plan. The hypertension management options to achieve volume control that were investigated in this article include:</p>
+<list id="l0001" list-type="bullet">
+<list-item><p>Prolonged and/or Increased Frequency of Hemodialysis</p></list-item>
+<list-item><p>Sodium Control (Dietary &#x0026; Dialysate Sodium Prescriptions)</p></list-item>
+<list-item><p>Anti-HTN Agents</p></list-item>
+<list-item><p>Sympathetic Denervation</p></list-item>
+<list-item><p>Bilateral Nephrectomy</p></list-item>
+<list-item><p>Bioimpedance Spectroscopy</p></list-item>
+</list>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>The search for hypertension management options in the hemodialysis population was conducted using PubMed (Medline). We identified relevant literature, particularly those using the systematic review and meta-analysis methodologies. Articles included were limited to humans and the English language. The search keywords applied are shown in <xref ref-type="table" rid="t0001">table 1</xref>. If relevant systematic reviews or meta-analysis were not found, we broadened our search criteria to all other forms of literature by removing the systematic review and meta-analysis filter.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Search keywords for advanced PubMed search with systematic review, meta-analysis, or no filter specified.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"><bold>Medical Subject Headings (MeSH) Keywords</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Dialysis Solution &#x002B; Hypertension</td>
+<td align="left">Hypertension &#x002B; Hemodialysis</td>
+<td align="left">Kidney failure, chronic &#x002B; Hypertension</td>
+<td align="left">Anti-HTN medication &#x002B; hemodialysis</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>The literature selected for this project is summarized in <xref ref-type="table" rid="t0002">table 2</xref>.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Summary of literature findings.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"><bold>Intervention</bold></th>
+<th align="center"><bold>Type of Literature</bold></th>
+<th align="center"><bold>Special Notes</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left" rowspan="2">Short Daily Hemodialysis</td>
+<td align="left">1 systematic review</td>
+</tr>
+<tr>
+<td align="left">1 meta-analysis</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Nocturnal Hemodialysis</td>
+<td align="left">1 systematic review</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Sodium Restriction</td>
+<td align="left">1 combined systematic review &#x0026; meta-analysis
+</td>
+<td align="left">Article not specific to HD patients</td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Sodium Dialysate Solution</td>
+<td align="left">1 &#x201C;In Depth Review&#x201D;</td>
+</tr>
+<tr>
+<td align="left">1 Clinical Trial</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Anti-HTN Medication</td>
+<td align="left">1 combined systematic review &#x0026; meta-analysis</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left" rowspan="2">Sympathetic Denervation</td>
+<td align="left">1 systematic review</td>
+</tr>
+<tr>
+<td align="left">1 Case report (HD + HTN patient)</td>
+<td align="left" rowspan="2">SR not specific to HD patients</td>
+</tr>
+<tr>
+<td align="left">Bilateral Nephrectomy</td>
+<td align="left">1 Clinical Trial</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Bioimpedance Spectroscopy</td>
+<td align="left">1 Clinical trial</td>
+<td align="left"></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>We investigated eight interventions for managing hypertension in the hemodialysis population; seven showed benefits in patient care as measured by improvements in blood pressure control, decrease in prescribed anti-hypertensive medications or less interdialytic weight gain. The description and findings from each intervention are summarized in <xref ref-type="table" rid="t0003">table 3</xref> and additional details of each intervention follow.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3:</label>
+<caption><title>Summary of literature search results for the management of hypertension in the hemodialysis patients in intervention groups.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"><bold>Intervention</bold></th>
+<th align="center"><bold>Description of Technique</bold></th>
+<th align="center"><bold>Findings</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Short daily HD<sup><xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0010">10</xref></sup></td>
+<td align="center">
+<list id="l0002" list-type="bullet">
+<list-item><p>Performed approximately 5-7 times per week for 1.5-3 hour duration</p></list-item></list>
+</td>
+<td align="center">
+<list id="l0003" list-type="bullet">
+<list-item><p>Improvements in blood pressure control</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center">Nocturnal HD<sup><xref ref-type="bibr" rid="cit0011">11</xref></sup></td>
+<td align="center">
+<list id="l0004" list-type="bullet">
+<list-item><p>Performed approximately 6 nights a week</p></list-item></list>
+</td>
+<td align="center">
+<list id="l0005" list-type="bullet">
+<list-item><p>Discontinuation or reduction in mean number of anti-HTN drugs</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center">Sodium Restriction<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup></td>
+<td align="center">
+<list id="l0006" list-type="bullet">
+<list-item><p>Restricting dietary sodium leads to less water retention and interdialytic weight gains</p></list-item></list>
+</td>
+<td align="center">
+<list id="l0007" list-type="bullet">
+<list-item><p>Greater blood pressure drop in hypertensive patients than general population</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">
+<list id="l0008" list-type="bullet">
+<list-item><p>Daily sodium intake &#x2264; 2grams recommended</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center">Sodium Profiling<sup><xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0009">9</xref></sup></td>
+<td align="center">
+<list id="l0009" list-type="bullet">
+<list-item><p>Gradually decreasing sodium dialysate concentration to match a patient&#x2019;s individualized plasma sodium level (normal range between 135-145mEq/L)</p></list-item></list>
+</td>
+<td align="center">
+<list id="l0010" list-type="bullet">
+<list-item><p>Pre-HD sodium concentration is a safe and effective means to manage HTN in HD patients</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">
+<list id="l0011" list-type="bullet">
+<list-item><p>Modest reductions decrease blood pressure and are well-tolerated in non-hypotensive prone patients</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">
+<list id="l0012" list-type="bullet">
+<list-item><p>Decrease in interdialytic weight gain</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center">Anti-HTN Agents<sup><xref ref-type="bibr" rid="cit0004">4</xref></sup></td>
+<td align="center">
+<list id="l0013" list-type="bullet">
+<list-item><p>Many classes with different targets</p>
+<list id="l0014" list-type="bullet">
+<list-item><p>Adrenergic receptor antagonists (&#x03B1;-blockers, &#x03B2;-blockers)</p></list-item>
+<list-item><p>Calcium Channel Blockers (CCB)</p></list-item>
+<list-item><p>ACE inhibitors and ARBs</p></list-item>
+<list-item><p>Centrally acting agents</p></list-item>
+</list>
+</list-item>
+</list>
+</td>
+<td align="center">
+<list id="l0015" list-type="bullet">
+<list-item><p>Generally reduced cardiovascular morbidity and mortality</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">
+<list id="l0016" list-type="bullet">
+<list-item><p>&#x03B2;-blockers, CCBs, ACE inhibitors and ARBs are appropriate primary choices for HD patients</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">
+<list id="l0017" list-type="bullet">
+<list-item><p>&#x03B1;-blockers and central acting agents recommended as secondary choices</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">
+<list id="l0018" list-type="bullet">
+<list-item><p>Assign medication according to patient comorbidities</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center">Sympathetic Denervation<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup></td>
+<td align="center">
+<list id="l0019" list-type="bullet">
+<list-item><p>Catheter-based radiofrequency energy interrupts sympathetic nervous system in renal arteries</p></list-item></list>
+</td>
+<td align="center">
+<list id="l0020" list-type="bullet">
+<list-item><p>Patients with resistant HTN showed significant reduction in systolic and diastolic pressures with no reported worsening of kidney function post-denervation</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center">Bilateral Nephrectomy<sup><xref ref-type="bibr" rid="cit0007">7</xref></sup></td>
+<td align="center">
+<list id="l0021" list-type="bullet">
+<list-item><p>Removing kidneys reduces circulating levels of renin, angiotensin I and angiotensin II</p></list-item></list>
+</td>
+<td align="center">
+<list id="l0022" list-type="bullet">
+<list-item><p>Largely abandoned with introduction of anti-HTN medication</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center">
+<list id="l0023" list-type="bullet">
+<list-item><p>Rarely practiced due to negative outcomes</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="center">Bioimpedance Spectroscopy (BS)<sup><xref ref-type="bibr" rid="cit0006">6</xref></sup></td>
+<td align="center">
+<list id="l0024" list-type="bullet">
+<list-item><p>Recently proposed technique using fluid model to determine fluid overload</p></list-item></list>
+</td>
+<td align="center">
+<list id="l0025" list-type="bullet">
+<list-item><p>Fluid overload determination through BS resulted in decrease in post-dialysis body weight, better blood pressure levels and decreased use of anti-HTN medication</p></list-item></list>
+</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Algorithm</title>
+<p>An algorithm summarizing the findings from the literature review was proposed to serve as an initial guide to managing hemodialysis patients admitted for hypertensive urgency as specific guidelines are not currently available. Until further investigation and recommendations can be made, this approach provides a stepwise approach that may assist physicians in optimizing care from acute presentation to long-term management.</p>
+<p>In the acute setting, a hemodialysis patient with fluid overload should be given pharmacologic intervention as they are prepared for emergency dialysis. Common intravenous (IV) medications administered include labetalol and nicardipine. Once stabilized, long term management strategies should be implemented. Common home medication regimens include &#x03B2;-blockers, calcium channel blockers, ACE inhibitors &#x0026; ARBs. As some parameters are not easily defined, <xref ref-type="table" rid="t0004">Table 4</xref> presents clarification of factors presented in the algorithm that may be difficult to define in clinical practice.</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4:</label>
+<caption><title>Clarification of parameters presented in algorithm that may be difficult to assess.</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">Life style modification</td>
+<td align="center"><list id="l0026" list-type="bullet">
+<list-item><p>Salt restriction &#x0026; healthy diet</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"><list id="l0027" list-type="bullet">
+<list-item><p>Weight control (interdialytic weight gain)</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"><list id="l0028" list-type="bullet">
+<list-item><p>Exercise</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"><list id="l0029" list-type="bullet">
+<list-item><p>Monitor daily blood pressure</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="left">Response to anti-HTN medication</td>
+<td align="center"><list id="l0030" list-type="bullet">
+<list-item><p>Ensure patient receiving optimal and/or maximum recommended dose</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"><list id="l0031" list-type="bullet">
+<list-item><p>Consider changing or adding anti-HTN meds to treatment regimen</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"><list id="l0032" list-type="bullet">
+<list-item><p>Take individual patient characteristics (e.g. race, co-morbidities) into account</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="left">Compliance with medication</td>
+<td align="center"><list id="l0033" list-type="bullet">
+<list-item><p>Cost of medication</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"><list id="l0034" list-type="bullet">
+<list-item><p>Mental status</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"><list id="l0035" list-type="bullet">
+<list-item><p>Education</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="center"><list id="l0036" list-type="bullet">
+<list-item><p>Gross negligence</p></list-item></list>
+</td>
+</tr>
+<tr>
+<td align="left">Secondary hypertension</td>
+<td align="center"><list id="l0037" list-type="bullet">
+<list-item><p>Examples include: renovascular disease and hyperaldosteronism</p></list-item></list>
+</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<fig id="f0001">
+<label>Figure 1:</label>
+<caption><title>Proposed algorithm for the management of hypertension in a hemodialysis patient admitted to the hospital for hypertensive urgency.</title></caption>
+<graphic xlink:href="24055-121442-1-ED_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>The goal of the present article was to search the PubMed database and broadly address the clinical question of how to manage hypertension in hemodialysis patients, a population for whom specific guidelines are not currently available. As the underlying mechanism and pathophysiology of acute and chronic hypertension are similar, the literature findings were applied to both immediate and long-term patient care. While further research and investigation is required to optimize care, the proposed algorithm provides a stepping stone for practicing physicians faced with the clinical scenario described.</p>
+<p>Although the algorithm presented suggests a linear approach, it is important to note that multiple management modalities may benefit a single patient and treatment options are not mutually exclusive. Additionally, it is imperative to take a patient&#x2019;s individual health status, comorbidities and personal preferences into account when providing care. Perhaps the most important factor to consider after stabilizing a hemodialysis patient admitted for hypertensive urgency is adherence to the assigned treatment regimen. Explaining the significance of patient cooperation may present the most efficient and proactive method of treatment. Once established, the additional management methodologies presented in this article are beneficial in optimizing a patient&#x2019;s quality of life.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Aburto</surname>, <given-names>Nancy J.</given-names></string-name>, <etal>et al</etal></person-group>. &#x0022;<article-title>Effect of lower sodium intake on health: a systematic review and meta-analysis</article-title>.&#x0022; <source><italic>British Medical Journal</italic></source> (<year>2013</year>): <fpage>1</fpage>-<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Elshahawy</surname>, <given-names>Yasser</given-names></string-name>, <string-name><given-names>Dawlat</given-names> <surname>Sany</surname></string-name>, and <string-name><given-names>Sahar</given-names> <surname>Shawky</surname></string-name></person-group>. &#x0022;<article-title>Outcome of Individualized Dialysate Sodium Concentration for Hemodialysis Patients</article-title>.&#x0022; <source><italic>Saudi Journal of Kidney Diseases and Transplantation</italic></source> <volume>24</volume>.<issue>3</issue> (<year>2013</year>): <fpage>507</fpage>-<lpage>13</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gosain</surname>, <given-names>Priyanka</given-names></string-name>, <etal>et al</etal></person-group>. &#x0022;<article-title>Renal Sympathetic Denervation for Treatment of Resistant Hypertension: A Systematic Review</article-title>.&#x0022; <source><italic>Official Journal of the American Society of Hypertension</italic></source> <volume>15</volume>.<issue>1</issue> (<year>2013</year>): <fpage>75</fpage>-<lpage>84</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Heerspink</surname>, <given-names>Hiddo J Lambers</given-names></string-name>, <etal>et al</etal></person-group>. &#x0022;<article-title>Effect of lowering blood pressure on cardiovascular events and mortality in patients on dialysis: a systematic review and meta-analysis of randomised controlled trials</article-title>.&#x0022; <source><italic>Lancet</italic></source> <volume>373</volume> (<year>2009</year>): <fpage>1009</fpage>-<lpage>15</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="book"><person-group person-group-type="editor"><string-name><surname>Henrich</surname>, <given-names>William L.</given-names></string-name>, and <string-name><given-names>Lionel</given-names> <surname>U. Mailloux</surname></string-name></person-group>. <chapter-title>Hypertension in Hemodialysis Patients</chapter-title>. Ed. <person-group person-group-type="editor"><string-name><surname>Steve</surname> <given-names>J. Schwab</given-names></string-name> <etal>et al</etal></person-group>. <publisher-loc>Waltham, MA</publisher-loc>: <publisher-name>UpToDate</publisher-name>, <year>2013</year>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hur</surname></string-name>, <string-name><surname>Ender</surname></string-name>, <etal>et al</etal></person-group>. &#x0022;<article-title>Effect of Fluid Management Guided by Bioimpedance Spectroscopy on Cardiovascular Parameters in Hemodialysis Patients: A Randomized Controlled Trials</article-title>.&#x0022; <source><italic>American Journal of Kidney Diseases</italic></source> <volume>61</volume>.<issue>6</issue> (<year>2013</year>): <fpage>957</fpage>-<lpage>65</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Medina</surname>, <given-names>A.</given-names></string-name>, <etal>et al</etal></person-group>. &#x0022;<article-title>Changes of Blood Pressure, Renin, and Angiotensin after Bilateral Nephrectomy in Patients with Chronic Renal Failure</article-title>.&#x0022; <source><italic>British Medical Journal 4.5842</italic></source> (<year>1972</year>): <fpage>694</fpage>-<lpage>96</lpage>. Print.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pu&#x00F1;a</surname>, <given-names>Jeannete</given-names></string-name>, <etal>et al</etal></person-group>. &#x0022;<article-title>Clinical effectiveness and quality of life of conventional haemodialysis versus short daily haemodialysis: a systematic review</article-title>.&#x0022; <source><italic>Nephrology Dialysis Transplantation</italic></source> <volume>23</volume> (<year>2008</year>): <fpage>2634</fpage>-<lpage>46</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Santos</surname>, <given-names>Sergio F. F.</given-names></string-name>, and <string-name><given-names>Aldo J.</given-names> <surname>Peixoto</surname></string-name></person-group>. &#x0022;<article-title>Revisiting the Dialysate Sodium Prescription as a Tool for Better Blood Pressure and Interdialytic Weight Gain Management in Hemodialysis Patients</article-title>.&#x0022; <source><italic>American Society of Nephrology</italic></source> <volume>3</volume> (<year>2008</year>): <fpage>522</fpage>-<lpage>30</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Susantitaphong</surname>, <given-names>Paweena</given-names></string-name>, <etal>et al</etal></person-group>. &#x0022;<article-title>Effect of Frequent or Extended Hemodialysis on Cardiovascular Parameters: A Meta-analysis</article-title>.&#x0022; <source><italic>American Journal of Kidney Diseases</italic></source> <volume>59</volume>.<issue>5</issue> (<year>2012</year>): <fpage>689</fpage>-<lpage>99</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Walsh</surname>, <given-names>Michael</given-names></string-name>, <etal>et al</etal></person-group>. &#x0022;<article-title>A Systematic review of the effect of nocturnal hemodialysis on blood pressure, left ventricular hypertrophy, anemia, mineral metabolism, and health-related quality of life</article-title>.&#x0022; <source><italic>Kidney International</italic></source> <volume>67</volume> (<year>2005</year>): <fpage>1500</fpage>-<lpage>08</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

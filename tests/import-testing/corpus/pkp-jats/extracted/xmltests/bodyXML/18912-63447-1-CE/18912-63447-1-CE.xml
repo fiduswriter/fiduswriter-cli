@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">18912-63447-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Pre-excitation Syndrome: Ablating the Pathway</article-title>
+</title-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-09"><day>09</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="1"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec>
+<title/>
+<p>A 52 year-old white male suddenly developed a sensation of chest fullness followed by severe lightheadedness and a feeling as if he was about to pass out. After several minutes these symptoms were followed by several minutes of severe palpitations, after which time he felt fine.</p>
+<p>He had had palpitations for many years and at the age of 18 was told that he had Wolff-Parkinson-White-Syndrome. However, he had not been following up with doctors on a regular basis. Cardiac catheterization performed for an evaluation of chest pain at age 43 revealed no significant coronary artery disease and normal systolic function and pressures. He denied prior episodes of syncope or dizziness, but palpitations had been relatively frequent his entire life. His only medication was daily aspirin and he denied any allergies.</p>
+<p>Past medical history was otherwise unremarkable. Family history was negative for known cardiac problems. Social history was characterized by a former smoking history, which he had stopped 12 years before. He drank several beers daily and denied drug use. He was very active physically and worked as a contractor.</p>
+<p>Physical examination was normal except for an initial blood pressure of 172/91. Laboratory studies were normal except for TSH of 5.37 (normal 0.400 &#x2013; 4.0) and a positive urine screen for cannabinoids.</p>
+<p>Electrocardiogram on admission (Figure 2) revealed what appeared to be a short PR interval and a wide QRS, with slurring of the initial portion of the QRS consistent with a delta wave, indicating ventricular pre-excitation, compatible the previous diagnosis of Wolff-Parkinson-White Syndrome. The characteristics of the delta wave suggested the presence of a right posterior septal accessory pathway.</p>
+<p>Electrophysiologic testing was performed. Antegrade conduction across the accessory pathway was demonstrated and improved with isoproterenol. However, no reentrant tachycardia could be induced during the procedure, despite aggressive stimulation and isoproterenol infusion, and no retrograde conduction over the pathway could be demonstrated. Because of the possibility that he may have had an antidromic tachycardia (meaning conduction down the accessory pathway and back through the AV node), ablation of the accessory pathway was performed.</p>
+<p>The electrocardiogram following the procedure (Figure 2) reveals a normal tracing, with the delta wave no longer present and the QRS duration being normal, indicating resolution of ventricular pre-excitation due to ablation of the accessory pathway.</p>
+<p>Three months after the procedure the patient remains free of palpitations, and the tracing remains normal.</p>
+<p>This patient&#x2019;s tracings demonstrate the return to normal of the surface electrocardiogram after successful ablation of an accessory pathway. Many patients with pre-excitation may have intermittent accessory pathway conduction. Pre-excitation many occur only at lower rates and may disappear at higher rates, or may be affected by vagal influences. However, all of this patient&#x2019;s prior electrocardiograms revealed pre-excitation, and only after ablation did the delta wave disappear.</p>
+<p>Readers who are interested in the many facets of this condition are referred to the original 1930 article describing these patients,<xref ref-type="bibr" rid="cit0001"><sup>1</sup></xref> as well as the many review articles available.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>REFERENCE</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wolff</surname> <given-names>L</given-names></string-name>, <string-name><surname>Parkinson</surname> <given-names>J</given-names></string-name>, <string-name><surname>White</surname> <given-names>PD</given-names></string-name></person-group>: <article-title>Bundle-branch block with short P-R interval in healthy young people prone to paroxysmal tachycardia</article-title>; <source><italic>American Heart Journal</italic></source>; <year>1931</year>: <volume>5</volume> (<issue>6</issue>): <fpage>685</fpage>&#x2013;<lpage>704</lpage></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,174 +1,191 @@
-# @fiduswriter/cli
+# fiduswriter-cli-rs (`fidusconvert`)
 
-<p align="center"><img src="https://git.fiduswriter.org/fiduswriter/fiduswriter-cli-ts/raw/branch/main/logo.svg" alt="fidusconvert logo" width="100" height="100"></p>
+A standalone **Rust** command-line converter for [Fidus Writer](https://fiduswriter.org)
+documents (`.fidus`) and books (`.fidusbook`), **without requiring Node.js at
+runtime**. It replaces the retired TypeScript `@fiduswriter/cli`
+(`fiduswriter-cli-ts`) package; this repository keeps that package's history.
 
-Command-line tool for converting documents between
-[Fidus Writer](https://fiduswriter.org) native format (`.fidus`) and other
-document formats. Built on top of
-[@fiduswriter/document](https://git.fiduswriter.org/fiduswriter/fiduswriter-document-ts).
+## How it works
+
+Instead of reimplementing document importers/exporters, this tool embeds a
+JavaScript interpreter — **QuickJS** via [`rquickjs`](https://crates.io/crates/rquickjs) —
+directly into a single Rust binary:
+
+- At **build time**, `scripts/bundle.mjs` compiles the TypeScript sources of
+  `fiduswriter-document-ts` (`@fiduswriter/document`) together with
+  `@fiduswriter/books`, `fwtoolkit`, `citeproc-plus`, `jszip`, ProseMirror, and
+  our bridge (`js/entry.js`) into a single self-contained JavaScript bundle using
+  **esbuild**.
+- At **build time**, `build.rs` embeds that bundle plus the static assets
+  needed by HTML/EPUB export (MathLive CSS/fonts bundle, `document.css`, fallback
+  fonts, `book.css`) and the default book templates (`Classic.docx`, `Free.odt`)
+  straight into the executable.
+- At **runtime**, Rust handles argument parsing (`clap`), format detection,
+  stdin/stdout piping, ZIP inspection for `info`, file I/O, and QuickJS event-loop
+  driving (promises, timers, jobs). All actual importing/exporting is executed by
+  the same JavaScript libraries and pipeline as the former TypeScript CLI,
+  running inside embedded QuickJS.
+- Browser APIs that QuickJS lacks (`DOMParser`/`document`/`innerHTML`/CSS selector
+  matching via `linkedom`, `Blob`/`File`/`FileReader`, `TextEncoder`/`TextDecoder`,
+  `URL`, `fetch`/`Response`, `DecompressionStream`, timers, minimal `Intl`) are
+  provided by two small prepended shim layers (`js/bootstrap.js` and
+  `js/prelude.js`) backed where appropriate by native Rust functions (UTF-8,
+  gzip/deflate via `flate2`, file/HTTP reads, SVG rasterization via `resvg`).
+  ZIP DEFLATE compression/decompression also runs natively in Rust (`flate2`
+  with the `zlib-rs` backend via `js/pako-native.js`), so binary-heavy
+  HTML/EPUB/DOCX/ODT archives are built quickly without JIT.
+
+The resulting binary runs on machines with **no Node.js, no npm packages, no
+external templates/fonts, and no server**. `console` output and status messages
+are routed to **stderr** so binary or Pandoc JSON output on stdout is never
+polluted.
 
 ## Install
 
+From crates.io:
+
 ```bash
-npm install -g @fiduswriter/cli
+cargo install fiduswriter-cli-rs
 ```
 
-See [INSTALL.md](./INSTALL.md) for platform-specific packages (Debian, Arch,
-Fedora, macOS Homebrew) and building from source.
+Or download a prebuilt binary / package from the repository releases.
 
-## Update
+## Build from source
 
-If you installed the package globally with npm, update it to the latest version
-with:
+Prerequisites **for building**:
+
+- Rust toolchain (edition 2021, Rust 1.87+; tested with Rust 1.98).
+- A C compiler (`cc`, `gcc`, or `clang`) — QuickJS is compiled from bundled C
+  sources.
+- Node.js (used **only at build time** to run esbuild) and `pnpm` (or `npm`).
+- Sibling checkouts of `fiduswriter-document-ts`, `fiduswriter-books-ts`, and
+  `fwtoolkit` next to this directory (override paths with the environment
+  variables `FIDUSWRITER_DOCUMENT_TS_DIR`, `FIDUSWRITER_BOOKS_TS_DIR`,
+  `FWTOOLKIT_DIR` if they live elsewhere).
 
 ```bash
-npm install -g @fiduswriter/cli@latest
+pnpm install            # or: npm install
+cargo build --release   # automatically runs esbuild via build.rs
+```
+
+The standalone binary is written to:
+
+```
+target/release/fidusconvert
+```
+
+Copy that single file anywhere; it needs no Node.js installation:
+
+```bash
+sudo install -Dm755 target/release/fidusconvert /usr/local/bin/fidusconvert
+```
+
+Minimal packaging recipes with no Node.js runtime dependency are in
+`packaging/` (for Debian, `packaging/debian/build.sh` builds a `.deb` directly).
+
+### Building on a machine that does not have Node.js
+
+Node.js is only needed to run esbuild once. You can pre-generate the bundle on a
+machine that has Node.js and then build the Rust binary on a Node-less machine:
+
+```bash
+# On a machine with Node.js:
+pnpm install
+node scripts/bundle.mjs build/bundle
+# Produces build/bundle/bridge.js and build/bundle/assets/
+
+# On a machine with ONLY Rust (no Node.js):
+FIDUS_PREBUILT_BUNDLE=/path/to/build/bundle cargo build --release
 ```
 
 ## Usage
 
-### Convert documents
-
-The `convert` command is the default and handles all format conversions:
+Usage is the same as the former TypeScript CLI:
 
 ```bash
-# .fidus → DOCX
+# Convert a Fidus document (.fidus → DOCX)
 fidusconvert document.fidus output.docx
 
-# DOCX → .fidus
-fidusconvert input.docx output.fidus
-
-# DOCX → LaTeX (explicit format flags)
+# Convert with explicit formats
 fidusconvert --from docx --to latex input.docx output.latex.zip
 
-# .fidus → HTML with a custom citation style
+# Citation style, custom templates, JATS type, math, tracked changes
 fidusconvert -s chicago-author-date document.fidus output.html.zip
-
-# .fidus → DOCX with a custom template
 fidusconvert --docx-template my-template.docx document.fidus output.docx
-
-# .fidus → JATS with book-part-wrapper type
 fidusconvert --jats-type book-part-wrapper document.fidus output.jats.zip
+fidusconvert --math-output svg document.fidus output.html.zip
+fidusconvert --tracked-changes include document.fidus output.docx
+
+# Inspect a .fidus archive
+fidusconvert info document.fidus
+
+# Convert books (.fidusbook → docx/odt/latex/html/epub/jats/fidusbook)
+fidusconvert book book.fidusbook output.docx
+fidusconvert book book.fidusbook output.html.zip
 ```
 
 ### Pipe through stdin/stdout
 
-Use `-` as the input or output path to read from stdin or write to stdout.
-When `-` is used, the format must be given explicitly with `--from` or `--to`.
+Use `-` as the input or output path (pass `--from` and/or `--to` explicitly):
 
 ```bash
 # Markdown → Pandoc JSON → Fidus Writer
 pandoc -f markdown -t json input.md | fidusconvert --from pandoc --to fidus - output.fidus
 
-# Fidus Writer → raw Pandoc JSON → Markdown
+# Fidus Writer → raw Pandoc JSON on stdout
 fidusconvert --from fidus --to pandoc input.fidus - | pandoc -f json -t markdown
 
-# .fidus → DOCX on stdout (binary, redirect to a file)
+# .fidus → DOCX on stdout
 fidusconvert --from fidus --to docx input.fidus - > output.docx
 ```
 
-Status messages are written to stderr so they do not mix with piped output.
-
-When exporting to `--to pandoc -`, the raw Pandoc JSON document is emitted on
-stdout (not the usual `.pandoc.json.zip` archive). For all other formats the
-binary archive is written directly to stdout.
-
-### Inspect a .fidus file
-
-```bash
-fidusconvert info document.fidus
-```
-
-This prints the file's MIME type, format version, document title, language,
-paper size, citation style, image and bibliography counts, and a listing of
-all files inside the `.fidus` archive.
-
-### Options
-
-| Option | Description |
-|--------|-------------|
-| `--from <format>` | Input format (auto-detected from extension if omitted) |
-| `--to <format>` | Output format (auto-detected from extension if omitted) |
-| `-s, --style <style>` | Citation style: `apa`, `chicago-author-date`, `ieee`, etc. (default: `apa`) |
-| `--docx-template <path>` | Custom DOCX template file |
-| `--odt-template <path>` | Custom ODT template file |
-| `--jats-type <type>` | JATS type: `article`, `book-part-wrapper`, `book` (default: `article`) |
-| `--math-output <mathml\|svg>` | Math output for HTML/EPUB export: `mathml` (default) or `svg` |
-| `--tracked-changes <resolve\|include>` | Tracked changes for HTML/EPUB/DOCX/ODT export: `resolve` (accept all, default) or `include` them. Formats that cannot represent tracked changes (LaTeX, JATS, Pandoc) always resolve them. |
+Status and log messages always go to stderr, keeping stdout clean for piping.
 
 ## Supported formats
+
+Documents (`convert` or default action):
 
 | Format | Read | Write | Extension |
 |--------|:----:|:-----:|-----------|
 | Fidus Writer | yes | yes | `.fidus` |
 | DOCX | yes | yes | `.docx` |
 | ODT | yes | yes | `.odt` |
-| LaTeX | | yes | `.latex.zip` |
-| HTML | | yes | `.html.zip` |
+| LaTeX | | yes | `.latex.zip` / `.tex` |
+| HTML | yes (`.html` / `.html.zip`) | yes | `.html.zip` / `.html` |
 | EPUB | | yes | `.epub` |
 | JATS | | yes | `.jats.zip` |
 | Pandoc JSON | yes | yes | `.json` / `.pandoc.json.zip` |
+| TEI | | yes | `.tei.xml.zip` |
+| Markdown | | yes | `.md.zip` |
+| Typst | | yes | `.typ.zip` |
 
-## Dependencies
+Books (`book` subcommand): reads `.fidusbook`; writes `.fidusbook`, DOCX, ODT,
+LaTeX (`.latex.zip`), HTML (`.html.zip`), EPUB, and BITS/JATS (`.jats.zip`).
 
-- [@fiduswriter/document](https://git.fiduswriter.org/fiduswriter/fiduswriter-document-ts) — document schema, importers and exporters
-- [fwtoolkit](https://git.fiduswriter.org/fiduswriter/fwtoolkit) — shared utilities
+## Testing
 
-## Development
-
-```bash
-npm install
-npm run build
-```
-
-### Tests
-
-The full test suite uses [Pandoc](https://pandoc.org) to generate DOCX, ODT and
-Pandoc-JSON fixtures from Markdown sources and to cross-check exported files.
-Make sure Pandoc is installed before running the tests:
+The real-world corpus binaries in `tests/import-testing/corpus/` are tracked
+with **Git LFS**. Install Git LFS and run `git lfs pull` to fetch them locally.
 
 ```bash
-# Debian/Ubuntu
-sudo apt-get install pandoc
-
-# macOS
-brew install pandoc
+pnpm test                    # cargo tests + Node CLI tests + corpus smoke tests
+pnpm run test:all            # also runs the full import + export corpus suite
 ```
 
-Run all tests:
-
-```bash
-npm test
-```
-
-If Pandoc is unavailable, the core CLI tests in `test/convert.test.ts` can be
-run directly:
-
-```bash
-npx tsx test/convert.test.ts
-```
-
-The test suite covers:
-
-- All supported export formats from `.fidus` files.
-- Import of DOCX, ODT and Pandoc JSON files into `.fidus`.
-- A full conversion matrix (Markdown → DOCX/ODT/JSON → `.fidus` → every output
-  format) with content checks.
-- Pre-existing DOCX and ODT fixtures, including files with tracked changes,
-  comments, footnotes and citation-manager fields.
-- Synthetic DOCX files built from citation-manager `word/document.xml`
-  fragments (Zotero, Mendeley, EndNote and Word-native bibliographies), with
-  Word-native sources bundled as `customXml/item1.xml`.
-- Synthetic ODT files built from citation-manager `content.xml` fragments
-  (Zotero reference marks and LibreOffice native bibliography marks).
+- `tests/cli_test.rs`: Rust integration tests run the compiled `fidusconvert`
+  binary (including with an empty `PATH` to prove no Node.js or external tools
+  are needed) across document and book conversions, importers, piping, `info`,
+  citation styles, tracked changes, math output, and error handling.
+- `tests/node/`: the complete CLI test suite ported from the former TypeScript
+  implementation (`tests/node/*.test.ts`, run with `tsx --test`; requires
+  Pandoc). The helper runs the Rust binary directly instead of the old Node CLI.
+- `tests/import-testing/`: the real-world manuscript corpus harness. Its workers
+  invoke `fidusconvert` for imports and ODT/DOCX exports and validate outputs with
+  Pandoc. `node tests/import-testing/scripts/run-tests.mjs` runs a fast smoke suite;
+  `--full` runs the full 1388-file import + export suite. Corpus sources and
+  attribution (including the PKP announcement link and IYPT copyright-status
+  notice) are documented in `tests/import-testing/corpus/README.md`.
 
 ## License
 
-AGPL-3.0-or-later
-
-## Trademark
-
-"Fidus Writer" is a registered EU trademark of Lund Info AB. This
-repository's license covers the code, not the name and logo — see
-[TRADEMARK.md](TRADEMARK.md) and the
-[Fidus Writer trademark policy](https://www.fiduswriter.org/trademark/).
+AGPL-3.0-or-later. "Fidus Writer" is a registered trademark of Lund Info AB.

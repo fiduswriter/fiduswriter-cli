@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">23114-121817-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>iSonar: An Obstacle Warning Device for The Blind</article-title>
+</title-group>
+<contrib-group><contrib contrib-type="author">
+<name><surname>Vorapatratorn</surname>
+<given-names initials="S.">Surapol</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Nambunmee</surname>
+<given-names initials="K.">Kowit</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><label>1</label>School of Information Technology, Mae Fah Luang University, Chiang Rai, Thailand</aff>
+<aff id="aff0002"><label>2</label>School of Health Science, Mae Fah Luang University, Chiang Rai, Thailand</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Corresponding author:</bold> Surapol Vorapatratorn, School of Information Technology, Mae Fah Luang University, Chiang Rai, Thailand, 57100, Tel. +6653916763 Fax. +6653916761, E-mail: <email>surapol.vor@mfu.ac.th</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-27"><day>27</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<p>Existing electronic travel aids have not been widely used by the blind communities in worldwide due to their low performance, unattractive appearance, impracticality, and high cost. This paper proposes iSonar &#x2013; a miniaturized, high performance, and low cost obstacle warning device for the blind. It was designed in accordance with the specific requirements of Thailand&#x0029;s visually impaired and the blind subjects. To avoid collision, ultrasonic transducer is used to detect obstacles by providing tactile feedback in different vibration frequencies at head and upper body levels; the coverage area is 130 centimeters in length and 80 centimeters in width. Our experiments aim to compare performance between a blind person&#x0029;s standard cane with and without our device. iSonar have been tested by the blind volunteers with simulated obstacles in testing fields. Fifteen volunteers from the Thailand association of the blind, nine males and six females, whose ages ranged between 20 and 50 years old, were enrolled. Information and instructions on how to use iSonar were provided to users prior to the testing commencing. This information included device limitations, coverage area, and tactile feedback. Experimental results showed that iSonar reduced the average collision rates from 33.33 percent to 6.67 percent. In addition, iSonar has received an average satisfactory score on a Likert scale of 4.13 from the blind subjects, which can be interpreted as good-excellent level.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords</title>
+<kwd>Blind</kwd>
+<kwd>Ultrasonic transducer</kwd>
+<kwd>Blind</kwd>
+<kwd>Ultrasonic transducer</kwd>
+</kwd-group>
+<counts>
+<fig-count count="5"/>
+<table-count count="2"/>
+<ref-count count="18"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>There are 285 million visually impaired people worldwide, 39 million of which are blind and 246 million have low vision (<xref ref-type="bibr" rid="cit0001">1</xref>). Long canes and guide dogs are famous mobility tools for them. Unfortunately, these cannot protect their head and upper body from collisions, such as with street signs, bus poles, open windows, tree branches, and fences, especially in urban environments. Therefore, various detecting technologies including the Global Positioning System (GPS), lasers, cameras, and ultrasonic waves are used in research and commercial products to solve the aforementioned problems.</p>
+<p>There have been some approaches that make use of GPS to localize and navigate the blind in urban environments. The GPS-based Navigation Systems (<xref ref-type="bibr" rid="cit0002">2</xref>) are a commercial product that utilizes satellite signals to locate a user in an approximately 20-meter range. This device is not suitable for indoor environments as high signal loss rates and low accuracy may present dangerous situations for the blind. The map-based priors for localization approach (<xref ref-type="bibr" rid="cit0003">3</xref>), generates signals from fixed location GPS receivers, and a mobile receiver is used to correct the device position. However, this GPS service is not available in all areas and cannot provide information about the obstacles in front of the blind.</p>
+<p>A tool for range sensing and environment discovery (<xref ref-type="bibr" rid="cit0004">4</xref>), laser technique improves safety (<xref ref-type="bibr" rid="cit0005">5</xref>), and laser cane have used the laser distance measurement techniques (<xref ref-type="bibr" rid="cit0006">6</xref>). This detection has a limited coverage, which is hazardous by the point of blind spots. The Obstacle Detection and Warning System by Acoustic Feedback approach (<xref ref-type="bibr" rid="cit0007">7</xref>) presents a stereo camera vision system to detect potential obstacles in 3D indoor and outdoor scenarios. In particular, it uses a stereo audio feedback with different frequencies to represent the presence of obstacles. Despite to the reported performance, this device is needed to be improved such that the main components fit into a smaller device.</p>
+<p>Ultrasonic detection devices can be classified into two types: an audio feedback and a tactile feedback. Examples of ultrasonic audio feedback devices are Echolocation (<xref ref-type="bibr" rid="cit0008">8</xref>), Navbelt (<xref ref-type="bibr" rid="cit0009">9</xref>), and FIU (<xref ref-type="bibr" rid="cit0010">10</xref>). The disadvantage of these audio feedback devices is that the blind cannot access auditory sense in urban scenarios. Regarding the tactile feedback approach; Guidecane (<xref ref-type="bibr" rid="cit0011">11</xref>) has a limited detection on the ground and sideways obstacles only. Specific to the CyARM (<xref ref-type="bibr" rid="cit0012">12</xref>), the disadvantages of this device are that a user needs to hold it to scan the environment all the time and the device weight is too heavy. As for the Tactile Handle (<xref ref-type="bibr" rid="cit0013">13</xref>), (<xref ref-type="bibr" rid="cit0014">14</xref>), this device uses four ultrasonic sensors to detect obstacles to the front, left, right, and bottom of the blind person&#x0029;s hand. The 4x4 tactile arrays represent different obstacle positions. To ensure its effectiveness, the results show that excessive user training is necessary.</p>
+<p>In addition to this research-led devices, some commercial products have been made available, but with high costs. Miniguide (<xref ref-type="bibr" rid="cit0015">15</xref>) is a small device that represents the feedback via a small vibrating motor or earphone socket, the device is priced at approximately 330 dollars. K-Sonar Cane (<xref ref-type="bibr" rid="cit0016">16</xref>) is a device that is attached to a blind person&#x0029;s white cane; its price is approximately 700 dollars. The LaserCane (<xref ref-type="bibr" rid="cit0017">17</xref>) uses three laser sensors to detect obstacles for head-height, straight-ahead and drop-off levels. This device has a high price of 3,000 dollars.</p>
+<p>Having encountered limitations of previous developments, this article presents iSonar &#x2013; an obstacle warning device for avoiding head and upper body collision. Its approach is based on an ultrasonic pulse transmitter. By using the tactile feedback, it represents the collision distance and does not block the user&#x0029;s auditory sense. Key features of iSonar include high performance, low cost, miniaturized hardware, rechargeable, and easy to wear.</p>
+</sec>
+<sec id="s0002">
+<title>METHOD</title>
+<sec id="s0002-0001">
+<title>Specification Requirements</title>
+<p>In this research, user requirements are gathered directly from the Thailand Association of the Blind. Key requirement factors include delay, portability, user friendliness, and low cost. Specifically, the device must be responsive to obstacles. A typical walking speed of the blind is approximately 1 meter per second and they require 1.5 seconds reaction time. The maximum distance for detection should not be more than 1.5 meters for avoiding a collision. Portability is another essential factor. It is unpleasant for blind people hold a device all the time. The device should be designed to be worn or hung on parts of the body offering possibilities to use iSonar with a long cane or other types of mobility devices. However, it should be a light and small device with an ergonomic shape so that the blind user can carry it for a long time. The third key requirement is that the user prefers a friendly device. The device should be easy to learn and use, and last for at least one week per charge. The last key requirement is that the cost must be reasonably low.</p>
+</sec>
+<sec id="s0002-0002">
+<title>Description of the Approach</title>
+<p>Our approach is divided into three main parts. The first part is the obstacle detector that uses an ultrasonic transducer to detect objects in front of a user. And for the second part that is the main control unit with embedded software design, a microcontroller is utilized to calculate obstacle distance, control motor vibration and check battery status. The last part is the device implementation that presents our hardware design, the main components and device specifications.</p>
+<sec>
+<title>Obstacle Detector</title>
+<p>The reflection of sound waves with an ultrasonic transducer is used in our obstacle detection technique. The ultrasonic transducer transmitter releases a burst of ultrasonic sound waves towards the air and receives a corresponding echo (18). The echo amplitude also depends on the reflecting material surface and the sound absorption. The distance between the transducer and the object can be calculated by the reflection echo time and the speed of sound in the air, as shown in the equations (1) and (2) as:</p>
+<disp-formula><mml:math id="um0001">
+<mml:mrow>
+<mml:msub>
+<mml:mi>V</mml:mi>
+<mml:mrow>
+<mml:mi>sound</mml:mi></mml:mrow>
+</mml:msub>
+<mml:mrow><mml:mo>(</mml:mo>
+<mml:mrow>
+<mml:mi>m</mml:mi><mml:mo>/</mml:mo><mml:mi>s</mml:mi></mml:mrow>
+<mml:mo>)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:mn>331.3</mml:mn><mml:mo>+</mml:mo><mml:mrow><mml:mo>(</mml:mo>
+<mml:mrow>
+<mml:mn>0.606</mml:mn><mml:mo>&#x00A0;&#x00D7;</mml:mo><mml:mi>T</mml:mi><mml:mrow><mml:mo>(</mml:mo>
+<mml:mrow>
+<mml:mo>&#x00B0;</mml:mo><mml:mi>c</mml:mi></mml:mrow>
+<mml:mo>)</mml:mo></mml:mrow></mml:mrow>
+<mml:mo>)</mml:mo></mml:mrow></mml:mrow>
+</mml:math>
+</disp-formula>
+<p>Where <italic>V<sub>sound</sub></italic> is the speed of sound in meters per second, <italic>T(&#x00B0;c)</italic> is the temperature in the air in degrees Celsius. Therefore, every 1&#x00B0;c change of temperature is about equal to 60 cm/s change of the speed of sound.</p>
+<disp-formula><mml:math id="um0002">
+<mml:mrow>
+<mml:mi>D</mml:mi><mml:mrow><mml:mo>(</mml:mo>
+<mml:mi>m</mml:mi>
+<mml:mo>)</mml:mo></mml:mrow><mml:mo>=&#x00A0;</mml:mo><mml:mfrac>
+<mml:mrow>
+<mml:msub>
+<mml:mi>V</mml:mi>
+<mml:mrow>
+<mml:mi>sound</mml:mi></mml:mrow>
+</mml:msub>
+<mml:mrow><mml:mo>(</mml:mo>
+<mml:mrow>
+<mml:mi>m</mml:mi><mml:mo>/</mml:mo><mml:mi>s</mml:mi></mml:mrow>
+<mml:mo>)</mml:mo></mml:mrow><mml:mo>&#x00A0;&#x00D7;&#x00A0;</mml:mo><mml:mi>t</mml:mi><mml:mrow><mml:mo>(</mml:mo>
+<mml:mi>s</mml:mi>
+<mml:mo>)</mml:mo></mml:mrow></mml:mrow>
+<mml:mn>2</mml:mn>
+</mml:mfrac>
+</mml:mrow>
+</mml:math>
+</disp-formula>
+<p>Provided that <italic>D(m)</italic> is the distance between ultrasonic transducer surface and the obstacle in meters, <italic>t(s)</italic> is the time taken for the ultrasonic burst to travel the distance from the transmitter to the object and back to the receiver in the second unit. Assuming that the speed of sound in air is 345 m/s at room temperature, the time taken for the reflection sound wave is 8.7 milliseconds, since the distance between the device surface and the obstacle is 150 centimeters. The distance measurement diagram is shown in <xref ref-type="fig" rid="f0001">Figure 1</xref>.</p>
+<fig id="f0001"><label>Figure 1</label><caption><title>the obstacle detection with ultrasonic pulse.</title></caption>
+<graphic xlink:href="23114-121817-1-ED_F0001.jpg"/>
+</fig>
+<p>Our device uses the 40T/R-12B ceramic ultrasonic transducers to transmit and receive specific ultrasonic sound pulses. The 12-cycle burst in 40 kHz square wave signal is generated by the microcontroller&#x0029;s pulse-width modulation every 300 milliseconds. The echo burst received by the 40 kHz ultrasonic transducer is amplified by the operational amplifier in 1000x-gain, the received signal from oscilloscope is shown in <xref ref-type="fig" rid="f0002">Figure 2</xref> (left). The first burst signal on the receiver trace represents the direct signal received from the transmitter. The next burst represents the echo reflected by the object or obstacles. The time interval between the first and second burst is measured by the microcontroller. This width represents the time taken for the reflection sound wave. It is used to calculate the distance from the device surface with the obstacles. The iSonar coverage area is 130 centimeters in length and 80 centimeters in width, as shown in <xref ref-type="fig" rid="f0002">Figure 2</xref>(right).</p>
+<fig id="f0002"><label>Figure 2</label><caption><title>The ultrasonic echo pulse (left), the iSonar coverage area (right).</title></caption>
+<graphic xlink:href="23114-121817-1-ED_F0002.jpg"/>
+</fig>
+</sec>
+<sec>
+<title>Embedded Software Design</title>
+<p>iSonar uses a PIC16F684 Microchip&#x00A9; Flash-based 8 bits CMOS microcontroller to control the main function. <xref ref-type="fig" rid="f0003">Figure 3</xref> presents a software flowchart of the overall function. In the first step, the 40 kHz Pulse-Width Modulated (PWM) signal is generated to an ultrasonic transmitter. A comparator module is used to store a reflection time from the ultrasonic receiver. Then, the obstacle&#x0029;s distance is calculated from the time. If the object distance is less than 130 cm, the motor is started and generates vibration. The vibration frequency will increase as the obstacle distance decreases. The device&#x0029;s battery voltage is monitored by the microcontroller&#x0029;s Analog-to-Digital Converter (ADC) Module. If the voltage reaches a lower level or less than 3.4 volts, an alerting sound from the device&#x0029;s speaker will warn the user to recharge the battery. For security reasons, the device will shut itself down when the voltage reaches critical level or less than 3.0 volts.</p>
+<fig id="f0003"><label>Figure 3</label><caption><title>The embedded software overview flowchart.</title></caption>
+<graphic xlink:href="23114-121817-1-ED_F0003.jpg"/></fig>
+</sec>
+<sec>
+<title>Hardware Implementation</title>
+<p>The main components of iSonar are presented in <xref ref-type="fig" rid="f0004">Figure 4</xref> (left), including seven parts. A microcontroller is used for processing and controlling the collision warning. The 40 kHz ultrasonic ceramic transducer consists of a transmitter and a receiver which are used to detect obstacles in front of the user. A Tactile feedback with a 3 volt 80 mA 12,500 RPM vibration motor is used to generate warning signal. An electronic magnetic speaker informs the device status and battery information to the blind user with a beeping sound. An In Circuit Serial Programming (ICSP) port is a serial interface used by the PIC microcontroller to download a program into the microcontroller&#x0029;s program memory. Users can charge the device via 3.7 volt 1,150 mAh rechargeable Li-PO battery with a 5 volt DC switching adaptor via a DC-Plug charger at the bottom of the device. The device power consumption is about 75 mW when used with a Li-PO battery 1,150 mAh at 3.7 volts. An average battery life is over 24 hours of continuous use, and 48 hours of standby. The dimensions of the device are 50 x 40 x 25 mm with a weight of 65 grams. Our device can be mounted at the user&#x0029;s chest level with a neck strap, as shown in <xref ref-type="fig" rid="f0004">Figure 4</xref>(right).</p>
+<fig id="f0004"><label>Figure 4</label><caption><title>The device&#x0029;s main component (left), iSonar&#x0029;s outside with a neck strap (right).</title></caption>
+<graphic xlink:href="23114-121817-1-ED_F0004.jpg"/></fig>
+<fig id="f0005"><label>Figure 5</label><caption><title>A blind person with the device attached to their body (left), Blind volunteers in the simulated test field (right).</title></caption>
+<graphic xlink:href="23114-121817-1-ED_F0005.jpg"/></fig>
+</sec>
+</sec>
+</sec>
+<sec id="s0003">
+<title>RESULTS</title>
+<sec id="s0003-0001">
+<title>Testing and Evaluation</title>
+<p>Our experiments aim to compare performance between a blind person&#x0029;s standard cane with and without our device. Fifteen blind volunteers, nine males and six females, whose ages ranged between 20 and 50 years old from the Thailand Association of the Blind, were enrolled. Information and instructions on how to use iSonar were provided to users prior to the testing commencing. This information included device limitations, coverage area, and tactile feedback. Time was also given to testers to familiarize themselves with the iSonar device.</p>
+<p>A test field with obstacles was created that simulated the type of urban environment that blind people typically face. The straight walking test field, which was twelve meters long and two meters wide, contained five obstacles which were not harmful to our subjects. These obstacles were posted at five different levels; head height, chest height, above the waist, below the waist and whole body level. Their positions were changed randomly in each round of test.</p>
+<p>Two experiments were carried out for each tester. In the first experiment, the user used only the standard cane to reach their destination. In the second experiment, an iSonar was attached to the users along with the use of the cane. Collision rates and total travel times were recorded.</p>
+<p>After the experiments were completed, the testers were interviewed for the usage satisfaction of iSonar. The data were collected using a standard Likert-scale in 5 levels (1 = poor, 2 = fair, 3 = average, 4 = good, 5 = excellent). The evaluation factors included distance detection ability, tactile feedback, usage friendliness, accuracy, shape and size, and cost.</p>
+<sec>
+<title>Results and Discussion</title>
+<p>The results of the comparison performance between a blind person&#x0029;s standard cane with and without our device from the simulated testing field are shown in <xref ref-type="table" rid="t0001">Table 1</xref>. The collision percentage was calculated from the number of collisions that the blind volunteers hit the simulated obstacles, divided by the number of testers.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label><caption><title>The collision percentage and total travel time</title></caption>
+<table>
+<thead>
+<tr><th align="left">32Obstacle Level</th>
+<th colspan="2" align="center">Collision Percentage (%)(n=15)</th>
+<th align="center">Difference</th>
+</tr>
+<tr>
+<th align="left"></th>
+<th align="center">Only blind person&#x0029;s standard cane</th>
+<th align="center">Blind person&#x0029;s standard cane with iSonar</th>
+<th align="center"></th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left">Overhead</td>
+<td align="char" char=".">73.33</td>
+<td align="char" char=".">13.33</td>
+<td align="char" char=".">+ 60.00</td>
+</tr>
+<tr><td align="left">Chest</td>
+<td align="char" char=".">26.67</td>
+<td align="char" char=".">0.00</td>
+<td align="char" char=".">+ 26.67</td>
+</tr>
+<tr><td align="left">Above Waist</td>
+<td align="char" char=".">33.33</td>
+<td align="char" char=".">6.67</td>
+<td align="char" char=".">+ 20.00</td>
+</tr>
+<tr><td align="left">Below Waist</td>
+<td align="char" char=".">13.33</td>
+<td align="char" char=".">13.33</td>
+<td align="char" char=".">0.00</td>
+</tr>
+<tr><td align="left">Whole Body</td>
+<td align="char" char=".">20.00</td>
+<td align="char" char=".">0.00</td>
+<td align="char" char=".">+ 20.00</td>
+</tr>
+<tr><td align="left"><bold>Total</bold></td>
+<td align="char" char="."><bold>33.33</bold></td>
+<td align="char" char="."><bold>6.67</bold></td>
+<td align="char" char="."><bold>+ 26.66</bold></td>
+</tr>
+<tr><td align="left"><bold>The Average of Total Travel Time</bold></td>
+<td align="char" char="."><bold>1:21.57</bold></td>
+<td align="char" char="."><bold>0:57.27</bold></td>
+<td align="char" char="."><bold>+ 0:24.30</bold></td>
+</tr></tbody></table>
+</table-wrap>
+<p>Experimental results showed that when the volunteers used only their standard canes, collisions occurred mostly at the overhead level, and only a few times at the lower waist level. This was due to the fact that the blind person&#x0029;s cane cannot detect obstacles above waist level. When iSonar was equipped, the collision rate at the upper waist level reduced dramatically. Specifically, the average total collision rate was reduced from 33.33 percent to 6.67 percent. Experimental results also showed that the average travel time of testers with and without the device were similar. This is because when the tester was warned by iSonar, they had to stop and take a moment to resume walking and avoid the obstacles.</p>
+<p>The satisfaction of iSonar performance was evaluated by interviewing the testers. The satisfaction result was 4.13, which can be interpreted as good-excellent, as shown in <xref ref-type="table" rid="t0002">Table 2</xref>. The item testers were most with was the shape and size with an average Likert-scale score of 4.67. There were 2 items with average Liker-scale scores of less than 4, which were tactile feedback and distance detection. Testers preferred a greater density of response and longer distance of obstacle detection. For its future development, this device should be tested under greater varieties of temperatures and humidity to assure accuracy.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label><caption><title>The iSonar performance satisfaction score</title></caption>
+<table>
+<thead>
+<tr><th align="left">Evaluation items</th>
+<th align="center">Average Likert scale (Total = 5)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left">Distance Detection</td>
+<td align="char" char=".">3.87</td>
+</tr>
+<tr><td align="left">Tactile Feedback</td>
+<td align="char" char=".">3.53</td>
+</tr>
+<tr><td align="left">Convenience</td>
+<td align="char" char=".">4.13</td>
+</tr>
+<tr><td align="left">Accuracy</td>
+<td align="char" char=".">4.33</td>
+</tr>
+<tr><td align="left">Shape and Size</td>
+<td align="char" char=".">4.67</td>
+</tr>
+<tr><td align="left">Product Cost</td>
+<td align="char" char=".">4.27</td>
+</tr>
+<tr><td align="left"><bold>Total</bold></td>
+<td align="char" char="."><bold>4.13</bold></td>
+</tr></tbody></table>
+</table-wrap>
+</sec>
+</sec>
+</sec>
+<sec id="s0004">
+<title>CONCLUSIONS</title>
+<p>iSonar is an obstacle warning device for the blind and acts as an electronic travel aid. It was designed from the specific requirements of visually impaired and blind subjects. The device is able to decrease blind people&#x0029;s obstacle collision rates above waist to head height levels from 33.33 to 6.67 percent. In addition, the device has received an average satisfactory score of 4.13. iSonar is a new assistive technology for serving the blind when travelling which should be further developed.</p>
+<p>In addition, improvement on the device&#x0029;s coverage limitation should be done through some design modifications to reduce the collision rate, especially with waist-level obstacles. However, when testing on safety and usefulness of the device, long-term testing needs to be conducted to examine possible side effects when the device is in use for a long period of time. Also, several experiments must be designed and carried out in order to measure and compare the efficiency of iSonar with other existing electronic assistive devices for the blind.</p></sec>
+</body>
+<back>
+<ref-list id="references"><title>REFERENCES</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="other"><collab>Visual impairment and blindness: World Health Organization (WHO) Fact Sheet</collab>. <comment>(2013, Jan 10). [Online]. Available</comment>: <ext-link ext-link-type="uri" xlink:href="http://http:\\www.who.int/mediacentre/factsheets/fs282/en/">http://www.who.int/mediacentre/factsheets/fs282/en/</ext-link></mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Loomis</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Golledge</surname>, <given-names>R.G.</given-names></string-name>, <string-name><surname>Klatzky</surname>, <given-names>R.L</given-names></string-name></person-group>. <article-title>GPS-Based Navigation Systems for the Visually Impaired</article-title>. In <chapter-title>Fundamentals of Wearable Computers and Augmented Reality</chapter-title>, <publisher-name>Associates Publishers</publisher-name>: <publisher-loc>Mahwah, NJ, USA</publisher-loc>, <year>2001</year>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="conf-proc"><person-group person-group-type="author"><string-name><surname>Oh</surname>, <given-names>S.M.</given-names></string-name>, <string-name><surname>Tariq</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Walker</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>Dellaert</surname>, <given-names>F</given-names></string-name></person-group>. <article-title>Map-Based Priors for Localization</article-title>. In <conf-name>Proceedings of the IEEE/RSJ International Conference on Intelligent Robots and Systems</conf-name>, <publisher-name>Sendai</publisher-name>, <publisher-loc>Japan</publisher-loc>, <month>28 September&#x2013;2 October</month> <year>2004</year>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="conf-proc"><person-group person-group-type="author"><string-name><surname>Yuan</surname>, <given-names>D.</given-names></string-name>, and <string-name><surname>Manduchi</surname>, <given-names>R</given-names></string-name></person-group>. <article-title>A tool for range sensing and environment discovery for the blind</article-title>. In <conf-name>Proc. 2004 Conf. Comput. Vis. Pattern Recogn.Workshop</conf-name>, <publisher-loc>Washington, DC</publisher-loc>, <month>Jun. 27&#x2013;Jul. 02</month>, vol. <volume>3</volume>, pp. <fpage>39</fpage>&#x2013;<lpage>39</lpage>. </mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Ritz</surname>, <given-names>M.</given-names></string-name>, and <string-name><surname>Koenig</surname>, <given-names>L</given-names></string-name></person-group>. <article-title>Laser technique improves safety for the blind</article-title>. In <chapter-title>International Newsletter on Micro&#x2013;Nano Integration</chapter-title>, vol. <volume>5</volume>, pp. <fpage>39</fpage>&#x2013;<lpage>40</lpage>, <month>October</month> <year>2005</year>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="conf-proc"><person-group person-group-type="author"><string-name><surname>Benjamin</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Ali</surname>, <given-names>N.</given-names></string-name>, and <string-name><surname>Schepsis</surname>, <given-names>A</given-names></string-name></person-group>. <article-title>A laser cane for the blind</article-title>. In <conf-name>Proc. San Diego Biomedical Symposium</conf-name>, vol. <volume>12</volume>, pp. <fpage>53</fpage>&#x2013;<lpage>7</lpage>, <year>1973</year>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rodr&#x00CD;guez</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Yebes</surname>, <given-names>J.J.</given-names></string-name>, <string-name><surname>Alcantarilla</surname>, <given-names>P.F.</given-names></string-name>, <string-name><surname>Bergasa</surname>, <given-names>L.M.</given-names></string-name>, <string-name><surname>Almaz&#x00C1;n</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Cela</surname>, <given-names>A</given-names></string-name></person-group>. <article-title>Assisting the Visually Impaired: Obstacle Detection and Warning System by Acoustic Feedback</article-title>. <source>Sensors</source> <year>2012</year>,[u vol. <volume>12</volume>, page <fpage>17476</fpage>&#x2013;<lpage>17496</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Ifukube</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Sasaki</surname>, <given-names>T.</given-names></string-name>, and <string-name><surname>Peng</surname>, <given-names>C</given-names></string-name></person-group>. A <article-title>blind mobility aid modeled after echolocation of bats</article-title>. In <chapter-title>IEEE Trans. Biomed. Eng</chapter-title>., vol. <volume>38</volume>, no. <issue>5</issue>, pp. <fpage>461</fpage>&#x2013;<lpage>465</lpage>, <month>May</month> <year>1991</year>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="conf-proc"><person-group person-group-type="author"><string-name><surname>Shoval</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Borenstein</surname>, <given-names>J.</given-names></string-name>, and <string-name><surname>Koren</surname>, <given-names>Y</given-names></string-name></person-group>. <article-title>Mobile robot obstacle avoidance in a computerized travel aid for the blind</article-title>. In <conf-name>Proc. 1994 IEEE Robot. Autom. Conf.</conf-name>, <publisher-loc>San Diego, CA</publisher-loc>, <month>May 8&#x2013;13</month>, pp. <fpage>2023</fpage>&#x2013;<lpage>2029</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="conf-proc"><person-group person-group-type="author"><string-name><surname>Aguerrevere</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Choudhury</surname>, <given-names>M.</given-names></string-name>, and <string-name><surname>Barreto</surname>, <given-names>A</given-names></string-name></person-group>. <article-title>Portable 3D sound / sonar navigation system for blind individuals</article-title>. <conf-name>Presented at the 2nd LACCEI Int. Latin Amer. Caribbean Conf. Eng. Technol</conf-name>. <publisher-loc>Miami, FL</publisher-loc>, <month>Jun 2&#x2013;4</month>, <year>2004</year>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ulrich</surname>, <given-names>I.</given-names></string-name>, and <string-name><surname>Borenstein</surname>, <given-names>J</given-names></string-name></person-group>. <article-title>The guidecane &#x2013; applying mobile robot technologies to assist the visually impaired people</article-title>. <source>IEEE Trans. Syst., Man Cybern. A: Syst. Hum.</source>, vol. <volume>31</volume>, no. <issue>2</issue>, pp. <fpage>131</fpage>&#x2013;<lpage>136</lpage>, <month>Mar</month>. <year>2001</year>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Ito</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Okamoto</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Akita</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Ono</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Gyobu</surname>, <given-names>I.</given-names></string-name>, <string-name><surname>Tagaki</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Hoshi</surname>, <given-names>T.</given-names></string-name>, and <string-name><surname>Mishima</surname>, <given-names>Y</given-names></string-name></person-group>. <article-title>CyARM: An alternative aid device for blind persons</article-title>. In <chapter-title>Proc. CHI05</chapter-title>, <publisher-loc>Portland, OR</publisher-loc>, <month>Apr. 2&#x2013;7</month>, <year>2005</year>, pp. <fpage>1483</fpage>&#x2013;<lpage>1488</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><given-names>M</given-names>. <surname>Bouzit</surname></string-name>, <string-name><given-names>A</given-names>. <surname>Chaibi</surname></string-name>, <string-name><given-names>K. J</given-names>. <surname>De Laurentis</surname></string-name>, and <string-name><given-names>C</given-names>. <surname>Mavroidis</surname></string-name></person-group>. <article-title>Tactile feedback navigation handle for the visually impaired</article-title>. <chapter-title>Presented at the 2004 ASME Int. Mech. Eng. Congr. RD&#x0026;D Expo</chapter-title>., <publisher-loc>Anaheim, CA</publisher-loc>, <month>Nov.13&#x2013;19</month>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="conf-proc"><person-group person-group-type="author"><string-name><surname>Shah</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Bouzit</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Youssef</surname>, <given-names>M.</given-names></string-name>, and <string-name><surname>Vasquez</surname>, <given-names>L</given-names></string-name></person-group>. <article-title>Evaluation of RU-netra&#x2013; tactile feedback navigation system for the visually impaired</article-title>. In <conf-name>Proc. Int. Workshop Virtual Rehabil.</conf-name>, <publisher-loc>New York</publisher-loc>, <year>2006</year>, pp. <fpage>71</fpage>&#x2013;<lpage>77</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="other"><collab>GDP Research, Australia</collab>. <comment>(2013, Jan 10). [Online]. Available</comment>: <ext-link ext-link-type="uri" xlink:href="http://http:\\www.gdp-research.com.au/">http://www.gdp-research.com.au/</ext-link></mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="other"><collab>Bay Advanced Technologies Ltd</collab>. <comment>(2013, Jan 10). [Online]. Available</comment>: <ext-link ext-link-type="uri" xlink:href="http://http:\\www.batforblind.co.nz/index.htm">http://www.batforblind.co.nz/index.htm</ext-link></mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="other"><collab>Nurion-Raycal</collab>. <comment>(2013, Jan 10). [Online]. Available</comment>: <ext-link ext-link-type="uri" xlink:href="http://http:\\www.lasercane.com/">http://www.lasercane.com/</ext-link></mixed-citation></ref>
+<ref id="cit0018"><label>18</label><mixed-citation publication-type="report"><person-group person-group-type="author"><string-name><surname>Murugavel</surname>, <given-names>R</given-names></string-name></person-group>. <article-title>Ultrasonic Distance Measurement with the MSP430</article-title>. In <source>Texas Instruments Application report</source>, <month>Oct.</month> <year>2001</year>. pp. <fpage>1</fpage>&#x2013;<lpage>17</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

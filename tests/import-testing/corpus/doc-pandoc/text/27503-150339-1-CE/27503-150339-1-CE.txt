@@ -1,0 +1,28 @@
+﻿Symposium on Latent Growth Mixture Models (LGMM) to estimate PTSD-trajectories
+Rens van de Schoot1,2 
+1 Utrecht University, Department of Methods and Statistics, The Netherlands
+2 Optentia Research Program, Faculty of Humanities, North-West University, South Africa
+
+Acknowledgement: The author was supported by a grant from the Netherlands organization for scientific research: NWO-VENI-451-11-008. 
+
+Statistical models to estimate individual change over time and to investigate the existence of latent trajectories, where individuals belong to trajectories that are unobserved (latent), are becoming ever more popular. Such models are called Latent Growth Mixture Modeling (LGMM; see, e.g. Muthen and Muthen, 2000) and are often applied to estimate PTSD trajectories across several months/years that followed a traumatic event (see, e.g., .Armour et al, 2012; Berntsen et al, 2012; Bonanno et al., 2012; Forbes et al, 2010; Galatzer-Levy et al, 2013; Mouthaan, et al. 2013; van Loey et al, 2012). The purpose of LGMM is to search for ‘hidden’ subpopulations that are characterized by a different developmental process (growth trajectory). With LGMM it is hypothesized that there are different latent classes each with their own growth model. 
+Supported by a grant from the Netherlands Organization for Scientific Research an international meeting was organized to present the current state of affairs concerning LGMM to investigate the causes and consequences of post-traumatic stress (PTSD). Three key aspects of LGMM and its application in the field of psychotrauma were presented in the old University Hall at Utrecht University (founded in 1462), The Netherlands. The first presentation introduced LGMM and provided guidelines which models to run, how to interpret the results and what to report in a paper (Van de Schoot, 2015). The second presentation discussed the current state of affairs in applying LGMM models to PTSD data (Galatzer-Levy, 2015). The last presentation demonstrated that only the Bayesian approach results in a theory-driven solution of estimating the delayed onset trajectory (Depaoli, van de Schoot, van Loey, and Sijbrandij, 2015). 
+The meeting is endorsed by the International Society for Traumatic Stress Studies (ISTSS), and part of the ISTSS global meetings program. “We are excited about “new and advanced statistical techniques, in particular Bayesian LGMM,  since these can answer new research questions and deal with common encountered problems like having to deal with small data sets” (Olff, 2015). 
+References
+
+Armour, C., Shevlin, M., Elklit, A., & Mroczek, D. (2012). A Latent Growth Mixture Modeling Approach to PTSD Symptoms in Rape Victims. Traumatology, 18(1), 20-28. 
+Berntsen, D., Johannessen, K. B., Thomsen, Y. D., Bertelsen, M., Hoyle, R. H., & Rubin, D. C. (2012). Peace and War: Trajectories of Posttraumatic Stress Disorder Symptoms Before, During, and After Military Deployment in Afghanistan. Psychological Science, 23(12), 1557-1565. 
+Bonanno, G. A., Mancini, A. D., Horton, J. L., Powell, T. M., LeardMann, C. A., Boyko, E. J., . . . Smith, T. C. (2012). Trajectories of trauma symptoms and resilience in deployed US military service members: Prospective cohort study. British Journal of Psychiatry, 200(4), 317-323. 
+Depaoli, S., van de Schoot, R., van Loey, N., and Sijbrandij, M. (2015). Using Bayesian Statistics for Modeling PTSD through Latent Growth Mixture Modeling: Implementation and Discussion. European Journal of Psychotraumatology THIS ISSUE
+Forbes, D., Parslow, R., Creamer, M., O'Donnell, M., Bryant, R., McFarlane, A., . . . Shalev, A. (2010). A longitudinal analysis of posttraumatic stress disorder symptoms and their relationship with Fear and Anxious-Misery disorders: Implications for DSM-V. Journal of affective disorders, 127(1-3), 147-152.
+Galatzer-Levy, I (2015). XXX. European Journal of Psychotraumatology THIS ISSUE
+Muthén, B. and Muthén, L. K. (2000), Integrating Person-Centered and Variable-Centered Analyses: Growth Mixture Modeling With Latent Trajectory Classes. Alcoholism: Clinical and Experimental Research, 24: 882–891. doi: 10.1111/j.1530-0277.2000.tb02070.x
+Olff, M. (2015). Quote taken from http://www.uu.nl/agenda/symposium-estimating-ptsd-trajectories. 
+Galatzer-Levy, I. R., Ankri, Y., Freedman, S., Israeli-Shalev, Y., Roitman, P., Gilad, M., & Shalev, A. Y. (2013). Early PTSD Symptom Trajectories: Persistence, Recovery, and Response to Treatment: Results from the Jerusalem Trauma Outreach and Prevention Study (J-TOPS). PloS one, 8(8), e70084.; 
+
+Mouthaan J, Sijbrandij M, de Vries GJ, Reitsma JB, van de Schoot R, Goslings JC, Luitse JS, Bakker FC, Gersons BP, Olff M. Internet-based early intervention to prevent posttraumatic stress disorder in injury patients: randomized controlled trial. J Med Internet Res. 2013;15(8):e165. doi: 10.2196/jmir.2460.
+van de Schoot, R. (2015). Latent Trajectory Studies: The basics, how to interpret the results and what to report. European Journal of Psychotraumatology THIS ISSUE
+Van de Schoot, R., Broere, J.J., Perryck, K., Zondervan-Zwijnenburg, M., & Van Loey, N. (in press). Analyzing Small Data Sets using Bayesian Estimation: The case of posttraumatic stress symptoms following mechanical ventilation in burn survivors. European Journal of Psychotraumatology
+van Loey, N. E., van de Schoot, R., & Faber, A. W. (2012). Posttraumatic stress symptoms after exposure to two fire disasters: Comparative study. PLoS ONE, 7(7). 
+
+

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5252-11228-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Spatio-Temporal Patterns of Under-Five Mortality in Rural Bangladesh Spatio-Temporal Patterns of Under-Five Mortality in Rural Bangladesh</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Alam</surname>
+<given-names initials="N.">Nurul</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001">1</xref>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Haq</surname>
+<given-names initials="M.Z.">M. Zahirul</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002">2</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Streatfield</surname>
+<given-names initials="P.K.">Peter Kim</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003">3</xref>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Scientist</aff>
+<aff id="aff0002"><sup>2</sup>Senior Data Management Officer (GIS)</aff>
+<aff id="aff0003"><sup>3</sup>Head, Health and Demographic Surveillance Unit (HDSU), Public Health Sciences Division, ICDDR,B</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Nurul Alam, Ph.D. E-mail: <email>nalam@icddrb.org</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2016-02-29"><day>29</day><month>02</month><year>2016</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background</bold>: Knowledge of spatial and temporal distributions of mortality and morbidity is important to prioritize areas for adjusting the public health system where people need services most. Health and Demographic Surveillance System (HDSS) plays an important role where accurate national vital events are not available in identifying areas and periods with excess mortality risks.</p>
+<p><bold>Methods</bold>: HDSS in Matlab, a rural area of Bangladesh, provided data on yearly number of deaths and children aged below 5 years for each of 90 villages during 1998-2007, along with village location points, longitudes and latitudes. Kulldorff&#x2019;&#x2019;s space-time scan statistic was used to identify villages and periods that experienced high mortality risks in HDSS area with statistical significance of p&#x003C;0.001. Logistic regression was conducted to examine if village-level education and economic status explained village-level mortality risks.</p>
+<p><bold>Results</bold>: There were 3,434 deaths aged below 5 years in HDSS area during 1998-2007 with an average yearly rate of 13 deaths per 1000 under-five child-years. The mortality rate showed a declining trend with high concentration in 1998-2002, but not in 2003-2007. Two clusters of villages had significantly higher mortality risks in 1998-2002, but not later, and the mortality risks in the high-risk clusters reduced little, but remained significant after controlling for adult education and economic status at village level.</p>
+<p><bold>Conclusions</bold>: Spatial clustering of childhood mortality observed during 1998-2002 had disappeared in subsequent years with a decline in mortality rates. Space-time scanning helps identify high-risk areas and periods to enhance public health actions.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>Clustering</kwd>
+<kwd>Children</kwd>
+<kwd>Mortality</kwd>
+<kwd>Matlab</kwd>
+<kwd>Bangladesh</kwd>
+</kwd-group>
+<counts>
+<fig-count count="2"/>
+<table-count count="3"/>
+<ref-count count="13"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>A country&#x2019;&#x2019;s health policy aims to provide health services to all who need them and achieve spatial parity in coverage. Despite the aim of spatial parity, the recent 2009 Multiple Indicator Cluster Survey of the Bangladesh Bureau of Statistics, the national statistical organization of the government, shows large disparities between districts in education, child health, maternal health, access to safe drinking water and improved sanitation (<xref ref-type="bibr" rid="cit0001">1</xref>). The findings reveal that spatial and environmental factors affect health and social development. The most deprived spatial units (districts) need special interventions and budget allocations in order to catch up with the rest of the country and achieve spatial parity. Spatial disparities may also exist within districts and sub-districts between lower administrative units such as unions or villages.</p>
+<p>Identifying spatial disparity requires population-based, up-to-date and reliable statistics on health indicators and appropriate analytical tools. Such statistics, to our knowledge, are lacking in Bangladesh. Until now, routine registration of births and deaths is incomplete or non-functioning. Basic demographic measures often come from a health and demographic surveillance system (HDSS) operating in a well-defined population of small size. The size of the population under HDSS in Matlab &#x2013; a rural area of Bangladesh- is 224,039, covering 142 villages (<xref ref-type="bibr" rid="cit0002">2</xref>). Villages may not be very cohesive communities, but there are shared experiences among villagers because of their geographic closeness and exposure to the same common social networks (<xref ref-type="bibr" rid="cit0003">3</xref>). People of the same village go to the same market and to the same mosque or temple for prayer irrespective of their wealth and education. Village-level institutions: schools, mosques, temples, clubs, etc.- are influential forums for dissemination of ideas and homogenisation of knowledge and values. The overall village-level economic, social, environmental and spatial factors shape behaviour affecting health (<xref ref-type="bibr" rid="cit0004">4</xref>).</p>
+<p>The method of identifying spatial disparity is spatial mapping of health events, such as mortality, morbidity and access to health services. Statistical methodology to identify spatial disparity is under ongoing development. With technological advancement more analytical tools have become available, and the geographic information system (GIS) has been developed in recent decades as a powerful and rapid tool to investigate spatial patterns in disease incidence or heath services. One such tool is Kulldorff&#x2019;&#x2019;s spatial scan statistic which takes into consideration spatial distribution of the population to identify areas with high disease incidence or use of health services (<xref ref-type="bibr" rid="cit0005">5</xref>). This helps prioritizing areas for analysis of cause and planning remedial actions. Kulldorff et al. have extended the spatial scan statistic into a space-time scan statistic to identify disparities in terms of space and time (<xref ref-type="bibr" rid="cit0006">6</xref>).</p>
+<p>In countries with incomplete registration of vital events, survey and surveillance data are used to show spatial disparity. Data from the demographic surveillance research project in Nouna, Burkina Faso showed non-random distribution of childhood mortality (<xref ref-type="bibr" rid="cit0007">7</xref>). A recent study using geographic data from 10 Demographic and Health Surveys from West Africa shows that child mortality rates were higher in extremely dense (more than 1,000 persons per square kilometer) and extremely dispersed (fewer than 25 person per square kilometer) populations (<xref ref-type="bibr" rid="cit0008">8</xref>). Mortality rates are also higher in land locked areas. The study of spatio-temporal patterns of malaria in Chiang Mai, Thailand in 2001-2006 showed clustering of villages with elevated proportions of malaria cases (<xref ref-type="bibr" rid="cit0009">9</xref>). Multilevel analysis showed significant spatial variations between villages in seeking treatment for sick children in Matlab, Bangladesh (<xref ref-type="bibr" rid="cit0010">10</xref>). These findings help planners identify high-risk areas and thus pinpoint interventions more effectively.</p>
+<p>The objective of this study is to identify villages and periods of high under-five mortality in Matlab, Bangladesh using HDSS data in 1998-2007. Estimating mortality risks in high-risk villages, adjusting for village-level education and economic status is another objective of the study.</p>
+</sec>
+<sec id="s0002">
+<title>Study Population and Methods Study Population and Methods</title>
+<p>Data for this study came from Matlab, where the International Centre for Diarrhoeal Disease Research, Bangladesh (ICDDR,B) maintains the HDSS since 1966. Matlab is 55 kilometers south-west of Dhaka &#x2013; the capital city of Bangladesh. Population under surveillance is 224,039. The majority of them are Muslims (88%) and the rest are Hindus (12%). The main occupations of men are agriculture, fishery and livestock, and trade. Women usually do household chores. Despite the low level of economic development, fertility and mortality transitions have been progressing slowly for the last four decades (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>The HDSS area consists of 142 villages of varying population size; ranging from 117 to 9,466 (<xref ref-type="bibr" rid="cit0009">9</xref>). Average population of the village is 1,578. Community female interviewers visited every household monthly up to 2006 and bi-monthly from 2007 to record vital events (births, deaths, migration, marriages and marital disruptions) which have happened since their last visit. Each death is subject to verbal autopsy for assessment of possible cause of death since 1986. Two tiers of supervision, and an independent quality control team ensure that registration of vital events is complete and the date of the event is precise. Data on the number of deaths and children aged below 5 years in the HDSS area in 1998-2007 were obtained from the HDSS longitudinal database and disaggregated by village and year.</p>
+<p>The 1996 socioeconomic census recorded individual&#x2019;&#x2019;s education and occupation and household durables: bed stand, chair-table, cupboard, radio, television, bike (including motor bike), land owned, materials of wall, roof and floor of the main dwelling unit and type of toilet used. These durables were used to classify households into quintiles (<xref ref-type="bibr" rid="cit0011">11</xref>). A principal components analysis of household durables retained one factor and assigned a factor score to each household. The higher the score the higher was the number of household assets, indicating better long-term economic status of the household. The factor score was used to divide the households into quintiles &#x2013; from the lowest 20% to the highest 20%. A higher household assets quintile reflects higher economic status of the household. Adult (aged 15 years or older) education (measured by persons having education class 5 or higher) and household-level assets quintiles were aggregated across all households in the village to compute the village-level adult education rate (in percent) and economic status (percent of households in top two asset quintiles). Villages are not homogeneous in education and economic status. Village-level adult education varied from 34% to 83% and economic status from 19% to 57%. Clustering in mortality at the village-level may be an effect of clustering of the risk factors; education and poverty at village-level.</p>
+<p>Small villages (having less than 1000 population) are merged with adjacent villages that are more similar in terms of adult education and economic status. After merging the small villages we are left with 90 villages (or clusters) for analysis. GIS of the HDSS generates spatial data: geo-coordinates of each bari (group of households that share common yard and whose heads are usually related by blood) and land marks (tube-wells, health facilities, schools, markets, mosques and temples) in degree decimal format. ArcGIS software is used to create a polygon of each village and to pick the centroid (defined by the centre of gravity). In case of centroids lying outside polygons of irregular and complex shapes, the option &#x2018;&#x2018;INSIDE&#x2019;&#x2019; in ArcGIS guaranteed the polygon centers lie inside the polygon.</p>
+<p><bold>Data Analysis:</bold> Overall childhood mortality rates per 1000 under-five children and 95% confidence intervals assuming a Poisson distribution of deaths were calculated for each year of 1998-2007. Yearly number of deaths and children aged below 5 years were disaggregated by village. Childhood death rates by village <italic>i</italic>, <italic>i</italic>=1,.,&#x2026;.,90 for years <italic>j</italic>, <italic>j</italic>=1998,&#x2026;&#x2026;,2007 using DR<sub>ij</sub>=d<sub>ij</sub>/n<sub>ij</sub>, where n<sub>ij</sub> denotes the midyear population children aged 0-4 years in village <italic>i</italic> and year <italic>j</italic>, and d<sub>ij</sub> the corresponding observed number of deaths.</p>
+<p>Kulldorff et al. have extended the spatial scan statistic into a space-time scan statistic to identify spatial and temporal units with high mortality risks (<xref ref-type="bibr" rid="cit0006">6</xref>). In this study we used the Kulldorff&#x2019;&#x2019;s space-time scan statistic which takes into consideration spatial and temporal distributions of the population as follows. The window imposed on the HDSS area is cylindrical with a circular geographic base and with height corresponding to time. The centre of the base is one of the several possible centroids located throughout the HDSS area and the height reflects any possible time interval. The cylindrical window is then moved in space and time and it allows the centre of the circular geographic base to move across the HDSS villages. For any given position of the centre, the radius of the circular base changes continuously so that it can take any value between zero and an upper limit of 50% of the total population is included. A village is captured if it lies in the circular base. The circular base is therefore able to include a different set of neighbouring villages. This scanning was applied to HDSS data for the time window 1998-2007 to scan for space and time with high mortality rates.</p>
+<p>The method (space-time scanning) creates a set containing an infinite number of distinct cylindrical windows with circular geographic base and height corresponding to year. Each of these windows could contain a different set of neighbouring villages and years and each of them is a potential cluster of the childhood mortality in HDSS area. For each window, the space-time scan statistic calculates the likelihood of observing the observed number of deaths inside and outside the window. The window with the maximum likelihood is defined as the most likely cluster, implying that it is least likely to have occurred by chance. For each window, the method tests the null hypothesis (that the risk of children dying is the same in all villages and years in HDSS area) against the alternative hypothesis that there is at least one window for which the underlying risk of morality is higher inside the window as compared to outside.</p>
+<p>Let <italic>N</italic> be the total number of deaths in the study area, <italic>n</italic> the observed number of deaths within the window and <italic>&#x03BB;</italic> the expected number of deaths in the window under the null hypothesis. Let number of deaths in each village each year follows a Poisson distribution. The likelihood ratio for a specific window is therefore proportional to</p>
+<disp-quote><graphic xlink:href="5252-11228-1-ED_Eq0001.jpg"/></disp-quote>
+<p>Where <italic>L<sub>A</sub>(D)</italic> is the likelihood under the alternative hypothesis that there is a cluster of elevated annual mortality rates in specific window <italic>D</italic>, <italic>L<sub>O</sub></italic> is the likelihood under the null hypothesis, and <italic>I</italic> is an indicator function that is equal to 1 when the window has more deaths than expected under the null hypothesis, and 0 otherwise. Maximizing the equation (<xref ref-type="bibr" rid="cit0001">1</xref>) over all windows results in the one that constitutes the most likely mortality cluster. The test statistic is</p>
+<disp-quote><graphic xlink:href="5252-11228-1-ED_Eq0002.jpg"/></disp-quote>
+<p>Kulldorff has derived the likelihood ratio test and provided the properties of the test statistic and the software SaTScan 8.2 is used to perform the calculations (<xref ref-type="bibr" rid="cit0006">6</xref>). The <italic>p</italic>-value of the statistic is obtained through Monte Carlo hypothesis testing, where the null hypothesis of no clusters is rejected at &#x03B1; level of 0.05 exactly if the simulated <italic>p</italic>-value is &#x2264;0.05 for the most likely cluster. The program gives the most likely cluster with the corresponding <italic>p-</italic>value. If other clusters not overlapping with the most likely cluster are identified, these are also given by the program with their corresponding <italic>p-</italic>values.</p>
+</sec>
+<sec id="s0003">
+<title>RESULTS</title>
+<p>A total of 3,434 under-five deaths were reported in Matlab HDSS area for 1998-2007 with an average yearly rate of 13.0 deaths per 1000 under-five child-years (<xref ref-type="fig" rid="f0001">Figure 1</xref>). The cumulative rate up to age 5 years of (1-<italic>e</italic><sup>-5*0.013</sup>) = 0.063 (or 63 per 1000 live births). In the study period there was a clear gradual decline in mortality; the rate fell from 18.0 in 1998 to 9.2 in 2007; 49% reduction in a 10 year period. Disaggregation of yearly mortality rates by village shows high fluctuation in rates within and between villages and years for small numbers. Some small villages did not have any deaths in some years and some have more than expected by chance. In 1998 mortality rates in the villages ranged from 0.0 to 37.8, and in 2007, mortality rates in the villages ranged from 0.0 to 27.9.</p>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title>Yearly death rate (and 95% Poisson CI) per 1000 under-five children, 1998-2007</title></caption>
+<graphic xlink:href="5252-11228-1-ED_F0001.jpg"/>
+</fig>
+<p>The SaTScan option &#x2018;&#x2018;purely temporal analysis&#x2019;&#x2019; showed that mortality decline clustered in 1998-2002, but not in 2003-2007. This support the hypothesis that decline in mortality diminishes the temporal clustering in the study period (<xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>table 1:</label>
+<caption><title>Under-five mortality in HDSS area for 1998-2007 using purely temporal analysis scanning for high rates</title></caption>
+<table>
+<tr>
+<th align="right">Type</th>
+<th align="right">Period</th>
+<th align="right">Cases</th>
+<th align="right">Expected</th>
+<th align="right">Relative risk</th>
+<th align="right">P-value</th>
+</tr>
+<tr>
+<td align="right">Most likely</td>
+<td align="right">1998-2002</td>
+<td align="right">2047</td>
+<td align="right">1824.3</td>
+<td align="right">1.31</td>
+<td align="right">p&#x003C;0.001</td>
+</tr>
+</table>
+</table-wrap>
+<p>The space-time analysis using the discrete Poisson model reveals spatial disparities in under-five mortality in 1998-2002, but not in 2003-2007 (<xref ref-type="table" rid="t0002">Table 2</xref>). Analysis identified three statistically significant sets of villages with high childhood mortality (<xref ref-type="fig" rid="f0002">Figure 2</xref>). Each cluster consists of a set of villages adjacent to each other.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Under-five mortality in HDSS area for 1998-2007 using spatial-temporal analysis scanning for high rates</title></caption>
+<table>
+<tr>
+<th align="right">Period</th>
+<th align="right">Type</th>
+<th align="right">Location</th>
+<th align="right">Cases</th>
+<th align="right">Expected</th>
+<th align="right">Relative risk</th>
+<th align="right">P-value</th>
+</tr>
+<tr>
+<td align="right">1998-2002</td>
+<td align="right">Most likely</td>
+<td align="right">22 villages</td>
+<td align="right">677</td>
+<td align="right">509.8</td>
+<td align="right">1.41</td>
+<td align="right">p&#x003C;0.001</td>
+</tr>
+<tr>
+<td align="right">&#x00A0;</td>
+<td align="right">Secondary</td>
+<td align="right">18 villages</td>
+<td align="right">393</td>
+<td align="right">288.6</td>
+<td align="right">1.41</td>
+<td align="right">P&#x003C;0.001</td>
+</tr>
+<tr>
+<td align="right">1998</td>
+<td align="right">Secondary</td>
+<td align="right">9 villages</td>
+<td align="right">59</td>
+<td align="right">31.3</td>
+<td align="right">1.90</td>
+<td align="right">P=0.068</td>
+</tr>
+</table>
+</table-wrap>
+<fig id="f0002">
+<label>Figure 2:</label>
+<caption><title>Map showing sets of villages with high under-five mortality rates in HDSS area for1998-2002</title></caption>
+<graphic xlink:href="5252-11228-1-ED_F0002.jpg"/>
+</fig>
+<p>Despite the homogeneity in many other aspects, villages are heterogeneous in education and economic status. One put the hypothesis that spatial disparity in mortality is due to spatial disparities in distribution of the risk factors. To examine the hypothesis, logistic regression analysis is undertaken for high risk clusters identified by the space-time analysis. The dependent variable was death of the child before the 5th 5<sup>th</sup> birthday (coded &#x2018;&#x2018;1&#x2019;&#x2019; if died, &#x2018;&#x2018;0&#x2019;&#x2019; if survived). The independent variables were the risk order of the clusters of villages and adult education and economic status at village level. The most likely cluster of villages was coded &#x2018;&#x2018;1&#x2019;&#x2019;, the secondary cluster 1 of villages coded &#x2018;&#x2018;2&#x2019;&#x2019;, the secondary cluster 2 of villages coded &#x2018;&#x2018;3&#x2019;&#x2019; and the rest of the villages were coded &#x2018;&#x2018;0&#x2019;&#x2019; (or reference category). Model I contained the risk factor, &#x2018;&#x2018;risk order of the cluster&#x2019;&#x2019; only and model II contained the risk factors, &#x2018;&#x2018;risk order of the cluster&#x2019;&#x2019; plus village-level education and economic status. These two models show the changes in odds ratio and log likelihood statistics for adjusting for education and economic status at village level.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Odds ratios (and 95% CI) of under-five deaths for the risk factors</title></caption>
+<table>
+<tr>
+<th align="right">Risk factors</th>
+<th align="right">Odds ratio (95% CI)</th>
+<th align="center">Model I</th>
+<th align="center">Model II</th>
+</tr>
+<tr>
+<td align="right"><bold>Risk order of the cluster</bold>:</td>
+</tr>
+<tr>
+<td align="right">Average likely cluster (reference)</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">Most likely cluster</td>
+<td align="right">1.24* (1.15-1.35)</td>
+<td align="right">1.17* (1.08-1.27)</td>
+</tr>
+<tr>
+<td align="right">Secondary cluster 1</td>
+<td align="right">1.31* (1.19-1.44)</td>
+<td align="right">1.21* (1.09-1.33)</td>
+</tr>
+<tr>
+<td align="right">Secondary cluster 2</td>
+<td align="right">1.08 (0.95-1.23)</td>
+<td align="right">1.03 (0.90-1.16)</td>
+</tr>
+<tr>
+<td align="right"><bold>Village-level factors:</bold></td>
+</tr>
+<tr>
+<td align="right">adults with education class 5+ (%) households in top two quintiles (%)</td>
+<td align="right">&#x00A0;</td>
+<td align="right">0.998 (0.994 &#x2013; 1.003)<break/>0.985* (0.980 &#x2013; 0.991)</td>
+</tr>
+<tr>
+<td align="right">Log likelihood (df)</td>
+<td align="right">-18878.9 (3), p&#x003C;0.001</td>
+<td align="right">-18857.1 (5), p&#x003C;0.001</td>
+</tr>
+</table>
+<table-wrap-foot>
+<p>The dependent variable was coded &#x2018;&#x2018;1&#x2019;&#x2019; if the child had died, otherwise coded &#x2018;&#x2018;0&#x2019;&#x2019;. *p&#x003C;0.01</p>
+</table-wrap-foot>
+</table-wrap>
+<p>Logistic regression model 1 shows that two of the three sets of villages identified as high risk by the Kulldorff&#x2019;&#x2019;s space-time analysis remained as high risks (<xref ref-type="table" rid="t0003">Table 3</xref>). The secondary cluster 2 with marginally high risks turned to be non-significant. The factor &#x2018;&#x2018;village-level economic status&#x2019;&#x2019;, but not &#x2018;&#x2018;adult education&#x2019;&#x2019; was negatively associated with the high mortality risk. The odds ratios reduced, remained significant after controlling for the village-level economic status. The reduction is also indicated by the deviance between the two log likelihoods, which is distributed as Chi-square and is found significant.</p>
+</sec>
+<sec id="s0004">
+<title>DISCUSSION</title>
+<p>The gradual decline in under-five mortality in the HDSS area is consistent with the results of the nationally representative sample survey, the five Bangladesh Demographic and Heath Surveys conducted between 1993 and 2007, and the National Sample Vital Registration System (<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>). Concentration of deaths was observed in 1998-2002, but not in 2003-2007. The lack of concentration in 2003-2007 was not due to systematic error in reporting of births and deaths across villages over the years. Monthly (and bi-monthly from 2007) household visits to register vital events and pregnancy, two tiers of supervision and checking by an independent quality control team ruled out the possibilities of under- or over-reporting. Each death in HDSS area is subject to verbal autopsy for assigning possible cause of death, which minimizes chances of missing neonatal deaths and misclassification between stillbirths and early neonatal deaths.</p>
+<p>Identifying clusters with high mortality risks is a first step in prioritizing areas for analysis of cause and planning of remedial actions. Space-time analysis using the Kulldorff&#x2019;&#x2019;s method (<xref ref-type="bibr" rid="cit0006">6</xref>) identified two clusters of villages with high mortality risks in 1998-2002. This reveals that mortality decline was faster in the high-risk clusters than in the average-risk cluster and achieved equity. A common drawback of the Kulldorff&#x2019;&#x2019;s method is that clusters are defined as circles or cylindrical widows with circular base (<xref ref-type="bibr" rid="cit0005">5</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>). Actual clusters (or villages) are of irregular shape. This feature has some implications for interpretation of the results. If a village with low mortality is surrounded by villages with high mortality, it is included in the cluster although some characteristics of the village are different from other villages. If clustering of mortality is, say, along the river, then a circular shape is not appropriate to detect it. The first limitation is similar to that of the control trial cohort, and the overall effect on the result would be small. The second limitation can be minimized by viewing ArcGIS map.</p>
+<p>Each high-risk cluster comprises of a set of adjacent villages. The most likely mortality cluster consists of 22 villages adjacent to each other. They are in close proximity of the big river, the &#x2018;&#x2018;Meghna&#x2019;&#x2019;, and are exposed to more natural disasters such as river erosion and monsoon flooding. The secondary cluster consists of 18 villages on the banks of the rivers &#x2018;&#x2018;Gumti and Dhonogoha&#x2019;&#x2019; and in adjacent low lying areas. These villages are remote - far away from the sub-district town and health facility. What causes difference in mortality between clusters demands for in-depth study in future.</p>
+<p>People in high-risk clusters may be of lower education and economic status compared to their peers in average risk clusters in addition to the natural disasters and geo-access to health services. Control for the village-level adult education and household economic status had reduced the odds ratios of dying in the high-risk clusters a little, but remained significant. This suggests that spatial and some environmental factors in addition to education and economic factors affect health. Causal factors may be at the demand side (hygiene and health care seeking) and supply side (availability and accessibility). Non-random distribution of local formal or informal health facilities and access to them may be causing the inter-cluster differences in under-five mortality. The overall cluster-level variance for childhood mortality is quite small, but significant. This is expected because the clusters are adjacent to each other. The populations across clusters can be somewhat homogeneous in terms of health belief and practice and environmental factors.</p>
+<p>Education at the village level was not associated with mortality risks, is a surprise and needs investigation in future. Perhaps, education benefits one&#x2019;&#x2019;s family members, not others in the community. Another possibility is error (over or under) in self reported education, which is likely to be random and underestimate the mortality effect. Socioeconomic status of households was determined in 1996 &#x2013; two years before the study period, and must have changed over the years. Change across villages can be uniform or non-uniform, but there is no data to determine what it was. Non-uniform change, if any, may have affected the result disproportionately. Error in measurement of economic status also underestimates the strength of the association. In conclusion, the findings indicate that spatial disparity observed in childhood mortality in the HDSS area in 1998-2002 has disappeared in recent years in which there have been lower mortality rates.</p>
+</sec>
+<sec id="s0005">
+<title>ACKNOWLEDGEMENTS</title>
+<p>This research activity was funded by ICDDR,B and its donors which provide unrestricted support to the Centre for its operations and research. Current donors providing unrestricted support include: Australian Agency for International Development (AusAID), Government of the People&#x2019;&#x2019;s Republic of Bangladesh, Canadian International Development Agency (CIDA), Embassy of the Kingdom of the Netherlands (EKN), Swedish International Development Cooperation Agency (Sida), Swiss Agency for Development and Cooperation (SDC), and Department for International Development, UK (DFID). We gratefully acknowledge these donors for their support and commitment to the Centre'&#x2019;s research efforts.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="gov"><source>Multiple Indicator Cluster Survey</source> <year>2009</year>, <publisher-name>Bangladesh Bureau of Statistics, Ministry of Planning, Government of Bangladesh</publisher-name>. <comment>Available with [<ext-link ext-link-type="uri" xlink:href="http://www.bbs.gov.bd/pub/MICS_09.pdf">www.bbs.gov.bd/pub/MICS_09.pdf</ext-link>]. Accessed on 15 June 2010</comment></mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="book"><source>Health and Demographic Surveillance System Annual Report</source> <year>2007</year>. <comment>Scientific Report No. 41, 2009</comment>. <publisher-name>ICDDR,B</publisher-name>, <publisher-loc>Dhaka, Bangladesh</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Amin</surname> <given-names>S.</given-names></string-name>, <string-name><surname>Diamond</surname> <given-names>I.</given-names></string-name> And <string-name><surname>Steele</surname> <given-names>F</given-names></string-name></person-group>. (<year>1996</year>) <source><italic>Contraception and Religious Practice in Bangladesh</italic></source>. <comment>Policy Research Division Working Papers No. 83</comment>. <publisher-loc>New York</publisher-loc>: <publisher-name>The Population Council</publisher-name>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Goldman</surname> <given-names>N.</given-names></string-name>, <string-name><surname>Pebley</surname> <given-names>A. R.</given-names></string-name> and <string-name><surname>Beckett</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Diffusion of ideas about personal hygiene and contamination in poor countries: evidence from Guatemala</article-title>. In: <source><italic>Workshop on Social Processes Underlying Fertility Change in Developing Countries</italic></source>, <publisher-loc>Washington, D.C.</publisher-loc>, <month>January</month> <day>29-30</day>, <year>1998</year>. <comment>Papers/communications, compiled by National Research Council. Committee on Population. Washington, D.C</comment>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kullforff</surname> <given-names>M</given-names></string-name></person-group>. <article-title>A spatial scan statistic</article-title>. <source><italic>Communications in Statistics &#x2013; Theory and Methods</italic></source> <year>1997</year>;<volume>26</volume>:<fpage>1481</fpage>-<lpage>96</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Kullforff</surname> <given-names>M</given-names></string-name></person-group>. <source><italic>Information Management Services</italic>, Inc: Software for the spatial and space-time scan statistics</source> <year>2006</year>. <comment>Available with <ext-link ext-link-type="uri" xlink:href="http://www:satscan.org">http://www:satscan.org</ext-link>. Accessed on February 2010</comment>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sankoh</surname> <given-names>OA</given-names></string-name>, <string-name><surname>Ye</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Sauerborn</surname> <given-names>R</given-names></string-name>, <string-name><surname>Muller</surname> <given-names>O</given-names></string-name>, <string-name><surname>Becher</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Clustering of childhood mortality in rural Burkina Faso</article-title>. <source><italic>International Journal of Epidemiology</italic></source> <year>2001</year>;<volume>30</volume>:<fpage>485</fpage>-<lpage>492</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="web"><collab>Geographic Information System (GIS) and Demographic and Health Surveys Data</collab>. <comment>Available with <ext-link ext-link-type="uri" xlink:href="http://www.measuredhs.com">www.measuredhs.com</ext-link></comment>. <collab>Accessed on May 2010</collab></mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Chaikaew</surname> <given-names>N</given-names></string-name>, <string-name><surname>Tripathi</surname> <given-names>N K</given-names></string-name>, <string-name><surname>Hara</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Exploring spatial and spatio-temporal clusters of malaria in Chiang Mai, Thailand</article-title>. <source><italic>International Symposium on Geoinformatics for Spatial Infrastructure Development in Earth and Applied Sciences</italic></source> <year>2008</year>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="thesis"><person-group person-group-type="author"><string-name><surname>Alam</surname> <given-names>N</given-names></string-name></person-group>. <source><italic>Women&#x2019;s Position in the Household and Society and Care of Sick Children in Rural Bangladesh</italic></source>. <comment>Ph.D Thesis (unpublished)</comment> <year>2000</year>, <publisher-name>Centre for Population Studies, London School of Hygiene and Tropical Medicine</publisher-name>, <publisher-loc>University of London</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Gwatkin</surname> <given-names>DR</given-names></string-name>, <string-name><surname>Rutstein</surname> <given-names>S</given-names></string-name>, <string-name><surname>Johnson</surname> <given-names>K</given-names></string-name>, <string-name><surname>Pande</surname> <given-names>PR</given-names></string-name>, <string-name><surname>Wagstaff</surname> <given-names>A</given-names></string-name></person-group>: <source><italic>Socioeconomic differences in health, nutrition and population</italic></source> <year>2000</year>. <publisher-loc>Washington</publisher-loc>: <publisher-name>World Bank</publisher-name>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="book"><collab>Bangladesh Demographic and Health Survey 2007</collab>. <source>NIPORT, Mitra and Assiciates and Macro International</source> <year>2009</year>. <publisher-loc>Dhaka, Bangladesh and Calverton, Maryland, USA</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="book"><source>Sample Vital Registration System</source> <year>2008</year>. <publisher-name>Bangladesh Bureau of Statistics, Ministry of Planning, Government of Bangladesh</publisher-name>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">28305-164290-1-SP</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Title</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Two of the earliest MERS cases were men who had visited the Doha central animal market and adjoining slaughterhouse in Qatar. We show that a high proportion of camels presenting for slaughter in Qatar show evidence for nasal MERS-CoV shedding (62/105). Sequence analysis showed the circulation of at least 5 different virus strains at these premises suggesting that this location is a driver of MERS-CoV circulation and a high risk area for human exposure. No correlation between RNA loads and levels of neutralizing antibodies was observed, suggesting limited immune protection and potential for reinfection despite previous exposure.</p>
+<p>Dromedary camels are likely the primary source of Middle East respiratory syndrome virus (MERS-CoV) infection in humans but further evidence is needed to support their role in zoonotic transmission. Two of the earliest diagnosed cases in Qatar were men who had visited the Doha central animal market and the adjoining central slaughterhouse (Farag, <italic>pers. comm</italic>.). Therefore, pre- and post-mortem sampling was conducted on dromedary camels (n=105) at the central slaughterhouse in Doha, Qatar. Nasal, oral and rectal swabs collected prior to slaughter were tested for the presence of MERS-CoV RNA. Most of the camels that were sampled showed evidence for MERS-CoV shedding at the time of slaughter (59%). Sequence analysis showed the circulation of at least 5 different virus strains at the slaughterhouse premises. An understanding of the extent and pattern of MERS-CoV shedding by dromedaries presenting for slaughter provides insight into the risks for MERS-CoV exposure of persons with occupational contact with live camels and their carcasses.</p>
+</abstract>
+<counts>
+<fig-count count="2"/>
+<table-count count="2"/>
+<ref-count count="15"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background</title>
+<p>Illness associated with infection with MERS-CoV is characterized primarily by mild-to-severe respiratory complaints, most requiring hospital admission for pneumonitis or acute respiratory distress syndrome. As of June 11<strike>March7</strike>, 2015 1288<strike>082</strike> laboratory confirmed cases, including 498<strike>39</strike> deaths, have been reported by ECDC(<xref ref-type="bibr" rid="cit0001">1</xref>). Human-to-human transmission seems limited to family and health care settings. Overall, a large proportion of MERS cases is suspected to be a result of zoonotic transmission (<xref ref-type="bibr" rid="cit0001">1</xref>) with growing evidence for dromedary camels <italic>(Camelus dromedarius)</italic> as a reservoir. MERS-CoV specific antibodies have been detected in camels across the Middle East and the African continent, suggesting a geographically widespread distribution (<xref ref-type="bibr" rid="cit0002">2</xref>). Analysis of an outbreak associated with a barn in Qatar found dromedaries and humans to be infected with nearly identical strains of MERS-CoV (<xref ref-type="bibr" rid="cit0003">3</xref>) and further support for camels as reservoir came from a study in Saudi Arabia (KSA) that found widespread circulation of different genetic variants of MERS-CoV in camels, with geographic clustering of human and camel MERS-CoV sequences (<xref ref-type="bibr" rid="cit0004">4</xref>). However, few other studies provided evidence for zoonotic transmission of MERS-CoV from camels(<xref ref-type="bibr" rid="cit0005">5</xref>). The routes of direct or indirect zoonotic transmission are yet unknown. We investigated the rate of MERS-CoV circulation in dromedaries at the slaughterhouse in Qatar, previously linked to two MERS cases in Qatar.</p>
+</sec>
+<sec id="s0002">
+<title>Middle East Respiratory Syndrome virus shedding at slaughterhouse.</title>
+<p>A random group of 105 camels that presented for slaughter in February (<italic>n</italic>= 53) and March (<italic>n</italic>= 52) 2014, were sampled for MERS-CoV analysis (<xref ref-type="table" rid="t0001">Table 1</xref>). Animals either had come directly from within Qatar or KSA, or had been sold through the central animal market (CM). Swabs and lymph nodes were tested for MERS-CoV RNA by internally controlled RT-PCR targeting UpE and N genes, as described (<xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>). The first camel isolate of MERS-CoV as described by Raj et al (<xref ref-type="bibr" rid="cit0007">7</xref>) was obtained from the first group of 53 samples and amongst others sequences generated from this group have been used to define a general MERS-CoV typing fragment (<xref ref-type="bibr" rid="cit0008">8</xref>). In total, 59% of the camels showed evidence for virus shedding in at least one type of swab at the time of slaughter (<xref ref-type="table" rid="t0001">Table 1</xref>). The percentage positive samples was the highest for nasal samples, followed by oral swabs, fecal swabs and bronchial swabs. All but one animals with virus shedding from any sample had a positive nasal swab. For saliva (oral), the percentage of positive samples was the highest for animals between seven and 12 months of age. Lymph nodes from 53 animals were tested, yielding five positives. Approximation of the viral loads in the samples using the Ct-values obtained with the UpE target showed no significant differences between types of samples and age groups (<xref ref-type="fig" rid="f0001">Fig. 1</xref>). It should be noted that viral loads with &#x0394;Ct&#x003E;20 were observed only in the nasal swabs and the nasal swab sample with the highest viral load was found to contain infectious virus (<xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>MERS-CoV detection in pre- and postmortem samples from camels presented for slaughter in Doha, Qatar (n= 105)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"><bold>Sample type</bold></th>
+<th align="left"><bold>All (n= 105)</bold></th>
+<th align="left"><bold>0-6 months (n=41)</bold></th>
+<th align="left"><bold>7-12 months (n=35)</bold></th>
+<th align="left"><bold>&#x003E;1 years (n=29)</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><bold>Nasal</bold></td>
+<td align="left">60 (61/101)*</td>
+<td align="left">63 (24/38)</td>
+<td align="left">74 (26/35)</td>
+<td align="left">39 (11/28)</td>
+</tr>
+<tr>
+<td align="left"><bold>Oral</bold></td>
+<td align="left">23 (23/102)</td>
+<td align="left">18 (7/39)</td>
+<td align="left">35 (12/34)</td>
+<td align="left">14 (4/29)</td>
+</tr>
+<tr>
+<td align="left"><bold>Rectal<strike>Fecal</strike></bold></td>
+<td align="left">15(15/103)</td>
+<td align="left">15 (6/39)</td>
+<td align="left">17 (6/35)</td>
+<td align="left">10 (3/29)</td>
+</tr>
+<tr>
+<td align="left"><bold>Bronchial</bold></td>
+<td align="left">7 (7/101)</td>
+<td align="left">8 (3/38)</td>
+<td align="left">6 (2/34)</td>
+<td align="left">7 (2/29)</td>
+</tr>
+<tr>
+<td align="left"><bold>Lymph nodes</bold></td>
+<td align="left">9 (5/53)</td>
+<td align="left">0 (0/19)</td>
+<td align="left">20 (4/20)</td>
+<td align="left">7 (1/14)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>*</label><p>percentage positive for MERS-CoV RNA as detected by two RT-PCR targets, followed by (absolute number of samples positive/ total number tested ).</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title>MERS-CoV RNA shedding by dromedary camels at the central 222 slaughterhouse, Qatar depicted by sample type (A) and age group for nasal swabs (B). Viral loads in samples are approximated using Ct-values obtained with the Up-E target and are expressed as &#x0394;Ct (40-Ct<sub>sample</sub>). Black lines indicate medians.</title>
+</caption>
+<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0003">
+<title>Diversity in MERS-CoV circulation</title>
+<p>To obtain further insight in the diversity of the viruses that circulated in dromedary camels at the slaughterhouse, MERS-CoV strains were sequenced according to a recently developed technique that enables the identification of divergent MERS-CoV types (sequences and technique in (<xref ref-type="bibr" rid="cit0008">8</xref>)). In total, 5 different sequence types were identified with three different types found at both sampling moments (<xref ref-type="table" rid="t0002">Table 2</xref>). Camels either came from the large Al-Shahaniya international racing complex (ASH) or from different sources elsewhere in Qatar (indicated by the initial arrow for animals 6-8 and 10-12 in <xref ref-type="table" rid="t0002">Table 2</xref>). Subsequently, they were either brought to a showing area (Al Mazad, AM), to the barns at the CM for a holding period, or immediately sent to the slaughterhouse (SH). Therefore, the sampling for animals 1-5 and 9-13 reflects MERS-CoV sequence diversity as a result form import from other regions in Qatar, whereas virus circulation at the CM, more likely explains the virus diversity for animals 6-8.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Summary of background information from slaughter camels for which sequences could be obtained from nasal swabs</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"><bold>Animal ID#</bold></th>
+<th align="left"><bold>Origin</bold></th>
+<th align="left"><bold>Age</bold></th>
+<th align="left"><bold>Sampling moment</bold></th>
+<th align="left"><bold>Sequece type</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">1</td>
+<td align="left">ASH<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>AM<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>SH</td>
+<td align="left">6 month</td>
+<td align="left">1</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left">2</td>
+<td align="left">ASH<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>AM<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>SH</td>
+<td align="left">6 month</td>
+<td align="left">1</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left">3</td>
+<td align="left">ASH<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>AM<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>SH</td>
+<td align="left">6 month</td>
+<td align="left">2</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left">4</td>
+<td align="left">ASH<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>AM<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>SH</td>
+<td align="left">8 month</td>
+</tr>
+<tr>
+<td align="left">5</td>
+<td align="left">ASH<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>AM<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>SH</td>
+<td align="left">7 month</td>
+<td align="left">2</td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left">6</td>
+<td align="left"><graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>CM<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>SH</td>
+<td align="left">6 month</td>
+<td align="left">1</td>
+<td align="left">2</td>
+</tr>
+<tr>
+<td align="left">7</td>
+<td align="left"><graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>CM<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>SH</td>
+<td align="left">6 month</td>
+<td align="left">1</td>
+<td align="left">3</td>
+</tr>
+<tr>
+<td align="left">CO</td>
+<td align="left"><graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>CM<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>SH</td>
+<td align="left">8 month</td>
+<td align="left">1</td>
+<td align="left">3</td>
+</tr>
+<tr>
+<td align="left">9</td>
+<td align="left">ASH<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>SH</td>
+<td align="left">2 years</td>
+<td align="left">1</td>
+<td align="left">3</td>
+</tr>
+<tr>
+<td align="left">10</td>
+<td align="left"><graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>AM<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>CM</td>
+<td align="left">6 month</td>
+<td align="left">2</td>
+<td align="left">3</td>
+</tr>
+<tr>
+<td align="left">11</td>
+<td align="left"><graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>AM<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>CM</td>
+<td align="left">10 month</td>
+<td align="left">1</td>
+<td align="left">4</td>
+</tr>
+<tr>
+<td align="left">12</td>
+<td align="left"><graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>AM<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>CM</td>
+<td align="left">6 month</td>
+<td align="left">2</td>
+<td align="left">4</td>
+</tr>
+<tr>
+<td align="left">13</td>
+<td align="left">ASH<graphic xlink:href="28305-164290-1-SP_F0001.jpg"/>SH</td>
+<td align="left">8 month</td>
+<td align="left">2</td>
+<td align="left">5</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>ASH = Al Shahanyia, AM = Al Mazad, SH = slaughterhouse, CM = central market.</p>
+</sec>
+<sec id="s0004">
+<title>Serology</title>
+<p>Antibodies to MERS-CoV S1 were found in 100 out of 103 animals tested by micro-array technology (<xref ref-type="bibr" rid="cit0009">9</xref>). For 53 animals, antibody levels were also determined by virus neutralization assay as described earlier (<xref ref-type="bibr" rid="cit0009">9</xref>). Almost all animals had detectable neutralizing antibodies with no obvious age pattern and no significant difference in proportion of animals with low antibody levels (&#x003C;20) (Fig 3A). There was no correlation between antibody levels and the viral load as reflected by Ct values (Fig 3B).</p>
+</sec>
+<sec id="s0005">
+<title>Discussion.</title>
+<p>A high proportion of dromedary camels shed MERS-CoV RNA when presented for slaughter on two occasions at the central abattoir in Qatar. Co-circulation of multiple MERS-CoV variants demonstrates multiple virus introductions through flow of new animals traded into this group of animals, reflectingthe virus diversity in wider Qatar, including animals imported from Australia, the Middle-East region and East-Africa. This suggests that CM is a driver of MERS-CoV circulation and a high risk site for human exposure. Indeed two cases in Qatar were linked to visits to this area and serology data on the only five workers that exclusively work in camel slaughter in Qatar illustrated this potential burden as four of the five slaughterers had IgG antibodies specific for MERS-CoV (Reusken, <italic>pers. comm</italic>.)</p>
+<p>A study at four slaughterhouses in Egypt showed an overall RNA prevalence in nasal swabs of 3.6% among 110 camels (<xref ref-type="bibr" rid="cit0010">10</xref>) which is significantly lower than in our study. A comparison of the organization of the meat markets between Egypt and Qatar could provide insight in the observed differences. The camels that are put together for a holding period of weeks prior to slaughter in Doha have a wide variety of origins with varying initial immune statuswhich might provide a platform for extensive virus circulation. These include na&#x00EF;ve camels from Australia (<xref ref-type="bibr" rid="cit0011">11</xref>) and camels from areas in the Hornof Africa and the Gulf region with known differences in immune status (<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>). We observed a positivity rate in rectal swabs of 15 out of 103 animals that were analysed (of which 61 were pos in nasal swabs). Other studies observed none to very low numbers of camels shedding MERS-CoV RNA in feces (<xref ref-type="bibr" rid="cit0003">3</xref>,<xref ref-type="bibr" rid="cit0014">14</xref>). However the total numbers of animals in these studies were too low to make a significant comparison with the data presented here.</p>
+<p>In the current views on MERS-CoV epidemiology, young camels (&#x2A87; 1year) with primary infections are thought to play a bigger role in MERS-CoV transmission than older animals for which less frequent shedding is observed (<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0014">14</xref>) and who demonstrate higher rates of seroconversion (reviewed in 2). However, we observed no significant differences in MERS-CoV RNA shedding between different age groups. Moreover, the lack of correlation between viral RNA loads and levels of neutralizing antibodies in the animals, suggests limited protection and potential for reinfection despite previous exposure, similar to the situation in humans with the four common human CoVs and as observed in a camel herd in KSA (<xref ref-type="bibr" rid="cit0014">14</xref>). A problem is that the time since onset of infection could not be determined as the animals did not show overt symptoms. Therefore, it remains to be determined how the kinetics of infection are. In theory, the observed shedding of virus in the presence of neutralizing antibodies could represent sampling towards the end of an infection cycle. Alternatively, the data may reflect limited mucosal immunity as has been shown for other animal coronaviruses (<xref ref-type="bibr" rid="cit0015">15</xref>). The possibility of camel vaccination has been suggested as possible approach to controlling MERS-CoV transmission to humans. However, this may prove to be a challenging task in light of the above observations.</p>
+<p>Given the high numbers of animals shedding these viruses in dynamic environments like the Doha market and abattoir, potential human health risks need to be considered and the implementation of management alternatives (e.g. separation of na&#x00EF;ve animals from previously exposed animals and personal protective equipment for employees) might reduce the burden of MERS-CoV exposure to humans.</p>
+<fig id="f0002">
+<label>Figure 2</label>
+<caption><title>Reciprocal MERS-CoV neutralizing antibodies titers by age group (A) and correlated with &#x0394;Ct (40-Ct<sub>sample</sub>). (B) for 53 camels at central slaughterhouse, Qatar.</title>
+</caption>
+<graphic xlink:href="28305-164290-1-SP_F0002.jpg"/>
+</fig>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author">ECDC</person-group>. <article-title>Severe respiratory disease associated with Middle East respiratory syndrome Coronavirus (MERS-CoV) - seventeenth update</article-title>, <day>11</day> <month>June</month> <year>2015</year>. <publisher-loc>Stockholm</publisher-loc>: <publisher-name>ECDC</publisher-name>; <year>2015</year>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mackay</surname> <given-names>IM</given-names></string-name>, <string-name><surname>Arden</surname> <given-names>KE</given-names></string-name></person-group>. <article-title>Middle East respiratory syndrome: An emerging Coronavirus infection tracked by the crowd. Virus Res 2015i:</article-title>. <fpage>S0168</fpage>-<lpage>1702</lpage> (<issue>15</issue>) <fpage>00046</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Haagmans</surname> <given-names>BL</given-names></string-name>, <string-name><surname>Al Dhahiry</surname> <given-names>SH</given-names></string-name>, <string-name><surname>Reusken</surname> <given-names>CB</given-names></string-name>, <string-name><surname>Raj</surname> <given-names>VS</given-names></string-name> <string-name><surname>Galiano</surname> <given-names>M</given-names></string-name> <string-name><surname>Myers</surname> <given-names>R</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Middle East respiratory syndrome coronavirus in dromedary camels: an outbreak investigation. Lancet Infect Dis</article-title>. <year>2014</year>; <volume>14</volume>: <fpage>140</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Alagaili</surname> <given-names>AN</given-names></string-name>, <string-name><surname>Briese</surname> <given-names>T</given-names></string-name>, <string-name><surname>Mishra</surname> <given-names>N</given-names></string-name>, <string-name><surname>Kapoor</surname> <given-names>V</given-names></string-name> <string-name><surname>Sameroff</surname> <given-names>SC</given-names></string-name>, <string-name><surname>de Wit</surname> <given-names>E</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Middle East respiratory syndrome coronavirus infection in dromedary camels in saudi arabia. MBio</article-title>. <year>2014</year>;<day>5</day>(<issue>2</issue>).</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Memish</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Cotton</surname> <given-names>M</given-names></string-name>, <string-name><surname>Meyer</surname> <given-names>B</given-names></string-name>, <string-name><surname>Watson</surname> <given-names>S</given-names></string-name>, <string-name><surname>Alsahafi</surname> <given-names>A</given-names></string-name>, <string-name><surname>Al Rabeeah</surname> <given-names>A</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Human infection with MERS coronavirus after exposure to infected camels, Saudi Arabia</article-title>, <year>2013</year>. <source>Emerg Infect Dis</source> <year>2014</year>;<day>20</day>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Corman</surname> <given-names>VM</given-names></string-name>, <string-name><surname>Eckerle</surname> <given-names>I</given-names></string-name>, <string-name><surname>Bleicker</surname> <given-names>T</given-names></string-name>, <string-name><surname>Zaki</surname> <given-names>A</given-names></string-name>, <string-name><surname>Landt</surname> <given-names>O</given-names></string-name>, <string-name><surname>Eschbach-Bludau</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Detection of a novel human coronavirus by real-time reversetranscription polymerase chain reaction. Euro Surveill</article-title>. <year>2012</year>; <volume>17</volume> (<issue>39</issue>).</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Raj</surname> <given-names>VS</given-names></string-name>, <string-name><surname>Farag</surname>, <given-names>E</given-names></string-name>, <string-name><surname>Reusken</surname> <given-names>CB</given-names></string-name>, <string-name><surname>Lamers</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Pas</surname> <given-names>SD</given-names></string-name>, <string-name><surname>Voermans</surname> <given-names>J</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Isolation of MERS Coronavirus from a Dromedary Camel, Qatar</article-title>, <year>2014</year>; Emerg Infect Dis. <year>2014</year> <month>Feb</month>;<volume>20</volume>(<issue>8</issue>).</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Smits</surname> <given-names>SL</given-names></string-name>, <string-name><surname>Raj</surname> <given-names>VS</given-names></string-name>, <string-name><surname>Pas</surname> <given-names>SD</given-names></string-name>, <string-name><surname>Reusken</surname> <given-names>C</given-names></string-name>, <string-name><surname>Mohran</surname> <given-names>KA</given-names></string-name>, <string-name><surname>Farag</surname> <given-names>E</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Reliable typing of MERS-CoV variants with a small genome fragment. J Clin Virol</article-title>. <year>2015</year>; <volume>64</volume>: <fpage>83</fpage>-<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Reusken</surname> <given-names>CB</given-names></string-name>, <string-name><surname>Haagmans</surname> <given-names>BL</given-names></string-name>, <string-name><surname>Muller</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Gutierrez</surname> <given-names>C</given-names></string-name>, <string-name><surname>Godeke</surname> <given-names>GJ</given-names></string-name>, <string-name><surname>Meyer</surname> <given-names>B</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Middle East respiratory syndrome coronavirus neutralising serum antibodies in dromedary camels: a comparative serological study. Lancet Infect Dis</article-title>. <year>2013</year> <month>Oct</month>; <volume>13</volume> (<issue>10</issue>): <fpage>859</fpage>-<lpage>66</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chu</surname> <given-names>DKW</given-names></string-name>, <string-name><surname>Poon</surname> <given-names>LLM</given-names></string-name>, <string-name><surname>Gomaa</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Shehata</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Perera</surname> <given-names>RAPM</given-names></string-name>, <string-name><surname>Zeid</surname> <given-names>DA</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>MERS coronaviruses in dromedary camels, Egypt. Emerg Infect Dis</article-title>. <year>2014</year>; <volume>20</volume> (<issue>6</issue>): <fpage>1049</fpage>-<lpage>53</lpage></mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hemida</surname> <given-names>MG</given-names></string-name>, <string-name><surname>Perera</surname> <given-names>RA</given-names></string-name>, <string-name><surname>AlJassim</surname> <given-names>RA</given-names></string-name>, <string-name><surname>Kayali</surname> <given-names>G</given-names></string-name>, <string-name><surname>Siu</surname> <given-names>LY</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>P</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Seroepidemiology of Middle East respiratory syndrome (MERS) coronavirus in Saudi Arabia (1993) and Australia (2014) and characterisation of assay specificity. Euro Surveill</article-title>. <year>2014</year>;<volume>19</volume>(<issue>23</issue>):20828.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Corman</surname> <given-names>VM</given-names></string-name>, <string-name><surname>Jores</surname> <given-names>J</given-names></string-name>, <string-name><surname>Meyer</surname> <given-names>B</given-names></string-name>, <string-name><surname>Younan</surname> <given-names>M</given-names></string-name>, <string-name><surname>Liljander</surname> <given-names>A</given-names></string-name>, <string-name><surname>Said</surname> <given-names>MY</given-names></string-name>, <string-name><surname>Gluecks</surname> <given-names>I</given-names></string-name>, <string-name><surname>Lattwein</surname> <given-names>E</given-names></string-name>, <string-name><surname>Bosch</surname> <given-names>BJ</given-names></string-name>, <string-name><surname>Drexler</surname> <given-names>JF</given-names></string-name>, <string-name><surname>Bornstein</surname> <given-names>S</given-names></string-name>, <string-name><surname>Drosten</surname> <given-names>C</given-names></string-name>, <string-name><surname>M&#x00FC;ller</surname> <given-names>MA</given-names></string-name></person-group>. <article-title>Antibodies against MERS coronavirus in dromedary camels, Kenya, 1992-2013. Emerg Infect Dis</article-title>. <year>2014</year>;<volume>20</volume>:<fpage>1319</fpage>-<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hemida</surname> <given-names>MG</given-names></string-name>, <string-name><surname>Perera</surname> <given-names>RA</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>P</given-names></string-name>, <string-name><surname>Alhammadi</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Siu</surname> <given-names>LY</given-names></string-name>, <string-name><surname>Li</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Middle East Respiratory Syndrome (MERS) coronavirus seroprevalence in domestic livestock in Saudi Arabia, 2010 to 2013. Euro Surveill</article-title>. <year>2013</year>;<volume>18</volume>(<issue>50</issue>):20659.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hemida</surname> <given-names>MG</given-names></string-name>, <string-name><surname>Chu</surname> <given-names>DKW</given-names></string-name>, <string-name><surname>Poon</surname> <given-names>LLM</given-names></string-name>, <string-name><surname>Perera</surname> <given-names>RAPM</given-names></string-name>, <string-name><surname>Alhammadi</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Ng</surname> <given-names>H</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>MERS Coronavirus in Dromedary Camel Herd, Saudi Arabia 2014 196 [cited 2014 1504]</article-title>; Available from: <ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.3201/eid2007.140571">http://dx.doi.org/10.3201/eid2007.140571.</ext-link></mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Saif</surname> <given-names>LJ</given-names></string-name></person-group>. <article-title>Animal coronavirus vaccines: lessons for SARS. Dev Biol (Basel)</article-title>. <year>2004</year>;<volume>119</volume>:<fpage>129</fpage>-<lpage>40</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

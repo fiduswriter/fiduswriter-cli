@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20954-85579-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Molecular identification of forensically relevant Diptera inferred from short mitochondrial genetic marker</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Aly</surname>
+<given-names initials="S.M.">Sanaa Mohamed</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wen</surname>
+<given-names initials="J.">Jifang</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup> Pathology and Forensic Sciences department, School of Basic Medical Sciences, Central South University, Changsha 410013, Hunan, China;</aff>
+<aff id="aff0002"><sup>2</sup> Forensic Medicine and Clinical Toxicology department, Faculty of Medicine, Suez Canal University, Ismailia 41522, Egypt.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">E-mail address: <email>sasydayem@hotmail.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="8"/>
+<page-count count="3"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>The attracted dipterans colonize decomposing corpses immediately after death. From forensic perspective, their identification is mandatory for post mortem interval (PMI) estimation. The morphological method may be difficult or even impossible. Thus, molecular method has been suggested as an alternative. Many workers suggested that cytochrome oxidase I (COI) gene is the most suitable gene, but the assignment of which part (genetic marker) within that gene has not been determined yet (<xref ref-type="bibr" rid="cit0001">1</xref>). Previous study has been proven the efficacy of 296-bp cytochrome oxidase I (COI) gene fragment in discrimination of species belong to one dipterous family (Sarcophagidae) from Czech Republic (<xref ref-type="bibr" rid="cit0002">2</xref>). Because of the announced genetic variations in insect from different geographical origin, these data could not be applied to any other location so that it has to be evaluated on regional scale (<xref ref-type="bibr" rid="cit0003">3</xref>). Moreover, it is important to examine more than one dipterous family to simulate the condition after database construction (<xref ref-type="bibr" rid="cit0004">4</xref>). Therefore, the present study evaluated 296-bp COI as mitochondrial genetic marker in identification of dipterous samples.</p>
+<p>Analysis of the most important Chinese taxa associated with cadavers (<xref ref-type="bibr" rid="cit0004">4</xref>), representing 13 species belong to Calliphoridae [<italic>Chrysomya megacephala, C. rufifacies, C. albiceps, Lucilia sericata, L. cuprina, L. bazini, L. porphyrina, L. caesar</italic>], Sarcophagidae [<italic>Sarcophaga albiceps, Sarcophaga dux, Helicophagella melanura</italic>], and Muscidae [<italic>Musca domestica</italic> and <italic>Musca autumnalis</italic>]. Furthermore, the 3 Egyptian species were <italic>L. sericata</italic>, <italic>C. albiceps</italic> and <italic>M. domestica</italic> which are considered most common taxa associated with corpse (<xref ref-type="bibr" rid="cit0005">5</xref>). Collection of samples from 2 geographical locations is very important to evaluate the dual role of these markers not only in species level but on population level. Phylogenetic tree based on the COI sequence was constructed by NJ (neighbour-joining) method using K2P (Kimura two-parameter) model implemented in the MEGA5 (Molecular Evolutionary Genetics Analysis) and the tree was tested by 1000 bootstrap replicates.</p>
+<p>All tested species displayed 0-1&#x0025; intraspecific variations. The low intraspecific variation in the 3 species which have been collected from 2 different countries indicates the value of mitochondrial genetic marker in interspecific distinction (<xref ref-type="bibr" rid="cit0006">6</xref>,<xref ref-type="bibr" rid="cit0007">7</xref>). The minimum interspecific variations were 4&#x0025; between <italic>L. sericata</italic> /<italic>L. cuprina</italic> and <italic>C. megacephala</italic>/<italic>C. albiceps</italic>. The maximum interspecific nucleotide divergence has been observed between 3 Sarcophagidae species (10&#x0025;). There is no overlapping between maximum intraspecific and minimum interspecific nucleotide divergence that could give indication about successful species-level resolution (<xref ref-type="bibr" rid="cit0008">8</xref>). At species level in the constructed NJ tree, high bootstrap values provide robust support for the monophyly of all tested species. Unexpectedly, the 2 tested Calliphoridae subfamilies (Chrysomyinae and Luciliinae) failed to join together. Cluster of Chrysomyinae joined with Muscidae and Luciliinae joined with Sarcophagidae. Thus, these results were not consistent with the taxonomic key-based identification.</p>
+<p>In conclusion, in spite of obtaining the 296-bp COI fragment was simple, reproducible and cheap but phylogenetic data were not completely in accordance with the traditional morphological classification, indicating limitation in its usefulness especially with database construction. This gives indication that solely use of this short genetic marker in identification is unsafe.</p>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dai</surname> <given-names>QY</given-names></string-name>, <string-name><surname>Gao</surname> <given-names>Q</given-names></string-name>, <string-name><surname>Wu</surname> <given-names>CS</given-names></string-name>, <string-name><surname>Chesters</surname> <given-names>D</given-names></string-name>, <string-name><surname>Zhu</surname> <given-names>CD</given-names></string-name>, <string-name><surname>Zhang</surname> <given-names>AB.</given-names></string-name></person-group> <article-title>Phylogenetic reconstruction and DNA barcoding for closely related pine moth species (<italic>Dendrolimus</italic>) in China with multiple gene markers</article-title>, <source>PLoS ONE</source>. <year>2012</year>; <volume>7</volume>(<issue>4</issue>): <comment>e32544. doi</comment>:<pub-id pub-id-type="doi">10.1371/journal.pone.0032544</pub-id>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zehner</surname> <given-names>R</given-names></string-name>, <string-name><surname>Amendt</surname> <given-names>J</given-names></string-name>, <string-name><surname>Schutt</surname> <given-names>S</given-names></string-name>, <string-name><surname>Sauer</surname> <given-names>J</given-names></string-name>, <string-name><surname>Krettek</surname> <given-names>R</given-names></string-name>, <string-name><surname>Povolny</surname> <given-names>D.</given-names></string-name></person-group> <article-title>Genetic identification of forensically important flesh flies (Diptera: Sarcophagidae)</article-title>. <source>Int J Legal Med</source>. <year>2004</year>; <volume>118</volume>:<fpage>245</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Anderson</surname> <given-names>GS.</given-names></string-name></person-group> <article-title>Factors that influence insect succession on carrion</article-title>. In: <person-group person-group-type="editor"><string-name><surname>Byrd</surname> <given-names>JH</given-names></string-name>, <string-name><surname>Castner</surname> <given-names>JL</given-names></string-name></person-group>, editors. <source>Forensic entomology: The utility of arthropods in legal investigations</source>. <publisher-loc>Boca Raton</publisher-loc>: <publisher-name>CRC Press</publisher-name>; <year>2009</year>. p. <fpage>201</fpage>-<lpage>50</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Aly</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Wen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>X</given-names></string-name>, <string-name><surname>Cai</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Cytochrome oxidase II gene &#x201C;short fragments&#x201D; applicability in identification of forensically important insects</article-title>. <source>Rom J Leg Med</source>. <year>2012</year>; <volume>3</volume>:<fpage>231</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Aly</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Wen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>X</given-names></string-name>, <string-name><surname>Cai</surname> <given-names>J</given-names></string-name>, <string-name><surname>Liu</surname> <given-names>Q</given-names></string-name>, <string-name><surname>Zhong</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Identification of forensically important arthropods on exposed remains during summer season in northeastern Egypt</article-title>. <source>J Cent South Univ (Med Sci)</source>, <year>2013</year>;<volume>38</volume>(<issue>1</issue>):<fpage>1</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Harvey</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Mansell</surname> <given-names>MW</given-names></string-name>, <string-name><surname>Villet</surname> <given-names>MH</given-names></string-name>, <string-name><surname>Dadour</surname> <given-names>IR.</given-names></string-name></person-group> <article-title>Molecular identification of some forensically important blowflies of southern Africa and Australia</article-title>. <source>Med Vet Entomol</source>. <year>2003</year>; <volume>17</volume>: <fpage>363</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Aly</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Wen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>X.</given-names></string-name></person-group> <article-title>Identification of forensically important Sarcophagidae (Diptera) based on partial mitochondrial COI and COII genes</article-title>. <source>Am J Forensic Med Pathol</source>. <year>2013</year>. <comment>doi</comment>: <pub-id pub-id-type="doi">10.1097/PAF.0b013e31828c390e</pub-id> <comment>[Epub ahead of print]</comment>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Meiklejohn</surname> <given-names>KA</given-names></string-name>, <string-name><surname>Wallman</surname> <given-names>JF</given-names></string-name>, <string-name><surname>Dowton</surname> <given-names>M.</given-names></string-name></person-group> <article-title>DNA-based identification of forensically important Australian Sarcophagidae (Diptera)</article-title>. <source>Int J Legal Med</source>. <year>2011</year>; <volume>125</volume>: <fpage>27</fpage>-<lpage>32</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">15315-44533-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>LETTER TO THE EDITOR</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Making science animations: new possibilities for making science accessible to the public</article-title>
+<alt-title alt-title-type="running-title">Science animations for the public</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>May</surname>
+<given-names initials="I.">Inga</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Carlson</surname>
+<given-names initials="D.">David</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ardyna</surname>
+<given-names initials="M.">Mathieu</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Geoffroy</surname>
+<given-names initials="M.">Maxime</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Heikkil&#x00E4;</surname>
+<given-names initials="M.">Maija</given-names>
+</name>
+<xref ref-type="aff" rid="aff0005"/>
+<xref ref-type="aff" rid="aff0006"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Department of Geography, Ludwig Maximilians University Munich, DE-80333 Munich, Germany</aff>
+<aff id="aff0002"><sup>2</sup>Association of Polar Early Career Scientists, University of Troms&#x00F8;, Central Administration&#x00A0;B357, NO- 9037 Troms&#x00F8;, Norway</aff>
+<aff id="aff0003"><sup>3</sup>International Polar Year International Programme Office, British Antarctic Survey, High Cross, Madingley Road, CB3 0ET Cambridge, UK</aff>
+<aff id="aff0004"><sup>4</sup>Department of Biology, Universit&#x00E9; Laval, Qu&#x00E9;bec, Qu&#x00E9;bec G1V 0A6, Canada</aff>
+<aff id="aff0005"><sup>5</sup>Centre for Earth Observation Science, Department of Environment and Geography, University of Manitoba, Winnipeg, Manitoba R3T 2N2, Canada</aff>
+<aff id="aff0006"><sup>6</sup>Freshwater Institute, Fisheries and Oceans Canada, 501 University Crescent, Winnipeg, Manitoba R3T 2N6, Canada</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Correspondence: Inga May, Department of Geography, Ludwig Maximilians University Munich, DE-80333 Munich, Germany. E-mail <email>ingamay@gmx.de</email>.</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>International Polar Year</kwd>
+<kwd>outreach</kwd>
+<kwd>science education</kwd>
+<kwd>science communication</kwd>
+<kwd>animated presentations</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="4"/>
+<page-count count="8"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>Lubchenco challenges scientists to &#x201C;(<xref ref-type="bibr" rid="cit0001">1</xref>) address the most urgent needs of society, in proportion to their importance; (<xref ref-type="bibr" rid="cit0002">2</xref>) communicate their knowledge and understanding widely in order to inform decisions of individuals and institutions; and (<xref ref-type="bibr" rid="cit0003">3</xref>) exercise good judgment, wisdom, and humility&#x201D; (1998: 495). As participants in the International Polar Year (IPY) of 2007-08, we hope we contributed to the first challenge. Here we address the second challenge, effective science communications.</p>
+<p>The IPY occurred as visualization technologies such as &#x201C;flying&#x201D; explorations of geographic and geo-referenced data, zooms and rotations of 3-dimensional data, animated and sequential displays of X-Y, position and time series data, and video vignettes became increasingly familiar to the public from popular and commercial sources, while they remained rarely used by the scientific community. The IPY therefore emphasized the urgent need for informative communication products in attractive formats to establish and reinforce links between science and the public in order to raise the general consciousness about the challenges we face in the polar regions as well as globally. Two recent guides to effective science communication (Schultz <xref ref-type="bibr" rid="cit0004">2009</xref>; Baeseman et al. <xref ref-type="bibr" rid="cit0001">2010</xref>) recommend the use of animations and video in presentations; a thoughtful comment by Baeseman points out that multi-sensory content (e.g., video and sound) can enhance learning experiences for people with dyslexia or other learning challenges. However, practical information on how to build such products is scarce.</p>
+<p>At the Association of Polar Early Career Scientists workshop in Victoria, Canada, in December 2009, IM, MA, MG and MH&#x2014;young polar researchers from four different countries&#x2014;and DC agreed to confront the null hypothesis that an average scientist, using normal and available tools, <italic>can not</italic> produce effective science animations to communicate research results and conclusions.</p>
+<p>Among the five of us, we used four personal computers equipped with the Windows Office 2007 package and one MacBook running both Office 2007 and iWork 2008. As a consequence, our presentation software options included PowerPoint 2007 and Keynote 2008.</p>
+<p>By June 2010, six months after our initial meeting, all of the authors had developed the skills and mechanisms to make, with relative ease, an effective science animation, without narration, of about 3-4 minutes length. The exact sequences of components and steps involved in building these animations varied depending on content (data vs. graphic objects) and presentation software (Keynote vs. PowerPoint) but for most of us involved the basic steps shown in <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>The basic steps involved in building animations using readily available tools on personal computers.</title></caption>
+<table>
+<tr>
+<td align="left">Step</td>
+<td align="left">Action</td>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="left">Create an initial draft of the intended content and its visualization.</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="left">Build and assemble graphics components, from drawing tools, images, clip art or spreadsheets.</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="left">Import and assemble pre-existing graphics components within the presentation software, or use the drawing tools of the presentation software to create graphics objects.</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="left">Use animation functions of the presentation software to display and move the graphics objects in sequence, as if for a presentation.</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="left">Optimize colours, labels, timing and other graphic formats for video use.</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="left">Using functions inherent to the presentation software or external conversion software, export the presentation to a movie file.</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="left">If necessary, convert the exported movie file format to .mov.</td>
+</tr>
+</table>
+</table-wrap>
+<p>All of us created at least one animation related to our specific research interests, and we developed reliable ways to share our products. Those of us making our first animations invested an average time of three days to create what we deemed a satisfactory product. <xref ref-type="table" rid="t0002">Table 2</xref> summarizes our steps and choices, decisions that proved most important to our production, our collaboration and the quality of our final products.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>A summary of the main issues and options that proved most important to the production, sharing and presentation of our animations. Options in boldface were those that we selected.</title></caption>
+<table>
+<tr>
+<td align="left">Issues</td>
+<td align="left"></td>
+<td align="left">Options</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Animation tools</td>
+<td align="left"><bold>Export from PowerPoint<sup>a</sup> or Keynote</bold></td>
+<td align="left">Flash</td>
+<td align="left">Higher-level tools (Java)</td>
+</tr>
+<tr>
+<td align="left">Movie formats</td>
+<td align="left">.wmv</td>
+<td align="left"><bold>.mov</bold></td>
+<td align="left">.m4v</td>
+</tr>
+<tr>
+<td align="left">Share and exchange files</td>
+<td align="left">E-mail</td>
+<td align="left">Proprietary compression formats</td>
+<td align="left"><bold>Dropbox</bold></td>
+</tr>
+<tr>
+<td align="left">Optimize for projection</td>
+<td align="left"><bold>Calibrate computer displays</bold></td>
+<td align="left"><bold>Use bold colours, high contrast</bold></td>
+<td align="left">Test and adjust projectors</td>
+</tr>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>a</label><p>We used PPT to Video, free software from Acoolsoft, to export animations from PowerPoint.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>The full set of animations was presented by IM at the IPY conference in Oslo in the summer of 2010. Consistent with the IPY&#x2019;s policy of making the data and results of the IPY freely available via open access channels, we offer our animations, as well as a step-by-step &#x201C;how to&#x201D; movie for creating such products, as supplementary material on the <italic>Polar Research</italic> website and at <ext-link ext-link-type="uri" xlink:href="http://www.educapoles.org/projects/project&#x005F;detail/apecs&#x005F;scientific&#x005F;animations/">http://www.educapoles.org/projects/project&#x005F;detail/apecs&#x005F;scientific&#x005F;animations/</ext-link>.</p>
+<p>Examples presented by one of us (DC) allowed us to recognize that using Flash would enlarge our animation possibilities and enhance the quality of our products. However, many of us would require time and training to gain skill in using those more complex tools, and we did not find a way to share our single Flash user license among all of us. Because of time constraints, and in view of our objective to use easily available tools and methods, we rejected using Flash and instead chose to use the animation and export functions within our presentation software for this project.</p>
+<p>We considered the common movie formats .avi, .m4v, .mp4 and .wmv but found that even among personal computer users not all of us could view all formats. Due to the widespread use of the .mov format and with easy accessibility on our computers of free .mov viewing software (e.g., QuickTime), we adopted the .mov format for all our products. For our simple animations, use of a lossy format such as .mov had no discernable impact on final quality.</p>
+<p>As some of the .mov files exceeded 30 megabytes, we could not share these files as e-mail attachments. Instead, we set up and shared a Dropbox (<ext-link ext-link-type="uri" xlink:href="http://www.dropbox.com">www.dropbox.com</ext-link>) for movie files and documents. The use of this free file-sharing service enabled us each to deliver the latest versions of movies into a folder designated for access and viewing by all of the other team members. We did several iterations of comment and evaluation by e-mail, and one additional mutual projection test and evaluation at the conference in Oslo.</p>
+<p>We looked carefully at issues of composition, colour and contrast and learned to develop our initial pleasing-to-our-eye palettes into clear and bold imagery better suited to the vagaries of projectors and classrooms. We learned to adjust, whenever possible, the colour control parameters of classroom or auditorium projection systems, parameters that might otherwise detract from our careful preparations. We also identified the colour calibration of our own laptop screens or desktop monitors as a useful step to help maintain fidelity between our intended designs and eventual projected products.</p>
+<p>Recognizing students as an open-minded and inquiring audience, one exposed to the vast and visually-rich world of &#x201C;infotainment&#x201D;, we worked with teachers to better understand how to develop and modify our products for classroom use. We created and distributed a questionnaire (available at <ext-link ext-link-type="uri" xlink:href="http://www.apecs.is/outreach/1636-animated-graphics-survey">http://www.apecs.is/outreach/1636-animated-graphics-survey</ext-link>) to gain knowledge about hardware and software equipment at an average middle or high school as well as to understand teachers&#x2019; capabilities and concerns for use and sharing of video products.</p>
+<p>Responses to the questionnaire indicated that animations should not be longer than 2-5 minutes and that most of the schools are equipped with at least one computer and a projector that could show short movies like ours. Our questionnaire revealed a broad consensus that students need to understand the largest changes associated with global warming and that examples from the polar regions can act as a &#x201C;hook&#x201D; to grab students&#x2019; interest in science. Many teachers also felt that a major goal should be to provide students with tools to evaluate climate change information they receive from mass media. As polar regions are not included in the curriculum of most school systems, help from outside, such as these animations, seemed to be very welcome.</p>
+<p>We combined all the animations into one presentation to an assembled group of educators and scientists at the conference in Oslo. That audience, which included many high-school teachers who had attended the international polar teachers workshop prior to the Oslo conference, responded very positively to our products and stimulated a fruitful discussion between scientists and educators. We heard enthusiasm as well as valuable suggestions for improvement and we got a clear impression that teachers were grateful that scientists had initiated such projects to provide them with accessible material. We also received positive responses from other researchers, senior as well as earlier-career scientists. Our science colleagues generally showed great enthusiasm about this project, both for the utility and impact of the products and for the information we had developed about how&#x2014;and how easily&#x2014;to make such products.</p>
+<p>Our short collaborative project effectively refuted our initial hypothesis. We demonstrated that with a relatively small effort any scientist can produce an animated presentation of her or his research in a form and format understandable and accessible by anybody. We believe the process of making products such as animations, combined with interactions with teachers and other users, will raise scientists&#x0027; awareness for the necessity of interaction with the public. We react to a recent assessment&#x2014;&#x201C;&#x2026; science education has become&#x2014;with notable bright spots to be sure&#x2014;a joyless, alienating and frustrating experience for millions and millions of kids&#x201D; (Goodenough <xref ref-type="bibr" rid="cit0002">2011</xref>)&#x2014;with the hope that we have described useful and accessible steps that will encourage more scientists to produce and share interesting and effective animations.</p>
+<p>Inspired and motivated by very positive feedback from teachers and scientists, we intend to push this outreach project further. We intend to: (<xref ref-type="bibr" rid="cit0001">1</xref>) explore the possibilities and technologies to add narrations to our existing animations; (<xref ref-type="bibr" rid="cit0002">2</xref>) identify platforms where everybody can access our animations; (<xref ref-type="bibr" rid="cit0003">3</xref>) demonstrate the utility of our animations on digital tablets such as an iPad; (<xref ref-type="bibr" rid="cit0004">4</xref>) incorporate our products into the larger framework of the Polar Information Commons.</p>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Baeseman</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Huffman</surname> <given-names>L.</given-names></string-name>, <string-name><surname>Timm</surname> <given-names>K.</given-names></string-name> &#x0026; <string-name><surname>Warburton</surname> <given-names>J</given-names></string-name></person-group>. <year>2010</year>. <chapter-title>Tips and tricks for science presentations</chapter-title>. In <person-group person-group-type="editor"><string-name><given-names>B.</given-names> <surname>Kaiser</surname></string-name></person-group> (ed.): <source><italic>Polar science and global climate&#x2014;an international resource for education and outreach</italic></source>. Pp. <fpage>129</fpage>-<lpage>141</lpage>. <publisher-loc>Edinburgh Gate, Harlow</publisher-loc>: <publisher-name>Pearson Education Ltd</publisher-name>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Goodenough</surname> <given-names>U</given-names></string-name></person-group>. <year>2011</year>. <source>It&#x2019;s time for a new narrative; it&#x2019;s time for &#x2018;big history&#x2019;</source>. Accessed on the internet at <comment><ext-link ext-link-type="uri" xlink:href="http://www.npr.org/blogs/13.7/2011/02/10/133652898/its-time-for-a-new-narrative-its-time-for-big-history">http://www.npr.org/blogs/13.7/2011/02/10/133652898/its-time-for-a-new-narrative-its-time-for-big-history</ext-link> on 27 April 2011</comment>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lubchenco</surname> <given-names>J</given-names></string-name></person-group>. <year>1998</year>. <article-title>Entering the century of the environment: a new social contract for science</article-title>. <source><italic>Science</italic></source> <volume>279</volume>, <fpage>471</fpage>&#x2013;<lpage>479</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Schultz</surname> <given-names>D</given-names></string-name></person-group>. <year>2009</year>. <source><italic>Eloquent science: a practical guide to becoming a better writer, speaker and atmospheric scientist</italic></source>. <publisher-loc>Boston</publisher-loc>: <publisher-name>American Meteorological Society</publisher-name>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

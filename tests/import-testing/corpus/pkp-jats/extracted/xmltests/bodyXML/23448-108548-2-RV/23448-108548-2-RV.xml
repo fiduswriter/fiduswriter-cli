@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">23448-108548-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Secular trends in sex ratios at birth in the Middle East over the past sixty</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Victor</surname>
+<given-names initials="G.">Grech</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001">Department of Paediatrics, Mater Dei Hospital, Malta</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Corresponding author</bold> Prof. Victor Grech, Department of Paediatrics, Mater Dei Hospital, Malta Tel 356 99495813 email: <email>victor.e.grech@gov.mt</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-12-08"><day>08</day><month>12</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<kwd-group kwd-group-type="author"><title>Keywords</title><kwd>Sex Ratio</kwd><kwd>Middle East</kwd><kwd>Birth Rate/*trends</kwd><kwd>Infant</kwd><kwd>Newborn</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="3"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title>Secular trends in sex ratios at birth in the Middle East over the past sixty years</title>
+<p>The male to female ratio of live births (M/F) is expected to approximate 0.515. Stress has been shown to decrease M/F,[<xref ref-type="bibr" rid="cit0001">1</xref>] while long-duration warfare (such as the World Wars) increases it.[<xref ref-type="bibr" rid="cit0002">2</xref>] This study identifies secular trends in M/F in the Middle East from a World Health Organization (WHO) dataset that includes the past sixty years. The only viable datasets available were those of Israel, Egypt and Kuwait. Chi tests (including trend testing) were applied.</p>
+<p>There were 34644020 live births available for analysis. Israel displays a significant decline in M/F from 1950-89 (<italic>x</italic> trend = 10.1, p = 0.0014). There was one outlier value in 1981 where M/F dips significantly. M/F then appears to stabilise.</p>
+<p>Egypt also shows an overall (albeit less smooth) decline in M/F from 1955-2012 (<italic>x</italic> trend=7664.108, p&#x003C;0.0001). There was also a single outlier value in 1979 where M/F dips significantly.</p>
+<p>Kuwait shows a significant decline M/F from 1972-87 (<italic>x</italic> trend=7.9, p=0.005). M/F then increases sharply and significantly from 1985-87 to 1993-95 (data missing for 1988-92) and this shift is statistically significant (x=7.9, p=0.0005 &#x2013; table 3). M/F then declines again over the period 1993-2009 (<italic>x</italic> trend=15.9, p&#x003C;0.0001).</p>
+<p>M/F has been shown to be declining in Europe and in North America,[<xref ref-type="bibr" rid="cit0003">3</xref>] and the results obtained in this study are in accordance with this trend.</p>
+<p>In 1978, Egypt and Israel signed the Camp David Accords, which resulted in the signing of the Israel-Egypt Peace Treaty in the following year. One wonders whether these events are somehow related to the Egyptian M/F dip in 1979.</p>
+<p>In 1981, Israeli forces destroyed a nuclear reactor that was still under construction near Baghdad. One wonders whether the spectre of war provided sufficient stress to cause a dip in M/F in Israel.</p>
+<p>In conclusion, this study shows that M/F in this region, for the countries available for study, is in decline, similar to the situation in Europe and North America.[<xref ref-type="bibr" rid="cit0003">3</xref>]</p>
+</sec>
+</body><back>
+<ack><title>Acknowledgments</title>
+<p>Mie Inoue and Gauden Galea from the World Health Organisation.</p></ack>
+<sec><title>Competing interests</title>
+<p>None.</p></sec>
+<sec><title>Funding</title>
+<p>None.</p></sec>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Catalano</surname> <given-names>RA</given-names></string-name></person-group>. <article-title>Sex ratios in the two Germanies: a test of the economic stress hypothesis</article-title>. <source>Hum Reprod</source>. <year>2003</year>;<volume>18</volume>:<fpage>1972</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Houdaille</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Le rapport de masculinite</article-title>. <source>Population et. Societes</source> <year>1973</year>;<volume>61</volume>:<fpage>1</fpage>&#x2013;<lpage>3</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Grech</surname> <given-names>V</given-names></string-name>, <string-name><surname>Vassallo-Agius</surname> <given-names>P</given-names></string-name>, <string-name><surname>Savona-Ventura</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Secular trends in sex ratios at birth in North America and Europe over the second half of the 20th century</article-title>. <source>J Epidemiol Community Health</source>. <year>2003</year>;<volume>57</volume>:<fpage>612</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

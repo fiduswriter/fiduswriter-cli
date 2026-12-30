@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">18959-63620-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Original Research Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Survival of Sami and non Sami cancer patients in Finnish Lapland</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Soininen</surname>
+<given-names initials="L.">Leena</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Pokhrel</surname>
+<given-names initials="A.">Arun</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dyba</surname>
+<given-names initials="T.">Tadek</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Pukkala</surname>
+<given-names initials="E.">Eero</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hakulinen</surname>
+<given-names initials="T.">Timo</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup> University of Helsinki, Helsinki, Finland</aff>
+<aff id="aff0002"><sup>2</sup> Finnish Cancer Registry, Institute for Statistical and Epidemiological Cancer Research, Helsinki, Finland</aff>
+<aff id="aff0003"><sup>3</sup> School of Health Sciences, University of Tampere, Tampere, Finland</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Leena Soininen University of Helsinki Vy&#x00F6;katu 2 B 35 FI-00160 Helsinki FINLAND Email: <email>leena.soininen@fimnet.fi</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2011-12-20">
+<day>20</day>
+<month>12</month>
+<year>2011</year>
+</date>
+<date date-type="rev-recd" iso-8601-date="2012-04-25">
+<day>25</day>
+<month>04</month>
+<year>2012</year>
+</date>
+<date date-type="accepted" iso-8601-date="2012-05-25">
+<day>25</day>
+<month>05</month>
+<year>2012</year>
+</date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Objectives.</bold> The incidence of cancer among the indigenous Sami people of Northern Finland is lower than among the Finnish general population. The survival of Sami cancer patients is not known, and therefore it is the object of this study.</p>
+<p><bold>Study design.</bold> The cohort consisted of 2,091 Sami and 4,161 non-Sami who lived on 31 December 1978 in the two Sami municipalities of Inari and Utsjoki, which are located in Northern Finland and are 300-500 km away from the nearest central hospital. The survival experience of Sami and non-Sami cancer patients diagnosed in this cohort during 1979-2009 was compared with that of the Finnish patients outside the cohort.</p>
+<p><bold>Methods.</bold> The Sami and non-Sami cancer patients were matched to other Finnish cancer patients for gender, age and year of diagnosis and for the site of cancer. An additional matching was done for the stage at diagnosis. Cancer-specific survival analyses were made using the Kaplan-Meier method and Cox regression modeling.</p>
+<p><bold>Results.</bold> There were 204 Sami and 391 non-Sami cancer cases in the cohort, 20,181 matched controls without matching with stage, and 7,874 stage-matched controls. In the cancer&#x2013;specific analysis without stage variable, the hazard ratio for Sami was 1.05 (95&#x0025; confidence interval 0.85&#x2013;1.30) and for non-Sami 1.02 (0.86&#x2013;1.20), indicating no difference between the survival of those groups and other patients in Finland. Likewise, when the same was done by also matching the stage, there was no difference in cancer survival.</p>
+<p><bold>Conclusion.</bold> Long distances to medical care or Sami ethnicity have no influence on the cancer patient survival in Northern Finland.</p>
+<p>(Int J Circumpolar Health 2012)</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>Sami</kwd>
+<kwd>cancer</kwd>
+<kwd>cancer survival</kwd>
+<kwd>arctic population</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="0"/>
+<ref-count count="16"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The Sami are the indigenous people of Northern Finland, Sweden, Norway and Russia. Today there are about 70,000 Sami in these countries. In Finland, there were about 10,000 Sami in the year 2011, when they were counted for the election of the Sami Parliament. More than 65&#x0025; of them were living outside of their traditional homeland, which consists of the three northernmost municipalities of Finland - Inari, Utsjoki, Enonteki&#x00F6;, and the northern part of the Sodankyl&#x00E4; municipality. In the Inari municipality, there are three Sami groups - Inari Sami, Skolt Sami and Northern Sami - all with cultural, linguistic and health differences. In the same area, there are also non-Sami, some families have been there already for several generations. Utsjoki is the only municipality in Finland with a Sami majority. The living habits of the Sami nowadays are rather similar to those of the non-Sami, because both of them have been influenced from the other. The Sami are genetically different from the rest of the Finnish population. Until about 1960s, the Finnish Sami were rather isolated and did not get many stimuli and influences from outside (<xref ref-type="bibr" rid="cit0001">1</xref>).</p>
+<p>The disease pattern of the Sami differs from that of the general population in their countries and from the non-Sami in the same area (<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0010">10</xref>). The mortality and cancer incidence of the Sami groups have been studied previously, and hence it is known that the Finnish Sami groups have cancer incidence patterns that are different from each other and from the non-Sami population (<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0010">10</xref>). The cancer incidence of the Sami was significantly lower (SIR 0.64) than that of the Finnish general population and also lower than that of the non-Sami population in the same region (<xref ref-type="bibr" rid="cit0004">4</xref>). On the other hand, the total mortality of the Sami was higher due to non-disease mortality (<xref ref-type="bibr" rid="cit0010">10</xref>). It is not known if the survival of the Sami cancer patients differs from that of the general population. The survival of the non-Sami cancer patients from the same area has not been studied, either.</p>
+<p>Until the 1990s the nearest oncologist worked in Oulu University Hospital and consulted from time to time in the main hospital of Lapland (Lapland Central Hospital) in Rovaniemi. The most remote village in &#x201C;Samiland&#x201D; is Nuorgam, about 500 km from Rovaniemi and 700 km from Oulu.</p>
+<p>The aim of the study is to assess cancer patient survival among the Sami and non-Sami living hundreds of kilometers north from the nearest central hospital, and to compare it with the survival experience of average Finnish cancer patients. This setting allows estimation of the impacts of long distance, and of factors related to genetic background and/or lifestyle of the Sami to the survival of the cancer patients.</p>
+</sec>
+<sec id="s0002">
+<title>Material and Methods</title>
+<sec id="s0002-0001">
+<title>The cohort</title>
+<p>All persons living in two Sami municipalities in northernmost Finland (Inari and Utsjoki) on 31 December 1978 were identified from the Finnish Population Information System. The Sami were identified by using the material of the Finnish International Biological Program, Human Adaptability section. Those data were produced by interviewing the Sami themselves and by genealogical sources (<xref ref-type="bibr" rid="cit0001">1</xref>,<xref ref-type="bibr" rid="cit0011">11</xref>). In the current study, a person representing at least 75&#x0025; of any ethnic subgroup of Sami was classified as a Sami. A non-Sami is a person without any Sami ethnicity. The mixed group with 1-25&#x0025; of Sami ethnicity was excluded. Because of historical computational reasons, the non-Sami were restricted to those born between the 1st and 24th day of any month of any year. The final cohort consisted of 2,091 Sami and 4,161 non-Sami people.</p>
+<p>All persons in this cohort had personal identity codes given to all residents who have lived in Finland in 1967 or later and used in all person registers in Finland. The cohort was updated from Statistics Finland with information on dates and causes of death up to 31 December 2009. Dates of emigration were obtained from the National Population Register. The cohort was also linked with the Finnish Cancer Registry including incident cancer cases diagnosed during 1979-2009.</p>
+</sec>
+<sec id="s0002-0002">
+<title>Statistical analyses</title>
+<p>Cancer-specific survival analysis was employed. The outcome is a net survival measure representing survival from a specified cause of death, in this case the patient`s cancer, in the absence of other causes of death. The survival times of individuals who died from causes other than those specified are considered to be censored.</p>
+<p>The cancer-specific survival experience of patients classified as Sami and non-Sami was compared with that of the Finns outside the cohort. The 5-year cancer-specific survival was estimated only for all cancers combined because of the small numbers of individual cancers.</p>
+<p>To produce comparative cancer-specific survival figures, the Sami cancer patients were matched to other Finnish cancer patients obtained from the Finnish Cancer Registry with respect to site, gender, age at diagnosis and year of diagnosis, and in a separate analysis also with respect to the stage. The stage was analyzed in five categories: (i) localized; (ii) regional; (iii) distant; (iv) non-localized, not known whether regional or distant; and (v) unknown. All available controls were accepted into the analyses. A similar matching was also made for non-Sami cancer patients.</p>
+<p>Cancer-specific analyses were conducted using the matched Cox regression model (<xref ref-type="bibr" rid="cit0012">12</xref>). Weighted survival analyses were made separately for Sami and Non-Sami cancer patients using the Kaplan-Meier method. The weight for each matched control was calculated as the inverse of the number of controls for each case (i.e., weight &#x003D; 1/number of controls for each case). The statistical software STATA was used to calculate 5-year cumulative weighted cause-specific survival figures.</p>
+<p>In addition to the cancer-specific analyses, regular matched overall or all-cause survival analyses were also performed, disregarding the cause of death information.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>There were 204 cancer cases in the Sami cohort, 391 in the non-Sami cohort. The number of controls was 20,181 when cancer patients were matched with respect to site, gender, age at diagnosis and year of diagnosis and 7,874 when also matched with respect to stage. Survival until 5 years after diagnosis was first compared without considering the stage and later also matching for stage.</p>
+<p>In the cancer-specific analysis without stage variable, the hazard ratio for Sami was 1.05 (95&#x0025; CI 0.85&#x2013;1.30) and for non-Sami 1.02 (0.86&#x2013;1.20). When the Sami cancer patients were also matched according to the stage of the cancer, the cancer-specific analyses gave a hazard ratio for the Sami 1.02 (0.78&#x2013;1.33) and for the non-Sami 1.10 (0.91&#x2013;1.33).</p>
+<p>The hazard ratios in the all-cause observed 5-year survival analysis were 1.13 (0.94&#x2013;1.37) for the Sami and 0.97 (0.84&#x2013;1.12) for the non-Sami.</p>
+<p>In the survival curves (<xref ref-type="fig" rid="f0001">Figure 1</xref>.) a small difference can be seen between survival of the Sami and matched controls. This difference, however, is not statistically significant as the numbers above show. The survival curves for the non-Sami and matched controls are practically identical. The curves of Sami and non-Sami and their matched controls run at different levels in the figures.</p>
+<fig id="f0001"><label>Figure 1.</label> <caption><title>Cumulative cancer-specific survival curves of all cancer sites combined for the Sami and non-Sami cancer patients in Inari and Utsjoki compared with controls of Finnish population, matched with respect to site, gender, age at diagnosis and year of diagnosis.</title></caption>
+<graphic xlink:href="18959-63620-1-LE_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>This is the first assessment of the cancer survival of the Sami. Only the survival of all sites of cancer could be assessed because of the low number of cancer cases. Because the different Sami groups could only be assessed together due to the small numbers of cancer cases in each of them, the possible survival differences between the Sami categories could not be assessed.</p>
+<p>The starting assumption of this study was that both genetic or lifestyle features of the Sami, and long distances to the medical care and to hospitals could have an influence on the survival of cancer. The results, however, do not support these hypotheses.</p>
+<p>About half of the Sami people in this cohort were born before 1950, and hence have been living according to the traditional Sami culture. The main livelihoods were reindeer herding, fishing and hunting. The quality of food was healthy, including reindeer meat, fish and berries. Before the era of cars and other motor vehicles, the Sami had to do a lot of exercise. The increased communication between the Sami area and other districts brought along more smoking, alcohol drinking, and unhealthy eating habits, but also a higher living standard, better health care and facilities, making life easier. Finnish legislation since 1969 has made it possible to get a 75&#x0025; subsidy for the costs for building new reindeer farms, and in that way affecting the well-being and health of reindeer herders. The Skolt Sami have their own legislation, which helps their living conditions. From the 1970s, the ways of life of the Sami and the non-Sami have been very much alike, also with regard to how they seek health services.</p>
+<p>There is very little cancer survival data concerning arctic indigenous populations. A publication from the USA describes and compares cancer-specific survival ratios of patients of six major racial or ethnic groups during the years 1975-1997 in the USA (<xref ref-type="bibr" rid="cit0013">13</xref>). In 1975-1987, the cancer survival ratio of American Indian and Alaskan Native patients was the lowest; 25&#x0025; in males and 36&#x0025; in females (<xref ref-type="bibr" rid="cit0013">13</xref>). The respective ratios for the non-Hispanic Whites were 35&#x0025; and 46&#x0025;. Although the 5-year survival ratios of cancer patients during 1988-1997 in any group were more favorable than in 1975-1987, the differences between ethnic groups persisted. An 11 percent-unit lower all-site cancer survival ratio was reported in a comparison between the Alaska Natives and the USA Caucasian cancer patients in 1984-1994 (<xref ref-type="bibr" rid="cit0014">14</xref>). There are no data on the survival of Sami cancer patients before 1979. However, the mortality/incidence ratios in the Northernmost Finland in the 1950s suggest that the survival of cancer patients in that area was worse than in the rest of Finland, but the difference disappeared before the 1970s, thanks to a more rapid decrease in the mortality/incidence ratio in the North (<xref ref-type="bibr" rid="cit0015">15</xref>). It is likely that the survival of patients with cancer (and other diseases) improves when the living standard increases and the living conditions get better. They are rather good today in Finnish Lapland. One has to remember that the living circumstances such as distances, living standards, and social situations of Indians and Alaskan natives are quite different from those of the Sami in Finland.</p>
+<p>The explanation for the similar cancer survival of Sami and non-Sami and the Finnish population might be the similar possibilities to get physician consultations and care everywhere in Finland. When the sickness insurance act came into force 1964, it recognized the need for travelling to the medical doctor. From that time on it was possible to get reimbursement for travelling costs. For those who lived far from services (health center, shops, banks etc.), it was practical to also manage other things such as shopping when coming to visit the doctor. Hence, the threshold to visit the doctor was rather low, similarly for the Sami and non-Sami from the Northernmost Finland.</p>
+<p>In the past, language has been a problem, because all the three Sami groups in Finnish Lapland speak different Sami languages, and it is clear that physicians and public health nurses, who came from the South did not speak Sami at all, and Sami nurses spoke only their own Sami language. The Utsjoki municipality later got Northern-Sami speaking general practitioners (GP) and nurses. Today all Sami are bilingual; they understand and speak Finnish. Inari has three official Sami languages and Utsjoki one. Health care workers receive a salary increment if they speak a Sami language.</p>
+<p>When the Public Health Act came into force in 1972, it was a big step towards better health care, especially in the sparsely populated rural areas. New health centers, often with beds, were built, more posts for medical doctors and other staff were established, and especially, the health education and early detection of diseases was prioritized. The equality in health care should have been realized, providing the same system and same rules for everybody. In the Inari health center during the time of this study, there were 6 GP posts and 35 beds. The health center in Utsjoki has 1.5 GP posts and 15 beds. A local deviation or application from the Public Health Act was that the doctors met patients not only in health centers but also in remote Sami villages. The patients did not need to travel, because the GP travelled. When travelling to the remote villages, the GP also made home visits on the way.</p>
+<p>In the Inari municipality and partly also in Utsjoki, there were the same GPs working from the beginning of the 1970s until they gradually retired from 2005. These GPs knew well the population and circumstances, which benefits the early diagnosing of diseases, also cancer. There was not a high threshold to contact the GP in case of symptoms. The Sami and non-Sami in Utsjoki and Inari had all possibilities for early detection, which is an important reason for better survival. From the present study we see that there was no difference between the results with and without adjustment for the stage.</p>
+<p>When the nearest central hospital in Rovaniemi got its own oncologist in the beginning of 1990s, most cancer patients no longer needed to travel to Oulu (another 200 km further), unless a specialized treatment such as radiotherapy was required. Because of the experienced GPs and good cooperation with the central hospital oncologist, it was possible to follow the treatment plan in the local health center and carry out such cancer treatments (e.g. chemotherapy), which normally are implemented in central hospitals. Special investigations such as tomography, MRI and ultrasound were done in the central hospital.</p>
+<p>The survival curves of the Sami cancer patients and their control cancer patients - matched according to sex, age and cancer type - were on a lower level than the respective curves for the non-Sami and their controls (Figure). The reason for this difference is the different cancer type distribution of the Sami and non-Sami. The Sami have a lower incidence of cancers with high survival (cancers of the skin, breast, prostate, testis, kidney, bladder and thyroid, and Hodgkin lymphoma) than the non-Sami, while the incidence of more lethal common cancer types such as stomach cancer or lung cancer is not lower (<xref ref-type="bibr" rid="cit0004">4</xref>). The Sami persons were also older than the non-Sami, and older cancer patients tend to have lower relative survival rates than young ones.</p>
+<p>There was no difference between the all-cause survival of Sami and non-Sami and other patients in Finland. The higher mortality hazard in the Sami patients may well also reflect a higher mortality from the other causes of death (<xref ref-type="bibr" rid="cit0010">10</xref>), which may as well be partly due to the higher age of the Sami compared to the non-Sami.</p>
+<p>During the study period (1979-2009), the survival of cancer patients in the far north has been the same as in Finland generally. That concerns both Sami and non-Sami patients, which means that neither long distances in Finland nor ethnic background have an effect on surviving. These results might also tell something about good and persistent patient-physician relationships (early detection), which are known to advance the surviving of all diseases.</p>
+</sec>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eriksson</surname> <given-names>AW</given-names></string-name></person-group>. <article-title>Anthropology and health in Lapps</article-title>. <source>Coll Antropol</source> <year>1988</year>:<volume>2</volume>(<issue>12</issue>):<fpage>197</fpage>-<lpage>235</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wiklund</surname> <given-names>K</given-names></string-name>, <string-name><surname>Holm</surname> <given-names>LE</given-names></string-name>, <string-name><surname>Eklund</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Mortality among Swedish reindeer breeding Lapps in 1961&#x2013;85</article-title>. <source>Arctic Med Res</source> <year>1991</year>;<volume>50</volume>(<issue>1</issue>):<fpage>3</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hassler</surname> <given-names>S</given-names></string-name>, <string-name><surname>Sj&#x00F6;lander</surname> <given-names>P</given-names></string-name>, <string-name><surname>Barnekow-Bergqvist</surname> <given-names>M</given-names></string-name>, <string-name><surname>Kadesj&#x00F6;</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Cancer risk in the reindeer breeding Sami population of Sweden 1961&#x2013;1997</article-title>. <source>Eur J Epidemiol</source> <year>2001</year>;<volume>17</volume>(<issue>10</issue>):<fpage>969</fpage>-<lpage>976</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Soininen</surname> <given-names>L</given-names></string-name>, <string-name><surname>J&#x00E4;rvinen</surname> <given-names>S</given-names></string-name>, <string-name><surname>Pukkala</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Cancer incidence among Sami in Northern Finland, 1979&#x2013;1998</article-title>. <source>Int J Cancer</source> <year>2002</year>;<volume>100</volume>(<issue>3</issue>):<fpage>342</fpage>-<lpage>346</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Haldorsen</surname> <given-names>T</given-names></string-name>, <string-name><surname>Tynes</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Cancer in the Sami population of North Norway, 1970&#x2013;1997</article-title>. <source>Eur J Cancer Prev</source> <year>2005</year>;<volume>14</volume>(<issue>1</issue>):<fpage>63</fpage>-<lpage>68</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hassler</surname> <given-names>S</given-names></string-name>, <string-name><surname>Soininen</surname> <given-names>L</given-names></string-name>, <string-name><surname>Sj&#x00F6;lander</surname> <given-names>P</given-names></string-name>, <string-name><surname>Pukkala</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Cancer among the Sami &#x2013; A review on the Norwegian, Swedish and Finnish Sami Populations</article-title>. <source>Int J Circumpolar Health</source> <year>2008</year>;<volume>67</volume>(<issue>5</issue>):<fpage>421</fpage>-<lpage>432</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hassler</surname> <given-names>S</given-names></string-name>, <string-name><surname>Sj&#x00F6;lander</surname> <given-names>P</given-names></string-name>, <string-name><surname>Gr&#x00F6;nberg</surname> <given-names>H</given-names></string-name>, <string-name><surname>Johansson</surname> <given-names>R</given-names></string-name>, <string-name><surname>Damber</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Cancer in the Sami population of Sweden in relation to lifestyle and genetic factors</article-title>. <source>Eur J Epidemiol</source> <year>2008</year>;<volume>23</volume>(<issue>4</issue>):<fpage>273</fpage>-<lpage>280</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hassler</surname> <given-names>S</given-names></string-name>, <string-name><surname>Johansson</surname> <given-names>R</given-names></string-name>, <string-name><surname>Sj&#x00F6;lander</surname> <given-names>P</given-names></string-name>, <string-name><surname>Gr&#x00F6;nberg</surname> <given-names>H</given-names></string-name>, <string-name><surname>Damber</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Causes of death in the Sami population of Sweden, 1961&#x2013;2000</article-title>. <source>Int J Epidemiol</source> <year>2005</year>;<volume>34</volume>(<issue>3</issue>):<fpage>623</fpage>&#x2013;<lpage>629</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tynes</surname> <given-names>T</given-names></string-name>, <string-name><surname>Haldorsen</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Mortality in the Sami population of North Norway, 1970&#x2013;98</article-title>. <source>Scand J Public Health</source> <year>2007</year>;<volume>35</volume>(<issue>3</issue>):<fpage>306</fpage>-<lpage>312</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Soininen</surname> <given-names>L</given-names></string-name>, <string-name><surname>Pukkala</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Mortality of the Sami in Northern Finland 1979-2005</article-title>. <source>Int J Circumpolar Health</source> <year>2008</year>;<volume>67</volume>(<issue>1</issue>):<fpage>43</fpage>-<lpage>55</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Nickul</surname> <given-names>E</given-names></string-name></person-group>. <chapter-title>Suomen saamelaiset vuonna 1962 [The Sami of Finland in the year 1962]</chapter-title>. <source>Master&#x2019;s graduate study</source>. <publisher-loc>Helsinki</publisher-loc>: <publisher-name>University of Helsinki, Department of Statistics</publisher-name>; <year>1968</year>. <fpage>118</fpage> p. [in Finnish].</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cox</surname> <given-names>DR</given-names></string-name></person-group>. <article-title>Regression models and life table (with discussion)</article-title>. <source>Journal of Royal Statistics Society, series B</source> <year>1972</year>;<volume>34</volume>:<fpage>187</fpage>-<lpage>220</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Clegg</surname> <given-names>LX</given-names></string-name>, <string-name><surname>Li</surname> <given-names>FP</given-names></string-name>, <string-name><surname>Hankey</surname> <given-names>BF</given-names></string-name>, <string-name><surname>Chu</surname> <given-names>K</given-names></string-name>, <string-name><surname>Edwards</surname> <given-names>BK</given-names></string-name></person-group>. <article-title>Cancer survival among US whites and minorities. A SEER (Surveillance, Epidemiology, and End Results) program population-based study</article-title>. <source>Arch Intern Med&#x00A0;2002</source>;<volume>162</volume>(<issue>17</issue>):<fpage>1985</fpage>-<lpage>1993</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lanier</surname> <given-names>AP</given-names></string-name>, <string-name><surname>Holck</surname> <given-names>P</given-names></string-name>, <string-name><surname>Kelly</surname> <given-names>J</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>B</given-names></string-name>, <string-name><surname>McEvoy</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Alaska Native cancer survival</article-title>. <source>Alaska Med</source> <year>2001</year>;<volume>43</volume>(<issue>3</issue>):<fpage>61</fpage>-<lpage>83</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Welch</surname> <given-names>HG</given-names></string-name>, <string-name><surname>Schwartz</surname> <given-names>LM</given-names></string-name>, <string-name><surname>Voloshin</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Are increasing 5-year survival rates evidence of success against cancer?</article-title> <source>JAMA</source> <year>2000</year>;<volume>283</volume>(<issue>22</issue>):<fpage>2975</fpage>-<lpage>2978</lpage>. <comment>[Author: Is this reference cited in the text? Please check]</comment></mixed-citation></ref>
+<ref id="cit0016"><label>15.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Pukkala</surname> <given-names>E</given-names></string-name>, <string-name><surname>Patama</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Small-area based map animations of cancer incidence in the Finland, 1953-2008</article-title>. <source>Helsinki: Finnish Cancer Registry</source>; <year>2010</year> [cited 2012 June 7]. Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://astra.cancer.fi/cancermaps/suomi5308">http://astra.cancer.fi/cancermaps/suomi5308</ext-link></comment>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

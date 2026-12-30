@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21747-93864-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The Patient Satisfaction Questionnaire Short Form (PSQ-18) as an Adaptable, Reliable and Validated Tool for Use in Various Settings</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Thayaparan</surname>
+<given-names initials="A.J.">Anthony Janahan</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Mahdi</surname>
+<given-names initials="E.">Eamon</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">University Hospital of Wales, Heath Park, Cardiff CF14 4XW, UK</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding Author, Dr Anthony J Thayaparan, Email.: <email>ajthayaparan@gmail.com</email>
+</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-10-20"><day>20</day><month>10</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Patient satisfaction with the healthcare provided by doctors is of great significance. Thus it is important to identify weaknesses in systems to aid improvement through the patient&#x2019;s eyes. This may be done by utilizing the Patient Satisfaction Questionnaire Short Form (PSQ-18) a concise, validated tool which may be applied to various settings, as well as comparing interventions.</p>
+</abstract>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="5"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>Today we are at an age where healthcare is scrutinized, not only for the quality of that which we provide, but also the satisfaction of those who receive it. Many healthcare organisations or departments have come under fire due to low patient satisfaction and this highlights that holistic patient care is integral.</p>
+<p>To assess patient satisfaction there are a variety of questionnaires that may be utilised to identify areas of improvement. However, one such questionnaire: the Patient Satisfaction Questionnaire Short Form (PSQ-18)<xref ref-type="bibr" rid="cit0001"><sup>1</sup></xref> has been validated for use in different settings. This was developed through rigorous research and abbreviated from much larger questionnaires<xref ref-type="bibr" rid="cit0002"><sup>2</sup></xref><sup>,</sup><xref ref-type="bibr" rid="cit0003"><sup>3</sup></xref>, maintaining internal consistency and reliability<xref ref-type="bibr" rid="cit0001"><sup>1</sup></xref>. The team behind this likert scale questionnaire proposed seven dimensions of patient satisfaction directed towards their doctors. These are: general satisfaction, technical quality, interpersonal manner, communication, financial aspects, time spent with doctor and accessibility and convenience.</p>
+<p>Each domain is tested through different related questions, which is of substantial benefit when one aims to identify a particular area to improve on. Certainly general satisfaction has strong correlation with the other domains and thus it is important to improve in all. However, the versatility of questionnaire allows questions to be tailored to specific domains; one may consider only asking those questions related to communication, to determine whether information has been relayed from physician to patient appropriately and understood well.</p>
+<p>We also propose that the PSQ-18 may be used to compare different interventions (such as open and laparoscopic hernia repair), let alone in medical and surgical departments. It has certainly been adapted for use in primary care and the outpatients department<xref ref-type="bibr" rid="cit0004"><sup>4</sup></xref><sup>,</sup><xref ref-type="bibr" rid="cit0005"><sup>5</sup></xref>. The PSQ-18 is a valid, reproducible questionnaire with great potential for use in different settings and well received by patients due to its brevity.</p>
+</body>
+<back>
+<ref-list id="references"><title>References:</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Marshall</surname> <given-names>GN</given-names></string-name>, <string-name><surname>Hays</surname> <given-names>RD.</given-names></string-name></person-group> <article-title>The Patient Satisfaction Questionnaire Short Form (PSQ-18)</article-title>. <source>RAND Corporation</source> <year>1994</year>;p<fpage>7865</fpage></mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Ware</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Snyder</surname> <given-names>MK</given-names></string-name>, <string-name><surname>Wright</surname> <given-names>WR.</given-names></string-name></person-group> (<year>1976a</year>). <source>Development and Validation of Scales to Measure Patient Satisfaction with Medical Care Services. Vol I, Part A: Review of Literature, Overview of Methods, and Results Regarding Construction of Scales. (NTIS Publication No. PB 288-329)</source>. <publisher-loc>Springfield, VA</publisher-loc>, <publisher-name>National Technical Information Service</publisher-name>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Ware</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Snyder</surname> <given-names>MK</given-names></string-name>, <string-name><surname>Wright</surname> <given-names>WR.</given-names></string-name></person-group> (<year>1976a</year>). <source>Development and Validation of Scales to Measure Patient Satisfaction with Medical Care Services. Vol I, Part B: Results Regarding Scales Constructed from the Patient Satisfaction Questionnaire and Measures of Other Health Care Perceptions. (NTIS Publication No. PB 288-300)</source>. <publisher-loc>Springfield, VA</publisher-loc>, <publisher-name>National Technical Information Service</publisher-name>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Grogan</surname> <given-names>S</given-names></string-name>, <string-name><surname>Conner</surname> <given-names>M</given-names></string-name>, <string-name><surname>Norman</surname> <given-names>P.</given-names></string-name></person-group> <article-title>Validation of a questionnaire measuring patient satisfaction with general practitioner services</article-title>. <source>Qual Health Care</source> <year>2000</year>; <volume>9</volume>:<fpage>210</fpage>&#x2013;<lpage>215</lpage></mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dawn</surname> <given-names>AG</given-names></string-name>, <string-name><surname>Lee</surname> <given-names>PP</given-names></string-name>, <string-name><surname>Hall-Stone</surname> <given-names>T</given-names></string-name></person-group> et al. <article-title>Development of a patient satisfaction survey for outpatient care: a brief report.</article-title> <source>Journal of Medical Practice Management</source> <year>2003</year>;<volume>19</volume>(<issue>3</issue>):<fpage>166</fpage>&#x2013;<lpage>9</lpage></mixed-citation></ref></ref-list>
+</back>
+</article>

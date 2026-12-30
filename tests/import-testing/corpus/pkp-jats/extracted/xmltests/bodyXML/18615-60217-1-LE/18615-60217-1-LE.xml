@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">18615-60217-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Sound [Signal] Noise: Significative Effects in Contemporary Sonic Art Practices</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Bj&#x00F8;rnsten</surname>
+<given-names initials="T.B.">Thomas B.</given-names>
+</name>
+</contrib>
+<aff id="aff0001">Thomas B. Bj&#x00F8;rnsten, Department of Aesthetics and Communication, Section for Aesthetics and Culture, Aarhus University, Denmark.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Thomas B. Bj&#x00F8;rnsten is a PhD fellow at the Department of Aesthetics and Communication, Aarhus University. His current dissertation project investigates the role of silence and noise as transmedial phenomena &#x2013; a topic on which he has published a number of articles, for instance: &#x201D;Oh&#x00F6;rt m&#x00E4;rkbara - om infraljudens gr&#x00E4;nstillst&#x00E5;nd&#x201D; (<italic>Nutida Musik</italic>, Nr. 3, 2009, s. 5-11) and &#x201D;Resounding Catastrophe : Auditory Perspectives on 9/11 (in: <italic>The Cultural Life of Catastrophes and Crises</italic>, De Greuyter Verlag, 2012 [in press]). He is also a regular contributor to various journals and magazines, writing primarily about experimental music and sound art. (Thomas B. Bj&#x00F8;rnsten, Department of Aesthetics and Communication, Section for Aesthetics and Culture, Aarhus University, Langelandsgade 139, 8000 Aarhus C, Denmark. Email: <email>aesttbk@hum.au.dk</email>)</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract:</title>
+<p>The article discusses the intricate relationship between sound and signification through notions of noise. The emergence of new fields of sonic artistic practices has generated several questions of how to approach sound as aesthetic form and material. During the past decade an increased attention has been paid to, for instance, a category such as &#x2018;sound art&#x2019; together with an equally strengthened interest in phenomena and concepts that fall outside the accepted aesthetic procedures and constructions of what we traditionally would term as musical sound &#x2013; a recurring example being &#x2018;noise&#x2019;. In order to explore the effects and signifying modes of sonic material considered peripheral to established musicological methodologies, other types of discourses have appeared. The aim of this article is to investigate and evaluate such discourses of the sonic arts and to do so from the perspective of a continuum between sound and noise. It is moreover suggested that we consider sound in relation to the concept of &#x2018;signal&#x2019; which is exemplified through analysis of actual works.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>sound</kwd>
+<kwd>noise</kwd>
+<kwd>signal</kwd>
+<kwd>sonic</kwd>
+<kwd>signification</kwd>
+<kwd>virtuality</kwd>
+<kwd>Tsunoda</kwd>
+<kwd>L&#x00F3;pez</kwd>
+<kwd>Fell</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="0"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Ambiguities of noise</title>
+<p>To begin with noise as a point of departure for discursive clarification might seem contradictory. Most research and literature occupied with noise as phenomenon, concept or broader theme agree that a crucial property of noise is that it cannot be defined absolutely and categorically. Rather than speak about noise one should, at least, speak about multiple noises, which is what sound and media scholar Douglas Kahn does in his seminal book on sound in the arts. Noises are, according to Kahn &#x201C;interchangeably soundful and figurative, loud, disruptive, confusing, inconsistent, turbulent, chaotic, unwanted, nauseous, injurious.&#x0022;<sup><xref ref-type="fn" rid="cit0001">1</xref></sup> However, it is exactly this ambiguous and disorderly nature of noise &#x2013; keeping in mind the manifold significations it implies as a generic term &#x2013; that makes it productive as a matrix or trope for analyzing other phenomena through. For instance, the &#x201C;semantic wealth&#x201D; of noise can be considered as something which has been &#x201C;exploited in numerous works on music and sound.&#x201D;<sup><xref ref-type="fn" rid="cit0002">2</xref></sup> In fact, the occurrences and discourses of noise and noises, along with silence one should note, have proved to be central to the historical and aesthetic taxonomies of 20<sup>th</sup> century avant-garde music. This history will not be rehearsed here, though. Instead, noise as an avant-garde phenomenon will be compared with the idea and rhetorics of noise emerging as a key component within a different theoretical framework; that of information theory, initially formulated by Claude Shannon in 1948.<sup><xref ref-type="fn" rid="cit0003">3</xref></sup></p>
+<p>While a mathematical theory of communication may appear irrelevant for the understanding of experimental sonic practices, the model which Shannon proposed and developed further with Warren Weaver, would later come to influence the work of &#x201C;some of the foremost media theorists of second half of the 20<sup>th</sup> century&#x201D; from Marshall McLuhan, to Michel Serres, Friedrich Kittler, and N. Katherine Hayles.<sup><xref ref-type="fn" rid="cit0004">4</xref></sup> And the model and the conceptualizations of noise it involved for modern media theory is, thus, of definite interest when investigating the impact of shifting media technologies on artistic practices of recording and manipulating sound. It is this theoretical and analytical perspective that most obviously seems to relate to an overall discussion of the change from sign to signal. However, I will argue that a productive common ground is to be found between a (post)phenomenologically inspired philosophy of sound and the considerations on signals and systems derived from information theory.</p>
+<p>A multitude of other aspects of discourses on noise could be mentioned, but it is the association of these two perspectives with aesthetics that will serve as the main focus for the article &#x2013; the point being that this composite approach is evident in recent attempts to explain the character of contemporary sonic art practices. Concerning the latter I should specify here that my reference to &#x2018;sonic art&#x2019; is meant to cover a range of experimental artistic occupations with sound, from electronic music in the form of album releases to works categorized as &#x2018;sound art&#x2019; that might involve installational elements and determined physical locations.<sup><xref ref-type="fn" rid="cit0005">5</xref></sup></p>
+</sec>
+<sec id="s0002">
+<title>Sounding materials</title>
+<p>An example of the latter type of work can be found in the practice of Japanese artist Toshiya Tsunoda. Tsunoda has investigated the perceptual processes related to aural characteristics of different soundscapes, locations, and objects; carried out, for instance, as recordings of various surfaces through the use of contact microphones capturing the resonances of metal plates, fences, and asphalt textures.<sup><xref ref-type="fn" rid="cit0006">6</xref></sup> Or, more recently he has addressed the thresholds of human hearing through attention to low frequency sounds with his recordings of underwater currents from the Maguchi Bay<sup><xref ref-type="fn" rid="cit0007">7</xref></sup>. This theme of borderline sonic perception is articulated explicitly on the album <italic>Low Frequency Observed At Maguchi Bay</italic> of which half of the featured tracks only contain frequencies below 20Hz &#x2013; the limit of our normal auditory capacity. As a consequence these tracks appear silent to the ear, although the speaker membranes actually vibrate in accordance with the speed of the low frequency sound waves, whereby Tsunoda accentuates and challenges habitual conceptions of silence and audible presence. Moreover, he not only connects his working with sound to characteristics of physical materials but also to broader conceptions of <italic>space</italic>: &#x201C;We grasp a place or a space conceptually as a map or a model. But when we observe a vibration, every space is constantly trembling. If we pay attention to the behaviour of the vibration, some new phenomenon different from the conceptual map will emerge.&#x201D;<sup><xref ref-type="fn" rid="cit0008">8</xref></sup> As such, Tsunoda&#x2019;s practice points toward an alternative perceptual experience produced by a certain framing and awareness of unnoticed vibrational forces<italic></italic> and domains of sound which are potentially significant. Rather than aiming at traditional compositional structures of tonality and rhythm, he explores another kind of materiality as well as spatiality of the sonic &#x2013; using recording technology to enhance our sensory capacity, stretching our ears towards what might immediately be observed as non-musical noise.</p>
+<p>The question is, then, how to approach the type of auditory resonances produced by artwork such as Tsunoda&#x2019;s? One suggestion would be to regard the sounding material in terms of notions of &#x2018;signal&#x2019; rather than of &#x2018;sign&#x2019;. In the sonic art practice of Tsunoda (a.o.) the noises heard certainly have an effect on the listener, although they do not signify or convey &#x2018;musical&#x2019; meaning in a traditional way. Rather, their receptive impact is generated by a non-representational gesture toward actual reverberating materials situated in a &#x2018;constantly trembling space&#x2019;; that is, a space in which continuous background noise is potentially about to develop into distinct signals, with or without the use and transmissions of analogue and digital technology.</p>
+<p>This, of course, calls for a redefined analytical understanding of the artistic use of non-musical, auditory &#x2018;fabric&#x2019;, and currently, though very broadly put, one can identify two strands of theoretical thinking about the effect and &#x2018;signifying&#x2019; mode of noise in relation to sonic art practices; on the one hand, this entails a partly phenomenologically informed discourse that focuses on, for instance, embodiment, site-specificity, materiality and physicality of sound. On the other hand, one finds a discourse that deals with the processing and de/coding of sound, inspired by information theory, cybernetics, and theories on digital vs. analogue mediation. An interesting example that falls in line, mainly, with the first cluster of theories is provided by philosopher and critic, Christoph Cox who suggests that we apply what he refers to as a &#x201C;materialist&#x201D; approach to a wide range of audio based art. According to Cox, artists such as Tsunoda, Christian Marclay, and Francisco L&#x00F3;pez have &#x201C;explored the <italic>materiality</italic> of sound: its texture and temporal flow, its palpable effect on, and affection by the materials through and against which it is transmitted.&#x201D;<sup><xref ref-type="fn" rid="cit0009">9</xref></sup> He furthermore states that these works reveal: &#x201C;that the sonic arts are not more <italic>abstract</italic> than the visual but rather more <italic>concrete</italic>, and that they require not a <italic>formalist</italic> analysis but a <italic>materialist</italic> one.&#x201D;<sup><xref ref-type="fn" rid="cit0010">10</xref></sup> Meandering between the philosophy of Nietzsche, Schopenhauer, and Deleuze (among others), Cox both subverts the idea that we should think of music and sound as purely abstract phenomena with an inherent symbolic language, and at the same time claims that &#x201C;[s]ound is not a world apart, a unique domain of non-signification and non-representation. Rather, sound and the sonic arts are firmly rooted in the material world and the powers, forces, intensities, and becomings of which it is composed&#x201D;.<sup><xref ref-type="fn" rid="cit0011">11</xref></sup></p>
+<p>In this way, Cox launches his theoretical stance amid two divergent, dominant positions within sonic discourse: One that traditionally considers music as the abstract form of art <italic>per se</italic>, while insisting on its signifying and representational qualities, i.e. its symbolic relation to an overall musical structure and order. And another, that argues for an understanding of music (and sonic arts in general) as something fundamentally asignifying, as &#x2018;pure sound,&#x2019; which should be approached through phenomenological manoeuvres that claim to be non-preconditioned and open, but may lead the auditor into the pitfalls of essentialism or na&#x00EF;ve subjectivism.<sup><xref ref-type="fn" rid="cit0012">12</xref></sup></p>
+</sec>
+<sec id="s0003">
+<title>Noise as signal and potential</title>
+<p>At this point, we should consider the implications of information theoretic and cybernetic notions of signal transmission and noise as being part of a revised discourse on sound, noise and signification. The relation of information theory to sonic art practices can appear to be somewhat distant, but this intentional &#x2018;detour&#x2019; is partly motivated by the notion put forward by Bill Brown that &#x201C;materiality has a specificity that differentiates it from its superficial cognates, such as physicality, reality, or concreteness.&#x201D;<sup><xref ref-type="fn" rid="cit0013">13</xref></sup> Thus, the perception of sound as &#x2018;material&#x2019; reaches beyond the mere physical effect of propagating waves and specific vibrating substances toward a more complex field of signification. At the same time the comprehension of sound as abstract and symbolically related to a recognized and predictable musical system is contested by another discourse which grounds all auditory signals in an undifferentiated field of noise, as hinted at above; a position, which is partly derived from information theory and cybernetic models of communication and which characterizes, for instance, Michel Serres&#x2019; influential writings about the topic of noise and signification.<sup><xref ref-type="fn" rid="cit0014">14</xref></sup> This is also, in some respects, the point of departure for both Cox and Aden Evens, the latter of whom argues that we conceive of every significant sound, timbre, and tone as &#x201C;contractions&#x201D; of noise. According to Evens noise is, then, &#x201C;inarticulate, the confused mass of vibration, in which sound relaxes or dissipates. Perception requires a contraction, but noise is the uncontracted. Imperceptible, insensible, and sense-less, noise is the depth which gives to be contracted.&#x201D;<sup><xref ref-type="fn" rid="cit0015">15</xref></sup></p>
+<p>Before continuing along the line of Cox&#x2019; and Evens&#x2019; rhetoric another comment should be added concerning Shannon&#x2019;s original model of communication, along with an artistic example. According to Jussi Parikka this model became part of &#x201C;a larger field of modern thought in which noise and incompleteness were beginning to be included as integral to any functioning system. With this theory of communication, noise was on a mathematical level likened to the actual intended message.&#x201D;<sup><xref ref-type="fn" rid="cit0016">16</xref></sup> And, just as important, with this model &#x201C;noise&#x201D; is both &#x201C;conceptualized as something programmable&#x201D; and understood as &#x201C;a modality of modern communication systems that is by definition nonsignifying and deals with <italic>signals</italic>, not signs.&#x201D;<sup><xref ref-type="fn" rid="cit0017">17</xref></sup> From a basic communicative perspective of acoustics, for instance, noise can be perceived as an interference, a disturbance or annoyance that obscures or cancels the exchange of meaning through a process of signal transmission between a sender and a receiver.<sup><xref ref-type="fn" rid="cit0018">18</xref></sup></p>
+<p>However, as information theory eventually came to suggest, noise should not be described exclusively in negative terms but rather considered as something which adds to the complexity of information: noise infuses into any system of communication or signal transmission process various degrees of uncertainty that enhances the possible outcome of the signal received. Noise is, then, no longer regarded solely as the antagonist of information but rather as a necessary component of it. Also, it should be noted that the reconsideration of the role of noise in cybernetics and systems theories, brought noise as a concept in dialogue with processes of information between, not just a sender and a receiver, but the human body and machines/computers, for instance.<sup><xref ref-type="fn" rid="cit0019">19</xref></sup></p>
+<p>Most important to the context of this article, is, firstly, how the formal models of information theory made clear that the occurrence of noise is inevitable and crucial in any functioning system. And that what follows, ultimately, from this logic is that noise can be seen as &#x201C;the signal with the highest information-content&#x201D; since it includes all possible sets of options for a receiver to select between.<sup><xref ref-type="fn" rid="cit0020">20</xref></sup> Secondly, the discussion of information and signal channelling without regards to semantics opens up the analysis of such processes beyond the scope of linguistic meaning. Thus, thinking about sonic art practices through the concept of &#x2018;signal&#x2019; allows us to deal with the channelling of sound as significative event, but not related to conventional musical schemes, notation or similar interpretative systems.</p>
+</sec>
+<sec id="s0004">
+<title>Virtually noise</title>
+<p>Bearing in mind the idea of noise as interrelated with the function of signal, we will now look again at Cox&#x2019; and Evens&#x2019; readings of sonic art practices. Cox has articulated the rather complex signification modes of sonic art practices in various ways. According to him, a basic characteristics for works of this kind, is that they confront us with a fundamental &#x201C;sonic flux&#x2026;composed of two dimensions: a virtual dimension&#x2026; &#x2018;noise&#x2019; &#x2026; and an actual dimension that consists of contractions of this virtual continuum.&#x201D;<sup><xref ref-type="fn" rid="cit0021">21</xref></sup> Cox develops his argument, referring to Leibniz and Deleuze, around the concepts of <italic>virtuality</italic> and <italic>actuality</italic>, claiming that Leibniz made it possible for us &#x201C;to grasp the distinction between signal and noise not as one between <italic>part</italic> and <italic>whole</italic>, <italic>ignorance</italic> and <italic>knowledge</italic> but as one between the <italic>singular</italic> and the <italic>ordinary</italic>, <italic>perception</italic> and <italic>its conditions of</italic> <italic>genesis</italic>, the <italic>actual</italic> and the <italic>virtual</italic>&#x201D;.<sup><xref ref-type="fn" rid="cit0022">22</xref></sup> This points to a conception of noise as the ground for any information and any signal to emerge. To quote Cox again, noise is not just a sound among others, a sound that we do not want to hear or cannot hear, but rather &#x201C;the ceaseless and intense flow of sonic matter that is actualised in, but not exhausted by, speech, music and significant sound of all sorts.&#x201D;.<sup><xref ref-type="fn" rid="cit0023">23</xref></sup> Crucial here is, thus, the articulation of the idea of noise as a field from which significant signals and occurrences can be drawn, as well as the suggestion that certain sonic art practices brings our attention to this field <italic>in itself</italic>; to the &#x201C;virtual dimension of sound.&#x201D;<sup><xref ref-type="fn" rid="cit0024">24</xref></sup></p>
+<p>Quite often artists working experimentally with sound recording seem to be occupied with probing this virtuality of sound, as was also the case with Tsunoda mentioned above. His strategy is close to that of Francisco L&#x00F3;pez who is considered one of the foremost contemporary sound artists. L&#x00F3;pez is working, too, with field recordings of various locations and settings, from exotic rain forest milieus to buildings in New York.<sup><xref ref-type="fn" rid="cit0025">25</xref></sup> His releases also include a large number of &#x201C;Untitled&#x201D; recordings in which the origins of the sounds heard are unknown. If we consider both Tsunoda&#x2019;s and L&#x00F3;pez&#x2019;s interest in un-edited &#x2018;found&#x2019; sound as an occupation with background &#x2018;noise&#x2019; that would normally go unnoticed, the common denominator for both is the ambition of emphasizing and framing this ever present but mostly unobserved domain of sound as something fundamental, as the <italic>virtual</italic> ground for every <italic>actual</italic> event in any acoustic space and location; something that comes forward, radically, with a piece such as L&#x00F3;pez&#x2019;s &#x201D;Wind (Patagonia)&#x201D; which presents the listener with a continuous recording of wind and nothing else. This, according to L&#x00F3;pez himself as stated in the cover notes of the album, has to do with: &#x201C;An appraisal of the richness of the original sonic material. A non-referential intention [&#x2026;] A passion for drones and their inner universe; that perceptually &#x2018;invisible&#x2019; matrix of broad-band noise that is constantly flowing around us.&#x201D;<sup><xref ref-type="fn" rid="cit0026">26</xref></sup></p>
+<p>A crucial fact which should also be mentioned in relation to this, is how the attention paid to the &#x201C;sonic field ignored or suppressed by everyday hearing,&#x201D; &#x2013; as it has been described elsewhere by Cox &#x2013; was actually made possible in the first place by real time recording technology.<sup><xref ref-type="fn" rid="cit0027">27</xref></sup> In short, this concerns the influential point made by Friedrich Kittler about the emergence of recording media such as the phonograph which radically changed the fundamental conceptions of sound. Kittler notes that the phonograph did not symbolically transcribe and detain worldly phenomena in coded systems like text or musical notation which transmit &#x2018;steady&#x2019; signals to be decoded from a certain order. Rather the recording of sound reveals a different sort of signal as the phonograph registers chaotic &#x201C;acoustic events as such&#x201D;, as Kittler writes.<sup><xref ref-type="fn" rid="cit0028">28</xref></sup></p>
+<p>Thus, on the one hand, the possibility of preserving and re-playing such acoustic events through various technologies is essential to the sonic artistic practices of Tsunoda and L&#x00F3;pez; here the auditory signal received by a listener is not one to be scrutinized for conventional meanings but rather a sound event that serves as an approximation to other fundamental dimensions of sensory experience. On the other hand, the technological medium <italic>itself</italic> can also be considered as a source of similar sound events, which will be demonstrated below.</p>
+</sec>
+<sec id="s0005">
+<title>Contraction and implication of noise</title>
+<p>The perspectives referred to above &#x2013; in connection with the overall theme of a discourse and aesthetics of signals rather than signs &#x2013; may appear unnecessarily complex for stating something quite obvious about contemporary sonic art practices. Hopefully, at the same time, it should be clear by now why it makes sense to talk about a changed status of sonic signals which exceed the framings of music as a stable system of harmonics and well-tempered tonality; signals which are instead explained from the perspective of noise.</p>
+<p>As mentioned earlier, the relation of the sonic signal to noise is also the main concern for Aden Evens, however, not solely in terms of a sonic art practice focused on listening experiences directed toward the ground of noise itself, as with Tsunoda and L&#x00F3;pez. Rather noise is <italic>re-introduced</italic> by Evens into the field of music as to understand the affective and aesthetic implications of &#x2018;musical&#x2019; signals: &#x201C;Noise is the reservoir of sense, the depth in which sounds connect to each other, the background, the difference whose modulation is signal.&#x201D;<sup><xref ref-type="fn" rid="cit0029">29</xref></sup> Evens, thus, distinguishes between noise in its &#x201C;relative sense,&#x201D; i.e. noise simply heard as &#x201C;confused&#x201D; sounds and noise in its &#x201C;absolute&#x201D; sense where it is conceived as &#x201C;the imperceptible, the uncontracted&#x2026;a depth without dimension from which dimensions are drawn.&#x201D; In accordance with Cox&#x2019;s thoughts on the topic, Evens&#x2019; point is here, that absolute noise is never heard as such, but that one only &#x201C;hear[s] the effect of noise.&#x201D;<sup><xref ref-type="fn" rid="cit0030">30</xref></sup> This effect is exactly what we perceive as musical and sonic signals affecting us beyond representational order &#x2013; as a certain type of perceptual experience closely connected to what Evens calls the &#x201C;implication&#x201D; of absolute noise. Implication and contraction is simply what drives music forward in an ever oscillating movement; something, which is effectuated, for instance, when playing an instrument that, following this logic of noise as the source of musical signals, &#x201C;is a tool for shaping noise, contracting parts of it into perception.&#x201D;<sup><xref ref-type="fn" rid="cit0031">31</xref></sup> Concerning the question of materiality, that obviously makes sense from the point of view of the live performer, who then shapes the ever present vibrational forces that resonate between his body, the instrument, the audience, the physical space and objects, etc., in the actual acoustic setting. As such, a live sonic performance can be considered as rooted in the material world and the &#x201C;powers, forces, intensities, and becomings of which it is composed&#x201D; (cf. Cox, above).</p>
+<p>However, as this article moves towards its conclusion, the focus will be on the role of noise in analogue and digital sound processes and technologies. Evens admits that the significant contractions and implications of noise are effectively working not only in live performances but also when it comes to analogue recording media and certain sound synthesizing systems &#x2013; although in general he has serious doubts about digital and computational technologies which are seen as &#x201C;mostly incapable of implication, generally make poor music.&#x201D;<sup><xref ref-type="fn" rid="cit0032">32</xref></sup> This, the article claims, is strongly dependent on how the sound processing media are in fact used and deliberately so in relation to noise.</p>
+</sec>
+<sec id="s0006">
+<title>Coda: Noisy channels and digital</title>
+<p>Evens argues that digital recording and sound production is problematic concerning the expressive qualities of music which are derived from the dynamic interplay and threshold between signal and noise. According to him &#x201C;the digital deals only poorly with the ambiguity of the limit. For the limit is dynamic, and so resists digital territorialization, refusing to conform to the binary logic that is the sole tool of the digital.&#x201D;<sup><xref ref-type="fn" rid="cit0033">33</xref></sup> This argument resonates precisely with the efforts of sound engineers and psychoacousticians who have persistently strived to eliminate and control (unwanted) noise in relation to the (desired) clearness of signal. From a digital point of view, then, considerations on signal-to-noise ratio are all about getting rid of noise, whereas the significative effect of musical signals depends on a certain sensitivity to and exchange with noise.</p>
+<p>Some artists working within the field of experimental electronic music seem to employ an aesthetic strategy established exactly through intentional modulations and contractions of noise, as discussed above. The producer team Basic Channel (Moritz von Oswald and Mark Ernestus) has during the past 20 years crafted a number of pioneering and, to this day, highly influential music releases ranging from minimal techno to electronic dub reggae. Most of their material has a definite experimental edge to it, an important part of which is the varying use of noise as a deliberate effect in the mix of the synthesized music. And the artist name itself, &#x201C;Basic Channel,&#x201D; conveys a near affinity to the workings of signal transmission and noise thresholds. Their productions from the early early 1990s were already inspired by dub music&#x2019;s heavy use of reverb and echo effects, adding an enhanced spatial and ambient quality to the otherwise repetitive beat structures. As Joanna Demers quite accurately describes the characteristics of this music, sound &#x201C;appears to linger thanks to processing techniques that make it seem as if a clearly defined pitch or drum attack is travelling through a large space before dissipating several moments later.&#x201D;<sup><xref ref-type="fn" rid="cit0034">34</xref></sup> Such are substantial parts of Basic Channel&#x2019;s productions that they appear as a poignant example of the principles, at work, which Evens seeks to describe for musical signals in general in terms of contractions, implications, and modulations of noise. Listening to select tracks, also from Ernestus&#x2019; and von Oswald&#x2019;s later oeuvre, one is struck by the explicit way in which heavy reverberations and echoing of distinct sounds &#x2018;threaten&#x2019; to take over the distinct sonic signals &#x2013; i.e. the artificially generated sounds of bassline synthesizers and drum machines &#x2013; adding an almost chaotic, organically emergent feel to the overall musical atmosphere. Through mixing processes, kept painstakingly secret by the artists, the listener perceives of the stable electronically produced sonic signals against a constant background of noise which, in turn appears, equally modulated by the signals themselves; as continuing echoes and reverberations of them. In some cases Basic Channels drives this aesthetics to an extreme, as with the piece &#x201C;Mutism&#x201D;.<sup><xref ref-type="fn" rid="cit0035">35</xref></sup> Instead of clearly distinguishable tones, pitches, or rhythmical structure, the 5&#x2019;56&#x201D; track consists mainly of free flowing noises, rumbles, hisses, and statics which only momentarily indicate a sort of structuring principle. By close listening, one realises that what is heard seems to be, solely, the effects of <italic>lost signals</italic> which together form a series of fuzzy residual noises. As the signals themselves are muted, hence the title of the piece, the most continuous sonic element is a randomly panning white noise frequency which is being modulated into near-tonality but remains on the verge of becoming a distinct tone-signal. As such &#x201C;Mutism&#x201D; present its listener with a sounding material that is not accurately or musical by convention, but which aspires to be so in a perpetual tension, moving close to and away from the threshold that separates signal from noise.</p>
+<p>Another, and concluding, example of an artistic rendering of musical signals in relation to noise would be the production of UK artist Mark Fell, whose use of digital computational processes involves the application of generative systems and pattern recognition. The principle behind his album <italic>Multistability</italic><sup><xref ref-type="fn" rid="cit0036">36</xref></sup> refers to the ambiguous state of a system that is neither stable, nor completely instable but changes its condition continuously.<sup><xref ref-type="fn" rid="cit0037">37</xref></sup> This implies a certain type of dynamics which determine the character of the sonic signals we hear, and subsequently generates an experience that could only be accomplished through the use of digital technologies.</p>
+<p>According to Evens, digital sound is essentially characterized by a lack of noise, or more precisely by its lack of interrelation with noise. As such, digital sound synthesis demonstrates &#x201C;a linear relationship between input and output complexity, wherein the complexity of the sound is directly proportional to the complexity of its method of generation.&#x201D;<sup><xref ref-type="fn" rid="cit0038">38</xref></sup> In other words, digital sound is fundamentally predictable, and therefore excused from noise. However, the noisy &#x2018;grain&#x2019; of unpredictability can be infused deliberately into the system, creating a different form of affective, digital sonic experience. And not only, as was the case with Basic Channel, in the form of residual noise-resonances of sound processing, but rather by applying patches that control the sound output through stochastic and random procedures, which is precisely what Fell is doing on his album.</p>
+<p>In this way the various tracks on <italic>Multistability</italic> appear simultaneously synthetic, very much &#x2018;digital&#x2019; in expression, <italic>and</italic> erratically surprising, changing from short repetitive patterns to impulsive and chaotic outbursts of compressed sound particles. The otherwise smooth transmission of signals within the &#x2018;noiseless&#x2019; digital system is, then, obstructed by the resistance of randomness which results in a haphazard series of sonic signals that comprise another sort of noise or &#x2018;grain&#x2019;, eventually reaching the bewildered ear. Although the sonic qualities of Fell&#x2019;s work are much closer to distinct tonality than the recordings by Tsunoda and L&#x00F3;pez, or the &#x201C;Mutism&#x201D; track by Basic Channel, his deliberate method of unpredictability and randomness has a remarkable aesthetic effect; as the sound signals are relocated from inside of the computational system and transferred to the acoustic space, it creates an manifest type of sonic tension, which could only be produced by the interface controls of digital media &#x2013; the experience of this noisy digitality is, thus, realized between the fundamentally &#x2018;anti-septic&#x2019; and predictable signal processing of the computer, and the disorganized outcome of Fell&#x2019;s artistic application of stochastic progressions.</p>
+<p>The works considered and analyzed above, all express the dynamic principles of significative effects emerging from sonic matter as rooted in the constant movements produced between noise and signal. Restating the formulation by Evens, one could readily claim that noise here functions in several ways as &#x201C;the reservoir of sense, the depth in which sounds connect to each other&#x201D;, as referred earlier. And so, the intention with this article has been to demonstrate how noise is set to work as an intensification of sonic signals, not merely as antithetical to traditional musical aesthetics, but exactly by opening up sound and music toward further potential signification.</p>
+</sec>
+</body>
+<back>
+<fn-group>
+<fn id="cit0001"><label>1</label>
+<p>Kahn, D., <italic>Noise, Water, Meat: A History of Sound in the Arts</italic> (Boston, MA: MIT Press, 2001), 20.</p>
+</fn>
+<fn id="cit0002"><label>2</label>
+<p>Aden Evans, <italic>Sound Ideas: Music, Machines, and Experience</italic> (University of Minnesota Press, 2005), xiii.</p>
+</fn>
+<fn id="cit0003"><label>3</label>
+<p>Shannon, C.E. (1948), &#x0022;A Mathematical Theory of Communication&#x0022;, <italic>Bell System Technical Journal</italic>, 27, July &#x0026; October (1948): 379&#x2013;423 &#x0026; 623&#x2013;656.</p>
+</fn>
+<fn id="cit0004"><label>4</label>
+<p>Krapp, Peter, <italic>Noise Channels: Glitch and Error in Digital Culture</italic> (Minneapolis, Minn: University of Minnesota Press, 2011), x.</p>
+</fn>
+<fn id="cit0005"><label>5</label>
+<p>For a clarifying account of the &#x2018;sound art&#x2019; terminology, see Engstr&#x00F6;m &#x0026; Stjerna, &#x201C;Sound Art or Klangkunst? A reading of the German and English literature on sound art&#x201D;, <italic>Organised Sound</italic> 14(1), (2009): 11&#x2013;18.</p>
+</fn>
+<fn id="cit0006"><label>6</label>
+<p>Toshiya Tsunoda, <italic>Extract From Field Recordings Archive #3: Solid Vibration</italic>, CD (Infringitive, 2001).</p>
+</fn>
+<fn id="cit0007"><label>7</label>
+<p>Toshiya Tsunoda, <italic>Low Frequency Observed At Maguchi Bay</italic>, CD (Hibari Music, 2007).</p>
+</fn>
+<fn id="cit0008"><label>8</label>
+<p>Toshiya Tsunoda, &#x201C;Field Recording and Experimental Music Scene&#x201D;, Erstword, accessed, January 20<sup>th</sup>, 2012, <ext-link ext-link-type="uri" xlink:href="http://erstwords.blogspot.com/2009/07/field-recording-and-experimental-music.html">http://erstwords.blogspot.com/2009/07/field-recording-and-experimental-music.html</ext-link></p>
+</fn>
+<fn id="cit0009"><label>9</label>
+<p>Cox, Christoph, &#x201C;Beyond Representation and Signification: Toward a Sonic Materialism&#x201D;, in: <italic>Journal of Visual Culture</italic>, Vol. 10(2) (2011): 148.</p>
+</fn>
+<fn id="cit0010"><label>10</label>
+<p>Ibid., 148-49.</p>
+</fn>
+<fn id="cit0011"><label>11</label>
+<p>Ibid., 157</p>
+</fn>
+<fn id="cit0012"><label>12</label>
+<p>This is critically discussed by Brian Kane in his &#x201D;L&#x2019;Objet Sonore Maintenant: Pierre Schaeffer, Sound Objects and the Phenomenological Reduction&#x201D;, in, <italic>Organized Sound</italic>, 12 (1) (2007).</p>
+</fn>
+<fn id="cit0013"><label>13</label>
+<p>Brown, Bill, &#x201C;Materiality&#x201D;. In, Hansen, Mark B.N. &#x0026; Mitchell, W. J. T. (ed.): <italic>Critical Terms for Media Studies</italic> (Chicago: University of Chicago Press, 2010), 49.</p>
+</fn>
+<fn id="cit0014"><label>14</label>
+<p>Serres, Michel, <italic>The Parasite</italic> (Baltimore: Johns Hopkins University Press, 1982 [1980]) &#x0026; <italic>Genesis</italic> (Ann Arbor: University of Michigan Press, 1997 [1982]).</p>
+</fn>
+<fn id="cit0015"><label>15</label>
+<p>Evens, op.cit., 14 [sic].</p>
+</fn>
+<fn id="cit0016"><label>16</label>
+<p>Parikka, Jussi, &#x201C;Mapping Noise: Techniques and Tactics of Irregularities, Interception, and Disturbance&#x201D;. In E. Huhtamo &#x0026; J. Parikka (Eds.), <italic>Media Archeology: Approaches, Applications, and Implications</italic> (Berkeley, CA: University of California Press, 2011), 256.</p>
+</fn>
+<fn id="cit0017"><label>17</label>
+<p>Ibid.</p>
+</fn>
+<fn id="cit0018"><label>18</label>
+<p>Truax, Barry, <italic>Acoustic Communication</italic> (Westport, CT : Ablex Publishing, 2001).</p>
+</fn>
+<fn id="cit0019"><label>19</label>
+<p>N. Katherine Hayles, <italic>How We Became Posthuman</italic> (Chicago: University of Chicago Press, 1999), 145.</p>
+</fn>
+<fn id="cit0020"><label>20</label>
+<p>Schweighauser, Philipp, <italic>The Noises of American Literature 1890-1985: Toward a History of Literary Acoustics</italic> (Gainesville, FL: University Press of Florida, 2006), 10.</p>
+</fn>
+<fn id="cit0021"><label>21</label>
+<p>Cox, op.cit. (2009), 19.</p>
+</fn>
+<fn id="cit0022"><label>22</label>
+<p>Ibid., 22.</p>
+</fn>
+<fn id="cit0023"><label>23</label>
+<p>Ibid.</p>
+</fn>
+<fn id="cit0024"><label>24</label>
+<p>Ibid., 25.</p>
+</fn>
+<fn id="cit0025"><label>25</label>
+<p>Francisco L&#x00F3;pez, <italic>La Selva</italic>, CD (V2&#x005F;Archief, 1998) &#x0026; <italic>Buildings [New York]</italic>, CD (V2&#x005F;Archief, 2011).</p>
+</fn>
+<fn id="cit0026"><label>26</label>
+<p>Francisco L&#x00F3;pez, Wind [Patagonia], CD (and/OAR, 2007). The album features cover notes by Cox, as well.</p>
+</fn>
+<fn id="cit0027"><label>27</label>
+<p>Cox, Christoph, &#x201C;Sound Art and the Sonic Unconscious&#x201D;, in: <italic>Organised Sound</italic> 14 (1), (2009): 19.</p>
+</fn>
+<fn id="cit0028"><label>28</label>
+<p>Kittler, Friedrich, <italic>Gramophone, Film, Typewriter</italic>. Translated by Geoffrey Winthrop-Young and Michael Wutz. (Stanford: Stanford University Press, 1999), 23.</p>
+</fn>
+<fn id="cit0029"><label>29</label>
+<p>Evens, op.cit., 14.</p>
+</fn>
+<fn id="cit0030"><label>30</label>
+<p>Ibid., 15.</p>
+</fn>
+<fn id="cit0031"><label>31</label>
+<p>Ibid.</p>
+</fn>
+<fn id="cit0032"><label>32</label>
+<p>Ibid., 21.</p>
+</fn>
+<fn id="cit0033"><label>33</label>
+<p>Ibid., xiv.</p>
+</fn>
+<fn id="cit0034"><label>34</label>
+<p>Demers, Joanna, <italic>Listening Through the Noise: The Aesthetics of Experimental Music</italic> (New York: Oxford University Press, 2010), 97.</p>
+</fn>
+<fn id="cit0035"><label>35</label>
+<p>Basic Channel, &#x201C;Mutism&#x201D;, on <italic>BCD, CD</italic> (BCD, 1995).</p>
+</fn>
+<fn id="cit0036"><label>36</label>
+<p>Fell, Mark, <italic>Multistability</italic>, CD (Raster-Noton, 2010).</p>
+</fn>
+<fn id="cit0037"><label>37</label>
+<p>Ihde, Don, <italic>Technology and the Lifeworld: From Garden to Earth</italic> (Bloomington: Indiana University Press, 1990), 144.</p>
+</fn>
+<fn id="cit0038"><label>38</label>
+<p>Evens, op.cit., 95.</p>
+</fn>
+</fn-group>
+</back>
+</article>

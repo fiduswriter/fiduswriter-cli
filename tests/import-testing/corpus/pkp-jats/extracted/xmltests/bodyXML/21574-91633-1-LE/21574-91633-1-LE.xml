@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21574-91633-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Research/Review Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Susceptibility to Hypoxia and Breathing Control Changes After Short-Term Cold Exposures</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Kovtunw</surname>
+<given-names initials="L.T.">L.T.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Voevoda</surname>
+<given-names initials="M.I.">M.I.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001">Federal State Budgetary Institution &#8220;Research Institute of Physiology and Fundamental Medicine&#8221; under the Siberian Branch of the Russian Academy of Medical Sciences</aff>
+<aff id="aff0002">Federal State Budgetary Institution &#8220;Research Institute of Therapy&#8221; under the Siberian Branch of the Russian Academy of Medical Sciences, Novosibirsk, Russia</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background:</bold> Hypoxia is the reduction of oxygen availability due to external or internal causes. There is large individual variability of response to hypoxia.</p>
+<p><bold>Objective:</bold> The aim of this study was to define individual and typological features in susceptibility to hypoxia, its interrelation with hypoxic and hypercapnic ventilatory responses (HVR, HCVR respectively) and their changes after cold acclimation.</p>
+<p><bold>Design:</bold> Twenty four healthy men were tested. HVR and HCVR were measured by the rebreathing method during hypoxic and hypercapnic tests respectively. These tests were carried out in thermoneutral conditions before and after cold exposures (nude, at 13<sup>0</sup>C, 2 hours daily, for 10 days). Susceptibility to hypoxia (sSaO<sub>2</sub>) was determined as hemoglobin saturation slope during hypoxic test.</p>
+<p><bold>Results:</bold> It was found that HVR and HCVR significantly increased and susceptibility to hypoxia (sSaO<sub>2</sub>) tended to decrease after cold acclimation. According to sSaO<sub>2</sub> results before cold exposures the group was divided into three: Group 1-with high susceptibility to hypoxia, Group 2- medium and Group 3 &#8211; low susceptibility. Analysis of variances (MANOVA) shows the key role of susceptibility to hypoxia and cold exposures and their interrelation. Posterior analysis (Fisher LSD) showed significant difference in susceptibility to hypoxia between the groups prior to cold acclimation<sub>,</sub> while HVR and HCVR did not differ between the groups. After cold acclimation, susceptibility to hypoxia was not significantly different between the groups, while HCVR significantly increased in Groups 1and 3, HVR significantly increased in Group 3 and HCVR, HVR did not change in Group 2.</p>
+<p><bold>Conclusions:</bold> Short-term cold exposures caused an increase in functional reserves and improved oxygen supply of tissues in Group 1. Cold exposure hypoxia has caused energy loss in Group 3. Group 2 showed the most appropriate energy conservation reaction mode to cold exposures. No relation was found between the thermoregulation and the susceptibility to hypoxia.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>susceptibility to hypoxia</kwd>
+<kwd>hypercapnic ventilatory response</kwd>
+<kwd>hypoxic ventilatory response</kwd>
+<kwd>cold exposure</kwd>
+<kwd>thermoregulation</kwd>
+</kwd-group>
+<counts>
+<fig-count count="3"/>
+<table-count count="1"/>
+<ref-count count="20"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background</title>
+<p>Hypoxia is usually defined as the reduction in oxygen availability due to external or internal causes. External hypoxic factors include climbing to high altitude, air travel and breathing gas mixtures with low oxygen content. Internal factors include exercise, cardiovascular and respiratory diseases, increased metabolic demand such as the maintenance of body temperature in cold conditions. Susceptibility to hypoxia shows the functioning level of the gas transportation system and measures body functional potential.</p>
+<p>The process of gas exchange involves all systems and organs of the body down to the cellular level. Our model is structured as three interrelated compartments, which are: respiratory, cardiovascular systems and blood, which provide a level of state variables PaO<sub>2</sub>, PaCO<sub>2</sub>, pH, excess or deficiency of buffer bases (Base Excess, BE). Each compartment is also self-regulated. This set of interactions is reflected in the level of hemoglobin saturation (SaO<sub>2</sub>). It is the reason why SaO<sub>2</sub> is the convenient parameter for estimating the hypoxic susceptibility (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0003">3</xref>).</p>
+<p>Large interindividual variations of responses to hypoxia have to be expected (<xref ref-type="bibr" rid="cit0001">1</xref>), especially in individuals with preexisting diseases (<xref ref-type="bibr" rid="cit0004">4</xref>). Some authors suggest that such an evident variability is a biological need for maintaining the heterogeneity of a population (<xref ref-type="bibr" rid="cit0005">5</xref>). The therapeutic or training effects of intermittent hypoxia depend on the individual response. So there is a demand in refining training methods of improving tolerance to hypoxia, considering the individual hypoxia susceptibility level.</p>
+<p>In the mountains, at higher elevations, in addition to hypoxia there is also exposure to changes in temperature. In low temperature conditions, the respiratory system is influenced by conflicting factors. On the one hand ventilation should be increased to provide oxygen demand for heat production. On the other hand hypoventilation is needed to reduce heat losses associated with breathing (<xref ref-type="bibr" rid="cit0006">6</xref>). In these conditions, the respiration control should provide optimal performance of breathing. Consequently it can be assumed that changes in ventilation control initiate respiratory system cold acclimation.</p>
+<p>Human respiratory control can be regarded as open, adaptive and multilevel automatic system where PaCO<sub>2</sub>, PaO<sub>2</sub> and pH variables deviation are controlled. Hypercapnic stimulus is regarded as the main one. Hypercapnic/hypoxic ratio in the breathing control is estimated at 7:1 (<xref ref-type="bibr" rid="cit0007">7</xref>). In response to CO<sub>2</sub> increasing in the inspired air, ventilation increases linearly. In response to lower inspired oxygen, ventilation varies on the hyperbolic curve and remains almost unchanged until the partial pressure of O<sub>2</sub> is reduced to 50-85 mm Hg (<xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0009">9</xref>). This depends on individual susceptibility to hypoxia. Hypercapnic Ventilatory Responses (HCVR) determines the individual pulmonary ventilation level (<xref ref-type="bibr" rid="cit0010">10</xref>, <xref ref-type="bibr" rid="cit0011">11</xref>). HCVR and Hypoxic Ventilatory Responses (HVR) are genetically determined state variables (<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>). Nevertheless they can be changed under the influence of the factors that affect the partial pressure of blood gases (PaO<sub>2</sub> and PaCO<sub>2</sub>), such as the hypoxic and/or the hypercapnic gas mixes inhaled, breathing exercises, diseases causing additional breathing resistance and cold exposure.</p>
+<p>There is evidence that some people have reduced hypoxic ventilatory response (HVR). These are high altitude ethnic groups, divers and patients with chronic obstructive pulmonary disease. It is known that short-term exposure to high-altitude hypoxia increases HVR (<xref ref-type="bibr" rid="cit0014">14</xref>) and HCVR (<xref ref-type="bibr" rid="cit0015">15</xref>) in healthy humans. After acclimation to hypoxia they decrease.</p>
+<p>Chemosensitivity during cold exposure is a complicated phenomenon. The difficulty lies in distinguishing changes in the actual chemoreceptors sensitivity and the ventilatory response reduction associated with the cold receptors inhibitory effect directly on the respiratory centers.</p>
+<p>It is important to find out what changes in respiratory control occur under cold and hypoxia.</p>
+<p><bold>The aim</bold> of our study was to define individual and typological features in susceptibility to hypoxia, its interrelation with hypoxic and hypercapnic ventilatory responses and their changes after cold exposures.</p>
+</sec>
+<sec id="s0002">
+<title>Materials and Methods</title>
+<p>Twenty four healthy male volunteers 17-24 yr. of age, West Siberia inhabitants participated. Informed consent was obtained after the experimental protocol was explained to all subjects. The study was approved by the Bioethics Committee of the Institute of Physiology. Study design is shown on <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Design of experiment with cold exposure</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="center">Days</td>
+<td align="center">Conditions of measurement</td>
+<td align="center">Measured parameters</td>
+</tr>
+<tr>
+<td align="center">0</td>
+<td align="center">Thermoneutral (26&deg;C)</td>
+<td align="center">Anthropometric data, gas exchange, hypoxic ventilatory response (HVR), hypercapnic ventilatory response (HCVR)</td>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">Cold exposure (2hours,13&deg;C)</td>
+<td align="center">The core temperature (Tre), the temperature of the skin (Tsk) and the body (Tb), contractile activity of skeletal muscle, the heat debt (HD).</td>
+</tr>
+<tr>
+<td align="center">1-9</td>
+<td align="center">Cold exposure (2hours,13&deg;C)</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">10</td>
+<td align="center">Cold exposure (2hours,13&deg;C)</td>
+<td align="center">The core temperature (Tre), the temperature of the skin (Tsk) and the body (Tb), contractile activity of skeletal muscle, the heat debt (HD).</td>
+</tr>
+<tr>
+<td align="center">11</td>
+<td align="center">Thermoneutral (26&deg;C)</td>
+<td align="center">Anthropometric data, gas exchange, hypoxic ventilatory response (HVR), hypercapnic ventilatory response (HCVR)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Initially ventilatory chemosensitivity to CO<sub>2</sub> and O<sub>2</sub> was defined. Hypercapnic ventilatory response (HCVR) was measured following a rest period during 30 min in thermoneutral conditions (26<sup>0</sup>C) according to rebreathing Read technique (<xref ref-type="bibr" rid="cit0016">16</xref>). Minute ventilation VE (l/min) and the end-tidal CO<sub>2</sub> -FetCO<sub>2</sub> (vol.&#37;) were determined. HCVR was analyzed by plotting VE vs. FetCO<sub>2</sub> and expressed as slope S from regression equation: VE&#61;B&#43;S*FetCO<sub>2</sub> After the subjects relaxed for one hour the hypoxic ventilatory response (HVR) was determined by the rebreathing method by Weil et al. (<xref ref-type="bibr" rid="cit0017">17</xref>). VE, O<sub>2</sub> ,CO<sub>2</sub> and oxyhaemoglobin saturation (SaO<sub>2</sub>) were registered. HVR was analyzed by plotting VE vs. PAO<sub>2</sub> to a hyperbolic curve: VE&#61;V<sub>0</sub>&#43;A/( PAO<sub>2</sub>-32), where PAO<sub>2</sub> is alveolar O<sub>2</sub> tension in mmHg, A is proportional to the ventilatory response to hypoxia vigor. Susceptibility to hypoxia was determined as saturation slope (sSaO<sub>2</sub>) during hypoxic test: SaO<sub>2</sub>&#61;SaO<sub>2(0)</sub>-sSaO<sub>2</sub>*time. Eos Sprint &#8220;Erich Yaeger&#8221; gas analyzer (Germany) and pulsoximeter &#8220;Criticare&#8221; (the USA) were used.</p>
+<p>Subjects were exposed to the cold in a climatic chamber for two hours each day at 13<sup>0</sup>C for 10 days. They were dressed in swimming trunks and lying down on steel for two hours. Before the cold test the subjects rested for 60 minutes in thermoneutral conditions (26<sup>0</sup>C). The rectal temperature (Tre) and the mean skin temperature (Tsk) were measured for next 30 minutes. During the following next two hours while subjects were exposed to cold Tre, Tsk were measured. All testing procedure was repeated in the tenth cold exposure.</p>
+<p>Tsk was determined as skin temperature of forehead, chest, thigh, hand and calf according to the formula: Tsk&#61; 0.5Tchest &#43; 0.2Tthigh &#43; 0.18Tcalf &#43; 0.07Tforehead &#43; 0.05Thand (<sup>o</sup>C). Heat debt (HD) was determined.</p>
+<p>Body temperature (Tb) and heat debt (HD) were determined:</p>
+<p>Tb &#61; 0.79Tre &#43; 0.21Tsk (<sup>o</sup>C) &#8211; for thermoneutral conditions.</p>
+<p>Tb &#61; 0.67Tre &#43; 0.33Tsk (<sup>o</sup>C) &#8211; for cold test.</p>
+<p>HD &#61; (Tre*mass*s.47 (kJ), where Tre is the total change in Tre (in <sup>o</sup>C) (<xref ref-type="bibr" rid="cit0018">18</xref>)</p>
+<p>Data were analyzed using Student&#8217;s t-test for paired samples and the analysis of variance (MANOVA), regression analysis for S of HCVR and SaO<sub>2</sub>. Data were expressed as the mean &#177;SE.</p>
+</sec>
+<sec id="s0003">
+<title>Result.</title>
+<p>As a result of ten days of 2 hour daily cold exposures rectal temperature (Tre) decreased significantly during cold test on the tenth day [37.47&#177;0.048(<sup>0</sup>C) in the thermoneutral conditions vs. 37.03&#177;0.07(<sup>0</sup>C) at 120 min of cold test (P&#60;0.0001)]; skin temperature (Tsk) was the same at 120 minutes of cold test on day 10 as on the 1<sup>st</sup> day: 27.99&#177;0.17(<sup>o</sup>C) vs. 27.99&#177;0.21(<sup>o</sup>C). Heat debt tended to decrease. As considered by Bittel (<xref ref-type="bibr" rid="cit0019">19</xref>), all these are the main acclimation criteria. Decrease T<sub>re</sub> during cold test after cold acclimation, the same T<sub>sk</sub> at the end of cold tests in the first and tenth days are signs of hypothermic isoinsulative general cold acclimation.</p>
+<p>Isoinsulative hypothermic cold acclimation development was accompanied by significantly increase in hypercapnic and hypoxic ventilatory responses in thermoneutral conditions: HCVR &#8211; 1.66&#177;0.09 before cold exposures vs. 1.99&#177;0.14 after cold acclimation (P&#61;0.04); HVR &#8211; 114,5&#177;11.6 before cold exposures vs. 155.0&#177;14.1(P&#61;0.03) after cold acclimation. Increasing chemoreceptor sensitivity to O<sub>2</sub> and CO<sub>2</sub> serves to improve O<sub>2</sub> supply under low temperature conditions. Similar changes of breathing control occur under hypoxia (<xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>).</p>
+<p>Individual basic susceptibility to hypoxia was determined as saturation slope (sSaO<sub>2</sub>) during hypoxic test before cold exposures. It is necessary to emphasize that the interrelation between the thermoregulation parameters and susceptibility to hypoxia was not found.</p>
+<p>The subjects were divided into 3 groups to find individual typological differences on both susceptibility to hypoxia and ventilatory response to O<sub>2</sub> and CO<sub>2</sub> before and after cold exposures. According to sSaO<sub>2</sub> results before cold exposures the group was divided into three by percentile. Those whose results were in the lower 25<sup>th</sup> percentile i.e. with high susceptibility to hypoxia composed Group 1, n&#61;6; those in the 25-75<sup>th</sup> percentile, i.e. with medium susceptibility &#8211; Group 2, n&#61;12 and those over 75<sup>th</sup> percentile, i.e. with low susceptibility - Group 3, n&#61;6. Values of sSaO<sub>2</sub>: -4,09&#177;0,3; -2,34&#177;0,07 and -1,4&#177;0,18 respectively. Before cold exposure the selected groups did not differ on the HVR and HCVR.</p>
+<p>Analysis of variances (MANOVA) shows the key role of susceptibility to hypoxia and cold exposures and their interrelation. Posterior analysis (Fisher LSD) showed that before cold exposures susceptibility to hypoxia was significantly different in the selected groups. After cold acclimation susceptibility to hypoxia significantly decreased in the Gr.1 (-2.45&#177;0,24; P&#61;0,008), tended to decrease in the Gr. 2 (-1.99&#177;0,14; P&#61;0,068) and tended to increase in the Gr.3 (-1.88&#177;0.21, P&#61;0.09) (<xref ref-type="fig" rid="f0001">Fig. 1</xref>). While the susceptibility to hypoxia decreased almost double in Gr. 1, had tendency to decrease in Gr. 2 and had tendency to increase in Gr.3, the difference between the groups after 10 days was not significant.</p>
+<fig id="f0001">
+<label>Fig. 1.</label>
+<caption><title>Changing susceptibility to hypoxia (sSaO<sub>2</sub>) after cold exposure</title></caption>
+<graphic xlink:href="21574-91633-1-LE_F0001.jpg"/>
+</fig>
+<p>Before cold exposures HCVR and HVR were not significantly different in the groups. After cold acclimation HCVR significantly increased in the Gr.1 (1.64&#177;0.065 before cold exposures vs. 2.24&#177;0.153 after cold acclimation (P&#61;0.039)) and Gr.3 (1.72&#177;0.121 vs. 2.37&#177;0.26 (P&#61;0.013)). While differences were not significant before exposure Gr.1 and Gr.3 became significantly different from Gr.2 (1.58&#177;0.157 vs. 1.73&#177;0.163 (NS) (<xref ref-type="fig" rid="f0002">Fig. 2</xref>).</p>
+<fig id="f0002">
+<label>Fig. 2.</label>
+<caption><title>Changing hypercapnic ventilatory response (HCVR) after cold exposure</title></caption>
+<graphic xlink:href="21574-91633-1-LE_F0002.jpg"/>
+</fig>
+<p>After cold acclimation HVR significantly increased only in Gr.3 (104.0&#177;16.23 vs. 189.5&#177;27.08 (P&#61;0.037)) and tended to increase in Gr.1 (124.5&#177;9.46 vs. 175.6&#177;15.01 (NS)) and in Gr.2 (116.9&#177;13.12 vs. 144.9&#177;19.94 (NS)) (<xref ref-type="fig" rid="f0003">Fig.3</xref>).</p>
+<fig id="f0003">
+<label>Fig. 3.</label>
+<caption><title>Changing hypoxic ventilatory response (HVR) after cold exposure</title></caption>
+<graphic xlink:href="21574-91633-1-LE_F0003.jpg"/>
+</fig>
+<p>The most significant changes in chemosensitivity to O<sub>2</sub> and CO<sub>2</sub> occurred in Gr.3. In Gr.1 HCVR significantly increased, and HVR tended to increase. In Gr. 2 HCVR did not change, HVR tended to increase.</p>
+<p>It should be mentioned that chemosensitivity to CO<sub>2</sub> and O<sub>2</sub> before cold exposures did not differ in the selected group. Savourey et al. (<xref ref-type="bibr" rid="cit0020">20</xref>) did not find any correlation between acute mountain sickness (AMS) and HVR. This indicates that ventilatory responses (HVR and HCVR) as parameters of breathing control may serve as additional information in the evaluation of susceptibility to hypoxia. Assessment of susceptibility to hypoxia may be helpful because physical activity and unusual environmental conditions may increase the risk of getting sick (<xref ref-type="bibr" rid="cit0004">4</xref>).</p>
+</sec>
+<sec id="s0004">
+<title>Conclusions</title>
+<p>After ten days cold exposures all groups showed signs of hypothermic isoinsulative acclimation: decrease core temperature during cold test after cold acclimation and the same skin temperature at the end of cold tests in the first and tenth day.</p>
+<p>Susceptibility to hypoxia decreased, which was accompanied by an increase in ventilatory response to CO<sub>2</sub> and O<sub>2</sub> that are typical responses to hypoxic exposure.</p>
+<p>The individual susceptibility to hypoxia reflects interrelation of three self-regulated compartments, which are respiratory, cardiovascular systems and blood. The level of hemoglobin saturation (SaO<sub>2</sub>) is a result of this set of interactions. It can be a key parameter for estimating the hypoxic susceptibility. The more saturation slope in the hypoxic test, the more susceptibility to hypoxia and less tolerance to hypoxia.</p>
+<p>Ventilatory responses (HVR and HCVR) as parameters of breathing control only may serve as additional information in the evaluation of susceptibility to hypoxia.</p>
+<p>Individual group analysis revealed a variety in human respiratory control strategies. Group 1 (high susceptibility to hypoxia) increased the tolerance to hypoxia.</p>
+<p>Changes in respiratory control occurred primarily due to changes in chemosensitivity to CO<sub>2</sub>. We conclude that hypoxia training would be highly effective for subjects from this group. The subjects in Group 3 (low susceptibility) showed most significant changes in the respiratory control, which indicates their strategy to maintain their state variables at the same level in spite of cold and hypoxia. It is possible that hypoxia training is not useful for them. Group 2 showed the most appropriate energy conservation reaction mode to cold exposures, which resulted in a minimum changes in the respiratory control: HCVR, HVR did not change.</p>
+<p>We plan to investigate the interrelation between the sensitivity to hypoxia and resistance to cold in further studies.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Burtscher</surname> <given-names>M</given-names></string-name>, <string-name><surname>Flatz</surname> <given-names>M</given-names></string-name>, <string-name><surname>Faulhaber</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Prediction of susceptibility to acute mountain sickness by SaO<sub>2</sub> values during short-term exposure to hypoxia</article-title>. <source>High Alt Med Biol</source> <year>2004</year>; <volume>5</volume>(<issue>3</issue>):<fpage>335</fpage>&#8211;<lpage>340</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Serebrovskaya</surname> <given-names>TV</given-names></string-name>, <string-name><surname>Nikolskiy</surname> <given-names>IC</given-names></string-name>, <string-name><surname>Ischuk</surname> <given-names>VA</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Features of hematopoietic stem cells and immune status of people with high and low resistance to hypoxia</article-title>. <source>J AMS Ukraine</source> <year>2010</year>; <volume>16</volume>: <fpage>163</fpage></mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kovtun</surname> <given-names>LT</given-names></string-name>, <string-name><surname>Tataurov</surname> <given-names>YuA</given-names></string-name>, <string-name><surname>Melnikov</surname> <given-names>VN</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Saturation of the arterial blood hemoglobin with oxygen (SaO<sub>2</sub>) in response to breathing a hypoxic mixture</article-title>. <source>J Human Physiology</source> <year>2011</year>; <volume>37</volume>(<issue>3</issue>):<fpage>324</fpage>&#8211;<lpage>328</lpage>. <comment>Original Russian Text</comment> <string-name><surname>Kovtun</surname> <given-names>LT</given-names></string-name>, <string-name><surname>Tataurov</surname> <given-names>YuA</given-names></string-name>, <string-name><surname>Melnikov</surname> <given-names>VN</given-names></string-name> <etal>et al</etal>. <year>2011</year>, published in <source><italic>Fiziologiya Cheloveka</italic></source> <year>2011</year>; <volume>37</volume>(<issue>3</issue>):<fpage>64</fpage>&#8211;<lpage>69</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Burtscher</surname> <given-names>M</given-names></string-name>, <string-name><surname>Mairer</surname> <given-names>K</given-names></string-name>, <string-name><surname>Wille</surname> <given-names>M</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Short-term exposure to hypoxia for work and leisure activities in health and disease: which level of hypoxia is safe?</article-title> <source>Sleep Breath</source> <year>2012</year>; <volume>16</volume>:<fpage>435</fpage>&#8211;<lpage>442</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Luk&#8217;yanova</surname> <given-names>LD</given-names></string-name></person-group>. <article-title>Functional and Metabolic Features of Animals with Different Resistance to Hypoxia, in <italic>Problemy gipoksii: molekulyarnye, fiziologicheskie i meditsinskie aspekty</italic> (The Problems of Hypoxia: Molecular, Physiological, and Medical Aspects), Luk&#8217;yanova LD and Ushakov IB, Eds, Moscow</article-title>, <year>2004</year>, <fpage>156</fpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Diesel</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Tucker</surname> <given-names>A</given-names></string-name>, <string-name><surname>Robertshaw</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Cold-induced changes in breathing pattern as a strategy to reduce respiratory heat loss</article-title>. <source>J Appl Physiol</source> <volume>69</volume>(<issue>6</issue>): <fpage>1946</fpage>&#8211;<lpage>1952</lpage></mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Breslav</surname> <given-names>IS</given-names></string-name>, <string-name><surname>Zhironkin</surname> <given-names>AG</given-names></string-name>, <string-name><surname>Salazkin</surname> <given-names>VN</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Mathematical analysis of the human respiratory system responses to hypoxia and hypercapnia</article-title>. <source>Physiol J SSSR</source> <year>1972</year>; <volume>58</volume>: <fpage>1749</fpage>&#8211;<lpage>1755</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schmidt</surname> <given-names>RF</given-names></string-name>, <string-name><surname>Thews</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Human physiology</article-title>. <source>Moscow</source>: <year>1996</year>; <volume>2</volume>: <fpage>598</fpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Breslav</surname> <given-names>IS</given-names></string-name>, <string-name><surname>Pyatin</surname> <given-names>VF</given-names></string-name></person-group>. <chapter-title>Central and peripheral respiratory chemoreception</chapter-title>. In: <source>Respiratory physiology</source>. <publisher-loc>Saint-Petersburg</publisher-loc>: <year>1994</year>; <fpage>416</fpage>&#8211;<lpage>472</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Breslav</surname> <given-names>IS</given-names></string-name>, <string-name><surname>Glebovsky</surname> <given-names>VD</given-names></string-name></person-group>. <chapter-title>Regulation of respiration</chapter-title>. <publisher-loc>Leningrad</publisher-loc>: <year>1981</year>; <fpage>280</fpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schaefer</surname> <given-names>K.E</given-names></string-name></person-group>. <article-title>The role of respiratory pattern in adaptation to carbon dioxide</article-title>. <source>Proc Int Union Physiol Sci Munich</source> <year>1971</year>; <volume>9</volume>: <fpage>496</fpage>&#8211;<lpage>502</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shea</surname> <given-names>SA</given-names></string-name>, <string-name><surname>Benchetrit</surname> <given-names>G</given-names></string-name>, <string-name><surname>Pham Dingh</surname> <given-names>S</given-names></string-name></person-group>. <article-title>The breathing patterns of identical twinges</article-title>. <source>Respir Physiol</source> <year>1989</year>; <volume>75</volume>: <fpage>211</fpage>&#8211;<lpage>224</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Serebrovskaya</surname> <given-names>TV</given-names></string-name></person-group>. <article-title>Hypoxic and hypercapnic sensitivity as a reflection of human individual reactivity</article-title>. <source>Path Physiol and Exp Therapy</source> <year>1985</year>; <volume>5</volume>: <fpage>65</fpage>&#8211;<lpage>69</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Serebrovskaya</surname> <given-names>TV</given-names></string-name>, <string-name><surname>Karaban</surname> <given-names>IN</given-names></string-name>, <string-name><surname>Kolesnikova</surname> <given-names>EE</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Geriatric men at altitude: hypoxic ventilatory sensitivity and blood dopamine changes</article-title>. <source>Respiration</source> <year>2000</year>; <volume>67</volume>:<fpage>253</fpage>&#8211;<lpage>260</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fatemian</surname> <given-names>M</given-names></string-name>, <string-name><surname>Robbins</surname> <given-names>PA</given-names></string-name></person-group>. <article-title>Selected contribution: chemoreflex responses to CO<sub>2</sub> before and after an 8-h exposure to hypoxia in humans</article-title>. <source>J Appl Physiol</source> <year>2001</year>; <volume>90</volume>(<issue>4</issue>): <fpage>1607</fpage>&#8211;<lpage>1614</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Read</surname> <given-names>DJC</given-names></string-name></person-group>. <article-title>A clinical method for assessing the ventilatory response to carbon dioxide</article-title>. <source>Australas Ann Med</source> <year>1967</year>; <volume>16</volume>: <fpage>20</fpage>&#8211;<lpage>32</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Weil</surname> <given-names>JV</given-names></string-name>, <string-name><surname>Byrne-Quinn</surname> <given-names>VE</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Hypoxic ventilatory response in man</article-title>. <source>J Clin Invest</source> <year>1970</year>; <volume>49</volume>: <fpage>1061</fpage>&#8211;<lpage>1072</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vallerand</surname> <given-names>AL</given-names></string-name>, <string-name><surname>Savourey</surname> <given-names>G</given-names></string-name>, <string-name><surname>Bittel</surname> <given-names>JHM</given-names></string-name></person-group>. <article-title>Determination of heat debt in the cold: partitional calorimetry vs. conventional methods</article-title>. <source>J Appl Physiol</source> <year>1992</year>; <volume>72</volume>(<issue>4</issue>):<fpage>1380</fpage>&#8211;<lpage>1385</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bittel</surname> <given-names>JHM</given-names></string-name></person-group>. <article-title>Heat debt as an index for cold adaptation in men</article-title>. <source>J Appl Physiol</source> <year>1987</year>; <volume>62</volume>(<issue>4</issue>): <fpage>1627</fpage>&#8211;<lpage>1634</lpage></mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Savourey</surname> <given-names>G</given-names></string-name>, <string-name><surname>Moirant</surname> <given-names>C</given-names></string-name>, <string-name><surname>Eterradossi</surname> <given-names>J</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Acute mountain sickness relates to sea-level partial pressure of oxygen</article-title>. <source>Eur J Appl Physiol</source> <year>1995</year>; <volume>70</volume>(<issue>6</issue>):<fpage>469</fpage>&#8211;<lpage>476</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

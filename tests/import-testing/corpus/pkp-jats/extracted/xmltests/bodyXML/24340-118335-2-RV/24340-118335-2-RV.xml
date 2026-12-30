@@ -1,0 +1,596 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">24340-118335-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Research/Review Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Perceived Barriers to Preventive Dental Care among Libyan Dentists</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Aim:</bold> to explore the barriers to providing preventive dental care to patients, as perceived by Libyan dentists working in Benghazi.</p>
+<p><bold>Settings and Design:</bold> A cross-sectional, questionnaire-based survey was conducted among dentists working in Benghazi, Libya.</p>
+<p><bold>Materials and methods:</bold> All dentists registered with the Dental Association of Benghazi and with 2 or more years of practice were invited to participate. The questionnaire collected information on participants&#8217; demographic and professional characteristics as well as the patient-, practice- and dentist-related barriers to providing preventive dental care.</p>
+<p><bold>Statistical analysis</bold>: Scores for each type of barrier were compared by demographic and professional characteristics in bivariate and multivariate analyses.</p>
+<p><bold>Results:</bold> One hundred and seventy five dentists returned the questionnaires (response rate: 79&#37;) and 166 had complete information on all the variables selected for analysis (75&#37;). The majority were females (70&#37;), between 23 and 34 years of age (85&#37;), worked in the public health sector (43&#37;) and had up to five years of service (46&#37;). Patient-related barriers were scored the highest, followed by practice- and dentist-related barriers. Dentists with mixed practice reported lower scores on patient- and practice-related barriers than those in public or private practice</p>
+<p><bold>Conclusion:</bold> Respondents were generally aware of the barriers to preventive dentistry and perceived the barriers as being more related to their patients than to their practices or themselves. However, these perceptions varied by practice sector.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>prevention</kwd>
+<kwd>dentists</kwd>
+<kwd>dental health services</kwd>
+<kwd>barriers</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="4"/>
+<ref-count count="23"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Despite dental associations and groups endeavouring to implement preventive practices based on scientific evidence, these practices are not fully applied and there has been incompatibility between what is known and what is practised (<xref ref-type="bibr" rid="cit0001">1</xref>). The implementation of effective measures for the prevention of oral diseases and oral health promotion is urgently needed at national and international levels (<xref ref-type="bibr" rid="cit0002">2</xref>). The literature on the main barriers in the areas of availability, access, and utilisation of preventive health care services had been reviewed and the necessity for addressing these barriers was confirmed (<xref ref-type="bibr" rid="cit0003">3</xref>). Various factors related to dental care providers, patients, practice, and dental care and health care delivery systems have been associated with the uptake of dental services (<xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0005">5</xref>). In order to improve oral health, barriers to providing preventive dental care should be investigated, identified and addressed (<xref ref-type="bibr" rid="cit0006">6</xref>). A considerable number of the barriers to applying preventive dental care can be dealt with successfully, which will shortly result in a higher implementation rate (<xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>After Libya&#8217;s revolution in 2011, the new Health Care Authority is facing a reconstruction challenge and the country&#8217;s shattered health system needs revitalisation (<xref ref-type="bibr" rid="cit0008">8</xref>). A recent study among Libyan children has revealed high levels of untreated dental caries (<xref ref-type="bibr" rid="cit0009">9</xref>). Dental caries and periodontal disease are major public health problems and the main causes of tooth loss among the Libyans during different decades of their lives (<xref ref-type="bibr" rid="cit0010">10</xref>). This information may indeed justify an inference of poor preventive dental services in Libya. So far, however, no research in Libya has explored any of the various aspects of providing preventive dental care from the dentists&#8217; viewpoint. The present study was set out to explore the barriers to providing preventive dental care, as perceived by Libyan dentists working in Benghazi.</p>
+</sec>
+<sec id="s0002">
+<title>Subjects and Methods</title>
+<sec id="s0003">
+<title>Participants</title>
+<p>A cross-sectional, questionnaire-based survey was conducted among dentists working in Benghazi, Libya, between May and June 2012. Benghazi is the second largest city in Libya, with a population size of around 620,000 inhabitants and a dentist-to-population ratio of six dentists for every 10,000 (<xref ref-type="bibr" rid="cit0011">11</xref>). The list of all dentists registered with the Dental Association of Benghazi, the official body which provides practising licences to dentists, was used as sampling frame for the study. All the 221 dentists in the registry with two or more years of practice were invited to participate in the survey. Recently graduated and dentists not in practice were excluded. Of the 221 dentists who fulfilled the selection criteria, 175 returned the questionnaires (response rate: 79&#37;). The present analysis is based on 166 participants who had complete information on all the variables selected for analysis (75&#37; of the study population). A minimum sample size of 141 subjects was required to estimate a population mean (score for barriers) with standard deviation of 10 units, absolute precision of 1 unit, 80&#37; statistical power and 95&#37; confidence level.</p>
+<p>Formal permission was obtained from the authorities at Ministry of Health and Private Health Care Centres. Implied consent was obtained from return, completed questionnaire.</p>
+</sec>
+<sec id="s0004">
+<title>Data collection</title>
+<p>Participants were approached at the public and private dental care centres were they worked and invited to participate by the main researcher (AA). After acceptance, a copy of the self-administered questionnaire, written in simple English language, was handed over and the main researcher returned the day after for collection. Participants provided information on their demographic characteristics (sex and age), practice sector (public, private or mixed) and years of service. They also stated their perceptions of barriers to providing preventive dental care using an instrument developed for a previous study among Iranian dentists (<xref ref-type="bibr" rid="cit0006">6</xref>). The original instrument consisted of 12 items enquiring about dentists&#8217; perceptions of practice- (4 items), dentist- (4 items) and patient-related (4 items) barriers to applying preventive measures for their patients. The 12 statements are presented in <xref ref-type="table" rid="t0002">Table 2</xref>. The only difference between the Iranian and Libyan version of the instrument is that one of the four practice-related statements originally included in the instrument was rephrased during the validation process to be compatible with dental services in Libya where there are no dental auxiliaries. The rephrased item read &#8216;there are no dental auxiliaries available to provide preventive care&#8217;. For each statement, dentists answered the following question: &#8216;How much does this item preclude you from carrying out preventive measures for patients?&#8217; The answers were given on a 5-point Likert scale ranging &#8216;not at all&#8217; (indicating no impediment, scored as 0) to &#8216;very much&#8217; (indicating a very strong impediment, scored as 4). Scores of the four statements within each barrier were summed up to serve as an indicator of the dentist&#8217;s perceived extent of practice-, dentist-, and patient-related barriers to the provision of preventive measures, each ranging from 0 to 16. Higher scores indicated higher perceptions of barriers.</p>
+<p>The questionnaire was tested among 20 volunteers and found to be clear and understandable. In this sample, Cronbach&#8217;s alpha was 0.68 for the practice-related barriers, 0.62 for the dentist-related barriers and 0.83 for the patient-related barriers. As no changes to the questionnaire form were actually needed during the pilot study, the questionnaires completed by the 20 volunteers were included in the final study sample.</p>
+</sec>
+<sec id="s0005">
+<title>Statistical analysis</title>
+<p>Data management and analysis was performed using the IBM SPSS Statistics software version 20.0. The mean, standard deviation, and minimum and maximum values were used to describe scores for practice-, dentist- and patient-related barriers.</p>
+<p>The scores for each type of barrier were compared by sex using the t-test for independent sample, and by age groups (23-34, 35-44 and 45-56 years), practice sector (public, private or mixed) and years of services (0-5, 6-10 and &#62;10 years) using one-way Analysis of Variance (ANOVA). Multiple linear regression models were fitted to compare scores for patient-, practice- and dentist-related barriers by demographic and professional characteristics in a multivariate context.</p>
+</sec>
+</sec>
+<sec id="s0006">
+<title>Results</title>
+<p>Data from 166 Libyan dentists were analysed for this study. Their characteristics are described in <xref ref-type="table" rid="t0001">Table 1</xref>. The majority were females (70&#37;), between 23 and 34 years of age (85&#37;), worked in the public health sector (43&#37;) and had up to five years of service (46&#37;).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Characteristics of the study sample (n = 166)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"><bold>Variables</bold></td>
+<td align="left"><bold>N</bold></td>
+<td align="left"><bold>(&#37;)</bold></td>
+</tr>
+<tr>
+<td align="left"><italic>Sex</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Men</td>
+<td align="left">50</td>
+<td align="left">(30&#37;)</td>
+</tr>
+<tr>
+<td align="left">Women</td>
+<td align="left">116</td>
+<td align="left">(70&#37;)</td>
+</tr>
+<tr>
+<td align="left"><italic>Age groups</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">23-34 years</td>
+<td align="left">141</td>
+<td align="left">(85&#37;)</td>
+</tr>
+<tr>
+<td align="left">35-44 years</td>
+<td align="left">15</td>
+<td align="left">(9&#37;)</td>
+</tr>
+<tr>
+<td align="left">45-56 years</td>
+<td align="left">10</td>
+<td align="left">(6&#37;)</td>
+</tr>
+<tr>
+<td align="left"><italic>Practice sector</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Public</td>
+<td align="left">71</td>
+<td align="left">(43&#37;)</td>
+</tr>
+<tr>
+<td align="left">Private</td>
+<td align="left">37</td>
+<td align="left">(22&#37;)</td>
+</tr>
+<tr>
+<td align="left">Mixed</td>
+<td align="left">58</td>
+<td align="left">(35&#37;)</td>
+</tr>
+<tr>
+<td align="left"><italic>Years of service</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">0-5 years</td>
+<td align="left">77</td>
+<td align="left">(46&#37;)</td>
+</tr>
+<tr>
+<td align="left">6-10 years</td>
+<td align="left">69</td>
+<td align="left">(42&#37;)</td>
+</tr>
+<tr>
+<td align="left">&#62;10 years</td>
+<td align="left">20</td>
+<td align="left">(12&#37;)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p><xref ref-type="table" rid="t0002">Table 2</xref> reports the barriers to preventive dental care. The patient-related barriers had the highest score (mean: 12.47, SD: 3.10), followed by practice- (mean: 10.96, SD: 2.90) and dentist-related barriers (mean: 10.08, SD: 3.66). Patients&#8217; poor knowledge of the potential of caries prevention was the statement with the highest score among patient-related barriers and all barriers assessed (mean: 3.22, SD: 0.92), while the lack of dental auxiliaries available to provide preventive care (mean: 2.81, SD: 1.31) and the traditional reliance of dentistry on treatment, not prevention (mean: 2.89, SD: 1.27) were the dentist- and practice-related barriers with the highest scores, respectively.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Barriers to providing preventive dental care (n&#61;166)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"><bold>Items</bold></td>
+<td align="left"><bold>Mean (SD)</bold></td>
+<td align="left"><bold>Range</bold></td>
+</tr>
+<tr>
+<td align="center" colspan="3"><bold>Patient-related barriers</bold></td>
+</tr>
+<tr>
+<td align="left">Patients have poor knowledge of the potential of caries prevention</td>
+<td align="center">3.22 (0.92)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left">Patients are unwilling to pay for preventive care</td>
+<td align="center">3.05 (0.91)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left">Patients ignore regular dental visits</td>
+<td align="center">3.11 (0.98)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left">Patients&#8217; poor oral health is an obstacle to preventive care</td>
+<td align="center">2.92 (1.01)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left"><italic>Sub-score</italic></td>
+<td align="center"><italic>12.47 (3.10)</italic></td>
+<td align="center"><italic>1-16</italic></td>
+</tr>
+<tr>
+<td align="center" colspan="3"><bold>Dentist-related barriers</bold></td>
+</tr>
+<tr>
+<td align="left">Preventive care gives dentists no/minor esteem</td>
+<td align="center">2.42 (1.33)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left">Preventive care is not profitable for dentists</td>
+<td align="center">2.16 (1.32)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left">Preventive dentistry has low priority in the dental curriculum</td>
+<td align="center">2.69 (1.28)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left">There are no dental auxiliaries available to provide preventive care</td>
+<td align="center">2.81 (1.31)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left"><italic>Sub-score</italic></td>
+<td align="center"><italic>10.08 (3.66)</italic></td>
+<td align="center"><italic>2-16</italic></td>
+</tr>
+<tr>
+<td align="center" colspan="3"><bold>Practice-related barriers</bold></td>
+</tr>
+<tr>
+<td align="left">Dental insurance covers no preventive measures</td>
+<td align="center">2.42 (1.37)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left">Materials needed for preventive dentistry are not easily available</td>
+<td align="center">2.83 (1.20)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left">Printed material for dental health education is scarce</td>
+<td align="center">2.83 (1.06)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left">Traditionally, dentistry relies on treatment, not on prevention</td>
+<td align="center">2.89 (1.27)</td>
+<td align="center">0-4</td>
+</tr>
+<tr>
+<td align="left"><italic>Sub-score</italic></td>
+<td align="center"><italic>10.96 (2.90)</italic></td>
+<td align="center"><italic>0-16</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3:</label>
+<caption><title>Barriers to preventive dental care by demographic and professional characteristics (n&#61;166)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"><bold>Variables</bold></td>
+<td align="left"><bold>Patient-related barriers</bold></td>
+<td align="left"><bold>Dentist-related barriers</bold></td>
+<td align="left"><bold>Practice-related barriers</bold></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"><bold>Mean (SD)</bold></td>
+<td align="left"><bold>Mean (SD)</bold></td>
+<td align="left"><bold>Mean (SD)</bold></td>
+</tr>
+<tr>
+<td align="left"><italic>Sex</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Men</td>
+<td align="left">11.96 (3.68)</td>
+<td align="left">10.26 (3.96)</td>
+<td align="left">10.48 (3.22)</td>
+</tr>
+<tr>
+<td align="left">Women</td>
+<td align="left">12.69 (2.82)</td>
+<td align="left">10.01 (3.54)</td>
+<td align="left">11.17 (2.73)</td>
+</tr>
+<tr>
+<td align="left"><italic>p value</italic></td>
+<td align="left"><italic>0.166</italic></td>
+<td align="left"><italic>0.686</italic></td>
+<td align="left"><italic>0.158</italic></td>
+</tr>
+<tr>
+<td align="left"><italic>Age groups</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">23-34 years</td>
+<td align="left">12.47 (3.18)</td>
+<td align="left">10.20 (3.82)</td>
+<td align="left">11.10 (2.95)</td>
+</tr>
+<tr>
+<td align="left">35-44 years</td>
+<td align="left">12.07 (3.03)</td>
+<td align="left">10.00 (2.80)</td>
+<td align="left">10.27 (2.66)</td>
+</tr>
+<tr>
+<td align="left">45-56 years</td>
+<td align="left">13.10 (2.23)</td>
+<td align="left">8.60 (1.96)</td>
+<td align="left">10.10 (2.42)</td>
+</tr>
+<tr>
+<td align="left"><italic>p value</italic></td>
+<td align="left"><italic>0.720</italic></td>
+<td align="left"><italic>0.411</italic></td>
+<td align="left"><italic>0.358</italic></td>
+</tr>
+<tr>
+<td align="left"><italic>Practice sector</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Public</td>
+<td align="left">13.01 (2.38)a</td>
+<td align="left">9.58 (3.01)</td>
+<td align="left">11.46 (2.36)a</td>
+</tr>
+<tr>
+<td align="left">Private</td>
+<td align="left">13.22 (2.42)b</td>
+<td align="left">10.27 (4.15)</td>
+<td align="left">11.65 (2.66)b</td>
+</tr>
+<tr>
+<td align="left">Mixed</td>
+<td align="left">11.33 (3.91)a,b</td>
+<td align="left">10.59 (4.02)</td>
+<td align="left">9.91 (3.35) a,b</td>
+</tr>
+<tr>
+<td align="left"><italic>p value</italic></td>
+<td align="left"><italic>0.002</italic></td>
+<td align="left"><italic>0.281</italic></td>
+<td align="left"><italic>0.002</italic></td>
+</tr>
+<tr>
+<td align="left"><italic>Years of service</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">0-5 years</td>
+<td align="left">12.61 (3.29)</td>
+<td align="left">10.52 (4.05)</td>
+<td align="left">11.25 (2.99)</td>
+</tr>
+<tr>
+<td align="left">6-10 years</td>
+<td align="left">12.23 (3.01)</td>
+<td align="left">9.94 (3.36)</td>
+<td align="left">10.94 (2.71)</td>
+</tr>
+<tr>
+<td align="left">&#62;10 years</td>
+<td align="left">12.75 (2.81)</td>
+<td align="left">8.90 (2.81)</td>
+<td align="left">9.95 (3.09)</td>
+</tr>
+<tr>
+<td align="left"><italic>p value</italic></td>
+<td align="left"><italic>0.699</italic></td>
+<td align="left"><italic>0.194</italic></td>
+<td align="left"><italic>0.204</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Superscripts indicate where differences were located.</p>
+<p>Independent-sample t-test and ANOVA were used to compare two and three groups respectively</p>
+<p>There were differences between practice sectors in the scores for patient- and practice-related barriers but not in those for dentist-related barriers. Dentists working in mixed practice reported lower patient- and practice-related scores than those working on public or private practice exclusively. No differences were found by participants&#8217; sex, age groups or years of service. Differences by practice sector remained significant after adjusting for sex, age group and years of service (<xref ref-type="table" rid="t0004">Table 4</xref>).</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4:</label>
+<caption><title>Multivariate regression models for patient-, dentist- and practice-related barriers to preventive dental care (n&#61;166)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"><bold>Variables</bold></td>
+<td align="left"><bold>Patient-related barriers</bold></td>
+<td align="left"><bold>Dentist-related barriers</bold></td>
+<td align="left"><bold>Practice-related barriers</bold></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"><bold>Coef. (95&#37; CI)</bold></td>
+<td align="left"><bold>Coef. (95&#37; CI)</bold></td>
+<td align="left"><bold>Coef. (95&#37; CI)</bold></td>
+</tr>
+<tr>
+<td align="left"><italic>Sex</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Men</td>
+<td align="left">0.00 (Reference)</td>
+<td align="left">0.00 (Reference)</td>
+<td align="left">0.00 (Reference)</td>
+</tr>
+<tr>
+<td align="left">Women</td>
+<td align="left">0.05 (-1.14, 1.24)</td>
+<td align="left">0.22 (-1.22, 1.66)</td>
+<td align="left">0.07 (-1.02, 1.17)</td>
+</tr>
+<tr>
+<td align="left"><italic>p value</italic></td>
+<td align="left"><italic>0.938</italic></td>
+<td align="left"><italic>0.762</italic></td>
+<td align="left"><italic>0.892</italic></td>
+</tr>
+<tr>
+<td align="left"><italic>Age groups</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">23-34 years</td>
+<td align="left">0.00 (Reference)</td>
+<td align="left">0.00 (Reference)</td>
+<td align="left">0.00 (Reference)</td>
+</tr>
+<tr>
+<td align="left">35-44 years</td>
+<td align="left">-0.27 (-2.47, 1.94)</td>
+<td align="left">0.63 (-2.04, 3.29)</td>
+<td align="left">0.13 (-1.9, 2.16)</td>
+</tr>
+<tr>
+<td align="left">45-56 years</td>
+<td align="left">0.15 (-3.07, 3.36)</td>
+<td align="left">0.05 (-3.83, 3.93)</td>
+<td align="left">0.05 (-2.91, 3)</td>
+</tr>
+<tr>
+<td align="left"><italic>p value</italic></td>
+<td align="left"><italic>0.940</italic></td>
+<td align="left"><italic>0.866</italic></td>
+<td align="left"><italic>0.991</italic></td>
+</tr>
+<tr>
+<td align="left"><italic>Practice sector</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Public</td>
+<td align="left">0.00 (Reference)a</td>
+<td align="left">0.00 (Reference)</td>
+<td align="left">0.00 (Reference)a</td>
+</tr>
+<tr>
+<td align="left">Private</td>
+<td align="left">0.14 (-1.21, 1.48)b</td>
+<td align="left">0.43 (-1.19, 2.05)</td>
+<td align="left">-0.11 (-1.35, 1.13)b</td>
+</tr>
+<tr>
+<td align="left">Mixed</td>
+<td align="left">-1.69 (-2.95, -0.42)a,b</td>
+<td align="left">0.86 (-0.66, 2.38)</td>
+<td align="left">-1.76 (-2.92, -0.60)a,b</td>
+</tr>
+<tr>
+<td align="left"><italic>p value</italic></td>
+<td align="left"><italic>0.007</italic></td>
+<td align="left"><italic>0.538</italic></td>
+<td align="left"><italic>0.004</italic></td>
+</tr>
+<tr>
+<td align="left"><italic>Years of service</italic></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">0-5 years</td>
+<td align="left">0.00 (Reference)</td>
+<td align="left">0.00 (Reference)</td>
+<td align="left">0.00 (Reference)</td>
+</tr>
+<tr>
+<td align="left">6-10 years</td>
+<td align="left">-0.40 (-1.46, 0.66)</td>
+<td align="left">-0.54 (-1.82, 0.74)</td>
+<td align="left">-0.41 (-1.38, 0.56)</td>
+</tr>
+<tr>
+<td align="left">&#62;10 years</td>
+<td align="left">-0.13 (-2.86, 2.61)</td>
+<td align="left">-1.68 (-4.98, 1.62)</td>
+<td align="left">-1.74 (-4.26, 0.77)</td>
+</tr>
+<tr>
+<td align="left"><italic>p value</italic></td>
+<td align="left"><italic>0.743</italic></td>
+<td align="left"><italic>0.530</italic></td>
+<td align="left"><italic>0.367</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Superscripts indicate where differences were located.</p>
+<p>Linear regression models were fitted and regression coefficients reported.</p>
+</sec>
+<sec id="s0007">
+<title>Discussion</title>
+<p>This study shows that dentists in Benghazi perceived patient-related barriers as the most prominent. Poor patient knowledge of caries prevention, unwillingness to pay for preventive dentistry and lack of knowledge about dental visits were ranked high by Libyan dentists. This finding is in agreement with studies which showed that dentists perceived patients&#8217; poor appraisal of preventive treatment as a major barrier to the provision of preventive dental care (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>).</p>
+<p>Although participants perceived dentist- and practice- related barriers as less prominent, the lack of dental auxiliaries and the low priority given to preventive dentistry in the dental curriculum as well as the traditional reliance on treatment, the difficulty to access preventive dental materials and the lack of printed material for dental health education were the most highly recognised dentist- and practice-related barriers. Dental services have focused for a long time and are still focusing on restorative treatment or tooth extraction for the management of existing disease despite the fact that most oral diseases are highly preventable (<xref ref-type="bibr" rid="cit0014">14</xref>-<xref ref-type="bibr" rid="cit0016">16</xref>). Similar trends have been found reflecting the attitudes of patients and providers, availability and accessibility of care, and philosophies of dental treatment (<xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0017">17</xref>).</p>
+<p>The findings of this study regarding the role of dental education in preventive dentistry are in line with other studies (<xref ref-type="bibr" rid="cit0018">18</xref>, <xref ref-type="bibr" rid="cit0019">19</xref>) which have concluded that current undergraduate dental curricula do not adequately prepare dentists for prevention-oriented and the public health role and continuing dental education may be insufficient to change clinical practice. Participants&#8217; opinions on practice-related barriers are consistent with others expressed by dentists in earlier research in Iran (<xref ref-type="bibr" rid="cit0006">6</xref>) and Mongolia (<xref ref-type="bibr" rid="cit0012">12</xref>) and may support the idea that that informed and motivated dentists are lacking the support from policy makers to enhance preventive dental programs (<xref ref-type="bibr" rid="cit0020">20</xref>).</p>
+<p>A second interesting finding was that dentists with mixed practice (working in both the private and public sectors) showed lower perception of the impact of patient- and practice-related factors than those with exclusive practice in the public or private health care sectors. Such finding can be attributed to the nature of the working environment; considering their working hours and duties, mixed practice practitioners are working part time in both sectors with limited role in administration and organisation processes and less communication with patients, and hence they would not be familiar with work place issues and customer needs, and have less control at work, which is considered a key job characteristic that satisfies higher needs and contributes to job satisfaction (<xref ref-type="bibr" rid="cit0021">21</xref>). In addition and contrary to our expectations, this study did not find sex differences in the perception of barriers to preventive care. A previous study had shown that male dentists reported significantly higher scores for both practice and dentist related barriers than the female dentists (<xref ref-type="bibr" rid="cit0006">6</xref>). However, females are more positive and interested in practicing preventive dentistry than males (<xref ref-type="bibr" rid="cit0022">22</xref>, <xref ref-type="bibr" rid="cit0023">23</xref>), which in turn could lead to more awareness of barriers to preventive dentistry. Cultural factors may explain the different results found in this study compared to other groups of dentists.</p>
+<p>These findings enhance our understanding of the factors hindering the practice of preventive dentistry in Libya and raise a number of questions. Further research on the barriers to preventive dental care as perceived by patients and policy makers would help to validate dentists&#8217; views and identify areas of mutual concern. In addition, reviewing the contents of the dental curriculum in Libya would help establishing a greater degree of accuracy on this matter. Our findings suggest several courses of action for enhancing the practice of preventive dentistry in Libya. There is, therefore, a definite need for greater emphasis on dental health education and public health programmes to increase patients&#8217; awareness of the importance and value of preventive dentistry. They also have important implications for developing an approach including the public, dental care providers and governmental sectors, to eliminate barriers to accessing preventive dental services in Libya.</p>
+<p>Some limitations of this study need to be discussed. A first limitation related to the selection of the study group from one Libyan city only. As such, participants&#8217; views are not representative of the entire population of dentists in Libya. A second limitation relates to the use of quantitative methods for data collection (i.e. using a self-administered questionnaire). The use of qualitative methods would provide more in depth exploration of the barriers as well as to validate the views from different stakeholders.</p>
+</sec>
+<sec id="s0008">
+<title>Conclusion:</title>
+<p>Participants in this study were generally aware of the barriers to providing preventive dentistry to their patients and perceived the barriers as being more related to their patients rather than to their practices or themselves. However, these perceptions varied by practice sector. The multiple dimensions and different roots of the current situation of preventive dentistry in Libya need to be tracked and suitable solutions and plans applied.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><string-name><surname>Garcia</surname> <given-names>RI</given-names></string-name>, <string-name><surname>Sohn</surname> <given-names>W</given-names></string-name>. <article-title>The paradigm shift to prevention and its relationship to dental education</article-title>. <source>Journal of dental education</source>. <year>2012</year>;<volume>76</volume>(<issue>1</issue>):<fpage>36</fpage>&#8211;<lpage>45</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><string-name><surname>Petersen</surname> <given-names>PE</given-names></string-name>, <string-name><surname>Bourgeois</surname> <given-names>D</given-names></string-name>, <string-name><surname>Ogawa</surname> <given-names>H</given-names></string-name>, <string-name><surname>Estupinan-Day</surname> <given-names>S</given-names></string-name>, <string-name><surname>Ndiaye</surname> <given-names>C</given-names></string-name>. <article-title>The global burden of oral diseases and risks to oral health</article-title>. <source>Bulletin of the World Health Organization</source>. <year>2005</year>;<volume>83</volume>(<issue>9</issue>):<fpage>661</fpage>&#8211;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><string-name><surname>Kataoka&#8208;Yahiro</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Munet&#8208;Vilaro</surname> <given-names>F</given-names></string-name>. <article-title>Barriers to preventive health care for young children</article-title>. <source>Journal of the American Academy of Nurse Practitioners</source>. <year>2002</year>;<volume>14</volume>(<issue>2</issue>):<fpage>66</fpage>&#8211;<lpage>72</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><string-name><surname>Brennan</surname> <given-names>DS</given-names></string-name>, <string-name><surname>Spencer</surname> <given-names>AJ</given-names></string-name>. <article-title>The role of dentist, practice and patient factors in the provision of dental services</article-title>. <source>Community dentistry and oral epidemiology</source>. <year>2005</year>;<volume>33</volume>(<issue>3</issue>):<fpage>181</fpage>&#8211;<lpage>95</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><string-name><surname>Broder</surname> <given-names>HL</given-names></string-name>, <string-name><surname>Russell</surname> <given-names>S</given-names></string-name>, <string-name><surname>Catapano</surname> <given-names>P</given-names></string-name>, <string-name><surname>Reisine</surname> <given-names>S</given-names></string-name>. <article-title>Perceived barriers and facilitators to dental treatment among female caregivers of children with and without HIV and their health care providers</article-title>. <source>Pediatric dentistry</source>. <year>2002</year>;<volume>24</volume>(<issue>4</issue>):<fpage>301</fpage>&#8211;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><string-name><surname>Ghasemi</surname> <given-names>H</given-names></string-name>, <string-name><surname>Murtomaa</surname> <given-names>H</given-names></string-name>, <string-name><surname>Torabzadeh</surname> <given-names>H</given-names></string-name>, <string-name><surname>Vehkalahti</surname> <given-names>MM</given-names></string-name>. <article-title>Perceived barriers to the provision of preventive care among Iranian dentists</article-title>. <source>Oral health &#38; preventive dentistry</source>. <year>2009</year>;<volume>7</volume>(<issue>4</issue>).</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><string-name><surname>Close</surname> <given-names>K</given-names></string-name>, <string-name><surname>Rozier</surname> <given-names>RG</given-names></string-name>, <string-name><surname>Zeldin</surname> <given-names>LP</given-names></string-name>, <string-name><surname>Gilbert</surname> <given-names>AR</given-names></string-name>. <article-title>Barriers to the adoption and implementation of preventive dental services in primary medical care</article-title>. <source>Pediatrics</source>. <year>2010</year>;<volume>125</volume>(<issue>3</issue>):<fpage>509</fpage>&#8211;<lpage>17</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="book"><collab>WHO</collab>. <chapter-title>Rebuilding the Libyan health system, post-revolution</chapter-title>. In: <string-name><surname>Organization</surname> <given-names>WH</given-names></string-name>, editor. <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><string-name><surname>Huew</surname> <given-names>R</given-names></string-name>, <string-name><surname>Waterhouse</surname> <given-names>PJ</given-names></string-name>, <string-name><surname>Moynihan</surname> <given-names>PJ</given-names></string-name>, <string-name><surname>Maguire</surname> <given-names>A</given-names></string-name>. <article-title>Prevalence and severity of dental caries in Libyan schoolchildren</article-title>. <source>International dental journal</source>. <year>2011</year>;<volume>61</volume>(<issue>4</issue>):<fpage>217</fpage>&#8211;<lpage>23</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><string-name><surname>Byahatti</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Ingafou</surname> <given-names>MS</given-names></string-name>. <article-title>Reasons for extraction in a group of Libyan patients</article-title>. <source>International dental journal</source>. <year>2011</year>;<volume>61</volume>(<issue>4</issue>):<fpage>199</fpage>&#8211;<lpage>203</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="web"><collab>WHO</collab>. <chapter-title>World Health Statistics 2013 Geneva: World Health Organization; 2013</chapter-title> [cited 2013 1&#8211;12-2013]. Available from: <ext-link ext-link-type="uri" xlink:href="http://www.who.int/gho/publications/world&#95;health&#95;statistics/EN&#95;WHS2013&#95;Full.pdf?ua&#61;1">http://www.who.int/gho/publications/world&#95;health&#95;statistics/EN&#95;WHS2013&#95;Full.pdf?ua&#61;1</ext-link>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><string-name><surname>Tseveenjav</surname> <given-names>B</given-names></string-name>, <string-name><surname>Vehkalahti</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Murtomaa</surname> <given-names>H</given-names></string-name>. <article-title>Barriers to the provision of oral health education among Mongolian dentists</article-title>. <source>Oral health &#38; preventive dentistry</source>. <year>2005</year>;<volume>3</volume>(<issue>3</issue>).</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><string-name><surname>Sbaraini</surname> <given-names>A</given-names></string-name>, <string-name><surname>Carter</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Evans</surname> <given-names>RW</given-names></string-name>, <string-name><surname>Blinkhorn</surname> <given-names>A</given-names></string-name>. <article-title>How do dentists and their teams incorporate evidence about preventive care? An empirical study</article-title>. <source>Community dentistry and oral epidemiology</source>. <year>2013</year>;<volume>41</volume>(<issue>5</issue>):<fpage>401</fpage>&#8211;<lpage>14</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><string-name><surname>Tomlinson</surname> <given-names>P</given-names></string-name>, <string-name><surname>Treasure</surname> <given-names>E</given-names></string-name>. <article-title>Provision of prevention to adults in NHS dental practices and attitudes to prevention</article-title>. <source>British dental journal</source>. <year>2006</year>;<volume>200</volume>(<issue>7</issue>):<fpage>393</fpage>&#8211;<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><string-name><surname>Murthy</surname> <given-names>G</given-names></string-name>, <string-name><surname>Mohandas</surname> <given-names>U</given-names></string-name>. <article-title>The knowledge, attitude and practice in prevention of dental caries amongst pediatricians in Bangalore: a cross-sectional study</article-title>. <source>Journal of the Indian Society of Pedodontics &#38; Preventive Dentistry</source>. <year>2010</year>;<volume>28</volume>(<issue>2</issue>).</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><string-name><surname>Anusavice</surname> <given-names>KJ</given-names></string-name>. <article-title>Present and future approaches for the control of caries</article-title>. <source>Journal of dental education</source>. <year>2005</year>;<volume>69</volume>(<issue>5</issue>):<fpage>538</fpage>&#8211;<lpage>54</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><string-name><surname>Weintraub</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Burt</surname> <given-names>BA</given-names></string-name>. <article-title>Oral health status in the United States: tooth loss and edentulism</article-title>. <source>Journal of dental education</source>. <year>1985</year>;<volume>49</volume>(<issue>6</issue>):<fpage>368</fpage>&#8211;<lpage>78</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><string-name><surname>Melbye</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Armfield</surname> <given-names>JM</given-names></string-name>. <article-title>The dentist&#8217;s role in promoting community water fluoridation A call to action for dentists and educators</article-title>. <source>The Journal of the American Dental Association</source>. <year>2013</year>;<volume>144</volume>(<issue>1</issue>):<fpage>65</fpage>&#8211;<lpage>75</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><string-name><surname>Formicola</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Bailit</surname> <given-names>HL</given-names></string-name>, <string-name><surname>Beazoglou</surname> <given-names>TJ</given-names></string-name>, <string-name><surname>Tedesco</surname> <given-names>LA</given-names></string-name>. <article-title>Introduction to the Macy study report</article-title>. <source>Journal of dental education</source>. <year>2008</year>;<volume>72</volume>(<supplement>2 suppl</supplement>):<fpage>5</fpage>&#8211;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><string-name><surname>Togoo</surname> <given-names>RA</given-names></string-name>, <string-name><surname>Al-Rafee</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Kandyala</surname> <given-names>R</given-names></string-name>, <string-name><surname>Luqam</surname> <given-names>M</given-names></string-name>, <string-name><surname>Al-Bulowey</surname> <given-names>MA</given-names></string-name>. <article-title>Dentists&#8217; Opinion and Knowledge about Preventive Dental Care in Saudi Arabia: A Nationwide Cross-sectional Study</article-title>. <source>The journal of contemporary dental practice</source>. <year>2012</year>;<volume>13</volume>(<issue>3</issue>):<fpage>261</fpage>&#8211;<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="book"><string-name><surname>Weir</surname> <given-names>M</given-names></string-name>. <chapter-title>Job satisfaction: challenge and response in modern Britain: Fontana/Collins</chapter-title>; <year>1976</year>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><string-name><surname>Khami</surname> <given-names>M</given-names></string-name>, <string-name><surname>Murtomaa</surname> <given-names>H</given-names></string-name>, <string-name><surname>Razeghi</surname> <given-names>S</given-names></string-name>, <string-name><surname>Virtanen</surname> <given-names>J</given-names></string-name>. <article-title>Attitude Towards Preventive Dentistry Among Iranian Senior Dental Students</article-title>. <source>Journal of Dentistry (Tehran, Iran)</source>. <year>2012</year>;<volume>9</volume>(<issue>4</issue>):<fpage>189</fpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><string-name><surname>Ghasemi</surname> <given-names>H</given-names></string-name>, <string-name><surname>Murtomaa</surname> <given-names>H</given-names></string-name>, <string-name><surname>Torabzadeh</surname> <given-names>H</given-names></string-name>, <string-name><surname>Vehkalahti</surname> <given-names>MM</given-names></string-name>. <article-title>Knowledge of and attitudes towards preventive dental care among Iranian dentists</article-title>. <source>European journal of dentistry</source>. <year>2007</year>;<volume>1</volume>(<issue>4</issue>):<fpage>222</fpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

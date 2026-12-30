@@ -1,94 +1,26 @@
 {
-    "name": "@fiduswriter/cli",
-    "version": "0.1.31",
-    "description": "Command-line interface for Fidus Writer document conversion",
-    "keywords": [
-        "fiduswriter",
-        "document",
-        "converter",
-        "cli",
-        "docx",
-        "odt",
-        "latex",
-        "html",
-        "epub",
-        "jats",
-        "pandoc"
-    ],
-    "homepage": "https://git.fiduswriter.org/fiduswriter/fiduswriter-cli-ts",
-    "bugs": {
-        "url": "https://git.fiduswriter.org/fiduswriter/fiduswriter-cli-ts/issues"
-    },
-    "repository": {
-        "type": "git",
-        "url": "https://git.fiduswriter.org/fiduswriter/fiduswriter-cli-ts.git"
-    },
-    "type": "module",
-    "main": "dist/index.js",
-    "bin": {
-        "fidusconvert": "dist/bin/fidusconvert.js"
-    },
-    "scripts": {
-        "build": "tsc",
-        "typecheck": "tsc --noEmit",
-        "prepare": "husky",
-        "start": "node dist/bin/fidusconvert.js",
-        "test": "tsx --test test/*.test.ts",
-        "lint": "eslint src test",
-        "lint:fix": "eslint src test --fix",
-        "format": "prettier --write .",
-        "format:check": "prettier --check .",
-        "install-hooks": "husky"
-    },
-    "author": "Johannes Wilm",
-    "license": "AGPL-3.0-or-later",
-    "publishConfig": {
-        "access": "public"
-    },
-    "dependencies": {
-        "@fiduswriter/books": "^0.2.4",
-        "@fiduswriter/document": "^0.3.44",
-        "citeproc-plus": "^2.0.4",
-        "commander": "^15.0.0",
-        "fwtoolkit": "^1.1.0",
-        "happy-dom": "^21.0.0",
-        "jszip": "^3.10.2",
-        "prosemirror-commands": "^1.7.2",
-        "prosemirror-history": "^1.5.1",
-        "prosemirror-keymap": "^1.2.3",
-        "prosemirror-model": "^1.25.12",
-        "prosemirror-state": "^1.4.4",
-        "prosemirror-view": "^1.42.6"
-    },
-    "devDependencies": {
-        "@eslint/js": "^10.0.1",
-        "@types/node": "^26.0.0",
-        "@typescript/native": "npm:typescript@^7.0.2",
-        "eslint": "^10.12.0",
-        "fast-xml-parser": "^5.11.2",
-        "globals": "^17.13.0",
-        "husky": "^9.1.7",
-        "lint-staged": "^17.6.0",
-        "prettier": "^3.9.9",
-        "tsx": "^4.23.15",
-        "typescript": "npm:@typescript/typescript6@^6.0.2",
-        "typescript-eslint": "^8.71.0"
-    },
-    "engines": {
-        "node": ">=18.0.0"
-    },
-    "packageManager": "pnpm@12.18.0",
-    "files": [
-        "dist/",
-        "templates/"
-    ],
-    "lint-staged": {
-        "*.{ts,js,mjs,css,md,json,html}": [
-            "prettier --write"
-        ],
-        "*.{ts,js,mjs}": [
-            "eslint --fix",
-            "sh -c 'npm run typecheck'"
-        ]
-    }
+  "name": "@fiduswriter/cli-rs",
+  "version": "0.1.31",
+  "description": "Build-time JavaScript bundling for the standalone Rust fidusconvert CLI",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:js": "node scripts/bundle.mjs",
+    "build:binary": "cargo build",
+    "test": "npm run test:rust && npm run test:ts && npm run test:import-testing",
+    "test:rust": "cargo test",
+    "test:ts": "node scripts/run-ts-tests.mjs",
+    "test:import-testing": "node scripts/run-import-tests.mjs",
+    "test:import-testing:full": "node scripts/run-import-tests.mjs --full",
+    "test:all": "npm run test:rust && npm run test:ts && npm run test:import-testing:full"
+  },
+  "dependencies": {
+    "linkedom": "0.18.15"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "tsx": "^4.23.15",
+    "jszip": "^3.10.2",
+    "fast-xml-parser": "^5.11.2"
+  }
 }

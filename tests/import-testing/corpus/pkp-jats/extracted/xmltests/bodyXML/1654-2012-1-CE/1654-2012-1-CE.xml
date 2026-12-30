@@ -1,0 +1,456 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">1654-2012-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Calcium intake in elderly patients with hip fractures</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Cho</surname>
+<given-names initials="K.">Karl</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Cederholm</surname>
+<given-names initials="T.">Tommy</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>L&#x00F6;kk</surname>
+<given-names initials="J.">Johan</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Geriatric Department, Institution of Neurobiology, Caring Sciences and Society, Karolinska Institutet, Karolinska University Hospital, Huddinge</aff>
+<aff id="aff0002"><label>2</label>Department of Public Health and Caring Sciences, Clinical Nutrition and Metabolism, Uppsala University, Sweden.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding author: Johan L&#x00F6;kk, MD, PhD, ass. Prof. Geriatric Department, Institution of Neurobiology, Caring Sciences and Society, Karolinska Institutet, Karolinska University Hospital Huddinge, 14186 Stockholm, Sweden Tel: +46858585407 E-mail: <email>johan.lokk@karolinska.se</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-05"><day>05</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2007-06-04"><day>04</day><month>06</month><year>2007</year></date>
+<date date-type="rev-recd" iso-8601-date="2007-12-08"><day>08</day><month>12</month><year>2007</year></date>
+<date date-type="accepted" iso-8601-date="2008-02-04"><day>04</day><month>02</month><year>2008</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<sec>
+<title>Background</title>
+<p>Dietary calcium intake is assumed to be important for prevention and treatment of osteoporosis. Still, people in countries with high calcium intake by for example milk and milk products have a high incidence of hip fracture. The effect and influence of calcium intake to prevent osteoporotic fracture vary from different studies.</p></sec>
+<sec>
+<title>Objective</title>
+<p>To investigate premorbid daily calcium intake in patients with low energy hip fractures during four consecutive years.</p></sec>
+<sec>
+<title>Design</title>
+<p>Altogether 120 patients (mean age 78&#x00B1;8,5 (SD) years) were included between 2002 and 2005. The patients answered a structured food frequency questionnaire and were interviewed on their daily calcium intake from food and supplements during a period for six months before the fracture. DEXA was performed in a subgroup of 15 patients.</p></sec>
+<sec>
+<title>Results</title>
+<p>The mean daily calcium intake from food and supplementation was 970&#x00B1;500 mg. However, 38% had an intake below recommended 800 mg/d. There were no significant relationships between calcium intake and age, gender, bone mineral density, serum calcium or albumin, type of fracture or body mass index. The mean free plasma calcium concentration was 2.3&#x00B1; 0.1, i.e. within the reference limit. Eighty per cent of the patients in 2005 who underwent DEXA had manifest osteoporosis. There was a trend towards a decreasing calcium intake over the observation period, with a mean calcium intake below 800 mg/day in 2005.</p></sec>
+<sec>
+<title>Conclusion</title>
+<p>Hip fracture patients had a mean calcium intake above the recommended daily intake, as assessed by a food frequency questionnaire. However, more than one third of patients had intake below the recommendations.. The intake appeared to decrease over the investigated years. The relationship between calcium intake and fracture susceptibility is complex.</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author"><title>Keywords:</title><kwd>Calcium intake</kwd><kwd>dairy products</kwd><kwd>osteoporosis</kwd><kwd>hip fracture</kwd><kwd>bone mineral density</kwd></kwd-group>
+<counts>
+<fig-count count="2"/>
+<table-count count="2"/>
+<ref-count count="30"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>In recent years there have been great advances in the field of prevention and treatment of osteoporosis. New drugs acting on the modelling and remodelling bone process have been introduced in the management of osteoporosis (<xref ref-type="bibr" rid="cit0001">1</xref>). In osteoporosis, bone mineral density (BMD) is decreased partly due to decreased osteoblast bone formation (<xref ref-type="bibr" rid="cit0002">2</xref>). The consequences of osteoporosis are well known with regard to the risk of fractures (<xref ref-type="bibr" rid="cit0003">3</xref>). Especially hip fractures are a growing problem world-wide. Half of all women will eventually suffer from a fracture after the age of 50 years (<xref ref-type="bibr" rid="cit0004">4</xref>). The men are also affected with a 25% fracture risk after the age of 50 (<xref ref-type="bibr" rid="cit0004">4</xref>). Osteoporosis prevention is therefore of outmost importance. In order to maximize BMD focus is laid on pharmacological treatment, e.g. with bisphosphonates. This view has to a certain extent decreased the awareness of the importance of energy and nutrients like vitamin D and calcium. An adequate intake of these nutrients is also necessary to ensure optimal benefit from drugs (<xref ref-type="bibr" rid="cit0005">5</xref>). A deficiency of calcium intake in itself is considered to be one of the major risk factors for osteoporosis (<xref ref-type="bibr" rid="cit0006">6</xref>). Milk and cheese are primary sources of calcium and might therefore be expected to have an impact on osteoporotic bone loss and fracture risk (<xref ref-type="bibr" rid="cit0007">7</xref>). Many patients fail to consume the minimum recommended daily intake of calciu<xref ref-type="bibr" rid="cit0009">m (8</xref>, 9), which in Sweden is 800 mg according to the Nordic Nutrition Recommendation (NNR 2004) (<xref ref-type="bibr" rid="cit0010">10</xref>). However, the observed intake in descriptive studies varies between 400-1,500 mg. Low calcium intake causes secondary hyperparathyroidism as the calcium homeostasis in blood must be kept stable (<xref ref-type="bibr" rid="cit0011">11</xref>,<xref ref-type="bibr" rid="cit0012">12</xref>). This causes resorption of calcium from the bone with ensuing bone loss and an increased susceptibility to fractures. There is a lack of studies on calcium intake in patients with hip fractures. The aim of this study was to estimate the daily intake of calcium during four consecutive years in patients with hip fracture in relation to age, gender, biochemical markers of nutrition and BMD.</p></sec>
+<sec id="s0002">
+<title>Material and Methods</title>
+<p>Elderly patients with a low-energy hip fracture were consecutively recruited from a gero-orthopaedic ward at the Karolinska University Hospital, Huddinge, awaiting their operations. A low energy fracture was defined as a fracture caused by a fall in the same level. Twenty consecutive patients were investigated yearly between 2002 and 2004 and 60 patients in 2005, totalling 120 patients. Patients were included only if they were above 65 years, able to communicate and had a normal cognitive function, i.e. Mini Mental State Examination (MMSE) &#x003E;24 points (<xref ref-type="bibr" rid="cit0013">13</xref>). The MMSE is a validated questionnaire used to evaluate cognitive function that consists of ten items. Each item is given a score of 0-3 points, at a maximum total score of 30 points.</p>
+<p>All patients were asked about their weight and height. The nutritional status of the patients was evaluated by body mass index (BMI, kg/m<sup>2</sup>) and plasma albumin. Blood was sampled before the operation for analyses of haemoglobin, C-reactive protein (CRP), total calcium and calcium conjugated with albumin. Fifteen patients during 2005 underwent Dual Energy X-ray Absorptiometry (DEXA) to evaluate the osteoporotic state by bone mineral density (BMD).</p>
+<sec id="s0002-0001">
+<title>Data Collection</title>
+<p>The patients were interviewed bedside on the ward one week after the operation and asked about their average daily consumption of calcium rich products and their intake of calcium supplements before they had had their hip fracture. In order to facilitate the interview with these elderly injured patients, we chose to assess dietary calcium intake using a food frequency questionnaire modified from a questionnaire previously used by Michaelsson et al<xref ref-type="bibr" rid="cit0014"> (14</xref>). This questionnaire has open questions estimating daily consumption the last 6 months of dairy products including type of milk and number of glasses of milk, yoghurt, numbers of cheese slices per day, but also supplementary calcium intake by calcium tablets with or without vitamin D. We used eight predefined frequency categories ranging from &#x201C;never&#x201D; or &#x201C;seldom&#x201D;, to &#x201C;many times per day&#x201D;. One glass of milk and a dish of soured milk were calculated to contain 200 ml, thus with 232 mg calcium (116 mg/100ml) and a slice of cheese was likewise calculated to contain 85 mg calcium according to the Swedish Dairy Association (<xref ref-type="bibr" rid="cit0015">15</xref>).</p></sec>
+<sec id="s0002-0002">
+<title>Statistics</title>
+<p>Mean values and standard deviations (&#x00B1; SD) were calculated for all variables. Student&#x2019;s t-test was used to compare means between men and women. Otherwise non-parametric statistics were used as the number of observations was small and a non-normal distribution was probable. Spearman&#x2019;s rank correlation coefficients were calculated to determine the relationship between calcium intake and age, gender and nutritional indicators. Statistical significance was accepted at the p&#x003C; 0.05 level.</p></sec>
+<sec id="s0002-0003">
+<title>Ethics</title>
+<p>All patients gave their informed consent before participation. The study was approved by the ethics committee of Karolinska Institutet, Stockholm (2002-06-12; 02-153)</p></sec></sec>
+<sec id="s0003">
+<title>Results</title>
+<p>Included in the study were 120 patients, 97 women and 23 men with a mean age of 78&#x00B1; 9 years (<xref ref-type="table" rid="t0001">Table 1</xref> and <xref ref-type="table" rid="t0002">2</xref>). The hip fractures were divided in 2 groups with cervical hip fracture found in 62 patients (53%) and trochanteric fracture in 58 (48%). <xref ref-type="table" rid="t0001">Table 1</xref> and <xref ref-type="table" rid="t0002">2 </xref> show the Ca intake during the whole observation period. The mean daily calcium intake from food was 685&#x00B1;306 mg (mean &#x00B1; SD) and from supplementation 283&#x00B1; 372 mg, respectively. Consequently, there was a total calcium intake of 968&#x00B1;501 mg. Calcium intake through food were below 800 mg per day in 74 patients (62%). A corresponding low intake from food and calcium supplementation combined were registered in 46 patients (38%) (<xref ref-type="fig" rid="f0001">Figure 1</xref>). Altogether fifteen patients had a daily calcium intake lower than 400 mg through food. Fifty-five patients (42%) had no calcium supplementation. The laboratory parameters are depicted in <xref ref-type="table" rid="t0001">Table 1</xref>  and there were no correlations to calcium intake.</p>
+<table-wrap id="t0001" orientation="portrait"><label>Table 1.</label>
+<caption><title>Demographic, biochemical and calcium intake data in elderly patients with hip fractures through 2002-2005</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Year</th>
+<th colspan="3" align="center">2002 (N=20)</th>
+<th colspan="3" align="center">2003 (N=20)</th>
+<th colspan="3" align="center">2004 (N=20)</th>
+<th colspan="3" align="center">2005 [N=60)</th>
+</tr>
+<tr>
+<th align="left">Gender</th>
+<th align="center">Female 80% (16)</th>
+<th align="center">Male 20% (4)</th>
+<th align="center">Total</th>
+<th align="center">Female 65% (13)</th>
+<th align="center">Male 35% (7)</th>
+<th align="center">Total</th>
+<th align="center">Female 90% (18)</th>
+<th align="center">Male 10% (2)</th>
+<th align="center">Total</th>
+<th align="center">Female 83% (50)</th>
+<th align="center">Male 17% (10)</th>
+<th align="center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Age, y</td>
+<td align="char" char=".">77.1&#x00B1;7.6</td>
+<td align="char" char=".">80.8&#x00B1;7.3</td>
+<td align="char" char=".">77.8&#x00B1;7.5</td>
+<td align="char" char=".">72.4&#x00B1;8.6</td>
+<td align="char" char=".">70.6&#x00B1;11.6</td>
+<td align="char" char=".">71.8&#x00B1;9.5</td>
+<td align="char" char=".">78.8&#x00B1;10.3</td>
+<td align="char" char=".">82.5&#x00B1;2.1</td>
+<td align="char" char=".">78.8&#x00B1;9.8</td>
+<td align="char" char=".">79.8&#x00B1;7.0</td>
+<td align="char" char=".">78.9&#x00B1;6.9</td>
+<td align="char" char=".">79.6&#x00B1;7.1</td>
+</tr>
+<tr>
+<td align="left">BMI, kg/m2</td>
+<td align="char" char=".">24.2&#x00B1;3.4</td>
+<td align="char" char=".">25.9&#x00B1;3.8</td>
+<td align="char" char=".">24.7&#x00B1;3.4</td>
+<td align="char" char=".">23.2&#x00B1;4.0</td>
+<td align="char" char=".">22.75&#x00B1;3.3</td>
+<td align="char" char=".">23.1&#x00B1;3.7</td>
+<td align="char" char=".">22.2&#x00B1;39.0</td>
+<td align="char" char=".">22.5&#x00B1;5.7</td>
+<td align="char" char=".">22.2&#x00B1;36.5</td>
+<td align="char" char=".">23.4&#x00B1;3.8</td>
+<td align="char" char=".">22.3&#x00B1;3.6</td>
+<td align="char" char=".">23.2&#x00B1;3.8</td>
+</tr>
+<tr>
+<td align="left">Hb g/L</td>
+<td align="char" char=".">119&#x00B1;13</td>
+<td align="char" char=".">136&#x00B1;28</td>
+<td align="char" char=".">124&#x00B1;19</td>
+<td align="char" char=".">125&#x00B1;11</td>
+<td align="char" char=".">122&#x00B1;13</td>
+<td align="char" char=".">124&#x00B1;11</td>
+<td align="char" char=".">122&#x00B1;16</td>
+<td align="char" char=".">135&#x00B1;11</td>
+<td align="char" char=".">122&#x00B1;16</td>
+<td align="char" char=".">125&#x00B1;17</td>
+<td align="char" char=".">130.2&#x00B1;7.6</td>
+<td align="char" char=".">125.8&#x00B1;15.9</td>
+</tr>
+<tr>
+<td align="left">P-Albumin g/L</td>
+<td align="char" char=".">34.7&#x00B1;4.2</td>
+<td align="char" char=".">33.8&#x00B1;3.9</td>
+<td align="char" char=".">34.4&#x00B1;4.0</td>
+<td align="char" char=".">37.3&#x00B1;4.8</td>
+<td align="char" char=".">37&#x00B1;1.7</td>
+<td align="char" char=".">37.3&#x00B1;4.4</td>
+<td align="char" char=".">37.1&#x00B1;3.4</td>
+<td align="char" char=".">40.5&#x00B1;4.9</td>
+<td align="char" char=".">37.1&#x00B1;3.6</td>
+<td align="char" char=".">36.9&#x00B1;3.6</td>
+<td align="char" char=".">35.7&#x00B1;4.6</td>
+<td align="char" char=".">36.7&#x00B1;3.8</td>
+</tr>
+<tr>
+<td align="left">P-CRP g/L</td>
+<td align="char" char=".">27.8&#x00B1;32.3</td>
+<td align="char" char=".">49.4&#x00B1;59.0</td>
+<td align="char" char=".">29.1&#x00B1;42.2</td>
+<td align="char" char=".">28.8&#x00B1;38.0</td>
+<td align="char" char=".">42.0&#x00B1;15.7</td>
+<td align="char" char=".">39.4&#x00B1;32.9</td>
+<td align="char" char=".">25.1&#x00B1;26.5</td>
+<td align="char" char=".">10&#x00B1;0</td>
+<td align="char" char=".">22.9&#x00B1;26.0</td>
+<td align="char" char=".">15.8&#x00B1;17.5</td>
+<td align="char" char=".">10.8&#x00B1;14.0</td>
+<td align="char" char=".">14.9&#x00B1;16.9</td>
+</tr>
+<tr>
+<td align="left">P-Ca mmol/L</td>
+<td align="char" char=".">2.3&#x00B1;0.1</td>
+<td align="char" char=".">2.4&#x00B1;0.1</td>
+<td align="char" char=".">2.4&#x00B1;0.1</td>
+<td align="char" char=".">2.3&#x00B1;0.1</td>
+<td align="char" char=".">2.4&#x00B1;0.1</td>
+<td align="char" char=".">2.4&#x00B1;0.1</td>
+<td align="char" char=".">2.4&#x00B1;0.1</td>
+<td align="char" char=".">2.2&#x00B1;0.0</td>
+<td align="char" char=".">2.4&#x00B1;0.1</td>
+<td align="char" char=".">2.2&#x00B1;0.1</td>
+<td align="char" char=".">2.2&#x00B1;0.1</td>
+<td align="char" char=".">2.2&#x00B1;0.1</td>
+</tr>
+<tr>
+<td align="left">P-Ca/alb mmol/L</td>
+<td align="char" char=".">2.4&#x00B1;0.1</td>
+<td align="char" char=".">2.5&#x00B1;0.1</td>
+<td align="char" char=".">2.4&#x00B1;0.1</td>
+<td align="char" char=".">2.4&#x00B1;0.1</td>
+<td align="char" char=".">2.2&#x00B1;0.6</td>
+<td align="char" char=".">2.3&#x00B1;0.3</td>
+<td align="char" char=".">2.4&#x00B1;0.1</td>
+<td align="char" char=".">2.3&#x00B1;0.0</td>
+<td align="char" char=".">2.4&#x00B1;0.1</td>
+<td align="char" char=".">2.3&#x00B1;0.1</td>
+<td align="char" char=".">2.2&#x00B1;0.1</td>
+<td align="char" char=".">2.3&#x00B1;0.1</td>
+</tr>
+<tr>
+<td align="left">Ca via Food mg</td>
+<td align="char" char=".">814&#x00B1;247</td>
+<td align="char" char=".">850&#x00B1;464</td>
+<td align="char" char=".">822&#x00B1;292</td>
+<td align="char" char=".">792&#x00B1;457</td>
+<td align="char" char=".">757&#x00B1;223</td>
+<td align="char" char=".">779&#x00B1;380</td>
+<td align="char" char=".">706&#x00B1;246</td>
+<td align="char" char=".">800&#x00B1;141</td>
+<td align="char" char=".">715&#x00B1;236</td>
+<td align="char" char=".">594&#x00B1;278</td>
+<td align="char" char=".">640&#x00B1;220</td>
+<td align="char" char=".">602&#x00B1;285</td>
+</tr>
+<tr>
+<td align="left">Ca via Suppl mg</td>
+<td align="char" char=".">536&#x00B1;237</td>
+<td align="char" char=".">375&#x00B1;250</td>
+<td align="char" char=".">500&#x00B1;243</td>
+<td align="char" char=".">250&#x00B1;261</td>
+<td align="char" char=".">714&#x00B1;393</td>
+<td align="char" char=".">421&#x00B1;382</td>
+<td align="char" char=".">268&#x00B1;452</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">268&#x00B1;452</td>
+<td align="char" char=".">224&#x00B1;369</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">185&#x00B1;346</td>
+</tr>
+<tr>
+<td align="left">Ca Total mg</td>
+<td align="char" char=".">1350&#x00B1;263</td>
+<td align="char" char=".">1225&#x00B1;246</td>
+<td align="char" char=".">1322&#x00B1;263</td>
+<td align="char" char=".">1042&#x00B1;560</td>
+<td align="char" char=".">1471&#x00B1;457</td>
+<td align="char" char=".">1200&#x00B1;554</td>
+<td align="char" char=".">974&#x00B1;521</td>
+<td align="char" char=".">800&#x00B1;141</td>
+<td align="char" char=".">983&#x00B1;495</td>
+<td align="char" char=".">818&#x00B1;491</td>
+<td align="char" char=".">640&#x00B1;220</td>
+<td align="char" char=".">787&#x00B1;459</td>
+</tr>
+<tr>
+<td align="left">Ca S/T %</td>
+<td align="char" char=".">39.6</td>
+<td align="char" char=".">30.6</td>
+<td align="char" char=".">37.8</td>
+<td align="char" char=".">24,0</td>
+<td align="char" char=".">48.5</td>
+<td align="char" char=".">35.1</td>
+<td align="char" char=".">27.5</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">27.3</td>
+<td align="char" char=".">27.4</td>
+<td align="char" char=".">0,0</td>
+<td align="char" char=".">23,5</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><p>Data given as mean&#x00B1; SD. BMI = body mass index, kg/m<sup>2</sup>, CRP = C-reactive protein. P-Ca/alb = plasma calcium concentration corrected for albumin, Ca S/T % = calcium intake from supplementation in relation to total intake.</p></fn>
+</table-wrap-foot></table-wrap>
+<table-wrap id="t0002" orientation="portrait"><label>Table 2.</label>
+<caption><title>Mean values of study variables in all 120 elderly patients with hip fractures</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"/>
+<th colspan="3" align="center">Total (N=120)</th>
+</tr>
+<tr>
+<th align="left">Gender</th>
+<th align="center">Female 81%.(97)</th>
+<th align="center">Male 19%.(23)</th>
+<th align="center">Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Age &#x00B1; SD</td>
+<td align="char" char=".">78,68&#x00B1;8,2</td>
+<td align="char" char=".">76,5&#x00B1;7,3</td>
+<td align="char" char=".">77,9&#x00B1;8,5</td>
+</tr>
+<tr>
+<td align="left">BMI &#x00B1; SD</td>
+<td align="char" char=".">23,2&#x00B1;3,7</td>
+<td align="char" char=".">23.0&#x00B1;3.4</td>
+<td align="char" char=".">23.1&#x00B1;4.0</td>
+</tr>
+<tr>
+<td align="left">P-Hb g/L  &#x00B1;SD</td>
+<td align="char" char=".">123,9&#x00B1;15,4</td>
+<td align="char" char=".">128,6&#x00B1;16,6</td>
+<td align="char" char=".">124,7&#x00B1;15,4</td>
+</tr>
+<tr>
+<td align="left">P-Albumin g/L &#x00B1;SD</td>
+<td align="char" char=".">36,9&#x00B1;3,9</td>
+<td align="char" char=".">35,4&#x00B1;4,3</td>
+<td align="char" char=".">36,6&#x00B1;3,9</td>
+</tr>
+<tr>
+<td align="left">P-CRP g/L  &#x00B1;SD</td>
+<td align="char" char=".">21,1&#x00B1;26,7</td>
+<td align="char" char=".">31,7&#x00B1;29,9</td>
+<td align="char" char=".">23,1&#x00B1;27,1</td>
+</tr>
+<tr>
+<td align="left">P-Ca mmol/L  &#x00B1;SD</td>
+<td align="char" char=".">2,3&#x00B1;0,1</td>
+<td align="char" char=".">2,3&#x00B1;0,1</td>
+<td align="char" char=".">2,3&#x00B1;0,1</td>
+</tr>
+<tr>
+<td align="left">P-Ca/alb.mmol/L&#x00B1;SD</td>
+<td align="char" char=".">2,3&#x00B1;0,1</td>
+<td align="char" char=".">2,3&#x00B1;0,3</td>
+<td align="char" char=".">2,3&#x00B1;0,2</td>
+</tr>
+<tr>
+<td align="left">Ca via Food mg &#x00B1;SD</td>
+<td align="char" char=".">677&#x00B1;314</td>
+<td align="char" char=".">719&#x00B1;206</td>
+<td align="char" char=".">685&#x00B1;306</td>
+</tr>
+<tr>
+<td align="left">Ca via Suppl mg&#x00B1;SD</td>
+<td align="char" char=".">277&#x00B1;367</td>
+<td align="char" char=".">309&#x00B1;414</td>
+<td align="char" char=".">283&#x00B1;371</td>
+</tr>
+<tr>
+<td align="left">Ca Total mg  &#x00B1;SD</td>
+<td align="char" char=".">954&#x00B1;501</td>
+<td align="char" char=".">1028&#x00B1;474</td>
+<td align="char" char=".">968&#x00B1;501</td>
+</tr>
+<tr>
+<td align="left">Ca S/T %</td>
+<td align="char" char=".">29.0</td>
+<td align="char" char=".">30.1</td>
+<td align="char" char=".">29.2</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<fig id="f0001"><label>Fig 1.</label>
+<caption><title>Total daily calcium intake in 120 hip fracture patients during 2002 to 2005.</title></caption>
+<graphic xlink:href="1654-2012-1-CE_F0001.jpg"/>
+</fig>
+<p>There was no significant difference in calcium intake between men and women in total or between the individual years (<xref ref-type="table" rid="t0001">Table 1</xref> and <xref ref-type="table" rid="t0002">Table  2</xref>). However, there was a trend towards lower intakes during the last year in the study (<xref ref-type="fig" rid="f0002">Figure 2</xref>) and there was a significantly decreased calcium intake from food and supplements in men during the last year. There was no correlation between calcium intake and age, gender, BMI, plasma calcium or albumin. Neither were there any significant difference in calcium intake between patients with cervical hip fracture or trochanteric fracture.</p>
+<fig id="f0002"><label>Fig 2.</label>
+<caption><title>Mean calcium intake by food and supplementation in men and women with hip fractures through 2002 to 2005.</title></caption>
+<graphic xlink:href="1654-2012-1-CE_F0002.jpg"/>
+</fig>
+<p>According to the DEXA examinations in 15 patients, 12 patients had osteoporosis, i.e. a T-score below -2.5. Two had osteopenia (T score between -1 and -2.5) and one had a normal T-score. There was no correlation between calcium intake and BMD.</p></sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>In this study on calcium intake in 120 elderly patients with hip fracture during the years 2002-05, we found a mean total daily calcium intake of 970 mg of which daily dietary calcium through milk, yoghurt and cheese was 686 mg (71%), and the mean daily calcium supplementation was 284 mg (29%). More than half of the patients had no supplementation at all. Close to 40 % of the patients had a calcium intake below the recommended 800 mg/day. There was a tendency to a gradually decreased calcium intake over the four years through food with 27% and through supplements with 63%. There was no gender difference in calcium intake.</p>
+<p>In the treatment of established osteoporosis, calcium supplementation has mainly a role as a general adjuvant therapeutic measure (<xref ref-type="bibr" rid="cit0016">16</xref>,<xref ref-type="bibr" rid="cit0017">17</xref>). However, several studies have shown that calcium supplementation rendering a total calcium intake of 1,200 mg/day may slow the rate of bone loss (<xref ref-type="bibr" rid="cit0018">18</xref>). Among health care workers it has been difficult to reach a consensus on what should be considered as the physiological requirement of daily calcium intake. The reality is that for the time being we have no reliable method on which to determine the requirement of calcium (<xref ref-type="bibr" rid="cit0010">10</xref>). However, the Nordic Nutrition Recommendation (NNR 2004) has recommended a daily calcium intake of 800 mg (<xref ref-type="bibr" rid="cit0010">10</xref>). Due to the high consumption of calcium rich foodstuffs like milk and milk products the mean daily calcium intake in the Nordic countries is higher than the recommendation for almost all age-groups, i.e. 900-1,200 mg/day for women and 900-1,400 for men (NNR)<xref ref-type="bibr" rid="cit0010"> (10</xref>). In contrast, the major proportion of the world&#x2019;s population has a calcium intake below 500 mg/day (<xref ref-type="bibr" rid="cit0010">10</xref>), e.g. the intake in Japan is 400-500 mg/day due to their diet of mainly soybean, small fish with bone and vegetables (<xref ref-type="bibr" rid="cit0019">19</xref>). The calcium intake is even lower in other Asian countries as well as in Africa. Paradoxically, the highest incidence of osteoporotic fractures is found in developed countries with the highest calcium intake, arguing in favour of a more complex correlation to fractures than just calcium intake.</p>
+<p>According to the findings of our study, the mean calcium intake of patients with a hip fracture was sufficient, whereas more than one third of the patients had a suboptimal intake. Several studies in the world since 1980 have asserted that calcium intake via food and supplement was the best way to prevent and treat osteoporosis and hip fracture. However, the results are conflicting (<xref ref-type="bibr" rid="cit0014">14</xref><xref ref-type="bibr" rid="cit0016">, 16</xref><xref ref-type="bibr" rid="cit0020">, 20</xref><xref ref-type="bibr" rid="cit0021">, 21</xref>). For example, calcium supplementation alone has been reported to have a small positive effect on bone density (<xref ref-type="bibr" rid="cit0022">22</xref>). On the other hand, calcium supplementation was recently shown unlikely to be able to substantially reduce the fracture risk (<xref ref-type="bibr" rid="cit0023">23</xref><xref ref-type="bibr" rid="cit0024">, 24</xref>). There are even Dutch results suggesting an increased risk of osteoporotic fractures in old age with high life time&#x2019;s calcium intak<xref ref-type="bibr" rid="cit0002">e (2</xref>).</p>
+<p>Surprisingly, in our study there was a trend toward a decreased calcium intake during the years 2002-2005. We don&#x2019;t have specific explanations to this finding, but possibly the coincidental mass-medial warnings at this time concerning milk consumption and its relation to atherosclerosis and cardiovascular disease could be one explanation. Moreover, there were discussions of studies on osteoporotic hip fractures in postmenopausal women reported that neither milk nor high calcium diet appeared to reduce the risk of fracture (<xref ref-type="bibr" rid="cit0002">2</xref><xref ref-type="bibr" rid="cit0024">, 24</xref>). In countries like USA, Italy, and Sweden, it has been suggested that there is almost no correlation between calcium intake and osteoporotic hip fracture (<xref ref-type="bibr" rid="cit0014">14</xref><xref ref-type="bibr" rid="cit0020">, 20</xref><xref ref-type="bibr" rid="cit0025">, 25</xref>). In the previously mentioned Dutch study it was suggested that Ca might inhibit osteoblast activity in bone tissue (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>A drawback of our study was that we did not measure the levels of 25-OH-vitamin D, which is important to calcium absorption. However, effectiveness of vitamin D alone in fracture prevention is unclear<xref ref-type="bibr" rid="cit0026"> (26</xref>). One study reports no association with fracture risk (<xref ref-type="bibr" rid="cit0014">14</xref>) while others show a sustained effect on fewer hip fractures in institutionalised, frail older people in combination with calcium supplements (<xref ref-type="bibr" rid="cit0027">27</xref>). Yet another study shows reduced risk of hip fractures and other non-vertebral fractures among elderly women with such a combination therapy (<xref ref-type="bibr" rid="cit0028">28</xref>) as well as a study on elderly community dwelling residents (<xref ref-type="bibr" rid="cit0029">29</xref>). Furthermore, we did not have a matched control group to compare calcium intake with. However, we were interested in the hip fracture patients&#x00B4; calcium intake and the relation to RDI. A French study on institutionalized geriatric patients showed a mean calcium intake of 670&#x00B1;258 mg/day<xref ref-type="bibr" rid="cit0030"> (30</xref>). The use of FFQ as the only measure of calcium intake is a weakness of the study. This technique was validated by Michaelsson et al (2003). <italic>In conclusion,</italic> this study of patients with hip fracture showed that the mean calcium intake was well above the daily recommended intake regardless of gender, despite the general dominant incidence of osteoporotic hip fracture in women. Still, more than one third of the patients had an intake below what is recommended. There were no significant correlations between dietary calcium intake and age, gender or nutritional status. We suggest further studies to seek mechanistic explanations to the paradox that subjects with sufficient or even high calcium intake still have a high incidence of hip fractures</p>
+</sec>
+</body>
+<back>
+<ack><title>Acknowledgements</title>
+<p>We would like to express our gratitude to staffs at gero-orthopedic ward for performing the investigation and &#x00C5;sa Norling for performing the dietary recalls and collection of laboratory samples. In addition, we would like thank Sten Dalbom for support in the performance of the statistical analysis, and all co-workers at chemical laboratories and Dual energy X-ray absorptiometry at osteoporosis unit at Karolinska University Hospital Huddinge, Sweden.</p>
+</ack>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Grey</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Emerging pharmacologic therapies for osteoporosis.</article-title> <source>Expert Opin Emerg Drugs </source><year>2007</year>;<volume>12</volume>:<fpage>493</fpage>&#x2013;<lpage>508</lpage></mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Klompmaker</surname> <given-names>TR.</given-names></string-name></person-group> <article-title>Lifetime high calcium intake increases osteoporositic fracture risk in old age.</article-title> <source>Med Hypotheses</source> <year>2005</year>;<volume>65</volume>:<fpage>552</fpage>&#x2013;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kanis</surname> <given-names>JA.</given-names></string-name></person-group> <article-title>Diagnosis of osteoporosis and assessment of fracture risk.</article-title> <source>Lancet</source> <year>2002</year>;<volume>359</volume>:<fpage>1929</fpage>&#x2013;<lpage>36</lpage></mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Keen</surname> <given-names>R.</given-names></string-name></person-group> <article-title>Osteoporosis: strategies for prevention and management.</article-title> <source>Best PractRes Clin </source><year>2007</year>;<volume>21</volume>:<fpage>109</fpage>&#x2013;<lpage>22</lpage></mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nievis</surname> <given-names>JW</given-names></string-name></person-group>, <article-title>Osteoporosis: the role of micronutrients.</article-title> <source>Am J Clin Nutr</source> <year>2005</year>;<volume>81</volume>:<fpage>1232S</fpage>&#x2013;<lpage>9S</lpage></mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sugimoto</surname> <given-names>T.</given-names></string-name></person-group> <article-title>Calcium intake and bone mass.</article-title> <source>Clin calcium</source> <year>2001</year>;<volume>11</volume>:<fpage>193</fpage>&#x2013;<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gennari</surname> <given-names>C.</given-names></string-name></person-group> <article-title>Calcium and vitamin D nutrition and bone disease of the elderly.</article-title> <source>Public Health Nutr</source> <year>2001</year>;<volume>4</volume>:<fpage>547</fpage>&#x2013;<lpage>59</lpage></mixed-citation></ref>
+<ref id="cit0008"><label> 8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yukawa</surname> <given-names>H</given-names></string-name>, <string-name><surname>Suzuki</surname> <given-names>T.</given-names></string-name></person-group> <article-title>Dietary calcium and women&#x2019;s health.</article-title> <source>Clin Calcium</source> <year>2001</year>;<volume>11</volume>:<fpage>157</fpage>&#x2013;<lpage>62</lpage></mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lau</surname> <given-names>EM</given-names></string-name>, <string-name><surname>Suriwongpaisal</surname> <given-names>P</given-names></string-name>, <string-name><surname>Lee</surname> <given-names>JK</given-names></string-name>, <string-name><surname>Das De</surname> <given-names>S</given-names></string-name>, <string-name><surname>Festin</surname> <given-names>MR</given-names></string-name></person-group> et al. <article-title>Risk factors for hip fracture in Asian men and women: the Asian osteoporosis study.</article-title> <source>J Bone Miner Res </source><year>2001</year>;<volume>16</volume>:<fpage>572</fpage>&#x2013;<lpage>80</lpage></mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><collab>Nordic Nutrition Recommendations</collab></person-group> <year>2004</year>. <source>Integrating nutrition and physical activity.</source> Chapter <volume>29</volume>:<fpage>313</fpage>&#x2013;<lpage>322</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dvorak</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Riccardi</surname> <given-names>D.</given-names></string-name></person-group> <article-title>Ca2+ as an extra cellular signal in bone.</article-title> <source>Cell Calcium</source> <year>2004</year>; <volume>35</volume>:<fpage>249</fpage>&#x2013;<lpage>55</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shoback</surname> <given-names>D.</given-names></string-name></person-group> <article-title>Update in osteoporosis and metabolic bone disorders.</article-title> <source>J Clin Endocrinol Metab</source> <year>2007</year>;<volume>92</volume>:<fpage>747</fpage>&#x2013;<lpage>53</lpage></mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Folstein</surname> <given-names>MF</given-names></string-name></person-group> et al. <article-title>Mini Mental Test /MMT.</article-title> <source>J Psychiatr Res</source> <year>1975</year>;<volume>12</volume>:<fpage>189</fpage>&#x2013;<lpage>198</lpage>. </mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Michaelsson</surname> <given-names>K</given-names></string-name>, <string-name><surname>Melhus</surname> <given-names>H</given-names></string-name>,<string-name><surname>Bellocco</surname> <given-names>R</given-names></string-name>, <string-name><surname>Wolk</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Dietary calcium and vitamin D intake in relation to osteoporotic fracture risk.</article-title> <source>Bone</source> <year>2003</year>;<volume>32</volume>:<fpage>694</fpage>&#x2013;<lpage>703</lpage></mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><collab>Swedish Dairy Association</collab></person-group>; <source>A table of foods: energy and nutrition material</source> <year>2002</year>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kaufman</surname> <given-names>JM.</given-names></string-name></person-group> <article-title>Role of calcium and vitamin D in the prevention and the treatment of postmenopausal osteoporosis: overview.</article-title> <source>Clin Rheumatol</source> <year>1995</year>;<volume>14</volume> Suppl 3:<fpage>9</fpage>&#x2013;<lpage>13</lpage></mixed-citation></ref>
+<ref id="cit0017"><label>17</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Terrio</surname> <given-names>K</given-names></string-name>, <string-name><surname>Auld</surname> <given-names>GW.</given-names></string-name></person-group> <article-title>Osteoporosis knowledge, calcium intake, and weight-bearing physical activity in three age groups of women.</article-title> <source>J Community Health</source> <year>2002</year>;<volume>27</volume>:<fpage>307</fpage>&#x2013;<lpage>20</lpage></mixed-citation></ref>
+<ref id="cit0018"><label>18</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tang</surname> <given-names>BM</given-names></string-name>, <string-name><surname>Eslick</surname> <given-names>GD</given-names></string-name>, <string-name><surname>Nowson</surname> <given-names>C</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>C</given-names></string-name>, <string-name><surname>Bensoussan</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Use of calcium in combination with vitamin D supplementation to prevent fractures and bone loss in people aged 50 years and older: a meta-analysis.</article-title> <source>Lancet</source> <year>2007</year>;<volume>370</volume>:<fpage>657</fpage>&#x2013;<lpage>66</lpage></mixed-citation></ref>
+<ref id="cit0019"><label>19</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zhang</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Ojima</surname> <given-names>T</given-names></string-name>, <string-name><surname>Murata</surname> <given-names>C.</given-names></string-name></person-group> <article-title>Calcium intake pattern among Japanese women across five stages of health behavior change.</article-title> <source>J Epidemiol</source> <year>2007</year>;<volume>17</volume>:<fpage>45</fpage>&#x2013;<lpage>53</lpage></mixed-citation></ref>
+<ref id="cit0020"><label>20</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tavani</surname> <given-names>A</given-names></string-name>, <string-name><surname>Negri</surname> <given-names>E</given-names></string-name>, <string-name><surname>La Vecchia</surname> <given-names>C.</given-names></string-name></person-group> <article-title>Calcium, dairy products, and the risk of hip fracture in women in Italy.</article-title> <source>Epidemiology</source> <year>1995</year>;<volume>6</volume>:<fpage>554</fpage>&#x2013;<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0021"><label>21</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McLeod</surname> <given-names>KM</given-names></string-name>, <string-name><surname>McCann</surname> <given-names>SE</given-names></string-name>, <string-name><surname>Horvath</surname> <given-names>PJ</given-names></string-name>, <string-name><surname>Wactawski-Wende</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Predictors of change in calcium intake in postmenopausal women after osteoporosis screening.</article-title> <source>J Nutr </source><year>2007</year>;<volume>137</volume>:<fpage>1968</fpage>&#x2013;<lpage>73</lpage></mixed-citation></ref>
+<ref id="cit0022"><label>22</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shea</surname> <given-names>B</given-names></string-name>, <string-name><surname>Wells</surname> <given-names>G</given-names></string-name>, <string-name><surname>Cranney</surname> <given-names>A</given-names></string-name></person-group>, et al. <article-title>Calcium supplementation on bone loss in postmenopausal women.</article-title> <source>Cochrane Database Syst Rev </source><year>2007</year>;<volume>18</volume>:<fpage>CD004526</fpage></mixed-citation></ref>
+<ref id="cit0023"><label>23</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Winzenberg</surname> <given-names>T</given-names></string-name>, <string-name><surname>Shaw</surname> <given-names>K</given-names></string-name>, <string-name><surname>Fryer</surname> <given-names>J</given-names></string-name>, <string-name><surname>Jones</surname> <given-names>G.</given-names></string-name></person-group> <article-title>Effect of calcium supplementation on bone density in healthy children meta-analysis of randomised controlled trails.</article-title> <source>Br Med J</source> <year>2006</year>;<volume>333</volume>: <fpage>7572</fpage>&#x2013;<lpage>7754</lpage></mixed-citation></ref>
+<ref id="cit0024"><label>24</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kanis</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Johansson</surname> <given-names>H</given-names></string-name>, <string-name><surname>Oden</surname> <given-names>A</given-names></string-name></person-group>, et al. <article-title>A meta-analysis of milk intake and fracture risk: low utility for case finding.</article-title> <source>Osteoporos Int</source> <year>2005</year>;<volume>16</volume>:<fpage>799</fpage>&#x2013;<lpage>804</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Feskanich</surname> <given-names>D</given-names></string-name>, <string-name><surname>Willett</surname> <given-names>WC</given-names></string-name>, <string-name><surname>Colditz</surname> <given-names>GA.</given-names></string-name></person-group> <article-title>Calcium, vitamin D, milk consumption, and hip fractures: a prospective study among postmenopausal women.</article-title> <source>Am J Clin Nutr</source> <year>2003</year>;<volume>77</volume>:<fpage>504</fpage>&#x2013;<lpage>11</lpage></mixed-citation></ref>
+<ref id="cit0026"><label>26</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Avenell</surname> <given-names>A</given-names></string-name>, <string-name><surname>Gillespie</surname> <given-names>WJ</given-names></string-name>, <string-name><surname>Gillespie</surname> <given-names>LD</given-names></string-name>, <string-name><surname>O&#x00B4;Connell</surname> <given-names>DL.</given-names></string-name></person-group> <article-title>Vitamin D and vitamin D analogues for preventing fractures associated with involutional and post-menopausal osteoporosis.</article-title> <source>Cochrane Database Syst Rev</source> <year>2005</year>;<volume>3</volume>:<fpage>CD000227</fpage></mixed-citation></ref>
+<ref id="cit0027"><label>27</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chapuy</surname> <given-names>MC</given-names></string-name>, <string-name><surname>Pamphile</surname> <given-names>R</given-names></string-name>, <string-name><surname>Paris</surname> <given-names>E</given-names></string-name>, <string-name><surname>Kempf</surname> <given-names>C</given-names></string-name>, <string-name><surname>Schlichting</surname> <given-names>M</given-names></string-name>, <string-name><surname>Arnaud</surname> <given-names>S</given-names></string-name></person-group> et al. <article-title>Combined calcium and vitamin D3 supplementation in elderly women: confirmation of reversal of secondary hyperparathyreoidism and hip fracture risk: the Decalyos II study.</article-title> <source>Osteoporos Int </source><year>2002</year>;<volume>13</volume>:<fpage>257</fpage>&#x2013;<lpage>64</lpage></mixed-citation></ref>
+<ref id="cit0028"><label>28</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chapuy</surname> <given-names>MC</given-names></string-name>, <string-name><surname>Arlot</surname> <given-names>ME</given-names></string-name>, <string-name><surname>Duboeuf</surname> <given-names>F</given-names></string-name>, <string-name><surname>Brun</surname> <given-names>J</given-names></string-name>, <string-name><surname>Crouzet</surname> <given-names>B</given-names></string-name>, <string-name><surname>Arnaud</surname> <given-names>S</given-names></string-name></person-group> et al. <article-title>Vitamin D3 and calcium to prevent hip fractures in the elderly women.</article-title> <source>N Engl J Med</source> <year>1992</year>;<volume>327</volume>:<fpage>1637</fpage>&#x2013;<lpage>42</lpage></mixed-citation></ref>
+<ref id="cit0029"><label>29</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Larsen</surname> <given-names>ER</given-names></string-name>, <string-name><surname>Mosekilde</surname> <given-names>L</given-names></string-name>, <string-name><surname>Foldspang</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Vitamin D and calcium supplementation prevents osteoporotic fractures in elderly community residents: a pragmatic population-based 3-year intervention study.</article-title> <source>J Bone Miner Res </source><year>2004</year>;<volume>19</volume>:<fpage>370</fpage>&#x2013;<lpage>8</lpage></mixed-citation></ref>
+<ref id="cit0030"><label>30</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Deplas</surname> <given-names>A</given-names></string-name>, <string-name><surname>Debiais</surname> <given-names>F</given-names></string-name>, <string-name><surname>Alcalay</surname> <given-names>M</given-names></string-name>, <string-name><surname>Bontoux</surname> <given-names>D</given-names></string-name>, <string-name><surname>Thomas</surname> <given-names>P.</given-names></string-name></person-group> <article-title>Bone density, parathyroid hormone, calcium and vitamin D, nutritional status of institutionalized elderly subjects.</article-title> <source>J Nutr Health Aging</source> <year>2004</year>;<volume>8</volume>:<fpage>400</fpage>&#x2013;<lpage>4</lpage></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

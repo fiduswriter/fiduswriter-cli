@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21115-86986-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>ICCH15 Proceedings &#x2013; full length</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>HPV Genotypes Detected in Cervical Cancers from Alaska Native Women, 1980-2007</article-title>
+<alt-title>HPV Genotypes in Cervical Cancers from Alaska Native Women</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Kelly</surname>
+<given-names initials="J.J.">JJ</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Unger</surname>
+<given-names initials="E.R.">ER</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dunne</surname>
+<given-names initials="E.F.">EF</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Murphy</surname>
+<given-names initials="N.">N</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Tiesinga</surname>
+<given-names initials="J.">J</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Koller</surname>
+<given-names initials="K.R.">KR</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Swango-Wilson</surname>
+<given-names initials="A.">A</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Philemonof</surname>
+<given-names initials="D.">D</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Lounmala</surname>
+<given-names initials="X.">X</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Markowitz</surname>
+<given-names initials="L.E.">L.E</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Steinau</surname>
+<given-names initials="M.">M</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hennessy</surname>
+<given-names initials="T.">T</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Alaska Native Tribal Health Consortium, Anchorage, Alaska;</aff>
+<aff id="aff0002"><sup>2</sup>Centers for Disease Control, Atlanta, GA;</aff>
+<aff id="aff0003"><sup>3</sup>Centers for Disease Control, Anchorage, Alaska.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Janet J. Kelly, MS, MPH, Alaska Native Tribal Health Consortium, Division of Community Health Services, Epidemiology Center, 4000 Ambassador Drive, Anchorage, Alaska, 99508 (<email>jjkelly@anthc.org</email>). phone 907 729-3949; fax 907 729-4569</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background:</bold> Human papillomavirus (HPV) vaccine prevents cervical pre-cancers and cancers caused by HPV types 16 and 18. This study provides information on the HPV types detected in cervical cancers of Alaska Native women.</p>
+<p><bold>Methods:</bold> Cases of invasive cervical cancer diagnosed in Alaska Native women ages 18 and older between1980-2007 were identified from the Alaska Native Tumor Registry. A representative formalin-fixed, paraffin embedded archived pathology block was retrieved and serially sectioned to allow histologic confirmation of lesion (first and last sections) and PCR testing of intervening sections. Extracted DNA was tested for HPV using Linear Array HPV Genotyping Test (Roche Diagnostics) with additional INNO-LiPA HPV Genotyping Assay (Innogenetics) testing on negative or inadequate specimens. All specimens were tested for a minimum 37 HPV types.</p>
+<p><bold>Results:</bold> Of sixty-two cervical cancer specimens evaluated, 57 (91.9&#x0025;) contained one or more HPV types. Thirty-eight (61.2&#x0025;) cancers contained HPV types 16 or 18, and eighteen (29.0&#x0025;) contained an oncogenic type other than type 16 or 18.</p>
+<p><bold>Conclusions:</bold> Overall, almost two-thirds (61.2&#x0025;) of the archived cervical cancers had detectible HPV types 16 or 18, a finding similar to studies of US women. As expected, a proportion of cancers would not be prevented by the current vaccines. HPV vaccination and cervical cancer screening are important prevention strategies for Alaska Native women.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>Alaska Native</kwd>
+<kwd>HPV</kwd>
+<kwd>cervical cancer</kwd>
+<kwd>HPV genotypes</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="13"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>There are an estimated 11,000 cervical cancers each year in the US; the cervical cancer burden among Alaska Native (AN) women is 10.3 per 100,000 and ranks 8<sup>th</sup> in number of cancer diagnoses in AN women. Cervical cancer rates were <italic>four</italic> times higher in AN women than in US white women during the 1970s to early 1980s, but, through increased screening and treatment activities, rates have since decreased to be similar to the overall US average (<xref ref-type="bibr" rid="cit0001">1</xref>). HPV vaccines offer new opportunities for primary prevention of these cancers; both the bivalent HPV vaccine (Cervarix, GSK) and the quadrivalent HPV vaccine (Gardasil, Merck) are licensed and recommended for routine use in 11 or 12 year old girls for prevention of cervical cancer (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>Infection with HPV causes virtually all cervical squamous cell carcinomas and cervical adenocarcinomas (<xref ref-type="bibr" rid="cit0003">3</xref>-<xref ref-type="bibr" rid="cit0005">5</xref>). Studies of invasive cervical cancers demonstrate that up to 99&#x0025; of cervical cancer specimens have HPV detected (<xref ref-type="bibr" rid="cit0004">4</xref>-<xref ref-type="bibr" rid="cit0007">7</xref>). Of approximately 40 HPV types identified in the genital tract, at least 15 are considered carcinogenic(<xref ref-type="bibr" rid="cit0007">7</xref>). In the U.S. and worldwide, over two-thirds of cervical cancers are due to HPV 16 and18 (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0008">8</xref>). While studies have evaluated different regions and countries, few have described genotypes in specific populations. A prior study of cervical cancer specimens from 1980-1989 found that HPV 16 was the most prevalent genotype in AN women: prevalence of HPV 16 was 77&#x0025; in AN, 81&#x0025; in Greenland Natives, and 70&#x0025; in Danish whites(<xref ref-type="bibr" rid="cit0009">9</xref>). In that study, 43&#x0025; of HPV positive AN specimens contained multiple HPV genotypes compared to 4&#x0025; in Greenland Natives and 8&#x0025; in Danish whites. HPV 31 and 33 were more frequently detected in AN specimens (21&#x0025; and 30&#x0025;, respectively), than in specimens from Greenland Native (3&#x0025; each HPV 31 and 33) or Danish white (0&#x0025; HPV 31, 6&#x0025; HPV 33).</p>
+<p>Our study assessed HPV genotypes found in invasive cervical cancer specimens from AN women diagnosed from 1980-2007. The purpose was to characterize the preventable burden of HPV-associated cervical cancers in Alaska Native women to assess the potential impact of HPV vaccination on cervical cancer in this population.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>Invasive cervical cancer diagnosed from 1980-2007 in Alaska Native women living in Alaska and 18 years of age and older were identified through the Alaska Native Tumor Registry(<xref ref-type="bibr" rid="cit0010">10</xref>). One representative formalin-fixed, paraffin-embedded block of the primary tumor was selected from each case at the Alaska Native Medical Center. Serial sections were cut using precautions to prevent HPV contamination between blocks. The first and last sections were stained with hematoxylin and eosin, and reviewed by a study pathologist to confirm the histology. An intervening 10-micron section was extracted using the previously described high-temperature xylene-free method yielding a 100 &#x00B5;L extract (<xref ref-type="bibr" rid="cit0011">11</xref>). All extracts were tested with the Linear Array HPV Genotyping Test (Roche Diagnostics), which detects 37 HPV types (6, 11, 16, 18, 26, 31, 33, 35, 39, 40, 42, 45, 51, XR(52), 53, 54, 55, 56, 58, 59, 61, 62, 64, 66, 67, 68, 69, 70, 71, 72, 73, 81, 82, 83, 84, 89, IS39) and includes beta-globin as endogenous control. Samples with negative or inadequate (HPV and beta-globin negative) results were re-tested with the INNO-LiPA HPV Genotyping Assay (Innogenetics). LiPA detects 29 HPV types (6, 11, 16, 18, 26, 31, 33, 35, 39, 40, 43, 44, 45, 51, 52, 53, 54, 56, 58, 59, 66, 68, 69, 70, 71, 73, 74, 81, 82) and includes HLA-DPB1 as endogenous control. Samples inadequate (HPV negative and endogenous control negative) in both assays were excluded from analysis. Fifteen HPV genotypes 16, 18, 31, 33, 35, 39, 45, 51, 52, 56, 58, 59, 68, 73, and 82 are considered oncogenic in this analysis (<xref ref-type="bibr" rid="cit0007">7</xref>). The protocol was approved by the Alaska Area IRB, Southcentral Foundation Scientific Review Board and the Alaska Native Tribal Health Review Board.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>From 1980 through 2007, a total of 139 AN women were diagnosed with invasive cervical cancer while a resident of Alaska. Among these, a total of 136 were <bold>&#x003E;</bold>18 years of age and 90 were diagnosed at the Alaska Native Medical Center (ANMC) in Anchorage, Alaska. Archived tissues were located for 71 (79&#x0025;) of ANMC cases &#x003E;18 years and 62 (69&#x0025;) contained representative cervical tumor.</p>
+<p>The median age of the 62 women with an archived specimen available was 41 years, the same as the median age for all AN women diagnosed with invasive cervical cancer during the period 1980-2007 (<xref ref-type="table" rid="t0001">Table 1</xref>). Among women diagnosed during years 1984-2007, for which SEER Summary Stage was available, stage at diagnosis was similar (local, regional, distant, and unknown stages) to all AN women diagnosed with invasive cervical cancer. Year of diagnosis was similar except for years 1985-1989 when proportionately fewer specimens were available. The majority of specimens were for women from Anchorage (47&#x0025;) and women from the Yukon-Kuskokwim area (24&#x0025;) of Alaska who presented or were referred to the Anchorage facility than for women living in other areas of Alaska.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1:</label>
+<caption><title>Age, ethnicity, tumor stage, diagnosis year, and geographic distribution of Alaska Native women with invasive cervical cancer, and Alaska Native women with cervical cancer specimens available, 1980-2007.</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">Age Range (years)</td>
+<td align="char" char=".">16-89</td>
+<td align="char" char=".">23-80</td>
+</tr>
+<tr>
+<td align="left">Mean</td>
+<td align="char" char=".">42.5</td>
+<td align="char" char=".">44.4</td>
+</tr>
+<tr>
+<td align="left">Median</td>
+<td align="char" char=".">41</td>
+<td align="char" char=".">41</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Ethnicity (n&#x003D;62)</td>
+<td align="char" char=".">&#x0025;</td>
+<td align="char" char=".">&#x0025;</td>
+</tr>
+<tr>
+<td align="left">Inupiaq/Yupik</td>
+<td align="char" char=".">43.9</td>
+<td align="char" char=".">54.8</td>
+</tr>
+<tr>
+<td align="left">Athabascan</td>
+<td align="char" char=".">44.6</td>
+<td align="char" char=".">30.6</td>
+</tr>
+<tr>
+<td align="left">Aleut</td>
+<td align="char" char=".">11.5</td>
+<td align="char" char=".">14.5</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">SEER Summary Stage</td>
+<td align="char" char=".">&#x0025;</td>
+<td align="char" char=".">&#x0025;</td>
+</tr>
+<tr>
+<td align="left">Local</td>
+<td align="char" char=".">58.7</td>
+<td align="char" char=".">52.0</td>
+</tr>
+<tr>
+<td align="left">Regional</td>
+<td align="char" char=".">28.4</td>
+<td align="char" char=".">36.0</td>
+</tr>
+<tr>
+<td align="left">Distant</td>
+<td align="char" char=".">10.1</td>
+<td align="char" char=".">12.0</td>
+</tr>
+<tr>
+<td align="left">Unknown</td>
+<td align="char" char=".">2.7</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Year of Diagnosis</td>
+<td align="char" char=".">&#x0025;</td>
+<td align="char" char=".">&#x0025;</td>
+</tr>
+<tr>
+<td align="char" char=".">1980-1984</td>
+<td align="char" char=".">25.5</td>
+<td align="char" char=".">24.3</td>
+</tr>
+<tr>
+<td align="char" char=".">1985-1989</td>
+<td align="char" char=".">21.9</td>
+<td align="char" char=".">11.2</td>
+</tr>
+<tr>
+<td align="char" char=".">1990-1994</td>
+<td align="char" char=".">16.3</td>
+<td align="char" char=".">17.7</td>
+</tr>
+<tr>
+<td align="char" char=".">1995-1999</td>
+<td align="char" char=".">14.2</td>
+<td align="char" char=".">17.7</td>
+</tr>
+<tr>
+<td align="char" char=".">2000-2004</td>
+<td align="char" char=".">9.9</td>
+<td align="char" char=".">12.9</td>
+</tr>
+<tr>
+<td align="char" char=".">2005-2007*</td>
+<td align="char" char=".">12.0</td>
+<td align="char" char=".">16.1</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Geographic Region (IHS Service Unit)</td>
+<td align="char" char=".">&#x0025;</td>
+<td align="char" char=".">&#x0025;</td>
+</tr>
+<tr>
+<td align="left">Anchorage</td>
+<td align="char" char=".">34.0</td>
+<td align="char" char=".">46.8</td>
+</tr>
+<tr>
+<td align="left">Fairbanks</td>
+<td align="char" char=".">15.6</td>
+<td align="char" char=".">3.2</td>
+</tr>
+<tr>
+<td align="left">Yukon-Kuskokwim</td>
+<td align="char" char=".">16.3</td>
+<td align="char" char=".">24.2</td>
+</tr>
+<tr>
+<td align="left">Southeast</td>
+<td align="char" char=".">10.6</td>
+<td align="char" char=".">4.8</td>
+</tr>
+<tr>
+<td align="left">Kotzebue</td>
+<td align="char" char=".">7.1</td>
+<td align="char" char=".">4.8</td>
+</tr>
+<tr>
+<td align="left">Ketchikan</td>
+<td align="char" char=".">5.7</td>
+<td align="char" char=".">3.2</td>
+</tr>
+<tr>
+<td align="left">Norton Sound</td>
+<td align="char" char=".">5.7</td>
+<td align="char" char=".">4.8</td>
+</tr>
+<tr>
+<td align="left">Arctic Slope</td>
+<td align="char" char=".">2.8</td>
+<td align="char" char=".">3.2</td>
+</tr>
+<tr>
+<td align="left">Bristol Bay</td>
+<td align="char" char=".">2.1</td>
+<td align="char" char=".">4.8</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>All 62 tissue specimens available for HPV typing yielded adequate results; 57 (91.9&#x0025;) had HPV detected; 56 (90.3&#x0025;) specimens were positive for one or more HPV types considered oncogenic (<xref ref-type="table" rid="t0002">Table 2</xref>). HPV 16 was detected in half of all specimens (31/62, 50.0&#x0025;) and HPV 16 or 18 were detected in 61.3&#x0025; (38/62) of specimens. HPV 16 was detected as a single infection in 41.9&#x0025; (26/62). Eighteen (29.0&#x0025;) specimens had oncogenic HPV other than HPV 16 and 18. One (1.6&#x0025;) specimen had only HPV 69 detected. Two HPV genotypes were detected in 12.9&#x0025; of specimens, and no specimens had more than 2 HPV genotypes detected.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Number and percent of HPV genotypes detected in invasive cervical cancer specimens, Alaska Native women, 1980-2007 (N&#x003D;62).</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">HPV type</th>
+<th align="left">No.</th>
+<th align="left">&#x0025;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="char" char=".">16</td>
+<td align="char" char=".">26</td>
+<td align="char" char=".">41.9</td>
+</tr>
+<tr>
+<td align="char" char=".">18</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">9.6</td>
+</tr>
+<tr>
+<td align="char" char=".">16 &#x002B; 6<bold>&#x2020;</bold></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="char" char=".">16 &#x002B; 18</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">3.2</td>
+</tr>
+<tr>
+<td align="char" char=".">16 &#x002B; 33</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="char" char=".">16 &#x002B; 54<bold>&#x2020;</bold></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="char" char=".">18 &#x002B; 68</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="char" char=".">31</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="char" char=".">33 &#x002B; 68</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="char" char=".">33</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">4.8</td>
+</tr>
+<tr>
+<td align="char" char=".">39&#x002B; 59</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="char" char=".">45</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">4.8</td>
+</tr>
+<tr>
+<td align="char" char=".">58</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="char" char=".">59</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">8.0</td>
+</tr>
+<tr>
+<td align="char" char=".">73</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">3.2</td>
+</tr>
+<tr>
+<td align="char" char=".">82</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="char" char=".">69<sup><bold>&#x03B2;</bold></sup></td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1.6</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Total</td>
+<td align="char" char=".">57<sup><bold>&#x2126;</bold></sup></td>
+<td align="char" char=".">91.9</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><label>&#x2020;</label><p>low risk HPV type</p></fn>
+<fn id="tfn0001b"><label>&#x03B2;</label><p>non-oncogenic HPV type</p></fn>
+<fn id="tfn0001c"><label>&#x2126;</label><p>HPV was not detected in five specimens</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>The histologic types identified from 62 specimens were: squamous cell carcinoma (84&#x0025;), adenocarcinoma (11&#x0025;), and carcinoma, not otherwise specified (5&#x0025;). Among the squamous cell carcinomas, HPV 16 was detected in 48&#x0025;, and HPV 18 in 12&#x0025;. Among the adenocarcinomas, HPV 16 was detected in 29&#x0025; and HPV 18 in 29&#x0025;.</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>This study of cervical cancers in AN women found that 61&#x0025; of tumors had evidence of HPV 16 or HPV 18. This is similar to findings from other studies of US women in which approximately 70&#x0025; of tumors were attributed to HPV 16 or 18 (<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>). An HPV vaccine targeting oncogenic genotypes 16 and 18 could reduce cervical cancers in AN women by nearly two-thirds. If there is protection against other vaccine-related oncogenic types, through cross-protection or through new formulations of vaccine with different virus-like particles, vaccination could result in further reductions of cervical cancer (<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>). It is important to note, one-third of HPV genotypes in our specimen population contained other oncogenic non-HPV 16 or non-HPV 18 genotypes alone (29&#x0025;); types not targeted by current vaccines. Regular cervical cancer screening for women at least 21 years or older is currently recommended for all women regardless of vaccination status.</p>
+<p>Our study found some differences in HPV types in cervical cancer compared to the only prior study in AN women. In the prior study of cervical cancer specimens from AN women diagnosed from 1980-1989, 53 formalin-fixed and paraffin-embedded cervical cancer biopsies were assayed by PCR for 6 HPV genotypes (16, 18, 31, 33, 35 and 45) (<xref ref-type="bibr" rid="cit0009">9</xref>); overall, 98&#x0025; were HPV positive. A higher percentage of HPV 16 alone (79&#x0025; vs. 50&#x0025;) and a lower percentage of HPV 18 alone were found in the prior study compared to this study (4&#x0025; vs. 15&#x0025;). The second most common HPV genotype in the earlier Alaska study was HPV 33 (30&#x0025;); in this study, only 5 cases (8&#x0025;) contained HPV 33. Multiple HPV genotypes were detected in 36.5&#x0025; of cancer specimens in the earlier study while this study found multiple genotypes in only 12.9&#x0025; of tissues. Our study used different methods to reduce sample-to-sample viral carryover during thin section preparation and different DNA extraction methods that most likely account for these differences. Twelve cases that were used in the prior study were retested in the current study, although they were not necessarily the same tissue block. Of these 12, 9 (75&#x0025;) were concordant for HPV genotype. In two of the three discordant cases, HPV genotype 16 was found by both methods, but the prior study detected additional HPV types not found using the current methods. The third discordant case revealed genotype 33 using current methods versus genotype 16 in the prior study Thus, in cases tested in both studies, the finding of a high percentage of multiple HPV genotypes was not corroborated using the current methods. One limitation of the study is that samples were selected based on availability at one hospital pathology laboratory and may not be representative of all AN women with cervical cancer. Of the 90 individuals who received a diagnosis at ANMC, only 62 (69&#x0025;) individuals had a cervical cancer specimen available. Possible reasons for unavailable tissue blocks include loss of specimen due to errors in labeling or misfiling in trays in the pathology lab, the storage box unlocatable in archives, or the cervical cancer specimen was completely used-up in prior study. It is also important to note the classification of high risk types depends on the study and methods. Munoz <italic>et al.</italic> classified 15 types as high risk, or oncogenic, and another 3 as possible oncogenic, types 26, 53, and 66 (<xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>Studies in which HPV genotypes are detected in invasive cervical cancer provide important information to understand the impact HPV vaccines might have on reducing cervical cancer in defined populations. To date, most studies of different regions/ethnicities find similar proportions of cancers caused by HPV 16 or 18. Our study in Alaska Native women found a somewhat lower prevalence due to HPV 16 or 18; but, given smaller numbers this is consistent with other studies. Evaluations of cancers due to HPV 16 and 18 in specific populations as well as vaccine impact monitoring on cancer reduction is warranted. One-third of all cervical cancers are caused by HPV types not prevented by vaccine, and provide support for continued Pap screening.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusions</title>
+<p>Overall, almost two-thirds (61.2&#x0025;) of the archived cervical cancers had detectible HPV types 16 or 18, a finding similar to studies of US women. As expected, a proportion of cancers would not be prevented by the current vaccines. HPV vaccination and cervical cancer screening are important prevention strategies for Alaska Native women.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lanier AP</surname> <given-names>KJ</given-names></string-name>, <string-name><surname>Maxwell</surname> <given-names>J</given-names></string-name>, <string-name><surname>McEvoy</surname> <given-names>T</given-names></string-name>, <string-name><surname>Homan</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Cancer in Alaska Native People, 1969-2003</article-title>. <source>AK Med</source> <year>2006</year>;<volume>48</volume>(<issue>2</issue>):<fpage>30</fpage>-<lpage>59</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Markowitz</surname> <given-names>L</given-names></string-name>, <string-name><surname>Dunne</surname> <given-names>E</given-names></string-name>, <string-name><surname>Saraiya</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lawson</surname> <given-names>H</given-names></string-name>, <string-name><surname>Chesson</surname> <given-names>H</given-names></string-name>, <string-name><surname>Unger</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Quadrivalent Human Papillomavirus Vaccine: Recommendations of the Advisory Committee on Immunization Practices (ACIP)</article-title>. <source>MMWR</source> <year>2007</year>;<volume>56</volume>(<comment>RR02</comment>):<fpage>1</fpage>-<lpage>24</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="book"><collab>National Cancer Institute at the National Institutes of Health</collab>. <source>Cervical cancer</source>. <comment>In</comment>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Walboomers</surname> <given-names>J</given-names></string-name>, <string-name><surname>Jacobs</surname> <given-names>M</given-names></string-name>, <string-name><surname>Manos</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Human Papillomavirus is a necessary cause of invasive cervical cancer worldwide</article-title>. <source>J Pathol</source> <year>1999</year>;<volume>189</volume>:<fpage>12</fpage>-<lpage>19</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bosch</surname> <given-names>F</given-names></string-name>, <string-name><surname>de Sanjose</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Human Papillomavirus and Cervical Cancer-Burden and Assessment of Causality</article-title>. <source>J Natl Ca Inst Mono</source> <year>2003</year>;<volume>31</volume>:<fpage>3</fpage>-<lpage>13</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Clifford</surname> <given-names>GM</given-names></string-name>, <string-name><surname>Gallus</surname> <given-names>S</given-names></string-name>, <string-name><surname>Herrero</surname> <given-names>R</given-names></string-name>, <string-name><surname>Mu&#x00F1;oz</surname> <given-names>N</given-names></string-name>, <string-name><surname>Snijders</surname> <given-names>PJF</given-names></string-name>, <string-name><surname>Vaccarella</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Worldwide distribution of human papillomavirus types in cytologically normal women in the International Agency for Research on Cancer HPV prevalence surveys: a pooled analysis</article-title>. <source>Lancet</source> <year>2005</year>;<volume>366</volume>(<month>September</month> <day>17</day>):<fpage>991</fpage>-<lpage>998</lpage></mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Munoz</surname> <given-names>N</given-names></string-name>, <string-name><surname>Bosch</surname> <given-names>F</given-names></string-name>, <string-name><surname>Sanjose</surname> <given-names>S</given-names></string-name>, <string-name><surname>de, Herrero</surname> <given-names>R</given-names></string-name>, <string-name><surname>Castellsague</surname> <given-names>X</given-names></string-name>, <string-name><surname>Shah</surname> <given-names>K</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Epidemiologic classification of human papillomavirus types associated with cervical cancer</article-title>. <source>N Eng J Med</source> <year>2003</year>;<volume>348</volume>(<issue>6</issue>):<fpage>518</fpage>-<lpage>27</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dunne EF</surname> <given-names>UE</given-names></string-name>, <string-name><surname>Sternberg</surname> <given-names>M</given-names></string-name>, <string-name><surname>McQuillan</surname> <given-names>G</given-names></string-name>, <string-name><surname>Swan</surname> <given-names>DC</given-names></string-name>, <string-name><surname>Patel</surname> <given-names>SS</given-names></string-name>, <string-name><surname>Markowitz</surname> <given-names>LE</given-names></string-name></person-group>. <article-title>Prevalence of HPV infection among females in the United States</article-title>. <source>JAMA</source> <year>2007</year>;<volume>297</volume>:<fpage>813</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sebbelov</surname> <given-names>A</given-names></string-name>, <string-name><surname>Davidson</surname> <given-names>M</given-names></string-name>, <string-name><surname>Kjaer</surname> <given-names>S</given-names></string-name>, <string-name><surname>Jensen</surname> <given-names>H</given-names></string-name>, <string-name><surname>Gregoire</surname> <given-names>L</given-names></string-name>, <string-name><surname>Hawkins</surname> <given-names>I</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Comparison of human Papillomavirus genotypes in archival cervical cancer specimens from Alaska Natives, Greenland Natives and Danish Caucasians Microbes and Inf</article-title> <year>2000</year>;<volume>2</volume>:<fpage>121</fpage>-<lpage>126</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="book"><collab>Alaska Native Tribal Health Consortium</collab>. <chapter-title>Alaska Native Tumor Registry</chapter-title>. In. <publisher-loc>Anchorage</publisher-loc>: <publisher-name>Alaska Native Epidemiology Center</publisher-name>; <year>2011</year>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Steinau</surname> <given-names>M</given-names></string-name>, <string-name><surname>Patel</surname> <given-names>S</given-names></string-name>, <string-name><surname>Unger</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Efficient DNA extraction for HPV genotyping in formalin-fixed paraffin-embedded tissues</article-title>. <source>J Mol Diag</source> <year>2011</year>;<volume>13</volume>:<fpage>377</fpage>-<lpage>81</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brown</surname> <given-names>D</given-names></string-name>, <string-name><surname>Kjaer</surname> <given-names>S</given-names></string-name>, <string-name><surname>Iversen</surname> <given-names>O</given-names></string-name>, <string-name><surname>Hernandez-Avila</surname> <given-names>M</given-names></string-name>, <string-name><surname>Wheeler</surname> <given-names>C</given-names></string-name>, <string-name><surname>Perez</surname> <given-names>G</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>The impact of quadrivalent human Papillomavirus (HPV; types 6, 11, 16, and 18) L1 virus-like particle vaccine on infection and disease due to oncogenic nonvaccine HPV types in generally HPV-na&#x00EF;ve women aged 16-26 years</article-title>. <source>J Infect Dis</source> <year>2009</year>;<volume>199</volume>(<issue>7</issue>).</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wheeler</surname> <given-names>C</given-names></string-name>, <string-name><surname>Kjaer</surname> <given-names>S</given-names></string-name>, <string-name><surname>Sigurdsson</surname> <given-names>K</given-names></string-name>, <string-name><surname>Iversen</surname> <given-names>O</given-names></string-name>, <string-name><surname>Hernandez-Avila</surname> <given-names>M</given-names></string-name>, <string-name><surname>Perez</surname> <given-names>G</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>The impact of quadrivalent human papillomavirus (HPV types 6, 11, 16, and 18) L1 virus-like particle vaccine on infection and disease due to oncogenic nonvaccine types in generally HPV-na&#x00EF;ve women aged 16-26 years</article-title>. <source>J Infect Dis</source> <year>2009</year>;<volume>199</volume>(<issue>7</issue>).</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

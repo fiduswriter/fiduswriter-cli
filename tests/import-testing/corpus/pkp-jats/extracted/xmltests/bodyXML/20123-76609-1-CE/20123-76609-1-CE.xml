@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20123-76609-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Letter to Editor</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Statins use and female lung cancer risk in Taiwan</article-title>
+<alt-title>statins and lung cancer</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>In this present study, we found that use of rosuvastatin with cumulative using duration &#x003E; 12 months could correlate with 2.8-fold increased risk of lung cancer in women. We did not have specific comments on these results.</p>
+<p><bold>Conflict of Interest Statement:</bold> The authors disclose no conflicts of interest.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>statins</kwd>
+<kwd>lung cancer</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="5"/>
+<page-count count="8"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Objective</title>
+<p>In order to clarify the association between statins use and female lung cancer risk, we extended the study period and collected more female lung cancer cases by analyzing the Taiwan National Health Insurance database from 2000 to 2010.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>There were 1117 female subjects with newly diagnosed lung cancer (based on ICD-9 codes162.X and A-code A101), who were aged 20 years or older at the date of diagnosing lung cancer (mean age 66.5 years and standard deviation 13.4 years). In addition, 4468 control subjects without lung cancer were matched with age and index date (mean age 65.9 years and standard deviation 13.6 years). The insurance program details can be found in previously published studies (<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0003">3</xref>). Six commercially available statins in Taiwan were analyzed, including simvastatin, fluvastatin, lovastatin, atorvastatin, pravastatin and rosuvastatin.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>The lung cancer cases were more likely to have pulmonary tuberculosis (3.58&#x0025; vs. 0.92&#x0025;) and chronic obstructive pulmonary disease (31.8&#x0025; vs. 19.0&#x0025;)(<italic>P</italic> &#x003C; 0.0001). Moreover, there were 212 subjects with statins use among lung cancer cases (19.0&#x0025;) and 752 subjects with statins use among control subjects (16.8&#x0025;) (<italic>P</italic> &#x003D; 0.09). There was no statistical difference in using duration of statins between lung cancer cases and control subjects (mean &#x00B1; SD, months, 23.40 &#x00B1; 52.86 vs.18.85 &#x00B1; 33.64, <italic>P</italic> &#x003D; 0.13) (<bold><xref ref-type="table" rid="t0001">Table 1</xref></bold>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Baseline characteristics between lung cancer cases and control subjects in women</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"></th>
+<th colspan="5" align="center">Lung cancer</th>
+</tr>
+<tr>
+<th align="center"></th>
+<th colspan="2" align="center">No</th>
+<th colspan="2" align="center">Yes</th>
+<th align="center"></th>
+</tr>
+<tr>
+<th align="center"></th>
+<th colspan="2" align="center">N&#x003D;4468</th>
+<th colspan="2" align="center">N&#x003D;1117</th>
+<th align="center"></th>
+</tr>
+<tr>
+<th align="center"></th>
+<th align="center">N</th>
+<th align="center">&#x0025;</th>
+<th align="center">N</th>
+<th align="center">&#x0025;</th>
+<th align="center"><italic>P</italic> value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Age group (years)</td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">20-39</td>
+<td align="center">123</td>
+<td align="center">2.75</td>
+<td align="center">28</td>
+<td align="center">2.51</td>
+<td align="center">0.60</td>
+</tr>
+<tr>
+<td align="center">40-64</td>
+<td align="center">1672</td>
+<td align="center">37.4</td>
+<td align="center">403</td>
+<td align="center">36.08</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">&#x2265; 65</td>
+<td align="center">2673</td>
+<td align="center">59.8</td>
+<td align="center">686</td>
+<td align="center">61.41</td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Age (Mean and SD, years) <sup>&#x002A;</sup></td>
+<td align="center">65.9</td>
+<td align="center">13.6</td>
+<td align="center">66.5</td>
+<td align="center">13.4</td>
+<td align="center">0.21</td>
+</tr>
+<tr>
+<td align="center">Co-morbidities prior to index date<sup>&#x2020;</sup></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="center">Obesity</td>
+<td align="center">23</td>
+<td align="center">0.51</td>
+<td align="center">11</td>
+<td align="center">0.98</td>
+<td align="center">0.07</td>
+</tr>
+<tr>
+<td align="center">Pulmonary tuberculosis</td>
+<td align="center">41</td>
+<td align="center">0.92</td>
+<td align="center">40</td>
+<td align="center">3.58</td>
+<td align="center">&#x003C;0.0001</td>
+</tr>
+<tr>
+<td align="center">Chronic obstructive pulmonary disease</td>
+<td align="center">849</td>
+<td align="center">19.0</td>
+<td align="center">355</td>
+<td align="center">31.8</td>
+<td align="center">&#x003C;0.0001</td>
+</tr>
+<tr>
+<td align="center">Pneumoconiosis<sup>&#x002A;&#x002A;</sup></td>
+<td align="center">7</td>
+<td align="center">0.16</td>
+<td align="center">4</td>
+<td align="center">0.36</td>
+<td align="center">0.17</td>
+</tr>
+<tr>
+<td align="center">Tobacco use</td>
+<td align="center">2</td>
+<td align="center">0.04</td>
+<td align="center">0</td>
+<td align="center">0.00</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">Use of medications Statins</td>
+<td align="center">752</td>
+<td align="center">16.8</td>
+<td align="center">212</td>
+<td align="center">19.0</td>
+<td align="center">0.09</td>
+</tr>
+<tr>
+<td align="center">Using duration of statins (months, mean &#x00B1; SD) <sup>&#x002A;</sup></td>
+<td align="center">18.85</td>
+<td align="center">33.64</td>
+<td align="center">23.40</td>
+<td align="center">52.86</td>
+<td align="center">0.13</td>
+</tr>
+<tr>
+<td align="center">Non-statin lipid-lowering drugs</td>
+<td align="center">538</td>
+<td align="center">12.0</td>
+<td align="center">146</td>
+<td align="center">13.1</td>
+<td align="center">0.35</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><p>Chi-square, <sup>&#x002A;&#x002A;</sup> Fisher&#x2019;s exact test, and <sup>&#x002A;</sup> t test comparing women with and without lung cancer</p></fn>
+<fn id="tfn0002"><p><sup>&#x2020;</sup>The co-morbidities potentially associated with lung cancer were diagnosed as follows: obesity (ICD-9 codes 278.00 and 278.01, and A-code A183), pulmonary tuberculosis (ICD-9 codes 010.X, 011.X, 012.X and 018.X), chronic obstructive pulmonary disease (ICD-9 codes 491.X, 492.X, 493.X and 496.X), pneumoconiosis (ICD-9 codes 500,502,503, 504 and 505), and tobacco use (ICD-9 codes 305.1).</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>After controlling for co-variables, multiple logistic regression analysis showed that no association was detected between statins use and lung cancer risk (odds ratio &#x003D; 1.07, 95&#x0025; CI &#x003D; 0.90-1.27) (<bold><xref ref-type="table" rid="t0002">Table 2</xref></bold>). In further analysis, only use of rosuvastatin with cumulative using duration &#x003E; 12 months could correlate with increased risk of lung cancer (odds ratio &#x003D; 2.79, 95&#x0025; CI &#x003D; 1.37-5.66), as compared with non-use of statins (Table not shown).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Odds ratios and 95&#x0025; confidence intervals of lung cancer associated with statins use and covariates in women</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"></th>
+<th align="center">Crude</th>
+<th colspan="2" align="center">Adjusted <sup>&#x2020;</sup></th>
+</tr>
+<tr>
+<th align="center">Variable</th>
+<th align="center">OR (95&#x0025;CI)</th>
+<th colspan="2" align="center">OR (95&#x0025;CI)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Age (per one year)</td>
+<td align="center">1.00(0.998, 1.01)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">Co-morbidities prior to index date (yes vs. no) Obesity</td>
+<td align="center">1.92(0.93, 3.96)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">Pulmonary tuberculosis</td>
+<td align="center">4.01(2.58, 6.23)</td>
+<td align="center">3.22</td>
+<td align="center">(2.06, 5.05)</td>
+</tr>
+<tr>
+<td align="center">Chronic obstructive pulmonary disease</td>
+<td align="center">1.99(1.72, 2.30)</td>
+<td align="center">1.92</td>
+<td align="center">(1.65, 2.24)</td>
+</tr>
+<tr>
+<td align="center">Pneumoconiosis</td>
+<td align="center">2.29(0.67, 7.84)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="center">Medications (use vs. non-use) Statins</td>
+<td align="center">1.16(0.98, 1.37)</td>
+<td align="center">1.07</td>
+<td align="center">(0.90, 1.27)</td>
+</tr>
+<tr>
+<td align="center">Non-statin lipid-lowering drugs</td>
+<td align="center">1.10(0.90, 1.34)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0003"><p><sup>&#x2020;</sup>Adjusted for pulmonary tuberculosis and chronic obstructive pulmonary disease</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>To date, controversy exists about the association between statins use and lung cancer risk. A case-control study by Khurana and colleagues in US showed that statins use fore more than 6 months could correlate with risk reduction of lung cancer (odds ratio &#x003D; 0.45, 95&#x0025; CI &#x003D; 0.42 to 0.48) (<xref ref-type="bibr" rid="cit0004">4</xref>), which was contrary to Cheng and colleagues&#x2019; findings in Taiwan (odds ratio &#x003D; 0.82, 95&#x0025; CI &#x003D; 0.58-1.15) (<xref ref-type="bibr" rid="cit0005">5</xref>). In this present study, we found that use of rosuvastatin with cumulative using duration &#x003E; 12 months could correlate with 2.8-fold increased risk of lung cancer in women. We did not have specific comments on these results. In our view, because of inconclusive clinical data, further prospective clinical studies of statins use are needed to clearly elucidate this issue.</p>
+<p><bold>Funding:</bold> This study was supported in part by grants from Taiwan Department of Health Clinical Trial and Research Center of Excellence (DOH101-TD-B-111-004), the Cancer Research Center of Excellence (DOH 100-TD-C-111-005), the National Science Council (NSC 100-2621-M-039-001), and China Medical University Hospital (1MS1). The funding agencies did not influence the study design, data collection and analysis, decision to publish, or preparation of the manuscript.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lai</surname> <given-names>SW</given-names></string-name>, <string-name><surname>Liao</surname> <given-names>KF</given-names></string-name>, <string-name><surname>Liao</surname> <given-names>CC</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Polypharmacy correlates with increased risk for hip fracture in the elderly: a population-based study</article-title>. <source><italic>Medicine (Baltimore)</italic></source> <year>2010</year>;<volume>89</volume>(<issue>5</issue>):<fpage>295</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lai</surname> <given-names>SW</given-names></string-name>, <string-name><surname>Muo</surname> <given-names>CH</given-names></string-name>, <string-name><surname>Liao</surname> <given-names>KF</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Risk of acute pancreatitis in type 2 diabetes and risk reduction on anti-diabetic drugs: a population-based cohort study in taiwan</article-title>. <source><italic>Am J Gastroenterol</italic></source> <year>2011</year>;<volume>106</volume>(<issue>9</issue>):<fpage>1697</fpage>-<lpage>704</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lai</surname> <given-names>SW</given-names></string-name>, <string-name><surname>Lin</surname> <given-names>CH</given-names></string-name>, <string-name><surname>Liao</surname> <given-names>KF</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Association between polypharmacy and dementia in older people: a population-based case-control study in Taiwan</article-title>. <source><italic>Geriatr Gerontol Int</italic></source> <year>2012</year>;<volume>12</volume>(<issue>3</issue>):<fpage>491</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Khurana</surname> <given-names>V</given-names></string-name>, <string-name><surname>Bejjanki</surname> <given-names>HR</given-names></string-name>, <string-name><surname>Caldito</surname> <given-names>G</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Statins reduce the risk of lung cancer in humans: a large case-control study of US veterans</article-title>. <source><italic>Chest</italic></source> <year>2007</year>;<volume>131</volume>(<issue>5</issue>):<fpage>1282</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cheng</surname> <given-names>MH</given-names></string-name>, <string-name><surname>Chiu</surname> <given-names>HF</given-names></string-name>, <string-name><surname>Ho</surname> <given-names>SC</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Statin use and the risk of female lung cancer: a population-based case-control study</article-title>. <source><italic>Lung Cancer</italic></source> <year>2012</year>;<volume>75</volume>(<issue>3</issue>):<fpage>275</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

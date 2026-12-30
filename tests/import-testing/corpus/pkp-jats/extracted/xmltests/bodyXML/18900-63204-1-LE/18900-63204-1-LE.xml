@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">18900-63204-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Research/Review Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The sublittoral macroflora of Hornsund</article-title>
+<alt-title>Sublittoral macroflora of Hornsund</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Tatarek</surname>
+<given-names initials="A.">Agnieszka</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wiktor</surname>
+<given-names initials="J.">J&#x00F3;zef</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Kendall</surname>
+<given-names initials="M.A.">Michael A</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Institute of Oceanology, Polish Academy of Sciences, ul. Powsta&#x0144;c&#x00F3;w Warszawy 55, PL-81-712 Sopot, Poland</aff>
+<aff id="aff0002"><sup>2</sup>Plymouth Marine Laboratory Applications, Prospect Place, Plymouth PL1 3DH, UK</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Correspondence: Agnieszka Tatarek, Institute of Oceanology, Polish Academy of Sciences, ul. Powsta&#x0144;c&#x00F3;w Warszawy 55, PL-81-712 Sopot, Poland. E-mail: <email>derianna@iopan.gda.pl</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Combined hydroacoustic, video and direct examination by scuba-diving of the underwater meadows of Hornsund, a flagship biodiversity site in Svalbard, revealed 17 species of macroalgae with a biomass, dominated by Laminariales, of as much as 3 kg m<sup>-2</sup>. The biomass dominants were <italic>Laminaria digitata</italic> and <italic>Saccharina latissima,</italic> which were most abundant at depths of between 5 and 10 m. The species data presented are the first records for the fjord and provide a starting point for new research and a baseline for future assessments of climate-induced changes.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords/phrases:</title>
+<kwd>Macroalgae</kwd>
+<kwd>Hornsund</kwd>
+<kwd>Arctic fjord</kwd>
+<kwd>West Spitsbergen</kwd>
+<kwd>Laminariales</kwd>
+</kwd-group>
+<counts>
+<fig-count count="4"/>
+<table-count count="2"/>
+<ref-count count="36"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>The Arctic seas are undergoing rapid change as the climate of the Earth warms and the oceans become more acid. In addition to fundamental effects on the physiology of individual organisms caused by increased temperature, changes to the physical environment are already underway (W&#x0119;s&#x0142;awski et al. <xref ref-type="bibr" rid="cit0023">2011</xref>). In fjordic ecosystems increased rates of glacial melt will augment both the supply of fresh water and the volume of suspended particulate matter delivered to these enclosed marine environments. Such changes can significantly change the ecosystem (Zhang et al. <xref ref-type="bibr" rid="cit0034">2000</xref>; Dowdeswell &#x0026; Hagen <xref ref-type="bibr" rid="cit0007">2004</xref>; Gordeev <xref ref-type="bibr" rid="cit0013">2006</xref>). Further modification may result from climate-driven changes in the amount of scour caused by both icebergs and sea ice and the length of the period during which fjords are ice-covered (Weslawski et al. 1997; Wiencke et al. <xref ref-type="bibr" rid="cit0027">2006</xref>).</p>
+<p>A key feature of many high-latitude shallow coastal waters is the extensive macroalgal forests that develop sublittorally. While these meadows are of substantial significance for the functioning of inshore ecosystems, they are highly susceptible to a changing climate. While increased turbidity (Gordeev <xref ref-type="bibr" rid="cit0013">2006</xref>) and ice scour are liable, at least at a decadal scale, to be damaging to macroalgae, the loss of sea ice will substantially increase the area available for the development of new meadows. Long-term increases of suspended matter in the area covered by macroalgae are liable to have a downstream influence on the diversity and productivity of other elements of the biota (Roleda at al. <xref ref-type="bibr" rid="cit0018">2008</xref>; Ronowicz <xref ref-type="bibr" rid="cit0019">2011</xref>).</p>
+<p>The importance of the benthic macroalgae to coastal ecosystems cannot be overestimated. Although they cover only about 0.1&#x0025; of the world&#x2019;s oceanic bottom they contribute about 5&#x0025; of global productivity (Smith <xref ref-type="bibr" rid="cit0020">1981</xref>), much of which is exported to adjacent habitats (Dunton &#x0026; Dayton <xref ref-type="bibr" rid="cit0009">1995</xref>). Furthermore, by adding spatial complexity to otherwise monotonic seafloors macroalgae provide additional niches for other animal and plant species and in doing so greatly enhance local biodiversity (W&#x0142;odarska-Kowalczuk <xref ref-type="bibr" rid="cit0031">2009</xref>).</p>
+<p>There are about 9000 species of macroalgae known worldwide, and while Rhodophyta are the richest in taxa (Dawes <xref ref-type="bibr" rid="cit0006">1998</xref>), brown algae (Phaeophyta) are far better known as many species tend to be large. For example Macrocystis pyrifera, found around King George Island (South Shetland Islands) and in South Georgia waters, can reach lengths of up to 45 m (Algaebase <xref ref-type="bibr" rid="cit0002">2012</xref>), while Laminariales, found in the Arctic waters of Svalbard&#x2019;s western fjords, may exceed 4 m (Wiktor et al. <xref ref-type="bibr" rid="cit0026">1995</xref>)</p>
+<p>Investigations of Arctic macroalgae were first undertaken in the 19th century by Harvie and Dickie in Canada (Lee <xref ref-type="bibr" rid="cit0017">1980</xref>), by Kjellman (<xref ref-type="bibr" rid="cit0015">1883</xref>) in the Russian Arctic and by Rosenvinge (Wiencke et al. <xref ref-type="bibr" rid="cit0027">2006</xref>) around Greenland. In Svalbard, early investigations were undertaken in 1862 and 1868 by Agardh. More recent work on the area was recorded by Svendsen (<xref ref-type="bibr" rid="cit0021">1959</xref>), who worked in Isfjorden. In Hornsund, limited work on macroalgae inhabiting shallow sublittoral was carried out by Florczyk &#x0026; Latala (<xref ref-type="bibr" rid="cit0012">1989</xref>), although comprehensive investigations on the ecology and ecophysiology of seaweed have been ongoing in the more northerly Kongsfjorden since 1991 (Wiencke et al. <xref ref-type="bibr" rid="cit0030">2004</xref>).</p>
+<p>To date, investigations of Hornsund have concentrated on plankton and zoobenthos, with little attention being given to macroalgae, even though the euphotic zone may extend to 25 m. (This depth varies considerably, depending on the amount of mineral suspension discharged from melting glaciers, streams and rivers.) Recent algal research in the fjord has been restricted to the intertidal and shallow sublittoral (Florczyk &#x0026; Latala <xref ref-type="bibr" rid="cit0012">1989</xref>; W&#x0119;s&#x0142;awski et al. <xref ref-type="bibr" rid="cit0024">1997</xref>) largely because of the difficulty of remotely sampling the rocky seabed. The shortage of data on macrophytes constitutes a substantial gap when estimating fjordic productivity and understanding the way in which the Hornsund ecosystem functions.</p>
+<p>Climate change is likely to alter the composition and distribution of macroalgal assemblages. During the Arctic summer, meltwater from snow and glaciers discharges substantial quantities of mineral matter into fjord systems (Zaj&#x0105;czkowski <xref ref-type="bibr" rid="cit0014">2002</xref>). This sediment reduces light availability and decreases the depth of the euphotic zone; it can also cover macroalgae, thereby decreasing their photosynthetic rate and hence productivity (Roleda et al. <xref ref-type="bibr" rid="cit0018">2008</xref>). Consequently, in the short-term, the overall algal biomass of Hornsund is likely to be reduced.</p>
+<p>As the ice melts substantial amounts of floating ice will be mobilized and this will scour existing algae from the intertidal and the shallow subtidal, leaving only taxa, such as <italic>Fucus distichus,</italic> that colonize small cracks in rocks or live in rock pools (Wiencke et al. <xref ref-type="bibr" rid="cit0030">2004</xref>). At the same time, a shallowing of the euphotic zone will force other subtidal algae to move to the infralittoral, increasing their susceptibility to scour and rendering them more liable to damage by ultraviolet radiation (Aguilera et al. <xref ref-type="bibr" rid="cit0001">1999</xref>). Once the rate of glacial attrition has slowed, the frequency and intensity of scour will decline and shallow waters will once again become suitable for the development of macrophytes. Furthermore, retreating glaciers and ice sheets will leave behind new areas of seafloor suitable for the development of new macroalgal forests. While the short-term future of the macroalgae of the Svalbard coast is liable to be difficult, in the longer term it appears probable that new patterns of macroalgal biodiversity and distribution will arise and the energy that they export will drive further modification of a benthic system which itself will be recovering from substantial environmentally driven changes.</p>
+<p>The purpose of the study reported here was to obtain information on the current status and distribution of benthic macrophytes in an Arctic fjord in order to improve our understanding of the likely scale of future changes and to underpin predictions of the form such changes are likely to take.</p>
+<sec id="s0001">
+<title>Material and methods</title>
+<p>The investigations were conducted in Hornsund fjord (76&#x00B0;N 15&#x00B0;E), on the western coast of southern Spitsbergen, in the archipelago of Svalbard (<xref ref-type="fig" rid="f0001">Fig. 1</xref>). Two series of surveys were carried out, the first in late July and early August of 2005 and the second in July 2006. Each survey included three phases: (1) broad-scale mapping of algal distribution using side-scan sonar (Kruss et al. <xref ref-type="bibr" rid="cit0016">2006</xref>); (2) underwater video transects; and (3) quantitative and qualitative sampling by scuba divers at selected sites.</p>
+<fig id="f0001">
+<label>Fig. 1.</label>
+<caption><title>The Svalbard Archipelago and the area investigated.</title></caption>
+<graphic xlink:href="18900-63204-1-LE_F0001.jpg"/>
+</fig>
+<p>The hydro-acoustic survey was performed along the whole coast of the innermost part of the fjord, with the exception of Brepollen, which could not be sampled along transects between 3 and 40 m. Underwater video was deployed along 10 transects of 100 m in length. The recordings made were saved on compact disc for later review. Subsequently, macroalgal species were identified in individual high-quality images, allowing algal distribution to be mapped. On the basis of the video survey, eight sites were selected for direct sampling (<xref ref-type="fig" rid="f0002">Fig. 2</xref>) and divers collected triplicate samples from 0.12 m<sup>2</sup> from each. Detached from the substratum using knives, algae were placed in polythene bags and transported to the surface where they were fixed in 4&#x0025; formalin. The preserved material was identified to the species using published identification keys (Zinova <xref ref-type="bibr" rid="cit0035">1953</xref>; Zinova <xref ref-type="bibr" rid="cit0036">1955</xref>; Burrows <xref ref-type="bibr" rid="cit0003">1991</xref>; Wiktor et al. <xref ref-type="bibr" rid="cit0026">1995</xref>). Each specimen was weighed, after drying at 60&#x00B0;C for 24 hours. The weight data were used to identify patterns in the distribution and composition of the macroalgal assemblage using the multi-dimensional scaling (MDS) software PRIMER 6.0 (Clarke &#x0026; Gorley <xref ref-type="bibr" rid="cit0005">2006</xref>), based on Bray Curtis similarity and square root transformed data. This moderate transformation produces an ordination balanced between the abundance of dominant species and the presence of rarer taxa.</p>
+<fig id="f0002">
+<label>Fig. 2.</label>
+<caption><title>Map of sampling sites and underwater video transects sampled in 2005 and 2006.</title></caption>
+<graphic xlink:href="18900-63204-1-LE_F0002.jpg"/>
+</fig>
+</sec>
+<sec id="s0002">
+<title>Results and discussion</title>
+<p>The surveys presented in this paper revealed the occurrence of 18 macroalgae taxa at depths between 3 and 40 m in Hornsund. The algal flora was dominated by Phaeophyta (ca. 53&#x0025;), followed by Rhodophyta (ca. 41&#x0025;) and a single taxon of Chlorophyta (ca. 6&#x0025;). The biodiversity of macroalgae at a particular station ranged from three to 14 species (<xref ref-type="table" rid="t0001">Table 1</xref>). The richest macroalgal associations occurred in the southern part of the fjord. Only <italic>Laminaria digitata</italic> occurred at all of the sites surveyed, although <italic>Saccharina latissima</italic> and <italic>Alaria esculenta</italic> (frequency &#x003C;90&#x0025;) and <italic>Halosiphon tomentosus</italic> and the red algae <italic>Dumontia contorta</italic> (frequency &#x003C;70&#x0025;) were also widespread (<xref ref-type="table" rid="t0002">Table 2</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Occurrence of macroalgae in Hornsund fjord at the sites surveyed.</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="left">Kulm-stranda</td>
+<td align="left">H&#x00F6;fer-pynten</td>
+<td align="left">Hyrne-odden</td>
+<td align="left">Ras-stupet</td>
+<td align="left">Fanny-pynten</td>
+<td align="left">Sofie-bogen</td>
+<td align="left">Wilczek-odden</td>
+<td align="left">Tre-skelen</td>
+<td align="left">Gn&#x00E5;l-odden</td>
+<td align="left">Adria-bukta</td>
+<td align="left">Grus-pynten</td>
+</tr>
+<tr>
+<td align="left">Chlorophyta</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Acrosiphonia sonderi</italic> ( K&#x00FC;tzing) Kornmann, 1962</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Phaeophyceae</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Alaria esculenta</italic> (Linnaeus) Greville, 1830</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+</tr>
+<tr>
+<td align="left"><italic>Halosiphon tomentosus</italic> (Lyngbye) Jaasund, 1957</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+</tr>
+<tr>
+<td align="left"><italic>Desmarestia aculeata</italic> (Linnaeus) Lamouroux, 1813</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+</tr>
+<tr>
+<td align="left"><italic>Dictiosiphon foeniculaceus</italic> (Hudson) Greville, 1830</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Laminaria digitata</italic> (Hudson) Lamouroux, 1813</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+</tr>
+<tr>
+<td align="left"><italic>Saccharina latissima</italic> (Linnaeus) C.E.Lane, C.Mayes, Druehl &#x0026; G.W.Saunders 2006</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+</tr>
+<tr>
+<td align="left"><italic>Laminaria solidungula</italic> J. Agardh, 1868</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Saccorhiza dermatodea</italic> (De la Pylaie) J. Agardh, 1868</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Sphacelaria arctica</italic> Harvey, 1858</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Rhodophyta</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Callophyllis cristata</italic> (Agardh) Kutzing, 1849</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Dumontia contorta</italic> (Gemelin) Ruprecht, 1850</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+</tr>
+<tr>
+<td align="left"><italic>Lithothamnion</italic> cf. <italic>polymorphum</italic> (Gemelin) Ruprecht, 1850</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Odonthalia dentata</italic> (Linnaeus) Lyngbye, 1819</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Palmaria palmata</italic> (Linnaeus) Weber &#x0026; Mohr 1805</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Phycodrys rubens</italic> (Linnaeus) Batters, 1902</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Ptilota plumosa</italic> (Linnaeus) Agardh, 1817</td>
+<td align="left">&#x002B;</td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">&#x002B;</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Total number of species</td>
+<td align="char" char=".">14</td>
+<td align="char" char=".">13</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">6</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>General occurrence of macroalgae in Honsund fjord by zone and maximum depth sampled. Zones are abbreviated as follows: Arctic (A), high boreal Arctic (HB), boreal Arctic (B) and low boreal Arctic (LB). While the depth of 25 m is not the maximum depth of macroalgae occurrence, it was the limit of the current survey.</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">Species</td>
+<td align="left">Habitat depth (m)</td>
+<td align="left">Habitat type</td>
+<td align="left">Frequency of occurrence (&#x0025;)</td>
+<td align="left">Biogeographic affinity</td>
+</tr>
+<tr>
+<td align="left" colspan="5">Chlorophyta</td>
+</tr>
+<tr>
+<td align="left"><italic>Acrosiphonia sonderi</italic> (K&#x00FC;tzing) Kornmann, 1962</td>
+<td align="char" char=".">5.0-15.0</td>
+<td align="left">littoral</td>
+<td align="char" char=".">27</td>
+<td align="left">HB-BL</td>
+</tr>
+<tr>
+<td align="left" colspan="5">Phaeophyta</td>
+</tr>
+<tr>
+<td align="left"><italic>Alaria esculenta</italic> (Linnaeus) Greville, 1830</td>
+<td align="char" char=".">2.0-25.0</td>
+<td align="left">litophyte, sublittoral</td>
+<td align="char" char=".">90</td>
+<td align="left">HB</td>
+</tr>
+<tr>
+<td align="left"><italic>Halosiphon tomentosus</italic> (Lyngbye, 1819)</td>
+<td align="char" char=".">2.5-25.0</td>
+<td align="left">stones</td>
+<td align="char" char=".">73</td>
+<td align="left">B</td>
+</tr>
+<tr>
+<td align="left"><italic>Desmarestia aculeata</italic> (Linnaeus) Lamouroux, 1813</td>
+<td align="char" char=".">3.8-25</td>
+<td align="left">on stones, sublittoral</td>
+<td align="char" char=".">64</td>
+<td align="left">B</td>
+</tr>
+<tr>
+<td align="left"><italic>Dictyosiphon foeniculaceus</italic> (Hudson) Greville, 1830</td>
+<td align="char" char=".">2.0-18.0</td>
+<td align="left">on stones; in littoral pools and sublittoral</td>
+<td align="char" char=".">54</td>
+<td align="left">B</td>
+</tr>
+<tr>
+<td align="left"><italic>Laminaria digitata</italic> (Hudson) Lamouroux, 1813</td>
+<td align="char" char=".">2.5-16.0</td>
+<td align="left">on stones, sublittoral</td>
+<td align="char" char=".">100</td>
+<td align="left">HB</td>
+</tr>
+<tr>
+<td align="left"><italic>Saccharina latissima</italic> (Linnaeus) Lamouroux, 1813</td>
+<td align="char" char=".">3.0-25</td>
+<td align="left">on stones, sublittoral</td>
+<td align="char" char=".">90</td>
+<td align="left">B</td>
+</tr>
+<tr>
+<td align="left"><italic>Laminaria solidungula</italic> J. Agardh, 1868</td>
+<td align="char" char=".">5.0-10</td>
+<td align="left">on stones, sublittoral</td>
+<td align="char" char=".">63</td>
+<td align="left">A</td>
+</tr>
+<tr>
+<td align="left"><italic>Saccorhiza dermatodea</italic> (De la Pylaie) J. Agardh, 1868</td>
+<td align="char" char=".">5.0-10</td>
+<td align="left">on stones, rocks and shells, sublittoral</td>
+<td align="char" char=".">27</td>
+<td align="left">HB</td>
+</tr>
+<tr>
+<td align="left"><italic>Sphacelaria arctica</italic> Harvey, 1858</td>
+<td align="char" char=".">5.0-10.0</td>
+<td align="left">sublittoral on stones or other hard substratum</td>
+<td align="char" char=".">9</td>
+<td align="left">HB</td>
+</tr>
+<tr>
+<td align="left" colspan="5">Rhodophyta</td>
+</tr>
+<tr>
+<td align="left"><italic>Callophyllis cristata</italic> (Agardh) Kutzing, 1849</td>
+<td align="char" char=".">5.0-10.0</td>
+<td align="left">on stones and stipes of Laminaria, sublittoral</td>
+<td align="char" char=".">18</td>
+<td align="left">BL</td>
+</tr>
+<tr>
+<td align="left"><italic>Dumontia contorta</italic> (Gemelin) Ruprecht, 1850</td>
+<td align="char" char=".">10.0-12.0</td>
+<td align="left">litophyte, lower littoral, sublittoral</td>
+<td align="char" char=".">73</td>
+<td align="left">B</td>
+</tr>
+<tr>
+<td align="left"><italic>Lithothamnion cf. polymorphum</italic> (Gemelin) Ruprecht, 1850</td>
+<td align="char" char=".">2.0-25</td>
+<td align="left">hard substrata, and less fequently hapteres of Laminaria</td>
+<td align="char" char=".">45</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"><italic>Odonthalia dentata</italic> (Linnaeus) Lyngbye, 1819</td>
+<td align="char" char=".">2.0-25.0</td>
+<td align="left">litophyte, sublittoral</td>
+<td align="char" char=".">45</td>
+<td align="left">HB</td>
+</tr>
+<tr>
+<td align="left"><italic>Palmaria palmata</italic> (Linnaeus) Weber &#x0026; Mohr 1805</td>
+<td align="char" char=".">5.0-10.0</td>
+<td align="left">litophyte, sublittoral</td>
+<td align="char" char=".">9</td>
+<td align="left">B</td>
+</tr>
+<tr>
+<td align="left"><italic>Phycodrys rubens</italic> (Linnaeus) Batters, 1902</td>
+<td align="char" char=".">10.0-25.0</td>
+<td align="left">litophyte, sublittoral</td>
+<td align="char" char=".">45</td>
+<td align="left">B</td>
+</tr>
+<tr>
+<td align="left"><italic>Ptilota plumosa</italic> (Linnaeus) Agardh, 1817</td>
+<td align="char" char=".">17.0-23.0</td>
+<td align="left">litophyte, sublittoral</td>
+<td align="char" char=".">27</td>
+<td align="left">HB</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>At most sites, the brown algae dominated both in terms abundance and biomass (<xref ref-type="fig" rid="f0004">Fig. 4</xref>). The overall biomass ranged from 35 g*m<sup>-2</sup> to 3443 g*m<sup>-2</sup>. MDS (Clarke <xref ref-type="bibr" rid="cit0004">1993</xref>), based on macroalgal biomass, revealed a well-defined group of five sites (Fannypynten, H&#x00F6;ferpynten, Wilczekodden, Sofiebogen and Rasstupet ) in the central fjord (north and south sides). Assemblages from the three other sites are substantially different to the &#x201C;central fjord&#x201D; association (<xref ref-type="fig" rid="f0003">Fig. 3</xref>).</p>
+<fig id="f0003">
+<label>Fig. 3.</label>
+<caption><title>Mult-dimensional scaling plot depicting the similarity between sites on the basis of qualitative and quantitative macroalgal distribution.</title></caption>
+<graphic xlink:href="18900-63204-1-LE_F0003.jpg"/>
+</fig>
+<p>The pattern of distribution of the macroalgal assemblages can be related to the physical environment at each site. At Gn&#x00E5;lodden, few algae were observed, which perhaps reflects the intensity of ice-scour. Treskelen, the innermost site, is subject to substantial turbidity which appears to force algae to occupy shallower depths, where they become susceptible the impact of oceanic swell. As a result, biomass and taxonomic richness were reduced. On the other hand, the Kulmstranda&#x0027;s underwater meadows are on the southern bank of the fjord, close to its mouth, where they are sheltered by numerous skerries and underwater rocks; here the assemblage is both rich in taxa and high in biomass. In this area there is little inorganic suspended matter, a pattern typical for fjordic circulation (Svendsen &#x0026; Thompson <xref ref-type="bibr" rid="cit0022">1978</xref>).</p>
+<p>The algal assemblages encountered during the current surveys were far less diverse than those described by Florczyk &#x0026; Lata&#x0142;a (<xref ref-type="bibr" rid="cit0012">1989</xref>), who recorded 48 algal taxa: 13 green, 18 brown and 17 red. This disparity is, at least in part, the result of the different areas sampled. The present survey focused on the zone below 3 m in depth, where underwater meadows occurred and the biomass was highest; the entire intertidal, with its characteristic species-poor assemblage, was omitted. In contrast, Florczyk &#x0026; Latala studied shallow waters down to 1 m and completed their lists with stranded taxa collected from the lower littoral. Previous researchers collected not only attached algae but also examined stranded drift algae, which might explain the higher concentration of Rhodophyta species in comparison with the material collected by scuba divers or recorded on video.</p>
+<p>The domination of <italic>Alaria esculenta</italic> and <italic>Laminaria</italic> spp. that was noted at all the sites between 5 and 15 m (<xref ref-type="fig" rid="f0004">Fig. 4</xref>) appears to be typical for west Spitsbergen glaciated fiords, having previously described in Kongsfjorden (Dunton &#x0026; Dayton <xref ref-type="bibr" rid="cit0009">1995</xref>; Hop et al. <xref ref-type="bibr" rid="cit0014">2002</xref>; Wiencke at al. <xref ref-type="bibr" rid="cit0027">2006</xref>).</p>
+<fig id="f0004">
+<label>Fig. 4.</label>
+<caption><title>Distribution and biomass of macroalgae in Hornsund.</title></caption>
+<graphic xlink:href="18900-63204-1-LE_F0004.jpg"/>
+</fig>
+<p>With a total of 70 species, the algal flora in Svalbard is mainly composed of species also found in other regions on both sides of the North Atlantic, such as <italic>Laminaria digitata</italic>, <italic>Saccharina latissima</italic>, <italic>Saccorhiza dermatodea,</italic> or are typical for the lower sub-littoral for example <italic>Laminaria solidungula</italic> (Florczyk &#x0026; Latala <xref ref-type="bibr" rid="cit0012">1989</xref>). Assemblages similar to those in Svalbard are recorded from the Canadian High Arctic where they are enriched with species of Pacific origin (Wulff at al <xref ref-type="bibr" rid="cit0032">2009</xref>). In the Western Canadian Arctic Archipelago (Alaskan Beaufort Sea Shelf) the kelp beds at 5-10 m depth are dominated by <italic>Laminaria solidungula</italic>, <italic>Saccharina latissima</italic> and <italic>Alaria esculenta</italic> (Dunton et al. <xref ref-type="bibr" rid="cit0010">1982</xref>). The same species are found in Hornsund, although intertidal algae do not occur along the Alaskan Beaufort Sea except in small areas protected from ice scour.</p>
+<p>On the opposite side of the globe, on the rocky shores of the western Antarctic Peninsula, the total number of recorded species of macroalgae is around 130, although it is expected that intensive taxonomic research in the region is expected to lengthen this list (Wiencke &#x0026; Clayton <xref ref-type="bibr" rid="cit0028">2002</xref>). Direct comparison of the two habitats is difficult because the biogeographic isolation of the Antarctic results in the presence of a large number of endemic species. In addition, there are different cycles of light Hornsund located at higher latitudes, a subsidiary of another light cycle of longer period of complete darkness. Nevertheless, despite these differences, the vertical distribution of macroalgae shows similar trends. The deeper regions are dominated by large, perennial brown algae of the order Desmarestiales (Wiencke &#x0026; Clayton <xref ref-type="bibr" rid="cit0028">2002</xref>), which are ecologically similar to Laminariales in the Arctic. In both the Arctic and Antarctic, biomass and species richness decline with increasing latitude (Wulff at al. <xref ref-type="bibr" rid="cit0032">2009</xref>).</p>
+<p>The southern and northern shores of Hornsund are biologically separable on the basis of their differing hydrology; while the south shore is influenced by the open sea, the northern shore is physically influenced by meltwater. The results from two contrasting sites indicate that the influence of meltwater, which provides fresh matter, particulate organic matter (POM) and dissolved organic compounds, determines the macroalgae productivity of a particular site and the contribution that the macroalgae make to the carbon budget of the fjord (Duggins <xref ref-type="bibr" rid="cit0008">1997</xref>).</p>
+<p>The importance of the carbon exported by the macroalgae relates to the periodicity of its supply. Unlike the enormous food resource provided by sea-ice algae and offshore phytoplankton blooms, energy is exported from macroalgal forests throughout the year rather than in short discrete pulses (Eilertsen et al. <xref ref-type="bibr" rid="cit0011">1989</xref>; Wiktor <xref ref-type="bibr" rid="cit0025">1999</xref>). By delivering a persistent and predictable food source, benthic algae are capable of providing the core diet of many benthic animals. On the other hand, the food provided by macroalgae&#x2014;many of which contain compounds such as phenols&#x2014;is not necessarily as easily assimilated by benthic animals as are unicellular algae. Nevertheless, Duggins &#x0026; Eckman (<xref ref-type="bibr" rid="cit0008">1997</xref>) demonstrated that when algae-derived particles are suspended for a long time, especially in turbulent, well-mixed waters, their toxicity declines and palatability increases. For those kelp species, with low polyphenol content, Duggins &#x0026; Eckman suggested that aging on its own is enough to make debris as valuable a food as is phytoplankton.</p>
+<p>The algal inventory from Hornsund fjord provides a good starting point for further research in this area, particularly where this is based on the whole ecosystem approach that is needed to provide valid predictions of climate change impacts. If such predictions are to be made and are to be wide reaching then it is vital to broaden the scope of the collection of the type of biological information examined in the present study. Such an approach is logistically unrealistic over broad areas and therefore the production of intensive inventories in biodiversity flagship sites (selected by European Union) will be essential for modelling and predicting the future.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>We gratefully thank Alexandra Kruss and Jaros&#x0142;aw T&#x0119;gowski for acoustic images, Sergej Olenin and Darius Daunys for methodology and help in fieldwork and Marta Ronowicz and the team for help in fieldwork and samples collection.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Aguilera</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Karsten</surname> <given-names>U.</given-names></string-name>, <string-name><surname>Lippert</surname> <given-names>H.</given-names></string-name>, <string-name><surname>V&#x00F6;gele</surname> <given-names>B.</given-names></string-name>, <string-name><surname>Philipp</surname> <given-names>E.</given-names></string-name>, <string-name><surname>Hanelt</surname> <given-names>D.</given-names></string-name> &#x0026; <string-name><surname>Wiencke</surname> <given-names>C.</given-names></string-name></person-group> <year>1999</year>. <article-title>Effects of solar radiation on growth, photosynthesis and respiration of marine macroalgae from the Arctic</article-title>. <source><italic>Marine Ecology Progress Series</italic></source> <volume>191</volume>, <fpage>109</fpage>-<lpage>119</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="web"><collab>Algaebase</collab> <year>2012</year>. <source><italic>Macrocystis pyrifera</italic> (Linnaeus)</source> <person-group person-group-type="author"><string-name><given-names>C.</given-names> <surname>Agardh</surname></string-name></person-group>. <comment>Accessed on the internet at <ext-link ext-link-type="uri" xlink:href="http://www.algaebase.org/search/species/detail/?species&#x005F;id&#x003D;4427">http://www.algaebase.org/search/species/detail/?species&#x005F;id&#x003D;4427</ext-link> on 30 May 2012</comment>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Burrows</surname> <given-names>E.M.</given-names></string-name></person-group> <year>1991</year>. <chapter-title><italic>Seaweeds of the British Isles</italic></chapter-title>. Vol. <volume>2</volume>. <source><italic>Chlorophyta</italic></source>. <publisher-loc>London</publisher-loc>: <publisher-name>British Museum (Natural History)</publisher-name>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Clarke</surname> <given-names>K.R.</given-names></string-name></person-group> <year>1993</year>. <article-title>Non-parametric multivariate analyses of changes in community structure</article-title>. <source><italic>Australian Journal of Ecology</italic></source> <volume>18</volume>, <fpage>117</fpage>-<lpage>143</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Clarke</surname> <given-names>K.R.</given-names></string-name> &#x0026; <string-name><surname>Gorley</surname> <given-names>R.N.</given-names></string-name></person-group> <year>2006</year>. <chapter-title><italic>PRIMER v6. User manual/tutorial.</italic></chapter-title> <publisher-loc>Plymouth</publisher-loc>: <publisher-name>PRIMER-E Ltd</publisher-name>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Dawes</surname> <given-names>C.J.</given-names></string-name></person-group> <year>1998</year>. <chapter-title><italic>Marine botany</italic></chapter-title>. <publisher-loc>New York</publisher-loc>: <publisher-name>John Wiley &#x0026; Sons</publisher-name>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Dowdesell</surname> <given-names>J.A.</given-names></string-name> &#x0026; <string-name><surname>Hagen</surname> <given-names>J.O.</given-names></string-name></person-group> <year>2004</year>. <chapter-title>Arctic glaciers and ice caps</chapter-title>. In <person-group person-group-type="editor"><string-name><given-names>J.L.</given-names> <surname>Bamber</surname></string-name> &#x0026; <string-name><given-names>A.J.</given-names> <surname>Payne</surname></string-name></person-group> (eds.): <source><italic>Mass balance of the cruosphere</italic></source>. Pp. <fpage>527</fpage>-<lpage>557</lpage>. <publisher-loc>Cambridge</publisher-loc>: <publisher-name>Cambridge University Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Duggins</surname> <given-names>D.O.</given-names></string-name> &#x0026; <string-name><surname>Eckman</surname> <given-names>J.E.</given-names></string-name></person-group> <year>1997</year>. <article-title>Is kelp detritus a good food for suspension feeders? Effects of kelp species, age and secondary metabolites</article-title>. <source><italic>Marine Biology</italic></source> <volume>128</volume>, <fpage>489</fpage>-<lpage>495</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Dunton</surname> <given-names>K.H.</given-names></string-name> &#x0026; <string-name><surname>Dayton</surname> <given-names>P.K.</given-names></string-name></person-group> <year>1995</year>. <chapter-title>The biology of high latitude kelp</chapter-title>. In <person-group person-group-type="editor"><string-name><given-names>H.R.</given-names> <surname>Skjoldal</surname></string-name> <etal>et al</etal></person-group>. (eds.): <source><italic>Ecology of fjords and coastal waters</italic></source>. <italic>Pp.</italic> <fpage>499</fpage>-<lpage>507</lpage>. <publisher-loc>Amsterdam</publisher-loc>: <publisher-name>Elsevier</publisher-name>.</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dunton</surname> <given-names>K.H.</given-names></string-name>, <string-name><surname>Reimnitz</surname> <given-names>E.R.K.</given-names></string-name> &#x0026; <string-name><surname>Schonberg</surname> <given-names>S.</given-names></string-name></person-group> <year>1982</year>. <article-title>An Arctic kelp community in the Alaskan Beaufort Sea</article-title>. <source><italic>Arctic</italic></source> <volume>35</volume>, <fpage>465</fpage>-<lpage>484</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eilertsen</surname>, <given-names>H.C.</given-names></string-name>, <string-name><surname>Taasen</surname> <given-names>J.P.</given-names></string-name> &#x0026; <string-name><surname>Weslawski</surname> <given-names>J.M.</given-names></string-name></person-group> <year>1989</year>. <article-title>Phytoplankton studies in the fjords of west Spitsbergen. Physical environment, production in spring and summer</article-title>. <source><italic>Journal of Plankton Research</italic></source> <volume>11</volume>, <fpage>1245</fpage>-<lpage>1260</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Florczyk</surname> <given-names>I.</given-names></string-name> &#x0026; <string-name><surname>Lata&#x0142;a</surname> <given-names>A.</given-names></string-name></person-group> <year>1989</year>. <article-title>The phytobenthos of the Hornsund fiord, SW Spitsbergen</article-title>. <source><italic>Polar Research</italic></source> <volume>7</volume>, <fpage>29</fpage>-<lpage>41</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gordeev</surname> <given-names>V.V.</given-names></string-name></person-group> <year>2006</year>. <article-title>Fluvial sediment flux to the Arctic Ocean</article-title>. <source><italic>Geomorphology</italic></source> <volume>80</volume>, <fpage>94</fpage>-<lpage>104</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hop</surname> <given-names>H.</given-names></string-name>, <string-name><surname>Pearson</surname> <given-names>T.</given-names></string-name>, <string-name><surname>Hegseth</surname> <given-names>E.N.</given-names></string-name>, <string-name><surname>Kovacs</surname> <given-names>K.M.</given-names></string-name>, <string-name><surname>Wiencke</surname> <given-names>C.</given-names></string-name>, <string-name><surname>Kwasniewski</surname> <given-names>S.</given-names></string-name>, <string-name><surname>Eiane</surname> <given-names>K.</given-names></string-name>, <string-name><surname>Mehlum</surname> <given-names>F.</given-names></string-name>, <string-name><surname>Culliksen</surname> <given-names>B.</given-names></string-name>, <string-name><surname>Wlodarska-Kowalczuk</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Lydersen</surname> <given-names>C.</given-names></string-name>, <string-name><surname>Weslawski</surname> <given-names>J.M.</given-names></string-name>, <string-name><surname>Cochrane</surname> <given-names>S.</given-names></string-name>, <string-name><surname>Gabrielsen</surname> <given-names>G.W.</given-names></string-name>, <string-name><surname>Leakey</surname> <given-names>R.J.G.</given-names></string-name>, <string-name><surname>Lonne</surname> <given-names>O.J.</given-names></string-name>, <string-name><surname>Zajaczkowski</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Falk-Petersen</surname> <given-names>S.</given-names></string-name>, <string-name><surname>Kendall</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Wangberg</surname> <given-names>S.</given-names></string-name>, <string-name><surname>Bischof</surname> <given-names>K.</given-names></string-name>, <string-name><surname>Voronkov</surname> <given-names>A.Y.</given-names></string-name>, <string-name><surname>Kovaltchouk</surname> <given-names>N.A.</given-names></string-name>, <string-name><surname>Wiktor</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Poltermann</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Prisco</surname> <given-names>G.</given-names></string-name>, <string-name><surname>Papucci</surname> <given-names>C.</given-names></string-name>, <string-name><surname>Gerland</surname> <given-names>S.</given-names></string-name></person-group> <year>2002</year>. <article-title>The marine ecosystem of Kongsfjorden, Svalbard</article-title>. <source><italic>Polar Research</italic></source> <volume>21</volume>, <fpage>167</fpage>-<lpage>208</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Kjellman</surname> <given-names>F.R.</given-names></string-name></person-group> <year>1883</year>. <chapter-title><italic>The algae of the Arctic Sea.</italic></chapter-title> <publisher-loc>Stockholm</publisher-loc>: <publisher-name>Boktryckeriet</publisher-name>.</mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kruss</surname> <given-names>A.</given-names></string-name>, <string-name><surname>T&#x0119;gowski</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Wiktor</surname> <given-names>J.</given-names></string-name> &#x0026; <string-name><surname>Tatarek</surname> <given-names>A.</given-names></string-name></person-group> <year>2006</year>. <article-title>Acoustic estimation of macrophytes in the Hornsund fjord (the Svalbard Archipelago)</article-title>. <source><italic>Hydroacoustics</italic></source> <volume>9</volume>, <fpage>89</fpage>-<lpage>96</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Lee</surname> <given-names>R.K.S.</given-names></string-name></person-group> <year>1980</year>. <chapter-title><italic>A catalogue of the marine algae of the Canadian Arctic.</italic></chapter-title> <publisher-loc>Ottawa</publisher-loc>: <publisher-name>National Museum of Canada</publisher-name>.</mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Roleda</surname> <given-names>M.Y.</given-names></string-name>, <string-name><surname>Dethleff</surname> <given-names>D.</given-names></string-name> &#x0026; <string-name><surname>Wiencke</surname> <given-names>C.</given-names></string-name></person-group> <year>2008</year>. <article-title>Transient sediment load on blades of Arctic <italic>Saccharina latissima</italic> can mitigate UV radiation effect on photosynthesis</article-title>. <source><italic>Polar Biology</italic></source> <volume>31</volume>, <fpage>765</fpage>-<lpage>769</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ronowicz</surname> <given-names>M.</given-names></string-name>, <string-name><surname>W&#x0142;odarska-Kowalczuk</surname> <given-names>M.</given-names></string-name> &#x0026; <string-name><surname>Kukli&#x0144;ski</surname> <given-names>P.</given-names></string-name></person-group> <year>2011</year>. <article-title>Patterns of hydroid (Cnidaria, Hydrozoa) species richness and distribution in an Arctic glaciated fjord</article-title>. <source><italic>Polar Biology</italic></source> <volume>34</volume>, <fpage>1437</fpage>-<lpage>1445</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Smith</surname> <given-names>S.V.</given-names></string-name></person-group> <year>1981</year>. <article-title>Marine macrophytes as a global carbon sink</article-title>. <source><italic>Science</italic></source> <volume>211</volume>, <fpage>838</fpage>-<lpage>840</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Svendsen</surname> <given-names>P.</given-names></string-name></person-group> <year>1959</year>. <chapter-title><italic>The algal vegetation of Spitsbergen. A survey of the marine algal flora of the outer part of Isfjorden. Norsk Polarinst Skrifter 116</italic></chapter-title>. <publisher-loc>Oslo</publisher-loc>: <publisher-name>Norwegian Polar Institute</publisher-name>.</mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Svendsen</surname> <given-names>H.</given-names></string-name> &#x0026; <string-name><surname>Thompson</surname> <given-names>R.O.R.Y.</given-names></string-name></person-group> <year>1978</year>. <article-title>Wind-driven circulation in a fjord</article-title>. <source><italic>Hydrodynamics of Estuaries and Fjords</italic></source> <volume>23</volume>, <fpage>546</fpage>.</mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>W&#x0119;s&#x0142;awski</surname> <given-names>J.M.</given-names></string-name>, <string-name><surname>Kendall</surname> <given-names>M.A.</given-names></string-name>, <string-name><surname>W&#x0142;odarska-Kowalczuk</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Iken</surname> <given-names>K.</given-names></string-name>, <string-name><surname>K&#x0119;dra</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Legezynska</surname> <given-names>J.</given-names></string-name> &#x0026; <string-name><surname>Sejr</surname> <given-names>M.K.</given-names></string-name></person-group> <year>2011</year>. <article-title>Climate change effects on Arctic fjord and coastal macrobenthic diversity</article-title>. <source><italic>Marine Biodiversity</italic></source> <volume>41</volume>, <fpage>71</fpage>-<lpage>85</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>W&#x0119;s&#x0142;awski</surname> <given-names>J.M.</given-names></string-name>, <string-name><surname>Zaj&#x0105;czkowski</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Wiktor</surname> <given-names>J.</given-names></string-name> &#x0026; <string-name><surname>Szymelfening</surname> <given-names>M.</given-names></string-name></person-group> <year>1997</year>. <chapter-title>Intertidal zone of Svalbard</chapter-title>. 3. <publisher-name>Littoral of a Subarctic, oceanic island</publisher-name>: <publisher-loc>Bjornoya</publisher-loc>. <source><italic>Polar Biology</italic></source> <volume>18</volume>, <fpage>45</fpage>-<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wiktor</surname> <given-names>J.</given-names></string-name></person-group> <year>1999</year>. <article-title>Early spring microplankton development under fast ice covered fjords of Svalbard, Arctic</article-title>. <source><italic>Oceanologia</italic></source> <volume>41</volume>, <fpage>51</fpage>&#x2013;<lpage>72</lpage></mixed-citation></ref>
+<ref id="cit0026"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Wiktor</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Okolodkov</surname> <given-names>J.</given-names></string-name> &#x0026; <string-name><surname>Vinogradova</surname> <given-names>K.</given-names></string-name></person-group> <year>1995</year>. <chapter-title><italic>Atlas of the marine flora of southern Spitsbergen.</italic></chapter-title> <publisher-loc>Gdansk</publisher-loc>: <publisher-name>Institute of Oceanology, Polish Academy of Sciences</publisher-name>.</mixed-citation></ref>
+<ref id="cit0027"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wessels</surname> <given-names>H.</given-names></string-name>, <string-name><surname>Hagen</surname> <given-names>W.</given-names></string-name>, <string-name><surname>Molis</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Wiencke</surname> <given-names>C.</given-names></string-name> &#x0026; <string-name><surname>Karsten</surname> <given-names>U.</given-names></string-name></person-group> <year>2006</year>. <article-title>Intra- and interspecific differences in palatability of Arctic macroalgae from Kongsfjorden (Spitsbergen) for two benthic sympatric invertebrates</article-title>. <source><italic>Experimental Marine Biology and Ecology</italic></source> <volume>329</volume>, <fpage>20</fpage>-<lpage>33</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Wiencke</surname> <given-names>C.</given-names></string-name> &#x0026; <string-name><surname>Clayton</surname> <given-names>M.N.</given-names></string-name></person-group> <year>2002</year>. <chapter-title><italic>Antarctic seaweeds. Synopses of the Antarctic benthos</italic></chapter-title>. Vol. <volume>9</volume>. <publisher-loc>Ruggell, Lichtenstein</publisher-loc>: <publisher-name>A.R.G. Gantner Verlag</publisher-name>.</mixed-citation></ref>
+<ref id="cit0029"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wiencke</surname> <given-names>C.</given-names></string-name>, <string-name><surname>Clayton</surname> <given-names>M.N.</given-names></string-name>, <string-name><surname>G&#x00F3;mez</surname> <given-names>I.</given-names></string-name>, <string-name><surname>Iken</surname> <given-names>K.</given-names></string-name>, <string-name><surname>L&#x00FC;der</surname> <given-names>U.H.</given-names></string-name>, <string-name><surname>Amsler</surname> <given-names>C.D.</given-names></string-name>, <string-name><surname>Karsten</surname> <given-names>U.</given-names></string-name>, <string-name><surname>Hanelt</surname> <given-names>K.</given-names></string-name>, <string-name><surname>Bischof</surname> <given-names>K.</given-names></string-name> &#x0026; <string-name><surname>Dunton</surname>, <given-names>K.</given-names></string-name></person-group> <year>2006</year>. <article-title>Life strategy, ecophysiology and ecology of seaweeds in polar waters</article-title>. <source><italic>Reviews in Environmental Science and Biotechnology</italic></source> <volume>6</volume>, <fpage>95</fpage>-<lpage>126</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wiencke</surname> <given-names>C.</given-names></string-name>, <string-name><surname>V&#x00F6;gele</surname> <given-names>B.</given-names></string-name>, <string-name><surname>Kovaltchouk</surname> <given-names>N.A.</given-names></string-name> &#x0026; <string-name><surname>Hop</surname> <given-names>H.</given-names></string-name></person-group> <year>2004</year>. <article-title>Species composition and zonation of marine benthic macroalgae at Hansneset in Kongsfjorden, Svalbard</article-title>. <source><italic>Reports on Polar and Marine Research</italic></source> <volume>492</volume>, <fpage>55</fpage>-<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>W&#x0142;odarska-Kowalczuk</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Kuklinski</surname> <given-names>P.</given-names></string-name>, <string-name><surname>Ronowicz</surname> <given-names>M.</given-names></string-name>, <string-name><surname>Lege&#x017C;y&#x0144;ska</surname> <given-names>J.</given-names></string-name> &#x0026; <string-name><surname>Gromisz</surname> <given-names>S.</given-names></string-name></person-group> <year>2009</year>. <article-title>Assessing species richness of macrofauna associated with macroalgae in Arctic kelp forests (Hornsund, Svalbard)</article-title>. <source><italic>Polar Biology</italic></source> <volume>32</volume>, <fpage>897</fpage>-<lpage>905</lpage>.</mixed-citation></ref>
+<ref id="cit0032"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wulff</surname> <given-names>A.</given-names></string-name>, <string-name><surname>Iken</surname> <given-names>K.</given-names></string-name>, <string-name><surname>Quartino</surname> <given-names>M.L.</given-names></string-name>, <string-name><surname>Al-Handal</surname> <given-names>A.</given-names></string-name>, <string-name><surname>Wiencke</surname> <given-names>C.</given-names></string-name> &#x0026; <string-name><surname>Clayton</surname> <given-names>M.N.</given-names></string-name></person-group> <year>2009</year>. <article-title>Biodiversity, biogeography and zonation of marine benthic micro- and macroalgae in the Arctic and Antarctic</article-title>. <source><italic>Botanica Marina</italic></source> <volume>52</volume>, <fpage>491</fpage>-<lpage>507</lpage>.</mixed-citation></ref>
+<ref id="cit0033"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zaj&#x0105;czkowski</surname> <given-names>M.</given-names></string-name></person-group> <year>2002</year>. <article-title>On the use of sediment traps in sedimentation measurements in glaciated fjords</article-title>. <source><italic>Polish Polar Research</italic></source> <volume>23</volume>, <fpage>161</fpage>-<lpage>174</lpage>.</mixed-citation></ref>
+<ref id="cit0034"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zhang</surname> <given-names>T.</given-names></string-name>, <string-name><surname>Hehinbottom</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Barry</surname> <given-names>R.G.</given-names></string-name> &#x0026; <string-name><surname>Brown</surname> <given-names>J.</given-names></string-name></person-group> <year>2000</year>. <article-title>Further statistics on the distribution of permafrost and ground ice in the Northern Hemisphere</article-title>. <source><italic>Polar Geography</italic></source> <volume>24</volume>, <fpage>126</fpage>-<lpage>131</lpage>.</mixed-citation></ref>
+<ref id="cit0035"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Zinova</surname> <given-names>D.</given-names></string-name></person-group> <year>1953</year>. <chapter-title><italic>Opriedielitiel burych vodorosliej Siviernych moriej SSSR. (Atlas of Phaeophyta from north seas of Russia.)</italic></chapter-title> <publisher-loc>Leningrad</publisher-loc>: <publisher-name>Academy of Sciences of the USSR</publisher-name>.</mixed-citation></ref>
+<ref id="cit0036"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Zinova</surname> <given-names>D.</given-names></string-name></person-group> <year>1955</year>. <chapter-title><italic>Opriedielitiel krasnych vodorosliej, Sieviernych moriej SSSR. (Atlas of Rhodophyta from north seas of Russia.)</italic></chapter-title> <publisher-loc>Leningrad</publisher-loc>: <publisher-name>Academy of Sciences of the USSR</publisher-name>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

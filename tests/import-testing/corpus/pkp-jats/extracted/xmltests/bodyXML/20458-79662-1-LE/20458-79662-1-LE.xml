@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20458-79662-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Occupational accidents in Russia and the Russian Arctic</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Dudarev</surname>
+<given-names initials="A.A.">Alexey A.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Karnachev</surname>
+<given-names initials="I.P.">Igor P.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Odland</surname>
+<given-names initials="O.J.">Jon Oyvind</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001"><italic>1 - Northwest Public Health Research Center, St. Petersburg, Russia;</italic></aff>
+<aff id="aff0002"><italic>2 &#x2013; Kola Research Laboratory for Occupational Health, Kirovsk City, Murmansk Oblast, Russia;</italic></aff>
+<aff id="aff0003"><italic>3 - AMAP secretariat, University of Troms&#x00F8;, Norway</italic></aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding Author: Alexey A. Dudarev, Ph.D., Dr.Med.Sc. Head, Hygiene Department Northwest Public Health Research Center, 4, 2-Sovetskaya st., 191036, St-Petersburg, Russia Ph.: &#x002B;7(812) 717-0154; fax: &#x002B;7(812) 717-02-64; e-mail: <email>alexey.d@inbox.ru</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background</bold>. According to official statistics, the rate of occupational accidents (OAs) in Russia decreased about 5-fold and fatal injuries two-fold from 1975 to 2010, but working conditions during this period had the opposite trend, for example the number of people who work in unfavorable and hazardous conditions (particularly since 1991) has increased significantly.</p>
+<p><bold>Methods</bold>. This review summarizes the results of a search of the relevant peer-reviewed literature published in Russia and official statistics on OAs and occupational safety in Russia and the Russian Arctic in 1980-2010.</p>
+<p><bold>Results</bold>. Occupational safety system in Russia has&#x00A0;severely&#x00A0;deteriorated&#x00A0;in the last two decades, when legislators tend to promote the interests of industry and business, resulting in the neglect of occupational safety and violation of workers rights. The majority of workers are employed in conditions that do not meet safety and hygienic rules. More than 60&#x0025; of occupational accidents can be attributed to management practices - violation of safety regulations, poor organization of work, deficiency of certified occupational safety specialists, and inadequate personnel training. Research aimed at improving occupational safety and health is underfunded. There is evidence of widespread undereporting of occupational accidents, including fatal accidents. Three federal agencies are responsible for OAs recording; their data differ from each other as they use different methodologies. The rate of fatal OAs in Russia was 3-6 times higher than in Scandinavian countries and about twice higher compared to USA and Canada in 2001. In some Russian Arctic regions OAs levels are much higher.</p>
+<p><bold>Conclusions</bold>. Urgent improvement of occupational health and safety across Russia, especially in the Arctic regions, is needed.</p>
+<sec id="s0001">
+<title>Conflict of Interest and Funding</title>
+<p>The authors stated no conflict of interests. Funding for this study was provided by the Arctic Monitoring and Assessment Program (AMAP).</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>occupational accidents</kwd>
+<kwd>injuries</kwd>
+<kwd>fatal accidents</kwd>
+<kwd>occupational safety</kwd>
+<kwd>labor conditions</kwd>
+<kwd>Russian Arctic</kwd>
+</kwd-group>
+<counts>
+<fig-count count="2"/>
+<table-count count="2"/>
+<ref-count count="20"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0002">
+<title>Introduction</title>
+<p>In tsarist Russia regular reviews of occupational accidents (OAs) and assessment&#x00A0;of industrial hazards began after the introduction of the <italic>Notice of&#x00A0;Occupational Accidents</italic> in 1903 and the <italic>Law on Workers Insurance</italic> in 1912. According to this law the health insurance funds of factories and plants came under the supervision of All-Russian Insurance Board, Provincial Insurance Public Office, Police Department of Public Security and Factory Inspection, which strengthened considerably the regulation of relationships between factory owners and workers. In 1910 the 11th Pirogov&#x2019;s Congress in St-Petersburg introduced a special card for the uniform recording of injuries in Russia and put in place the collection of injuries statistics. The aim of the card was to record data on occupational accidents at factories, mines and railways.</p>
+<p>When the Bolsheviks came to power the People&#x0027;s Commissariat introduced in 1921 the obligatory&#x00A0;investigation of all occupational accidents&#x00A0;by technical&#x00A0;and&#x00A0;sanitary inspectors at enterprises. Since 1922 all&#x00A0;enterprises were&#x00A0;required to register all occupational accidents and to send&#x00A0;a notice&#x00A0;(in a prescribed form)&#x00A0;to the local&#x00A0;labour inspection. That was the beginning of collection and&#x00A0;processing of statistical data on occupational accidents in Russia. In 1925 the &#x201C;list of&#x00A0;especially&#x00A0;hazardous&#x00A0;works prohibited for women&#x201D; was adopted, followed by the standard scheme and procedure of registration, reporting and investigation of occupational accidents in 1927. The introduction of&#x00A0;occupational insurance which followed the appearance of trade unions and insurance companies, made a significant&#x00A0;contribution&#x00A0;to the development of the methods of&#x00A0;risk identification and&#x00A0;analysis, and the prevention&#x00A0;of occupational accidents&#x00A0;and illnesses. In 1927 a nationwide network of occupational safety departments at enterprises was established with a complete staff of specialized&#x00A0;engineers and hygienists.</p>
+</sec>
+<sec id="s0003">
+<title>Occupational safety in Russia today</title>
+<p>Nowadays Russian laws and regulations exist to address occupational safety, but unfortunately they are more a declaration of intent and are routinely ignored by employers. Occupational accidents investigation is carried out in accordance with <italic>Regulations of investigation and registration of occupational accidents</italic>, approved by the Russian Government in 1999, the 2002 resolution of the Ministry of Labour on <italic>Approval of documents required for investigation and registration of occupational accidents</italic> and regulations on <italic>Details of the occupational accidents investigation in specific industries and institutions</italic>. Formally the law protects the employees. The employer is held responsible for the occupational accident. The injured person must be paid temporary disability benefits comparable to the average wage from the company&#x2019;s funds. In case of permanent disability resulting from injury or other damage to health, the person must be awarded a life pension. Moreover the compensation of material damage to the injured person for the disability must be equal to the difference between the average monthly wages lost and disability pension. In practice the law does not work well and the employees are often unprotected.</p>
+<p>The occupational safety system in Russia has&#x00A0;severely&#x00A0;deteriorated&#x00A0;in the last two decades. The mortality rate of working-age people from &#x201C;external&#x201D; causes (accidents, poisonings and injuries) now corresponds to the rate in Russia a century ago, and is much higher than in other developed countries.</p>
+<p>High rate of occupational accidents is caused first of all by poor working conditions. Official data of the Federal State Statistics Service (Rosstat) clearly shows that the highest proportion of workers employed in conditions that do not meet safety and hygienic standards can be found in Arctic, Siberian and Far East regions, namely Murmansk region, Komi Republic, Kemerovo region, Chukotka, Kamchatka, and Koryakia.</p>
+<p>According to the Rosstat every year more than 60&#x0025; of the occupational accidents are related to poor management &#x2013; failure to meet safety standards, poor organization of work, deficiency of occupational safety certified specialists, lack of personnel training and periodic medical examinations of workers, and non-compliance with labour regulations, etc. The number of fatal occupational accidents has significantly increased during last years. During the 1991-2009 period, the average rate of fatalities in the Russian coal-mining industry was 54&#x00B1;12 per 100 million tonnes of coal; it is 15 times higher than in USA (3.46&#x00B1;0.55). The increasing of frequency and scale of coal mining accidents (e.g. the Raspadskaya mine accident in 2010 which killed about 100 miners) against a background of decreasing productivity is the direct result of neglecting safety rules by employers (<xref ref-type="bibr" rid="cit0001">1</xref>).</p>
+<p>The Ministry of Labour which existed in the former USSR and present Russian Federation was abolished by President Putin in 2004 and its functions transferred to the Ministry of Health and Social Development. After the transfer, occupational safety in Russia suffered severe decline. The official position was that there were no reasons for concern, as the rate of occupational accidents are decreasing. Governmental policy appears to be aimed not at solving problems faced by workers but at changing laws to favour business and industry, which results in the neglect of occupational safety and violation of workers rights (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>In Russia at the federal level there is no single organization responsible for labour protection and the development of state policies on the management of worker safety. There is no funding for research studies aimed at increasing occupational safety and health (<xref ref-type="bibr" rid="cit0003">3</xref>,<xref ref-type="bibr" rid="cit0004">4</xref>). The availability of powerless and low-paid migrants and illegal immigrants easily solves the problem of labour protection in many enterprises and there is little incentive to improve conditions (<xref ref-type="bibr" rid="cit0005">5</xref>). The amount of money spent, not the beneficial health outcomes, is the sole criterion of activity, and funds earmarked for labour protection often ends up in the coffers of some privileged groups (<xref ref-type="bibr" rid="cit0006">6</xref>).</p>
+<p>The training program for occupational health inspectors is rudimentary: for example, 0.5-2 hours suffice for the studying of the principles of injury prevention, and a similar duration for studying the investigation and reporting of OAs; and less than 1 hour on protection of ventilation, lighting, noise and vibration. Modern methods in the analysis of accidents are not taught at all. There is no quality control of such program rather than the lists of enrolled &#x201C;listeners&#x201D;. The number of training centres grows every year, and the number of &#x0022;trained&#x0022; inspectors is estimated to be in the millions. Again, some privileged groups benefit from such activities (<xref ref-type="bibr" rid="cit0005">5</xref>,<xref ref-type="bibr" rid="cit0006">6</xref>).</p>
+</sec>
+<sec id="s0004">
+<title>Official statistics on occupational accidents, 1980-2010</title>
+<p>Official statistical data on occupational accidents (OA) in the former USSR and Russia during the 1980-2010 period were obtained from the Russian Statistical Yearbooks (<xref ref-type="bibr" rid="cit0007">7</xref>-<xref ref-type="bibr" rid="cit0009">9</xref>). Data for 7 northern and far eastern regions (mainly during the 2000-2008 period) were from the regional Statistical Yearbooks of Arkhangelsk oblast, Murmansk oblast, Karelia republic, Komi republic, Chukotka autonomous okrug, Kamchatka oblast, and Magadan oblast (<xref ref-type="bibr" rid="cit0010">10</xref>-<xref ref-type="bibr" rid="cit0016">16</xref>).</p>
+<p>Data on occupational accidents in different industrial sectors in Russia are given in <xref ref-type="table" rid="t0001">Table 1</xref>. According to Rosstat the highest occupational accidents rates are observed in manufacturing, agriculture, hunting, and forestry. Between 1975 and 2010 the rate of occupational accidents in Russia decreased about 5-fold and fatal injuries halved. Yet, working conditions during this period had the opposite trend: number of people who work in unfavorable and hazardous conditions (particularly since 1991) has increased significantly.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Number of occupational accidents in different industries, 2004-2010, Russia [Layout: change (,) to (.) and right adjust numbers]</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Types of industry</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Total</td>
+<td align="left">Agriculture, hunting, forestry</td>
+<td align="left">Mining</td>
+<td align="left">Manufacturing</td>
+<td align="left">Production and distribution of electric energy, gas and water</td>
+<td align="left">Construction</td>
+<td align="left">Transport and communication</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left" colspan="2"><bold>Thousands people</bold></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left" colspan="8">Total number of accidents</td>
+</tr>
+<tr>
+<td align="char" char=".">2004</td>
+<td align="char" char=".">87,8</td>
+<td align="char" char=".">19,9</td>
+<td align="char" char=".">5,5</td>
+<td align="char" char=".">32,3</td>
+<td align="char" char=".">3,3</td>
+<td align="char" char=".">7,1</td>
+<td align="char" char=".">8,5</td>
+</tr>
+<tr>
+<td align="char" char=".">2005</td>
+<td align="char" char=".">77,7</td>
+<td align="char" char=".">15,9</td>
+<td align="char" char=".">4,9</td>
+<td align="char" char=".">28,9</td>
+<td align="char" char=".">3,1</td>
+<td align="char" char=".">7,2</td>
+<td align="char" char=".">7,9</td>
+</tr>
+<tr>
+<td align="char" char=".">2006</td>
+<td align="char" char=".">70,7</td>
+<td align="char" char=".">12,9</td>
+<td align="char" char=".">4,2</td>
+<td align="char" char=".">27,1</td>
+<td align="char" char=".">3,0</td>
+<td align="char" char=".">6,6</td>
+<td align="char" char=".">7,4</td>
+</tr>
+<tr>
+<td align="char" char=".">2007</td>
+<td align="char" char=".">66,1</td>
+<td align="char" char=".">10,6</td>
+<td align="char" char=".">3,9</td>
+<td align="char" char=".">26,6</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">6,6</td>
+<td align="char" char=".">7,2</td>
+</tr>
+<tr>
+<td align="char" char=".">2008</td>
+<td align="char" char=".">58,3</td>
+<td align="char" char=".">7,9</td>
+<td align="char" char=".">3,3</td>
+<td align="char" char=".">23,8</td>
+<td align="char" char=".">2,4</td>
+<td align="char" char=".">6,3</td>
+<td align="char" char=".">6,6</td>
+</tr>
+<tr>
+<td align="char" char=".">2009</td>
+<td align="char" char=".">46,1</td>
+<td align="char" char=".">6,7</td>
+<td align="char" char=".">2,7</td>
+<td align="char" char=".">17,0</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">4,9</td>
+<td align="char" char=".">5,6</td>
+</tr>
+<tr>
+<td align="char" char=".">2010</td>
+<td align="char" char=".">47,7</td>
+<td align="char" char=".">6,1</td>
+<td align="char" char=".">2,8</td>
+<td align="char" char=".">18,7</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">4,6</td>
+<td align="char" char=".">5,9</td>
+</tr>
+<tr>
+<td align="left" colspan="8">Number of fatal accidents</td>
+</tr>
+<tr>
+<td align="char" char=".">2004</td>
+<td align="char" char=".">3,3</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,4</td>
+</tr>
+<tr>
+<td align="char" char=".">2005</td>
+<td align="char" char=".">3,1</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,8</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,4</td>
+</tr>
+<tr>
+<td align="char" char=".">2006</td>
+<td align="char" char=".">2,9</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,4</td>
+</tr>
+<tr>
+<td align="char" char=".">2007</td>
+<td align="char" char=".">3,0</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,7</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0,4</td>
+</tr>
+<tr>
+<td align="char" char=".">2008</td>
+<td align="char" char=".">2,6</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,6</td>
+<td align="char" char=".">0,3</td>
+</tr>
+<tr>
+<td align="char" char=".">2009</td>
+<td align="char" char=".">2,0</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,3</td>
+</tr>
+<tr>
+<td align="char" char=".">2010</td>
+<td align="char" char=".">2,0</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,3</td>
+<td align="char" char=".">0,5</td>
+<td align="char" char=".">0,2</td>
+<td align="char" char=".">0,4</td>
+<td align="char" char=".">0,3</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left" colspan="2"><bold>Per 1000 workers</bold></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left" colspan="8">Total number of accidents</td>
+</tr>
+<tr>
+<td align="char" char=".">2004</td>
+<td align="char" char=".">3,4</td>
+<td align="char" char=".">5,8</td>
+<td align="char" char=".">5,1</td>
+<td align="char" char=".">3,9</td>
+<td align="char" char=".">1,9</td>
+<td align="char" char=".">4,4</td>
+<td align="char" char=".">2,4</td>
+</tr>
+<tr>
+<td align="char" char=".">2005</td>
+<td align="char" char=".">3,1</td>
+<td align="char" char=".">5,3</td>
+<td align="char" char=".">4,7</td>
+<td align="char" char=".">3,6</td>
+<td align="char" char=".">1,7</td>
+<td align="char" char=".">4,4</td>
+<td align="char" char=".">2,2</td>
+</tr>
+<tr>
+<td align="char" char=".">2006</td>
+<td align="char" char=".">2,9</td>
+<td align="char" char=".">4,9</td>
+<td align="char" char=".">4,0</td>
+<td align="char" char=".">3,5</td>
+<td align="char" char=".">1,7</td>
+<td align="char" char=".">4,1</td>
+<td align="char" char=".">2,0</td>
+</tr>
+<tr>
+<td align="char" char=".">2007</td>
+<td align="char" char=".">2,7</td>
+<td align="char" char=".">4,5</td>
+<td align="char" char=".">3,7</td>
+<td align="char" char=".">3,4</td>
+<td align="char" char=".">1,4</td>
+<td align="char" char=".">3,8</td>
+<td align="char" char=".">2,0</td>
+</tr>
+<tr>
+<td align="char" char=".">2008</td>
+<td align="char" char=".">2,5</td>
+<td align="char" char=".">3,9</td>
+<td align="char" char=".">3,3</td>
+<td align="char" char=".">3,2</td>
+<td align="char" char=".">1,3</td>
+<td align="char" char=".">3,6</td>
+<td align="char" char=".">1,9</td>
+</tr>
+<tr>
+<td align="char" char=".">2009</td>
+<td align="char" char=".">2,1</td>
+<td align="char" char=".">3,6</td>
+<td align="char" char=".">2,8</td>
+<td align="char" char=".">2,5</td>
+<td align="char" char=".">1,2</td>
+<td align="char" char=".">3,1</td>
+<td align="char" char=".">1,7</td>
+</tr>
+<tr>
+<td align="char" char=".">2010</td>
+<td align="char" char=".">2,2</td>
+<td align="char" char=".">3,6</td>
+<td align="char" char=".">3,0</td>
+<td align="char" char=".">2,9</td>
+<td align="char" char=".">1,3</td>
+<td align="char" char=".">3,0</td>
+<td align="char" char=".">1,8</td>
+</tr>
+<tr>
+<td align="left" colspan="8">Number of fatal accidents</td>
+</tr>
+<tr>
+<td align="char" char=".">2004</td>
+<td align="char" char=".">0,129</td>
+<td align="char" char=".">0,213</td>
+<td align="char" char=".">0,318</td>
+<td align="char" char=".">0,092</td>
+<td align="char" char=".">0,107</td>
+<td align="char" char=".">0,333</td>
+<td align="char" char=".">0,114</td>
+</tr>
+<tr>
+<td align="char" char=".">2005</td>
+<td align="char" char=".">0,124</td>
+<td align="char" char=".">0,198</td>
+<td align="char" char=".">0,279</td>
+<td align="char" char=".">0,096</td>
+<td align="char" char=".">0,107</td>
+<td align="char" char=".">0,312</td>
+<td align="char" char=".">0,112</td>
+</tr>
+<tr>
+<td align="char" char=".">2006</td>
+<td align="char" char=".">0,119</td>
+<td align="char" char=".">0,206</td>
+<td align="char" char=".">0,271</td>
+<td align="char" char=".">0,087</td>
+<td align="char" char=".">0,096</td>
+<td align="char" char=".">0,332</td>
+<td align="char" char=".">0,099</td>
+</tr>
+<tr>
+<td align="char" char=".">2007</td>
+<td align="char" char=".">0,124</td>
+<td align="char" char=".">0,215</td>
+<td align="char" char=".">0,389</td>
+<td align="char" char=".">0,085</td>
+<td align="char" char=".">0,116</td>
+<td align="char" char=".">0,346</td>
+<td align="char" char=".">0,099</td>
+</tr>
+<tr>
+<td align="char" char=".">2008</td>
+<td align="char" char=".">0,109</td>
+<td align="char" char=".">0,184</td>
+<td align="char" char=".">0,213</td>
+<td align="char" char=".">0,080</td>
+<td align="char" char=".">0,100</td>
+<td align="char" char=".">0,327</td>
+<td align="char" char=".">0,099</td>
+</tr>
+<tr>
+<td align="char" char=".">2009</td>
+<td align="char" char=".">0,090</td>
+<td align="char" char=".">0,173</td>
+<td align="char" char=".">0,191</td>
+<td align="char" char=".">0,065</td>
+<td align="char" char=".">0,086</td>
+<td align="char" char=".">0,284</td>
+<td align="char" char=".">0,076</td>
+</tr>
+<tr>
+<td align="char" char=".">2010</td>
+<td align="char" char=".">0,094</td>
+<td align="char" char=".">0,172</td>
+<td align="char" char=".">0,274</td>
+<td align="char" char=".">0,072</td>
+<td align="char" char=".">0,089</td>
+<td align="char" char=".">0,234</td>
+<td align="char" char=".">0,086</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p><xref ref-type="fig" rid="f0001">Fig.1</xref> shows the rate of occupational accidents in Arctic regions compared to Russia. They all show the decreasing trend. The rates for Murmansk, Magadan, Chukotka and Kamchatka are very similar to the Russian one, whereas Arkhangelsk, Karelia and Komi (and also the western European regions of Russia) have higher rates, and a more steep decline.</p>
+<fig id="f0001">
+<label>Fig.1.</label>
+<caption><title>Occupational accidents in Russian Arctic regions compared to Russia (1980-2009), per 1000 workers</title></caption>
+<graphic xlink:href="20458-79662-1-LE_F0001.jpg"/>
+</fig>
+<p>In terms of fatal occupational accidents, the Russian rate during the 30 years was within the range of 10-20 cases/100,000 workers. Due to the smaller number of cases, the rates for the Arctic regions fluctuate more widely, especially in Magadan, Chukotka and Kamchatka. Karelia and Komi demonstrate similar trends with a tendency to decrease (<xref ref-type="fig" rid="f0002">Fig.2</xref>).</p>
+<fig id="f0002">
+<label>Fig.2.</label>
+<caption><title>Fatal occupational accidents in Russian Arctic regions compared to Russia (1980-2009), per 100,000 workers</title></caption>
+<graphic xlink:href="20458-79662-1-LE_F0002.jpg"/>
+</fig>
+</sec>
+<sec id="s0005">
+<title>Comparison with circumpolar countries</title>
+<p>Comparison of indicators of occupational injuries in Russian Federation with other countries is difficult due to the different approaches to collecting. Many observers are of the opinion that the OA rates in Russia should be much higher than published official statistics. The International Labor Organization (ILO) subscribes to this point of view also, based on comparison of OA data of a number of European countries. With some 64 million workers in the Russian economy (in 2003) the number of accidents appears lower than in Germany or Great Britain with half the number of employed. Internationally, one in 500-2,000 cases of occupational accidents (resulting in disability lasting more than three days) are fatal. In Germany and Finland the ratio is about 1:1000 &#x2013; 1:1200. If these ratios were applied to Russia, one would expect at least 3.5 to 5 million nonfatal cases. Yet, according to Rosstat the total number of OAs in 2003 was 107,000, and in 2004, less than 100,000. It is possible that the true number of OAs are some 30-50 times higher than reported (<xref ref-type="bibr" rid="cit0004">4</xref>).</p>
+<p>Even taking under-reporting into consideration, the rate of fatal OAs in Russia is still higher than the Scandinavian countries, Canada and the United States (<xref ref-type="table" rid="t0002">Table 2</xref>), according to an international comparative study providing global estimates on OAs (<xref ref-type="bibr" rid="cit0017">17</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Occupational fatal accidents for insured/covered people in circumpolar countries in 2001, per 100,000 employed</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"></td>
+<td align="left">Rate of occupational fatal accidents</td>
+</tr>
+<tr>
+<td align="left">Finland</td>
+<td align="char" char=".">2.9</td>
+</tr>
+<tr>
+<td align="left">Sweden</td>
+<td align="char" char=".">1.9</td>
+</tr>
+<tr>
+<td align="left">Norway</td>
+<td align="char" char=".">3.2</td>
+</tr>
+<tr>
+<td align="left">Denmark</td>
+<td align="char" char=".">3.4</td>
+</tr>
+<tr>
+<td align="left">Iceland</td>
+<td align="char" char=".">1.7</td>
+</tr>
+<tr>
+<td align="left">Canada</td>
+<td align="char" char=".">6.4</td>
+</tr>
+<tr>
+<td align="left">USA</td>
+<td align="char" char=".">5.2</td>
+</tr>
+<tr>
+<td align="left">Russia</td>
+<td align="char" char=".">11.0</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0006">
+<title>System of registration and reporting of occupational accidents in Russia</title>
+<p>In Russia some officials have the tendency to consider information on labour conditions as state and commercial secret, without any basis in law. The Federal State Statistics Service&#x2019;s occupational accident reporting form emphasizes the confidential nature of the information it contains. There is also a requirement to define the degree of liability of the insured person in percentage terms, as though the victims want to be injured. There is much in the practice of the investigation, processing, recording and classification of occupational accidents in Russia that are open to criticism.</p>
+<p>During the Soviet period the total number of OAs in the former RSFSR was about 600-800 thousand per year during the 1970s and 1980s. In the 1990s, with the &#x0022;democratization&#x0022;, liberalization and market capitalization of the economy, the number of OAs dramatically fell, reaching about 100 thousand in 2003-2004. Part of this decrease was due to a drop in production by about 40&#x0025; in the country during that period but the main reason for such dramatic &#x0022;decline&#x0022; of OAs was direct concealment. Large-scale concealment of occupational accidents is an open secret but appropriate steps are not taken. Methods of OAs concealment include &#x0022;custom-made&#x0022; reports of forensic medical expert, for example, death from electrocution or heat stress misattributed to a heart attack. Coercing the family of the victim into agreeing not to perform an official investigation, destruction of material evidence, bribery and blackmail of eyewitnesses, concealment of true information on working conditions (state of buildings, constructions, equipment, and means of protection) are also common (<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0005">5</xref>).</p>
+<p>According to the current legislation, investigation of OAs is carried out by the commission formed by the employer, who are clearly in a conflict of interest position. Labour inspectors are obliged to investigate only &#x201C;cases with serious consequences&#x201D;, usually no more than 20 &#x0025; of OAs. With about one labour inspector per 1,000 employers in the Russian Federation in 2006, most employers would not be inspected more often than once in 10 years. The productivity and quality of the inspectors is low (<xref ref-type="bibr" rid="cit0002">2</xref>). In Russia there is no practical means to ensure compliance with labour legislations by employers. Under such circumstances, it is difficult to have confidence in official statistics on OAs, including fatal ones (<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0018">18</xref>).</p>
+<p>In Russian Federation three state organizations are responsible for the recording and analysis of occupational accidents: Federal Inspection of Labour (Rostrud), Federal State Statistics Service (Rosstat) and Federal Social Insurance Fund (FSS). OAs statistical data reported by these federal organizations differ from each other, because they use different methodologies. Rostrud deals with all OAs, Rosstat keeps records of OAs in a limited number of economic sectors using sample surveys, covering about 25-30&#x0025; of the workforce, and FSS takes into account only OAs that have been officially recognized as insurable events. Given these different data sources for OA, which is more accurate, and on which should management decisions regarding occupational safety be based? Rostrud data is considered more reliable because of three reasons: (<xref ref-type="bibr" rid="cit0001">1</xref>) experts in this department record the maximum number of OAs in the industrial sector; (<xref ref-type="bibr" rid="cit0002">2</xref>) labour inspectors have no reasons (for the department&#x2019;s benefit) to understate deliberately the OAs statistics; (<xref ref-type="bibr" rid="cit0003">3</xref>) the department monitors and supervises directly the OA investigation. Labour inspectors annually reveal about 3000 concealed OAs, of which approximately 250-300 are fatal (<xref ref-type="bibr" rid="cit0018">18</xref>).</p>
+<p>Other Federal agencies contribute their own particular &#x0022;adjustment&#x0022; to OA (including fatal) statistics. The Russian State Fire Control Service investigates fire accidents independently. A fire in a workplace may or may not be deemed an occupational accident, and some deaths from fires are not reported as fatal OAs. The Russian State Traffic Safety Inspectorate investigating traffic accidents does not differentiate occupational and non-occupational accidents. The Ministry of Health Care and Social Development does not include fatal outcomes of occupational diseases in its official statistics, even though the health care system generally reports fatal outcomes from common diseases (<xref ref-type="bibr" rid="cit0004">4</xref>).</p>
+<p>As an example of such statistical inconsistency we can look at official OAs data in Murmansk oblast in 2008. According to the Murmansk Oblast Ministry of Social Development the total number of occupational injured persons was 125, including 30 deaths and 44 seriously injured (<xref ref-type="bibr" rid="cit0019">19</xref>). According to the Murmansk Oblast Statistical Yearbook (<xref ref-type="bibr" rid="cit0016">16</xref>) the total number of injured persons at work was 495, including 25 deaths.</p>
+<p>Results of workplace certification in Murmansk oblast in 2009 (with 17,000 workers, among them 10,500 women) revealed that only 32&#x0025; of workplaces could be considered &#x201C;optimal and acceptable&#x201D; labour conditions, and 68 &#x0025; of workplaces as hazardous and harmful (<xref ref-type="bibr" rid="cit0020">20</xref>).</p>
+</sec>
+<sec id="s0007">
+<title>Conclusions</title>
+<p>To determine the precise number of occupational injuries and deaths it is necessary to establish an efficient mechanism of inter-agency interaction and collaboration, standardization of primary data recording and reporting protocols, and implementation of a verification procedure. Health care institutions, through the Ministry of Public Health, must notify the Federal Inspection of Labour and other relevant agencies about all cases. Regional and National OAs registers are much needed. As we have stated repeatedly in our companion papers, radical improvement of occupational safety in Russia is urgently needed.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Grazhdankin</surname> <given-names>A.I.</given-names></string-name>, <string-name><surname>Pecherkin</surname> <given-names>A.S.</given-names></string-name>, <string-name><surname>Iofis</surname> <given-names>M.A.</given-names></string-name></person-group> <article-title>[Industrial safety in Russian and world coal mining]</article-title>. <source>Occupational safety in industry</source>. <year>2010</year>;(<volume>9</volume>):<fpage>36</fpage>-<lpage>43</lpage>. <comment>[Article in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Volkov</surname> <given-names>Yu.I.</given-names></string-name></person-group> <article-title>[&#x201C;Non-transparent&#x201D; traumatism]</article-title>. <source>Occupational safety and social insurance</source>. <year>2006</year>;(<volume>6</volume>):<fpage>3</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rusak</surname> <given-names>O.N.</given-names></string-name></person-group> <article-title>[Pure Russian amusement]</article-title>. <source>Occupational safety and social insurance</source>. <year>2007</year>;(<volume>7</volume>):<fpage>33</fpage>-<lpage>34</lpage>. <comment>[Article in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kuznetsov</surname> <given-names>G.</given-names></string-name></person-group> <article-title>[The real state of affair with industrial injuries and official statistics]</article-title>. <source>Occupational safety and social insurance</source>. <year>2005</year>;(<volume>10</volume>):<fpage>43</fpage>-<lpage>47</lpage>. <comment>[Article in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rusak</surname> <given-names>O.N.</given-names></string-name></person-group> <article-title>[Human blood &#x2013; not water]</article-title>. <source>Occupational safety and social insurance</source>. <year>2006</year>;(<volume>1</volume>):<fpage>37</fpage>-<lpage>40</lpage>. <comment>[Article in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rusak</surname> <given-names>O.N.</given-names></string-name></person-group> <article-title>[Occupational safety as a &#x0022;black box&#x0022;]</article-title>. <source>Occupational safety and social insurance</source>. <year>2007</year>;(<volume>10</volume>):<fpage>28</fpage> -<lpage>32</lpage>. <comment>[Article in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="book"><collab>Russian statistical yearbook</collab>. <chapter-title>2001: Statistical collection / Rosstat</chapter-title>. &#x2013; <publisher-loc>Moscow</publisher-loc>, <year>2001</year>. &#x2013; <fpage>679</fpage> p. <comment>[in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="book"><collab>Russian statistical yearbook</collab>. <chapter-title>2005: Statistical collection / Rosstat.</chapter-title> &#x2013; <publisher-loc>Moscow</publisher-loc>, <year>2005</year>. &#x2013; <fpage>819</fpage> p. <comment>[in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="book"><collab>Russian statistical yearbook</collab>. <chapter-title>2011: Statistical collection / Rosstat</chapter-title>. &#x2013; <publisher-loc>Moscow</publisher-loc>, <year>2011</year>. &#x2013; <fpage>783</fpage> p. <comment>[in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="book"><collab>Statistical yearbook of Arkhangelsk oblast</collab>. <chapter-title>2009: Statistical collection / Arkhangelskstat</chapter-title>.- <publisher-loc>Arkhangelsk</publisher-loc>, <year>2009</year>. &#x2013; <fpage>171</fpage> p. <comment>[in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="book"><collab>Statistical yearbook of Chukotka autonomous okrug</collab>. <chapter-title>2008: Statistical collection / Chukotkastat</chapter-title>. &#x2013; <publisher-loc>Anadyr</publisher-loc>, <year>2009</year>. &#x2013; <fpage>234</fpage> p. <comment>[in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="book"><collab>Statistical yearbook of Kamchatka oblast</collab>. <chapter-title>2008: Statistical collection / Kamchatkastat</chapter-title>. &#x2013; <publisher-loc>Petropavlovsk-Kamchatsky</publisher-loc>, <year>2009</year>. &#x2013; <fpage>421</fpage> p. <comment>[in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="book"><collab>Statistical yearbook of Karelia republic</collab>. <chapter-title>2009: Statistical collection / Kareliastat</chapter-title>. &#x2013; <publisher-loc>Petrozavodsk</publisher-loc>, <year>2009</year>. &#x2013; <fpage>335</fpage> p. <comment>[in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="book"><collab>Statistical yearbook of Komi republic</collab>. <chapter-title>2010: Statistical collection / Komistat</chapter-title>. &#x2013; <publisher-loc>Syktyvkar</publisher-loc>, <year>2010</year>. &#x2013; <fpage>502</fpage> p. <comment>[in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="book"><collab>Statistical yearbook of Magadan oblast</collab>. <chapter-title>2009: Statistical collection / Magadanstat</chapter-title>. &#x2013; <publisher-loc>Magadan</publisher-loc>, <year>2009</year>. &#x2013; <fpage>285</fpage> p. <comment>[in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="book"><collab>Statistical yearbook of Murmansk oblast</collab>. <chapter-title>2008: Statistical collection / Murmanskstat</chapter-title>. &#x2013; <publisher-loc>Murmansk</publisher-loc>, <year>2009</year>. &#x2013; <fpage>247</fpage> p. <comment>[in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hamalainen</surname> <given-names>P.</given-names></string-name>, <string-name><surname>Takala</surname> <given-names>J.</given-names></string-name>, <string-name><surname>Saarela</surname> <given-names>K.L.</given-names></string-name></person-group> <article-title>Global estimates of occupational accidents</article-title>. <source>Safety Science</source> <volume>44</volume> (<issue>2006</issue>) <fpage>137</fpage>&#x2013;<lpage>156</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zbyshko</surname> <given-names>B.G.</given-names></string-name></person-group> <article-title>[It&#x0027;s time to ring the bell]</article-title>. <source>Occupational safety and social insurance</source>. <year>2007</year>;(<volume>5</volume>):<fpage>3</fpage>-<lpage>7</lpage>. <comment>[Article in Russian]</comment>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="book"><collab>The state of labor conditions and occupational safety in Murmansk oblast</collab>. <chapter-title>Regional review</chapter-title>. <source>Ministry of social development of Murmansk oblast</source>. <publisher-name>Government of Murmansk oblast</publisher-name>. <publisher-loc>Murmansk</publisher-loc>, <year>2009</year>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="book"><collab>State Report &#x201C;About sanitary-epidemiological situation in Murmansk oblast in 2009&#x201D;</collab>. <chapter-title>Administration of sanitary-epidemiological surveillance (Rospotrebnadzor) of Murmansk oblast</chapter-title>. <publisher-loc>Murmansk</publisher-loc>, <year>2010</year>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

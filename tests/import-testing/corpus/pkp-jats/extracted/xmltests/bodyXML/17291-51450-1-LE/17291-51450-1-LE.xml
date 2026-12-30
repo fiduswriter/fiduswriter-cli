@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">17291-51450-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Investigating higher education graduates&#x0027; entrepreneurship in Greece</article-title>
+</title-group>
+<contrib-group><contrib contrib-type="author">
+<name>
+<surname>Kostoglou</surname>
+<given-names initials="V.">Vassilis</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Siakas</surname>
+<given-names initials="E.">Errikos</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001">Alexander Technological Educational Institute of Thessaloniki, Department of Informatics, Thessaloniki, Greece</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><label>*</label><bold>Vassilis Kostoglou</bold> Alexander TEI of Thessaloniki Department of Informatics P.O. Box 141, R-57400, Thessaloniki, Greece E-mail: <email>vkostogl@it.teithe.gr</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-24"><day>24</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2011-12-25"><day>25</day><month>12</month><year>2011</year></date>
+<date date-type="rev-recd" iso-8601-date="2012-01-11"><day>11</day><month>01</month><year>2012</year></date>
+<date date-type="accepted" iso-8601-date="2012-01-30"><day>30</day><month>01</month><year>2012</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<p>This paper aims to analyse issues and challenges related to university graduates&#x2019; entrepreneurship and self-employment. An extensive literature review analyzes the relevant situation in European Union and Greece. Additionally, an institutional survey has been carried out concerning the career paths of a large number of higher technological education Greek graduates. A detailed structured questionnaire was designed to collect rigorous data and to obtain deeper understanding of student choices. The randomly selected unbiased sample represented nearly 30% of the total population of recent graduates of five consecutive years. The method of telephone interviews was selected as the most efficient tool of collecting the required information. This paper reports on the analysis of the responses of 197 self-employed graduates regarding the motivation to start a business, the process through which they started their business, and financial issues concerning the start-up.</p>
+<p>The detection of significant effects towards graduates&#x2019; entrepreneurship through multivariate statistical analysis revealed that the most important factors are the gender, the degree grade, the acquisition of a postgraduate degree, as well as the faculty and the specialty of the bachelor studies. The original results of the survey provide important insight into graduates&#x2019; self-employment. The paper also demonstrates the need for a systematic national strategy that will take advantage of innovative potentials, increase competitiveness and enhance the collaboration between government, educational and research institutions, as well as the industry.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords</title>
+<kwd>Entrepreneurship</kwd>
+<kwd>University graduates</kwd>
+<kwd>Labour market</kwd>
+<kwd>Self-employment</kwd>
+<kwd>Greece</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="4"/>
+<ref-count count="41"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec>
+<title></title>
+<p>The creation of new firms is crucial for regional development and the vitality of national economies (<xref ref-type="bibr" rid="cit0032">Saarenketo et al., 2009</xref>, <xref ref-type="bibr" rid="cit0007">Dahlstrand, 2007</xref>). Developing new entrepre-neurs is seen as a major strategic task in the policy programmes of many countries and the European Union (<xref ref-type="bibr" rid="cit0001">Action plan, 2004</xref>, <xref ref-type="bibr" rid="cit0006">COM, 2003</xref>). Policy makers and Higher Educational Institutions (HEIs) play a fundamental role in supporting entrepreneurship and new business ventures. In particular HEIs are challenged to actively provide their students with appropriate knowledge, skills and abilities for entrepreneurship, sometimes articulated as the &#x2018;<italic>third mission of universities</italic>&#x2019; (<xref ref-type="bibr" rid="cit0013">Franco et al., 2010</xref>, <xref ref-type="bibr" rid="cit0008">Etzkowitz et al., 2000</xref>).</p>
+<p>In recent years entrepreneurship is established as an academic discipline. Entrepreneurship study programmes and courses can be found at all educational levels (<xref ref-type="bibr" rid="cit0013">Franco et al., 2010</xref>, <xref ref-type="bibr" rid="cit0016">Handscombe et al., 2008</xref>, <xref ref-type="bibr" rid="cit0026">Nabi &#x0026; Holden, 2008</xref>, <xref ref-type="bibr" rid="cit0012">Falk&#x00E4;ng &#x0026; Alberti, 2000</xref>). Many HEIs also provide support programmes manned by coaches and mentors or offer entrepreneurship seminars and forums aiming to complement traditional entrepre-neurship study programmes (<xref ref-type="bibr" rid="cit0004">Birdthistle, et al., 2009</xref>; <xref ref-type="bibr" rid="cit0020">Hynes &#x0026; Richardson 2008</xref>; <xref ref-type="bibr" rid="cit0022">Kostoglou &#x0026; Siakas, 2008</xref>). This kind of creation of an environment for stimulation of entrepreneurial behaviour in the academic community is called Academic Entrepreneurship (Sijde et. al, 2006). Partnerships that carry out research in Academic Entrepreneurship and promote graduate self-employment are academic coalitions, such as the Global Entrepreneurship Monitor (<xref ref-type="bibr" rid="cit0014">GEM, 2010</xref>) and the National Council for Graduate Entrepreneurship in the United Kingdom (<xref ref-type="bibr" rid="cit0028">NCGE, 2010</xref>). <xref ref-type="bibr" rid="cit0023">Lacetera (2009)</xref> considers that the academic entrepreneurship means the exploitation of scientific work. We adopt the viewpoint of Sijde et. al, (2006) concluding that an environment stimulating entrepreneurship includes promoting entrepreneurial skills and encouraging entrepreneurial mindsets. The lack of knowledge about the graduates&#x2019; occupations, in particular about those who began the process of starting a new business, was the main motivation for this study. The research question concerns the graduates&#x2019; motivation to start a business (an independent start-up, also called a nascent entrepreneur-ship), the process through which they started their business, as well as financial issues concerning the start-up. The research population includes in total 197 self-employed graduates from the Alexander Technological Educational Institution in Thessaloniki, Greece.</p>
+</sec>
+<sec id="s0001">
+<title>Literature Review</title>
+<p><xref ref-type="bibr" rid="cit0016">Handscombe et al., (2008)</xref> and <xref ref-type="bibr" rid="cit0018">Hegarty &#x0026; Jones (2008)</xref> describe concrete experiments aiming to create essential life skills and entrepreneurial capacity among students by embedding entrepreneurship education in existing course provision. Such practices require pre-conditions, mindsets of entrepre-neurial thinking and a change in the whole educational structure. Very few instructors today possess even the most essential entrepreneurial skills in addition to their specialisation. On the whole there seems to be a lack of a clear shared vision regarding entrepreneurship education in universities and as a result the start-up support is often fragmented. The main problem, however, with the European Union (EU) and governmental funding programmes for entrepreneurship is sustainability. Most such funding programmes start well, but unfortunately stop before the programmes can show the anticipated impact. Research and Development (R&#x0026;D) stimulate employment, competitiveness and economic growth, in particularly in high-skilled, high-tech and high-value areas of the economy. Even though the engineering, technology and science training programmes provided by the European universities are considered among the best in the world, commercialisation of R&#x0026;D is still in its infancy in Europe (<xref ref-type="bibr" rid="cit0041">Wilson, 2008</xref>).</p>
+<p>Despite the many efforts to educate competent entrepreneurs and to support start-ups it seems that the proportion of students aiming to commence into self-employment is rather small (<xref ref-type="bibr" rid="cit0013">Franco et al., 2010</xref>). A European wide study Schomburg &#x0026; Teichler (2006) call attention to the fact that the employment conditions have changed with a propensity toward flexible work schedules, newly emerging job tasks and occupations traditionally held by non-graduates, increased short-terms contracts and part-time jobs, as well as quasi self-employment. This is a trend that also needs to be taken into consideration in HEIs. Part-time self-employment, during the study period, is a valuable experience we need to encourage. We also tend to ignore that entrepreneurial competencies are more psychologically oriented than traditional subject-matter skills and also more holistic. Practical entrepreneurial projects conducted in a real environment and with real customers are argued by <xref ref-type="bibr" rid="cit0039">Taatila (2010)</xref> to be the most effective methods used for learning entrepreneurial behaviour and entrepreneurial competencies. Unfortunately entrepreneurship programmes are often constrained by HEIs structures, rules or regulations. Also very few European universities track extensively their alumni, which makes it even harder to know the levels of graduates&#x2019; self-employment (<xref ref-type="bibr" rid="cit0041">Wilson, 2008</xref>).</p>
+<p>Some research studies has been carried out concerning the factors that stimulate entrepreneurial activity (<xref ref-type="bibr" rid="cit0015">Greene &#x0026; Saridakis, 2007</xref>, <xref ref-type="bibr" rid="cit0037">Souitaris et al., 2007</xref>, <xref ref-type="bibr" rid="cit0038">Stephen et al., 2005</xref>), as well as regarding the barriers to start-ups (<xref ref-type="bibr" rid="cit0031">Robertson et al., 2003</xref>, <xref ref-type="bibr" rid="cit0011">Eurobarometer, 2009</xref>). Robertson et al., for example describe external factors from the environment that influences entrepreneurship. Such factors are grouped into &#x2018;<italic>push factors&#x2019;</italic>, which include unemployment, redundancy, recession, blocked promotion and frustration with previous employment, and <italic>&#x2018;pull factors&#x2019;</italic>, which include independence, being one&#x2019;s own boss, doing enjoyable work and profit motives. <xref ref-type="bibr" rid="cit0019">Hussain et al. (2008)</xref> found that the two most compelling motivations for starting an own business was being one&#x2019;s own boss and profit motives. Similarly <xref ref-type="bibr" rid="cit0013">Franco et al. (2010)</xref> found that independence, autonomy, self-realisation and family tradition had important influence on self-employment whilst the demographic profile, social background, and participation in entrepreneurship education was not statisti-cally related to self-employment. Regarding family tradition <xref ref-type="bibr" rid="cit0003">Birdthistle (2008)</xref> also articulate that having self-employed parents increase the propensity of self-employment and Harris et al. (2008) that students with family business experience had more developed entrepreneurial attitudes.</p>
+<p>Regarding the effect of the gender on entrepreneurship, overall fewer women than men, tend to start their own business. In a study carried out by <xref ref-type="bibr" rid="cit0019">Hussain et al. (2008)</xref> regarding ethnic minorities in the UK 73% of the self-employed population was male. Nevertheless, the number of women is increasing steadily and women who are well-educated, confident about their skills, have higher levels of household income and jobs are more likely to be entrepreneurs than their less affluent counterparts (<xref ref-type="bibr" rid="cit0002">Allen et al., 2006</xref>).</p>
+<p><xref ref-type="bibr" rid="cit0034">Shane &#x0026; Venkataraman (2000)</xref> argue that the field of entrepreneurship has lacked a conceptual framework that explains and predicts a set of empirical phenomena. Also the definition of the word entrepreneurship has mainly concentrated on who the entrepreneur is and what he or she does, instead of concentrating on sources of opportunities, processes of discovery, evaluation, and exploitation of opportunities; and the set of individuals who discover, evaluate, and exploit them. In order to avoid this ambiguity we have chosen to use the word self-employment in our investigation.</p>
+<p>This paper analyses and describes the results from a large institutional survey regarding graduates&#x2019; employment. In particular we analyse graduates&#x2019; self-employment. The remainder of the paper is structured as follows: in the next section, a literature review of self-employment in Greece is revealed. Section four provides the research methodology and section five describes the survey results and discusses the findings. The concluding section highlights theoretical and practical implications, research limitation and future work.</p>
+</sec>
+<sec id="s0002">
+<title>Self-employment in Greece</title>
+<p>Despite the fact that <xref ref-type="bibr" rid="cit0030">Piperopoulos &#x0026; Piperopoulos (2010)</xref> in their appraisal of the innovative performance of Greece from the 1990s to the present argue that the economic strategy up to now has had little if anything to do with entrepreneurship and innovation, Greece has a significantly higher than average entrepreneurship rate, meaning business in start-up phase and currently operational businesses (<xref ref-type="bibr" rid="cit0010">Eurobarometer Greece, 2007</xref>). However, almost two thirds of the entrepreneurs are &#x2018;<italic>push</italic>&#x2019; entrepreneurs, thus having created their business due to necessity rather than to existing opportunities and thus considered to have a low risk-tolerance. The Eurobarometer also found that Greece has the highest percentage of second-generation entrepreneurs (at least one parent is or was self-employed).</p>
+<p>Greece failed to industrialise and create a national innovation system in line with Western European countries due to wrong decisions made by various governments, the unstable political environment, the lack of a culture toward joint efforts and cooperation, the narrow-mindedness of investors and businessmen only interested in maximising personal profits with minimum effort, and the lack of coherent organised long-term economic growth and strategic policies (<xref ref-type="bibr" rid="cit0029">Piperopoulos, 2009</xref>) This is probably true, but at the same time it indicates that due to the tradition of self-employment and high percentage of family businesses there is a potential of investments in other industries and business sectors than tourism which is presently the largest business sector. There are also potentials for joint efforts and cooperation as well as considerable space for modernisation of existing businesses. For example, in Greece the implementation of electronic government platforms lacks behind compared to other EU countries and entrepreneurship is not encouraged in fields normally gaining advantages from Information and Communication Technologies (ICTs), but instead small or very small traditional enterprises are favoured (<xref ref-type="bibr" rid="cit0024">Larios, 2006</xref>; <xref ref-type="bibr" rid="cit0035">Siakas &#x0026; Kotsialos, 2008</xref>).</p>
+<p>A recent study regarding Greek university graduates&#x2019; self-employment show that 8,66% of the graduates from HEIs are self-employed, putting Greece on the 4<sup>th</sup> place in Europe (mean EU value 5,41%) and on the 15<sup>th</sup> place worldwide (<xref ref-type="bibr" rid="cit0040">Thomaidou &#x0026; Politis, 2008</xref>).</p>
+<p>In total 58% of the Greek respondents in the <xref ref-type="bibr" rid="cit0011">Eurobarometer 2009</xref> survey reported that they prefer to be self-employed rather than to be an employee (42% in EU27 countries), due to personal independence and self-fulfilment (68%), better income prospects (22%) and freedom to choose place and time of working (18%). In contrary 39% of the respondents had a rather unfavourable attitude towards entrepreneurship, mainly because their conviction that it is difficult to start a business. A fact is that the creation and functional costs of new enterprises are rather high, compared to other European countries. In Greece the creation of a new enterprise takes 45 days and 16 consecutive processes need to be satisfied costing 69.6% of per capita income compared to 4 days and 4 processes and 0% cost in Denmark (<xref ref-type="bibr" rid="cit0035">Siakas &#x0026; Kotsialos, 2008</xref>).</p>
+<p>As the very important obstacles for starting a business are the following reasons mentioned: 66% receiving the necessary financial means (compared to 50% in EU27), 59% an appropriate business idea (compared to 51% in EU27), and 45% addressing an unmet social or ecological need (compared to 21% in EU27). The unmet social and ecological need is the highest in all EU countries, &#x2018;very important&#x2019; and &#x2018;rather important&#x2019; count for 75% of the responses.</p>
+<p>According to a study of <xref ref-type="bibr" rid="cit0025">Mihail (2008)</xref> including 238 graduates working for firms across all sectors of economy in Northern Greece three statements (you work for other people only until you have enough experience to work for yourself, you do something very entrepreneurial, you start your own business or you work for a start-up company) scored a mean of 3.13 on a Likert type scale 1 (not at all) to 5 (a great deal) related to respondents&#x2019; entrepreneurial spirit in facing career prospects. The findings indicate a relatively high aspiration for self-employment and thus an agreement with the results of the <xref ref-type="bibr" rid="cit0009">Eurobarometer (2007)</xref>.</p>
+<p>According to the last Eurobarometer study (2009) in total 29% of the respondents in Greece consider self-employment to be feasible within the next five years (28.1% in EU27). Compared to the Eurobarometer study of 2007 a decrease from 36% was measured. The most important reasons reported by the respondents are the current economic climate is not good for a start-up (22%), lack of finances for self-employment (29%). Today the situation seems to be different. The financial crisis during <xref ref-type="bibr" rid="cit0014">2010</xref> and 2011 has forced many companies to close down. The current regression has a negative impact on graduate entrepreneurship. Due to the fact that the unemployment rates also are very high (18% in November 2011) many graduates leave the country and look for opportunities abroad.</p>
+<p>A study regarding Greek graduates&#x2019; career choices during the years 1998 &#x2013; 2000, provides many and interesting data about self-employment in Greece (<xref ref-type="bibr" rid="cit0021">Karamesini, 2008</xref>). The study that included 13600 university graduates found that 12.8% of the Greek graduates were self-employed 5-7 years after their graduation. The highest percentages self-employed graduates had graduated from law, pharmacy, architecture, civil engineering, veterinary, topography, medicine-dentistry and geology-physiognomy disciplines. Women were found to a considerable lower degree to be self-employed compared to men (9.1% compared to 17.9%). In total 77% of the self-employed occupied employees (43.8% more than one employee) and in total 89% declared that they had positive prospects for the near future. The respondents stated that the main financial sources to support self-employment were from family and personal savings, followed by bank loans, national and European funding programmes. In this study the reasons for self-employment were reported as independence (74.4%), future career prospects (50.3%) and good income prospects (35.3%). The high value for future career prospect was rather surprising. The main reasons for those who were thinking of starting their own business, but have not done it yet were reported financial, need to obtain more professional experience first and I do not feel mature enough yet.</p>
+<p>Our empirical experiences from the challenges limiting the capability of the HEIs to deliver entrepreneurial graduates are consistent with the challenges reported by the NCGE (2008):</p>
+<list id="l0001" list-type="bullet">
+<list-item><p>A complex policy environment focusing on short-term funding of projects and events rather than on long-term capacity building and educator development;</p></list-item>
+<list-item><p>Lack of strategy - varying levels of engagement from business schools leading to reliance on the enthusiasm of individuals;</p></list-item>
+<list-item><p>Varying levels of &#x2018;embedding&#x2019; entrepre-neurship education across institutions and departments.</p></list-item></list>
+<p>Compared to most European countries with a considerable university-business-government cooperation, such as the National Council for Graduate Entrepreneurship (NCGE) in the United Kingdom for example, that promotes future entrepreneurship, the public universities and technological institutes in Greece are regulated by laws and decrees that undermine such relations (<xref ref-type="bibr" rid="cit0030">Piperopoulos &#x0026; Piperopoulos, 2010</xref>).</p>
+</sec>
+<sec id="s0003">
+<title>Research Methodology</title>
+<p>A large institutional survey concerning graduates&#x2019; employment was carried out at the Alexander Technological Educational Institution of Thessaloniki (ATEI-Th), Greece. A structured questionnaire designed for the survey was used in order to examine the main self-employment issues of an unbiased, randomly selected large sample (representing nearly 30% of the total population) of recent graduates of five consecutive years. As far as the research methodology is concerned the use of telephone interviews was selected as the most efficient method of collecting the required data due to relevant significant experience of the research team, the existence of a trained group of interviewers, and the expected higher response rates. A specific telephone survey methodology has been adopted and full written guidelines were given to the interviewers (<xref ref-type="bibr" rid="cit0005">Bishop et al., 1988</xref>). This paper reports on the analysis of the responses of 197 self-employed graduates.</p>
+<p>The main parameters examined through descriptive and inferential analysis with the use of the statistical package SPSS, are the type of enterprise the self-employed graduates have started, the number of employees occupied in the firm, the sources of initial finance, as well as the satisfaction from self-employment. Finally the impact of factors, such as place of residence, gender, marital status, and type of secondary education, degree grades and postgraduate studies are examined.</p>
+</sec>
+<sec id="s0004">
+<title>Findings</title>
+<p>The analysis of 1541 valid questionnaires of the institutional survey regarding the professional status of graduates showed that five to seven years after graduation 84.7% of the graduates are working, 8.4% are unemployed and 6.9% are idle (not seeking for a position in the labour market).</p>
+<p>One out of eight graduates (12.8%) is self-employed. The percentage of self-employed men is more than double than that of women (18.8% versus 9.1%). It is therefore obvious that gender plays a very significant role towards the turn to self-employment.</p>
+<p>In total 56.7% of the self-employed graduates had started a new firm from scratch after their graduation, 37.1% were self-employed in family businesses and 6.2% in other types of businesses. A further analysis of the self-employed graduates has shown that 61.4% of them work alone, 26.4% employ one to five employees, 5.5% employ six to 20 employees, 3.5% 21 to 50 employees, and 2.5% employ over 50 employees. This distribution shows that the vast majority of graduates&#x2019; companies are micro or Small and Medium Sized Enterprises (SMEs).</p>
+<p><xref ref-type="table" rid="t0001">Table 1</xref> presents the self-employment rates of the graduates according to their specialty (department of graduation). The 20 examined specialties can be divided according to corresponding graduates&#x2019; self-employment rate in three distinguished categories: (a) high self-employment (over 20%) &#x2013; 25% of the examined specialties belong in this category (nutrition and dietetics, civil infrastructure engineering, physiotherapy, and aesthetics and cosmetology); (b) medium self-employment (between 5% and 20%) &#x2013; including the majority of the specialties (55%); and (c) low self-employment (less than 5%) &#x2013; 20% of the specialties belong in this category, namely library science, childhood care and education, midwifery and nursing. Thus, there is a strong indication that the department of study plays an important role on turn to self-employment.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label><caption><title>Self-employment per specialty</title></caption>
+<table>
+<thead><tr><th align="left">Department/Specialty</th>
+<th align="center">Self-employed graduates (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left">Nutrition and dietetics</td>
+<td align="char" char=".">41.8</td>
+</tr>
+<tr><td align="left">Civil infrastructure engineering</td>
+<td align="char" char=".">35.2</td>
+</tr>
+<tr><td align="left">Physiotherapy</td>
+<td align="char" char=".">26.2</td>
+</tr>
+<tr><td align="left">Aesthetics and cosmetology</td>
+<td align="char" char=".">25.5</td>
+</tr>
+<tr><td align="left">Plant production</td>
+<td align="char" char=".">21.0</td>
+</tr>
+<tr><td align="left">Automation</td>
+<td align="char" char=".">18.2</td>
+</tr>
+<tr><td align="left">Accounting</td>
+<td align="char" char=".">13.8</td>
+</tr>
+<tr><td align="left">Food technology</td>
+<td align="char" char=".">12.0</td>
+</tr>
+<tr><td align="left">Tourism management</td>
+<td align="char" char=".">12.0</td>
+</tr>
+<tr><td align="left">Vehicle engineering</td>
+<td align="char" char=".">11.9</td>
+</tr>
+<tr><td align="left">Electronics</td>
+<td align="char" char=".">9.5</td>
+</tr>
+<tr><td align="left">Marketing</td>
+<td align="char" char=".">9.3</td>
+</tr>
+<tr><td align="left">Farm management</td>
+<td align="char" char=".">5.9</td>
+</tr>
+<tr><td align="left">Animal production</td>
+<td align="char" char=".">5.7</td>
+</tr>
+<tr><td align="left">Informatics</td>
+<td align="char" char=".">5.4</td>
+</tr>
+<tr><td align="left">Medical laboratories</td>
+<td align="char" char=".">5.0</td>
+</tr>
+<tr><td align="left">Library science</td>
+<td align="char" char=".">4.0</td>
+</tr>
+<tr><td align="left">Childhood care and education</td>
+<td align="char" char=".">3.8</td>
+</tr>
+<tr><td align="left">Midwifery</td>
+<td align="char" char=".">2.0</td>
+</tr>
+<tr><td align="left">Nursing</td>
+<td align="char" char=".">1.7</td>
+</tr>
+<tr><td align="left">Total</td>
+<td align="char" char=".">12.8</td>
+</tr></tbody></table>
+</table-wrap>
+<p>Graduates&#x2019; turn to entrepreneurship is also differentiated according to the faculty they carried out their bachelor studies (<xref ref-type="table" rid="t0002">Table 2</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label><caption><title>Self-employment per faculty</title></caption>
+<table>
+<thead><tr><th align="left">Faculty</th>
+<th align="center">Self-employed graduates (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left">Food and Nutrition</td>
+<td align="char" char=".">27.6</td>
+</tr>
+<tr><td align="left">Engineering</td>
+<td align="char" char=".">15.0</td>
+</tr>
+<tr><td align="left">Agriculture</td>
+<td align="char" char=".">12.4</td>
+</tr>
+<tr><td align="left">Management and Economics</td>
+<td align="char" char=".">11.2</td>
+</tr>
+<tr><td align="left">Health Sciences</td>
+<td align="char" char="."> 9.4</td>
+</tr></tbody></table>
+</table-wrap>
+<p>The graduates of food and nutrition, as well as (in a lower degree) these of engineering faculties turn significantly more than the others to self-employment.</p>
+<p>The main sources of financial support of the firm in its initial stage are presented in <xref ref-type="table" rid="t0003">Table 3</xref>. Assistance from family is the most frequent source of finance (over 55%). The remaining sources of financial support have been nearly equally financed through bank loans, programmes supporting entrepreneurial activities, and other sources.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label><caption><title>Financial support of enterprise</title></caption>
+<table>
+<thead><tr><th align="left">Source of financial support</th>
+<th align="center">%</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left">Assistance from family funds</td>
+<td align="char" char=".">56.3</td>
+</tr>
+<tr><td align="left">Backing from bank loan</td>
+<td align="char" char=".">16.8</td>
+</tr>
+<tr><td align="left">Entrepreneurship support programmes</td>
+<td align="char" char=".">13.5</td>
+</tr>
+<tr><td align="left">Support from other sources</td>
+<td align="char" char=".">13.4</td>
+</tr></tbody></table>
+</table-wrap>
+<p>The vast majority of self-employed graduates (86.6%) are adequately or very satisfied about their professional status. The dissatisfaction rate, just over 6%, can be considered as very low.</p>
+<p>Further statistical analysis was carried out with the use of Chi-square test, as well as the index V of Cramer. The former has been applied for all possible cases at a 0.05 significance level, and the latter has been used due the small number of cases in some relevance tables, as in these cases the Chi-square test does not allow the reliable extraction of statistically significant conclusions.</p>
+<p>The statistics displayed in <xref ref-type="table" rid="t0004">Table 4</xref> indicated that the following variables affect significantly graduates&#x2019; self-employment: a) the gender, b) the specialty of bachelor studies, c) the faculty of bachelor studies, d) the acquisition of a postgraduate degree, and e) the bachelor degree grade.</p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table 4</label><caption><title>Variables affecting higher education graduates&#x2019; entrepreneurship</title></caption>
+<table>
+<thead><tr><th align="left">Significantly affecting variable</th>
+<th align="center">X<sup>2</sup> value</th>
+<th align="center">p</th>
+<th align="center">Cramer&#x2019;s V</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left">Gender</td>
+<td align="char" char=".">56.617</td>
+<td align="char" char=".">0.00</td>
+<td align="char" char=".">0.192</td>
+</tr>
+<tr><td align="left">Specialty</td>
+<td align="char" char=".">226.49</td>
+<td align="char" char=".">0.00</td>
+<td align="char" char=".">0.221</td>
+</tr>
+<tr><td align="left">Faculty</td>
+<td align="char" char="."> 61.211</td>
+<td align="char" char=".">0.00</td>
+<td align="char" char=".">0.115</td>
+</tr>
+<tr><td align="left">Postgraduate studies</td>
+<td align="char" char="."> 10.935</td>
+<td align="char" char=".">0.09</td>
+<td align="char" char=".">0.060</td>
+</tr>
+<tr><td align="left">Degree grade</td>
+<td align="char" char="."> 15.241</td>
+<td align="char" char=".">0.018</td>
+<td align="char" char=".">0.071</td>
+</tr></tbody></table>
+</table-wrap>
+<p>The effects of the other examined variables (namely; marital status, place of residence, place of origin, type of lyceum, knowledge of foreign languages, and knowledge of Information Technologies) have not found to be statistically significant on graduates&#x2019; entrepreneurial activation.</p>
+<p>Regarding the variables affecting positively entrepreneurial activation, the gender (male), the bachelor degree grade (graduates with lower degree grades), the postgraduate studies (when carried out abroad), and the faculty of studies (Food and Nutrition, and Engineering) are the main factors increasing graduates&#x2019; self-employment rates. Additionally the specialty of bachelor studies plays a very important relevant role.</p>
+<p>Finally, our findings show that the satisfaction of the self-employed graduates from their decision to establish their own enterprise is high; 86% reports an adequate (50%) or high (36%) degree of satisfaction, and only 14% of the self-employed graduates consider themselves as dissatisfied. Their satisfaction is significantly higher compared to that of employed graduates.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusions and further work</title>
+<p>The aims of this paper is to add to the discussion regarding the importance of entrepreneurship and the responsibility of educational institutions and policy makers in creating an entrepreneurial mindset and triggering students and graduates to seeing innovation activities and self-employment as an opportunity for their future career choices.</p>
+<p>The results from the institutional survey conducted at ATEI-Thessaloniki, Greece, showed that about 13% of the graduates are self-employed and that they also are very satisfied with their professional career. The identified variables affecting statistically significantly former students&#x2019; entrepreneurial activation are gender, department and faculty of bachelor studies, postgraduate studies carried out abroad, and bachelor degree mark.</p>
+<p>Further work will replicate the survey with an extended questionnaire aiming to capture time trends, more detailed enterprise analysis and inclusion of additional factors, such as influences from personal advice services and from the attendance of university courses on entrepreneurial issues. Additionally, the survey model used having achieved high response rates is a pledge for repeating the survey for higher education former students of more countries and gathering fully comparable results.</p>
+<p>The authors believe that entrepreneurship education needs to be embedded in every university discipline or subject. Graduates need more than academic accomplishment; they need to have entrepreneurial skills that enable them to seize and make the most of opportunities, generate and communicate ideas, and make a difference in their communities. In addition more alumni networking are required to stimulate innovation, entrepreneurship and growth.</p>
+</sec>
+</body><back>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="other"><collab>Action Plan</collab> (<year>2004</year>). <article-title>The European agenda for entrepreneurship</article-title>, <publisher-name>European Commission</publisher-name>, <comment>COM (2004) 70 final, 11/02/2004</comment>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Allen</surname>, <given-names>E.I.</given-names></string-name>, <string-name><surname>Langowitz</surname>, <given-names>N.</given-names></string-name> &#x0026; <string-name><surname>Minniti</surname>, <given-names>M.</given-names></string-name></person-group> (<year>2006</year>). <article-title>Report on Women and Entrepre-neurship</article-title><italic>,</italic> <chapter-title><italic>the Global Entrepreneurship Monitor (GEM) project</italic></chapter-title>, <publisher-name>Babson College &#x0026; London Business School</publisher-name>, <publisher-loc>UK</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Birdthistle</surname>, <given-names>N.</given-names></string-name></person-group> (<year>2008</year>). <article-title>An examination of tertiary students&#x2019; desire to found an enterprise</article-title>, <source><italic>Education + Training</italic></source>, Vol. <volume>50</volume>, No. <issue>7</issue>, pp. <fpage>552</fpage>&#x2013;<lpage>567</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Birdthistle</surname>, <given-names>N.</given-names></string-name>, <string-name><surname>Hynes</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>O&#x2019;Dwyer</surname>, <given-names>&#x0026; M.</given-names></string-name>, <string-name><surname>Costin</surname>, <given-names>Y.</given-names></string-name></person-group> (<year>2009</year>). <article-title>Enterprising Tertiary Level Students</article-title>, <source><italic>Electronic Journal of Family Business Studies (EJFBS)</italic></source>, Iss. <issue>1</issue>, Vol. <volume>3</volume>, pp. <fpage>5</fpage>&#x2013;<lpage>29</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Bishop</surname>, <given-names>G. F.</given-names></string-name>, <string-name><surname>Hippler</surname>, <given-names>H. J.</given-names></string-name>, <string-name><surname>Schwartz</surname>, <given-names>N.</given-names></string-name> and <string-name><surname>Strack</surname>, <given-names>F.</given-names></string-name></person-group> (<year>1988</year>). <article-title>Comparison of response effects in self-administered and telephone surveys</article-title>. In <person-group person-group-type="editor"><string-name><given-names>R.</given-names> <surname>Groves</surname></string-name>, <string-name><given-names>P.</given-names> <surname>Biemer</surname></string-name>, <string-name><given-names>L.</given-names> <surname>Lyberg</surname></string-name>, <string-name><given-names>J.</given-names> <surname>Massey</surname></string-name>, <string-name><given-names>W.</given-names> <surname>Nicholls</surname></string-name> and <string-name><given-names>J.</given-names> <surname>Waksberg</surname></string-name></person-group> (Eds.), <chapter-title><italic>Telephone Survey Methodology</italic></chapter-title><italic>,</italic> pp. <fpage>321</fpage>&#x2013;<lpage>340</lpage>. <publisher-loc>New York</publisher-loc>: <publisher-name>John Wiley.</publisher-name></mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="other"><collab>COM</collab> (<year>2003</year>). <source>27. Green Paper: Entrepre-neurship in Europe, Commission of the European Communities, Brussels</source>, <comment>Available:</comment> <ext-link ext-link-type="uri" xlink:href="http://eurlex.europa.eu/LexUri">http://eurlex.europa.eu/LexUriServ/site/en/com/2003/com2003_0027en01.pdf</ext-link> (<comment>last accessed May 1, 2011</comment>).</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dahlstrand</surname>, <given-names>A. L.</given-names></string-name></person-group> (<year>2007</year>). <article-title>Technology-based entrepreneurship and regional development: the case of Sweden</article-title>, <source><italic>European Business Review</italic></source>, Vol. <volume>19</volume>, No. <issue>5</issue>, pp. <fpage>373</fpage>&#x2013;<lpage>86</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Etzkowitz</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Webster</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Gebhardt</surname>, <given-names>C.</given-names></string-name>, &#x0026; <string-name><surname>Terra</surname>, <given-names>B. R. C.</given-names></string-name></person-group> (<year>2000</year>). <article-title>The future of the university and the university of the future: evolution of ivory tower to entrepreneurial paradigm</article-title>, <source><italic>Research Policy</italic></source>, Vol. <volume>29</volume>, No. <issue>2</issue>, pp. <fpage>313</fpage>&#x2013;<lpage>30</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="book"><collab>Eurobarometer</collab> (<year>2007</year>). <article-title>Entrepreneurship Survey of the EU (25 Member States), United States, Iceland and Norway</article-title>. <chapter-title>Flash EB Series #192. E/1: Entrepreneurship</chapter-title>. <comment>Available:</comment> <ext-link ext-link-type="uri" xlink:href="http://ec.europa.eu/enterprise/enterprise_policy/survey/eurobarometer2007/eb2007report.pdf">http://ec.europa.eu/enterprise/enterprise_policy/survey/eurobarometer2007/eb2007report.pdf</ext-link> (<comment>last accessed July 25, 2011</comment>).</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="report"><collab>Eurobarometer Greece</collab> (<year>2007</year>). <chapter-title>Entrepre-neurship Survey of the EU25, Secondary Analysis Greece, Flash Eurobarometer 192</chapter-title>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="report"><collab>Eurobarometer</collab> (<year>2009</year>). <chapter-title>Entrepreneurship in the EU and Beyond: A survey in the EU, EFTA countries, Croatia, Turkey, the US, Japan, South Korea and China, Analytical report, Flash Eurobarometer 283</chapter-title>, <comment>December, 2009 Available:</comment> <ext-link ext-link-type="uri" xlink:href="http://ec.europa.eu/enterprise/policies/sme/facts-figures-analysis/eurobarometer/">http://ec.europa.eu/enterprise/policies/sme/facts-figures-analysis/eurobarometer/</ext-link> index_en.htm (<comment>last accessed July 25, 2011</comment>).</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Falk&#x00E4;ng</surname>, <given-names>J.</given-names></string-name>, &#x0026; <string-name><surname>Alberti</surname>, <given-names>F.</given-names></string-name></person-group> (<year>2000</year>). <article-title>The assessment of entrepreneurship education</article-title>, <source><italic>Industry and Higher Education</italic></source>, Vol. <volume>14</volume>, No. <issue>2</issue>, pp. <fpage>101</fpage>&#x2013;<lpage>108</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Franco</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Haase</surname>, <given-names>H.</given-names></string-name>, &#x0026; <string-name><surname>Lautenschlager</surname>, <given-names>A.</given-names></string-name></person-group> (<year>2010</year>). <article-title>Students&#x2019; entrepreneurial intentions: an inter-regional comparison</article-title>, <source><italic>Education + Training</italic></source>, Vol. <volume>52</volume>, No. <issue>4</issue>, pp. <fpage>260</fpage>&#x2013;<lpage>275</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="other"><collab>GEM</collab> (<year>2010</year>). <article-title>Global Entrepreneurship Monitor</article-title> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.gemconsortium.org/">http://www.gemconsortium.org/</ext-link> (<comment>last accessed July 27, 2010</comment>).</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="report"><person-group person-group-type="author"><string-name><surname>Greene</surname>, <given-names>F.J.</given-names></string-name>, &#x0026; <string-name><surname>Saridakis</surname>, <given-names>G.</given-names></string-name></person-group> (<year>2007</year>). <chapter-title>Understanding the Factors Influencing Graduate Entrepreneurship, Research report 001/2007</chapter-title>, <publisher-name>National Council for Graduate Entrepreneurship, NCGE</publisher-name>, <publisher-loc>Birmingham</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Handscombe</surname>, <given-names>R. D.</given-names></string-name>, <string-name><surname>Rodriguez-Falcon</surname>, <given-names>E.</given-names></string-name>, &#x0026; <string-name><surname>Patterson</surname>, <given-names>E. A.</given-names></string-name></person-group> (<year>2008</year>) <article-title>Embedding enterprise in science and engineering departments</article-title>, <source><italic>Education + Training</italic></source>, Vol. <volume>50</volume>, No. <issue>7</issue>, pp. <fpage>615</fpage>&#x2013;<lpage>625</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Harris</surname>, <given-names>M.</given-names></string-name>, &#x0026; <string-name><surname>Gibson</surname>, <given-names>S. G.</given-names></string-name></person-group> (<year>2008</year>). <article-title>Examining the entrepreneurial attitudes of US business students</article-title>, <source><italic>Education + Training</italic></source><italic>,</italic> Vol. <volume>50</volume>, No. <issue>7</issue>, pp. <fpage>568</fpage>&#x2013;<lpage>581</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hegarty</surname>, <given-names>C.</given-names></string-name>, &#x0026; <string-name><surname>Jones</surname>, <given-names>C.</given-names></string-name></person-group> (<year>2008</year>). <article-title>Graduate entrepreneurship: more than child&#x2019;s play</article-title>, <source><italic>Education + Training</italic></source>, Vol. <volume>50</volume>, No. <issue>7</issue>, pp. <fpage>626</fpage>&#x2013;<lpage>637</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hussain</surname>, <given-names>J.G.</given-names></string-name>, <string-name><surname>Scott</surname>, <given-names>J.M.</given-names></string-name>, &#x0026; <string-name><surname>Hannon</surname>, <given-names>P.D.</given-names></string-name></person-group> (<year>2008</year>). <article-title>The new generation: characteristics and motivation of BME graduate entrepreneurs</article-title>, <source><italic>Education + Training</italic></source>, Vol. <volume>50</volume>, No. <issue>7</issue>, pp. <fpage>582</fpage>&#x2013;<lpage>596</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Hynes</surname>, <given-names>B.</given-names></string-name>, &#x0026; <string-name><surname>Richardson</surname>, <given-names>I.</given-names></string-name></person-group> (<year>2008</year>). <article-title>An Entrepreneurial Mindset: Getting the Process Right for Information and Communication Technology Students</article-title>. In <person-group person-group-type="editor"><string-name><given-names>K.</given-names> <surname>Klinger</surname></string-name> &#x0026; <string-name><given-names>V.</given-names> <surname>Slyke</surname></string-name>, (eds.)</person-group> <chapter-title><italic>Information Communication Technologies: Concepts, Methodologies, Tools, and Applications</italic></chapter-title>, pp. <fpage>3207</fpage>&#x2013;<lpage>3228</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Karamesini</surname>, <given-names>M</given-names></string-name></person-group>. (<year>2008</year>). <article-title>The incorporation of university graduates in the labour market &#x2013; National survey to graduates of the years 1998/2000</article-title>. <source>Athens: Dionikos publ</source>. (<comment>in Greek).</comment></mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Kostoglou</surname>, <given-names>V.</given-names></string-name>, &#x0026; <string-name><surname>Siakas</surname>, <given-names>K.V.</given-names></string-name></person-group> (<year>2008</year>). <article-title>Graduates&#x2019; Entrepreneurship: Investigating Self-employment of University Graduates</article-title>. In <person-group person-group-type="editor"><string-name><given-names>S.</given-names> <surname>Kuvaja</surname></string-name>, &#x0026; <string-name><given-names>J.</given-names> <surname>Halttunen</surname></string-name> (eds)</person-group>, <chapter-title><italic>Promoting Entrepreneurship by Universities</italic></chapter-title>, <conf-name>Proceedings of 2nd International FINPIN Conference, 20&#x2013;22 April</conf-name>, <publisher-name>H&#x00E4;meenlinna</publisher-name>, <publisher-loc>Finland</publisher-loc> pp. <fpage>45</fpage>&#x2013;<lpage>51</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lacetera</surname>, <given-names>N.</given-names></string-name></person-group> (<year>2009</year>). <article-title>Academic Entrepreneurship</article-title>, <source><italic>Managerial and Decision Economics</italic></source>, Vol. <volume>30</volume>, Iss. <issue>7</issue>, pp. <fpage>443</fpage>&#x2013;<lpage>464</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><mixed-citation publication-type="report"><person-group person-group-type="author"><string-name><surname>Larios</surname>, <given-names>G.</given-names></string-name></person-group> (<year>2006</year>). <article-title>Digital Strategy 2006&#x2013;2013, Proposal for Public Consultation</article-title>. <chapter-title>ICT Committee</chapter-title> (<comment>in Greek</comment>).</mixed-citation></ref>
+<ref id="cit0025"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mihail</surname>, <given-names>D. M.</given-names></string-name></person-group> (<year>2008</year>). <article-title>Graduates&#x2019; career orientations and strategies in corporate Greece</article-title>, <source><italic>Personnel Review</italic></source>, Vol. <volume>37</volume>, No <issue>4</issue>, pp. <fpage>393</fpage>&#x2013;<lpage>411</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nabi</surname>, <given-names>G.</given-names></string-name>, &#x0026; <string-name><surname>Holden</surname>, <given-names>R.</given-names></string-name></person-group> (<year>2008</year>). <article-title>Graduate entrepreneurship: intentions, education and training</article-title>, <source><italic>Education + Training</italic></source>, Vol. <volume>50</volume>, No. <issue>7</issue>. pp. <fpage>545</fpage>&#x2013;<lpage>551</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><mixed-citation publication-type="report"><collab>NCGE Report</collab> (<year>2008</year>). <chapter-title>Developing Entrepre-neurial Graduates: Putting entrepreneurship at the centre of higher education, September, 2008</chapter-title>.</mixed-citation></ref>
+<ref id="cit0028"><mixed-citation publication-type="report"><collab>NCGE</collab> (<year>2010</year>). <article-title>National Council for Graduate Entrepreneurship</article-title>. <comment>Available:</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.ncge.com/">http://www.ncge.com/</ext-link> <chapter-title>(last accessed August 29, 2010)</chapter-title>.</mixed-citation></ref>
+<ref id="cit0029"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Piperopoulos</surname>, <given-names>P.</given-names></string-name></person-group> (<year>2009</year>). <article-title>Economics, business and society in Greece: Towards a national innovation system</article-title>. <source><italic>International Journal of Economics and Business Research</italic></source><italic>,</italic> <volume>1</volume>(<issue>3</issue>), <fpage>277</fpage>&#x2013;<lpage>290.</lpage></mixed-citation></ref>
+<ref id="cit0030"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Piperopoulos</surname>, <given-names>P.</given-names></string-name> &#x0026; <string-name><surname>Piperopoulos</surname>, <given-names>G.</given-names></string-name></person-group> (<year>2010</year>). <article-title>Is Greece Finally on the Right Path Toward Entrepreneurship, Innovation, and Business Clusters?</article-title> <source><italic>International Journal of Public Administration</italic></source><italic>,</italic> <volume>33</volume>, pp. <fpage>55</fpage>&#x2013;<lpage>59</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Robertson</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Collins</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Medeira</surname>, <given-names>N.</given-names></string-name>, &#x0026; <string-name><surname>Slater</surname>, <given-names>J.</given-names></string-name></person-group> (<year>2003</year>). <article-title>Barriers to start-up and their effect on aspirant entrepreneurs</article-title>, <source><italic>Education + Training</italic></source>, Vol. <volume>45</volume>, No. <issue>6</issue>, pp. <fpage>306</fpage>&#x2013;<lpage>316</lpage>.</mixed-citation></ref>
+<ref id="cit0032"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Saarenketo</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Puumalainen</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Kuivalainen</surname>, <given-names>O.</given-names></string-name>, &#x0026; <string-name><surname>Kylaheiko</surname>, <given-names>K.</given-names></string-name></person-group> (<year>2009</year>). <article-title>A knowledge-based view of growth in new ventures</article-title>, <source><italic>European Business Review</italic></source>, Vol. <volume>21</volume>, No. <issue>6</issue>, pp. <fpage>531</fpage>&#x2013;<lpage>46</lpage>.</mixed-citation></ref>
+<ref id="cit0033"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Schomburg</surname>, <given-names>H.</given-names></string-name></person-group>, &#x0026; <collab>Teichler U</collab>. (<year>2006</year>). <chapter-title>Higher education and graduate employment in Europe: results from graduate surveys from twelve countries</chapter-title>. <publisher-loc>Dordrecht</publisher-loc>: <publisher-name>Springer.</publisher-name></mixed-citation></ref>
+<ref id="cit0034"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shane</surname>, <given-names>S.</given-names></string-name>, &#x0026; <string-name><surname>Venkataraman</surname>, <given-names>S.</given-names></string-name></person-group> (<year>2000</year>). <article-title>The Promise of Entrepreneurship as a Field of Research</article-title>, <source><italic>Academy of Management Review</italic></source><italic>,</italic> Vol. <volume>25</volume>, No. <issue>1</issue>, pp. <fpage>217</fpage>&#x2013;<lpage>226</lpage>.</mixed-citation></ref>
+<ref id="cit0035"><mixed-citation publication-type="report"><person-group person-group-type="author"><string-name><surname>Siakas</surname>, <given-names>K.</given-names></string-name>, &#x0026; <string-name><surname>Kotsialos</surname>, <given-names>T.</given-names></string-name></person-group> (<year>2008</year>). <article-title>The Greek Information Society Experience</article-title>, in <person-group person-group-type="editor"><string-name><given-names>Robert</given-names> <surname>Pinter</surname></string-name> (ed.)</person-group>, <chapter-title>Network for Teaching Information Society (NETIS) textbook, e-book.</chapter-title> (<comment>last accessed August 25, 2011), Available:</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.ittk.hu/netis/doc/textbook/Greece_Country_Report_final.pdf">http://www.ittk.hu/netis/doc/textbook/Greece_Country_Report_final.pdf</ext-link>.</mixed-citation></ref>
+<ref id="cit0036"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sijde van der</surname>, <given-names>P.,</given-names></string-name> <string-name><surname>McGowan</surname>, <given-names>P.,</given-names></string-name> <string-name><surname>Velde van de</surname>, <given-names>T</given-names></string-name>. &#x0026; <string-name><surname>Youngleson</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2006</year>) <article-title>Organising for Effective Academic Entrepreneurship</article-title>, <source><italic>14th Annual High Technology Small Firms Conference</italic></source>, <chapter-title>HTSF 2006, May 11&#x2013;13, 2006,</chapter-title> <publisher-name>Enschede</publisher-name><publisher-loc>, The Netherlands</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0037"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Souitaris</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>Zerbinati</surname>, <given-names>S.</given-names></string-name>, &#x0026; <string-name><surname>Al-Laham</surname>, <given-names>A.</given-names></string-name></person-group> (<year>2007</year>). <article-title>Do entrepreneurship programmes raise entrepreneurial intention of science and engineering students? The effect of learning, inspiration and resources</article-title>, <source><italic>Journal of Business Venturing</italic></source>, Vol. <volume>22</volume>, No. <issue>4</issue>, pp. <fpage>566</fpage>&#x2013;<lpage>591</lpage>.</mixed-citation></ref>
+<ref id="cit0038"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stephen</surname>, <given-names>F. H.</given-names></string-name>, <string-name><surname>Urbano</surname>, <given-names>D.</given-names></string-name>, &#x0026; <string-name><surname>Hemmen</surname>, <given-names>S. V.</given-names></string-name></person-group> (<year>2005</year>). <article-title>The impact of institutions on entrepreneurial activity</article-title>, <source><italic>Managerial and Decision Economics</italic></source>, Vol. <volume>26</volume>, No. <issue>7</issue>, pp. <fpage>413</fpage>&#x2013;<lpage>419</lpage>.</mixed-citation></ref>
+<ref id="cit0039"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Taatila</surname>, <given-names>V. P</given-names></string-name></person-group> (<year>2010</year>). <article-title>Learning entrepreneurship in higher education</article-title>, <source><italic>Education + Training</italic></source>, Vol. <volume>52</volume> No. <issue>1</issue>, pp. <fpage>48</fpage>&#x2013;<lpage>61</lpage>.</mixed-citation></ref>
+<ref id="cit0040"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Thomaidou</surname>, <given-names>F.</given-names></string-name>, &#x0026; <string-name><surname>Politis</surname>, <given-names>T.</given-names></string-name></person-group> (<year>2008</year>). <chapter-title><italic>Study about the Trends and Prospects of higher education graduates&#x2019; employment in Greece</italic></chapter-title>. <publisher-loc>Athens</publisher-loc>: <publisher-name>Foundation for Economic and Industrial Research (in Greek).</publisher-name></mixed-citation></ref>
+<ref id="cit0041"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Wilson</surname>, <given-names>K</given-names></string-name></person-group>. (<year>2008</year>). <article-title>Entrepreneurship and Higher Education</article-title>, <chapter-title>chapter 5 in OECD</chapter-title>, <comment>Available:</comment> <ext-link ext-link-type="uri" xlink:href="http://http:\\www.oecd.org/dataoecd/10/13/42961567.pdf">http://www.oecd.org/dataoecd/10/13/42961567.pdf</ext-link>. (<comment>last accessed August 25, 2011</comment>).</mixed-citation></ref>
+</ref-list>
+</back></article>

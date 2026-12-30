@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">7780-23939-2-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The Development of a Rich Multimedia Training Environment for Crisis Management: Using Emotional Affect to Enhance Learning</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Bacon</surname>
+<given-names initials="L.">Liz</given-names>
+<prefix>Dr</prefix>
+</name>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Windall</surname>
+<given-names initials="G.">Gill</given-names>
+</name>
+<xref ref-type="corresp" rid="an0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>MacKinnon</surname>
+<given-names initials="L.">Lachlan</given-names>
+<prefix>Prof</prefix>
+</name>
+<xref ref-type="corresp" rid="an0003"/>
+</contrib>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Dr Liz Bacon <email>E.Bacon@gre.ac.uk</email></corresp>
+<corresp id="an0002">Gill Windall <email>G.F.Windall@gre.ac.uk</email></corresp>
+<corresp id="an0003">Prof Lachlan MacKinnon <email>L.Mackinnon@gre.ac.uk</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><italic>PANDORA is an EU FP7-funded project developing a novel training and learning environment for Gold Commanders, individuals who carry executive responsibility for the services and facilities identified as strategically critical e.g. Police, Fire, etc., in crisis management strategic planning situations. A key part of the work for this project is considering the emotional and behavioural state of the trainees, and the creation of more realistic, and thereby stressful, representations of multimedia information to impact on the decision-making of those trainees. Existing training models are predominantly paper-based, table-top exercises, which require an exercise of imagination on the part of the trainees to consider not only the various aspects of a crisis situation but also the impacts of interventions, and remediating actions in the event of the failure of an intervention. However, existing computing models and tools are focused on supporting tactical and operational activities in crisis management, not strategic. Therefore, the PANDORA system will provide a rich multimedia information environment, to provide trainees with the detailed information they require to develop strategic plans to deal with a crisis scenario, and will then provide information on the impacts of the implementation of those plans and provide the opportunity for the trainees to revise and remediate those plans. Since this activity is invariably multi-agency, the training environment must support group-based strategic planning activities and trainees will occupy specific roles within the crisis scenario. The system will also provide a range of non-playing characters (NPC) representing domain experts, high-level controllers (e.g. politicians, ministers), low-level controllers (tactical and operational commanders), and missing trainee roles, to ensure a fully populated scenario can be realised in each instantiation. Within the environment, the emotional and behavioural state of the trainees will be monitored, and interventions, in the form of environmental information controls and mechanisms impacting on the stress levels and decision-making capabilities of the trainees, will be used to personalise the training environment. This approach enables a richer and more realistic representation of the crisis scenario to be enacted, leading to better strategic plans, and providing trainees with structured feedback on their performance under stress</italic>.</p>
+</abstract>
+<counts>
+<fig-count count="3"/>
+<table-count count="0"/>
+<ref-count count="10"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<label>1.</label>
+<title>Introduction</title>
+<p>It is often argued that learning under stress, for example in studying for exams or meeting deadlines for submission of coursework, focuses the mind and results in faster processing, storage and recall of information. While there is often debate about the retention of that information and the knowledge thereby gained, there can be no doubt that this model is frequently self-imposed by students. Additionally, decision-making in stressful situations can be impacted by the affect of elements of the situation on the emotional and behavioural makeup of the decision-maker. This paper discusses the work of the EU FP7 Project, PANDORA, and describes a system currently being developed which is designed to use emotional affect in order to impact decision-making and enhance learning. The application under development is designed to enhance and expand training exercises for Gold Commanders in crisis management. Gold Commanders are specifically engaged in the development of strategic plans to deal with a wide range of potential crisis situations that can arise in civil society. These crisis situations could be:</p>
+<list list-type="bullet">
+<list-item><p>Natural events, such as extreme weather, earthquake, landslides, etc.</p></list-item>
+<list-item><p>Transport events, such as plane, train or vehicle crashes</p></list-item>
+<list-item><p>Service failures, such as electrical power plant failure, water supply failure, etc.</p></list-item>
+<list-item><p>Health crises, such as pandemics, epidemics, containment conditions</p></list-item>
+<list-item><p>Technology failures, breakdown of automated control systems, central services</p></list-item>
+<list-item><p>Policing and terrorism events</p></list-item>
+<list-item><p>Some combination of some or all of the above</p></list-item>
+</list>
+<p>In order to develop strategic plans to deal with such situations, individuals who carry executive responsibility for the services and facilities identified as strategically critical within these situations e.g. Police, Fire, Ambulance Service, Local Authorities, Health Service, are expected to work together. These individuals are identified as Gold Commanders, and their role is explicitly strategic. They are in overall control of the emergency. However, they will not generally be at the site of the emergency, but typically co-located in a control room. They will set the direction and propose solutions for the tactical (Silver) commanders to implement. Silver commanders will also typically not be physically present at the site of the emergency but give direction to operational commanders (Bronze) who are responsible for organising resources on the ground. In practice some Gold commanders may also have tactical or operational responsibility. Their objectives are to: save and protect life; relieve suffering; contain the emergency; provide the public with information; protect the health and safety of staff; safeguard the environment; protect property; maintain / restore critical services; maintain normal services appropriately; promote and facilitate self-help; facilitate the investigation / inquiry; facilitate community recovery and to evaluate and identify lessons learned.</p>
+<p>The training of Gold commanders to prepare them to manage a crisis is very important and is currently typically undertaken in two ways:</p>
+<list list-type="roman-lower">
+<list-item><p>Through the use of table-top exercises: These are low cost, paper-based exercises, with some limited audio-visual input, undertaken by groups of Gold commanders representing different emergency services etc. led by an expert trainer. These events take place in a dedicated training environment or in a standard meeting room at a Gold Commander venue, as required. The expert trainer provides guidance to the Gold commanders on the case study being used, tries to provide an intensive time constrained activity to simulate the pressure of a real crisis and provides feedback to the Gold commanders after the event. This type of training exercise can be easily organised and is cheap to run but it lacks the authentic feel of a real crisis which would place the Gold commanders under extreme pressure to make rapid and effective decisions.</p></list-item>
+<list-item><p>Real-world simulations: These train Gold commanders in the field through the use of simulation exercises. These are very effective, however they are also extremely expensive, time consuming to set up and require specialist equipment etc.</p></list-item>
+</list>
+<p>The purpose of these types of training events is to:</p>
+<list list-type="bullet">
+<list-item><p>Develop the collaborative skills of the trainees in formulating strategic responses across a number of organisations and events</p></list-item>
+<list-item><p>Develop the strategic thinking of the trainees in considering the implications of their decisions and the effects on other services</p></list-item>
+<list-item><p>Develop the responsive skills of trainees in formulating alternative strategies and remediating actions in the event of the failure of a strategic response</p></list-item>
+<list-item><p>Determine the strategic planning ability, decision-making capability, flexibility and capability under pressure of the trainees</p></list-item>
+<list-item><p>Develop skills to deal with the media, which are inevitably required in the event of a crisis.</p></list-item>
+</list>
+<p>However, as outlined above, the typical table top training model that is used has severe limitations in achieving these goals, and is almost entirely dependent on the ability of the trainer to engage and motivate the trainees, and to assess their performance subjectively in the training event.</p>
+<p>When a crisis occurs, human behaviour and preparedness is critical to the delivery of an effective solution and therefore training needs to be as realistic as possible. It is important to be able to simulate the information overload and related stress, together with the pressure in making decisions. PANDORA therefore aims to bridge the gap between the low cost, table top exercises and the expensive real world simulations by providing an on-line e-learning environment in which the group and the trainer can participate in a realistic, dynamically changing, time sensitive, immersive crisis simulation exercise, that allows trainees to practice their decision making and negotiation skills within a realistic, stress-controlled environment (see <xref ref-type="fig" rid="f0001">Figure 1</xref>).</p>
+<fig id="f0001">
+<label>Figure 1</label>
+<caption><title>The virtual training environment</title></caption>
+<graphic xlink:href="7780-23939-2-LE_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0002">
+<label>2.</label>
+<title>Background on Affective and Emotional Computing</title>
+<p>One of the key features of the training system developed for PANDORA is that it should provide an environment that engages the trainees on an emotional level. Ideally the trainees should experience emotions of a similar nature and intensity to those that they might experience when dealing with a real emergency. To this end their emotional state will be monitored and manipulated during the training in a variety of ways. This aspect of PANDORA is based on research into models of emotion, decision-making and learning.</p>
+<p>Research in neuroscience and psychology shows a strong connection between cognition and emotion. Cognition plays an important role in creating emotions. Emotions, in turn, cause a wide range of effects on attention, perception and cognitive processes involved in decision making, problem-solving and learning. Often the word affect is used instead of emotion and indicates that a wider range of factors than those classically considered as emotions are involved.</p>
+<p>A special issue on &#x201C;Affective modelling and adaptation&#x201D; of the User Modelling and User-Adapted Interaction Journal focuses on some issues that are relevant to PANDORA. In the introduction, affective computing is described as having four areas of interest. The first area is the analysis of affective states and the relationship between affection and cognition, such as learning. Second is the automatic recognition of affective states e.g. through facial expression or physiological measurements. The third area is the adaptation of a system in response to the affective state of the person. The fourth aspect of affective computing concerns the design of avatars able to exhibit affective states. The second of these areas is considered the most difficult i.e. the ability to precisely and accurately recognise the affective state of a person. Most of the work reported relates to tutoring systems and modelling affective states of learners (Carberry and de Rosis <xref ref-type="bibr" rid="cit0001">2008</xref>). Forbes-Riley et al. (2008) demonstrate how frustration and uncertainty influence learning and show that adding affective state to learning models increases the level of accuracy of the model. D&#x2019;Mello et al (<xref ref-type="bibr" rid="cit0002">2008</xref>) study the relationship between affect and features of interaction (such as the number of words in a student&#x2019;s response, response time etc.), and show that affect can be recognized by these. They consider a wider range of states than Forbes-Riley et al. (2008). McQuiggan et al. (<xref ref-type="bibr" rid="cit0006">2008</xref>) try to identify the level of student self-efficacy and confidence. The initial results of this study show that physiological response may be a predictor of self-efficacy. The work of Porayska-Pomsta et al (<xref ref-type="bibr" rid="cit0007">2008</xref>) derives a set of rules to adapt interactions with learners to their affective state. Yannakakis et al (<xref ref-type="bibr" rid="cit0008">2008</xref>) considers ways to estimate the level of engagement in games in order to adjust the virtual environment to the preferences of children.</p>
+<p>An important aspect of affective computing concerns the design of avatars able to exhibit affective states. The design and implementation of computational emotion models is needed in order to support this. Marsella and Gratch (2009) have carried out research aimed at building a stable computational model of emotions based on appraisal theory. <xref ref-type="fig" rid="f0002">Figure 2</xref> illustrates the relationship they see as existing between appraisal, emotion, coping and cognitive processes and illustrates the key sources of emotional dynamics.</p>
+<fig id="f0002">
+<label>Figure 2</label>
+<caption><title>Theoretical assumptions of the relationship between appraisal, emotion, coping and cognition, and the sources of dynamics (Marsella and Gratch <xref ref-type="bibr" rid="cit0004">2009</xref>).</title></caption>
+<graphic xlink:href="7780-23939-2-LE_F0002.jpg"/>
+</fig>
+<p>The EMA model has been empirically assessed for three particular types of coping strategies: Wishful Thinking, Resignation and Distancing (Marsella and Gratch 2009). Marsella, Gratch and Petta (<xref ref-type="bibr" rid="cit0005">2010</xref>) propose an analysis of the role and utility of computational models of emotions. Psychological theories of emotions are typically formalised with a high level of abstraction through not very formalised natural language. This implies a high level of abstraction and a lack of detail and rigour. In contrast, computational models require a greater degree of precision since the theory must be implemented through a computational model. In this light computational models lead to the identification of underlying assumptions and complexity that are usually hidden and that need to be managed. Computational models can then be seen as a way to substantiate theories as well as a framework for their construction.</p>
+</sec>
+<sec id="s0003">
+<label>3.</label>
+<title>Description of PANDORA work to-date</title>
+<sec id="s0004">
+<label>3.1</label>
+<title>Modes of delivery</title>
+<p>The PANDORA crisis training room, which is where training is conducted, is designed to work in three different modes. These are:</p>
+<list list-type="roman-lower">
+<list-item><p>Single site training &#x2013; this is where the training takes place in a physical room where the trainees and the trainer are co-located. The trainees sit around the table in the same way as they would have done for the paper-based table top exercise however, with PANDORA, a range of consoles are used to provide multimedia information using sound, pictures, maps, animations, videos etc. for example, to simulate receiving information about the crisis such as a news broadcast. Biometric sensors are also used to gather physiological information about the trainees to assist in an analysis of their stress levels etc. The trainer is able to configure the scenario to e.g. set up non-playing characters (NPC) to role play an emergency service not represented within the group of trainees; subject matter experts; represent higher control (HICON) such as Government ministers - these individuals would be above the level of Gold Commanders and have the authority to demand actions or constrain resources, and can impose their decisions on the crisis team and the scenario; lower control (LOCON) - these represent the lower levels of command within the crisis team, and can provide valuable feedback on the tactical level realisation of the strategy being developed by the Gold Commanders.</p></list-item>
+<list-item><p>Deployed training &#x2013; this is essentially the same as for the single site training however it is not delivered in a dedicated room, but elsewhere, for example at the site of one of the Gold commanders taking part in the training. The PANDORA system, equipment and setup must therefore be portable to enable this delivery mode to be realised.</p></list-item>
+<list-item><p>Distributed training &#x2013; in this mode, as shown in <xref ref-type="fig" rid="f0003">figure 3</xref>, the physical room is replaced by a virtual room and trainees participate through a web-based interface. The 3D virtual room contains non-playing characters. As with the other two modes these fulfil any key emergency service roles that are missing from the trainees. Each trainee is represented by their own avatar. It provides the same multimedia channels as the physical room to provide the trainees with information on the unfolding crisis with which they have to deal.</p></list-item>
+</list>
+<fig id="f0003">
+<label>Figure 3</label>
+<caption><title>In-world Slide Show, Streaming Video and Map Application</title></caption>
+<graphic xlink:href="7780-23939-2-LE_F0003.jpg"/>
+</fig>
+</sec>
+<sec id="s0005">
+<label>3.2</label>
+<title>PANDORA Architecture</title>
+<p>The underpinning architecture of the system is the same for all three deployment modes and is made up of several key components which are described below:</p>
+<list list-type="bullet">
+<list-item><p>The Crisis Module Framework &#x2013; This provides an event network to model a crisis scenario against a timeline, supporting the management of the training process including the introduction of decision points for trainees incorporated into events within the crisis scenario. Event network planning and mapping to timelines is managed through a knowledge-based approach, utilising rules stored in the Crisis Knowledge Base.</p></list-item>
+<list-item><p>The Behavioural Framework &#x2013; This considers the behaviour of trainees, based on a pre-determined user model, and feedback from a variety of biometric sensors and the trainer during the training session. This component shows how a complete loop crisis-stimuli/trainee-reaction/PANDORA-behaviour-analysis can be implemented and shown to work in a training environment.</p></list-item>
+<list-item><p>The Trainer Support Framework &#x2013; This allows the trainer to carry out three key functions:
+<list list-type="order">
+<list-item><p>The setup of a scenario for use with a particular group of trainees e.g. configuring an avatar to represent a missing trainee from one of the emergency services</p></list-item>
+<list-item><p>Customise a training session and dynamically update a scenario whilst it is being executed e.g. by compressing the timeline in which events occur and / or to interject additional events, in order to increase the stress levels of one of more of the trainees</p></list-item>
+<list-item><p>Record each run of the scenario so the trainer can review the training session after it has been completed with one or more trainees to reflect on the rationale for the decisions made and the alternative choices that could have been chosen during the simulation.</p></list-item>
+</list>
+</p></list-item>
+<list-item><p>The Emotion Engine &#x2013; This is a middleware component within the PANDORA system, providing facilities for the development, configuration and introduction of non-playing characters (NPC) into the crisis scenario to interact with the trainees, and multimedia information assets, tagged for emotional affect. The NPC framework also permits the trainer to take control of an NPC to provide direct inputs, in specific events, to the trainees. The Affective Framework, which is a sub-component of the emotion engine, manages a repository of affectively tagged multimedia assets, and uses inputs from the behavioural framework and local mashup rules to produce combinations of those assets to provide emotionally and behaviourally affective information to the trainees. The output of the Emotion Engine, generated through the Environment Framework Builder, is a rendering specification describing the environmental conditions, multimedia information assets and NPCs to be generated in the training environment.</p></list-item>
+<list-item><p>The Emulated Crisis Room &#x2013; in essence this is the trainee environment, since the rendering of the information generated from the other components is realised within this component.</p></list-item>
+<list-item><p>Integration of the above components is managed through a middleware model that has been developed for the project, and various test beds and test harnesses are also being constructed specifically to meet the needs of the PANDORA system.</p></list-item>
+</list>
+</sec>
+<sec id="s0006">
+<label>3.3</label>
+<title>Design for Emotional Affect</title>
+<p>This section describes in more detail how the emotional affect is created by the PANDORA e-learning environment through both behavioural simulation and modelling, and the Emotion Engine.</p>
+<p>The focus of the behavioural simulation and modelling functionality is to:</p>
+<list list-type="bullet">
+<list-item><p>Select, model and monitor the relevant human factors or psychological variables that can influence decision making</p></list-item>
+<list-item><p>Develop a model able to represent trainees&#x2019; actual behaviour/profile</p></list-item>
+<list-item><p>Propose (plan) high level personalised training goals and user interactions for the crisis planner.</p></list-item>
+</list>
+<p>The trainee model takes into account both psycho-physiological parameters e.g. heartbeat rate, personality traits, self-efficacy and pedagogical parameters like training methods. User profiles are developed by asking the trainees to take neuropsychological and psychological tests in advance of the training in order to assess factors such as self-efficacy, self-estimate, affective style, anxiety etc. The PANDORA system will then determine a personalised training path for each trainee, customised with difficulty levels and challenges.</p>
+<p>PANDORA must also have the ability to relate a user&#x2019;s emotional and psychological aspects within a computational user model that is able to recreate physical effects. The Emotion Engine has been designed with two components outlined as follows:</p>
+<list list-type="bullet">
+<list-item><p>An NPC Framework, which can provide representations ranging from simple text information through to full avatar representation (dependent on the mode of deployment of the system) and can represent emotion within those characters within the limitations of the media format used and the current state of the art in emotion representation.</p></list-item>
+<list-item><p>An Affective State Framework, which maintains a repository of multimedia assets related to the training scenario, tagged according to potential emotional affect and linked, where appropriate, to events in the scenario event network. This Framework can combine assets using mashup rules to create emotionally affective multimedia artefacts, subject to the requirements generated from the Behavioural Framework.</p></list-item>
+</list>
+<p>The emotional and behavioural condition of the trainees will be monitored in the Behavioural Framework, which will provide input to the Affective State Framework, primarily associated with determining the level of affective input to provide to the trainees, individually or as a group. This information can be pre-determined within the event network, dynamically created by the behavioural framework on an individual or group basis, or input directly by the trainer through that framework.</p>
+<p>Within the Affective State Framework a local Multimedia Asset Store will provide a repository for a wide variety of multimedia assets developed to support the scenarios. Each of these assets will be meta-tagged with an XML emotion mark-up language specification, adapted specifically for PANDORA, which will provide standard information on the type and nature of the asset, the media channels for which it is appropriate, the potential for combination with other multimedia assets, duration, etc. It will also indicate an affective level that the asset individually can be expected to engender in the trainees, based on an affective scale defined and categorised for the PANDORA project. These assets can also be specifically tagged for use in specified events in training scenarios, to support the rapid selection of assets.</p>
+<p>The key concept to consider in the development of multimedia information representations for the trainees is the affective impact that combinations of these assets may have. It is standard practice in film and TV design and production to utilise combinations of environmental outputs to generate affective conditions, often referred to as <italic>ambience</italic>. While in the PANDORA environment there will be no background music to create mood, it will be possible to use audio effects to reinforce outputs generated from a crisis situation. The use of video images combined with TV style voice-overs will permit differential levels of anxiety in the voice-over to be associated with the same images, permitting reuse to change the affective impact related to the same information, and a number of similar techniques may be applied to video and audio information. By using an XML-based tagging for multimedia assets, it becomes possible to use rule-based mechanisms to combine multimedia assets and create mashups to achieve a desired level of emotional affect within the environment. Information management techniques, such as overloading the media channels with multiple inputs, noisy media channels, missing and incomplete information, and media channel failures, can all also be used to impact the stress level of the trainees. Given that the system can identify the current emotional and behavioural level of the trainees, and for the purposes of the training event a target emotional level can be identified, then the Affective State Framework can be used to manage the information presentation to the trainees to impact on their emotional state on a trajectory towards the target level. The efficacy of affective impact of particular approaches will be determined from changes to the emotional and behavioural level of the trainees, determined by the Behavioural Framework. This information will be used to enable the system to learn and adapt the rules and techniques to provide more effective affective controls.</p>
+</sec>
+<sec id="s0007">
+<label>3.4</label>
+<title>Summary of key PANDORA features</title>
+<p>The PANDORA system addresses the shortcomings of the existing training model, enhances the range and scope of the training events, and offers the potential for future development by:</p>
+<list list-type="bullet">
+<list-item><p>Offering a fully-featured multimedia environment to provide information to the trainees, including audio, video, maps, texts, email, graphics and text;</p></list-item>
+<list-item><p>Developing a structured, timeline-based, sequence of events, crisis scenario model running in a computer-based simulation environment controlled by the trainer;</p></list-item>
+<list-item><p>Providing real-time operational inputs demonstrating strategic decision outcomes to trainees, asking them to dynamically revise strategic plans and decisions;</p></list-item>
+<list-item><p>Capturing trainee behaviour and emotional state, through the use of pre-event information capture, direct sensor inputs, self-reporting by trainees, and trainer inputs, and using affective media effects and information presentation techniques to induce changes to those behavioural and emotional states;</p></list-item>
+<list-item><p>Providing a graphical virtual representation of the training environment to support on-line distributed training events;</p></list-item>
+<list-item><p>Providing virtual characters, in any form from textual through to full animation, to engage in the event, including replacements for missing trainees, to ensure the full scenario enactment is supported in all training events;</p></list-item>
+<list-item><p>Providing the trainer with a full control system for the training event, including the ability to change events, add new events, expand and compress timelines, provide direct interventions into the scenario, and increase or decrease the emotional stress applied to individual trainees;</p></list-item>
+<list-item><p>Maintaining a detailed log of the training event, to permit rerun of some or all events, modelling of individual trainee performance, and capture of relevant and useful events as exemplars for future training;</p></list-item>
+<list-item><p>Maintaining configurable scenario models, knowledge, multimedia asset and databases to enable the system to build a wide range of crisis scenarios, to use as training events for those involved in crisis management at all levels.</p></list-item>
+</list>
+</sec>
+</sec>
+<sec id="s0008">
+<label>4.</label>
+<title>Contribution to the EmotionML standard</title>
+<p>Emotion Markup Language (EmotionML) is an XML-based language designed to represent emotion in a machine-readable manner. It is going through the W3C standards process and is currently at the &#x201C;Working Draft&#x201D; stage (W3C, <xref ref-type="bibr" rid="cit0009">2010a</xref>). EmotionML is intended to be used as a plug-in language i.e. to be used in conjunction with other XML languages such as SMIL.</p>
+<p>The main areas in which EmotionML is expected to be applied are:</p>
+<list list-type="alpha-lower">
+<list-item><p>Annotation of data and media</p></list-item>
+<list-item><p>Recognition of emotion expressed by people</p></list-item>
+<list-item><p>Simulation of emotion by technological artefacts.</p></list-item>
+</list>
+<p>All three of these areas are relevant to PANDORA, and so from the inception of the project, EmotionML was considered as a likely technology for use in its implementation.</p>
+<p>Detailed consideration of how EmotionML could be used to implement aspects of PANDORA revealed a several potential issues with the version 1.0 or the draft standard. Three of these are outlined below:</p>
+<list list-type="bullet">
+<list-item><p>EmotionML considers scales (e.g. for representing intensity of emotion) to be continuous, linear values. This may not be adequate to capture important information in PANDORA. In some cases scales may need to be logarithmic or take into account the notion of a &#x201C;tipping point&#x201D;. In other cases it may be important to be able to represent discrete values.</p></list-item>
+<list-item><p>EmotionML allows for different vocabularies (e.g. for representing the category of emotion). The need for this is the lack of agreement amongst professionals, such as psychologists, about a single vocabulary. The problem of having a multiplicity of vocabularies, especially with none being specified as a default, is that of interoperability. As PANDORA moves beyond a pilot project it is likely it will need to interact with external systems e.g. to use media originated and annotated externally and so interoperability will be important.</p></list-item>
+<list-item><p>EmotionML allows for emotions to be tagged with a timestamp. In PANDORA data received from monitoring the trainees&#x2019; affective state will be received in a stream throughout training and it will be useful to be able to represent the identification of emotion as starting at a time offset within the session.</p></list-item>
+</list>
+<p>These issues and a description of planned use-cases for EmotionML in implementing PANDORA were discussed at a W3C EmotionML Workshop in October 2010 and will be taken into account when revising the draft standard (MacKinnon Windall and Bacon <xref ref-type="bibr" rid="cit0003">2010</xref>, W3C <xref ref-type="bibr" rid="cit0010">2010b</xref>).</p>
+</sec>
+<sec id="s0009">
+<label>5.</label>
+<title>Conclusion and Future Work</title>
+<p>The PANDORA project will produce an advanced training system, targeted specifically at Gold commanders in crisis management scenarios. Since Gold commanders represent the strategic level of crisis planning, improving the training and thereby the efficacy of their strategic thinking and the design of their remediation plans, will have a significant beneficial effect in the handling of a variety of different crisis. Better crisis management will have significant socio-economic impacts, in terms of reduced casualty rates, faster and more efficient remediation, reduced loss of working time, reduced loss of productivity and improved coordination of expensive resources. Additionally, since the project will provide different deployment models for the training scenarios, it becomes possible to train larger numbers both at strategic and tactical levels, utilising distributed virtualised representations of information, and thereby advance the training scenarios into fully immersive digital environments. Such an approach will enable the use of varied training scenarios that are too expensive for physical simulations to be realised in virtual form, thereby enabling training activities that are not currently practical. Again this will have significant socio-economic benefits, in the ability of crisis managers to develop more wide-ranging, complex and detailed strategies and remediating actions to deal with the ever-growing range of crises that they might be called on to manage. The use of the PANDORA system in different partner countries within Europe will also support the sharing of best practices in crisis management, scenario information and experiences and will promote understanding of different response modes related to cultural, legal and social variations, which would be of particular importance when dealing with crises that cross national boundaries.</p>
+<p>Whilst the PANDORA system is currently being developed for crisis management training, the e-learning architecture and component model is not specific to this particular situation and could be used for a variety of different training needs, since the key component is a scenario that can be modelled as a set of discrete events against a timeline. We can envisage a large number of different application areas ranging from business planning, through health and social care, to regional infrastructure planning, all of which could be modelled within the PANDORA system and then used for simulation and training purposes. In fact, if we consider that the PANDORA system offers a visualisation and simulation environment to support event network based scenarios, we can consider its use for almost any timeline-based process. The benefits of the training environment, which include the modelling of the behaviour of trainees, the potential for customisation of the immediate training session by the trainer, and the introduction of affective elements to impact the emotions and behaviours of the trainees, provide a range of facilities that could be utilised in different ways. Using the PANDORA approach to provide training for a variety of different sectors and scenarios would give Europe a significant lead in the use of visualisation and simulation technologies to provide learning experiences that would otherwise be too expensive, too dangerous or simply impracticable for the general workforce. The socio-economic and social impacts of the widespread use of high quality simulation and visualisation in distributed virtual environments to provide realistic learning experiences would be extremely significant.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgement to EU</title>
+<p>This paper is a product of research and development by consortium members of the PANDORA project funded by an EU grant under FP7-ICT-SEC-2007-1, grant number 225387.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Carberry</surname>, <given-names>S.</given-names></string-name> <string-name><surname>de Rosis</surname>, <given-names>F</given-names></string-name></person-group>. <article-title>Introduction to special Issue on &#x201C;Affective modelling and adaptation&#x201D;</article-title>, <source>User Modelling and User-Adapted Interaction,</source> v.<volume>18</volume> n.<issue>1-2</issue>, p.<fpage>1</fpage>-<lpage>9</lpage>, February <year>2008</year>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>D&#x2019;Mello</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Craig</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Witherspoon</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>McDaniel</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>Graesser</surname>, <given-names>A</given-names></string-name></person-group>.: <article-title>Automatic detection of learner&#x2019;s affect from conversational cues</article-title>. <source>User Modelling and User-Adapted Interaction, User Modelling and User-Adapted Interaction</source>, v.<volume>18</volume> n.<issue>1-2</issue>, p. <fpage>45</fpage>-<lpage>80</lpage>, February <year>2008</year>;</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>MacKinnon</surname> <given-names>Lachlan</given-names></string-name>, <string-name><surname>Windall</surname> <given-names>Gill</given-names></string-name>, <string-name><surname>Bacon</surname> <given-names>Liz</given-names></string-name></person-group>, <source>Tracking and Influencing Trainee Emotions in a Crisis-PlanningScenario, W3C</source>, <comment><ext-link ext-link-type="uri" xlink:href="http://www.w3.org/2010/10/emotionml/papers/mackinnon.pdf">http://www.w3.org/2010/10/emotionml/papers/mackinnon.pdf</ext-link></comment></mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Marsella</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Gratch</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2009</year>). <article-title>EMA: a process model of appraisal dynamics</article-title>. <source>Cognitive Systems Research</source>, <volume>10</volume>(<issue>1</issue>), <fpage>70</fpage>&#x2013;<lpage>90</lpage>;</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Marsella</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Gratch</surname>, <given-names>J.</given-names></string-name> <string-name><surname>Petta</surname>. <given-names>P.</given-names></string-name></person-group>, (<year>2010</year>) <article-title>Computational Models of Emotion</article-title>. In in <person-group person-group-type="editor"><string-name><surname>Scherer</surname>, <given-names>K.R.</given-names></string-name>, <string-name><surname>B&#x00E4;nziger</surname>, <given-names>T.</given-names></string-name>, &#x0026; <string-name><surname>Roesch</surname>, <given-names>E</given-names></string-name></person-group>. (Eds.) <source>A blueprint for an affectively competent agent: Cross-fertilization between Emotion Psychology, Affective Neuroscience, and Affective Computing</source>. <publisher-loc>Oxford</publisher-loc>: <publisher-name>Oxford UniversityPress</publisher-name>, <year>2010</year></mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McQuiggan</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Mott</surname>, <given-names>B.W.</given-names></string-name>, <string-name><surname>Lester</surname>, <given-names>J</given-names></string-name></person-group>.: <article-title>Modelling self-efficacy in intelligent tutoring systems: an inductive approach. User Model</article-title>. <source>User Modelling and User-Adapted Interaction</source>, v.<volume>18</volume> n.<issue>1-2</issue>, p.<fpage>81</fpage>-<lpage>123</lpage>, February <year>2008</year>;</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Porayska-Pomsta</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Mavrikis</surname>, <given-names>M.</given-names></string-name>, and <string-name><surname>Pain</surname>, <given-names>H</given-names></string-name></person-group>. <article-title>Diagnosing and acting on student affect: the tutor&#x2019;s perspective</article-title>. <source>User Modelling and User-Adapted Interaction: The Journal of Personalization Research</source>, <volume>18</volume>:<fpage>125</fpage>&#x2013;<lpage>173</lpage>, <year>2008</year>;</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yannakakis</surname>, <given-names>G. N.</given-names></string-name>, <string-name><surname>Hallam</surname>, <given-names>J.</given-names></string-name>, and <string-name><surname>Lund</surname>, <given-names>H. H</given-names></string-name></person-group>. (<year>2008</year>) <article-title>Entertainment Capture through Heart Rate Activity in Physical Interactive Playgrounds. User Modelling and User-Adapted Interaction, Special Issue:</article-title> <source>Affective Modelling and Adaptation</source>, <volume>18</volume>(<issue>1-2</issue>):<fpage>207</fpage>&#x2013;<lpage>243</lpage>, February <year>2008</year>;</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="web"><collab>W3C</collab> <year>2010a</year>, <source>Emotion Markup Language (EmotionML) 1.0</source>, <ext-link ext-link-type="uri" xlink:href="http://www.w3.org/TR/emotionml/">http://www.w3.org/TR/emotionml/</ext-link></mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="web"><collab>W3c</collab> <year>2010b</year>, <source>W3C Emotion Markup Language Workshop &#x2014; Summary</source>, <ext-link ext-link-type="uri" xlink:href="http://www.w3.org/2010/10/emotionml/summary.html">http://www.w3.org/2010/10/emotionml/summary.html</ext-link></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

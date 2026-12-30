@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">23575-110933-2-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Risk Factors for Methicillin-resistant <italic>Staphylococcus aureus</italic> in Diabetic Foot Infections</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Lavery</surname>
+<given-names initials="L.A.">Lawrence A.</given-names>
+</name>
+<degrees>DPM, MPH</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>La Fontaine</surname>
+<given-names initials="J.">Javier</given-names>
+</name>
+<degrees>DPM, MS</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bhavan</surname>
+<given-names initials="K.">Kavita</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Kim</surname>
+<given-names initials="P.J.">Paul J.</given-names>
+</name>
+<degrees>DPM, MS</degrees>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Williams</surname>
+<given-names initials="J.R.">Jayme R.</given-names>
+</name>
+<degrees>DPM</degrees>
+<xref ref-type="aff" rid="aff0005"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hunt</surname>
+<given-names initials="N.A.">Nathan A.</given-names>
+</name>
+<degrees>DPM</degrees>
+<xref ref-type="aff" rid="aff0006"/>
+</contrib>
+<aff id="aff0001"><label>*</label>Professor, Department of Plastic Surgery, University of Texas Southwestern Medical Center, Dallas Texas</aff>
+<aff id="aff0002"><label>**</label>Associate Professor, Department of Plastic Surgery, University of Texas Southwestern Medical Center, Dallas Texas</aff>
+<aff id="aff0003"><label>&#x221E;</label>Assistant Professor, Department of Medicine, Infectious Disease, University of Texas Southwestern Medical Center, Dallas Texas</aff>
+<aff id="aff0004"><label>&#x2021;</label>Associate Professor, Department of Plastic Surgery, Georgetown University, Washington, DC</aff>
+<aff id="aff0005"><label>&#x2020;</label>Solo Private Practice, Granbury, Texas</aff>
+<aff id="aff0006"><label>&#x00A7;</label>Private Practice, Orthopaedic &#x0026; Spine Center of the Rockies, Fort Collins, CO</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding address: Department of Plastic Surgery, University of Texas Southwestern Medical Center, 5323 Harry Hines Blvd., MSC 8560 Dallas Texas 75390</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-27"><day>27</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Objective:</bold> The purpose of this study was to evaluate risk factors for Methicillin-resistant <italic>Staphylococcus aureus</italic> (MRSA) in patients hospitalized for diabetic foot infections.</p>
+<p><bold>Methods:</bold> We reviewed hospital admissions for foot infections in patients with diabetes which had nasal swabs, and anaerobic and aerobic tissue cultures at the time of admission. Data collected included patient characteristics and medical history to determine risk factors for developing an MRSA infection in the foot.</p>
+<p><bold>Results:</bold> The prevalence of MRSA in these infections was 29.8%. Risk factors for MRSA diabetic foot infections were history of MRSA foot infection, MRSA nasal colonization and multi-drug resistant organisms (p &#x003C; 0.05). Positive predictive value (PPV) and negative predictive value (NPV) of nasal colonization with MRSA to identify MRSA diabetic foot infections were 66.7% and 80.0% (sensitivity 41%, specificity 90%). Admission from a nursing home was not a significant risk factor.</p>
+<p><bold>Conclusion:</bold> Positive nasal swabs are not predictive of the infecting agent, however, a negative nasal swab rules out MRSA as the infecting agent in foot wounds with 90% accuracy.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title><kwd>MRSA</kwd><kwd>infection</kwd><kwd>diabetic foot</kwd><kwd>ulcer</kwd></kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="16"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Approximately one-in-four people with diabetes will develop an ulcer during their lifetime and as many as half of these ulcerations will develop an infection (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>). Early diagnosis is key to adequate treatment and appropriate precautions to prevent the spread of infection, especially with resistant bacterial strains and immunocompromised individuals.   <italic>Staphylococcus aureus</italic> is the most common infecting organism in diabetic foot infections. As many as 46% of <italic>Staphylococcus aureus</italic> isolates are Methicillin resistant <italic>Staphylococcus aureus</italic> (MRSA) (<xref ref-type="bibr" rid="cit0003">3</xref>). Identifying risk factors for MRSA infections could improve prevention and treatment in diabetic foot infections, reduce resistance patterns and reduce health-care costs. Current literature involving MRSA and diabetic foot ulcers primarily involves studies that evaluate wound colonization and not clinically infected wounds. The objective of this study was to evaluate risk factors for MRSA in patients with diabetic foot infections requiring hospital admission.</p>
+</sec>
+<sec id="s0002">
+<title>Research Design and Methods</title>
+<p>This is a retrospective cohort study of 57 consecutive patients hospitalized for diabetic foot infections.  Institutional Review Board approval was obtained prior to data collection. Data was abstracted to evaluate potential risk factors for diabetic foot infections. Patients included in the analysis had both nasal swabs at the time of admission, and anaerobic and aerobic wound cultures from deep tissue specimens collected in the operating room. Briefly, once the patient arrived to the operating room, the affected foot was prepared with aseptic technique.  Once the infected area was addressed surgically, infected tissue was acquired and sent in their respective container to microbiology.  The diagnosis of infection was based on criteria from the Infectious Disease Society of America and the International Working Group on the Diabetic Foot. (<xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0005">5</xref>).  We evaluated age, gender, diabetes type, glycated hemoglobin, amputation, neurovascular status, tobacco use, previous hospitalization, nursing home residence and antibiotic therapy in the 12 months prior to admission. Peripheral Arterial Disease (PAD) was defined as a non-palpable foot pulse or an ankle brachial index &#x003C; 0.70. Neuropathy was defined as inability to detect a 10 gram Semmes-Weinstein monofilament at 1 location out of 10 sites, or absent vibratory sensation with a 128 hertz tuning fork at the hallux. We evaluated the positive and negative predictive value and sensitivity and specificity of nasal swabs, history of MRSA diabetic foot infections, and multi-drug resistant organisms to diagnose MRSA foot infection. Due to the small sample size, univariate analysis was conducted.  Chi squared test was used to evaluate factors contributing to MRSA diabetic foot infections using a 95% confidence interval and an alpha of 0.05.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>Demographics are provided in <xref ref-type="table" rid="t0001">Table 1</xref>. The prevalence of <italic>Staphylococcus aureus</italic> in diabetic foot infections was 42.1%; 70% of these isolates were methicillin resistant.  Overall, the prevalence of MRSA in diabetic foot infections was 29.8%.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Risk factors and outcomes associated with methicillin resistance Staphylococcusaureus (MRSA) in diabetic foot infections</title></caption>
+<table>
+<tbody><tr><td align="left"><bold>Table 1</bold></td>
+<td align="center">MRSA Negative n = 40</td>
+<td align="center">MRSA Positive n = 17</td>
+<td align="center">P- Value</td>
+</tr>
+<tr><td align="left">Age</td>
+<td align="char" char=".">60.1 (15.38)</td>
+<td align="char" char=".">59.0 (14.25)</td>
+<td align="char" char=".">0.78</td>
+</tr>
+<tr><td align="left">Gender % Male</td>
+<td align="char" char=".">65.0%</td>
+<td align="char" char=".">70.6%</td>
+<td align="char" char=".">0.68</td>
+</tr>
+<tr><td align="left">% Type 2 Diabetes</td>
+<td align="char" char=".">75.0%</td>
+<td align="char" char=".">88.2%</td>
+<td align="char" char=".">0.26</td>
+</tr>
+<tr><td align="left">HgA1C</td>
+<td align="char" char=".">9.57 (3.28)</td>
+<td align="char" char=".">9.80 (2.34)</td>
+<td align="char" char=".">0.80</td>
+</tr>
+<tr><td align="left">Current Tobacco Use</td>
+<td align="char" char=".">32.50%</td>
+<td align="char" char=".">47.00%</td>
+<td align="char" char=".">0.30</td>
+</tr>
+<tr><td align="left">Peripheral Vascular Disease ABI&#x003C;0.9</td>
+<td align="char" char=".">58.10%</td>
+<td align="char" char=".">52.60%</td>
+<td align="char" char=".">0.69</td>
+</tr>
+<tr><td align="left">Ankle Brachial Index</td>
+<td align="char" char=".">1.06 (0.59)</td>
+<td align="char" char=".">1.22 (0.51)</td>
+<td align="char" char=".">0.50</td>
+</tr>
+<tr><td align="left">Peripheral Neuropathy</td>
+<td align="char" char=".">90.0%</td>
+<td align="char" char=".">88.2%</td>
+<td align="char" char=".">0.84</td>
+</tr>
+<tr><td align="left">Previous Hospitalization &#x003C;12 months</td>
+<td align="char" char=".">82.5%</td>
+<td align="char" char=".">100%</td>
+<td align="char" char=".">0.07</td>
+</tr>
+<tr><td align="left">Nursing Home Resident</td>
+<td align="char" char=".">17.5%</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0.07</td>
+</tr>
+<tr><td align="left">Previous MRSA Antibiotics &#x003C;12 months</td>
+<td align="char" char=".">45.0%</td>
+<td align="char" char=".">58.8%</td>
+<td align="char" char=".">0.34</td>
+</tr>
+<tr><td align="left">Previous Antibiotics &#x003C; 12 months</td>
+<td align="char" char=".">52.5%</td>
+<td align="char" char=".">64.7%</td>
+<td align="char" char=".">0.40</td>
+</tr>
+<tr><td align="left">Positive Nasal Swab</td>
+<td align="char" char=".">7.5% (4)</td>
+<td align="char" char=".">41.2% (7)</td>
+<td align="char" char=".">0.002</td>
+</tr>
+<tr><td align="left">History + MRSA foot infection &#x003C;12 months</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">23.5% (4)</td>
+<td align="char" char=".">0.001</td>
+</tr>
+<tr><td align="left">Multidrug Resistant Organism (&#x2265; 2 pathogens)</td>
+<td align="char" char=".">47.5% (19)</td>
+<td align="char" char=".">82.4% (14)</td>
+<td align="char" char=".">0.02</td>
+</tr>
+<tr><td align="left">OUTCOMES</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr><td align="left">Length of Stay Days (SD)</td>
+<td align="char" char=".">6.02 (4.16)</td>
+<td align="char" char=".">4.95 (3.46)</td>
+<td align="char" char=".">0.36</td>
+</tr>
+<tr><td align="left">Amputation During Hospitalization</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char=".">0.69</td>
+</tr>
+<tr><td align="left">None</td>
+<td align="char" char=".">32.5%</td>
+<td align="char" char=".">41.2%</td>
+<td align="char" char=".">0.75</td>
+</tr>
+<tr><td align="left">Foot</td>
+<td align="char" char=".">65.0%</td>
+<td align="char" char=".">58.8%</td>
+<td align="char" char=".">0.89</td>
+</tr>
+<tr><td align="left">Leg</td>
+<td align="char" char=".">2.5%</td>
+<td align="char" char=".">0</td>
+<td align="char" char="."></td>
+</tr>
+<tr><td align="left">Osteomyelitis</td>
+<td align="char" char=".">1.5%</td>
+<td align="char" char=".">17.6%</td>
+<td align="char" char=".">0.80</td>
+</tr></tbody></table>
+</table-wrap>
+<p>There was no difference in the length of hospitalization, bone infection or amputation in patients with MRSA compared to non-MRSA diabetic foot infections (<xref ref-type="table" rid="t0001">Table 1</xref>). We identified three risk factors associated with MRSA infection: the presence of multi-drug resistant organisms, history of a MRSA diabetic foot infection and a positive MRSA nasal culture (p&#x003C;0.05). There was a trend that previous hospitalization in the last twelve months was associated with MRSA (p=0.07). Several traditional risk factors for MRSA were not associated with diabetic foot infections, such as previous antibiotic treatment (p=0.40). None of the patients with MRSA were nursing home residents, and 17.5% of the patients with other bacterial pathogens were from nursing homes (p=0.07).</p>
+<p>Positive predictive value (PPV) and negative predictive value (NPV) of nasal colonization with MRSA to identify MRSA diabetic foot infections were 66.7% and 80.0% (sensitivity 41%, specificity 90%). Patients with MRSA nasal cultures were 8 times more likely to have an MRSA diabetic foot infection (OR 8.0 CI 2.05-31.02). The PPV and NPV for a previous MRSA foot infection were 100% and 75.5% (sensitivity 23.5%, specificity 100%). PPV and NPV for multi-drug resistant organisms were 40% and 86.4% (sensitivity 82.4%, specificity 47.5%).  The positive likelihood ratios were as followed: positive nasal swab was 4.11; previous history of MRSA infection was 0.23, and multi-drug resistance 1.73.  The negative likelihood ratios were as followed: positive nasal swab was 0.65; previous history of MRSA infection was 0.76, and multi-drug resistance was 0.33.</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>MRSA is an increasing problem in industrialized countries. It is commonly believed to be an important cause of poor outcomes, increased length of hospital stay, increased cost and increased mortality (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>). However, in patients with diabetic foot infections, MRSA has not been demonstrated to be associated with longer hospitalization or more amputations (<xref ref-type="bibr" rid="cit0008">8</xref>&#x2013;<xref ref-type="bibr" rid="cit0011">11</xref>). In our study, we identified three risk factors associated with MRSA infection: the presence of multi-drug resistant organisms, history of a MRSA diabetic foot infection and a positive MRSA nasal culture.   There was no difference in amputations, amputation level, length of hospital stay, or bone infections in patients with MRSA diabetic foot infections.  However, nursing home resident was not a risk factor for MRSA.</p>
+<p>Modalities to diagnose and prevent MRSA infections are expensive. To address concerns about MRSA infections some hospitals have adopted protocols to isolate patients transferred from nursing homes or with existing wounds. In addition, some institutions collect nasal swabs of all patients admitted to the hospital in order to identify MRSA carriers. Antibiotic coverage with Vancomycin for MRSA is often standard protocol for diabetic foot infections, even when there are no risk factors for MRSA.</p>
+<p>Treating every diabetic foot infection for MRSA is likely to lead to an increase in resistance as well as raise the healthcare cost burden. Conventional risk factors for hospital and community acquired MRSA infections may not apply to diabetic foot infections. For MRSA infections that involve other sites, previous hospitalizations, nursing home residence, immunocompromised patients, previous antibiotic therapy, history of MRSA, and open wounds have all been risk factors for MRSA infections (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>) . Current literature suggests only a few of the traditional MRSA risk factors apply in diabetic foot infections.</p>
+<p>Most studies discuss risk factors for diabetic foot ulcer colonization with MRSA and not clinical infection. These studies have identified that a history of MRSA infection, chronic wounds, previous hospitalization and nasal swabs are associated with the colonization of diabetic foot ulcers with MRSA (<xref ref-type="bibr" rid="cit0009">9</xref>, <xref ref-type="bibr" rid="cit0010">10</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>). We identified only one study that evaluated patients admitted to the hospital with diabetic foot infections and their associated risk factors (<xref ref-type="bibr" rid="cit0015">15</xref>). Yates identified previous hospitalization for the same ulceration, chronic wounds and inpatient treatment as risk factors. However, he did not evaluate nasal swabs, history of MRSA infection, previous antibiotic use, nursing home residence, peripheral arterial disease or multi-drug-resistant organisms.  A recent study by Taha looked at 222 S. aureus isolation (<xref ref-type="bibr" rid="cit0016">16</xref>).  Seventy one (30.87%) of the patients was S. aureus infection diabetic foot with nasal carriage. Among diabetic foot infection and nasal carriage patients, 40.85% of S. aureus were considered as methicillin resistant S. aureus.  However, the author does not specify the severity of the infection.  We evaluated a population of high risk patients with severe diabetic foot infections that required hospitalization, whose care is costly and have poor outcomes. In addition, we relied on tissue specimens rather than swab cultures to isolate bacterial pathogens.</p>
+<p>This study shares many of the same limitations present in any retrospective study. The most important limitation is the accuracy of the data and consistency of operational definitions for clinical criteria. In addition, our sample size may not have been large enough to identify all of the contributing risk factors for MRSA infections. For instance, there was a trend for previous hospitalizations in the last 12 months being a risk factor for MRSA infection (p=0.07).  However, a positive likelihood ratio of 4.11 indicates that a positive MRSA nasal swab is 4 times more likely to occur in patients with diabetic foot infection involving MRSA.  Thus, nasal swab may be an easy test to identify those patients with diabetic foot infection that MRSA may be involved, allowing immediate intravenous antibiotics.  The study is probably underpowered to identify factors such as previous hospitalizations that may help physicians develop better guidelines for MRSA therapy for patients admitted to the hospital for diabetic foot infections. However, this preliminary work will help develop an adequate sample size justification to plan prospective studies. Even though the number of study subjects was small, there were several risk factors associated with MRSA from deep tissue cultures, which may suggest that the associations are robust and clinically relevant.</p>
+<p>To address MRSA infections more effectively, we may need to consider a paradigm shift in the rationale to culture diabetic foot ulcers. The standard of care advocated by the Infectious Disease Society of America guidelines is to culture wounds only when clinical signs of infection are present (<xref ref-type="bibr" rid="cit0002">2</xref>). Nasal colonization for MRSA is associated with clinical infections; however, for diabetic foot infections it seems more logical to culture existing wounds, since they are more likely to be the direct source of bacterial pathogens. Tissue cultures of non-infected diabetic foot ulcers could identify MRSA carriers and direct antibiotic selection to high risk patients in the outpatient and inpatient setting if they develop clinical infections. This could prevent an increase in drug resistance and reduce hospital costs. Also, we hope the data presented on this article help the clinician in identifying those patients at risk to develop MRSA infection once the patient develops an ulcer.</p>
+</sec>
+</body><back>
+<ack><title>Acknowledgements</title>
+<p>No conflict of interest, assistance, financial support, or prior publication of the study exists.</p></ack>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lavery</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name>, <string-name><surname>Murdoch</surname> <given-names>DP</given-names></string-name>, <string-name><surname>Peters</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Lipsky</surname> <given-names>BA</given-names></string-name></person-group>. <article-title>Validation of the Infectious Diseases Society of America&apos;s diabetic foot infection classification system</article-title>. <source>Clin Infect Dis</source> <year>2007</year>; <volume>44</volume>: <fpage>562</fpage>-<lpage>565</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lipsky</surname> <given-names>BA</given-names></string-name>, <string-name><surname>Berendt</surname> <given-names>AR</given-names></string-name>, <string-name><surname>Deery</surname> <given-names>HG</given-names></string-name>, <string-name><surname>Embil</surname> <given-names>JM,</given-names></string-name> <string-name><surname>Joseph</surname> <given-names>WS</given-names></string-name>, <string-name><surname>Karchmer</surname> <given-names>AW</given-names></string-name></person-group>, <etal>et al.</etal> <article-title>Diagnosis and treatment of diabetic foot infections</article-title>. <source>Clin Infect Dis</source> <year>2004</year>; <volume>39</volume>: <fpage>885</fpage>-<lpage>910</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tentolouris</surname> <given-names>N</given-names></string-name>, <string-name><surname>Petrikkos</surname> <given-names>G</given-names></string-name>, <string-name><surname>Vallianou</surname> <given-names>N</given-names></string-name>, <string-name><surname>Zachos</surname> <given-names>C</given-names></string-name>, <string-name><surname>Daikos</surname> <given-names>GL</given-names></string-name>, <string-name><surname>Tsapogas</surname> <given-names>P</given-names></string-name>, <etal>et al.</etal></person-group> <article-title>Prevalence of methicillin-resistant Staphylococcus aureus in infected and uninfected diabetic foot ulcers</article-title>. <source>Clin Microbiol Infect</source> <year>2006</year>; <volume>12</volume>: <fpage>186</fpage>-<lpage>189</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lipsky</surname> <given-names>BA</given-names></string-name>, <string-name><surname>Berendt</surname> <given-names>AR</given-names></string-name>, <string-name><surname>Cornia</surname> <given-names>PB</given-names></string-name>, <string-name><surname>Pile</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Peters</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name></person-group>, <etal>et al.</etal> <article-title>2012 Infectious Diseases Society of America clinical practice guideline for the diagnosis and treatment of diabetic foot infections</article-title>. <source>Clin Infect Dis</source> <year>2012</year>; <volume>54</volume>: <fpage>e132</fpage>-<lpage>173</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lipsky</surname> <given-names>BA</given-names></string-name>, <string-name><surname>Peters</surname> <given-names>EJ</given-names></string-name>, <string-name><surname>Berendt</surname> <given-names>AR</given-names></string-name>, <string-name><surname>Senneville</surname> <given-names>E</given-names></string-name>, <string-name><surname>Bakker</surname> <given-names>K</given-names></string-name>, <string-name><surname>Embil</surname> <given-names>JM</given-names></string-name></person-group>, <etal>et al.</etal> <article-title>Specific guidelines for the treatment of diabetic foot infections 2011</article-title>. <source>Diabetes Metab Res Rev</source> <year>2012</year>; <volume>28</volume> <issue>Suppl 1</issue>: <fpage>234</fpage>-<lpage>235</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Papia</surname> <given-names>G</given-names></string-name>, <string-name><surname>Louie</surname> <given-names>M</given-names></string-name>, <string-name><surname>Tralla</surname> <given-names>A</given-names></string-name>, <string-name><surname>Johnson</surname> <given-names>C</given-names></string-name>, <string-name><surname>Collins</surname> <given-names>V</given-names></string-name>, <string-name><surname>Simor</surname> <given-names>AE</given-names></string-name></person-group>. <article-title>Screening high-risk patients for methicillin-resistant Staphylococcus aureus on admission to the hospital: is it cost effective?</article-title> <source>Infect Control Hosp Epidemiol</source> <year>1999</year>; <volume>20</volume>: <fpage>473</fpage>-<lpage>477</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Reddy</surname> <given-names>SL</given-names></string-name>, <string-name><surname>Grayson</surname> <given-names>AD</given-names></string-name>, <string-name><surname>Smith</surname> <given-names>G</given-names></string-name>, <string-name><surname>Warwick</surname> <given-names>R</given-names></string-name>, <string-name><surname>Chalmers</surname> <given-names>JA</given-names></string-name></person-group>. <article-title>Methicillin resistant Staphylococcus aureus infections following cardiac surgery: incidence, impact and identifying adverse outcome traits</article-title>. <source>Eur J Cardiothorac Surg</source> <year>2007</year>; <volume>32</volume>: <fpage>113</fpage>-<lpage>117</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author">)<string-name><surname>Dang</surname> <given-names>CN</given-names></string-name>, <string-name><surname>Prasad</surname> <given-names>YD</given-names></string-name>, <string-name><surname>Boulton</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Jude</surname> <given-names>EB</given-names></string-name></person-group>. <article-title>Methicillin-resistant Staphylococcus aureus in the diabetic foot clinic: a worsening problem</article-title>. <source>Diabet Med</source> <year>2003</year>; <volume>20</volume>: <fpage>159</fpage>-<lpage>161</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hartemann-Heurtier</surname> <given-names>A</given-names></string-name>, <string-name><surname>Robert</surname> <given-names>J</given-names></string-name>, <string-name><surname>Jacqueminet</surname> <given-names>S</given-names></string-name>, <string-name><surname>Ha Van</surname> <given-names>G</given-names></string-name>, <string-name><surname>Golmard</surname> <given-names>JLK</given-names></string-name>, <string-name><surname>Jarlier</surname> <given-names>V</given-names></string-name>, <string-name><surname>Grimaldi</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Diabetic foot ulcer and multidrug-resistant organisms: risk factors and impact</article-title>. <source>Diabet Med</source> <year>2004</year>; <volume>21</volume>: <fpage>710</fpage>-<lpage>715</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Richard</surname> <given-names>JL</given-names></string-name>, <string-name><surname>Sotto</surname> <given-names>A</given-names></string-name>, <string-name><surname>Jourdan</surname> <given-names>N</given-names></string-name>, <string-name><surname>Combescure</surname> <given-names>C</given-names></string-name>, <string-name><surname>Vannereau</surname> <given-names>D</given-names></string-name>, <string-name><surname>Rodier</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Risk factors and healing impact of multidrug-resistant bacteria in diabetic foot ulcers</article-title>. <source>Diabetes Metab</source> <year>2008</year>; <volume>34</volume>: <fpage>363</fpage>-<lpage>369</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Aragon-Sanchez</surname> <given-names>J</given-names></string-name>, <string-name><surname>Lazaro-Martinez</surname> <given-names>JL</given-names></string-name>, <string-name><surname>Quintana-Marrero</surname> <given-names>Y</given-names></string-name></person-group>, <etal>et al.</etal> <article-title>Are diabetic foot ulcers complicated by MRSA osteomyelitis associated with worse prognosis? Outcomes of a surgical series</article-title>. <source>Diabet Med</source> <year>2009</year>; <volume>26</volume>: <fpage>552</fpage>&#x2013;<lpage>555</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Demling</surname> <given-names>RH</given-names></string-name>, <string-name><surname>Waterhouse</surname> <given-names>B</given-names></string-name></person-group>. <article-title>The increasing problem of wound bacterial burden and infection in acute and chronic soft-tissue wounds caused by methicillin-resistant Staphylococcus aureus</article-title>. <source>J Burns Wounds</source> <year>2007</year>; <volume>7</volume>: <fpage>e8</fpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ding</surname> <given-names>Q</given-names></string-name>, <string-name><surname>Li</surname> <given-names>DQ</given-names></string-name>, <string-name><surname>Wang</surname> <given-names>PH</given-names></string-name>, <string-name><surname>Chu</surname> <given-names>YJ</given-names></string-name>, <string-name><surname>Meng</surname> <given-names>SY</given-names></string-name>, <string-name><surname>Sun</surname> <given-names>Q</given-names></string-name></person-group>. <article-title>[Risk factors for infections of methicillin-resistant Staphylococci in diabetic foot patients]</article-title>. <source>Zhonghua yi xue za zhi</source> <year>2012</year>; <volume>92</volume>: <fpage>228</fpage>-<lpage>231</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stanaway</surname> <given-names>S</given-names></string-name>, <string-name><surname>Johnson</surname> <given-names>D</given-names></string-name>, <string-name><surname>Moulik</surname> <given-names>P</given-names></string-name>, <string-name><surname>Gill</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Methicillin-resistant Staphylococcus aureus (MRSA) isolation from diabetic foot ulcers correlates with nasal MRSA carriage</article-title>. <source>Diabetes Res Clin Pract</source> <year>2007</year>; <volume>75</volume>: <fpage>47</fpage>-<lpage>50</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yates</surname> <given-names>C</given-names></string-name>, <string-name><surname>May</surname> <given-names>K</given-names></string-name>, <string-name><surname>Hale</surname> <given-names>T</given-names></string-name>, <string-name><surname>Allard</surname> <given-names>B</given-names></string-name>, <string-name><surname>Rowlings</surname> <given-names>N</given-names></string-name>, <string-name><surname>Freeman</surname> <given-names>A</given-names></string-name></person-group>, <etal>et al.</etal> <article-title>Wound chronicity, inpatient care, and chronic kidney disease predispose to MRSA infection in diabetic foot ulcers</article-title>. <source>Diabetes Care</source> <year>2009</year>; <volume>32</volume>: <fpage>1907</fpage>-<lpage>1909</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Taha</surname> <given-names>AB</given-names></string-name></person-group>. <article-title>Relationship and susceptibility profile of Staphylococcus aureus infection diabetic foot ulcers with Staphylococcus aureus nasal carriage</article-title>. <source>Foot (Edinb)</source> <year>2013</year>; <volume>23</volume>: <fpage>11</fpage>-<lpage>16</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

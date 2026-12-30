@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">27769-157297-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Progress Testing 2.0: Clinical Skills Meets Necessary Science</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Gold</surname>
+<given-names initials="J.">Jonathan</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>DeMuth</surname>
+<given-names initials="R.">Robin</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Mavis</surname>
+<given-names initials="B.">Brian</given-names>
+</name>
+<degrees>PhD</degrees>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wagner</surname>
+<given-names initials="D.">Dianne</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Jonathan Gold is an Associate Professor in the Department of Pediatrics and Human Development, Michigan State University College of Human Medicine</aff>
+<aff id="aff0002"><sup>2</sup>Robin DeMuth is an Associate Professor in the Department of Family Medicine, Michigan State University College of Human Medicine</aff>
+<aff id="aff0003"><sup>3</sup>Brian Mavis is the Director of the Office of Medical Education Research and Development, Michigan State University College of Human Medicine</aff>
+<aff id="aff0004"><sup>4</sup>Dianne Wagner is a Professor of Medicine and Associate Dean for College-Wide Assessment, Michigan State University College of Human Medicine</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Jonathan Gold, MD, Email: <email>goldj@msu.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2015-03-02"><day>02</day><month>03</month><year>2015</year></date>
+<date date-type="accepted" iso-8601-date="2015-04-10"><day>10</day><month>04</month><year>2015</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<sec id="a0001">
+<title>INTRODUCTION</title>
+<p>Progress testing has been used widely in medical schools to test scientific knowledge but has not been reported for assessing clinical skills.</p>
+</sec>
+<sec id="a0002">
+<title>DEVELOPMENT</title>
+<p>We designed a novel progress examination that included assessments of both clinical performance and underlying basic and social science knowledge. This progress clinical skills examination (PCSE) was given to 21 early medical students at the beginning and end of a six week pilot test of a new medical school curriculum.</p>
+</sec>
+<sec id="a0003">
+<title>IMPLEMENTATION</title>
+<p>This examination was feasible for early students, easy to map to curricular objectives, and easy to grade using a combination of assessment strategies.</p>
+</sec>
+<sec id="a0004">
+<title>FUTURE DIRECTIONS</title>
+<p>Use of a PCSE is feasible for early medical students. As medical schools integrate clinical experience with underlying knowledge, this type of examination holds promise. Further data is needed to validate this examination as an accurate measure of clinical performance and knowledge.</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>progress test</kwd>
+<kwd>early clinical exposure</kwd>
+<kwd>assessment</kwd>
+<kwd>pilot</kwd>
+<kwd>integration</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="7"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>Progress testing, with origins at the University of Maastricht, the Netherlands<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> and the University of Missouri Kansas City is defined as &#x201C;a longitudinal, comprehensive examination of knowledge acquisition and retention&#x201D;<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup> and a &#x201C;quality-controlled assessment tool for improving learning and teaching and the demonstration of educational standards.&#x201D;<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup> It has also been described as an assay of &#x201C;functional knowledge,&#x201D;<sup><xref ref-type="bibr" rid="cit0004">4</xref></sup> Progress tests sample the &#x201C;complete knowledge domain&#x201D;<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup> expected of graduating medical students, and are delivered multiple times over the course of the educational program.</p>
+<p>Because progress testing assesses the whole knowledge domain, it can be used for unique curricula with an unusual learning trajectory. The University of Maastricht needed a rational assessment strategy for its problem-based learning curriculum, one that would drive continuous, deep, learner-driven knowledge acquisition rather than test- or course-driven &#x201C;binge learning.&#x201D; The University of Missouri program, with entry into medical school directly from high school, required its assessment of students to take that uniqueness into account, and sought to demonstrate the rigor of their educational strategy. At this time, progress testing is taking place all over the world, and is described by a rich literature.</p>
+<p>Advantages of progress testing described by that literature include the provision of integrated data for learners, faculty and the overall curriculum over time<sup><xref ref-type="bibr" rid="cit0005">5</xref></sup>, early prediction of students requiring remediation<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup> and stability of the assessment process, as the same progress test can be administered as long as the same knowledge domain is desired and no matter the curricular strategy. Progress tests provide a &#x201C;growth curve&#x201D; of knowledge that can illuminate curricular outcomes and support both learner and curriculum improvement. Albano et al<sup><xref ref-type="bibr" rid="cit0006">6</xref></sup> demonstrated the differing &#x201C;kinetics&#x201D; of six different curricula and also demonstrated little difference in final knowledge acquisition through the use of a common progress test sequence. Importantly, Schuwirth et al demonstrated that students experience less overall stress and anxiety when progress testing is employed as the major assessment strategy.<sup><xref ref-type="bibr" rid="cit0004">4</xref></sup></p>
+<p>Progress testing has been applied to medical knowledge assessment but has not been described for clinical skills assessment. Nationally, medical educators are working to better integrate learning with actual performance through simulation or through work-based assessment. The movement toward entrustable professional activities (EPAs)<sup><xref ref-type="bibr" rid="cit0007">7</xref></sup> requires the assessment of integrated performance and drives the need for integrated assessment strategies.</p>
+<p>We have embarked on a curriculum renewal process characterized by the integration of &#x201C;necessary science&#x201D; (defined as the foundational biological, psychological and social sciences needed to function as a new resident) and clinical skills throughout the entire medical education program. For many of the same reasons that medical knowledge progress testing was developed in the United States and the Netherlands, we needed to envision an assessment system that would support that integration as the highest value for both our faculty and our students.</p>
+<p>Toward that end we created a &#x201C;Progress Clinical Skills Examination (PCSE)&#x201D; requiring demonstration of integrated clinical skills and the necessary science knowledge underpinning those skills. We administered our PCSE twice as a pilot with early learners. Little has been published about the use of a clinical skills exam with early medical students and the feasibility in this population was not clear. We describe the development, implementation, lessons learned and future directions of that Progress Clinical Skills Examination.</p>
+</sec>
+<sec id="s0002">
+<title>DEVELOPMENT</title>
+<sec id="s0002a">
+<title>Setting</title>
+<p>The student group for the PCSE was drawn from another pilot study, which included a six-week trial of an Early Clinical Experience (ECE). Our student sample was determined by the needs of this pilot. Of twenty-one students (9 male and 12 female), seven had completed the first year of medical school, nine had not yet matriculated, and five had completed a post-baccalaureate program. This pilot group was selected to represent a broad range of academic backgrounds and a range of previous clinical experience. All 21 students participated in the PCSE at the beginning and the end of the ECE Pilot Test.</p>
+<p>Our planned new curriculum is built on a framework of approximately 120 Chief Complaints and Concerns (C3) topics, which define the competencies expected of our graduates. The end-competency template for each C3 is divided into three sections. The first section includes data-gathering, problem identification and synthesis, and management. The second section includes the necessary science underpinning each clinical skill. The last section details the complexities and challenges we expect graduates to be able to identify and explore.</p>
+</sec>
+<sec id="s0002b">
+<title>Design of Progress Clinical Skills Examination</title>
+<p>The PSCE was designed as a multi-station objective structured clinical examination (OSCE). In each station, students had twenty minutes with a standardized patient, family member and/or healthcare team member, followed by ten minutes to answer associated essay questions. The PCSE was blueprinted so that each station was linked to a specific C3, and each included assessments linked to all three parts of the end-competency template (see <xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Blueprint for PCSE</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Chief Complaints and Concerns</th>
+<th align="left">Dysuria</th>
+<th align="left">Elevated blood pressure</th>
+<th align="left">Shortness of breath</th>
+<th align="left">Elevated temperature</th>
+<th align="left">Abdominal pain</th>
+<th align="left">Fatigue</th>
+<th align="left">Health Maintenance</th>
+<th align="left">Diabetes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Communication Skills challengesoptions</td>
+<td align="left">Embarrassing topic for teenager</td>
+<td align="left">Parent and child in interview and physical exam</td>
+<td align="left">Worried patient</td>
+<td align="left">History from non-parent caregiver</td>
+<td align="left">Hard of hearing or blind or demented</td>
+<td align="left">Reticent historian with hidden agenda</td>
+<td align="left">Complex and changing recommendations</td>
+<td align="left">Need for shared decision- making andnon-judgmental stance</td>
+</tr>
+<tr>
+<td align="left">DataGathering: History components</td>
+<td align="left">Sexual history</td>
+<td align="left">Lifestyle, Family history</td>
+<td align="left">PulmonaryCardiacHematologicCompliance</td>
+<td align="left">Immunizationhistory</td>
+<td align="left">Use of interpreter or family member</td>
+<td align="left">Depression or abuse or alcoholMultiple labs and tests on chart</td>
+<td align="left">Risk factors, patient goals, beliefs</td>
+<td align="left">Barriers to compliance</td>
+</tr>
+<tr>
+<td align="left">DataGathering: Physical examination components</td>
+<td align="left">PulsePediatric AbdominalExam(GU exam )</td>
+<td align="left">Vitals including blood pressure in both armsLungsHeartAbdomenExtremity</td>
+<td align="left">VitalsLungsHeartVascular</td>
+<td align="left">VitalsEarsLymph nodesLungsAbdomen(Meningeal signs)</td>
+<td align="left">VitalsAbdominal(Rectal)</td>
+<td align="left">VitalsLymph nodesThyroidLungsHeartAbdomen(breast/pelvic/rectal)</td>
+<td align="left">VitalsThyroidLungsHeartAbdomenVascular</td>
+<td align="left">VitalsFunduscopicCarotidsLungsHeartAbdomenFeet</td>
+</tr>
+<tr>
+<td align="left">Differential Diagnosis of Major Active Problem/s</td>
+<td align="left">By case scenario</td>
+<td align="left">By case scenario</td>
+<td align="left">By case scenario</td>
+<td align="left">By case scenario</td>
+<td align="left">By case scenario</td>
+<td align="left">By case scenario</td>
+<td align="left">By case scenario</td>
+<td align="left">By case scenario</td>
+</tr>
+<tr>
+<td align="left">Management Plan</td>
+<td align="left">Antibiotic choice</td>
+<td align="left">Non-pharmacologic approaches</td>
+<td align="left">Medication changes necessary</td>
+<td align="left">In patient or outpatient work up</td>
+<td align="left">In patient or outpatientImagingAntibiotics</td>
+<td align="left">Appropriate testing</td>
+<td align="left">Latest screening recommended</td>
+<td align="left">Lifestyle and pharmacologic approaches</td>
+</tr>
+<tr>
+<td align="left">Necessary Science application options</td>
+<td align="left">PathologyAnatomyEBMMicrobiologyPharmacologyEthics</td>
+<td align="left">PhysiologyNutritionGeneticsPublic Health</td>
+<td align="left">AnatomyPhysiologyPharmacology</td>
+<td align="left">MicroPharmacologyImpact on familySafety</td>
+<td align="left">AnatomyImmunoMicroPharmPathNutrition</td>
+<td align="left">Patient impactFamily impactPublic healthEthicsPsychopharmBehavior</td>
+<td align="left">EpidemiologyBiostatisticsPrinciples of screening</td>
+<td align="left">BiochemistryNutritionNeurobiology of compliance/satisfaction</td>
+</tr>
+<tr>
+<td align="left">Controversies,concerns and complexities options</td>
+<td align="left">StressSpecter of abuseConfidentiality</td>
+<td align="left">Defining hypertensionAddressing hypertension in a developmental contextTreatment choices</td>
+<td align="left">Patient beliefs vs. biomedical etiology</td>
+<td align="left">Immunization evidenceParent and dependent interests</td>
+<td align="left">Antibiotics or not?Dietary recommendations</td>
+<td align="left">Chronic undifferentiated complaintMeds vs. talk therapy</td>
+<td align="left">Changing recommendation and challenging patient education</td>
+<td align="left">Control parametersAutonomy</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Assessments for the PCSE included checklists completed by standardized patients and essay questions graded by faculty. We developed the essay questions to assess necessary science knowledge based on the relevant C3 end-competency template. The questions sampled a broad range of content including physiology, anatomy, biochemistry, public health, safety science, ethics, pharmacology and epidemiology. Grading rubrics for each essay question were developed by faculty using key concepts and/or key words.</p>
+<p>We also received feedback from students about the PCSE as part of the pilot test evaluation.</p>
+<p>The data from this project were reviewed by the Michigan State University Institutional Review Board and were determined to be exempt.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>IMPLEMENTATION</title>
+<p>A four-station clinical skills exam was given to all students at the beginning of the six-week pilot. Students interviewed and examined standardized patients and then answered three to six questions at a computer kiosk. The first exam occurred in a single morning. At the end of the pilot, the same four cases were used, along with four new cases. The number of necessary science questions answered was limited to three. The second exam occurred in a long afternoon.</p>
+<p>The students were able to participate in the exam without difficulty, even though several had not started medical school and few had any clinical experience. All students completed the essay questions in the time allotted.</p>
+<p>Three faculty members graded the essay portion of the PCSE. Using the rubrics, a single faculty member could grade all 21 students&#x2019; essays for a single station in less than an afternoon.</p>
+<p>Students valued the experience; one student commented &#x201C;The PCSE helped me get ready for the clinic. I got less nervous. It was like practice. The SP&#x2019;s were really good.&#x201D; A faculty member commented &#x201C;The surprising thing was that many students felt that the PCSE prepared them for clinic&#x2014;an unintended consequence.&#x201D; Although the PCSE was designed as an assessment of knowledge and skills, the exam was seen by students as another opportunity to practice for clinical care.</p>
+<p>The delivery of the exam was different between the two points. Not only did the second iteration have more stations, it was also delivered after a morning multiple choice examination, and after a busy six-week pilot. Given these limitations, comparison of student performance data has limited utility. However, students had no problems completing the longer PCSE in the time allotted.</p>
+</sec>
+<sec id="s0004">
+<title>FUTURE DIRECTIONS</title>
+<p>As medical education moves towards a competency-based approach in which integrated clinical performance is the goal, the inclusion of a clinical skills component to progress examinations will be necessary to match assessments to curricular objectives. Our experience demonstrated that administration of the PCSE to early medical students is feasible. An important feature of this examination was the integration of the clinical encounter with essay questions to elaborate underlying necessary science, reflecting the integrated nature of the curriculum itself. Since this initial PCSE pilot test, we have successfully administered this examination to a sample of first through fourth year students at our institution in order to demonstrate its validity and its response to curricular effort. These administrations are providing baseline data as we transition to our new curriculum. As medical education moves to a more integrated approach to curriculum and assessment, this type of examination holds promise.</p>
+</sec>
+</body>
+<back>
+<ack>
+<p>Acknowledgments: Much thanks to the 21 students in the MSU ECE Pilot for their forbearance, Henry Barry, Francesca Dwamena, Kerry Polizzi and James Harkema for their review of case content, Kim Lyth and Ann Moeller in the CSTA, Mary Kay Smith, Kimberly Patterson, Matt Koss, Peter Redovich for their help with implementation and Julie Phillips for her review of the manuscript and Aron Sousa for his leadership and support.</p>
+<p>Ethical approval: This study was determined exempt by the Michigan State University Institutional Review Board.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Van der Vleuten</surname> <given-names>CP</given-names></string-name>, <string-name><surname>Verwijnen</surname> <given-names>G</given-names></string-name> and <string-name><surname>Wijnen</surname>, <given-names>W</given-names></string-name></person-group>. <article-title>Fifteen years of experience with progress testing in a problem-based learning curriculum, Med Teach</article-title> <year>1996</year>;<volume>18</volume>(<issue>2</issue>):<fpage>103</fpage>-<lpage>109</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Arnold</surname> <given-names>L</given-names></string-name>, <string-name><surname>Willoughby</surname> <given-names>TL</given-names></string-name></person-group>. <article-title>The quarterly profile examination</article-title>. <source>Acad Med</source>. <year>1990</year> Aug; <volume>65</volume>(<issue>8</issue>):<fpage>515</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wrigley</surname> <given-names>W</given-names></string-name>, <string-name><surname>van der Vleuten</surname> <given-names>CP</given-names></string-name>, <string-name><surname>Freeman</surname> <given-names>A</given-names></string-name>, <string-name><surname>Muijtjens</surname> <given-names>A</given-names></string-name></person-group>. <article-title>A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71</article-title>. <source>Med Teach</source>. <year>2012</year>;<volume>34</volume>(<issue>9</issue>):<fpage>683</fpage>-<lpage>97</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schuwirth</surname> <given-names>LW</given-names></string-name> and <string-name><surname>vander Vleuten</surname> <given-names>CP</given-names></string-name></person-group>. <article-title>The use of progress testing</article-title>. <source>Perspect Med Educ</source> <year>2012</year>; <volume>1</volume>:<fpage>24</fpage>-<lpage>30</lpage></mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Coombes</surname> <given-names>L</given-names></string-name>, <string-name><surname>Ricketts</surname> <given-names>C</given-names></string-name>, <string-name><surname>Freeman</surname> <given-names>A</given-names></string-name>, <string-name><surname>Stratford</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Beyond assessment: feedback for individuals and institutions based on the progress test</article-title>. <source>Med Teach</source> <year>2010</year>;<volume>32</volume>(<issue>6</issue>):<fpage>486</fpage>-<lpage>90</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Albano</surname> <given-names>MG</given-names></string-name>, <string-name><surname>Cavallo</surname> <given-names>F</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>An international comparison of knowledge levels of medical students: the Maastricht Progress Test</article-title>, <source>Med Educ</source> <year>1996</year> Jul; <volume>30</volume>(<issue>4</issue>): <fpage>239</fpage>-<lpage>45</lpage></mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="web"><collab>Association of American Medical Colleges</collab>. <source>Core Entrustable Professional Activities for Entering Residency, Curriculum Developer&#x2019;s Guide. AAMC 2014</source>. <comment>[cited December 1, 2014]. Available from: <ext-link ext-link-type="uri" xlink:href="http:https://members.aamc.org/eweb/upload/Core%20EPA%20Curriculum%20Dev%20Guide.pdf">https://members.aamc.org/eweb/upload/Core%20EPA%20Curriculum%20Dev%20Guide.pdf</ext-link></comment></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

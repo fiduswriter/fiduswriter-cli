@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">1905-3612-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>A Practical Approach To Identifying Maternal Deaths Missed From Routine Hospital Reports: Lessons From Indonesia</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Qomariyah</surname>
+<given-names initials="S.N.">SN</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bell</surname>
+<given-names initials="J.S.">JS</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Pambudi</surname>
+<given-names initials="E.S.">ES</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Anggondowati</surname>
+<given-names initials="T.">T</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Latief</surname>
+<given-names initials="K.">K</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Achadi</surname>
+<given-names initials="E.L.">EL</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Graham</surname>
+<given-names initials="W.J.">WJ</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Center for Family Welfare, Faculty of Public Health, University of Indonesia, Jakarta, Indonesia, G Building, 2nd floor, Depok Campus, 16424, West Java, Indonesia</aff>
+<aff id="aff0002"><label>2</label>Immpact - University of Aberdeen, 2nd Floor Health Sciences Building, Foresterhill Campus, Aberdeen, UK AB25 2ZD</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><bold>Corresponding Author:</bold> Siti Nurul Qomariyah, Center for Family Welfare, Faculty of Public Health, University of Indonesia, Jakarta, Indonesia, G Building, 2nd floor, Depok Campus, 16424, West Java, Indonesia</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-05"><day>05</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<sec>
+<title>Background</title>
+<p>Accurate estimates of number of maternal death in both the community and facility are important to allocate adequate resources to address it. On the other hand, current studies show that routine methods of identifying maternal deaths in facility underestimate the number by more than one-half.</p>
+</sec>
+<sec>
+<title>Objective</title>
+<p>To assess the utility of a new approach to identifying maternal deaths in hospitals.</p>
+</sec>
+<sec>
+<title>Method</title>
+<p>Deaths to women of reproductive age were retrospectively identified from registers in two district hospitals in Indonesia for a 24-month period. Based on information retrieved, deaths were classified as &#x2018;maternal&#x2019; or &#x2018;non-maternal&#x2019; where possible. For the deaths that remained unclassified, a detailed case note review was undertaken and extracted data were used to facilitate classification.</p>
+</sec>
+<sec>
+<title>Results</title>
+<p>155 maternal deaths were identified, mainly from the register review. Only 67 maternal deaths were recorded in the hospitals&#x2019; routine reports over the same period. This under-estimation of maternal deaths was partly due to the incomplete coverage of the routine reporting system; however, even in the wards where routine reports were made, the study identified twice as many deaths.</p>
+</sec>
+<sec>
+<title>Conclusion</title>
+<p>This is a practical method that provides a more complete estimate of hospital maternal mortality than routine reporting systems.</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author"><title>Keywords:</title><kwd>maternal death</kwd><kwd>health information system</kwd><kwd>hospital mortality</kwd><kwd>missing reports</kwd></kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="2"/>
+<ref-count count="16"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The under-reporting of maternal deaths is common in both developing and developed countries. Even in countries where all or most deaths are medically certified, institutional maternal mortality can still be grossly underestimated. Hospital studies have shown that routine methods of identifying maternal deaths under-estimate the number by one-half to two-thirds [<xref ref-type="bibr" rid="cit0001">1</xref>-<xref ref-type="bibr" rid="cit0004">4</xref>], with the main problem being the misclassification of indirect maternal deaths as non-maternal.</p>
+<p>Accurate estimates are important for several reasons: it is necessary to define the scale of the problem of maternal mortality so that adequate resources can be allocated to address it; complete reporting allows all maternal deaths to be audited, so facilitating relevant changes in policy and practice; and in the context of evaluation it is essential that any changes attributable to an intervention can be quantified precisely.</p>
+<p>The Initiative for Maternal Mortality Programme Assessment (Immpact) project is an international research initiative to strengthen the evidence base on cost-effective and sustainable safe motherhood interventions (http://www.immpact-international.org/). As part of this project, enhanced methods and tools have been developed to measure processes of care as well as health outcomes, including maternal mortality. The objectives of the sub-component of Immpact reported here was to document the completeness of reporting of institutional maternal deaths in two districts of Indonesia and to assess the usefulness of a new approach developed by Immpact, called as RAPID (Rapid Ascertainment Process of Institutional Deaths) in identifying missing deaths.</p>
+<p>RAPID is a method designed to identify unreported maternal deaths within health facilities, and to highlight areas for improvement in routine institutional death reporting. RAPID involves reviewing all the health facility records relating to deaths among women of reproductive age and subsequently identifying pregnancy-related deaths. This process differs from the method routinely used in health facilities to identify pregnancy related deaths because the deaths of all women of reproductive age are examined, so the search is not limited to obstetric wards, but includes all wards in the hospital where women may be patients. This minimizes the possibility of missing pregnancy-related deaths that occur outside the obstetric area. RAPID also differs from previous research methods that have examined under-reporting by taking information from registers to identify pregnancy-related deaths, and only investigating the case notes for deaths that cannot be classified using readily available routine sources.</p>
+<p>We also looked at whether it was possible to improve the reporting using existing sources of data, and if so where such an improvement should be targeted.</p></sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>The data collection was conducted during April-May 2005 in the district hospitals of Pandeglang and Serang, in Banten Province, Indonesia. The hospital records of all women who had died aged 15-49 years during 2003 and 2004 were checked for evidence of their pregnancy-related status. Information was extracted from registers and case notes onto pre-tested forms. Before the study commenced ethical approval was obtained from Ethics Committee of the University of Indonesia. Each institution also gave written consent before data collection began.</p>
+<p>The definition used to classify deaths as maternal was that the death occurred while a woman was pregnant or within 42 days following the end of pregnancy, irrespective of the duration and site of the pregnancy, from any cause related to or aggravated by the pregnancy or its management but not from accidental or incidental causes [<xref ref-type="bibr" rid="cit0005">5</xref>].</p>
+<sec id="s0002-0001">
+<title>Register review</title>
+<p>Each team, consisting of one medical doctor and a research assistant, identified all the possible register sources of information on deaths to 15-49 year old women at each of the participating hospitals. There were a total of 12 wards in the two district hospitals where women may have died, and in each ward there were various sources of information about the cases (e.g. ward registers, nurses&#x2019; daily reports, and death registers). These sources were listed and then searched for deaths, until all deaths among 15-49 year old women were recorded with details of the diagnosis and cause of death. Deaths could be recorded in more than one register, so it was essential that the information obtained was cross-checked between the different registers. Using the information from the registers as many deaths as possible were classified as likely &#x2018;maternal&#x2019; or &#x2018;non-maternal.&#x2019; All the deaths that could not be classified as either maternal or non-maternal progressed to the next stage of investigation: case note review.</p></sec>
+<sec id="s0002-0002">
+<title>Case note review</title>
+<p>Case notes were sought for all the women whose pregnancy-related status at time of death remained unclear following register review. Information on diagnosis, cause of death, treatments, procedures, obstetric history and demographics were extracted with the intention of re-classifying these as maternal or non-maternal deaths. The purpose of this extraction was not to review clinical management or procedures, but simply to gauge the likelihood that a woman was pregnant or recently pregnant when she died. Based on the information extracted from the case notes above, data collectors classified the pregnancy-related status of each woman.</p></sec>
+<sec id="s0002-0003">
+<title>Comparison with other data sources: <bold>Hospitals&#x2019; routine data sources for maternal death</bold></title>
+<p>The total numbers of maternal deaths reported by the hospitals for the two years period were collected from the district health offices (DHOs). Informal discussions with both hospital staff and district health office staff were also conducted to obtain a description of the routine reporting practices from the hospitals to the district health offices.</p></sec></sec>
+<sec id="s0003">
+<title>Results</title>
+<p>The register review identified 666 adult female deaths of which 135 were initially classified as maternal deaths (<xref ref-type="fig" rid="f0001">Figure 1</xref>). A further 20 maternal deaths were identified following case note review, giving a total of 155 maternal deaths identified in the two district hospitals using RAPID. Classification for the non-maternal deaths from the register reviews was mostly based on the cases diagnosis, such as &#x2018;severe head injury caused by car accident&#x2019; and &#x2018;burns.&#x2019; Of the 453 cases that remained unclassified after register review, 191 (42.2%) had missing case notes and could therefore not be subject to further examination. Of the 262 case notes that were examined the vast majority, 241 (92%) could not be classified into maternal or non-maternal following the review due to incomplete information.</p>
+<fig id="f0001"><label>Figure 1.</label>
+<caption><title>RAPID process flow and result</title></caption>
+<graphic xlink:href="1905-3612-1-CE_F0001.jpg"/>
+</fig>
+<p>When attempts were made to collect routine figures for maternal deaths it was found that hospitals were not in fact routinely reporting deaths to the district health offices. In practice, the Maternal Child Health unit staff of the district health offices irregularly collected information on maternal deaths directly from the obstetric areas and intensive care unit (ICU); this was not a routine process, occurring once every 1-3 months. From the district health offices annual record, there were total of 67 maternal deaths reported by the two hospitals&#x2019; routine statistics. This number is less than a half of the number identified by RAPID. The routine reports only include deaths from the obstetric wards, delivery room and ICU. In this study, 86% of the maternal deaths were found in these three clinical areas, with the majority (67.1%) either in the delivery rooms or the obstetric wards (<xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<table-wrap id="t0001" orientation="portrait"><label>Table 1.</label>
+<caption><title>Numbers of maternal deaths by clinical area</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Wards</th>
+<th align="center">Number of cases</th>
+<th align="center">%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Delivery room</td>
+<td align="char" char=".">61</td>
+<td align="char" char=".">39.4</td>
+</tr>
+<tr>
+<td align="left">Obstetric wards</td>
+<td align="char" char=".">43</td>
+<td align="char" char=".">27.7</td>
+</tr>
+<tr>
+<td align="left">ICU/ICCU</td>
+<td align="char" char=".">29</td>
+<td align="char" char=".">18.7</td>
+</tr>
+<tr>
+<td align="left">Emergency Room</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">5.8</td>
+</tr>
+<tr>
+<td align="left">Internal medicine wards</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">5.2</td>
+</tr>
+<tr>
+<td align="left">General</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">2.6</td>
+</tr>
+<tr>
+<td align="left">Surgery wards</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0.6</td>
+</tr>
+<tr>
+<td align="left">Total</td>
+<td align="char" char=".">155</td>
+<td align="char" char=".">100</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p><xref ref-type="table" rid="t0002">Table 2</xref> shows how direct and indirect obstetric causes of death are distributed between the clinical areas. Nearly all of the deaths identified from the obstetric wards and ICU were due to direct obstetric causes, while in contrast most of the deaths found on other wards were due to indirect causes (73%).</p>
+<table-wrap id="t0002" orientation="portrait"><label>Table 2.</label>
+<caption><title>Numbers of maternal deaths by direct/indirect cause and by clinical area</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"/>
+<th align="center">Direct Maternal</th>
+<th align="center">Indirect Maternal</th>
+<th align="center">Inconclusive</th>
+<th align="center">Total</th>
+</tr>
+<tr>
+<th align="left">Wards</th>
+<th align="char" char=".">N (%)</th>
+<th align="char" char=".">N (%)</th>
+<th align="char" char=".">N (%)</th>
+<th align="char" char=".">N (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Obstetric</td>
+<td align="char" char=".">100 (96.2)</td>
+<td align="char" char=".">4 (3.8%)</td>
+<td align="char" char=".">0 (0)</td>
+<td align="char" char=".">104 (67.1)</td>
+</tr>
+<tr>
+<td align="left">ICU</td>
+<td align="char" char=".">25 (86.2)</td>
+<td align="char" char=".">3 (10.3)</td>
+<td align="char" char=".">1 (3.4)</td>
+<td align="char" char=".">29 (18.7)</td>
+</tr>
+<tr>
+<td align="left">Other</td>
+<td align="char" char=".">3 (13.6)</td>
+<td align="char" char=".">16 (72.7)</td>
+<td align="char" char=".">3 (13.6)</td>
+<td align="char" char=".">22 (14.2)</td>
+</tr>
+<tr>
+<td align="left">Total</td>
+<td align="char" char=".">128 (82.6)</td>
+<td align="char" char=".">23 (14.8)</td>
+<td align="char" char=".">4 (2.6)</td>
+<td align="char" char=".">155</td>
+</tr>
+</tbody>
+</table>
+</table-wrap></sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Despite our limited ability to compare the RAPID results with the hospitals&#x2019; routine data fairly, (due to incomplete reports from the hospitals), it is reasonable to say that the hospitals&#x2019; routine reports missed considerable numbers of maternal death cases. Furthermore it is likely that the true number of maternal deaths was even higher than the number found in this study. We consider it likely that our method missed additional maternal deaths due to the lack of completeness in recorded information: missing registers, missing case notes or inadequate notes written by health providers. Most diagnoses could be coded, but some could not, since the health care providers only noted symptoms or conditions. Usually there was inadequate information regarding pregnancy-related status for the cases outside the obstetric wards.</p>
+<p>The under-reporting of maternal deaths in the current study was partly due to inadequacies in the coverage of the routine reporting system, which only collected maternal deaths from the delivery room, the obstetric and ICU wards. Approximately 14% of the cases missed from the routine report were identified on non-obstetric wards, and these were mostly indirect maternal deaths, although additional direct deaths were also found. There appeared to be poor understanding among hospital staff that indirect obstetric deaths should be regarded as maternal deaths, and it seems that the possibility of finding maternal deaths on other wards was not considered by the hospital authorities. However failure to collect data from non-obstetric wards was not the main reason for under-reporting: even on the obstetric and ICU wards, the number of cases identified by RAPID, was twice as high as the number in the routine hospital report.</p>
+<p>Our findings are similar to those of other studies, both in developing and developed countries. A study in Tanzania [<xref ref-type="bibr" rid="cit0006">6</xref>] assessing the completeness of various information sources and the related estimates of maternal mortality found that official statistics only reported two out of 22 maternal deaths occurring in one facility. Another study conducted in France in 1991 [<xref ref-type="bibr" rid="cit0002">2</xref>] found that nearly half of the maternal deaths had not been reported as such on the death certificate, and even those that had, may not have been subsequently registered correctly; as a result, maternal deaths were underestimated by nearly 50%. Another study conducted in Surinam [<xref ref-type="bibr" rid="cit0007">7</xref>] used a reproductive age mortality survey (RAMOS) in 5 hospitals to identify 85 cases of maternal death. This was 1.3 times higher than the officially reported 65 cases of maternal deaths.</p>
+<p>The inadequate reporting of indirect obstetric deaths is also in concordance with other work. A study in Taiwan [<xref ref-type="bibr" rid="cit0008">8</xref>] found that factors contributing to the under-reporting and misclassification of maternal mortality included: care sought for non-obstetric reasons, death from non-obstetric causes; care received in private health facilities, and death occurring at home with certification by a non-obstetrician-gynecologist. A World Health Organization (WHO) report [<xref ref-type="bibr" rid="cit0009">9</xref>] shows that out of 66 countries reporting vital registration figures for causes of maternal death over the period 1992-1993, over half (33 countries) reported no indirect deaths at all. Yet the 1997-1999 Confidential Enquiry in the United Kingdom found that indirect deaths now account for more maternal deaths than deaths due to direct causes [<xref ref-type="bibr" rid="cit0010">10</xref>].</p>
+<p>One of the limitations of the study was that the register review process could not be implemented as simply as had been anticipated. The RAPID retrospective process revealed that there was no standard format for the registers in each ward, which meant that the type of information available varied between registers and the RAPID forms had to be revised. The most important consequence of this was that cases could exist in single or multiple registers, so there was a need to cross-check cases between registers. The identification of duplicate cases between registers had not been adequately considered by the method, as hospital identifiers alone proved insufficient (these were often missing). This meant a great deal of extra work was involved in going back to registers and case notes to check that extractions had not been duplicated. The absence of case note numbers in some registers also meant that cases only recorded in such a register could not be followed up.</p>
+<p>The majority of the maternal deaths identified in this study were found at the register review stage; future similar studies in this context could consider removing the case note review element from the method. This would significantly reduce the resources needed to implement the review.</p>
+<sec id="s0004-0001">
+<title>Conclusions and Recommendations</title>
+<p>The RAPID method found 155 maternal death cases in the two hospitals for the period of 2003-2004. This is more than twice the number of maternal deaths reported routinely by the hospitals. It is likely that the real number of maternal deaths is even higher, as some registers and case notes were missing; and because even where they were available, the information needed to identify a death as pregnancy-related is not always recorded.</p>
+<p>RAPID highlights possible misunderstandings in what should be regarded as a maternal death, and in particular the inclusion of deaths from indirect (non-obstetric) causes. In other contexts RAPID has focused on all pregnancy-related deaths [<xref ref-type="bibr" rid="cit0011">11</xref>], and this may be preferable, considering the difficulty in determining whether particular causes of death are exacerbated by pregnancy [<xref ref-type="bibr" rid="cit0012">12</xref>-<xref ref-type="bibr" rid="cit0013">13</xref>]. However, identifying pregnancy-related deaths means that there is greater emphasis attached to the information obtained from case notes, which is a limitation given the incompleteness of data on pregnancy status obtained from this source.</p>
+<p>We recommend that DHO and hospital staffs are formally orientated to the definition of maternal death, and that non-obstetric wards are included in the collection of data for routine reports on maternal mortality. The RAPID process is a practical method that can alert hospitals to the magnitude of under-reporting maternal deaths. It also draws attention to shortcomings in the quality and storage of case notes, and provides evidence to initiate improvements in all these areas. We suggest that regular implementation of RAPID, or its integration into the routine hospital information system, could help to monitor improvement in reporting, and call on hospitals to improve the quality and storage of registers and case notes to facilitate this process.</p>
+</sec></sec>
+</body>
+<back>
+<ack><title>Acknowledgements</title>
+<p>This work was conducted as part of an international research program &#x2013; Immpact (http://www.immpact-international.org) funded by the Bill &#x0026; Melinda Gates Foundation, the Department for International Development, the European Commission and USAID. The funders have no responsibility for the information provided or views expressed in this paper. The views expressed herein are solely those of the authors.</p>
+<p>The authors acknowledge the support from the Banten Province Health Office, Serang and Pandeglang Districts Health Office, Serang and Pandeglang Districts Hospitals and the data collectors too numerous to mention all by name here.</p>
+</ack>
+<ref-list id="references"><title>Reference</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Berg</surname> <given-names>C</given-names></string-name>, <string-name><surname>Atrash</surname> <given-names>H</given-names></string-name>, <string-name><surname>Koonin</surname> <given-names>L</given-names></string-name>, <string-name><surname>Tucker</surname> <given-names>M</given-names></string-name></person-group>: <article-title>Pregnancy-related mortality in the United States, 1987-1990</article-title>. <source><italic>Obstet Gynecol</italic></source> <year>1996</year>;<volume>88</volume>:<fpage>161</fpage>&#x2013;<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bouvier-Colle</surname> <given-names>MHH</given-names></string-name>, <string-name><surname>Varnoux</surname> <given-names>N</given-names></string-name>, <string-name><surname>Costes</surname> <given-names>P</given-names></string-name>, <string-name><surname>Hatton</surname> <given-names>F</given-names></string-name></person-group>: <article-title>Reasons for the underreporting of maternal mortality in France, as indicated by a survey of all deaths among women of childbearing age</article-title>. <source><italic>Intl J Epidemiol</italic></source> <year>1991</year>;<volume>20</volume>:<fpage>717</fpage>&#x2013;<lpage>21</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Atrash</surname> <given-names>H</given-names></string-name>, <string-name><surname>Alexander</surname> <given-names>S</given-names></string-name>, <string-name><surname>Berg</surname> <given-names>C</given-names></string-name></person-group>: <article-title>Maternal mortality in developed countries: Not just a concern of the past</article-title>. <source><italic>Obstet Gynecol</italic></source> <year>1995</year>;<volume>86</volume>: <fpage>700</fpage>&#x2013;<lpage>5</lpage></mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Salanave</surname> <given-names>B</given-names></string-name>, <string-name><surname>Bouvier-Colle</surname> <given-names>MH</given-names></string-name>, <string-name><surname>Varnoux</surname> <given-names>N</given-names></string-name>, <string-name><surname>Alexander</surname> <given-names>S</given-names></string-name>, <string-name><surname>MacFarlane</surname> <given-names>A</given-names></string-name></person-group>: <article-title>Classification differences and maternal mortality: a European Study. MOMS Group</article-title>. <source><italic>Int J Epidemiol</italic></source> <year>1999</year>;<volume>28</volume>:<fpage>64</fpage>&#x2013;<lpage>69</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><collab>WHO: International Statistical Classification of Diseases and Related Health Problems. In: WHO, UNICEF, UNFPA. Maternal Mortality in 2000: Estimates developed by WHO, UNICEF and UNFPA</collab></person-group>. <year>2004</year>. <comment>Accessed at</comment> <ext-link ext-link-type="uri" xlink:href="http://www.who.int/reproductive-health/publications/maternal_mortality_2000/challenge.html">http://www.who.int/reproductive-health/ publications/maternal_mortality_2000/challenge.html</ext-link> </mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Olsen Bjorg</surname> <given-names>E</given-names></string-name>, <string-name><surname>Hinderaker</surname> <given-names>SG</given-names></string-name>, <string-name><surname>Lie</surname> <given-names>RT</given-names></string-name>, <string-name><surname>Bergsjo</surname> <given-names>P</given-names></string-name>, <string-name><surname>Gasheka</surname> <given-names>P</given-names></string-name>, <string-name><surname>Kvale</surname> <given-names>G</given-names></string-name></person-group>: <article-title>Maternal mortality in northern rural Tanzania: Assessing the completeness of various information sources</article-title>. <source><italic>Acta Obstet Gynecol Scand</italic></source> <year>2002</year><italic>;</italic> <volume>81</volume><italic>:</italic> <fpage>301</fpage>&#x2013;<lpage>307</lpage>. </mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mungra</surname> <given-names>A</given-names></string-name>, <string-name><surname>van Bokhoven</surname> <given-names>SC</given-names></string-name>, <string-name><surname>Florie</surname> <given-names>J</given-names></string-name>, <string-name><surname>van Kanten</surname> <given-names>RW</given-names></string-name>, <string-name><surname>van Roosmalen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Kanhai</surname> <given-names>HH</given-names></string-name></person-group>: <article-title>Reproductive age mortality survey to study under-reporting of maternal mortality in Surinam</article-title>. <source><italic>Eur J Obstet Gynecol Reprod Biol</italic></source>. <year>1998</year> <month>Mar</month>;<volume>77</volume>(<issue>1</issue>):<fpage>37</fpage>&#x2013;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kao</surname> <given-names>S</given-names></string-name>, <string-name><surname>Chen</surname> <given-names>LM</given-names></string-name>, <string-name><surname>Shi</surname> <given-names>L</given-names></string-name>, <string-name><surname>Weinrich</surname> <given-names>MC</given-names></string-name></person-group>: <article-title>Underreporting and misclassification of maternal mortality in Taiwan</article-title>. <source><italic>Acta Obstet Gynecol Scand</italic></source> <year>1997</year> <month>Aug</month>;<volume>76</volume>(<issue>7</issue>):<fpage>629</fpage>&#x2013;<lpage>36</lpage>. <comment>Accessed at</comment> <ext-link ext-link-type="uri" xlink:href="http://www.Ncbi.nlm.nih.gov/entrez/query.fgci?cmd=Retrieve&#x0026;db=PubMed&#x0026;list_uids=92">http://www.Ncbi.nlm.nih.gov/entrez/query.fgci?cmd=Retrieve&#x0026;db=PubMed&#x0026;list_uids=92</ext-link> <comment>on August 14, 2006</comment>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>AbouZahr</surname> <given-names>C</given-names></string-name></person-group>: <article-title>Global burden of maternal death and disability</article-title>. <source><italic>British Medical Bulletin</italic></source> <year>2003</year>;<volume>67</volume>:<fpage>1</fpage>&#x2013;<lpage>11</lpage>. <comment>Accessed at</comment> <ext-link ext-link-type="uri" xlink:href="http://bmb.oxfordjournals.org/cgi/reprint/67/1">http://bmb.oxfordjournals.org/cgi/reprint/67/1</ext-link> <comment>on July 31, 2006</comment>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lewis</surname>, <given-names>G</given-names></string-name>, <string-name><surname>Drife</surname> <given-names>J</given-names></string-name></person-group>: <article-title>Why mothers die: the confidential enquiries into maternal death in United Kingdom. In: AbouZahr C, Global burden of maternal death and disability</article-title>. In <source><italic>British Medical Bulletin</italic></source> <year>2003</year>;<volume>67</volume>:<fpage>1</fpage>&#x2013;<lpage>11</lpage>. <comment>Accessed at</comment> <ext-link ext-link-type="uri" xlink:href="http://bmb.oxfordjournals.org/cgi/reprint/67/1">http://bmb.oxfordjournals.org/cgi/reprint/67/1</ext-link> <comment>on July 31, 2006</comment>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bosu</surname> <given-names>WK</given-names></string-name>, <string-name><surname>Bell</surname> <given-names>J</given-names></string-name>, <string-name><surname>Armar-Klemesu</surname> <given-names>M</given-names></string-name>, <string-name><surname>Tornui</surname> <given-names>JA</given-names></string-name></person-group>: <article-title>Effect of the delivery care user fee exemption policy on institutional maternal deaths in the Central and Volta Regions of Ghana. Paper submitted to Ghana Medical Journal</article-title>. </mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="report"><person-group person-group-type="author"><string-name><surname>Graham</surname> <given-names>WJ</given-names></string-name>, <string-name><surname>Hussein</surname> <given-names>J</given-names></string-name></person-group>: <article-title>Universal reporting of maternal mortality: An achievable goal? International Journal of Gynaecology and Obstetrics</article-title> <year>2006</year>, <volume>94</volume>(<issue>3</issue>): <fpage>234</fpage>&#x2013;<lpage>42</lpage>. </mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="report"><person-group person-group-type="author"><string-name><surname>Ronsmans</surname> <given-names>C</given-names></string-name>, <string-name><surname>Graham</surname> <given-names>WJ</given-names></string-name></person-group>: <article-title>Maternal mortality: Who, when, where, and why. Lancet</article-title> <year>2006</year>, <volume>368</volume>(<issue>9542</issue>): <fpage>1189</fpage>&#x2013;<lpage>200</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="book"><person-group person-group-type="author"><collab>WHO, UNICEF, UNFPA: Maternal mortality in 2000: Estimates developed by WHO, UNICEF and UNFPA</collab></person-group>. <publisher-loc>Geneva</publisher-loc>: <publisher-name>WHO</publisher-name>; <year>2004</year>. </mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Horon</surname> <given-names>IL</given-names></string-name></person-group>: <article-title>Research and practice &#x2013; Underreporting of maternal deaths on death certificates and the magnitude of the problem of maternal mortality</article-title>. <source><italic>American Journal of Public Health</italic></source> <year>2005</year>;<volume>95</volume>(<issue>3</issue>):<fpage>478</fpage>&#x2013;<lpage>82</lpage>. <comment>Accessed at</comment> <ext-link ext-link-type="uri" xlink:href="http://www.ajph.org/cgi/content/full/95/3/478">http://www.ajph.org/cgi/content/full/95/3/478</ext-link> , <comment>on July 14, 2006</comment>.</mixed-citation></ref>
+<ref id="cit0016"><label>16</label><mixed-citation publication-type="book"><person-group person-group-type="author"><collab>Organizacion Panamericana de la Salud: Revised 1990 estimates of maternal mortality: a new approach by WHO and UNICEF</collab></person-group>. <source><italic>Rev Panam Salud Publica</italic></source><italic>&#x00A0;</italic> <year>2006</year>;<volume>1</volume>(<issue>6</issue>)<publisher-loc>Washington</publisher-loc><italic>&#x00A0;</italic><month>June&#x00A0;1997</month>. <comment>Accessed at</comment> <ext-link ext-link-type="uri" xlink:href="http://www.scielosp.org/scielo.php?pid=S1020-49891997000600018&#x0026;script=sci_arttext&#x0026;tlng=en">http://www.scielosp.org/scielo.php?pid=S1020-49891997000600018&#x0026;script=sci _arttext&#x0026;tlng=en</ext-link> <comment>on August 14, 2006</comment>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

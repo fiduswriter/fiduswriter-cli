@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">11105-36542-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Research/Review Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>High temperature optima phosphatases from cold-tolerant Arctic fungus, <italic>Penicillium citrinum</italic></article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Puja</surname>
+<given-names initials="G.">Gawas</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author" corresp="yes">
+<name>
+<surname>Shiv</surname>
+<given-names initials="M.S.">Mohan Singh</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="cor1">&#x002A;</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Simantini</surname>
+<given-names initials="N.">Naik</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Rasik</surname>
+<given-names initials="R.">Ravindra</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>National Centre for Antarctic and Ocean Research, Headland Sada, Goa, India-403 804</aff>
+<aff id="aff0002"><sup>2</sup> Department of Health, Greenland Government, Greenland</aff>
+<aff id="aff0003"><sup>3</sup> Primary Health Clinic, Nuuk, Greenland</aff>
+</contrib-group>
+<author-notes>
+<corresp id="cor1">Email: <email>smsingh@ncaor.org</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Fifty-six fungal isolates from Arctic were subjected to primary screening for phosphatase production, nine of which were further analyzed quantitatively using para-nitrophenyl phosphate as substrate. Amongst these, a cold-tolerant fungus, <italic>Penicillium citrinum strain PG162</italic> was found to be the best producer of intracellular acid phosphatase. Further characterization of the enzyme showed that it is most active in the temperature range of 40 to 60&#176;C and pH range of 4.2 to 4.8. The dried enzyme extract is stable at a temperature of up to 50&#176;C for at least 1 hour. Its activity is affected by presence of metal ions. SDS-PAGE analysis suggests the molecular weight of the enzyme to be between 20-29 kDa. The present study is important with respect to our understanding of the kind of enzymatic reactions that take place in the polar microbes, and the extent to which their activity sustains.</p>
+</abstract>
+<counts>
+<fig-count count="2"/>
+<table-count count="1"/>
+<ref-count count="34"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Phosphatases or phosphoric monoester hydrolases (EC 3.1.3) are group of enzymes, occurring ubiquitously in nature, that non-specifically hydrolyze a wide variety of phosphate esters and anhydrides of phosphoric acid to produce inorganic phosphate (Holander <xref ref-type="bibr" rid="cit0012">1971</xref>; Tibbett et al. <xref ref-type="bibr" rid="cit0025">1998a</xref>). Broadly the enzyme can be classified into two: alkaline phosphatase, EC 3.1.3.1 (enzyme that acts at an optimum pH of &#62;8) and acid phosphatase, EC 3.1.3.2 (enzyme that acts at an optimum pH of &#60;6) (Guimar&#227;es et al. <xref ref-type="bibr" rid="cit0009">2001</xref>).</p>
+<p>In soil microorganisms phosphatases play a major role in mobilization of organically bond phosphate in the soils and are frequently used as a marker of microbial activity in soil ecology studies (Kuperman &#38; Carreiro <xref ref-type="bibr" rid="cit0013">1997</xref>). Secretion of phosphatase enzyme occurs in response to both phosphate starvation and environmental pH signaling instigating the microbes to utilize phosphorus containing substrates (Caddick et al. <xref ref-type="bibr" rid="cit0005">1986</xref>).</p>
+<p>There are several records of phosphatase activity by microbes present in the tropical soils (Pradhan &#38; Sukla <xref ref-type="bibr" rid="cit0021">2005</xref>; Nopparat et al. <xref ref-type="bibr" rid="cit0018">2007</xref>; Nenwani et al. <xref ref-type="bibr" rid="cit0017">2010</xref>). Such records from the temperate are fewer (Turner &#38; Haygarth <xref ref-type="bibr" rid="cit0029">2005</xref>) and that from the arctic are only recent (Singh et al., in press). Phosphatase activity directly in soils have however been reported earlier from the Arctic tundra (Neal <xref ref-type="bibr" rid="cit0016">1990</xref>) and high Arctic glacier (Stibal et al. <xref ref-type="bibr" rid="cit0024">2009</xref>).</p>
+<p>Fungi are reported to solubilize phosphorus by production of organic acids and are known to have a higher solubilizing efficiency than bacteria (Nenwani et al. <xref ref-type="bibr" rid="cit0017">2010</xref>). Efforts are made to encapsulate phosphate solubilizing fungi for use in agricultural and industrial sectors (Vassileva et al. <xref ref-type="bibr" rid="cit0030">1998</xref>). Microfungal genera such as, <italic>Aspergillus</italic> (Nozawa et al. <xref ref-type="bibr" rid="cit0019">1998</xref>), <italic>Penicillium</italic> (Yoshida et al. <xref ref-type="bibr" rid="cit0034">1989</xref>; Haas et al. <xref ref-type="bibr" rid="cit0010">1991</xref>), <italic>Fusarium</italic> (Yoshida &#38; Tamiya <xref ref-type="bibr" rid="cit0033">1971</xref>) and <italic>Neurospora</italic> (Nahas et al. <xref ref-type="bibr" rid="cit0015">1982</xref>), and ectomycorrhizal macromycete genera such as <italic>Amanita</italic>, <italic>Hebeloma</italic>, <italic>Cantharellus</italic>, <italic>Tricholoma</italic> and others (Antibus et al. <xref ref-type="bibr" rid="cit0001">1986</xref>; Courty et al. <xref ref-type="bibr" rid="cit0007">2005</xref>; Buee et al. <xref ref-type="bibr" rid="cit0002">2005</xref>, <xref ref-type="bibr" rid="cit0004">2007</xref>; Sharma et al. <xref ref-type="bibr" rid="cit0022">2010</xref>) are known to produce phosphatase. Arctic and temperate strains of ectomycorrhizal <italic>Hebeloma</italic> spp. are also reported to produce cold active acid phosphatases (Tibbett et al. <xref ref-type="bibr" rid="cit0026">1998b</xref>,<xref ref-type="bibr" rid="cit0027">c</xref>)</p>
+</sec>
+<sec id="s0002">
+<title>Materials and methods</title>
+<sec id="s0003">
+<title>Organisms</title>
+<p>Fifty- six isolates of soil microflora were tested for their ability to produce phosphatases. These include <italic>Aureobasidium</italic> sp. (1), <italic>Aureobasidium</italic> <italic>pullulans</italic> (2), <italic>Botrytis verrucosa</italic> (1), <italic>Chrysosporium pannorum</italic> (2), <italic>Cladosporium chlorocephalum</italic> (1), <italic>Cladosporium cladosporioides</italic> (1), <italic>Fusarium oxysporum</italic> (1), <italic>Microdochium sp.</italic> (2), <italic>Mortierella</italic> sp. (1), <italic>Mortierella alpina</italic> (4), <italic>Mortierella schmuckeri</italic> (1), <italic>Mortierella simplex</italic> (1), <italic>Mucor hiemalis</italic> (3), <italic>Penicillium</italic> sp. (1), <italic>Penicillium citrinum</italic> (8), <italic>Penicillium frequentans</italic> (1), <italic>Penicillium rugulosum</italic> (1), <italic>Phialophora sp.</italic> (5), <italic>Pithomyces chartarum</italic> (1), <italic>Trichosporiella cerebriformis</italic> (1), non-sporulating morphotypes [NSM&#8217;s] (7). Figures in the parentheses indicate number of strains.</p>
+</sec>
+<sec id="s0004">
+<title>Primary screening</title>
+<p>Peripheral discs of 7-10 day-old cultures, grown on MEA, were centrally inoculated on Pikovskaya agar medium containing (g/l): yeast extract 0.5, dextrose 10, Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> 5, (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> 0.5, KCl 0.2, MgSO<sub>4</sub>.7H<sub>2</sub>O 0.1, MnSO<sub>4</sub>.7H<sub>2</sub>O 0.0001, FeSO<sub>4</sub>.7H<sub>2</sub>O 0.0001 and Agar 18 (Pikovskaya <xref ref-type="bibr" rid="cit0020">1948</xref>) (pH 4.8 and 9.8) and incubated for 10 days at 15&#176;C. A clear halo around the faintly turbid medium indicated positive activity. The halo around the colony was measured and the isolates based on the extent of halo were sorted into 4 groups: &#43;&#43;&#43; &#61; Good activity, &#43;&#43; &#61; Moderate activity, &#43; &#61; Low activity, - &#61; No activity.</p>
+</sec>
+<sec id="s0005">
+<title>Enzyme quantification</title>
+<p>Isolates that exhibited good activity during primary screening were subjected to phosphomonoesterase quantification using <italic>para</italic>-nitrophenyl phosphate (p-NPP), an analogue of phosphate monoester substrate. Mycelial discs of the isolates were inoculated in Pikovskaya broth and incubated at 15&#176;C and 160 rpm for 7 days. The cultures were harvested by filtration.</p>
+<p>The mycelium was collected, rinsed twice with sterile distilled water, lyophilized and weighed. Both, culture filtrate and mycelia, were subjected to acid and alkaline phosphatase assay. Known quantity of dried mycelium was pounded using mortar and pestle with slow addition of known volume of ice cold citrate buffer (pH 4.8) and glycine buffer (pH 10.4) for acid and alkaline phosphatase assay, respectively. The solution was mixed without letting any bubble formation and centrifuged at 4&#176;C at 8000 rpm, 10 min. Supernatent was collected and used as an enzyme source.</p>
+<p>Acid phosphatase assay was carried out according to Bergmeyer (<xref ref-type="bibr" rid="cit0002">1974</xref>) with slight modification. Five hundred microlitres of 90 mM citrate buffer was added to equal volume of 15.2 mM p-NPP (prepared in the same buffer) and equilibrated at 40&#176;C for 5 min. Enzyme (100 &#181;l) was added to the reaction mixture and the tubes were incubated for 15 minutes. The reaction was terminated by addition of 4 ml 100 mM NaOH. Reaction blanks were maintained by substituting enzyme with equivalent volume of buffer. Absorbance was measured at 410 nm against blank using a UV-Vis spectrophotometer (Analytikjena, Germany). The amount of p-nitrophenol released was calculated using the millimolar extinction coefficient of p-nitrophenol at 410 nm. One unit will hydrolyze 1.0 &#181;mole of p-nitrophenyl phosphate per minute under given conditions.</p>
+<p>Alkaline phosphatase assay was carried out similar to acid phosphatase but with following variation. The buffer used was 100 mM Glycine buffer (pH 10.4) supplemented with 1mM MgCl<sub>2</sub> and the termination solution was 10 mM NaOH.</p>
+<p>Growth rate of the isolate was measured by growing the culture onto Potato Dextrose Agar medium at 4, 15 and 28&#176;C.</p>
+</sec>
+<sec id="s0006">
+<title>Activity at different pH and temperatures</title>
+<p>Optimum temperature for activity of the intracellular acid phosphatases enzyme was determined by incubating the enzyme with buffered p-NPP at different temperatures, viz. 5, 10, 20, 30, 40, 50, 60 and 70&#176;C. Similarly, optimum pH was determined by using 100 mM citrate buffer at various pH values, viz. 3.0, 3.6, 4.2, 4.8, 5.4 and 6.0.</p>
+</sec>
+<sec id="s0007">
+<title>Incubation period required for maximum enzyme production</title>
+<p>Pikovskaya broth was inoculated with 2&#37; spore suspension of <italic>Penicillium citrinum</italic> PG162 strain and incubated at 15&#176;C and 160 rpm. At the end of 5, 8, 12, 15 and 18 days the cultures were harvested and checked for intracellular acid phosphatase activity.</p>
+</sec>
+<sec id="s0008">
+<title>Activity in presence of metal ions and enzyme stability at different temperatures</title>
+<p>Effect of metal ions and EDTA on the activity of the enzyme was determined by incubating the enzyme with 1 mM solutions of Fe<sub>2</sub>S<sub>3</sub>O<sub>12</sub>, FeSO<sub>4</sub>.7H<sub>2</sub>O, CoCl<sub>2</sub>.6H<sub>2</sub>O, CaCl<sub>2</sub>.2H<sub>2</sub>O, CaSO<sub>4</sub>, ZnSO<sub>4</sub>.7H<sub>2</sub>0, MoO<sub>3</sub>, MnSO<sub>4</sub>.H<sub>2</sub>0, MgSO<sub>4</sub>.7H<sub>2</sub>0 and Na-salt of EDTA.</p>
+<p>Stability of the enzyme at different temperatures was determined by incubating the lyophilized enzyme extracts at various temperatures, viz. 20, 30, 40, 50, 60 and 80&#176;C for one hour and later subjecting it to p-NPP assay at 40&#176;C.</p>
+</sec>
+<sec id="s0009">
+<title>Electrophoresis</title>
+<p>Intracellular acid phosphatase enzyme from <italic>P. citrinum strain PG162</italic> was subjected to 15&#37; SDS-polyacrylamide gel electrophoresis and stained with coomasie brilliant blue R250 dye to observe bands (Makowski &#38; Ramsby <xref ref-type="bibr" rid="cit0014">1997</xref>).</p>
+</sec>
+<sec id="s0010">
+<title>Statistical analyses</title>
+<p>The data was subjected to analyses of variance (ANOVA) using the PAST software (Hammer et al. <xref ref-type="bibr" rid="cit0011">2001</xref>).</p>
+</sec>
+</sec>
+<sec id="s0011">
+<title>Results and Discussion</title>
+<p>Of the 56 isolates screened, 26 showed positive activity while 30 showed no activity. Amongst those that showed positive activity, 9 each exhibited good and moderate activity while 8 showed mild activity. Most NSM&#8217;s showed no activity (<xref ref-type="table" rid="t0001">Table 1</xref>). The nine good producers were <italic>Botrytis verrucosa</italic> (1), <italic>Chrysosporium pannorum</italic> (1), <italic>Mortierella alpina</italic> (1), <italic>Penicillium citrinum</italic> (4), <italic>Penicillium frequentans</italic> (1) and <italic>Penicillium rugulosum</italic> (1).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Preliminary screening of fungal isolates for solubilizing insoluble inorganic phosphate</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"><bold>Fungal name</bold></td>
+<td align="left"><bold>Phosphatase activity</bold></td>
+<td align="left"><bold>Fungal name</bold></td>
+<td align="left"><bold>Phosphatase activity</bold></td>
+</tr>
+<tr>
+<td align="left">Aureobasidium pullulans PG134</td>
+<td align="left">-</td>
+<td align="left">Penicillium citrinum PG191</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Aureobasidium pullulans PG135</td>
+<td align="left">-</td>
+<td align="left">Penicillium frequentans PG185</td>
+<td align="left">&#43;&#43;&#43;</td>
+</tr>
+<tr>
+<td align="left">Aureobasidium sp. PG129</td>
+<td align="left">-</td>
+<td align="left">Penicillium rugulosum PG49</td>
+<td align="left">&#43;&#43;&#43;</td>
+</tr>
+<tr>
+<td align="left">Botrytis verrucosa PG43</td>
+<td align="left">&#43;&#43;&#43;</td>
+<td align="left">Penicillium sp. PG186</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Chrysosporium pannorum PG140</td>
+<td align="left">&#43;&#43;</td>
+<td align="left">Phialophora sp. PG30</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Chrysosporium pannorum PG47</td>
+<td align="left">&#43;&#43;&#43;</td>
+<td align="left">Phialophora sp. PG44</td>
+<td align="left">&#43;</td>
+</tr>
+<tr>
+<td align="left">Cladosporium chlorocephalum PG187</td>
+<td align="left">-</td>
+<td align="left">Phialophora sp. PG81</td>
+<td align="left">&#43;</td>
+</tr>
+<tr>
+<td align="left">Cladosporium cladosporioides PG87</td>
+<td align="left">-</td>
+<td align="left">Phialophora sp. PG133</td>
+<td align="left">&#43;</td>
+</tr>
+<tr>
+<td align="left">Fusarium oxysporum PG28</td>
+<td align="left">&#43;&#43;</td>
+<td align="left">Phialophora sp. PG42</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Microdochium sp. PG207</td>
+<td align="left">&#43;&#43;</td>
+<td align="left">Pithomyces chartatum PG46</td>
+<td align="left">&#43;&#43;</td>
+</tr>
+<tr>
+<td align="left">Microdochium sp. PG209</td>
+<td align="left">&#43;&#43;</td>
+<td align="left">Trichosporiella cerebriformis PG48</td>
+<td align="left">&#43;</td>
+</tr>
+<tr>
+<td align="left">Mortierella alpina PG188</td>
+<td align="left">-</td>
+<td align="left">NSM PG83</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Mortierella alpina PG204</td>
+<td align="left">-</td>
+<td align="left">NSM PG84</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Mortierella alpina PG40</td>
+<td align="left">&#43;&#43;&#43;</td>
+<td align="left">NSM PG106</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Mortierella alpina PG41</td>
+<td align="left">-</td>
+<td align="left">NSM PG107</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Mortierella schmuckeri PG45</td>
+<td align="left">&#43;</td>
+<td align="left">NSM PG113</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Mortierella simplex PG26</td>
+<td align="left">&#43;</td>
+<td align="left">NSM PG128</td>
+<td align="left">&#43;&#43;</td>
+</tr>
+<tr>
+<td align="left">Mortierella sp. PG205</td>
+<td align="left">-</td>
+<td align="left">NSM PG138</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Mucor hiemalis PG10</td>
+<td align="left">&#43;&#43;</td>
+<td align="left">NSM PG139</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Mucor hiemalis PG151</td>
+<td align="left">&#43;</td>
+<td align="left">NSM PG147</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Mucor hiemalis PG91</td>
+<td align="left">&#43;&#43;</td>
+<td align="left">NSM PG149</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Penicillium citrinum PG31</td>
+<td align="left">&#43;&#43;</td>
+<td align="left">NSM PG152</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Penicillium citrinum PG32</td>
+<td align="left">&#43;&#43;&#43;</td>
+<td align="left">NSM PG155</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Penicillium citrinum PG79</td>
+<td align="left">&#43;&#43;&#43;</td>
+<td align="left">NSM PG159</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Penicillium citrinum PG130</td>
+<td align="left">-</td>
+<td align="left">NSM PG160</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Penicillium citrinum PG162</td>
+<td align="left">&#43;&#43;&#43;</td>
+<td align="left">NSM PG192</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Penicillium citrinum PG189</td>
+<td align="left">-</td>
+<td align="left">NSM PG206</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Penicillium citrinum PG190</td>
+<td align="left">&#43;&#43;&#43;</td>
+<td align="left">NSM PG208</td>
+<td align="left">&#43;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Quantification results for intracellular and extracellular alkaline and acid phosphatases for these nine isolates are given in <xref ref-type="table" rid="t0002">Table 2</xref>. For each experimental set, data in the same column followed by a different alphabet are significantly different according to the one-way ANOVA (P &#60; 0.05). Almost all screened cultures produced intracellular phosphatases at varying levels. The best producer amongst these was <italic>Penicillium citrinum PG162</italic>. This study is the first report of acid phosphatase production by cold-tolerant <italic>P. citrinum</italic> strain although other non-psychrotrophic species of <italic>Penicillium, P. funiculosum and P. chrysogenum,</italic> are already known to produce the enzyme (Yoshida et al. <xref ref-type="bibr" rid="cit0034">1989</xref>; Haas et al. <xref ref-type="bibr" rid="cit0010">1991</xref>). Also, cold-tolerant strains of bacterium <italic>Pseudomonas</italic> sp. and fungus <italic>Aspergillus niger</italic> are known to solubilize phosphate (Trivedi &#38; Pandey <xref ref-type="bibr" rid="cit0028">2007</xref>; Singh et al., <xref ref-type="bibr" rid="cit0023">in press</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Quantification of intracellular and extracellular alkaline and acid phosphatases</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"><bold>Isolate</bold></td>
+<td align="left" colspan="2"><bold>Intracellular (U/g mdw)</bold></td>
+<td align="left" colspan="2"><bold>Extracellular (U/ml)</bold></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"><bold>Acid phosphatase</bold></td>
+<td align="left"><bold>Alkaline phosphatase</bold></td>
+<td align="left"><bold>Acid phosphatase</bold></td>
+<td align="left"><bold>Alkaline phosphatase</bold></td>
+</tr>
+<tr>
+<td align="left"><italic>Penicillium citrinum</italic> PG32</td>
+<td align="left">2.13 &#177; 0.08<sup>a</sup></td>
+<td align="left">0.50&#177; 0.05<sup>a</sup></td>
+<td align="left">0.01 &#177; 0.0</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left"><italic>Mortierella alpina</italic> PG40</td>
+<td align="left">0.07 &#177; 0.02<sup>b</sup></td>
+<td align="left">0.01&#177; 0.0<sup>b</sup></td>
+<td align="left">0.01 &#177; 0.0</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left"><italic>Botrytis verrucosa</italic> PG43</td>
+<td align="left">0.12 &#177; 0.06<sup>b</sup></td>
+<td align="left">0.01&#177; 0.0<sup>b</sup></td>
+<td align="left">0.01 &#177; 0.0</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left"><italic>Chrysosporium pannorum</italic> PG47</td>
+<td align="left">0.35 &#177; 0.1<sup>b</sup></td>
+<td align="left">0.00&#177;0.0<sup>b</sup></td>
+<td align="left">0.01 &#177; 0.0</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left"><italic>Penicillium rugulosum</italic> PG49</td>
+<td align="left">10.23 &#177; 0.6<sup>c</sup></td>
+<td align="left">0.83&#177;0.04<sup>c</sup></td>
+<td align="left">0.02 &#177; 0.0</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left"><italic>Penicillium citrinum</italic> PG79</td>
+<td align="left">0.71 &#177; 0.04<sup>b</sup></td>
+<td align="left">0.00&#177;0.0<sup>b</sup></td>
+<td align="left">0.01 &#177; 0.0</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left"><italic>Penicillium citrinum</italic> PG162</td>
+<td align="left">11.48 &#177; 0.38<sup>d</sup></td>
+<td align="left">0.47&#177;0.03<sup>d</sup></td>
+<td align="left">0.02 &#177; 0.0</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left"><italic>Penicillium frequentans</italic> PG185</td>
+<td align="left">3.42 &#177; 0.06<sup>e</sup></td>
+<td align="left">0.53&#177;0.0<sup>d</sup></td>
+<td align="left">0.02 &#177; 0.0</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left"><italic>Penicillium citrinum</italic> PG190</td>
+<td align="left">4.18 &#177; 0.28<sup>f</sup></td>
+<td align="left">0.11&#177;0.01<sup>e</sup></td>
+<td align="left">0.03 &#177; 0.0</td>
+<td align="left">0</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p><italic>P. citrinum PG162</italic> culture when grown on Pikovskaya&#8217;s medium in shaken condition in a 250ml flask at 15&#176;C, attained maximum mycelial growth after 8 days of incubation however maximum phosphatase production occurred on the 12<sup>th</sup> days after which the activity lowered (<xref ref-type="fig" rid="f0001">Fig 1</xref>).</p>
+<fig id="f0001">
+<label>Fig 1</label>
+<caption><title>Effect of incubation period on enzyme production</title></caption>
+<graphic xlink:href="11105-36542-2-RV_F0001.jpg"/>
+</fig>
+<p>After 15 days incubation, the growth rate of the culture <italic>P. citrinum PG-162</italic> was observed to be about 21-26 mm at 4&#176;C, 33-35 mm at 15&#176;C. The culture ceased to grow at 28&#176;C. The temperature optima of the phosphatase enzyme extracted from the culture however, was between 40 to 60&#176;C with highest activity at 60&#176;C (<xref ref-type="table" rid="t0003">Table 3</xref>, <xref ref-type="fig" rid="f0002">Fig 2</xref>). Few other cold-adapted microbes are also reported to produce enzymes with temperature optima in the mesophilic range. &#946;-galactosidase isolated from Antarctic <italic>Bacillus</italic> sp. had a temperature optima of 40&#176;C while protease from Antarctic <italic>Stenotrophomonas maltophila</italic> and <italic>Pseudoalteromonas</italic> sp. had a optimum temperature range between 55-60&#176;C and 35-60&#176;C, respectively (Dhaked et al. <xref ref-type="bibr" rid="cit0008">2005</xref>; V&#225;zquez et al. <xref ref-type="bibr" rid="cit0032">2005</xref>, <xref ref-type="bibr" rid="cit0031">2008</xref>). These observations indicate that the best physiological state of these organisms is reached at temperature well below the optimal temperature required for the activity of the produced enzymes. The reason for such anomalous behavior of these enzymes is unknown. V&#225;zquez et al. (<xref ref-type="bibr" rid="cit0031">2008</xref>) however considers this as a kind of adaptation strategy of these microbes to live in the cold environment relying more on increasing the amount of high-specific-activity enzymes produced rather than the ability of the enzymes to work efficiently at low temperature.</p>
+<fig id="f0002">
+<label>Fig 2</label>
+<caption><title>Effect of temperature on phosphatase activity</title></caption>
+<graphic xlink:href="11105-36542-2-RV_F0001.jpg"/>
+</fig>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Effect of temperature and pH on phosphatase activity</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"><bold>Temp range</bold></td>
+<td align="left"><bold>Percent activity</bold></td>
+<td align="left"><bold>pH range</bold></td>
+<td align="left"><bold>Percent activity</bold></td>
+</tr>
+<tr>
+<td align="left">5</td>
+<td align="left">3.58 &#177; 0.35<sup>a</sup></td>
+<td align="left">3</td>
+<td align="left">72.66 &#177; 4.63<sup>a</sup></td>
+</tr>
+<tr>
+<td align="left">10</td>
+<td align="left">17.61 &#177; 1.58<sup>b</sup></td>
+<td align="left">3.6</td>
+<td align="left">94.01 &#177; 4.01<sup>b</sup></td>
+</tr>
+<tr>
+<td align="left">20</td>
+<td align="left">34.28 &#177; 4.82<sup>c</sup></td>
+<td align="left">4.2</td>
+<td align="left">106.81 &#177; 4.70<sup>c</sup></td>
+</tr>
+<tr>
+<td align="left">30</td>
+<td align="left">56.73 &#177; 4.73<sup>d</sup></td>
+<td align="left">4.8</td>
+<td align="left">100.00 &#177; 0.00b<sup>c</sup></td>
+</tr>
+<tr>
+<td align="left">40</td>
+<td align="left">100.00 &#177; 0.00<sup>e</sup></td>
+<td align="left">5.4</td>
+<td align="left">67.19 &#177; 3.54<sup>d</sup></td>
+</tr>
+<tr>
+<td align="left">50</td>
+<td align="left">111.53 &#177; 2.42<sup>f</sup></td>
+<td align="left">6</td>
+<td align="left">21.77 &#177; 1.75<sup>e</sup></td>
+</tr>
+<tr>
+<td align="left">60</td>
+<td align="left">129.45 &#177; 5.31<sup>g</sup></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">70</td>
+<td align="left">1.87 &#177; 0.46<sup>a</sup></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The culture showed optimal phosphatase activity at pH 4.2 although the difference in activity at pH 4.2 and 4.8 was statistically insignificant (<xref ref-type="table" rid="t0003">Table 3</xref>, <xref ref-type="fig" rid="f0003">Fig 3</xref>). The dried enzyme was stable for at least 1 hour at temperature up to 50&#176;C and lost activity with further rise in temperature (<xref ref-type="fig" rid="f0004">Fig 4</xref>).</p>
+<fig id="f0003">
+<label>Fig 3</label>
+<caption><title>Effect of pH on phosphatase activity</title></caption>
+<graphic xlink:href="11105-36542-2-RV_F0001.jpg"/>
+</fig>
+<fig id="f0004">
+<label>Fig 4</label>
+<caption><title>Effect of temperature on phosphatase enzyme stability</title></caption>
+<graphic xlink:href="11105-36542-2-RV_F0001.jpg"/>
+</fig>
+<p>Metal ions are known to affect the activity and stability of enzymes (Coleman et al. <xref ref-type="bibr" rid="cit0006">1983</xref>). The activity of acid phosphatase enzyme was affected by all the metal ions studied. Maximum effect was by Fe<sup>&#43;3</sup> and Fe<sup>&#43;2</sup> ions while least was by Mn<sup>&#43;2</sup> ions (<xref ref-type="fig" rid="f0005">Fig 5</xref>). All the values were lower than the control and the difference was statistically significant. Sodium salt of EDTA also lowered the enzyme activity suggesting some metal ions to be involved in the proper functioning of the enzyme which when chelated using EDTA affects the activity.</p>
+<fig id="f0005">
+<label>Fig 5</label>
+<caption><title>Effect of metal ions and EDTA on phosphatase activity. At the edge of each bar, a different alphabet indicates significant difference in the values according to the one-way ANOVA (P &lt; 0.05).</title></caption>
+<graphic xlink:href="11105-36542-2-RV_F0001.jpg"/>
+</fig>
+<p>SDS-PAGE band profile of the enzyme suggests its molecular weight to be between 20-29 kDa. The length of the band (<xref ref-type="fig" rid="f0001">Fig 6</xref>) also suggests the possibility of two or more isozymes of the enzyme. Further studies in this context are being conducted.</p>
+<fig id="f0006">
+<label>Fig 6</label>
+<caption><title>15% SDS PAGE of the enzyme run along with protein molecular weight marker</title></caption>
+<graphic xlink:href="11105-36542-2-RV_F0001.jpg"/>
+</fig>
+<p>The report of intracellular acid phosphatases from <italic>Penicillium citrinum</italic> and its characterization adds in some more knowledge on our understanding of the nature of enzymes the polar cold-tolerant fungi produce and the extent to which its activity sustains. Facts about some more enzymes from cold-loving and cold-tolerant fungal strains will give us an insight to the kind of metabolic activities persisting in the Arctic and an understanding of the ecological role these organisms play in the environment.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>We are indebted to The Secretary, Ministry of Earth Sciences, Government of India for financial support and facilities.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Antibus</surname> <given-names>R.K.</given-names></string-name>, <string-name><surname>Kroehler</surname> <given-names>C.J</given-names></string-name>. &#38; <string-name><surname>Linkins</surname> <given-names>A.E</given-names></string-name></person-group>. <year>1986</year>. <article-title>The effects of external pH temperature and substrate concentration on acid phosphatases activity of ectomycorrhizal fungi</article-title>. <source><italic>Canadian Journal of Botany</italic></source> <volume>64</volume>, <fpage>2383</fpage>&#8211;<lpage>2387</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Bergmeyer</surname> <given-names>H.U</given-names></string-name></person-group>. <year>1974</year>. <chapter-title><italic>Methods of Enzymatic Analysis</italic></chapter-title>, Vol. I. <publisher-loc>New York</publisher-loc>: <publisher-name>Academic Press, Inc</publisher-name>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><string-name><surname>Buee</surname> <given-names>M</given-names></string-name>., <string-name><surname>Vairelles</surname> <given-names>D</given-names></string-name>. &#38; <string-name><surname>Garbaye</surname> <given-names>J</given-names></string-name>. <year>2005</year>. <article-title>Year round monitoring of diversity and potential metabolic activity of the ectomyorrhizal community in a beech forest subjected to two thinning regimes</article-title>. <source><italic>Mycorrhiza</italic></source> <volume>15</volume>, <fpage>235</fpage>&#8211;<lpage>245</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Buee</surname> <given-names>M</given-names></string-name>., <string-name><surname>Courty</surname> <given-names>P.E</given-names></string-name>., <string-name><surname>Mignot</surname> <given-names>D</given-names></string-name>. &#38; <string-name><surname>Garbaye</surname> <given-names>J</given-names></string-name></person-group>. <year>2007</year>. <article-title>Soil niche effect on species diversity and catabolic activities in an ectomycorrhizal fungal community</article-title>. <source><italic>Soil Biology and Biochemistry</italic></source> <volume>39</volume>, <fpage>1947</fpage>&#8211;<lpage>1955</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Caddick</surname> <given-names>M.X</given-names></string-name>., <string-name><surname>Brownlee</surname> <given-names>A.G</given-names></string-name>. &#38; <string-name><surname>Arst</surname> <given-names>H.N</given-names></string-name></person-group>. <year>1986</year>. <article-title>Regulation of gene expression by pH of the growth medium in <italic>Aspergillus nidulans</italic></article-title>. <source><italic>Molecular and General Genetics</italic></source> <volume>203</volume>, <fpage>346</fpage>&#8211;<lpage>353</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Coleman</surname> <given-names>J.E</given-names></string-name>., <string-name><surname>Nakamura</surname> <given-names>K</given-names></string-name>. &#38; <string-name><surname>Chlebowski</surname> <given-names>J.F</given-names></string-name></person-group>. <year>1983</year>. <article-title>65Zn(II), 115Cd(II), 60Co(II), and Mg(II) binding to alkaline phosphatase of <italic>Escherichia coli</italic>. Structural and functional effects</article-title>. <source><italic>The Journal of Biological Chemistry</italic></source> <volume>258</volume>, <fpage>386</fpage>&#8211;<lpage>395</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Courty</surname> <given-names>P.E</given-names></string-name>., <string-name><surname>Pritsch</surname> <given-names>K</given-names></string-name>., <string-name><surname>Schloter</surname> <given-names>M</given-names></string-name>., <string-name><surname>Hartmann</surname> <given-names>A</given-names></string-name>. &#38; <string-name><surname>Garbaye</surname> <given-names>J</given-names></string-name></person-group>. <year>2005</year>. <article-title>Activity profiling of ectomycorrhiza communities in two forest soils using multiple enzymatic tests</article-title>. <source><italic>New Phytologist</italic></source> <volume>167</volume>, <fpage>309</fpage>&#8211;<lpage>319</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dhaked</surname> <given-names>R.K</given-names></string-name>., <string-name><surname>Alam</surname> <given-names>S.I</given-names></string-name>. &#38; <string-name><surname>Singh</surname> <given-names>L</given-names></string-name></person-group>. <year>2005</year>. <article-title>Characterization of &#946;-galactosidase from an Antarctic <italic>Bacillus</italic> sp</article-title>. <source><italic>Indian Journal of Biotechnology</italic></source> <volume>4</volume>, <fpage>227</fpage>&#8211;<lpage>231</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Guimar&#227;es</surname> <given-names>L.H.S.</given-names></string-name>, <string-name><surname>Jorge</surname> <given-names>J.A</given-names></string-name>., <string-name><surname>Terenzi</surname> <given-names>H.F</given-names></string-name>. &#38; <string-name><surname>Polizeli</surname> <given-names>M.L.T.M</given-names></string-name></person-group>. <year>2001</year>. <article-title>Thermostable conidial and mycelial alkaline phosphatases from thermophilic fungus <italic>Scytalidium thermophilum</italic></article-title>. <source><italic>Journal of Industrial Microbiology and Biotechnology</italic></source> <volume>27</volume>, <fpage>265</fpage>&#8211;<lpage>270</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Haas</surname> <given-names>H</given-names></string-name>., <string-name><surname>Redl</surname> <given-names>B</given-names></string-name>., <string-name><surname>Leitner</surname> <given-names>E</given-names></string-name>. &#38; <string-name><surname>Stoffler</surname> <given-names>G</given-names></string-name></person-group>. <year>1991</year>. <article-title><italic>Penicillium chrysogenum</italic> extracellular acid phosphatase: purification and biochemical characterization</article-title>. <source><italic>Biochimica et Biophysica Acta</italic></source> <volume>1074</volume>, <fpage>392</fpage>&#8211;<lpage>397</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hammer</surname> <given-names>&#216;.</given-names></string-name>, <string-name><surname>Harper</surname> <given-names>D.A.T</given-names></string-name>. &#38; <string-name><surname>Ryan</surname> <given-names>P.D</given-names></string-name></person-group>. <year>2001</year>. <article-title>PAST: Paleontological statistics software package for education and data analysis</article-title>. <source><italic>Palaeontologia Electronica</italic></source> <volume>4</volume>, <fpage>1</fpage>&#8211;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Holander</surname> <given-names>V.P</given-names></string-name></person-group>. <year>1971</year>. <chapter-title>Acid phosphatase</chapter-title> In <person-group person-group-type="editor"><string-name><surname>P.D.</surname> <given-names>Boyer</given-names></string-name></person-group> (ed.): <source><italic>Enzymes</italic></source>. Pp <fpage>450</fpage>&#8211;<lpage>498</lpage>. <publisher-loc>New York</publisher-loc>: <publisher-name>Academic Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kuperman</surname> <given-names>R.G</given-names></string-name>. &#38; <string-name><surname>Carreiro</surname> <given-names>M.M</given-names></string-name></person-group>. <year>1997</year>. <article-title>Soil heavy metal concentrations, microbial biomass and enzyme activities in a contaminated grassland ecosystem</article-title>. <source><italic>Soil Biology and Biochemistry</italic></source> <volume>29</volume>, <fpage>179</fpage>-<lpage>190</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Makowski</surname> <given-names>G.S</given-names></string-name>. &#38; <string-name><surname>Ramsby</surname> <given-names>M.L</given-names></string-name></person-group>. <year>1997</year>. <chapter-title>Protein molecular weight determination by sodium dodecyl sulfate polyacrylamide gel electrophoresis</chapter-title>. In <person-group person-group-type="editor"><string-name><surname>T.E.</surname> <given-names>Creighton</given-names></string-name></person-group> (ed.): <source><italic>Protein structure. A practical approach</italic></source>. Pp. <fpage>1</fpage>&#8211;<lpage>27</lpage>. <publisher-loc>Oxford</publisher-loc>: <publisher-name>Oxford University Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nahas</surname> <given-names>E</given-names></string-name>. &#38; <string-name><surname>Rossi</surname> <given-names>A</given-names></string-name></person-group>. <year>1982</year>. <article-title>Properties of a repressible alkaline phosphatase secreted by the wild-type strain 74A of <italic>Neurospora crassa</italic></article-title>. <source><italic>Phytochemistry</italic></source> <volume>23</volume>, <fpage>507</fpage>&#8211;<lpage>510</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Neal</surname>, <given-names>J.L.</given-names></string-name></person-group> <year>1990</year>. <article-title>Phosphatase enzyme activity at subzero temperatures in arctic tundra soils</article-title>. <source><italic>Soil Biology &#38; Biochemistry</italic></source> <volume>22</volume>, <fpage>883</fpage>&#8211;<lpage>884</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nenwani</surname> <given-names>V</given-names></string-name>., <string-name><surname>Doshi</surname> <given-names>P</given-names></string-name>., <string-name><surname>Saha</surname> <given-names>T</given-names></string-name>. &#38; <string-name><surname>Rajkumar</surname> <given-names>S</given-names></string-name></person-group>. <year>2010</year>. <article-title>Isolation and characterization of a fungal isolate for phosphate solubilization and plant growth promoting activity</article-title>. <source><italic>Journal of Yeast and Fungal Research</italic></source> <volume>1</volume>, <fpage>9</fpage>&#8211;<lpage>14</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nopparat</surname> <given-names>C</given-names></string-name>., <string-name><surname>Jatupornpipat</surname> <given-names>M</given-names></string-name>. &#38; <string-name><surname>Rittiboon</surname> <given-names>A</given-names></string-name></person-group>. <year>2007</year>. <article-title>Isolation of phosphate solubilizing fungi in soil from Kanchanaburi, Thailand</article-title>. <source><italic>KMITL Science and Technology Journal</italic></source> <volume>7</volume>, <fpage>137</fpage>&#8211;<lpage>146</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nozawa</surname> <given-names>S.R</given-names></string-name>., <string-name><surname>Maccheroni</surname> <given-names>W</given-names></string-name>., <string-name><surname>Stabeli</surname> <given-names>R.G</given-names></string-name>., <string-name><surname>Thedei</surname> <given-names>G</given-names></string-name>. &#38; <string-name><surname>Rossi</surname> <given-names>A</given-names></string-name></person-group>. <year>1998</year>. <article-title>Purification and properties of Pi repressible acid phosphatases from <italic>Aspergillus nidulans</italic></article-title>. <source><italic>Phytochemistry</italic></source> <volume>49</volume>, <fpage>1517</fpage>&#8211;<lpage>1523</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pikovskaya</surname> <given-names>R.I</given-names></string-name></person-group>. <year>1948</year>. <article-title>Mobilization of Phosphorus in soil connection with the vital activity of some microbial species</article-title>. <source><italic>Mikrobiologia</italic></source> <volume>17</volume>, <fpage>362</fpage>&#8211;<lpage>370</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pradhan</surname> <given-names>N</given-names></string-name>. &#38; <string-name><surname>Sukla</surname> <given-names>L.B</given-names></string-name></person-group>. <year>2005</year>. <article-title>Solubilization of inorganic phosphates by fungi isolated from agriculture soil</article-title>. <source><italic>African Journal of Biotechnology</italic></source> <volume>5</volume>, <fpage>850</fpage>&#8211;<lpage>854</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sharma</surname> <given-names>R</given-names></string-name>., <string-name><surname>Baghel</surname> <given-names>R.K</given-names></string-name>. &#38; <string-name><surname>Pandey</surname> <given-names>A.K</given-names></string-name></person-group>. <year>2010</year>. <article-title>Dynamics of acid phosphatase production of the ectomycorrhizal mushroom <italic>Cantharellus tropicalis</italic></article-title>. <source><italic>African Journal of Microbiology Research</italic></source> <volume>4</volume>, <fpage>2072</fpage>&#8211;<lpage>2078</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Singh</surname> <given-names>S.M</given-names></string-name>., <string-name><surname>Yadav</surname> <given-names>L</given-names></string-name>., <string-name><surname>Singh</surname> <given-names>S.K</given-names></string-name>., <string-name><surname>Singh</surname> <given-names>P</given-names></string-name>., <string-name><surname>Singh</surname> <given-names>P.N</given-names></string-name>. &#38; <string-name><surname>Ravindra</surname> <given-names>R</given-names></string-name></person-group>. <chapter-title>(In press) Phosphate solubilizing ability of Arctic <italic>Aspergillus niger</italic> strains.</chapter-title> <source><italic>Polar Research</italic></source>, DOI: 10.3402/polar.v30i0.7283.</mixed-citation></ref>
+<ref id="cit0024"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stibal</surname> <given-names>M</given-names></string-name>., <string-name><surname>Anesio</surname> <given-names>A.M</given-names></string-name>., <string-name><surname>Blues</surname> <given-names>C.J.D</given-names></string-name></person-group>. &#38; <string-name><surname>Tranter</surname> <given-names>M</given-names></string-name>. <year>2009</year>. <article-title>Phosphatase activity and organic phosphorus turnover on a high Arctic glacier</article-title>. <source><italic>Biogeosciences</italic></source> <volume>6</volume>, <fpage>913</fpage>&#8211;<lpage>922</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Tibbett</surname> <given-names>M</given-names></string-name>., <string-name><surname>Chambers</surname> <given-names>S.M</given-names></string-name>. &#38; <string-name><surname>Cairney</surname> <given-names>J.W.G</given-names></string-name></person-group>. <year>1998a</year>. <chapter-title>Methods for determination of extracellular and surface bound phosphatase activities in ectomycorrhizal fungi</chapter-title>. In: <person-group person-group-type="editor"><string-name><given-names>A.</given-names> <surname>Varma</surname></string-name></person-group> (ed.): <source><italic>Mycorrhizal Manual</italic></source>. Pp. <fpage>217</fpage>&#8722;<lpage>226</lpage>. <publisher-loc>New York</publisher-loc>: <publisher-name>Springer</publisher-name>.</mixed-citation></ref>
+<ref id="cit0026"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tibbett</surname> <given-names>M</given-names></string-name>., <string-name><surname>Grantham</surname> <given-names>K</given-names></string-name>., <string-name><surname>Sanders</surname> <given-names>F.E</given-names></string-name>. &#38; <string-name><surname>Cairney</surname> <given-names>J.W.G</given-names></string-name></person-group>. <year>1998b</year>. <article-title>Induction of cold active acid phosphomonoesterase activity at low temperature in psychrotrophic ectomycorrhizal <italic>Hebeloma</italic> spp</article-title>. <source><italic>Mycological Research</italic></source> <volume>102</volume>, <fpage>1533</fpage>&#8211;<lpage>1539</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tibbett</surname> <given-names>M</given-names></string-name>., <string-name><surname>Sanders</surname> <given-names>F.E</given-names></string-name>. &#38; <string-name><surname>Cairney</surname> <given-names>J.W.G</given-names></string-name></person-group>. <year>1998c</year>. <article-title>The effect of temperature and inorganic phosphorus supply on acid phosphatase production and growth in arctic and temperate strains of the ectomycorrhizal <italic>Hebeloma</italic> spp. in axenic culture</article-title>. <source><italic>Mycological Research</italic></source> <volume>102</volume>, <fpage>129</fpage>&#8211;<lpage>135</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Trivedi</surname> <given-names>P</given-names></string-name>. &#38; <string-name><surname>Pandey</surname> <given-names>A</given-names></string-name></person-group>. <year>2007</year>. <article-title>Low temperature phosphate solubilization and plant growth promotion by psychrotrophic bacteria, isolated from Indian Himalayan region</article-title>. <source><italic>Research Journal of Microbiology</italic></source> <volume>2</volume>, <fpage>454</fpage>&#8211;<lpage>461</lpage>.</mixed-citation></ref>
+<ref id="cit0029"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Turner</surname> <given-names>B.L</given-names></string-name>. &#38; <string-name><surname>Haygarth</surname> <given-names>P.M</given-names></string-name></person-group>. <year>2005</year>. <article-title>Phosphatase activity in temperate pasture soils: Potential regulation of labile organic phosphorus turnover by phosphodiesterase activity</article-title>. <source><italic>Science of the Total Environment</italic></source> <volume>344</volume>, <fpage>27</fpage>&#8211;<lpage>36</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vassileva</surname> <given-names>M</given-names></string-name>., <string-name><surname>Azcon</surname> <given-names>R</given-names></string-name>., <string-name><surname>Barea</surname> <given-names>J.M</given-names></string-name>. and <string-name><surname>Vassilev</surname> <given-names>N</given-names></string-name></person-group>. <year>1998</year>. <article-title>Application of an encapsulated filamentous fungus in solubilization of inorganic phosphate</article-title>. <source><italic>Journal of Biotechnology</italic></source> <volume>63</volume>, <fpage>67</fpage>&#8211;<lpage>72</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>V&#225;zquez</surname> <given-names>S.C.</given-names></string-name>, <string-name><surname>Hern&#225;ndez</surname> <given-names>E.</given-names></string-name> &#38; <string-name><surname>Cormack</surname> <given-names>W.P.M</given-names></string-name></person-group>. <year>2008</year>. <article-title>Extracellular proteases from the Antarctic marine Pseudoalteromonas sp. P96&#8211;47 strain</article-title>. <source><italic>Revista Argentina de Microbiolog&#237;a</italic></source> <volume>40</volume>, <fpage>63</fpage>&#8211;<lpage>71</lpage>.</mixed-citation></ref>
+<ref id="cit0032"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>V&#225;zquez</surname> <given-names>S.</given-names></string-name>, <string-name><surname>Ruberto</surname> <given-names>L</given-names></string-name>. &#38; <string-name><surname>Cormack</surname> <given-names>W.M</given-names></string-name></person-group>. <year>2005</year>. <article-title>Properties of extracellular proteases from three psychrotolerant <italic>Stenotrophomonas maltophilia</italic> isolated from Antarctic soil</article-title>. <source><italic>Polar Biology</italic></source> <volume>28</volume>, <fpage>319</fpage>&#8211;<lpage>325</lpage>.</mixed-citation></ref>
+<ref id="cit0033"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yoshida</surname> <given-names>H</given-names></string-name>. &#38; <string-name><surname>Tamiya</surname> <given-names>N</given-names></string-name></person-group>. <year>1971</year>. <article-title>Acid phosphatases from <italic>Fusarium moniliforme</italic>. Purification and enzymatic properties</article-title>. <source><italic>The Journal of Biochemistry</italic></source> <volume>69</volume>, <fpage>525</fpage>&#8211;<lpage>534</lpage>.</mixed-citation></ref>
+<ref id="cit0034"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yoshida</surname> <given-names>H</given-names></string-name>., <string-name><surname>Oikawa</surname> <given-names>S</given-names></string-name>., <string-name><surname>Ikeda</surname> <given-names>M</given-names></string-name>. &#38; <string-name><surname>Reese</surname> <given-names>E.T</given-names></string-name></person-group>. <year>1989</year>. <article-title>A novel acid phosphatase excreted by <italic>Penicillium funiculosum</italic> that hydrolyses both phosphodiesters and phosphomonoesters with aryl leaving groups</article-title>. <source><italic>The Journal of Biochemistry</italic></source> <volume>105</volume>, <fpage>794</fpage>&#8211;<lpage>798</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

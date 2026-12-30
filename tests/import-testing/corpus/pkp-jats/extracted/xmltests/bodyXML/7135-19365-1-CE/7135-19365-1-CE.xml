@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">7135-19365-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Deficient crisis-probing practices and taken-for-granted assumptions in health organisations</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Canyon</surname>
+<given-names initials="D.V.">Deon V</given-names>
+</name>
+<degrees>PhD MPH</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Adhikari</surname>
+<given-names initials="A.">Ashmita</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Cordery</surname>
+<given-names initials="T.">Thomas</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Gigu&#x00E8;re-Simmonds</surname>
+<given-names initials="P.">Philippe</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Huang</surname>
+<given-names initials="J.">Jessica</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Nguyen</surname>
+<given-names initials="H.">Helen</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Watson</surname>
+<given-names initials="M.">Michael</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Yang</surname>
+<given-names initials="D.">Daniel</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Health Policy and Management, School of Public Health, Curtin University, Perth, Australia</aff>
+<aff id="aff0002"><label>2</label>School of Medicine and Pharmacology, University of Western Australia, Perth, WA, Australia</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding author: Dr Deon V Canyon Disaster Health and Crisis Management Unit Anton Breinl Centre, James Cook University Townsville Qld 4811 Australia Telephone: 0431907814 Email: <email>deoncanyon@gmail.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-10-30"><day>30</day><month>10</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2010-09-06"><day>06</day><month>09</month><year>2010</year></date>
+<date date-type="rev-recd" iso-8601-date="2010-12-08"><day>08</day><month>12</month><year>2010</year></date>
+<date date-type="accepted" iso-8601-date="2011-03-18"><day>18</day><month>03</month><year>2011</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<p>The practice of crisis-probing in proactive organizations involves meticulous and sustained investigation into operational processes and management structures for potential weaknesses and flaws before they become difficult to resolve. In health organisations, crisis probing is a necessary part of preparing to manage emerging health threats. This study examined the degree of pre-emptive probing in health organizations and the type of crisis training provided to determine whether or not they are prepared in this area. This evidence-based study draws on cross-sectional responses provided by executives from chiropractic, physiotherapy and podiatry practices, dental and medical clinics, pharmacies, aged care facilities and hospitals. The data show a marked lack of mandatory probing and a generalized failure to reward crisis reporting. Crisis prevention training is poor in all organizations except hospitals and aged care facilities where it occurs at an adequate frequency. However this training focuses primarily on natural disasters, fails to address most other crisis types, is mostly reactive and not designed to probe for and uncover key, taken-for-granted assumptions. crisis-probing in health organizations is inadequate and improvements in this area may well translate into measurable improvements in preparedness and response outcomes.</p>
+</abstract>
+<kwd-group kwd-group-type="author"><title>Keywords:</title><kwd>probing</kwd><kwd>signal detection</kwd><kwd>resilience</kwd><kwd>high-reliability</kwd><kwd>preparedness</kwd></kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="4"/>
+<ref-count count="15"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The practice of probing in crisis-ready organizations involves meticulous and sustained investigation into operational processes and management structures for potential weaknesses and flaws before they become difficult to resolve. It occurs at two levels in organizations: before problems happen and during the evaluation process after problems happen. This study is concerned with pre-emptive probing, which is preventative rather than reactive. Organizations that do not engage in pre-emptive probing are generally not proactive and are thus more prone to crises <xref ref-type="bibr" rid="cit0001"><sup>1</sup></xref>.</p>
+<p>In a clinical setting, probing and encouraging questions are used to identify possible symptoms and signs of disease in a patient. They take a specific point of interest, emotion, or concern and focus on it in depth. It is a useful technique when dealing with sensitive topics, which patients may find difficult to raise on their own. Encouraging questions assist patients to push past personal resistance and inhibitions. The same method is used in interviews of any sort where probing and open-ended questions are designed to entice meaning, clarity, and depth, and to obtain additional information <xref ref-type="bibr" rid="cit0002"><sup>2</sup></xref>. Managerial dialogue provides a good example of this since the ability to probe people&#x2019;s points of view is an important skill <xref ref-type="bibr" rid="cit0003"><sup>3</sup></xref>. Some senior leadership teams are fortunate to receive extensive training on how to conduct intensive, probing discussions during succession planning meetings <xref ref-type="bibr" rid="cit0004"><sup>4</sup></xref>. If discussions in meetings are open and probing where people say what they really believe without fear, they are more successful and they may even become profound <xref ref-type="bibr" rid="cit0005"><sup>5</sup></xref>. At an organizational level, reviews of strengths, weaknesses, opportunities and threats are an example of how probing can be employed <xref ref-type="bibr" rid="cit0006"><sup>6</sup></xref>. Probing, in combination with brainstorming, is used to investigate the factors working for and against an organization that could affect overall performance and susceptibility to crises.</p>
+<p>These examples illustrate how probing is well recognised as a critical thinking skill that is most effective when targeted at revealing implicit and unarticulated assumptions behind a particular line of reason <xref ref-type="bibr" rid="cit0007"><sup>7</sup></xref><sup>,</sup><xref ref-type="bibr" rid="cit0008"><sup>8</sup></xref>. Investigators with a high level of awareness begin by examining new situations by probing with insightful questions. They start by constructing artificial, idealized, oversimplified answers to less complex versions of the problem and following feedback, gradually penetrate deeper into more realistic and complex versions <xref ref-type="bibr" rid="cit0009"><sup>9</sup></xref>. This is, in essence, a process followed by any competent researcher. However, while idealizations, approximations and simplifications are straightforward in scientific investigation, they are not apparent, frequently subtle, and are seldom clearly articulated in social science investigation. In science, the objective is often hitting the target, however, in social science, the challenge is often locating the target due to overwhelming contingencies <xref ref-type="bibr" rid="cit0010"><sup>10</sup></xref>. In these circumstances, successful leaders use persistent probing to locate problems and experimentation to determine how to best resolve them. Over time, a leader&#x2019;s problem-solution paradigm evolves into an act-learn-act-learn approach <xref ref-type="bibr" rid="cit0010"><sup>10</sup></xref>.</p>
+<p>One method that is used to probe organizations is the use of simulations. Although they are usually constructed as preparedness exercises designed to test response performance and evaluate effectiveness, they can be used to identify weaknesses, gaps, faults, and dangerous assumptions. In healthcare organizations, simulations are frequently used in all these ways, but they are primarily medical, not organizational. Emergency and disaster simulations, however, involve technical, social and organizational elements so they provide a good example of how insight into preparedness can be obtained using this method <xref ref-type="bibr" rid="cit0011"><sup>11</sup></xref>. The authors could not locate any significant studies that specifically researched the extent of probing in health organizations, so this study was conducted to determine the extent of mandatory probing, executive responses to probing, the use of formal training and simulations as probing exercises, and the extent to which underlying assumptions are addressed.</p></sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>Organizations were randomly selected from public directories of health services in Australia. Participating health organizations included hospitals, medical clinics, aged care facilities, pharmacies, dental clinics and chiropractic, physiotherapy and podiatry practices. A participation rate of 40% was achieved which was deemed acceptable given issues related to availability, lack of time, confidentiality fears and legal restrictions. Executive decision-makers were contacted for interviews which were conducted face-to-face or by telephone. Interviewees were assured anonymity and interviewers followed standardisation protocols. Ethics application H2522 was granted approval by James Cook University.</p>
+<p>Questions were drawn from a crisis management audit developed by Mitroff <italic>et al</italic>. for Fortune 500 businesses in the US <xref ref-type="bibr" rid="cit0001"><sup>1</sup></xref>. They were specifically designed to collect data on probing. These questions were part of a larger questionnaire and not all participants answered all questions. The data were analysed with SPSS for Windows version 18 using one-way ANOVA for numerical data and chi-square tests for categorical data.</p></sec>
+<sec id="s0003">
+<title>Results</title>
+<p>In response to the question, &#x2018;Is probing for crises discretionary or mandatory?&#x2019;, 90.7% of the survey participants answered this question. A majority of hospitals and aged care facilities, and almost half of medical centres institute mandatory probing. However, most allied health organizations institute discretionary probing (<xref ref-type="table" rid="t0001">Table 1</xref>). Analysis using a chi-square test shows that this model is significant (p&#x003C;0.05). In response to the second question, &#x2018;Is probing for crises rewarded?&#x2019;, 60% of interviewees responded &#x2018;No&#x2019; and 40% responded &#x2018;Yes&#x2019;. A chi-square analysis showed significant differences between organizations in the model (p&#x003C;0.05). In response to the third question, &#x2018;Do you conduct formal training sessions or simulations for crises?&#x2019;, 45% of interviewees responded &#x2018;No&#x2019; and 55% responded &#x2018;Yes&#x2019;. A chi-square analysis showed significant differences between organizations in the model (p&#x003C;0.001). In response to the fourth question, &#x2018;Do the training sessions or simulations probe for and uncover key, taken-for-granted assumptions?&#x2019;, 35 (46.7%) valid responses were received. A chi-square analysis showed no significant differences between organization types (p&#x003E;0.05).</p>
+<table-wrap id="t0001" orientation="portrait"><label>Table 1:</label><caption><title>Percentages of responding organizations that institute mandatory or discretionary probing into activities and processes, that reward proving, that have formal training and that probe for assumptions.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Organization</th>
+<th colspan="2" align="center">Type of Probing</th>
+<th colspan="2" align="center">Reward Probing</th>
+<th colspan="2" align="center">FormalPreparedness Training</th>
+<th colspan="2" align="center">Probe for Assumptions</th>
+</tr>
+<tr>
+<td align="left">Type</td>
+<td align="center">Mandatory</td>
+<td align="center">Discretionary</td>
+<td align="center">No</td>
+<td align="center">Yes</td>
+<td align="center">No</td>
+<td align="center">Yes</td>
+<td align="center">No</td>
+<td align="center">Yes</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Hospital</td>
+<td align="char" char=".">66.7</td>
+<td align="char" char=".">33.3</td>
+<td align="char" char=".">64.3</td>
+<td align="char" char=".">35.7</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">100.0</td>
+<td align="char" char=".">14.3</td>
+<td align="char" char=".">85.7</td>
+</tr>
+<tr>
+<td align="left">Medical Center</td>
+<td align="char" char=".">44.4</td>
+<td align="char" char=".">55.6</td>
+<td align="char" char=".">22.2</td>
+<td align="char" char=".">77.8</td>
+<td align="char" char=".">55.6</td>
+<td align="char" char=".">44.4</td>
+<td align="char" char=".">50.0</td>
+<td align="char" char=".">50.0</td>
+</tr>
+<tr>
+<td align="left">Aged Care</td>
+<td align="char" char=".">83.3</td>
+<td align="char" char=".">16.7</td>
+<td align="char" char=".">33.3</td>
+<td align="char" char=".">66.7</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">100.0</td>
+<td align="char" char=".">33.3</td>
+<td align="char" char=".">66.7</td>
+</tr>
+<tr>
+<td align="left">Pharmacy</td>
+<td align="char" char=".">35.7</td>
+<td align="char" char=".">64.3</td>
+<td align="char" char=".">85.7</td>
+<td align="char" char=".">14.3</td>
+<td align="char" char=".">64.3</td>
+<td align="char" char=".">35.7</td>
+<td align="char" char=".">71.4</td>
+<td align="char" char=".">28.6</td>
+</tr>
+<tr>
+<td align="left">Chiropractic</td>
+<td align="char" char=".">20.0</td>
+<td align="char" char=".">80.0</td>
+<td align="char" char=".">40.0</td>
+<td align="char" char=".">60.0</td>
+<td align="char" char=".">60.0</td>
+<td align="char" char=".">40.0</td>
+<td align="char" char=".">80.0</td>
+<td align="char" char=".">20.0</td>
+</tr>
+<tr>
+<td align="left">Physiotherapy</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">87.5</td>
+<td align="char" char=".">50.0</td>
+<td align="char" char=".">50.0</td>
+<td align="char" char=".">62.5</td>
+<td align="char" char=".">37.5</td>
+<td align="char" char=".">85.7</td>
+<td align="char" char=".">14.3</td>
+</tr>
+<tr>
+<td align="left">Podiatry</td>
+<td align="char" char=".">20.0</td>
+<td align="char" char=".">80.0</td>
+<td align="char" char=".">60.0</td>
+<td align="char" char=".">40.0</td>
+<td align="char" char=".">80.0</td>
+<td align="char" char=".">20.0</td>
+<td align="char" char=".">100.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td align="left">Dental Clinic</td>
+<td align="char" char=".">16.7</td>
+<td align="char" char=".">83.3</td>
+<td align="char" char=".">100.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">83.3</td>
+<td align="char" char=".">16.7</td>
+<td align="char" char=".">66.7</td>
+<td align="char" char=".">33.3</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>In response to the fifth question, &#x2018;How frequently are the training sessions or simulations conducted?&#x2019;, only 39 (52%) of the interviewees provided an answer (<xref ref-type="table" rid="t0002">Table 2</xref>). There are no significant differences in this model according to a chi-square analysis (p&#x003E;0.05).</p>
+<table-wrap id="t0002" orientation="portrait"><label>Table 2:</label><caption><title>The percentage of organizations that conduct training sessions or simulations for crisis preparedness by training frequency.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Organization Type</th>
+<th align="center">Weekly to Monthly</th>
+<th align="center">Quarterly to Bi-annually</th>
+<th align="center">Annually</th>
+<th align="center">Less than Annually</th>
+<th align="center">No response</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Hospital</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">18.8</td>
+<td align="char" char=".">50.0</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">6.3</td>
+</tr>
+<tr>
+<td align="left">Medical Centre</td>
+<td align="char" char=".">18.2</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">18.2</td>
+<td align="char" char=".">9.1</td>
+<td align="char" char=".">54.5</td>
+</tr>
+<tr>
+<td align="left">Aged Care</td>
+<td align="char" char=".">33.3</td>
+<td align="char" char=".">16.7</td>
+<td align="char" char=".">50.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td align="left">Pharmacy</td>
+<td align="char" char=".">5.6</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">16.7</td>
+<td align="char" char=".">11.1</td>
+<td align="char" char=".">66.7</td>
+</tr>
+<tr>
+<td align="left">Chiropractic</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">20.0</td>
+<td align="char" char=".">20.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">60.0</td>
+</tr>
+<tr>
+<td align="left">Physiotherapy</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">25.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">62.5</td>
+</tr>
+<tr>
+<td align="left">Podiatry</td>
+<td align="char" char=".">20.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">80.0</td>
+</tr>
+<tr>
+<td align="left">Dental</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">16.7</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">83.3</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>In response to the sixth question, &#x2018;For what kinds of crises are the training sessions or simulations conducted?&#x2019;, only 25 (33%) of the interviewees provided an answer which was too few to conduct a meaningful statistical analysis (<xref ref-type="table" rid="t0003">Table 3</xref>). Only five of the eight organization types responded and of those, most responses indicated training for natural disasters.</p>
+<table-wrap id="t0003" orientation="portrait"><label>Table 3:</label><caption><title>The percentage of organisations that conduct training sessions or simulations for specific types of crises.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"><bold>Response Type</bold></th>
+<th align="center">Hospital</th>
+<th align="center">Medical Centre</th>
+<th align="center">Aged Care</th>
+<th align="center">Pharmacy</th>
+<th align="center">Chiropractic</th>
+<th align="center">Physiotherapy</th>
+<th align="center">Podiatry</th>
+<th align="center">Dental Clinic</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">No responses</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">72.7</td>
+<td align="char" char=".">50.0</td>
+<td align="char" char=".">77.8</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">87.5</td>
+<td align="char" char=".">100</td>
+<td align="char" char=".">100</td>
+</tr>
+<tr>
+<td align="left">Valid responses</td>
+<td align="char" char=".">87.5</td>
+<td align="char" char=".">27.3</td>
+<td align="char" char=".">50.0</td>
+<td align="char" char=".">22.2</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td colspan="9" align="left"><bold>Breakdown of valid responses by type of crisis</bold></td>
+</tr>
+<tr>
+<td align="left">Natural disaster</td>
+<td align="char" char=".">50.0</td>
+<td align="char" char=".">18.2</td>
+<td align="char" char=".">50.0</td>
+<td align="char" char=".">11.1</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td align="left">Economic and financial</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td align="left">Loss of proprietary information</td>
+<td align="char" char=".">6.3</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td align="left">Technology/plant malfunction</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">5.6</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td align="left">Human resources/occupational</td>
+<td align="char" char=".">6.3</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td align="left">Perceptual and reputational</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td align="left">Criminal and psychopathic acts</td>
+<td align="char" char=".">6.3</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">5.6</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td align="left">Environmental</td>
+<td align="char" char=".">18.8</td>
+<td align="char" char=".">9.1</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td align="left">Regulatory and legal</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Responses to the seventh question, &#x2018;What do the sessions specifically test for?&#x2019;, were captured on a 6-point Likert scale (<xref ref-type="table" rid="t0004">Table 4</xref>). 1 indicated &#x2018;Test plans for a specific type of crisis&#x2019;; 2 indicated &#x2018;Test reactive capabilities&#x2019;; 3, 4 and 5 indicated &#x2018;More than one crisis happening at the same time&#x2019;; 6 indicated &#x2018;Test proactive capabilities&#x2019;; and 7 indicated &#x2018;Test entire crisis system&#x2019;. A chi-square analysis showed no significant differences between organizations (p&#x003E;0.05).</p>
+<table-wrap id="t0004" orientation="portrait"><label>Table 4:</label><caption><title>The percentage of organizations that conduct training sessions or simulations that test for capabilities ranging from specific crises to entire systems.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"/>
+<th colspan="6" align="center">The percentage of organizations that test for:</th>
+</tr>
+<tr>
+<th align="center">Organization Type</th>
+<th align="center">Specific Crises</th>
+<th align="center">Reactive capabilities</th>
+<th align="center">Concurrent crises</th>
+<th align="center">Proactive capabilities</th>
+<th align="center">Entire system</th>
+<th align="center">No response</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Hospital</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">18.8</td>
+<td align="char" char=".">43.8</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">6.3</td>
+<td align="char" char=".">6.3</td>
+</tr>
+<tr>
+<td align="left">Medical Centre</td>
+<td align="char" char=".">9.1</td>
+<td align="char" char=".">18.2</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">9.1</td>
+<td align="char" char=".">63.6</td>
+</tr>
+<tr>
+<td align="left">Aged Care</td>
+<td align="char" char=".">50.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">33.3</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">16.7</td>
+<td align="char" char=".">0.0</td>
+</tr>
+<tr>
+<td align="left">Pharmacy</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">11.1</td>
+<td align="char" char=".">11.1</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">77.8</td>
+</tr>
+<tr>
+<td align="left">Chiropractic</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">20.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">20.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">60.0</td>
+</tr>
+<tr>
+<td align="left">Physiotherapy</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">75.0</td>
+</tr>
+<tr>
+<td align="left">Podiatry</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">20.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">80.0</td>
+</tr>
+<tr>
+<td align="left">Dental</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">16.7</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">0.0</td>
+<td align="char" char=".">83.3</td>
+</tr>
+</tbody>
+</table>
+</table-wrap></sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>This study investigated the extent of crisis probing in health organizations and the analyses offer a number of insights into the state of preparedness in this industry. The first issue examined was that of whether or not organizations embraced the concept of mandatory crisis probing as a preventative measure against future crises. The results for aged care facilities were positive with over 80% taking this measure. The degree of mandatory probing in hospitals was less encouraging and all other types of health organizations claimed a significantly disappointing degree of proactive behaviour.</p>
+<p>In a previous study on how the bearers of bad news are treated in organizations, it was found that only 2.5% treat the bearers poorly while 37.4% treat them supportively (Canyon <italic>et al</italic>. unpublished). However, 54.4% treat them either poorly or supportively depending on the circumstances. Thus, with regard to the presence of rewards for crisis reporting, it may be asserted that the lack of reward is indicative of the presence of punishment. Hence, the result that 64% of hospitals, 85% of pharmacies and 100% of dental clinics do not reward crisis reporting may indicate the presence of a culture of suppressing bad news. Organizations that do not reward crisis reporting may not only be characterised as reactive, but also as less able to identify potential threats and less able to implement preventative measures. On a positive note, over 60% of medical centres, aged care facilities and chiropractic practices manifested a supportive culture and rewarded staff who engaged in crisis probing activities.</p>
+<p>According to the responses obtained in this study, all hospitals and aged care facilities conduct formal training sessions or simulations with the aim of preparing for crises. However, most crisis training in hospitals and all crisis training in aged care facilities focuses on natural disasters with very few organizations provide training in other areas. Notably, less than half of all other organizations conduct this type of training and of these, almost all do so on a annual or more frequent basis. When these results are compared to other studies on the same organisations, there is a clear mismatch between training, planning and experience <xref ref-type="bibr" rid="cit0012"><sup>12</sup></xref><sup>,</sup><xref ref-type="bibr" rid="cit0013"><sup>13</sup></xref>. Health organisations rarely, if ever, experience the types of major disasters that they are required to plan for, but they do experience a number of other crises that they are not required to plan for and that they do not train for.</p>
+<p>The nature of the training provided was assessed on a scale that ranged from specific to systemic and reactive to proactive. While it may be useful to train for a particular eventuality, crises usually throw off ripple events that constitute distinct threats in their own right <xref ref-type="bibr" rid="cit0014"><sup>14</sup></xref>. Hence, rigorous crisis training needs to incorporate multiple crisis types so as to faithfully replicate complex threats and be proactive.</p>
+<p>At the heart of any probing activity is the desire to reveal implicit and unarticulated assumptions behind a particular line of reason because they are often the root causes of crises <xref ref-type="bibr" rid="cit0015"><sup>15</sup></xref>. It was thus of concern to observe that a third of organizations surveyed in this study admitted to failing in this regard and another third of the respondents did not deem the question important enough to answer. Of those who answered, the response was most positive for 75% of hospitals who probed for assumptions.</p>
+<p>In conclusion, this study was conducted to determine the extent of mandatory probing, executive responses to probing, the use of formal training and simulations as probing exercises, and the extent to which underlying assumptions are addressed. It found that most organizations, including hospitals, show a marked lack of mandatory probing; that rewarding crisis reporting is not present in the majority of health organizations; that training for crisis prevention is poor in all but hospitals and aged care facilities; that the frequency of training is adequate; that the focus of training is primarily natural disasters; that less than 10% of training focuses on being proactive and systematic; and that only 17% of organizations conduct training sessions or simulations to probe for and uncover key, taken-for-granted assumptions. Overall, it may be concluded that the level of probing for crises in health organizations is inadequate and that improvements in this area may well translate into measurable improvements in preparedness.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Mitroff</surname> <given-names>II</given-names></string-name>, <string-name><surname>Pearson</surname> <given-names>CM</given-names></string-name>, <string-name><surname>Harrington</surname> <given-names>LK.</given-names></string-name></person-group> <source>The Essential Guide to Managing Corporate Crises: A Step-by-Step Handbook for Surviving Major Catastrophes.</source> <publisher-loc>New York, NY</publisher-loc>: <publisher-name>Oxford University Press</publisher-name>; <year>1996</year>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Ely</surname> <given-names>M</given-names></string-name>, <string-name><surname>Anzul</surname> <given-names>M</given-names></string-name>, <string-name><surname>Friedman</surname> <given-names>T</given-names></string-name>, <string-name><surname>Garner</surname> <given-names>D</given-names></string-name>, <string-name><surname>Steinmetz</surname> <given-names>A.</given-names></string-name></person-group> <source>Doing Qualitative Research: Circles Within Circles.</source> <publisher-loc>London, UK</publisher-loc>: <publisher-name>Falmer Press</publisher-name>; <year>1991</year>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><collab>MSH.</collab></person-group> <article-title>Exercising leadership to make decentralization work.</article-title> <source>The Manager</source> <year>2002</year>;<volume>11</volume>:<fpage>1</fpage>&#x2013;<lpage>24</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="book"><person-group person-group-type="author"><collab>NCHL.</collab></person-group> <source>White Paper on Best Practices in Health Leadership Succession Planning.</source> <publisher-loc>Chicago, IL</publisher-loc>: <publisher-name>National Centre for Healthcare Leadership</publisher-name>; <year>2005</year>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>George</surname> <given-names>B</given-names></string-name>, <string-name><surname>Sims</surname> <given-names>P</given-names></string-name>, <string-name><surname>McLean</surname> <given-names>AN</given-names></string-name>, <string-name><surname>Mayer</surname> <given-names>D.</given-names></string-name></person-group> <article-title>Discovering your authentic leadership.</article-title> <source>Harv Bus Rev.</source> <year>2007</year>;<comment>Feb</comment>:<fpage>129</fpage>&#x2013;<lpage>138</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Nash</surname> <given-names>S.</given-names></string-name></person-group> <source>Be a Successful Consultant.</source> <publisher-loc>Oxford, UK</publisher-loc>: <publisher-name>How To Books Ltd</publisher-name>; <year>2003</year>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Brewer</surname> <given-names>JD.</given-names></string-name></person-group> <source>Risk Perception and Strategic Decision Making: General Insights, a New Framework, and Specific Application to Electricity Generation Using Nuclear Energy. Sandia Report SAND2005-5760.</source> <publisher-loc>Albuquerque, NM</publisher-loc>: <publisher-name>Sandia National Laboratories</publisher-name>; <year>2005</year>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sull</surname> <given-names>DN</given-names></string-name>, <string-name><surname>Spinosa</surname> <given-names>C.</given-names></string-name></person-group> <article-title>Promise-based management: the essence of execution.</article-title> <source>Harv Bus Rev.</source> <year>2007</year>;<comment>Apr</comment>:<fpage>79</fpage>&#x2013;<lpage>86</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Arons</surname> <given-names>AB.</given-names></string-name></person-group> <source>A Guide to Introductory Physics Teaching.</source> <publisher-loc>New York, NY</publisher-loc>: <publisher-name>John Wiley &#x0026; Sons</publisher-name>; <year>1990</year>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Badaracco</surname> <given-names>JL</given-names><suffix>Jr.</suffix></string-name></person-group> <source>Leading Quietly.</source> <publisher-loc>Boston, MA</publisher-loc>: <publisher-name>Harvard Business School Press</publisher-name>; <year>2002</year>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Aitken</surname> <given-names>P</given-names></string-name>, <string-name><surname>Canyon</surname> <given-names>DV</given-names></string-name>, <string-name><surname>Hodge</surname> <given-names>J</given-names></string-name>, <string-name><surname>Leggat</surname> <given-names>P</given-names></string-name>, <string-name><surname>Speare</surname> <given-names>R.</given-names></string-name></person-group> <source>Disaster Medical Assistance Teams: A Literature Review.</source> <publisher-loc>Perth, WA</publisher-loc>: <publisher-name>Disaster Preparedness and Management Health Protection Group, Western Australia Department of Health</publisher-name>; <year>2005</year>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Canyon</surname> <given-names>DV</given-names></string-name>, <string-name><surname>Adhikari</surname> <given-names>A</given-names></string-name>, <string-name><surname>Cordery</surname> <given-names>T</given-names></string-name>, <string-name><surname>Gigu&#x00E8;re-Simmonds</surname> <given-names>P</given-names></string-name>, <string-name><surname>Huang</surname> <given-names>J</given-names></string-name>, <string-name><surname>Nguyen</surname> <given-names>H</given-names></string-name>, <string-name><surname>Watson</surname> <given-names>M</given-names></string-name>, <string-name><surname>Yang</surname> <given-names>D.</given-names></string-name></person-group> <article-title>Types of crises experienced by health organisations.</article-title> <source>Asia Pacific J Health Manage.</source> (<comment>in press</comment>).</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Canyon</surname> <given-names>DV</given-names></string-name>, <string-name><surname>Adhikari</surname> <given-names>A</given-names></string-name>, <string-name><surname>Cordery</surname> <given-names>T</given-names></string-name>, <string-name><surname>Gigu&#x00E8;re-Simmonds</surname> <given-names>P</given-names></string-name>, <string-name><surname>Huang</surname> <given-names>J</given-names></string-name>, <string-name><surname>Nguyen</surname> <given-names>H</given-names></string-name>, <string-name><surname>Watson</surname> <given-names>M</given-names></string-name>, <string-name><surname>Yang</surname> <given-names>D.</given-names></string-name></person-group> (<year>2010</year>) <article-title>Crisis preparedness capabilities in health and allied health organisations.</article-title> <source>J Homeland Sec Emerg Manage</source> <year>2010</year>;<volume>7</volume>:Article <issue>48</issue>: <fpage>1</fpage>&#x2013;<lpage>10</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Mitroff</surname> <given-names>II.</given-names></string-name></person-group> <source>Crisis Leadership: Planning for the Unthinkable.</source> <publisher-loc>Hoboken, NJ</publisher-loc>: <publisher-name>Wiley &#x0026; Sons</publisher-name>; <year>2004</year>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Mitroff</surname> <given-names>II.</given-names></string-name></person-group> <source>Smart Thinking for Crazy Times: The Art of Solving the Right Problems.</source> <publisher-loc>San Francisco, CA</publisher-loc>: <publisher-name>Berrett-Koehler Publishers</publisher-name>; <year>1998</year>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,86 @@
+﻿Title
+Monitoring health interventions - who’s afraid of LQAS?
+
+Authors
+Lorenzo Pezzoli1, Sung Hhye Kim2
+
+Affiliations 
+1 Epidemiology Consultant, London, UK
+2 Consultant, DDivision of Pacific Technical Support, World Health Organization, Suva, Fiji
+
+Corresponding Author
+Dr Sung Hye Kim  
+Division of Pacific Technical Support, WHO
+Suva, Fiji 
+sunghye.kim@post.harvard.edu 
+ 
+Abstract
+Lot quality assurance sampling (LQAS) is used to evaluate health services. Subunits of a population (lots) are accepted or rejected according to the number of failures (d) in a random sample (N) of a given lot. If failures are > decision value (d), we reject the lot and recommend corrective actions in the lot (i.e. intervention area); if they are ≤d, we accept it. We used LQAS to monitor coverage during the last three days of a meningitis vaccination campaign in Niger.
+We selected one health area (lot) per day reporting the lowest administrative coverage in the previous two days. In the sampling plan we considered: N to be small enough to allow us to evaluate one lot per day, deciding to sample 16 individuals from the selected villages of each health area, using probability proportionate to population size; thresholds and d to vary according to administrative coverage reported; alpha≤5% (meaning that, if we would have conducted the survey 100 times, we would have accepted the lot up to five times when real coverage was at an unacceptable level) and beta≤20% (meaning that we would have rejected the lot up to 20 times, when real coverage was equal or above the satisfactory level). 
+We classified all three lots as with acceptable coverage. We accepted all three lots, concluding that coverage was above the LT.
+LQAS appeared to be a rapid, simple, and statistically sound method for in-process coverage assessment. We encourage colleagues in the field to consider using LQAS in complement with other monitoring techniques such as convenience house-to-house monitoring.
+Short Communication
+When providing health services, such as vaccination (e.g. polio or meningitis vaccine), drugs (e.g. vitamin A or antihelmintics), or other interventions (e.g. mosquito nets), monitoring the extent of delivery is as important as the delivery itself, both during and after the process. In low- and middle-income countries, these field evaluations significantly absorb the already scarce human and financial resources, but do not always produce useable results (1). 
+Lot quality assurance sampling (LQAS) is a quality control survey methodology, originated from the manufacturing industry, which has also been used to evaluate health services (2). Subunits of a population (lots) are accepted or rejected according to the number of  failures (d) in a random sample (N) of a given lot. If failures are more than d, the decision value, we reject the lot (i.e. the intervention area) and recommend corrective actions; if they are equal or less than d, we accept it. If the objective is to simply classify lots using d, then LQAS can be very rapid, since sampling can be truncated as soon as the number of failures exceeds d is exceeded or a sample of N-d without a failure is achieved, rather than without having to collecting the full sample of N. In the statistics literature this is known as “curtailed” sampling (3). DThe decision value, d,  is determined by consideration of N, two coverage thresholds -the lower threshold (LT) or minimum acceptable threshold and the upper threshold (UT) or desired coverage threshold-, and acceptable probabilities of classification error (alpha and beta). Alpha (or consumer risk) is the risk of accepting a lot when coverage is unacceptable, meaning that the population is not provided with a service of acceptable quality (i.e. high coverage) but the area will be considered to have achieved the target coverage. Beta (or provider risk) is the risk of rejecting the lot when coverage is of acceptable quality, meaning that additional interventions will be recommended in an area where a sufficient proportion of the target population has been already provided with the service.   
+Generally, for coverage assessments, alpha is calculated from the LT and beta from the UT. Therefore, LQAS performs well (errors are equal or below the expected) when classifying lots with coverage that is at either extremes, as shown by the operative characteristic (OC) curve, which plots the binomial cumulative distribution as an exact function of coverage (Figure 1). When real coverage is neither high nor low, but moderate (i.e. is between UT and LT), the classification will be less precise. The probability of a lot with a moderate coverage being classified as high coverage or low coverage is approximately proportional to the proximity of the coverage in that area to the classification thresholds (4)(4). This methodological constraint characteristic is also one of the main advantages of LQAS, since, when the interval between the two thresholds, also known as "grey area", is wide enough, the classification errors will be low even with a very a small N (5;6)(5;6). Logically, this advantage comes with the cost of increasing the area of uncertainty of our classification. In other words, as seen in the OC curve, in the "middle" of the grey area, the probability of rejecting or accepting a lot will be 50%, the same as flipping a coin (5). 
+Despite its advantages in terms of sample size, and rigorous, action-oriented,  methodology, LQAS is used much less than other “traditional” house-to-house monitoring techniques, which are  mainly often  based on convenience sampling (7;8)(7;8). Is this because users are intimidated by the unfamiliar statistical concepts of LQAS?  
+"Convenience" approaches definitely sounds more appealing and simple. However, this term is intended as the non-probabilistic (thus non-generalizable) selection of units at-risk of low coverage, rather than as an easy and effortless way of sampling. 
+In order to explore alternatives for house-to-house monitoring, we used LQAS to monitor coverage before at the end of a 10-day meningitis vaccination campaign conducted in Niger in December 2010 (9)(9). During the last three days of campaign, we selected one healthan area covered by one primary health centre (lot) per day reporting the lowest administrative coverage in the suburb of the capital city, Niamey (i.e. the number of vaccine doses administered divided by the number of target population in the area) in the previous two days. The sample size for each lot was calculated using the freeware software SampleLQ v1.10 (http://www.brixtonhealth.com/samplelq.html), based on cumulative binomial probabilities (10)(10). For each LQAS plan we considered: N to be small enough to allow us to evaluate one lot per day, deciding to sample 16 individuals; thresholds and d to vary according to administrative coverage reported; alpha to be maximum 5% (meaning that, if we would have conducted the survey 100 times, we may have accepted the lot up to five times when real coverage was at an unacceptable level) and beta maximum 20% (meaning that we may have rejected the lot up to 20 times, when real coverage was at the satisfactory level). We had one team of two surveyors (one female and one male, both familiar with the area surveyed and fluent in the local languages) with a driver and a vehicle. Each day they visited one health area and completed one lot. They selected the 16 random sampling points per lot by probability proportionate to population size (PPS) from the list of villages with population data available from the corresponding primary health centre. Once in the selected village, the surveyors chose the first household randomly using a geographic sampling procedure. This entailed drafting a map of the locality, dividing it into smaller sectors according to existing divisions (streets, rivers, etc), and selecting one sector according to simple random sampling (SRS).Once a sector with approximately 20 houses or less was reached, one household was selected randomly.  Only one individual eligible for the vaccine (i.e. aged between one and 29 years) was selected randomly in the house for the survey. In case we had to select more than one person per village (this could have happened in large villages since PPS was used), we selected subsequent households by repeating the abovementioned procedure. Each day’s survey was truncated as soon as a sample of N-d without a failure is achieved, before the full sample has been collected.  
+Results of the three LQAS surveys are detailed in Table 1. We classified all three areas as with acceptable coverage. We accepted all three lots, concluding that coverage was above the LT and that campaign performance was at an acceptable level in those areas. In case of rejection, we would have recommended to exercise extra efforts in vaccinating the population in the problem areas identified, before the end of the campaign, while logistics were still in place and control measures could have been implemented more easily and rapidly.
+In our LQAS plans, we prioritized having lower alpha (i.e. the risk for the population) than beta (i.e. the risk for the service providers). Alpha of 5% or less meant that, if we would have conducted the survey 100 times, we may have classified a lot with acceptable coverage ed the lot up to five times when real coverage was atbelow an unacceptable level (LT). Conversely, beta of 20% meant that we may have classified rejected the lot as unacceptable coverage up to 20 times, when real coverage was above at the satisfactory level (UT). These levels of error were achieved only by having "grey areas" of at least 30% and the sample size of 16. Such a level of uncertainty may not be appropriate for accurate post-campaign coverage assessment, but served our purpose well during the campaign, since we needed to assess coverage rapidly.
+One possible limitation was that for simplicity of conduction the villages were chosen based on PPS instead of SRS of all residents in the lot. Although PPS is common practice in the field since it provides self-weighted samples, it could have introduced a certain degree of correlation affecting the LQAS errors, the effect of which is unknown.
+LQAS appeared to be a rapid, simple to use, and statistically sound method for in-process monitoring of coverage. Bearing in mind the mantra "for better coverage, measure coverage better" (11)(11), we encourage colleagues in the field to consider using LQAS in alternative to or in complement with traditional other house-to-house monitoring tools.
+
+Acknowledgements
+We thank the colleagues of the Ministry of Health of Niger for their support in the field and Dr Piers Mook for his review. 
+
+References 
+	1. 	Morris S. Commentary: learning to love lot quality assurance sampling. Int J Epidemiol 2007 Aug;36(4):864-5.
+	2. 	Lanata CF, Stroh G, Jr., Black RE. Lot quality assurance sampling in health monitoring. Lancet 1988 Jan 16;1(8577):122-3.
+	3. 	Olives C, Valadez JJ, Brooker SJ, Pagano M. Multiple category-lot quality assurance sampling: a new classification system with application to schistosomiasis control. PLoS Negl Trop Dis 2012;6(9):e1806.
+	4. 	Myatt M, Mai NP, Quynh NQ, et al. Using lot quality-assurance sampling and area sampling to identify priority areas for trachoma control: Viet Nam. Bull World Health Organ 2005 Oct;83(10):756-63.
+	5. 	Pagano M, Valadez JJ. Commentary: Understanding practical lot quality assurance sampling. Int J Epidemiol 2010 Feb;39(1):69-71.
+	6. 	Rhoda DA, Fernandez SA, Fitch DJ, Lemeshow S. LQAS: User Beware. Int J Epidemiol 2010 Feb;39(1):60-8.
+	7. 	Hodges MH, Sonnie M, Turay H, Conteh A, Maccarthy F, Sesay S. Maintaining effective mass drug administration for lymphatic filariasis through in-process monitoring in Sierra Leone. Parasit Vectors 2012;5:232.
+	8. 	Dietz V, Venczel L, Izurieta H, et al. Assessing and monitoring vaccination coverage levels: lessons from the Americas. Rev Panam Salud Publica 2004 Dec;16(6):432-42.
+	9. 	Caini S, Beck NS, Yacouba H, et al. From Agadez to Zinder: estimating coverage of the MenAfriVac conjugate vaccine against meningococcal serogroup A in Niger, September 2. Vaccine 2013 Jan 19.
+	10. 	Myatt M. SampleLQ: a sample size calculator for community-based triage survey using lot quality assurance sampling. Brixton Health ICEH 2001.
+	11. 	Papania M, Rodewald L. For better immunisation coverage, measure coverage better. Lancet 2006 Mar 25;367(9515):965-6.
+
+	1. 	Morris S. Commentary: learning to love lot quality assurance sampling. Int J Epidemiol 2007 Aug;36(4):864-5.
+	2. 	Lanata CF, Stroh G, Jr., Black RE. Lot quality assurance sampling in health monitoring. Lancet 1988 Jan 16;1(8577):122-3.
+	3. 	Lanata CF, Stroh G, Jr., Black RE, Gonzales H. An evaluation of lot quality assurance sampling to monitor and improve immunization coverage. Int J Epidemiol 1990 Dec;19(4):1086-90.
+	4. 	Myatt M, Mai NP, Quynh NQ, et al. Using lot quality-assurance sampling and area sampling to identify priority areas for trachoma control: Viet Nam. Bull World Health Organ 2005 Oct;83(10):756-63.
+	5. 	Pagano M, Valadez JJ. Commentary: Understanding practical lot quality assurance sampling. Int J Epidemiol 2010 Feb;39(1):69-71.
+	6. 	Rhoda DA, Fernandez SA, Fitch DJ, Lemeshow S. LQAS: User Beware. Int J Epidemiol 2010 Feb;39(1):60-8.
+	7. 	Hodges MH, Sonnie M, Turay H, Conteh A, Maccarthy F, Sesay S. Maintaining effective mass drug administration for lymphatic filariasis through in-process monitoring in Sierra Leone. Parasit Vectors 2012;5:232.
+	8. 	Dietz V, Venczel L, Izurieta H, et al. Assessing and monitoring vaccination coverage levels: lessons from the Americas. Rev Panam Salud Publica 2004 Dec;16(6):432-42.
+	9. 	Caini S, Beck NS, Yacouba H, et al. From Agadez to Zinder: estimating coverage of the MenAfriVac conjugate vaccine against meningococcal serogroup A in Niger, September 2. Vaccine 2013 Jan 19.
+	10. 	Myatt M. SampleLQ: a sample size calculator for community-based triage survey using lot quality assurance sampling. Brixton Health ICEH 2001.
+	11. 	Papania M, Rodewald L. For better immunisation coverage, measure coverage better. Lancet 2006 Mar 25;367(9515):965-6.
+
+
+Table 1 LQAS Sampling plans used day by day at health centre level during the meningitis A vaccination campaign,  in Niger, December 2010 
+Lot
+	Day of campaign
+	% Administrative Coverage
+(at days of campaign)	N	d	LT
+ %	UT
+ %	Alpha
+ %	Beta
+ %	V	U	Classification
+A
+	8	69.44-77.71 
+(6-7)
+	16	4	50	80	4	 20	12	0	Accepted
+B  
+	9	68.64-73.11
+(7-8)
+	16	3	55	85	3	 21	13	0	Accepted
+C 	10	75.24-77.72
+ (8-9)
+	16	2	60	90	2	 21	14	0	Accepted
+N: lot sample size; d: decision value; LT: Lower Threshold; UT: Upper Threshold; V: number of vaccinated individuals found; U: 	number of unvaccinated individuals found. 
+
+Figure 1 Operating characteristic curve for LQAS rule rejecting programmes with more than four defectives (d=4) in a sample of sixteen (nN=16), two vertical lines mark the lower threshold (LT=50%) and the upper threshold (UT=80%), Niger, December 2010 
+

@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20333-79094-1-AT</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Management of Upper Aerodigestive Tract Bleeding on Extracorporeal Membrane Oxygenation (ECMO)</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Harrison</surname>
+<given-names initials="M.A">Meredith A.</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Baker</surname>
+<given-names initials="A.L">Adam L.</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0002">2</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Roy</surname>
+<given-names initials="S.">Sudeep</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0002">2</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hirose</surname>
+<given-names initials="H.">Hitoshi</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001">1</xref>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Cavarocchi</surname>
+<given-names initials="N.C">Nicholas C.</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001">1</xref>
+</contrib>
+<aff id="aff0001">1. From Department of Surgery, Thomas Jefferson University, Philadelphia, PA</aff>
+<aff id="aff0002">2. From Department of Otolaryngology, Thomas Jefferson University, Philadelphia, PA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Hitoshi Hirose MD email: <email>genex@nifty.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Introduction</bold>: Bleeding complications on extracorporeal membrane oxygenation (ECMO) are often encountered. In a review of our own series, it was found that upper aero digestive tract bleeding was common and management was often difficult. We propose an algorithm to help manage upper aero digestive tract bleeding in the anticoagulated, ECMO patient.</p>
+<p><bold>Methods</bold>: A retrospective chart review was performed of the patients who underwent veno-venous or veno-arterial ECMO at our institution between July 2010 and July 2012. The patients that had upper aero digestive tract bleeding that required an otolaryngology consultation were identified. They were further investigated to determine location of bleed and procedures performed to control the bleeding.</p>
+<p><bold>Results</bold>: Among the 37 consecutive patients on ECMO, 11 (30%) had upper aero digestive tract bleeding events. Of these 11, 7 (63.6%) were secondary to an iatrogenic incident, such as placing a nasogastric tube or transesophageal echo probe. All 11 patients were treated at bedside with conservative management and 3 were treated in the operating room. Four patients (36%) treated with conservative management required repeated procedures due to incomplete hemostasis, compared to no repeated procedure required once surgical intervention in the operating room was complete.</p>
+<p><bold>Conclusion</bold>: Approximately one third of the ECMO patients developed upper aero digestive tract bleeding. This bleeding should be controlled in a timely manner otherwise it may result in massive transfusions. Delaying intervention or conservative management may not be effective. We recommend surgical intervention if the initial conservative management failed and continued to bleed for more than 24-36 hours.</p>
+</abstract>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="2"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Bleeding complications on extracorporeal membrane oxygenation (ECMO) are often encountered and can be a difficult problem to handle since ECMO patients need to remain on anticoagulation in order to prevent the circuit from forming clots. One particular complication, frequently encountered at many centers, is upper aero-digestive tract bleeding, especially after manipulation or instrumentation. Presently there is not a standardized algorithm for management of this bleeding which could affect the results for these patients, allowing for continued anticoagulation, decreased number of transfusions, and easier wean from ECMO. Here, we present a case report to illustrate the review of our series of upper aerodigestive bleeding in the ECMO patient and attempt to develop a management algorithm to better treat the bleeding, anticoagulated ECMO patient.</p>
+</sec>
+<sec id="s0002">
+<title>Case report:</title>
+<p>A 66 year-old-female was placed on veno-arterial ECMO (VA ECMO) for profound cardiogenic shock. On ECMO day 6, a bedside transesophageal echocardiography (TEE) probe was placed to evaluate heart function. Oropharyngeal and nasopharyngeal bleeding was noted immediately after the procedure. Packing of gauze into the nares did not stop bleeding. Twenty six hours later, otolaryngology was consulted. The patient&#x2019;s nares were sprayed with Oxymetolazone and were packed with Merocel (Beaver-Visitec International, Inc. Waltham, MA). Patient continued to bleed, her hemoglobin count continued to drop and she required multiple transfusions (<xref ref-type="fig" rid="f0001">Figure 1</xref>). Otolaryngology continued to attempt conservative management, but the patient continued to bleed. At this time, the patient&#x2019;s PTT was always in the range of 37-53 seconds and there were no bleeding from any other source. Because the patient&#x2019;s oropharyngeal space was still welling with blood even after oropharyngeal packing, a decision was made to take the patient to the operating room. By the time this decision was made, the patient had received 16 units of PRBCs, 50 Units of platelets and 2 units of fresh frozen plasma. The otolaryngology team had seen the patient over 10 separate times prior to surgical intervention. The patient was unable to wean from ECMO because of uncertainty of airway protection secondary to oropharyngeal bleed. In the operating room, the patient was found to have a laceration to her adenoid pad close to the midline, which never would have been visualized at the bedside. The bleeding vessel was cauterized using a Bovie. The patient was successfully weaned from ECMO the following day and required no further blood transfusions after this point.</p>
+<fig id="f0001">
+<label/>
+<caption><title>Cumulative transfusion of packed red cell given for the presented case. Arrows demonstrate each otolaryngology intervention. The last arrow indicates the definitive surgical intervention in the operating room.</title></caption>
+<graphic xlink:href="20333-79094-1-AT_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0003">
+<title>Methods:</title>
+<p>A retrospective chart review was performed for patients who underwent veno-arterial (VA) or veno-venous (VV) (veno-venous) ECMO in our institution from July 2010 to July 2011. Incidence of upper aerodigestive tract bleeding that required an otolaryngology consultation was recorded. All notes from the otolaryngology service were reviewed to determine location of bleed, chronological time line after instrumentation, and procedures performed to stop the bleeding. This study was approved by local internal review board.</p>
+</sec>
+<sec id="s0004">
+<title>Results:</title>
+<p>Our institution had 37 consecutive patients on ECMO from 2010- July, 2012, of which 11 (30%) had upper aerodigestive tract bleeding events. Of these 11, seven (63.6%) were secondary to an iatrogenic incident, such as placing a nasogastric tube, feeding tube or transesophageal echo probe. Seven (64%) were from the nose or nasopharynx, 4 were from the oropharynx (36%) and none from the trachea. All of the upper aerodigestive bleeding occurred within 12 hours of instrumentation and otolaryngology consultation was obtained within 12-18 hours. All patients were anticoagulated with intravenous heparin at the time of the upper aero digestive tract bleeding with an averaged PTT of 45secs (range 28-72). Anticoagulation was initially held for 12 or 24 hours or lowered (subsequent bleed) during the upper aerodigestive tract bleeding. All patients underwent bedside ENT procedures including Oxymetolazone spray in 11 (100%) and Merocel packing in 8 (73%). Repeated bleeding after initial otolaryngology procedure was observed in 4 (36%). Operative procedure was done in 3 patients (27%) and none of them re-bled.</p>
+</sec>
+<sec id="s0005">
+<title>Discussion:</title>
+<p>We found that upper aerodigestive tract bleeding in ECMO patients is not uncommon. Lowering or holding anticoagulation did not solve the upper aerodigestive tract bleeding according to our findings. Thus, an algorithm should be made to follow when upper aerodigestive tract bleeding complications occur. In consultation with our otolaryngology department, management of these bleeds was often complicated by persistent bleeding. In the case presented, it is clear that conservative management was not enough to control the bleeding. The lesion was not visible until an operative intervention was performed.</p>
+<p>It is often difficult to take ECMO patients to the operating room because of the hemodynamic monitoring and safety during the transportation. We developed an algorithm to assist in this upper aerodigestive tract bleeding management. If a patient develops upper aerodigestive tract bleeding, anticoagulation profiles should be reduced to 1.3-1.4 time&#x2019;s aPTT, limited interventions should be performed, suctioning should be done with softer red rubber catheters rather than traditional nasotracheal suctioning devices, and conservative management should be initiated including Oxymetolazone and direct pressure via packing, and the otolaryngology service should be consulted. If conservative management fails to control the bleeding, nasopharyngolaryngoscopy should be done to locate the site of the bleed. A different procedure can be performed depending on the location of the bleed as shown below, as interpreted by Gifford et al (<xref ref-type="bibr" rid="cit0001">1</xref>) and Barnes et al (<xref ref-type="bibr" rid="cit0002">2</xref>);</p>
+<p><bold>Nares</bold> According to our data, we found that most patients had posterior nasopharyngeal sources for bleeding. Posterior bleeding is often challenging to identify but it can be treated with packing. Bilateral bacitracin-coated polycellulose packs, which are placed between the inferior turbinate, septum and posteriorly abutting the nasopharynx, will tamponade anterior, posterior and nasopharyngeal sources of epistaxis. Packs should be changed within 72 hours, to prevent the colonization of harmful bacteria. The patient should be placed on an antibiotic to cover streptococcus to prevent toxic shock syndrome. If bleeding persists, or begins to present as an oropharyngeal bleed, further packing may be placed. If bleeding continues to persist after 2-3 packs, further investigation with nasal endoscopy may be warranted. Occasionally, severe oropharyngeal hemorrhage may cause epistaxis, although seldom without hemorrhage from the mouth.</p>
+<p><bold>Mouth:</bold> It is not unusual for posterior nasal cavity or nasopharyngeal bleeding to present from the mouth without epistaxis. Thus, all oral bleeding must be approached by ruling out nasopharyngeal bleeding. The nasal passage is often used as a conduit for feeding, ventilation, and esophageal probes. We found that an uninstrumented spontaneous oropharyngeal bleed is less likely than an instrumented nasopharyngeal bleed presenting as oral hemorrhage. Thus, it is reasonable to pack a nose which has recently been instrumented even if there is only evidence of bleeding from the mouth. However, if bleeding from the mouth persists, or if oropharyngeal bleeding is highly suspicious, an Oxymetolazone saturated throat pack may be placed. This can be typically achieved with a paralyzed and sedated patient, using 1-2 Kling wraps tied end-to-end, firmly packed in the direction toward the hypopharynx. Again, packs should be changed within 72 hours, and appropriate prophylactic antibiotic therapy should be initiated.</p>
+<p><bold>Endotracheal tube or trachea:</bold> Frequently, upper aerodigestive tract bleeding will present alone with secretions from either the endotracheal tube or in conjunction with nasal or oral hemorrhage. If occurring alone and suspicion for hemoptysis is low, evaluation with nasopharyngolaryngoscopy is warranted to identify the source of bleeding. Occasionally, injury to subsites within the hypopharynx, such as the piriform sinus, can occur with NG tubes, and may solely present in this manner. Excessive hemorrhage from an upper aerodigestive source may present as bloody leakage around the cuff.</p>
+<p>After thorough examination and conservative management, if bleeding persists, surgical intervention should be performed. The operating room allows for a controlled environment in which a thorough exam and appropriate interventions can be performed. Cauterization or ligation of a bleeding vessel may be necessary. Taking the patient to the operating room, sooner rather than later, can decrease the amount of transfusion and upper aerodigestive tract-specific bleeding-related morbidity such as aspiration pneumonia. Increased transfusion requirements, increased sedation requirements and decreased anticoagulation profiles can all be detrimental in the ECMO patient.</p>
+</sec>
+<sec id="s0006">
+<title>Conclusions</title>
+<p>In the ECMO patient, the incidence of upper aerodigestive tract bleeding was as high as 30%. With such a high incidence, it is important to have an algorithm to follow in order to treat these patients in a timely fashion. Delaying intervention with conservative management that is not successful can prove detrimental. Conservative management outlined in this paper should be done by experienced personal as a first line approach. However, if bleeding continues for greater than 24-36 hours and the patient demonstrates continued blood transfusion requirements, surgical intervention may be necessary. Every patient should be approached on a case by case basis, but delaying repair of a laceration or cauterization of a bleeding vessel can increase morbidity in this patient population. Taking a patient to the operating room for more thorough evaluation and treatment should not be delayed.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Table of 10 patients with associated ENT evaluations, days until bleeding stopped and transfusion totals.</title></caption>
+<table>
+<tr>
+<th align="left">Patients</th>
+<th align="left">ENT evaluations/patient</th>
+<th align="left">Days until bleeding stopped</th>
+<th align="left">Transfusion totals</th>
+</tr>
+<tr>
+<td align="left">1 (HL)</td>
+<td align="center">6</td>
+<td align="left">5 (once decannulated)</td>
+<td align="left">5 PRBCs; 2<break/>FFP; 2<break/>Platelets</td>
+</tr>
+<tr>
+<td align="left">2 (CH)</td>
+<td align="center">4</td>
+<td align="center">3</td>
+<td align="left">PRBCs 4; 1<break/>Platelets</td>
+</tr>
+<tr>
+<td align="left">3 (BP)</td>
+<td align="center">12</td>
+<td align="left">Never stopped;<break/>LVAD placed</td>
+<td align="left">1 PRBC</td>
+</tr>
+<tr>
+<td align="left">4 (OA)</td>
+<td align="center">6</td>
+<td align="center">7</td>
+<td align="left">1 PRBC; 2<break/>Platelets</td>
+</tr>
+<tr>
+<td align="left">5 (H)</td>
+<td align="center">2</td>
+<td align="center">1</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="left">6 (CG)</td>
+<td align="center">1</td>
+<td align="center">1</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="left">7 (GJ)</td>
+<td align="left">1<sup>st</sup> c/s: 12</td>
+<td align="center">13</td>
+<td align="left">PRBCs: 8</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">Platelets: 8</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">Re-c/s: 2</td>
+<td align="center">2</td>
+<td align="left">Cryo: 3</td>
+</tr>
+<tr>
+<td align="left">8 (PP)</td>
+<td align="center">1</td>
+<td align="left">expired</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="left">9 (DH)</td>
+<td align="center">6</td>
+<td align="center">6</td>
+<td align="left">PRBCs: 2</td>
+</tr>
+<tr>
+<td align="left">10 (SK)</td>
+<td align="left">1<sup>st</sup> c/s: 2Re-c/s: 3</td>
+<td align="center">12</td>
+<td align="left">PRBCs: 2</td>
+</tr>
+</table>
+</table-wrap>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gifford</surname> <given-names>TO</given-names></string-name>, <string-name><surname>Orlandi</surname> <given-names>RR</given-names></string-name></person-group>. <article-title>Epistaxis</article-title>. <source>Otolaryngol Clin North Am</source> <year>2008</year>; <volume>41</volume>: <fpage>525</fpage>-<lpage>536</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Barnes</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Spielmann</surname> <given-names>PM</given-names></string-name>, <string-name><surname>White</surname> <given-names>PS</given-names></string-name></person-group>. <article-title>Epistaxis: a contemporary evidence based approach</article-title>. <source>Otolaryngol Clin North Am</source> <year>2012</year>; <volume>45</volume>: <fpage>1005</fpage>-<lpage>1017</lpage></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

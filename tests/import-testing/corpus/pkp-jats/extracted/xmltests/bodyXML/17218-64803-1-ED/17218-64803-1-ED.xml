@@ -1,0 +1,688 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">17218-64803-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Is it cheating &#x2013; or learning the craft of writing? Using Turnitin to help students avoid plagiarism</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract:</title>
+<p>Plagiarism is a growing problem for universities, many of whom are turning to software detection for help in detecting and dealing with it. This paper explores issues around plagiarism and reports on a study of the use of Turnitin in a new university. The purpose of the study was to inform senior management team consideration of the plagiarism policy and the use of Turnitin. The study asked students and staff about their understanding of plagiarism and the university&#x2019;s policy and their experience of using Turnitin. Those who had not used Turnitin were asked about their willingness to do so.</p>
+<p>The study found that staff and students largely understood the university&#x2019;s policy and Turnitin&#x2019;s place within it, and were very supportive of the use of Turnitin in originality checking. Students who had not used Turnitin were generally keen to do so. The recommendation to the senior management team, which was implemented, was that the use of Turnitin for originality checking should be made compulsory where possible &#x2013; at the time of the study the use of Turnitin was at the discretion of programme directors.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords</title>
+<kwd>Higher education</kwd>
+<kwd>plagiarism</kwd>
+<kwd>assessment</kwd>
+<kwd>Turnitin</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="5"/>
+<ref-count count="33"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Canterbury Christ Church University (CCCU) is a new university, originally established in 1962 as a teacher training college. It is the largest provider of programmes for the public services (notably education, health and social care and policing) in Kent and has around 18,000 students, many of them part-time and mature students, across five campuses. 1,500 students are from overseas, around a third of these from outside the EU.</p>
+<p>At the time of the study Turnitin for orinality checking was used in some programmes, at the discretion of the programme director. The aim of the study was to develop the University&#x2019;s policy and practice through establishing staff and student understanding of the plagiarism policy and how Turnitin relates to it, strategies for using Turnitin and the role of Turnitin on education to avoid plagiarism.</p>
+<p>A further aim was to contribute to the sector&#x2019;s body of knowledge. Although a number of recent studies have considered the educational use of Turnitin (Davis and Carroll, <xref ref-type="bibr" rid="cit0011">2009</xref>; McCarthy and Rogerson, <xref ref-type="bibr" rid="cit0022">2009</xref>; Wiggins, <xref ref-type="bibr" rid="cit0031">2010</xref>; Flynn, <xref ref-type="bibr" rid="cit0014">2010</xref>) they focus on individual programmes or subject areas rather than institutions as a whole and the relationship with policy. Our understanding was that at the time it was undertaken (2010/11) this was the first institution-wide study of the use of Turnitin.</p>
+</sec>
+<sec id="s0002">
+<title>Review of literature</title>
+<sec id="s0002-0001">
+<title>The problem of plagiarism</title>
+<p>Plagiarism is a growing problem for universities. A recent headline in <italic>The Daily Telegraph</italic> (Barrett <xref ref-type="bibr" rid="cit0004">2011</xref>) highlighted &#x2018;the cheating epidemic at Britain&#x2019;s universities&#x2019; with &#x2018;thousands of students caught plagiarising, trying to bribe lecturers and buying essays from the internet.&#x2019; Higher education institutions (HEIs) have met concerns over the increasing problem of plagiarism with a range of measures, particularly the widespread use of electronic detection systems. The UK national licence for Turnitin was only introduced in 2002/3 but by 2009 the software was used by over 95&#x0025; of HEIs (Barrie, <xref ref-type="bibr" rid="cit0006">2008</xref>) and worldwide by 10m users in 100 countries (iParadigms, <xref ref-type="bibr" rid="cit0016">2009</xref>). SafeAssign, launched by Blackboard in 2007, processed one million papers in its first year (Blackboard, <xref ref-type="bibr" rid="cit0007">2008</xref>). Although there are widespread references to the electronic detection of plagiarism this is a misnomer since none of the systems available actually detect plagiarism, they merely detect and flag up non-original text (text that matches to another source) which may well be legitimate, eg correctly cited direct quotations.</p>
+<p>Detecting plagiarism is one issue but definition is another. In the West, plagiarism is usually defined as taking someone else&#x2019;s work and passing it off as your own: in an academic context plagiarism is regarded as dishonesty or cheating, and penalties can be severe. Definitions of plagiarism have varied over time and differ between cultures. Historically painters and others were encouraged to copy the works of the masters &#x2013; it was even thought presumptuous for writers to invent their own plots - and in some cultures it is still seen as a compliment to incorporate someone else&#x2019;s work into your own. As de Jager and Brown (<xref ref-type="bibr" rid="cit0012">2010</xref>) point out, plagiarism is complex and can involve a number of different behaviours, ranging from deliberate dishonesty or negligence to ignorance of what plagiarism is or an inability to deal with it.</p>
+<p>There is a growing view that all incidences of plagiarism are not the same and treating them all as academic misconduct may not be appropriate. For example, students from non-academic backgrounds or whose first language is not English (in the UK) may struggle to acquire the skills of academic writing. An oft-referred to letter from a Turkish physicist published in <italic>Nature</italic> makes the point that for those whose mother tongue is not English &#x2019;using beautiful sentences from other studies&#x2019; is not unusual (Yilmaz, <xref ref-type="bibr" rid="cit0033">2007</xref>). English as a foreign language and science students often use the &#x2018;mosaic technique&#x2019; (Ashworth et al, <xref ref-type="bibr" rid="cit0001">1997</xref> p201) or &#x2018;patchwriting&#x2019; (Howard, <xref ref-type="bibr" rid="cit0015">1999</xref>) (weaving together a paper from different sources, properly referenced, but where the writer&#x2019;s input is merely to thread the material together) to learn the academic writing style of their discipline through imitation (Eckel, <xref ref-type="bibr" rid="cit0013">2010</xref>). This is not intended to be deliberately deceptive (Howard, <xref ref-type="bibr" rid="cit0015">1999</xref>; Pecorari <xref ref-type="bibr" rid="cit0025">2003</xref>) but may not be seen as wrong, so students can be confused by what teachers actually mean by plagiarism (Ashworth et al (<xref ref-type="bibr" rid="cit0001">1997</xref>).</p>
+<p>Plagiarism has become more of an issue in recent years (Larkham and Manns, <xref ref-type="bibr" rid="cit0018">2002</xref> and others), partly through the increase in university student numbers, often without a corresponding increase in resources, but mainly through the growth of the internet with the easy availability of essays for purchase and other ways in which students can &#x2018;cheat&#x2019;. &#x2018;&#x2026; after Google&#x2019;s launch in 1998 the Internet became a public elixir of information of increasingly dubious origin, seemingly meeting steadily rising student demand&#x2019; (Mainka et al, <xref ref-type="bibr" rid="cit0020">2006</xref> p13). The increased availability of information on the internet also makes it more difficult for academics to identify plagiarism, which was easier when students tended to access just a few significant texts which were well known to staff.</p>
+</sec>
+<sec id="s0002-0002">
+<title>Dealing with plagiarism</title>
+<p>There is no common view of how plagiarism should be dealt with and significant variation across UK HEIs in terms of the procedures and penalties related to plagiarism - Carroll (<xref ref-type="bibr" rid="cit0007">2007</xref>) makes the point that institutions often do not have policies and strategies in place to deal with it. In their survey, Tennant et al (<xref ref-type="bibr" rid="cit0030">2007</xref>) found a large minority of HEIs using policies that give only limited guidance regarding penalties to be applied. If individual teachers can interpret the policy and respond in different ways &#x201C;it puts students in a perilous situation, and undermines the efforts of the university community to create a culture of honesty, featuring a set of shared values and shared standards for judging transgressions against those values&#x201D; (Pecorari and Shaw, <xref ref-type="bibr" rid="cit0026">2010</xref>).</p>
+<p>As McGowan (<xref ref-type="bibr" rid="cit0023">2005</xref>) points out &#x201C;One of the consequences of stating or implying that &#x2018;all&#x2019; plagiarism is &#x2018;unacceptable&#x2019; is that the default situation is necessarily a disciplinary rather than an educational one&#x201D; (p3). The first step should be to establish a common understanding of plagiarism, as improving students&#x2019; understanding of what is acceptable practice is more beneficial than focusing on detection and penalties (Johnston (<xref ref-type="bibr" rid="cit0017">2003</xref>).</p>
+</sec>
+<sec id="s0002-0003">
+<title>Originality checking and detecting plagiarism</title>
+<p>Of the 100 HEIs that responded to a survey in 2007 (Tennant et al), 9,229 cases of plagiarism were reported by 93 institutions, equivalent to 7.2 cases per 1,000 students, although there was wide variation between institutions, from 3.1 to 13.7 cases per 1,000 students. Larger institutions reported proportionally more cases of plagiarism and stricter penalties. A study of law schools by Baird and Semple Piggott (<xref ref-type="bibr" rid="cit0003">2005</xref>) found the highest incidence of plagiarism in post 1992 institutions, with virtually no reported cases of plagiarism from pre 1992 institutions, although a UK wide poll of undergraduates found that according to students there is little difference in the amount of plagiarism between old and new universities (Shepherd <xref ref-type="bibr" rid="cit0027">2006</xref>).</p>
+<p>Badge and Scott (<xref ref-type="bibr" rid="cit0002">2009</xref>) note that it is difficult to make broad comparisons over time as few institutions have baseline data on plagiarism detection. Culwin has undertaken a number of studies considering the use of plagiarism detection tools in his own university. He found in 2006 that the average percentage of non-originality detected in first year work over the previous four years had increased from 17.2&#x0025; to 28&#x0025;. This, he thought, was due to the improvement in plagiarism detection software and the availability of online materials for students to use. He also found a reduction in the amount of detected non-originality between first and third year assignments and a correlation between the amount of non-originality and the likelihood of non-completion of the first year (Culwin <xref ref-type="bibr" rid="cit0009">2006a</xref>, <xref ref-type="bibr" rid="cit0010">2006b</xref> and other studies).</p>
+<p>On the question of detection, Woessner (<xref ref-type="bibr" rid="cit0032">2004</xref>) says that unless the penalties and consequences of plagiarism are made clear to students, detecting plagiarism will offer no deterrent. Software detection tools appear to provide an objective measure of plagiarism but in practice they offer evidence that must be subject to academic interpretation and judgement, so the way they are implemented plays a key role in their effectiveness (Badge and Scott, <xref ref-type="bibr" rid="cit0002">2009</xref>). A number of studies have shown that academics have welcomed the time saved by using electronic detection to investigate individual plagiarism cases but as the most widely used tools only display matching text, there has been an increase in the time they need to spend checking plagiarism reports in order to apply academic judgement (Mulcahy and Goodacre, <xref ref-type="bibr" rid="cit0024">2004</xref>; Sutherland-Smith and Carr, <xref ref-type="bibr" rid="cit0029">2005</xref>) or to help students with writing skills (Maloney and O&#x2019;Kane <xref ref-type="bibr" rid="cit0021">2007</xref>) as well as needing training in order to be able to interpret the reports.</p>
+</sec>
+<sec id="s0002-0004">
+<title>Using non-originality detection systems</title>
+<p>Davis and Carroll (<xref ref-type="bibr" rid="cit0011">2009</xref>) report on their system of one-to-one feed back to students on the results of non-originality detection on a short draft piece without penalty or prejudice, with students able to submit their final piece of work, in the light of the feedback. The results showed a real improvement with a measurable reduction in the amount of plagiarism, over-reliance on one source and citation errors. Although the results were impressive, Badge and Scott (<xref ref-type="bibr" rid="cit0002">2009</xref>) note that these were undertaken with small groups of students who could be given one-to-one support. Other studies (Ledwith and Rasquez, <xref ref-type="bibr" rid="cit0019">2008</xref>; Barrett and Malcolm, <xref ref-type="bibr" rid="cit0005">2006</xref>) show how giving students feedback on drafts, in some cases using other students to peer review work, shows a marked improvement in reduction of plagiarism in the final pieces of work.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Background</title>
+<p>The University&#x2019;s plagiarism policy takes an educate and support rather than punish stance and is based on the principle of fairness in assessment, for example by &#x2018;designing out&#x2019; plagiarism. At the time of the study Turnitin for originality checking was not compulsory and was in use in around 40 programmes in 17 of the 23 teaching departments across all five faculties, involving around 5,000 students. There was planned use for around 1,500 more students in at least a further 10 programmes, including a further three teaching departments. Turnitin submission statistics show a total of 26,271 originality reports produced with the majority &#x2013; 19,563 &#x2013; in the 12 months to January 2011.</p>
+<p>The University procedures stated that where Turnitin is used it must be applied to all students taking a particular assignment, not to individual or small groups of students, students must be advised of its use in advance (it cannot be applied retrospectively) and students must have a formative experience of Turnitin before it is used summatively. Apart from this, how Turnitin is applied is at the discretion of programme leaders, eg whether students have access to their originality reports and the number of draft assignments they are permitted to submit.</p>
+<p>Staff in programmes or departments which use Turnitin are offered training by their Faculty Learning Technologist and online support is available. Students are given guidance by their tutors at the beginning of their programmes or when the first assignment is due, often both. There is also online support, and programme handbooks include information on the use of Turnitin (where applicable) and the plagiarism policy.</p>
+</sec>
+<sec id="s0004">
+<title>Methodology</title>
+<p>All students and teaching staff were invited to take part in online surveys (using the Bristol Online Survey service) on their understanding, perceptions and experiences of Turnitin, plagiarism and University policy. Three hundred and sixty-seven students and 62 staff responded, of whom 166 (45&#x0025;) and 39 (63&#x0025;) respectively had used Turnitin for originality checking. A follow up e-mail &#x2018;interview&#x2019; (using an extended questionnaire) was undertaken with 34 students who volunteered to take part, 21 of whom (62&#x0025;) had used Turnitin. Face to face, semi structured interviews were held with 26 staff, of whom 15 were teaching staff and the others in various related academic and professional service roles. The students who participated in the study were spread across all faculties and all levels of study with the highest number (34.3&#x0025;) at Level 4/first year undergraduates. This would be expected, as first year students will be getting used to university study and understanding plagiarism.</p>
+</sec>
+<sec id="s0005">
+<title>Findings</title>
+<p>The following findings are from the online survey of staff and students and the email survey of some of the students, which explored the same issues in the online survey but in greater depth.</p>
+<sec id="s0005-0001">
+<title>Knowledge and understanding of Turnitin and plagiarism</title>
+<table-wrap id="t0001" orientation="portrait">
+<table>
+<thead>
+<tr>
+<th align="left"></th>
+<th align="left">Students</th>
+<th align="left">Staff</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Have you heard of Turnitin?</td>
+<td align="left">Yes</td>
+<td align="left">266</td>
+<td align="left">72.5%</td>
+<td align="left">61</td>
+<td align="left">98.4%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">No</td>
+<td align="left">101</td>
+<td align="left">27.5%</td>
+<td align="left">1</td>
+<td align="left">1.6%</td>
+</tr>
+<tr>
+<td align="left" colspan="6">Respondents were given the description of what Turnitin does in relation to originality checking, and asked whether they knew this before:</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Knew all about Turnitin</td>
+<td align="left">160</td>
+<td align="left">43.6%</td>
+<td align="left">53</td>
+<td align="left">85.5%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Have heard about Turnitin but</td>
+<td align="left">115</td>
+<td align="left">31.3%</td>
+<td align="left">8</td>
+<td align="left">12.9%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">didn&#x2019;t know much about it</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Didn&#x2019;t know much about Turnitin</td>
+<td align="left">92</td>
+<td align="left">25.1%</td>
+<td align="left">1</td>
+<td align="left">1.6%</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Have you heard of the University&#x2019;s plagiarism policy?</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Yes</td>
+<td align="left">344</td>
+<td align="left">93.7%</td>
+<td align="left">62</td>
+<td align="left">100%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">No</td>
+<td align="left">23</td>
+<td align="left">6.3%</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left" colspan="2">How well do you understand the plagiarism policy?</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Fully understand it</td>
+<td align="left">186</td>
+<td align="left">52.4%</td>
+<td align="left">26</td>
+<td align="left">41.9%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Partly understand it</td>
+<td align="left">157</td>
+<td align="left">44.2%</td>
+<td align="left">34</td>
+<td align="left">54.8%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Don&#x2019;t understand it all</td>
+<td align="left">12</td>
+<td align="left">3.4%</td>
+<td align="left">2</td>
+<td align="left">3.2%</td>
+</tr>
+<tr>
+<td align="left" colspan="6">Students were given an extract from the policy in relation to the University&#x2019;s approach to using Turnitin and asked how aware they were of this?</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Fully aware</td>
+<td align="left">164</td>
+<td align="left">44.7%</td>
+<td align="left">43</td>
+<td align="left">69.4%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Partially aware</td>
+<td align="left">134</td>
+<td align="left">36.5%</td>
+<td align="left">16</td>
+<td align="left">25.8%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Not aware at all</td>
+<td align="left">69</td>
+<td align="left">18.8%</td>
+<td align="left">3</td>
+<td align="left">4.8%</td>
+</tr>
+<tr>
+<td align="left" colspan="6">Students were asked if they had been required to use Turnitin as part of their studies, staff whether they had directed/overseen the use of Turnitin</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Yes</td>
+<td align="left">166</td>
+<td align="left">45.2%</td>
+<td align="left">39</td>
+<td align="left">62.9%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">No</td>
+<td align="left">201</td>
+<td align="left">54.8%</td>
+<td align="left">23</td>
+<td align="left">37.1%</td>
+</tr>
+<tr>
+<td align="left" colspan="2">How do you view your experience of using Turnitin?</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Very positive</td>
+<td align="left">50</td>
+<td align="left">29.2%</td>
+<td align="left">14</td>
+<td align="left">35.9%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">More positive than negative</td>
+<td align="left">66</td>
+<td align="left">38.6%</td>
+<td align="left">19</td>
+<td align="left">48.7%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Indifferent</td>
+<td align="left">47</td>
+<td align="left">27.5%</td>
+<td align="left">5</td>
+<td align="left">12.8%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">More negative than positive</td>
+<td align="left">7</td>
+<td align="left">4.1%</td>
+<td align="left">1</td>
+<td align="left">2.6%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Very negative</td>
+<td align="left">1</td>
+<td align="left">0.6%</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left" colspan="5">If you do not currently use Turnitin, how willing would you be to use it in the future?</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Fully willing</td>
+<td align="left">149</td>
+<td align="left">57.1%</td>
+<td align="left">18</td>
+<td align="left">58.1%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Willing but with reservations</td>
+<td align="left">75</td>
+<td align="left">28.7%</td>
+<td align="left">10</td>
+<td align="left">32.3%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Indifferent</td>
+<td align="left">28</td>
+<td align="left">10.7%</td>
+<td align="left">1</td>
+<td align="left">3.2%</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Not very willing</td>
+<td align="left">4</td>
+<td align="left">1.5%</td>
+<td align="left">0</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Not willing at all</td>
+<td align="left">5</td>
+<td align="left">1.9%</td>
+<td align="left">2</td>
+<td align="left">6.5%</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>It was clear from the comments made by students who had used Turnitin that they valued its use:</p>
+<disp-quote>
+<p>It allows me to check for plagiarism so that I know I haven&#x2019;t copied anyone&#x2019;s work</p>
+<p>The draft facility enables you to double check that all information is appropriately referenced and not plagiarised</p>
+</disp-quote>
+<p>A few students who were not usingTurnitin thought it could be useful in terms of fairness:</p>
+<disp-quote>
+<p>If people are not willing to use it then they must be worried about plagiarism. I am not worried about this as I try my hardest to reference my work correctly.</p>
+<p>Means the work we do is our work and will stop people cheating and gaining marks they don&#x2019;t deserve.</p>
+<p>Cheating is wrong and the university should go to whatever lengths deemed necessary/economically viable in order to oust offenders.</p>
+<p>Plagiarism is allowing those who work hard to get levelled by people who put in little or no effort at all! Anything that promotes fair education and qualifications, I&#x2019;m up for it!</p>
+</disp-quote>
+<p>Other comments revealed a lack of understanding, even fear, about how Turnitin might be used:</p>
+<disp-quote>
+<p>I am not sure whether it would be something to trust &#x2026;</p>
+<p>I was told that it is used to detect plagiarism, not to avoid it, therefore I am afraid of how it works, how accurate it is, how difficult it will be to use.</p>
+<p>I would be happy to but I would be worried that I might be accused of plagiarism even though I did not plagiarise.</p>
+<p>This strikes me as another hoop to jump through which I have little understanding about or the consequences it entails.</p>
+</disp-quote>
+<p>Staff and students were asked how Turnitin had been used</p>
+<table-wrap id="t0002" orientation="portrait">
+<table>
+<thead>
+<tr>
+<th align="left"></th>
+<th align="left">Students</th>
+<th align="left">Staff</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">For originality checking of students&#x2019; work</td>
+<td align="left">128</td>
+<td align="left">35</td>
+</tr>
+<tr>
+<td align="left">For e-feedback on students&#x2019; work</td>
+<td align="left">26</td>
+<td align="left">8</td>
+</tr>
+<tr>
+<td align="left">For electronic submission of students&#x2019; work only</td>
+<td align="left">74</td>
+<td align="left">11</td>
+</tr>
+<tr>
+<td align="left">Turnitin was discussed with students in a lecture or seminar</td>
+<td align="left">111</td>
+<td align="left">27</td>
+</tr>
+<tr>
+<td align="left">Tutors showed example originality reports relevant to the subject</td>
+<td align="left">88</td>
+<td align="left">21</td>
+</tr>
+<tr>
+<td align="left">Information about Turnitin was provided in the programme or module handbook</td>
+<td align="left">71</td>
+<td align="left">22</td>
+</tr>
+<tr>
+<td align="left">Students had a chance to submit a draft piece of work to Turnitin</td>
+<td align="left">98</td>
+<td align="left">29</td>
+</tr>
+<tr>
+<td align="left">Students were able to view their own originality report for draft work</td>
+<td align="left">89</td>
+<td align="left">25</td>
+</tr>
+<tr>
+<td align="left">Students were able to view their own originality report for final submissions</td>
+<td align="left">54</td>
+<td align="left">18</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Staff were asked why they had used Turnitin with their students, and students were asked why they thought they had been required to use Turnitin:</p>
+<table-wrap id="t0003" orientation="portrait">
+<table>
+<thead>
+<tr>
+<th align="left"></th>
+<th align="left">Students</th>
+<th align="left">Staff</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">To detect plagiarism</td>
+<td align="left">144</td>
+<td align="left">26</td>
+</tr>
+<tr>
+<td align="left">To deter students from</td>
+<td align="left">98</td>
+<td align="left">28</td>
+</tr>
+<tr>
+<td align="left">plagiarising</td>
+<td align="left">82</td>
+<td align="left">28</td>
+</tr>
+<tr>
+<td align="left">To help students understand</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">how to avoid plagiarising</td>
+<td align="left">61</td>
+<td align="left">22</td>
+</tr>
+<tr>
+<td align="left">To help students improve their</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">academic writing skills</td>
+<td align="left">6</td>
+<td align="left">3</td>
+</tr>
+<tr>
+<td align="left">Other reasons</td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The other reasons given for using Turnitin were all around electronic submission of work, apart from one student who commented</p>
+<disp-quote>
+<p>To make your life difficult</p>
+</disp-quote>
+<p>It is not possible to make direct comparisons across programmes or subjects but it is clear from the above that staff and student views about why Turnitin has been used are roughly in line.</p>
+</sec>
+<sec id="s0005-0002">
+<title>The effect of Turnitin on detecting and dealing with plagiarism</title>
+<table-wrap id="t0004" orientation="portrait">
+<table>
+<thead>
+<tr>
+<th align="left"></th>
+<th align="left">yes</th>
+<th align="left"></th>
+<th align="left">no</th>
+<th align="left"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Staff were asked whether they had any direct experience of Turnitin leading to an alleged case of plagiarism</td>
+<td align="left">20</td>
+<td align="left">52.6%</td>
+<td align="left">18</td>
+<td align="left">47.4%</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="t0005" orientation="portrait">
+<table>
+<tbody>
+<tr>
+<td align="left">Staff were asked what effect they thought Turnitin had had on plagiarism in the University (up to 3 responses allowed)</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Increased overall amount of plagiarism</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left">Decreased overall amount of plagiarism</td>
+<td align="left">15</td>
+</tr>
+<tr>
+<td align="left">No effect on overall amount of plagiarism</td>
+<td align="left">6</td>
+</tr>
+<tr>
+<td align="left">Increased detection by tutors of possible plagiarism</td>
+<td align="left">24</td>
+</tr>
+<tr>
+<td align="left">Decreased detection by tutors of possible plagiarism</td>
+<td align="left">0</td>
+</tr>
+<tr>
+<td align="left">No effect on detection by tutors of possible plagiarism</td>
+<td align="left">2</td>
+</tr>
+<tr>
+<td align="left">Increase in actual numbers of plagiarism cases brought</td>
+<td align="left">9</td>
+</tr>
+<tr>
+<td align="left">Decrease in actual numbers of plagiarism cases brought</td>
+<td align="left">4</td>
+</tr>
+<tr>
+<td align="left">No effect in actual numbers of plagiarism cases brought</td>
+<td align="left">4</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>To date, the University has not formally recorded the involvement of Turnitin in alleged cases of plagiarism but around half of the teaching staff involved in the research who had used Turnitin had direct experience of it leading to an alleged case of plagiarism. Teaching staff commented that Turnitin helps cut down on the work involved in detection (eg Googling) and provides documentary evidence for panels. It is seen as particularly useful in detecting collusion between students, although it cannot apportion blame, which can be frustrating. It was suggested that Turnitin is very helpful in alleged cases of plagiarism because it provides some &#x2018;evidence&#x2019; which is a basis for discussion with the student</p>
+<disp-quote>
+<p>&#x2026;it has been useful in identifying substantial plagiarism in a piece of work. The student is denying they plagiarised so this provides clear evidence and a basis for the initial discussion with the student.</p>
+<p>Helped to spot all the minor plagiarism in a report with large chunks of copied material. Better evidence. It&#x2019;s unlikely that the case would have been brought to my attention without Turnitin.</p>
+</disp-quote>
+</sec>
+<sec id="s0005-0003">
+<title>Understanding the policy and rationale for using Turnitin</title>
+<p>The online survey shows that most students who have used Turnitin understand what it technically does and what the University&#x2019;s approach to using it is. Most were aware that the University&#x2019;s approach combines education with detection and punishment but they thought it was more about detection (79&#x0025;) and deterrence (54&#x0025;) than education to avoid plagiarism (45&#x0025;) and helping improve academic skills (33&#x0025;).</p>
+<p>Around two-thirds of students interviewed describe the University&#x2019;s approach to plagiarism as being mainly about standards, definitions and rigour. They referred to the University working to raise students&#x2019; awareness and warning them about plagiarism more than actively helping them to avoid it</p>
+<disp-quote>
+<p>My understanding is that the University take a very strong stance when plagiarism is concerned, this can lead to movement through the disciplinary hierarchy, removal of work from submission and of the student from the programme.</p>
+<p>I think it is really good that they take it very seriously; some of the talks we had are a bit scary, but students need that so that they don&#x0027;t just &#x2018;copy and paste&#x0027; articles and quotes.</p>
+</disp-quote>
+<p>Around a third described the approach as more educative</p>
+<disp-quote>
+<p>It teaches me how to avoid it. It encourages me to read more and support my ideas with empirical evidence.</p>
+</disp-quote>
+<p>Most staff interviewees (69&#x0025;) understood the University&#x2019;s increasingly educational approach to dealing with plagiarism and were supportive of this although a small number were not, feeling that the new approach is too lenient and allowing students who may have plagiarised resubmissions without penalty is unfair to other students.</p>
+<disp-quote>
+<p>What&#x2019;s the point of detecting it when students who are found to have plagiarised still remain on the course?</p>
+</disp-quote>
+<p>Although staff interviews corroborated students&#x2019; understanding of the plagiarism policy being mainly around definitions, warnings and detection, staff tended to see the education message as stronger than that of detect and punish, whereas students saw the detect/punish message as the stronger one.</p>
+<p>The student survey shows a third of students who use Turnitin were able to see their originality report for final submissions but is unclear on their ongoing ability to submit drafts. Over half (62&#x0025;) of students interviewed who use Turnitin reported ongoing educational use, eg being able to submit draft assignments, representing almost half of the programmes covered. Almost half the students interviewed were able to view the originality report for their final submissions and almost a quarter were able to submit a draft for every assignment. At the time of the study there was consideration/planning on several programmes for allowing draft submissions beyond the initial formative experience.</p>
+</sec>
+<sec id="s0005-0004">
+<title>Training and support</title>
+<p>From the online survey, most students who had used Turnitin (134) said their help and support had come from tutors, although there was also support from online tutorials and other students. Only half of the students surveyed who use Turnitin (84/166) said they had received help and advice about plagiarism, perhaps suggesting that some students do not fully understand what the Turnitin reports are showing them. Support for staff had come mainly from Faculty Learning Technologists and online tutorials. Tutors said they had given students advice about what plagiarism is (31), helped with referencing (35) and provided other help to improve academic writing (35).</p>
+<p>There was clear evidence from the academic staff interviews that those who use Turnitin are concerned to ensure that students have full information about using Turnitin and avoiding plagiarism through handbooks, lectures and seminars and discussion. There was a general feeling amongst staff that students received plenty of support, although would always say that they needed more. It was clear that although a wide range of learning support is offered, not all students engage with this unless it is a compulsory part of their course.</p>
+</sec>
+<sec id="s0005-0005">
+<title>Staff views</title>
+<p>The academic staff interviewees who were using Turnitin in their programmes viewed the education of students about plagiarism and the use of Turnitin as very important, introducing it early in programmes as an important element of study skills. There were clear indications from the interviews that a few lecturers see Turnitin as a tool that works in isolation, rather than something that they can use within/to support their teaching</p>
+<disp-quote>
+<p>Turnitin should be used for detecting plagiarism &#x2013; not teaching students how to get work past it.</p>
+</disp-quote>
+<p>There was a feeling amongst staff that international students from some countries, where quoting from an expert is seen as a compliment and an appropriate thing to do, have difficulty understanding the concept of plagiarism. Others thought this might just be an excuse, and several staff commented in the interviews that the only cases of plagiarism they had dealt with were from Home students. Of the nine EU/International students interviewed, six perceived Turnitin to be advantageous, both for helping them to avoid plagiarism and for catching &#x2018;cheats&#x2019;. None voiced any perceived disadvantages.</p>
+<disp-quote>
+<p>I cannot say there is the importance in this case whether we are from EU or from UK, because it helps everyone. However, it was something new for me and I can see it an advantage, because in my country there is no such programme for plagiarism&#x2026;</p>
+<p>[for] knowing when we are using someone else&#x0027;s ideas.</p>
+<p>The obvious advantage is being able to penalise people who have plagiarised.</p>
+</disp-quote>
+<p>In the interviews a small number of staff felt that some students deliberately referred to more obscure journals or conference papers that are not part of the Turnitin database to avoid detection</p>
+<disp-quote>
+<p>Sometimes I fear that it may encourage a &#x2018;cleverer&#x2019; type of plagiarism for those students who want to cheat and realise that all they need to do is find more obscure textbooks that are not online.</p>
+</disp-quote>
+<p>Staff valued Turnitin in enabling them to detect plagiarism more quickly but a small number commented on the amount of effort needed to set up Turnitin and to monitor/read originality reports as being a waste of time</p>
+<disp-quote>
+<p>It is very useful in confirming suspicions or the reverse, although of course it can&#x2019;t show whether the &#x2018;plagiarism&#x2019; was intentional or not, that can be followed up by the lecturer.</p>
+<p>Turnitin is an obvious time-saver for markers and discourages plagiarism simply by being there.</p>
+</disp-quote>
+<p>Some staff interviewed commented on the need for greater consistency in use across the University. This includes whether Turnitin is used or not as well as how it is used eg allowing drafts, seeing originality reports for final submissions. Most agreed with the increasingly formative approach.</p>
+</sec>
+</sec>
+<sec id="s0006">
+<title>The role of Turnitin in reducing plagiarism</title>
+<p>It is not possible to measure the direct impact of Turnitin in avoiding plagiarism. Although there is an increased number of reported cases of plagiarism across the University, this could be due to a number of reasons, including increasing student numbers, greater efforts to detect plagiarism or more weaknesses in students&#x2019; writing skills.</p>
+<p>Over half of students interviewed who use Turnitin say it has helped them avoid plagiarism with just under half reporting that it has helped improve their referencing and just over a quarter that it has improved their writing generally. All of the students who regard themselves as less confident about avoiding plagiarism reported that Turnitin helped them, compared with two-fifths of the students who regard themselves as more confident. Perhaps surprisingly, there was no correlation between the ongoing formative use of Turnitin and students reporting that it had helped them to avoid plagiarism. Students on programmes that only have an initial formative experience were as likely to report that Turnitin had helped them avoid plagiarism as those on programmes which provide ongoing opportunities to submit drafts or access to originality reports.</p>
+<p>A quarter of students surveyed who use Turnitin, and who commented on the survey, explicitly referred to the value of Turnitin in helping them to avoid plagiarism</p>
+<disp-quote>
+<p>It was helpful to see if there were any issues with my work that i needed to rephrase, reference or delete.</p>
+<p>.. at first it made me panic but now I understand that it is a great tool to improve your academic writing.</p>
+</disp-quote>
+<p>Over half of the staff surveyed who use Turnitin perceived it to have directly contributed to reduced plagiarism, improved referencing and better writing generally</p>
+<disp-quote>
+<p>Over the last three years it has reduced the amount of plagiarism being dealt with. Students fear it at first but also have clearer ideas of what they can and cannot do.</p>
+</disp-quote>
+<p>Some felt that the new &#x2018;softer&#x2019; more supportive regulations about dealing with suspected cases of plagiarism had also played an important role. One lecturer asks all new undergraduate students to bring in a marked A level essay from their recent school days and runs them through Turnitin &#x2013; students are said to be shocked at the amount of non original material in their work.</p>
+</sec>
+<sec id="s0007">
+<title>Conclusion</title>
+<p>The results of the study suggest that Turnitin is seen as a useful tool by students and may help up to half of students to avoid plagiarising, particularly the less confident students.</p>
+<p>There was a general understanding of the University&#x2019;s reasons for using Turnitin and it was valued by staff as a basis for helping students to avoid plagiarism. The originality reports were seen to be very useful in discussions with students, particularly those having problems understanding plagiarism and academic writing requirements. Although the research was set up to assess the extent of the formative use of Turnitin, not its impact, it was clear, particularly from the interviews with academic staff, that Turnitin is a valuable tool in teaching students to understand, and avoid, plagiarism.</p>
+<p>Perhaps the most surprising finding was that there was no correlation between the ongoing formative use of Turnitin and students reporting that it had helped them to avoid plagiarism. Students on programmes that only have an initial formative experience were as likely to report that Turnitin had helped them avoid plagiarism as those on programmes which provide ongoing opportunities to submit drafts or access to originality reports. This perhaps suggests that with initial training and support, followed by the opportunity to submit an assignment through Turnitin and receive formative feedback, students feel confident that they understand how to write their assignments with accurate referencing. As the study did not set out to look at the difference in impact between initial and ongoing formative use of Turnitin, further research is needed.</p>
+<p>There was a strong feeling from students involved in the study that they would like Turnitin to be available more widely, and this is in accord with the University&#x2019;s policy of equity for students. The report of this study for the Senior Management Team recommended that the use of Turnitin should be rolled out across the University, accompanied by more information and training for both students and staff. This was accepted, and from September 2011 the use of Turnitin for originality checking was made compulsory for all assignments for which it is suitable.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ashworth</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Bannister</surname>, <given-names>P.</given-names></string-name> and <string-name><surname>Thorne</surname>, <given-names>P</given-names></string-name></person-group>. (<year>1997</year>) <article-title>Guilty in whose eyes? University students&#x2019; perceptions of cheating and plagiarism in academic work and assessment</article-title>. <source>Studies in Higher Education</source> <volume>22</volume>(<issue>2</issue>) pp<fpage>187</fpage>-<lpage>203</lpage></mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Badge</surname>, <given-names>J.</given-names></string-name> and <string-name><surname>Scott</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2009</year>) <article-title>Dealing with plagiarism in the digital age</article-title>, <comment>Available at <ext-link ext-link-type="uri" xlink:href="http://evidencenet.pbworks.com/Dealing-with-plagiarism-in-the-digital-age">http://evidencenet.pbworks.com/Dealing-with-plagiarism-in-the-digital-age</ext-link></comment> <comment>(accessed 8 June 2012)</comment></mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Baird</surname>, <given-names>N.</given-names></string-name> and Semple <string-name><surname>Piggott</surname>, <given-names>M</given-names></string-name></person-group>. (<year>2005</year>) <article-title>Plagiarism Table</article-title> <year>2005</year>, available at <comment><ext-link ext-link-type="uri" xlink:href="http://www.spr-censi/io.com/plagiarismtable2005.htm">www.spr-censi/io.com/plagiarismtable2005.htm</ext-link></comment></mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Barrett</surname>, <given-names>D</given-names></string-name></person-group>. (<year>2011</year>) <article-title>The epidemic at Britain&#x2019;s universities</article-title>, <source>The Daily Telegraph 5 March</source></mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Barrett</surname>, <given-names>R.</given-names></string-name> and <string-name><surname>Malcolm</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2006</year>) <article-title>Embedding plagiarism education in the assessment process</article-title>. <source>International Journal for Educational Integrity</source> <volume>2</volume>(<issue>1</issue>) pp<fpage>38</fpage>-<lpage>45</lpage></mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Barrie</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2008</year>) <article-title>Emerging educational practices for more original writing</article-title>. Paper presented at the <conf-name>Third International Plagiarism Conference</conf-name>, <conf-loc>Gateshead</conf-loc></mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="web"><collab>Blackboard</collab> (<year>2008</year>) <article-title>Blackboard&#x2019;s SafeAssign (TM) used for one million student papers</article-title>. Retrieved from <comment><ext-link ext-link-type="uri" xlink:href="http://reuters.com/article/pressRelease/idUS127286&#x002B;19-May-2008&#x002B;MW20080519">http://reuters.com/article/pressRelease/idUS127286&#x002B;19-May-2008&#x002B;MW20080519</ext-link></comment></mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Carroll</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2007</year>) <source>A handbook for deterring plagiarism in higher education</source> (<edition>2nd edn</edition>) <publisher-loc>Oxford</publisher-loc>: <publisher-name>Oxford Centre for Learning and Staff Development</publisher-name></mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Culwin</surname>, <given-names>F</given-names></string-name></person-group>. (<year>2006a</year>) <article-title>An active introduction to academic misconduct and the measured demographics of misconduct</article-title>. <source>Assessment and Evaluation in Higher Education</source> <volume>31</volume>(<issue>2</issue>) pp<fpage>167</fpage>-<lpage>182</lpage></mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Culwin</surname>, <given-names>F</given-names></string-name></person-group>. (<year>2006b</year>) <article-title>I think my students are less naughty, but maybe the tools are more effective</article-title>. <conf-name>Second International Plagiarism Conference</conf-name>, <conf-loc>Gateshead</conf-loc></mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Davis</surname>, <given-names>M.</given-names></string-name> and <string-name><surname>Carroll</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2009</year>) <article-title>Formative feedback within plagiarism education: Is there a role for text-matching software?</article-title> <source>International Journal for Educational Integrity</source> <volume>5</volume>(<issue>2</issue>) pp<fpage>58</fpage>-<lpage>70</lpage> <comment><ext-link ext-link-type="uri" xlink:href="http://www.ojs.unisa.edu.au/index.php/IJEI/article/view/614">www.ojs.unisa.edu.au/index.php/IJEI/article/view/614</ext-link></comment> <comment>(accessed 8 June 2012)</comment></mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>de Jager</surname>, <given-names>K.</given-names></string-name> and <string-name><surname>Brown</surname>, <given-names>C</given-names></string-name></person-group>. (<year>2010</year>) <article-title>The tangled web: investigating academics&#x2019; views of plagiarism at the University of Cape Town</article-title>, <source>Studies in Higher Education</source> <volume>35</volume>(<issue>5</issue>) pp<fpage>513</fpage>-<lpage>528</lpage></mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Eckel</surname>, <given-names>E. J</given-names></string-name></person-group>. (<year>2010</year>) <article-title>A reflection on Plagiarism, Patchwriting and the Engineering Master&#x2019;s Thesis, Issues and Science and Technology Librarianship</article-title> Available at <comment><ext-link ext-link-type="uri" xlink:href="http://www.istl.org/10-summer/viewpoint.html">http://www.istl.org/10-summer/viewpoint.html</ext-link></comment></mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Flynn</surname>, <given-names>S</given-names></string-name></person-group>. (<year>2010</year>) <article-title>Using Turnitin with large classes to support student writing</article-title>, Paper presented to the <conf-name>Fourth International Plagiarism Conference</conf-name>, <conf-date>June 2010</conf-date>, available online at <comment><ext-link ext-link-type="uri" xlink:href="http://www.plagiarismadvice.org/documents/conference2010/papers/4IPC&#x005F;0016&#x005F;final.pdf">http://www.plagiarismadvice.org/documents/conference2010/papers/4IPC&#x005F;0016&#x005F;final.pdf</ext-link></comment></mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Howard</surname>, <given-names>R. M</given-names></string-name></person-group>. (<year>1999</year>) <source>Standing in the shadow of giants: Plagiarists, authors, collaborators Stamford</source>, <publisher-loc>CT</publisher-loc>: <publisher-name>Ablex</publisher-name></mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="web"><collab>iParadigms</collab> (<year>2009</year>) <article-title>About us, our users</article-title>. <comment><ext-link ext-link-type="uri" xlink:href="http://www.iparadigms.com/our&#x005F;users.html">http://www.iparadigms.com/our&#x005F;users.html</ext-link></comment></mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Johnston</surname>, <given-names>B</given-names></string-name></person-group>. (<year>2003</year>) <article-title>The concept of plagiarism, The Higher Education Academy</article-title> available at <comment><ext-link ext-link-type="uri" xlink:href="http://www.heacademy.ac.uk/resources/detail/id428&#x005F;concept&#x005F;of&#x005F;plagiarism">http://www.heacademy.ac.uk/resources/detail/id428&#x005F;concept&#x005F;of&#x005F;plagiarism</ext-link></comment></mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Larkham</surname>, <given-names>P. J.</given-names></string-name> and <string-name><surname>Manns</surname>, <given-names>S</given-names></string-name></person-group>. (<year>2002</year>) <article-title>Plagiarism and its treatment in higher education</article-title>, <source>Journal of Further and Higher Education</source>, <volume>26</volume>(<issue>4</issue>) pp<fpage>341</fpage>&#x2013;<lpage>349</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ledwith</surname>, <given-names>A.</given-names></string-name> and <string-name><surname>Rasquez</surname>, <given-names>A</given-names></string-name></person-group>. (<year>2008</year>) <article-title>Using anti-plagiarism software to promote academic honesty in the context of peer reviewed assignments</article-title>. <source>Studies in Higher Education</source> <volume>33</volume>(<issue>4</issue>) pp<fpage>371</fpage>-<lpage>384</lpage> <comment><ext-link ext-link-type="uri" xlink:href="http://dx.doi.org/10.1080/03075070802211562">http://dx.doi.org/10.1080/03075070802211562</ext-link></comment></mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mainka</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Raeburn</surname>, <given-names>S.</given-names></string-name> and <string-name><surname>Earl</surname>, <given-names>S</given-names></string-name></person-group>. (<year>2006</year>) <article-title>A UK institution&#x2019;s university-wide approach to plagiarism: First results and recommendations</article-title>. <source>International Journal for Educational Integrity</source> <volume>2</volume>(<issue>1</issue>) p<fpage>13</fpage>-<lpage>25</lpage> Available at <comment><ext-link ext-link-type="uri" xlink:href="http://www.ojs.unisa.edu.au/index.php.IJEI/article/viewFile/27/16">http://www.ojs.unisa.edu.au/index.php.IJEI/article/viewFile/27/16</ext-link></comment></mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Maloney</surname>, <given-names>M.</given-names></string-name> and <string-name><surname>O&#x2019;Kane</surname>, <given-names>C</given-names></string-name></person-group>. (<year>2007</year>) <article-title>Using Turnitin in a large class, unpublished, cited in Flynn</article-title> <person-group person-group-type="author"><string-name><surname>Martin</surname>, <given-names>I.</given-names></string-name>, <string-name><surname>Stubbs</surname>, <given-names>M.</given-names></string-name> and <string-name><surname>Troop</surname>, <given-names>H</given-names></string-name></person-group>. (<year>2006</year>) <source>Weapons of mouse destruction: A 3D strategy for combating cut-and-paste plagiarism using the JISC plagiarism advisory service</source>. <conf-name>Paper presented at the 2nd International Plagiarism Conference</conf-name>, <conf-loc>Gateshead</conf-loc> <comment><ext-link ext-link-type="uri" xlink:href="http://www.plagiarismadvice.org/media/2006papers/IanMartin.pdf">http://www.plagiarismadvice.org/media/2006papers/IanMartin.pdf</ext-link></comment></mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McCarthy</surname>, <given-names>G.</given-names></string-name> and <string-name><surname>Rogerson</surname>, <given-names>A</given-names></string-name></person-group>. (<year>2009</year>) &#x2018;<article-title>Links are not enough: using originality reports to improve academic standards, compliance and learning outcomes among postgraduate students</article-title>&#x2019;, <source>International Journal for Educational Integrity</source> <volume>5</volume>(<issue>2</issue>) p<fpage>47</fpage>-<lpage>57</lpage> Available at <comment><ext-link ext-link-type="uri" xlink:href="http://www.ojs.unisa.edu.au/index.php/IJEI/article/view/613">http://www.ojs.unisa.edu.au/index.php/IJEI/article/view/613</ext-link></comment></mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>McGowan</surname>, <given-names>U</given-names></string-name></person-group>. (<year>2005</year>) <article-title>Educational integrity: A strategic approach to anti-plagiarism</article-title>. <conf-name>2nd Asia-Pacific Educational Integrity Conference</conf-name>, <conf-sponsor>University of Newcastle</conf-sponsor>, <conf-loc>Australia</conf-loc> <comment><ext-link ext-link-type="uri" xlink:href="http://www.newcastle.edu.au/conference/apeic/papers&#x005F;pdf/mcgowan&#x005F;0548&#x005F;edd.pdf">http://www.newcastle.edu.au/conference/apeic/papers&#x005F;pdf/mcgowan&#x005F;0548&#x005F;edd.pdf</ext-link></comment></mixed-citation></ref>
+<ref id="cit0024"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Mulcahy</surname>, <given-names>S.</given-names></string-name> and <string-name><surname>Goodacre</surname>, <given-names>C</given-names></string-name></person-group>. (<year>2004</year>) <article-title>Opening Pandora&#x2019;s box of academic integrity: Using plagiarism detection software</article-title>. <conf-name>Beyond the Comfort Zone: Proceedings of the 21st ASCILITE Conference</conf-name> pp<fpage>688</fpage>-<lpage>696</lpage></mixed-citation></ref>
+<ref id="cit0025"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pecorari</surname>, <given-names>D</given-names></string-name></person-group>. (<year>2003</year>) <article-title>Good and original: plagiarism and patchwriting in academic second-language writing</article-title>, <source>Journal of Second Language Writing</source> <volume>12</volume>(<issue>4</issue>) pp<fpage>317</fpage>-<lpage>345</lpage></mixed-citation></ref>
+<ref id="cit0026"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Pecorari</surname>, <given-names>D.</given-names></string-name> and <string-name><surname>Shaw</surname>, <given-names>M</given-names></string-name></person-group>. (<year>2010</year>) <article-title>University teachers discussing plagiarism: divided perspectives on teaching writing and shaping a culture of honesty</article-title>, paper presented at the <conf-name>4th Plagiarism Conference</conf-name>, <conf-date>4-6 June 2010</conf-date> <conf-sponsor>Northumbria University</conf-sponsor> <comment><ext-link ext-link-type="uri" xlink:href="http://www.plagiarismadvice.org/conference/previous-plagiarism-conferences/4th-plagiarism-conference-2010">http://www.plagiarismadvice.org/conference/previous-plagiarism-conferences/4th-plagiarism-conference-2010</ext-link></comment></mixed-citation></ref>
+<ref id="cit0027"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shepherd</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2006</year>) <article-title>Poll finds elite top cheats list</article-title>, <source>Times Higher Education 17 March</source></mixed-citation></ref>
+<ref id="cit0028"><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Starr</surname>, <given-names>S.</given-names></string-name> and <string-name><surname>Graham-Matheson</surname>, <given-names>L</given-names></string-name></person-group>. (<year>2011</year>) <article-title>Efficacy of Turnitin in support of an institutional plagiarism policy</article-title>, <comment><ext-link ext-link-type="uri" xlink:href="http://www.plagiarismadvice.org">http://www.plagiarismadvice.org</ext-link></comment></mixed-citation></ref>
+<ref id="cit0029"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sutherland-Smith</surname>, <given-names>W.</given-names></string-name> and <string-name><surname>Carr</surname>, <given-names>R</given-names></string-name></person-group> (<year>2005</year>) <article-title>Turnitin.com: Teachers perspectives of anti-plagiarism software in raising issues of educational integrity</article-title>. <source>Journal of University Teaching and Learning Practice</source>, <volume>2</volume>(<issue>3</issue>)</mixed-citation></ref>
+<ref id="cit0030"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Tennant</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Rowell</surname>, <given-names>G.</given-names></string-name> and <string-name><surname>Duggan</surname>, <given-names>F</given-names></string-name></person-group>. (<year>2007</year>) <chapter-title>Academic Misconduct Benchmarking Research Project: Part 1: the range and spread of penalties available for student plagiarism among UK Higher Education Institutions</chapter-title>. <publisher-loc>York</publisher-loc>: <publisher-name>Higher Education Academy</publisher-name>. Available at: <comment><ext-link ext-link-type="uri" xlink:href="http://www.jiscpas.ac.uk/AMBeR/index">http://www.jiscpas.ac.uk/AMBeR/index</ext-link></comment></mixed-citation></ref>
+<ref id="cit0031"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Wiggins</surname>, <given-names>C</given-names></string-name></person-group>. (<year>2010</year>) &#x2018;<article-title>Turning points: building a framework for active student engagement and learning with Turnitin</article-title>&#x2019; paper presented to the <conf-name>Fourth International Plagiarism Conference</conf-name>, <conf-sponsor>Northumbria University</conf-sponsor>. Available at <comment><ext-link ext-link-type="uri" xlink:href="http://www.plagiarismadvice.org/conference/previous-plagiarism-conferences/4th-">http://www.plagiarismadvice.org/conference/previous-plagiarism-conferences/4th-</ext-link></comment> <comment>plagiarism-conference-2010</comment></mixed-citation></ref>
+<ref id="cit0032"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Woessner</surname>, <given-names>M</given-names></string-name></person-group>. (<year>2004</year>) <article-title>Beating the house: How inadequate penalties for cheating make plagiarism an excellent gamble</article-title>. <source>PS: Political Science and Politics</source>, <volume>37</volume>(<issue>2</issue>) pp<fpage>313</fpage>-<lpage>320</lpage></mixed-citation></ref>
+<ref id="cit0033"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yilmaz</surname>, <given-names>I</given-names></string-name></person-group>. (<year>2007</year>) <article-title>Plagiarism? No, we&#x2019;re just borrowing better English</article-title>. <source>Nature 11 October 449</source> pp<fpage>658</fpage></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21233-88002-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>ICCH15 Proceedings &#8211; full length</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Washeteria Closures, Infectious Disease, and Community Health in Rural Alaska</article-title>
+<subtitle>A Review of Clinical Data in Kivalina, Alaska</subtitle>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Thomas</surname>
+<given-names initials="TK.">TK</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bell</surname>
+<given-names initials="J.">J</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bruden</surname>
+<given-names initials="D.">D</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hawley</surname>
+<given-names initials="M.">M</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Brubaker</surname>
+<given-names initials="M.">M</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Alaska Native Tribal Health Consortium (ANTHC), Anchorage</aff>
+<aff id="aff0002"><sup>2</sup>Centers for Disease Control and Prevention/Arctic Investigation Program (CDC/AIP)</aff>
+<aff id="aff0003"><sup>3</sup>Maniilaq Association</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background</bold>: Kivalina is a northwest Alaska barrier island village of 400 people vulnerable to storm surges exacerbated recently by delayed winter sea and shore ice formation. The village has no in-home piped water or sewage; the &#8220;Washeteria&#8221; is the only structure providing public showers, laundry facilities and flush toilets. In October 2004, a storm damaged the washeteria septic system resulting in prolonged facility closures. We assessed rates of gastrointestinal, respiratory and skin infections potentially impacted by prolonged washeteria closures.</p>
+<p><bold>Methods:</bold> We obtained washeteria closure dates from 2003-July 2009 and defined &#62;7 day closure as prolonged. We received de-identified data on all Kivalina clinic visits from 2003 - 2009 and selected visits with ICD-9 diagnosis codes for respiratory, skin, or gastrointestinal infection; subsequent same patient/same illness-category visits within 14 days were excluded. We compared annual visit rates, for all ages combined, before (2003-2004) and after (2005-2009) the &#8216;2004&#8217; storm.</p>
+<p><bold>Results:</bold> The washeteria had prolonged closures for 34 days (4.7&#37;) in the 2 years 2003-04 and 864 days (51.7&#37;) between January 2005 and July 2009. Closures ranged from 8-248 days. Respiratory infection rates declined significantly from 1.32 visits/person/year in the 2003-04 period to 0.99 visits/person/year in the 2005-2009 period. There was a significant increase in skin infection rates after 2004, peaking at 0.28 visits/person/year in 2007 and then declining significantly to 0.15 visits/person/year in 2009. Gastrointestinal infection rates remained stable and low throughout (average; 0.05 visits/person/year). No temporal association was observed between respiratory, gastrointestinal or skin infection rates and prolonged washeteria closures.</p>
+<p><bold>Conclusion:</bold> The Kivalina washeteria was closed frequently and for extended periods between 2005-2009. Initial closures possibly resulted in increased skin infection rates. No increase in respiratory or gastrointestinal infections was noted. Evaluation of community adaptations to closures and other factors (e.g. childhood pneumococcal vaccination) would expand understanding of these findings.</p>
+</abstract>
+<counts>
+<fig-count count="3"/>
+<table-count count="1"/>
+<ref-count count="6"/>
+<page-count count="10"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background:</title>
+<p>Alaska ranks last in the United States in provision of in-home piped water. While most villages in Alaska do have in-home piped water, there are many villages that have a water treatment facility from which residents have to collect their own water (referred to as self-haul villages). Recent studies done in Alaska comparing rates of disease between piped and self-haul villages have demonstrated an association between lack of in-home piped water and increased rates of hospitalization for respiratory and skin infections (<xref ref-type="bibr" rid="cit0001">1</xref>) presumably due to an insufficient quantity of water available for hand washing, bathing and laundry. Unpublished data indicate that, on average, residents in self-haul villages are accessing about 2 gallons (7.6 liters) per person per day (g/p/d) due to the constraints of having to haul water (personal communication Troy Ritter, ANTHC). The World Health Organization (WHO) recommends a minimum of 13 g/p/d (20 liters) for achieving a basic standard of &#8216;low&#8217; health concern (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>Kivalina is an Inupiat village of 400 residents located on a barrier island of the Chuckchi sea approximately 80 miles north of Kotzebue. The average elevation is about 10 feet (2 meters). The coast is constantly changing, eroding in some areas and building in others. Sediments are transported from the rivers to the coast, and the shore is carved away or built up by the action of wind, current, and waves. But because of the impacts of climate change, (permafrost thaw, increased storm intensity, and delays in winter coastal ice formation) erosion processes are accelerating. The frequency of major storm events is also increasing. Seventy-five percent of the major storm events since 1970 have occurred since 2001 (<xref ref-type="bibr" rid="cit0003">3</xref>). According to the U.S. Army Corps of Engineers, Kivalina is at high risk from erosion hazards. Coastal storms can erode up to 100 feet of shoreline in a single event.</p>
+<p>The village has no in-home piped water or sewage; the &#8220;Washeteria&#8221; is the only structure providing public showers, laundry facilities and flush toilets. In October 2004, a storm damaged the washeteria septic system resulting in prolonged facility closures. In 2009 responding to a request by the Kivalina tribal and city governments and Maniilaq Association, the regional tribal health organization, the Alaska Native Tribal Health Consortium (ANTHC), Center for Climate and Health undertook a climate change health assessment (<xref ref-type="bibr" rid="cit0004">4</xref>). One outcome of the assessment was a request by the city and tribal council to perform a clinical data review and determine the potential health effects of prolonged washeteria closures resulting from the 2004 storm.</p>
+<p>Health care in remote rural Alaskan villages is provided primarily by Community Health Aides (CHAs) supported by medical providers at regional hospitals. CHAs can diagnose and treat common ailments; more complicated cases are referred to the regional hospital. Clinic visits are increasingly entered into the electronic medical record system.</p>
+<p>As village residents were still able to access treated water, we targeted our assessment at illnesses that are associated primarily with lack of a sufficient quantity of water exacerbated in this situation by the limited availability of a public facility for bathing and laundry. We assessed rates of Kivalina clinic visits for respiratory and skin infections potentially impacted by prolonged washeteria closures. We also included gastrointestinal (GI) infections for comparison. The two main objectives of the analysis were to determine if prolonged closures of the washeteria were followed by increases in rates of clinic visits for GI, respiratory or skin infection and to determine if the annual rates of clinic visits for the same infections changed after the major storm event of 2004.</p>
+</sec>
+<sec id="s0002">
+<title>Methods:</title>
+<p>We obtained washeteria closure dates from 2003-July 2009 from the Kivalina City offices. The washeteria regularly closes for 1-2 days per week. For this analysis we defined a prolonged closure as one lasting over 7 days. The Kivalina village council requested that electronic records of clinic visits be released to ANTHC from the Maniilaq Health Corporation. We received de-identified data on all Kivalina clinic visits from 2003 &#8211; 2009 with the following conditions and related ICD-9 codes that were likely to occur and be diagnosed in the village clinic: GI (codes: 5.9, 7.1, 8.8, 9.1, 787.91), respiratory (codes: 034.0, 460-466, 480-486, 487.1, 490, 786.2) and skin infections (codes: 680-686). Visits by the same person for the same condition within 14 days of an initial visit were considered a follow-up and were eliminated from analyses. Prior to 2003 the electronic data were not complete. We used the Alaska State Department of Labor (<xref ref-type="bibr" rid="cit0005">5</xref>) to estimate the Kivalina population between 2003 and 2009; the age breakdown was calculated by using the proportion in age categories for the Northwest Borough.</p>
+<p>Statistical analysis: To assess the effect of the prolonged washeteria closure on disease rates we used two types of statistical models. In the first analysis, we ran a poisson regression on the weekly number of cases. The explanatory variable in the poisson regression was the number of days the washeteria was on a prolonged closure the week prior to (also ran models with a 2-week lag) the reported disease week rate. The second analysis accounted for the time series nature of the data and had an indicator variable for seasonal adjustment. We ran an autoregression model with a similar structure for the response and explanatory variable except that the response was assumed normal. We tested for the autoregression component of this model using the Durbin-Watson statistic. We tested for heteroscedasticity using the portmanteau Q test statistic (<xref ref-type="bibr" rid="cit0006">6</xref>). We compared annual visit rates, for all ages combined, before (2003-2004) and after (2005-2009) the storm event in 2004 using a 2-sample poisson test. Analyses were conducted using SAS v 9.2 (Cary, NC) and values &#60; 0.05 were considered statistically significant.</p>
+</sec>
+<sec id="s0003">
+<title>Results:</title>
+<p>Washeteria Closure: The washeteria in Kivalina regularly closes one or two days a week. Over the course of the study (2003-2009), the Kivalina washeteria was closed 54&#37; of the days. The routine weekend or one day closures made up 17&#37; of the days. The washeteria was closed for prolonged periods for 37&#37; of the days. Multi-month closures (&#62; 30 days) first took place in 2005 and occurred every year subsequently. The first recorded damage from a storm surge to the washeteria drain field was in October of 2004. Further damage occurred to the drain field in November of 2004 with the first multi-month closure beginning January 30<sup>th</sup>, 2005 (<xref ref-type="table" rid="t0001">Table 1</xref>). The multi-month closures were usually started or caused by a winter storm. The percentage of the days that the washeteria was closed for a prolonged period by month is shown in <xref ref-type="fig" rid="f0001">Figure 1</xref>. Between 2005 and 2009, the washeteria in Kivalina was closed 95&#37; of the days between the months of February and May.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Dates of prolonged (&#62; 7 days) closure of the Kivalina washeteria (2003-9).</title></caption>
+<table>
+<tr>
+<td align="left">Year</td>
+<td align="left">&#37; of Days Closed (prolonged)</td>
+<td align="left">Closure Blocks</td>
+<td align="left">Length of Closure</td>
+</tr>
+<tr>
+<td align="char" char=".">2003</td>
+<td align="char" char=".">7&#37;</td>
+<td align="left">Feb 8-17 (9 days)</td>
+<td align="left">9 days</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Oct 26 &#8211; Nov 11</td>
+<td align="left">17 days</td>
+</tr>
+<tr>
+<td align="char" char=".">2004</td>
+<td align="char" char=".">2&#37;</td>
+<td align="left">Oct 19 - 26</td>
+<td align="left">8 days</td>
+</tr>
+<tr>
+<td align="char" char=".">2005</td>
+<td align="char" char=".">30&#37;</td>
+<td align="left">Jan 30 &#8211; May 20</td>
+<td align="left">111 days</td>
+</tr>
+<tr>
+<td align="char" char=".">2006</td>
+<td align="char" char=".">55&#37;</td>
+<td align="left">Jan 29 &#8211; June 4</td>
+<td align="left">127 days</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">August-October &#8220;compromised&#8221;</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Oct 31 &#8211; Dec 31</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="char" char=".">2007</td>
+<td align="char" char=".">56&#37;</td>
+<td align="left">Jan 1 &#8211; July 5</td>
+<td align="left">248 days</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Oct 7th &#8211; 26th</td>
+<td align="left">20 days</td>
+</tr>
+<tr>
+<td align="char" char=".">2008</td>
+<td align="char" char=".">60&#37;</td>
+<td align="left">Jan 17 &#8211; May 18</td>
+<td align="left">123 days</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">May 22 &#8211; June 4</td>
+<td align="left">14 days</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">July 9 &#8211; August 13</td>
+<td align="left">36 days</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Oct 26 &#8211; Nov 10</td>
+<td align="left">16 days</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left">Dec 2 &#8211; 31</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">2009 (though July)</td>
+<td align="char" char=".">66&#37;</td>
+<td align="left">Jan 1 &#8211; 15</td>
+<td align="left">45 days</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Feb 18 &#8211; June 21</td>
+<td align="left">124 days</td>
+</tr>
+</table>
+</table-wrap>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title>Percentage of days that the washeteria was closed for a prolonged period (&#62; 7 days) between 2003 and 2009.</title></caption>
+<graphic xlink:href="21233-88002-1-LE_F0001.jpg"/>
+</fig>
+<p>Disease Outcome: Between 2003 and 2009, the average population size of the village of Kivalina was 395 persons (range 392, 410). There were 3472 clinic visits for respiratory infections, of which 3004 (87&#37;) were considered cases (ie. not for the same person within 14 days of another visit). There were 535 visits for skin infections, of which 465 (87&#37;) were considered cases. For GI illness, there were 145 visits of which 130 (90&#37;) were counted as cases. The illness visit rates by age category for all years demonstrated higher rates at each end of the age spectrum. Respiratory illness visit rates per person per year ranged from a high of 3.7 among children less than one year of age, to a low of 0.5 among those 19-29 years of age and then rising to a rate of 1.0 among those over 65 years. Skin infection visit rates were less than 0.5 in all age groups, except 1-4 year old (rate&#61;0.52). GI infection visit rates were less than 0.1 in all age groups except &#60;1 year old (rate&#61;0.42). Respiratory visit rates were higher than skin or GI and appear to have a seasonal peak during the winter months (Jan-Mar) whereas no such seasonal trend appears evident for GI or skin infection visits (data not shown). The rates by study year for all ages are shown in <xref ref-type="fig" rid="f0002">Figure 2</xref>. The visit rates observed prior to any multi-month closures of the washeteria (2003-2004) are compared to the rates observed in the years that follow (2005-2009). Respiratory illness visit rates declined over the 7 years. The rate of skin infection visits peaked in the winter of 2007-2008 and then declined afterwards (although still higher visit rates than in 2003-2004, p &#61; 0.03). GI infection visit rates remained stable and low throughout (average: 0.05 visits/person/year). No association was observed between the number of respiratory, GI or skin infection visits and prolonged washeteria closures (<xref ref-type="fig" rid="f0003">Figure 3</xref>).</p>
+<fig id="f0002">
+<label>Figure 2.</label>
+<caption><title>Rates of gastrointestinal, respiratory and skin infection visits per person for the village of Kivalina by study year for all ages combined</title></caption>
+<graphic xlink:href="21233-88002-1-LE_F0002.jpg"/>
+</fig>
+<fig id="f0003">
+<label>Figure 3.</label>
+<caption><title>Number of cases of gastrointestinal, respiratory and skin infection visits by year and month at the Kivalina clinic. Respiratory data points from months where washeteria was shut down for the entire month are marked with a diamond marker.</title></caption>
+<graphic xlink:href="21233-88002-1-LE_F0003.jpg"/>
+</fig>
+</sec>
+<sec id="s0004">
+<title>Conclusion:</title>
+<p>This analysis demonstrates a response to a particular request by a community to assess the impact of an environmental event. The Kivalina washeteria was closed frequently and for extended periods after the October 2004 storm. Among the causes evaluated, respiratory infections were the most frequent reason for clinic visit, followed by skin and then GI. Initial closures may have resulted in increased skin infection rates, however these declined significantly after 2007. There are anecdotal reports that village residents purchased small home washing machines because the washeteria was closed so frequently, perhaps resulting in a decline in cases of skin infections. The significant decline in respiratory infections is of interest. This may partially explained by the increased uptake of pediatric pneumococcal vaccine and possibly a result of less opportunity for people to get infection because they are no longer congregating in the laundry facility. Visits for GI infections remained low throughout this period and as expected, no change was noted after the storm period as access to treated water was not interrupted. Evaluation of other factors including community adaptive strategies would be valuable.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References:</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hennessy</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Ritter</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Holman</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Bruden</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Yorita</surname>, <given-names>K....</given-names></string-name> <string-name><surname>Smith</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2008</year>). <article-title>The Relationship Between In-Home Water Service and the Risk of Respiratory Tract, Skin, and Gastrointestinal Tract Infections Among Rural Alaska Natives</article-title>. <source><italic>American Journal of Public Health</italic></source>, <volume>98</volume>(<issue>11</issue>), <fpage>2072</fpage>-<lpage>2078</lpage>. <comment>doi</comment>:<pub-id pub-id-type="doi">10.2105/AJPH.2007.115618</pub-id></mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="web"><collab>Word Health Organization</collab> (<year>2010</year>). <article-title>Minimum water quantity needed for domestic use in emergencies:Troy Ritter, ANTHCBruden, Millie expectedno change was noted after teh ecause they are no longer congregating in the laundry fa</article-title> <comment><ext-link ext-link-type="uri" xlink:href="http://www.searo.who.int/LinkFiles/List&#95;of&#95;Guidelines&#95;for&#95;Health&#95;Emergency&#95;Minimum&#95;water&#95;quantity.pdf">http://www.searo.who.int/LinkFiles/List&#95;of&#95;Guidelines&#95;for&#95;Health&#95;Emergency&#95;Minimum&#95;water&#95;quantity.pdf</ext-link></comment></mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Brubaker</surname> <given-names>M</given-names></string-name>, <string-name><surname>Berner</surname> <given-names>J</given-names></string-name>, <string-name><surname>Bell</surname> <given-names>J</given-names></string-name>, <string-name><surname>Warren</surname> <given-names>J</given-names></string-name></person-group>, <article-title>Climate Change in Kivalina, Alaska, Strategies for Community Health</article-title>. <source>ANTHC</source>, <year>2010</year>. <comment><ext-link ext-link-type="uri" xlink:href="http://www.anthc.org/chs/ces/climate/climateandhealthreports.cfm">http://www.anthc.org/chs/ces/climate/climateandhealthreports.cfm</ext-link></comment></mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Gray</surname> <given-names>G</given-names></string-name></person-group>, <year>2009</year>, <source>Situation Assessment, Kivalina Consensus-Building Project</source>. <publisher-name>Glenn Gray and Associates</publisher-name>, <month>November</month>, <day>15</day>, <year>2009</year>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="web"><comment><ext-link ext-link-type="uri" xlink:href="http://labor.alaska.gov/research/pop/popest.htm">http://labor.alaska.gov/research/pop/popest.htm</ext-link></comment></mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McLeod</surname>, <given-names>A. I.</given-names></string-name> and <string-name><surname>Li</surname>, <given-names>W. K</given-names></string-name></person-group>. (<year>1983</year>), &#8220;<article-title>Diagnostic Checking ARMA Time Series Models Using Squared-Residual Autocorrelations</article-title>,&#8221; <source><bold><italic>Journal of Time Series Analysis</italic></bold></source>, <volume>4</volume>, <fpage>269</fpage>&#8211;<lpage>273</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

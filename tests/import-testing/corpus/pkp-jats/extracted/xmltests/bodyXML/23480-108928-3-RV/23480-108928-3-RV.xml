@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">23480-108928-3-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>The effect of GABAmimetics on the duration of immobility in the forced swim test in Albino mice</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Objectives</bold>: Studies regarding the role of GABA in depression are conflicting. Therefore, it was decided to examine the effect of different drugs that enhance the GABA system on the time of immobility induced by the forced swim test.</p>
+<p><bold>Materials and methods</bold>: Adult Albino mice were divided into several groups of 6 animals. Each group received an intraperitoneal injection of either imipramine (10, 20, or 30 mg/kg), diazepam (0.5, 1 or 2 mg/kg) vigabatrin (100,200, or 300 mg/kg), zolpidem (2.5, 5, or 10 mg/kg), or alprazolam (1, 2.5 or 5 mg/kg). Control groups received the appropriate vehicle. One hour after injection, the duration of immobility was measured for 5 minutes in the forced swim test. The percentage change in the duration of immobility from the control was calculated for each group. The Statistical test of the difference between the treated and the control groups was calculated using unpaired Student&#x0027;s t-test.</p>
+<p><bold>Results</bold>: Imipramine produced a significant dose dependent decrease in the duration of immobility (78&#x0025;, 74&#x0025; and 56&#x0025; respectively). Different doses of diazepam, vigabatrin and zolpidem produced a significant increase in the duration of immobility (119&#x0025;, 126&#x0025; and 128&#x0025;), (116&#x0025;, 124&#x0025; and 128&#x0025;) and (108&#x0025;, 109&#x0025; and 119&#x0025;) respectively. The two low doses of alprazolam produced a significant increase (115&#x0025; and 120&#x0025;), while the high dose produced a significant decrease in the duration of immobility (74&#x0025;).</p>
+<p><bold>Conclusion</bold>: Increasing central GABAergic activity by different mechanisms have resulted in a depressant like activity measured as an increase in the duration of immobility in the forced swim test model of depression.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>GABAmimetics</kwd>
+<kwd>forced swim test</kwd>
+<kwd>diazepam</kwd>
+<kwd>vigabatrin</kwd>
+<kwd>zolpidem</kwd>
+<kwd>alprazolam</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="0"/>
+<ref-count count="19"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Depression is a common mental disorder affecting many millions of people worldwide and a leading cause of disability worldwide. At its worst, depression can lead to suicide, a fact associated with the loss of about 850,000 lives every year (<xref ref-type="bibr" rid="cit0001">1</xref>).</p>
+<p>Many neurotransmitters have been suggested to be involved in the mechanisms of depression and antidepressant drugs. A strong role for the monoamines, serotonin (5-hydroxytryptamine, 5-HT) and noradrenaline (NA) in major depression has been proposed (<xref ref-type="bibr" rid="cit0002">2</xref>). On the other hand, the role of gamma aminobutyric acid (GABA) is still not well recognized and several studies are showing conflicting findings regarding any crucial role for GABA in the pathophysiology of depression. It was reported that small doses of GABA or its agonists (muscimol, baclofen, sodium valproate, piracetam and fengabine) decreased forced swimming-induced immobility period, while higher doses enhanced the immobility period (<xref ref-type="bibr" rid="cit0003">3</xref>). On the other hand, diazepam, flurazepam, pentobarbital and phenobarbital enhanced the immobile behavior in a dose-dependent manner (<xref ref-type="bibr" rid="cit0004">4</xref>). Clinically, it has been suggested that reduced concentrations of GABA and altered expression of GABA<sub>A</sub> receptors are common abnormalities observed in major depressive disorder (<xref ref-type="bibr" rid="cit0005">5</xref>). However, currently available GABA potentiating drugs are ineffective as antidepressants (<xref ref-type="bibr" rid="cit0005">5</xref>). On the bases of these findings, it was decided to examine if enhancing central GABA by different mechanisms has a direct role in an established model of animal depression, the forced swim test (FST). Vigabatrin acts as an irreversible inhibitor for the enzyme GABA-Transaminase (GABA-T) responsible for GABA metabolism, this would lead to an increase in brain GABA levels (<xref ref-type="bibr" rid="cit0006">6</xref>). Diazepam (<xref ref-type="bibr" rid="cit0007">7</xref>) and alprazolam (<xref ref-type="bibr" rid="cit0008">8</xref>) are positive allosteric modulator of &#x03B1;1-, &#x03B1;2-, &#x03B1;3- and &#x03B1;5-containing GABA<sub>A</sub> receptor subunits, potentiating GABA mediated chloride conductance, enhancing GABA mediated inhibitory synaptic events. Zolpidem is a selective agonist for the &#x03B1;1- subunit of GABA<sub>A</sub> receptors (<xref ref-type="bibr" rid="cit0009">9</xref>). Imipramine which acts by inhibiting the neuronal re-uptake of noradrenaline and serotonin, is included as a standard antidepressant drug (<xref ref-type="bibr" rid="cit0002">2</xref>). The effect of different doses of these drugs on the duration of immobility in the FST using albino mice are reported in this article.</p>
+</sec>
+<sec id="s0002">
+<title>Materials and Methods</title>
+<sec id="s0002-0001">
+<title>Animals</title>
+<p>Adult male albino mice weighing 25-40 grams at the time of testing were used. The animals were obtained from the animal house of the Faculty of Pharmacy, Tripoli University one week before the experiment. They were housed in cages of six each and allowed free access to standard rodent food pellet and water. The animals were kept at constant room temperature (20-25 <sup>o</sup> C), and 12 hours dark/light cycle. All experiments were conducted between 10 am and 12:00 noon. Each experimental group consists of 6 animals per dose and each animal was used only once. The experimental protocol was approved by the ethical committee of the Faculty of Pharmacy, Tripoli University.</p>
+</sec>
+<sec id="s0002-0002">
+<title>Drugs</title>
+<p>Imipramine ampoules (from Polfa, Poland) was diluted with normal saline. Vigabatrin oral powder (Aventis, France) was prepared in normal saline. Diazepam (from Roch, Switzerland), alprazolam (from Sigma &#x2013; Aldrich) and zolpidem (from Sigma &#x2013; Aldrich) were suspended in 1&#x0025; Tween 80 in saline solution.</p>
+</sec>
+<sec id="s0002-0003">
+<title>Treatments</title>
+<p>The animals were divided into several groups of 6 animals each. Each mouse received an intraperitoneal injection of either imipramine (10, 20, or 30 mg/kg), diazepam (0.5, 1 or 2 mg/kg), vigabatrin (100,200, or 300 mg/kg), zolpidem (2.5, 5, or 10 mg/kg), or alprazolam (1, 2.5 or 5 mg/kg) in a volume of 5 ml/kg sixty minutes prior to the FST. Control group was giving the corresponding vehicle.</p>
+</sec>
+<sec id="s0002-0004">
+<title>Forced swim test</title>
+<p>The FST procedure was essentially similar to that described by Porsolt et al. (1977) (<xref ref-type="bibr" rid="cit0010">10</xref>). The test was modified by the use of a plexiglass cylinder of larger diameter (height 40 cm; diameter 20 cm) as this was reported to increase the predictive validity of the mouse FST (<xref ref-type="bibr" rid="cit0011">11</xref>). The depth of the water in the cylinder was kept at 15 cm above the bottom of the cylinder so that the animal must swim or float without its hind limbs or tail touching the bottom.</p>
+<p>Each mouse placed inside the cylinder containing water maintained at 22&#x2013;25 &#x00BA;C and the duration of immobility was measured for 5 minutes. The water was replaced between each test. The mouse was judged to be immobile whenever it remained floating passively in water making only those movements necessary to keep its head just above the water surface (<xref ref-type="bibr" rid="cit0011">11</xref>). The duration of immobility was measured manually using stop watch.</p>
+</sec>
+<sec id="s0002-0005">
+<title>Data presentation and statistical analysis</title>
+<p>The mean duration of immobility in seconds &#x00B1; standard error were calculated for each group. The percentage changes from the correspondent control (vehicle treated) group were also calculated. Data generated from the above studies were statistically analyzed with Excel software. Unpaired Student&#x2019;s t-test (two samples assuming equal variances) was used to determine the difference between the treated group and the control group that received the vehicle. A <italic>P</italic> value of &#x003C;0.05 was considered statistically significant.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p><xref ref-type="fig" rid="f0001">Figure 1</xref> shows the effect of the selected drugs on the duration of immobility in FST. Imipramine produced a significant dose-dependent reduction in the duration of immobility with a maximum reduction of 56.3&#x0025; from the control group. Ascending doses of diazepam, vigabatrin and zolpidem produced a significant increase in the duration of immobility with a maximum increase of 128&#x0025;, 128.5&#x0025; and 119.3&#x0025; respectively from the corresponding control groups. On the other hand, alprazolam produced a dual effect on the duration of immobility, where the low doses produced a statistically significant increase in the duration of immobility with a maximum of 120&#x0025; from the control group, while the highest dose produced a statistically significant reduction in the duration of immobility (74.9&#x0025; from the control group).</p>
+<fig id="f0001">
+<label>Figure 1:</label>
+<caption><title>Effects of drug treatments on the percentage change in the immobility time in FST. Columns represent Mean &#x00B1; S.E. Drugs were administered 1 hour before the test session and the duration of immobility was measured for 5 minutes. *P&#x003C;0.001 as compared to control group using unpaired Student&#x2019;s t-test (two samples assuming equal variances). (n&#x003D;6)</title></caption>
+<graphic xlink:href="23480-108928-3-RV_F0001.jpg"/>
+</fig>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>The current study uses a will established model of animal depression in order to examine if the selected drugs that act through the GABA system have any antidepressant like activity. Consistent with many previous findings, imipramine produced a significant dose depended antidepressant like effect in the mouse FST. The antidepressant action of imipramine is thought to be due to reuptake inhibition of the monoamines serotonin and noradrenaline (<xref ref-type="bibr" rid="cit0002">2</xref>). Imipramine has also been suggested to produce its antidepressant action through the interference with the GABAergic system, where the antidepressant effect of imipramine was enhanced by picrotoxin (GABA<sub>A</sub> receptor antagonist), suggesting a possible role for GABA in the antidepressant effect of imipramine (<xref ref-type="bibr" rid="cit0012">12</xref>).</p>
+<p>Except for the high dose of alprazolam, it was found that all the selected drugs that enhance central GABA activity produced a significant increase in the duration of immobility in FST (i.e. depressant like action). These results are in a good agreement with those reported by Nagatani et al. (<xref ref-type="bibr" rid="cit0004">4</xref>), but opposite to the proposal suggested by Luscher et al. (<xref ref-type="bibr" rid="cit0005">5</xref>). The obtained results can be explained on the bases of the complexity of GABA<sub>A</sub> receptors and its relationship to the monoamines.</p>
+<p>GABA<sub>A</sub> receptors are composed from 6 subunits mainly &#x03B1;<sub>1</sub>-&#x03B1;<sub>6</sub> (<xref ref-type="bibr" rid="cit0013">13</xref>). Each of these subunits were suggested to be related to certain function and therapeutic application. It was reported that modulators of &#x03B1;<sub>2</sub>/&#x03B1;<sub>3</sub> GABA<sub>A</sub> receptors subunits, such as TPA023, had shown clinical proof as novel anxiolytics and antidepressants (<xref ref-type="bibr" rid="cit0014">14</xref>). &#x03B1;<sub>5</sub>-subunit of the GABA<sub>A</sub> receptors has been suggested to represent the &#x0022;cognition&#x0022; subtype based upon the preferential localization of these receptors within the hippocampus and the well-established role of the hippocampus in learning and memory (<xref ref-type="bibr" rid="cit0015">15</xref>). The function of &#x03B1;<sub>2</sub>-containing GABA<sub>A</sub> receptors were also suggested to be involved in antidepressant-like properties (<xref ref-type="bibr" rid="cit0016">16</xref>). From these reported actions of the GABA subunits it is logic to speculate therefore that the depressant like activity of the drugs used in the present study might have resulted from the stimulation of the &#x03B1;<sub>1</sub> subunit of the GABA<sub>A</sub> receptors either selectively (like zolpedim) or non-selectively (like diazepam). This would explain the depressant like action of all the GABAmimetics used in this study.</p>
+<p>The dual action induced by alprazolam is more intricate to explain. However, at the small doses, alprazolam might have acted as a full agonist at all subunits of the GABA<sub>A</sub> receptors especially the &#x03B1;<sub>1</sub>-subunit enhancing GABA mediated inhibitory effect, thus prolonging the duration of immobility in the FST. On the other hand, the high dose of alprazolam might have acted as an agonist on the &#x03B1;<sub>2</sub> adrenergic auto-receptors resulting in an enhancement of 5-HT release, producing an antidepressant effect in the FST. This suggestion is supported by the finding that alprazolam&#x0027;s hippocampal 5-HT/NA interaction is similar to clonidine&#x0027;s 5-HT/NA action at &#x03B1;<sub>2</sub> adrenergic auto-receptors, resulting in enhanced 5-HT release in hippocampus, an action which was not produced by diazepam (<xref ref-type="bibr" rid="cit0017">17</xref>).</p>
+<p>Another point of view is the relationship between GABA and the monoamine system. There is a general agreement that central monoamines are involved in the etiology of depression (<xref ref-type="bibr" rid="cit0002">2</xref>). Many previous animal studies reported a complex interaction between GABAergic and monoaminergic transmissions specially within the raphe nuclei which receives in particular GABAergic input (<xref ref-type="bibr" rid="cit0018">18</xref>). As expected, the GABAergic input onto 5-HT neurons reduced the firing of these neurons (<xref ref-type="bibr" rid="cit0018">18</xref>). Moreover, the application of GABA agonists, such as muscimol, in dorsal and medial raphe nuclei inhibited 5-HT neuronal release (<xref ref-type="bibr" rid="cit0019">19</xref>). Accordingly, it is possible to speculate that high basal GABA activity might have led to reduced level of serotonergic transmissions in certain brain areas, which would result in a depressive like activity, measured as an increase in the time of immobility in the experiments reported in this research work.</p>
+<p>It can be concluded therefore that increasing central GABAergic activity by different mechanisms will result in a depressant like activity most likely through the &#x03B1;<sub>1</sub> subunit of GABA<sub>A</sub>receptors.</p>
+</sec>
+<sec id="s0005">
+<title>Limitation of this Study</title>
+<p>This study would have provided more information if selective antagonist at the &#x03B1;<sub>1</sub> subunit of the GABA<sub>A</sub> receptors was included.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1)</label><mixed-citation publication-type="web"><collab>Media centre, Depression, Fact sheet N&#x00B0;369, October 2012</collab>. <comment>Available from</comment>:<ext-link ext-link-type="uri" xlink:href="http://www.who.int/mediacentre/factsheets/fs369/en/index.html">http://www.who.int/mediacentre/factsheets/fs369/en/index.html</ext-link>. <comment>Accessed on 17th November</comment> <year>2013</year>.</mixed-citation></ref>
+<ref id="cit0002"><label>2)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Elhwuegi</surname> <given-names>AS.</given-names></string-name></person-group> <article-title>Central Monoamines and their role in major depression</article-title>. <source>Prog Neuropsychopharmacol Biol Psychiatry</source>. <year>2004</year>;<volume>28</volume>:<fpage>435</fpage>-<lpage>54</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Aley</surname> <given-names>KO</given-names></string-name>, <string-name><surname>Kulkarni</surname> <given-names>SK.</given-names></string-name></person-group> <article-title>GABA-mediated modification of despair behavior in mice</article-title>. <source>Naunyn Schmiedebergs Arch Pharmacol</source>. <year>1989</year>;<volume>339</volume>:<fpage>306</fpage>-<lpage>11</lpage></mixed-citation></ref>
+<ref id="cit0004"><label>4)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nagatani</surname> <given-names>T</given-names></string-name>, <string-name><surname>Yamamoto</surname> <given-names>T</given-names></string-name>, <string-name><surname>Sugihara</surname> <given-names>T</given-names></string-name>, <string-name><surname>Ueki</surname> <given-names>S.</given-names></string-name></person-group> <article-title>The effect of agonists at the GABA-benzodiazepine receptor complex on the duration of immobility of mice in the forced swimming test</article-title>. <source>Eur J Pharmacol</source>. <year>1987</year>;<volume>142</volume>(<issue>1</issue>):<fpage>17</fpage>-<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Luscher</surname> <given-names>B</given-names></string-name>, <string-name><surname>Shen</surname> <given-names>Q</given-names></string-name>, <string-name><surname>Sahir</surname> <given-names>N.</given-names></string-name></person-group> <article-title>The GABAergic Deficit Hypothesis of Major Depressive Disorder</article-title>. <source>Mol Psychiatry</source>. <year>2011</year>;<volume>16</volume>(<issue>4</issue>):<fpage>383</fpage>-<lpage>06</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ben-Menachem</surname> <given-names>E.</given-names></string-name></person-group> <article-title>Mechanism of action of vigabatrin: correcting misperceptions</article-title>. <source>Acta Neurol Scand Suppl</source>. <year>2011</year>;<volume>192</volume>:<fpage>5</fpage>-<lpage>15</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Costa</surname> <given-names>E.</given-names></string-name></person-group> <article-title>From GABAA receptor diversity emerges a unified vision of GABAergic inhibition</article-title>. <source>Annu Rev Pharmacol Toxicol</source>. <year>1998</year>;<volume>38</volume>:<fpage>321</fpage>-<lpage>50</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wamsley</surname> <given-names>JK</given-names></string-name>, <string-name><surname>Longlet</surname> <given-names>LL</given-names></string-name>, <string-name><surname>Hunt</surname> <given-names>ME</given-names></string-name>, <string-name><surname>Mahan</surname> <given-names>DR</given-names></string-name>, <string-name><surname>Alburges</surname> <given-names>ME.</given-names></string-name></person-group> <article-title>Characterization of the binding and comparison of the distribution of benzodiazepine receptors labeled with [3H]diazepam and [3H]alprazolam</article-title>. <source>Neuropsychopharmacology</source>. <year>1993</year>;<volume>8</volume>:<fpage>305</fpage>-<lpage>14</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Crestani</surname> <given-names>F</given-names></string-name>, <string-name><surname>Martin</surname> <given-names>JR</given-names></string-name>, <string-name><surname>M&#x00F6;hler</surname> <given-names>H</given-names></string-name>, <string-name><surname>Rudolph</surname> <given-names>U.</given-names></string-name></person-group> <article-title>Mechanism of action of the hypnotic zolpidem in vivo</article-title>. <source>Br J Pharmacol</source>. <year>2000</year>;<volume>131</volume>:<fpage>1251</fpage>&#x2013;<lpage>54</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Porsolt</surname> <given-names>RD</given-names></string-name>, <string-name><surname>Le Pichon</surname> <given-names>M</given-names></string-name>, <string-name><surname>Jalfre</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Depression: a new animal model sensitive to antidepressant treatments</article-title>. <source>Nature</source>. <year>1977</year>;<volume>266</volume>(<issue>5604</issue>):<fpage>730</fpage>-<lpage>32</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bale</surname> <given-names>TL</given-names></string-name>, <string-name><surname>Vale</surname> <given-names>WW.</given-names></string-name></person-group> <article-title>Increased depression-like behaviors in corticotropin-releasing factor receptor-2-deficient mice: sexually dichotomous response</article-title>. <source>J Neurosci</source>. <year>2003</year>;<volume>23</volume>: <fpage>5295</fpage>-<lpage>301</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fern&#x00E1;ndez-Teruel</surname> <given-names>A</given-names></string-name>, <string-name><surname>Escorihuela</surname> <given-names>RM</given-names></string-name>, <string-name><surname>Boix</surname> <given-names>F</given-names></string-name>, <string-name><surname>Tobe&#x00F1;a</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Picrotoxin changes the effects of imipramine and desipramine in rats in the forced swimming test</article-title>. <source>Eur J Pharmacol</source>. <year>1990</year>;<volume>181</volume>:<fpage>35</fpage>-<lpage>41</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rudolph</surname> <given-names>U</given-names></string-name>, <string-name><surname>M&#x00F6;hler</surname> <given-names>H.</given-names></string-name></person-group> <article-title>Review GABA-based therapeutic approaches: GABAA receptor subtype functions</article-title>. <source>Curr Opin Pharmacol</source>. <year>2006</year>;<volume>6</volume>:<fpage>18</fpage>-<lpage>23</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>M&#x00F6;hler</surname> <given-names>H.</given-names></string-name></person-group> <article-title>The GABA system in anxiety and depression and its therapeutic potential</article-title>. <source>Neuropharmacology</source>. <year>2012</year>;<volume>62</volume>:<fpage>42</fpage>-<lpage>53</lpage></mixed-citation></ref>
+<ref id="cit0015"><label>15)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Atack</surname> <given-names>JR.</given-names></string-name></person-group> <article-title>GABAA receptor subtype-selective modulators. II. &#x03B1;5-selective inverse agonists for cognition enhancement</article-title>. <source>Curr Top Med Chem</source>. <year>2011</year>;<volume>11</volume>:<fpage>1203</fpage>-<lpage>14</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Engin</surname> <given-names>E</given-names></string-name>, <string-name><surname>Liu</surname> <given-names>J</given-names></string-name>, <string-name><surname>Rudolph</surname> <given-names>U.</given-names></string-name></person-group> <article-title>&#x03B1;2-containing GABA(A) receptors: a target for the development of novel treatment strategies for CNS disorders</article-title>. <source>Pharmacol Ther</source>. <year>2012</year>;<volume>136</volume>(<issue>2</issue>):<fpage>142</fpage>-<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Broderick</surname> <given-names>PA.</given-names></string-name></person-group> <article-title>Alprazolam, diazepam, yohimbine, clonidine: in vivo CA1 hippocampal norepinephrine and serotonin release profiles under chloral hydrate anesthesia</article-title>. <source>Prog Neuropsychopharmacol Biol Psychiatry</source>. <year>1997</year>;<volume>21</volume>:<fpage>1117</fpage>-<lpage>40</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Maejima</surname> <given-names>T</given-names></string-name>, <string-name><surname>Masseck</surname> <given-names>OA</given-names></string-name>, <string-name><surname>Mark</surname> <given-names>MD</given-names></string-name>, <string-name><surname>Herlitze</surname> <given-names>S.</given-names></string-name></person-group> <article-title>Modulation of firing and synaptic transmission of serotonergic neurons by intrinsic G protein-coupled receptors and ion channels</article-title>. <source>Front Integr Neurosci</source>. <year>2013</year>;<volume>7</volume>:<fpage>40</fpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19)</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tao</surname> <given-names>R</given-names></string-name>, <string-name><surname>Ma</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Auerbach</surname> <given-names>SB.</given-names></string-name></person-group> <article-title>Differential regulation of 5-hydroxytryptamine release by GABAA and GABAB receptors in midbrain raphe nuclei and forebrain of rats</article-title>. <source>Br J Pharmacol</source>. <year>1996</year>;<volume>119</volume>:<fpage>1375</fpage>-<lpage>84</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

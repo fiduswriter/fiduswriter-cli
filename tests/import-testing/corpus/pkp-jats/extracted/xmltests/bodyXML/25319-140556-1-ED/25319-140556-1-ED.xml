@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">25319-140556-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Title</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract:</title>
+<sec id="s0001">
+<title>Background:</title>
+<p>Myotonic dystrophy (DM) is an inherited progressive muscle disorder caused by defects in muscle proteins. As the incidence of this condition is low, not many are familiar with the multi-system involvement. At times, cardiac disease may even be the predominant manifestation in the form of arrhythmias, conduction defects, and cardiomyopathies. The progression of the disease can lead to sudden, unpredictable death. Thus it is important to identify this subgroup and treat accordingly.</p>
+</sec>
+<sec id="s0002">
+<title>Objective:</title>
+<p>To identify patients with DM and assess their risk for sudden cardiac death.</p>
+</sec>
+<sec id="s0003">
+<title>Methods:</title>
+<p>Nine patients previously diagnosed with muscular dystrophy were evaluated by cardiologists for various reasons from a general follow-up to cardiac arrest. All of them had Electrocardiograms (EKG), 2-D Echocardiograms and seven of them had further electrophysiological (EP) studies.</p>
+</sec>
+<sec id="s0004">
+<title>Results:</title>
+<p>Of the nine patients with DM, eight of them had EKG evidence of conduction abnormalities ranging from first degree heart block to complete heart block. Seven of them had EP studies, of which five had inducible ventricular tachycardia requiring immediate cardioversion and ICD implant. Two of them underwent permanent pacemaker placement due to complete heart block and infra-Hissian block. The remaining two patients elected for a conservative approach with yearly EKG monitoring.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion:</title>
+<p>Since one-third of the cardiac deaths in patients with DM are sudden, there is a strong need to identify these patients and intervene in those at high-risk. Prophylactic pacemaker placement is recommended even in those with minimal conduction system abnormality. However, the common practice is to identify patients at high risk of conduction abnormalities by electrophysiology studies and then provide them with prophylactic invasive strategies.</p>
+</sec>
+<sec id="s0006">
+<title>Conflict of Interest</title>
+<p>The authors have no conflict of interest to report.</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>Myotonic dystrophy</kwd>
+<kwd>Electrophysiology Study</kwd>
+<kwd>Heart Block</kwd>
+<kwd>Arrhythmia</kwd>
+<kwd>Sudden Death</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="12"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0007">
+<title>Introduction</title>
+<p>Myotonic Dystrophy (DM) is a group of inherited neuromuscular disorders with an autosomal dominant pattern of distribution. Even though the overall incidence is low, it remains the most frequently inherited neuromuscular disease of adult life<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup>. There are two distinct clinical forms, with type 1 (DM1) being more common with a prevalence rate of 1 in 20,000 <sup><xref ref-type="bibr" rid="cit0002">2</xref></sup>. Type 2 (DM2) has an adult onset with a more favorable clinical course.</p>
+<p>DM1 results from an expansion of a repetitive trinucleotide segment in the 3&#x2032;untranslated region of the myotonic dystrophy protein kinase (DMPK) gene. Based on the age at onset and symptoms, four clinical categories can be distinguished: congenital, childhood, classical (adult-onset), and mild (late-onset)<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup>.</p>
+<p>In general, DM is a multisystem disorder and typically presents as myotonia, muscle weakness, cataract and cardiac conduction abnormalities<sup><xref ref-type="bibr" rid="cit0004">4</xref></sup>. Cardiac manifestations are among the most common systemic features of myotonic dystrophy and range from simple first-degree atrioventricular blocks to malignant ventricular arrhythmia. The conduction abnormalities are seen in 65&#x0025; of patients<sup><xref ref-type="bibr" rid="cit0005">5</xref></sup> and typically progress with gradual manifestation over many years; however, the clinical course in an individual patient cannot be predicted.</p>
+<p>About 20 &#x2013; 30&#x0025; of DM1 patients die due to cardiac causes <sup><xref ref-type="bibr" rid="cit0006">6</xref>,<xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0008">8</xref></sup> of which one-third are from a sudden cardiac death. Until recently, sudden death was thought to be primarily the result of conduction blocks. However, recent studies have shown that ventricular tachyarrhythmias are possibly a more frequent cause of death than previously thought<sup><xref ref-type="bibr" rid="cit0005">5</xref></sup>. Therefore early electrical physiological (EP) studies are recommended to identify this sub-group and a prophylactic cardiac device (permanent pacemaker and ICD) placement is recommended for those at risk of severe bradycardia or malignant ventricular tachyarrhythmia.</p>
+<p>In this case series, we present 9 cases of myotonic dystrophy in a small, community-based teaching hospital that presented with various cardiac manifestations and received appropriate interventions, to prevent death from sudden cardiac arrest.</p>
+</sec>
+<sec id="s0008">
+<title>Case Reports</title>
+<sec id="s0008-0001">
+<title>Case 1:</title>
+<p>An 82-year-old Caucasian woman with a past medical history of hypertension and myotonic dystrophy presented with episodes of recurrent lightheadedness, dizziness and near syncope. The 12 lead EKG showed a rate of 69 beats per minute (bpm), first-degree atrioventricular (AV) block with a PR interval of 244 milliseconds (ms) and a left axis deviation. There was an intraventricular conduction defect (IVCD) with a left bundle branch (LBBB) like morphology and QRS duration of 163 milliseconds (ms). The corrected QT (QTc) interval was 432ms. A 2-D echocardiogram showed a non-dilated left ventricle with mild, concentric hypertrophy (LVH), and paradoxical septal wall motion abnormalities with an estimated left ventricular ejection fraction (LVEF) of 60&#x0025;. Pharmacologic SPECT nuclear images with LEXI SCAN revealed no significant evidence for myocardial ischemia or transmural myocardial infarction.</p>
+<p>In view of these findings and the absence of an alternative diagnosis for her dizziness, she was considered at high risk for progression of cardiac conduction system abnormalities given her history of DM. She was referred for a diagnostic electrophysiological study, which revealed a normal sinus node function, but a severely prolonged HV interval (104ms). There was no evidence of a dual AV node physiology or an accessory pathway, but VA conduction was present. Sustained, fast, polymorphic ventricular tachycardia was easily induced, signifying that in addition to being at high risk for complete heart block and asystole, she was at significant risk for sudden cardiac death due to sustained malignant ventricular tachycardia. She, therefore, underwent a dual chamber ICD system placement.</p>
+</sec>
+<sec id="s0008-0002">
+<title>Case 2:</title>
+<p>A 57-year-old Caucasian woman with a history of hereditary hair loss and dystonia presented to the hospital with increased generalized weakness and progressive difficulty ambulating for the last two years. The patient was clinically diagnosed with myotonic dystrophy which was confirmed with an EMG and nerve conduction studies. A 12-lead EKG revealed a sinus rhythm, first-degree AV block with PR interval of 309ms, left axis deviation, and an IVCD of left bundle branch block-like morphology with a QRS duration of 170ms. Echocardiogram demonstrated a non-dilated left ventricle with mild hypertrophy and paradoxical septal wall motion abnormalities and an estimated LVEF of 65&#x0025;. A pharmacologic SPECT nuclear stress test showed no significant fixed or reversible perfusion defect suggestive of myocardial ischemia or myocardial infarction. Due to the patient&#x2019;s diagnosis of myotonic dystrophy and her presenting symptoms, a diagnostic electrophysiology study was performed. She had a severely prolonged HV interval (94 ms) as well as both sinus and AV nodal dysfunction. Further, there was evidence for infra-Hissian block. There was no evidence of a dual AV node physiology or an accessory pathway and no VA conduction. Although a few runs of non-sustained ventricular tachycardia were seen during ventricular programmed stimulation, no sustained ventricular tachycardia could be induced, suggesting a need for a dual chamber permanent pacemaker for prevention of sinus arrest and complete heart block.</p>
+</sec>
+<sec id="s0008-0003">
+<title>Case 3:</title>
+<p>A 42-year-old man with a history DM presented with complaints of dyspnea and fatigue as well as palpitations. A 12-lead EKG showed a rhythm of sinus origin at a rate of 100 bpm. The PR interval was 178 ms and QRS duration was 99 ms. There was a non-specific IVCD with a rSr&#x2019; pattern in lead V1. The 24-hour EKG monitoring showed sinus rhythm with an average heart rate of 88 bpm and occasional, premature atrial and ventricular beats. An echocardiogram demonstrated a non-dilated left ventricle with mild, concentric hypertrophy and an estimated LVEF of 50&#x0025;. A pharmacologic stress test showed no significant evidence of myocardial ischemia or myocardial infarction and a well-preserved left ventricular systolic function with a calculated ejection fraction of 70&#x0025;. An electrophysiology study showed prolonged HV interval (72 ms) with normal sinus and AV node function at baseline. There was no evidence of a dual AV node physiology or accessory pathway, but VA conduction was present. After administration of procainamide, her HV interval prolonged to 99 ms, suggesting severe conduction system abnormalities at the His bundle systems level. Sustained polymorphic ventricular tachycardia was easily induced during a ventricular programmed stimulation, requiring immediate cardioversion, and suggesting a need for a dual chamber ICD system for the prevention of sudden cardiac death due to complete heart block and/or malignant ventricular tachyarrhythmia.</p>
+</sec>
+<sec id="s0008-0004">
+<title>Case 4:</title>
+<p>A 35-year-old woman with a family history of coronary artery disease, arrhythmia and heart block presented with recurrent episodes of lightheadedness, dizziness and near-syncope. She had a history of type I myotonic dystrophy and an abnormal EKG. She, therefore, was referred for a cardiac electrophysiological study. A 12-lead EKG showed a rhythm of sinus origin, first-degree AV block with a PR interval of 238 ms and QRS duration of 105 ms. There was a non-specific IVCD. During cardiac EKG monitoring, there were frequent atrial and ventricular arrhythmias. An echocardiogram demonstrated a non-dilated left ventricle with evidence of mild, left ventricular hypertrophy. Her left ventricular systolic function was well preserved with an estimated LVEF of 55-60&#x0025;. A pharmacologic nuclear stress test revealed no evidence of myocardial ischemia or infarction. An electrophysiology study showed normal sinus node function coupled with a severely prolonged HV interval (101 ms). Although there was dual nodal physiology documented, no accessory pathway was identified. Sustained, monomorphic ventricular tachycardia was easily induced during ventricular-programmed stimulations, suggesting potential benefit from a dual chamber ICD system for the prevention of sudden cardiac death due to a high-grade heart block and/or malignant sustained ventricular tachyarrhythmia.</p>
+</sec>
+<sec id="s0008-0005">
+<title>Case 5:</title>
+<p>A 47-year-old man with a history of severe peripheral arterial disease, cerebrovascular disease, mild coronary artery disease and myotonic dystrophy was referred for a cardiac evaluation prior to vascular surgery for ischemic arterial leg ulcers. He also has multiple family members with myotonic dystrophy and bradycardia requiring permanent pacemakers. His 12-lead EKG showed sinus rhythm with first-degree AV block and a PR interval of 208 ms. There is an IVCD with a rSr&#x2019; pattern in V1-V2 leads and a QRS duration of 90 ms. An echocardiogram showed a non-dilated left ventricle with well-preserved systolic function and an estimated left ventricle ejection fraction of 55-60&#x0025;. Since the patient had a history of myotonic dystrophy and an abnormal electrocardiogram, he was advised to have an electrophysiology evaluation. Currently, he has not completed his electrophysiology study.</p>
+</sec>
+<sec id="s0008-0006">
+<title>Case 6:</title>
+<p>A 63-year-old woman with a history of hypertension, diabetes mellitus and myotonic dystrophy presented with shortness of breath, chest pain and severe bradycardia. She had a brother with DM, who died suddenly at the age of 50. Her presenting 12-lead EKG revealed a rhythm of sinus origin with complete heart block and a ventricular escape rate of 40 bpm. There was an IVCD of LBBB like morphology and QRS duration of 108 ms. An echocardiogram showed a non-dilated left ventricle with normal systolic function and an estimated LVEF of 55-60&#x0025;. She declined an electrophysiology study and received a permanent pacemaker due to a symptomatic complete heart block and severe bradycardia.</p>
+</sec>
+<sec id="s0008-0007">
+<title>Case 7:</title>
+<p>A 52-year-old woman with a history of hypertension, myotonic dystrophy, coronary artery disease with coronary bypass artery and recurrent decompensation of heart failure, presented with multiple episodes of lightheadedness, palpitations, near-syncope and syncope. Her 12-lead EKG documented a rhythm of sinus origin, first degree AV block with a PR interval of 200 ms, IVCD of the right bundle branch block (RBBB) and left posterior hemiblock pattern (bifascicular block) with a QRS duration of 140 ms. Cardiac monitoring revealed an episode of non-sustained ventricular tachycardia associated with near-syncope. An echocardiogram demonstrated a mildly dilated, but concentric, left ventricular hypertrophy and an estimated LVEF of 35-40&#x0025;. Her electrophysiology study showed normal sinus and AV node functions with a normal HV interval (47 ms), which increased to 61 ms after the procainamide infusion protocol. Sustained monomorphic ventricular tachycardia was easily induced during ventricular programmed stimulations, requiring immediate cardioversion and implantation of an ICD system.</p>
+</sec>
+<sec id="s0008-0008">
+<title>Case 8:</title>
+<p>A 57-year-old woman with history of coronary artery disease and myotonic dystrophy presented with chest pain from an acute anterior wall myocardial infarction, which was complicated with cardiac arrest and asystole. She required temporary cardiac pacing and EKG showed sinus rhythm with PR interval of 180 ms, QRS duration of 146 ms, RBBB and LAFB along with 3mm ST segment elevation in the anterior leads. An emergent coronary angiography was done which showed total occlusion of the LAD, which was subsequently stented. Given the cardiac arrest and history of myotonic dystrophy, a diagnostic electrophysiologic study was done which showed an abnormal sinus node and AV node function with proloned HV interval of greater than 120 after procainamide infusion. In view of easily inducible sustained monomorphic ventricular tachycardias, cardioversion with an ICD system implantation was done.</p>
+</sec>
+<sec id="s0008-0009">
+<title>Case 9:</title>
+<p>A 52-year-old woman with a history of myotonic dystrophy presented with recurrent falls and dysphagia and worsening symptoms of myotonic dystrophy. She also had multiple family members with myotonic dystrophy and a sister requiring a defibrillator. EKG showed normal sinus rhythm with PR interval of 120 ms with no evidence for conduction abnormalities. Echocardiogram showed non-dilated left ventricle with ejection fraction of 55&#x0025; and she elected for yearly monitoring with 12-lead EKG.</p>
+</sec>
+</sec>
+<sec id="s0009">
+<title>Discussion</title>
+<p>Cardiac involvement in any of the primary muscular disorders is common, although the exact percentage of involvement varies depending on the literature. It can present in many different forms such as echocardiographic abnormalities, rhythm disturbances, conduction abnormalities, myocardial abnormalities, secondary valve insufficiencies, or even thrombogenic states on occasion<sup><xref ref-type="bibr" rid="cit0009">9</xref></sup>. In some circumstances, these cardiac abnormalities are potentially life threatening. Thus cardiac evaluation is an important aspect of the clinical management of these patients.</p>
+<p>In particular, cardiac conduction defects of varying degrees of severity are common in patients with myotonic dystrophy. In one series, 90&#x0025; of individuals had conduction defects<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup>, which can be a significant cause for early mortality in individuals with DM1, and sometimes can be associated with sudden death. It therefore becomes very important for early detection and appropriate treatment in these high risk individuals. Since progression of conduction system abnormalities is not always predictable, and there is a high possibility of ventricular arrhythmia, diagnostic electrophysiology studies are paramount in identifying such high risk individuals<sup><xref ref-type="bibr" rid="cit0004">4</xref></sup>.</p>
+<p>In this case series, we have presented nine patients with DM having an underlying cardiac manifestation. The clinical presentation ranged from mere weakness to full-blown features of myotonic dystrophy. The diagnosis was made on clinical grounds and confirmed with genetic testing in most cases prior to our interaction. The most common initial EKG abnormalities in our patients were first-degree atrioventricular block and non-specific intraventricular conduction defects. Generally, His-Purkinje conduction abnormality is the most frequent electrophysiological abnormality<sup><xref ref-type="bibr" rid="cit0010">10</xref></sup> but patients can also present with symptomatic conduction system abnormalities, which has been demonstrated in table 1.</p>
+<p>Severe conduction system abnormalities are defined as: any rhythm other than sinus, a PR interval more than 240 ms, a QRS duration over 120 ms or a second- or third-degree atrioventricular block; and all are independent risk factors of sudden death<sup><xref ref-type="bibr" rid="cit0008">8</xref></sup>. Therefore, a 12-lead EKG is an appropriate screening test and should be performed annually after the diagnosis of myotonic dystrophy. In our patients, echocardiography studies showed evidence of left ventricular myocardial prominence, which may not necessarily be related to underlying hypertrophic cardiovascular diseases. Pharmacologic nuclear SPECT imaging can exclude significant evidence for structural or epicardial coronary artery diseases.</p>
+<p>Despite the latest consensus guidelines for prophylactic device therapy in myotonic dystrophy patients with minimal conduction abnormalities, prophylactic pacing is rarely done based on the first observation of a conduction defect<sup><xref ref-type="bibr" rid="cit0011">11</xref></sup>. Electrophysiologic studies are instrumental in identifying high risk patients. A recent retrospective study showed that patients who underwent invasive strategies (cardiac pacing/ICD) had lower mortality with significantly higher survival rate in a nine year follow up<sup><xref ref-type="bibr" rid="cit0012">12</xref></sup>, however, no prospective, randomized, clinical study to date has demonstrated long term benefit<sup><xref ref-type="bibr" rid="cit0010">10</xref></sup>. In our study, six patients had HV intervals greater than 72 ms and five had inducible, sustained ventricular tachycardia requiring immediate cardioversion and received an ICD. Five of them required a dual chamber ICD system despite an abnormal QRS duration (IVCD) and infra-Hissian block which usually requires permanent pacemaker only. We can attribute this to the sustained inducible ventricular arrhythmia which puts patients at high risk of sudden cardiac death. Two of them required permanent pacemaker placement due to complete heart block and infra-Hissian block. These electrophysiological findings are typical in patients with myotonic dystrophy.</p>
+</sec>
+<sec id="s0010">
+<title>Conclusion</title>
+<p>In patient with myotonic dystrophy, approximately one-third of the cardiac-related deaths are due to sudden death and the bulk of these can be prevented by prophylactic cardiac devices. Majority of these high-risk patients can be identified if the physician is aware and monitors them with yearly EKGs, looking for any changes. Appropriate intervention with prophylactic invasive strategies may help avoid catastrophic outcomes. Identifying such patients may be difficult unless there is increased awareness among our primary care physicians, hospitalists and neurologists who interact more often with these patients.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pelargonio</surname> <given-names>G</given-names></string-name>, <string-name><surname>Dello Russo</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sanna</surname> <given-names>T</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Myotonic dystrophy and the heart</article-title>. <source><italic>Heart</italic></source>. <year>2002</year>; <volume>88</volume>:<fpage>665</fpage>&#x2013;<lpage>670</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Bird</surname> <given-names>TD</given-names></string-name></person-group>. <chapter-title>GeneReviews Myotonic Dystrophy Type 1</chapter-title>. <publisher-loc>Seattle (WA)</publisher-loc>: <publisher-name>University of Washington, Seattle</publisher-name>; <year>1999</year> <month>Sep</month> <day>17</day>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Harley</surname> <given-names>HG</given-names></string-name>, <string-name><surname>Rundle</surname> <given-names>SA</given-names></string-name>, <string-name><surname>MacMillan</surname> <given-names>JC</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Size of the unstable CTG repeat sequence in relation to phenotype and parental transmission in myotonic dystrophy</article-title>. <source><italic>Am J Hum Genet</italic></source>. <year>1993</year>; <volume>52</volume>:<fpage>1164</fpage>&#x2013;<lpage>74</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ashizawa</surname> <given-names>T</given-names></string-name>, <string-name><surname>Epstein</surname> <given-names>HF</given-names></string-name></person-group>. <article-title>Ethnic distribution of myotonic dystrophy gene</article-title>. <source><italic>Lancet</italic></source>. <year>1991</year>; <volume>338</volume> (<issue>8767</issue>): <fpage>642</fpage>-<lpage>643</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hermans</surname> <given-names>MC</given-names></string-name>, <string-name><surname>Pinto</surname> <given-names>YM</given-names></string-name>, <string-name><surname>Merkies</surname> <given-names>IS</given-names></string-name>, <string-name><surname>De Due-Smulders</surname> <given-names>CE</given-names></string-name>, <string-name><surname>Crijns</surname> <given-names>HJ</given-names></string-name>, <string-name><surname>Faber</surname> <given-names>CG</given-names></string-name></person-group>. <article-title>Hereditary muscular dystrophies and the heart</article-title>. <source><italic>Neuromuscul Disord</italic></source>. <year>2010</year> <comment>Aug</comment>; <volume>20</volume>(<issue>8</issue>):<fpage>479</fpage>-<lpage>92</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Matheu</surname> <given-names>J</given-names></string-name>, <string-name><surname>Allard</surname> <given-names>P</given-names></string-name>, <string-name><surname>Potvin</surname> <given-names>L</given-names></string-name> <etal>et al</etal></person-group>. <article-title>A 10-year study of mortality in a cohort of patients with myotonic dystrophy</article-title>. <source><italic>Neurology</italic></source>. <year>1999</year>;<volume>52</volume>:<fpage>1658</fpage>-<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>De Due-smulder</surname> <given-names>CE</given-names></string-name>, <string-name><surname>Howeler</surname> <given-names>CJ</given-names></string-name>, <string-name><surname>Thijs</surname> <given-names>C</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Age and causes of death in adult-onset myotonic dystrophy</article-title>. <source><italic>Brain</italic></source>. <year>1998</year>:<volume>121</volume>:<fpage>1557</fpage>-<lpage>63</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Groh</surname> <given-names>WJ</given-names></string-name>, <string-name><surname>Groh</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Saha</surname> <given-names>C</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Electrocardiographic abnormalities and sudden death in myotonic dystrophy type 1</article-title>. <source><italic>N Engl J Med</italic></source>. <year>2008</year>; <volume>358</volume>:<fpage>2688</fpage>-<lpage>97</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Steger</surname> <given-names>CM</given-names></string-name>, <string-name><surname>H&#x00F6;fer</surname> <given-names>D</given-names></string-name>, <string-name><surname>Antretter</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Cardiac manifestation in muscular dystrophies leading to heart transplantation</article-title>. <source><italic>European Surgery</italic></source>. <year>2013</year>; <volume>45</volume>(<issue>5</issue>):<fpage>245</fpage>-<lpage>250</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lazarus</surname> <given-names>A</given-names></string-name>, <string-name><surname>Varin</surname> <given-names>J</given-names></string-name>, <string-name><surname>Babuty</surname> <given-names>D</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Long-term follow-up of arrhythmias in patients with myotonic dystrophy treated by pacing: a multicenter diagnostic pacemaker study</article-title>. <source><italic>J Am Coll Cardiol</italic></source>. <year>2002</year>;<volume>40</volume>(<issue>9</issue>):<fpage>1645</fpage>-<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zipes</surname> <given-names>DP</given-names></string-name>, <string-name><surname>Camm</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Borggrefe</surname> <given-names>M</given-names></string-name> <etal>et al</etal></person-group>. <article-title>ACC/AHA/ESC 2006 guidelines for management of patients with ventricular arrhythmias and the prevention of sudden cardiac death</article-title>. <source><italic>J Am Coll Cardiol</italic></source>. <year>2006</year>; <volume>48</volume>(<issue>5</issue>):<fpage>247</fpage>-<lpage>346</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wahbi</surname> <given-names>K</given-names></string-name>, <string-name><surname>Meune</surname> <given-names>C</given-names></string-name>, <string-name><surname>Porcher</surname> <given-names>R</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Electrophysiological study with prophylactic pacing and survival in adults with myotonic dystrophy and conduction system disease</article-title>. <source><italic>JAMA</italic></source>. <year>2012</year>; <volume>307</volume>(<issue>12</issue>):<fpage>1292</fpage>-<lpage>1301</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

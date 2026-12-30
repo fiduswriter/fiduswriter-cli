@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5380-11143-2-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Dietary intake of menaquinone-4 may determine hepatic and pancreatic menaquinone-4 in chickens.</article-title>
+<alt-title>Menaquinone-4 in chicken liver and pancreas.</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Askim</surname>
+<given-names initials="M.">Merete</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Haug</surname>
+<given-names initials="A.">Anna</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Gadeholt</surname>
+<given-names initials="G.">Gaut</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<aff id="aff0001">MA: Department of Technology, S&#x00F8;r-Tr&#x00F8;ndelag University College,</aff>
+<aff id="aff0002">AH: Department of Animal and Aquacultural Sciences, Norwegian University of Life Sciences, Aas, Norway.</aff>
+<aff id="aff0003">GG: Clinical pharmacology, Oslo university hospital, Ullev&#x00E5;l, NO-0407 Oslo, Norway.</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Merete Askim, Mail address: AFT, HiST, 7004 Trondheim Norway E-mail: <email>merete.askim@gmail.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Objective:</bold> The aim of this study was to determine the biological effects of natural dietary intake of vitamin K as phylloquinone (K1) and menaquinone-4 (MK4) and a control diet also containing menadione (K3) on levels of K1 and total MK4 (menaquinone-4) and menaquinone-4-2,3-epoxide (MK4O)) in liver and pancreas, and on femur bending resistance in a fast-growing animal model.</p>
+<p><bold>Design</bold>: Chickens were fed four wheat-based diets from day 11 to day 22 after hatching. The diets contained different combinations of fat sources: rapeseed oil, animal rendered fat, soybean oil and hydrogenated soybean oil. Concentration of K1 in the three experimental diets was 120 ng/g whereas MK4 levels were 23, 52 and 63 ng/g respectively. The control diet contained 157 ng K1/g, 75 ng MK4/g and 2250 ng K3/g.</p>
+<p><bold>Results:</bold> Growth rates and femur strength confirmed adequate supply of nutrients and vitamin K in the test groups. There were no significant differences in femur bending resistance among the test groups, but these were higher than the control. K1, MK4 and MK4O were found in liver. In pancreas, mainly MK4O was found with small amounts of MK4, but none had content of K1. In the test groups the hepatic levels of MK4 and MK4O reflected the dietary intake of MK4.</p>
+<p><bold>Conclusion:</bold> The chickens were in good health with good bone resistance without supplements of K3 in the feed, but at least a natural content of 23 ng MK4/g feed. Liver and pancreas appears to use MK4 in different ways.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>Menaquinone-4</kwd>
+<kwd>diet</kwd>
+<kwd>liver</kwd>
+<kwd>pancreas</kwd>
+<kwd>chicken</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="16"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>It has been shown experimentally that oral absorption of phylloquinone (vitamin K<sub>1</sub>; K1) is higher when it is taken as a pharmaceutical preparation than when it is taken as part of a meal in which the vitamin is naturally present (<xref ref-type="bibr" rid="cit0001">1</xref>). Dietary K1 as well as the closely related menaquinone-4 (MK4) are transported with different lipoproteins in the blood (<xref ref-type="bibr" rid="cit0002">2</xref>). Different tissues have different mechanisms of uptake of vitamin-carrying plasma proteins, resulting in differences in the equilibrium concentrations of K1 and MK4 (<xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0004">4</xref>). There is also evidence that MK4 can be synthesized in tissues from menadione (vitamin K<sub>3</sub>; K3), either as such (<xref ref-type="bibr" rid="cit0005">5</xref>), derived from K1 (<xref ref-type="bibr" rid="cit0006">6</xref>-<xref ref-type="bibr" rid="cit0009">9</xref>), or by direct substitution (<xref ref-type="bibr" rid="cit0010">10</xref>). In many of these studies the experimental animals were deprived of vitamin K or given overly high doses of K1.</p>
+<p>Chickens have been bred for high utilization of feed and high rates of growth. During the first three weeks of life a typical chicken will increase its body mass by a factor of twenty. Chickens cannot perform <italic>de novo</italic> synthesis of vitamin K; hence the tissue levels of vitamin K measured after the feeding period would in some way have to be related to the dietary intake. Any vitamin K present at the start of experimental feeding would provide only a limited fraction of the total amount present. Liver is the main site of synthesis for vitamin K-dependent coagulation factors and has been shown to possess the apparatus necessary to synthesize MK4 (<xref ref-type="bibr" rid="cit0005">5</xref>,<xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0009">9</xref>). Pancreas has been reported to have higher values of MK4 than most other tissues, possibly owing to K1-to-MK4 conversion (<xref ref-type="bibr" rid="cit0011">11</xref>, <xref ref-type="bibr" rid="cit0012">12</xref>) and possibly related to the secretion of MK4 in pancreatic juice (<xref ref-type="bibr" rid="cit0013">13</xref>). In chickens, the activity of epoxide reductase per gram tissue has been found to be 10 percent of the activity in rats (<xref ref-type="bibr" rid="cit0006">6</xref>), explaining why a high proportion of the vitamin K material of chickens is present as the 2,3-epoxide.</p>
+<p>The present study was designed to investigate how ordinary dietary doses of vitamin K would influence tissue accumulation of K1 and MK4. Care was taken to vary only the dietary concentration of MK4 together with an adequate and stable concentration of K1, and in an identical feed matrix so as to limit any feed-induced variations in bioavailability. For comparison regarding the adequacy of the feeds a control group receiving the standard chicken feed containing additional K3 was included.</p>
+<p>Vitamin K&#x2013;dependent carboxylation of bone matrix proteins is regarded as important for bone matrix calcification (<xref ref-type="bibr" rid="cit0014">14</xref>). Bone strength was measured to investigate whether our modest variations in vitamin K content could be detected in this system.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<sec id="s0002-0001">
+<title>Chickens</title>
+<p>Fifty-seven newly hatched male chickens (Samvirke kylling Norway, Ross 308) from the same hatching farm were used in this experiment conducted at The Norwegian University of Life Sciences. Animal treatment and animal facilities all complied with the Guide for the Care and Use of Laboratory Animals (<xref ref-type="bibr" rid="cit0015">15</xref>). The experimental animal research followed internationally recognized guidelines. All animals were cared for according to Norwegian laws and regulations for experiments with live animals (The Animal Protection Act of December 20th, 1974, and the Animal Protection Ordinance Concerning Experiments with Animals of January 15th, 1996).</p>
+</sec>
+<sec id="s0002-0002">
+<title>Experimental design</title>
+<p>The chickens were randomly assigned into one of four dietary 22 day treatments. During the first 10 days each group of 14 to 15 animals were kept in deep littered pens; 75 cm x 150 cm. At day 10 they were weighed and individually placed in wire-floored metabolism cages up until day 22. The chickens were raised in an environmentally controlled room. The room temperature was maintained at 32&#x00B0; C from days 0-3, then gradually reduced by 0,5&#x00B0; C per day until day 22. They were exposed to 23 h light and 1 h dark photoperiod days 0-7, the next two weeks they were exposed to 2 x 4 h dark; the dark periods were between 17-21 h and 00-04 h. The chickens had free access to feed and water. Water troughs and wire-floors were cleaned daily, with small possibility of coprophagy. Feed intake and body weight were registered day 11 to day 22. None of the birds were sick or died during the feeding period.</p>
+</sec>
+<sec id="s0002-0003">
+<title>Sampling</title>
+<p>At day 22 the chickens were weighed, killed by carbon dioxide narcosis and dissected immediately after death. Organs and limbs were packed in aluminum foil, frozen in liquid nitrogen and stored at &#x2013;20&#x00B0; C before being analyzed.</p>
+</sec>
+<sec id="s0002-0004">
+<title>Vitamin K in diets</title>
+<p>Rapeseed oil was purchased from AFB, Askim, Norway and contained 60 &#x0025; oleic acid, 20 &#x0025; linoleic acid and 10 &#x0025; alpha linolenic acid. Rendered animal fat (RAF) was obtained locally and contained fat from ruminants (about 70 &#x0025;) and pigs (about 30&#x0025;). The composition of RAF was (by weight): 26&#x0025; palmitic acid, 18&#x0025; stearic acid, 36 &#x0025; oleic acid and 8 &#x0025; linoleic acid. Fully hydrogenated soybean oil (HSO), refined to remove K1 and ineffective dihydrophylloquinone (H2K1) together with <italic>trans</italic>-fatty acids, were purchased from AAK (AarhusKarlshamn) Sweden AB. The level of K1 in HSO was less than 10 percent of the original amount in untreated soybean oil. H2K1 was not detected in the oils.</p>
+<p>All four feeds were wheat based and composed according to guidelines adjusted to the requirements of chickens (<xref ref-type="table" rid="t0001">Table 1</xref>). The feeds were manufactured at ForTek, Aas, Norway, with a matrix type 2.5 mm x 46 mm at a rate of 600 kg/h. They had the same basic composition with regard to protein, carbohydrates, minerals and vitamins except vitamin K. All diets contained lipid in the form of oils and solid fats. The control feed group (CTR) contained vitamin K1 from rapeseed oil and soy bean oil; MK4 from RAF and added K3. The experimental feeds contained natural levels of K1 and MK4 from rendered animal fat (RAF), fully hydrogenated soybean oil (HSO) or a mixture of animal rendered fat and fully hydrogenated soybean oil (MIX). The experimental diets contained 2 &#x0025; natural soybean oil to provide a small supplement of K1 (<xref ref-type="table" rid="t0001">Table 1</xref>). K1 content of the control diet was 32 percent higher than the experimental feeds. The experimental feeds had MK4 levels from 20 to 50 percent of the K1 level.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Composition of the experimental feeds including levels of vitamin K</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Ingredients</th>
+<th align="center">CTR</th>
+<th align="center">MIX</th>
+<th align="center">RAF</th>
+<th align="center">HSO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Wheat (%)</td>
+<td align="char" char=".">60</td>
+<td align="char" char=".">60</td>
+<td align="char" char=".">60</td>
+<td align="char" char=".">60</td>
+</tr>
+<tr>
+<td align="left">Soybean meal (%)</td>
+<td align="char" char=".">20</td>
+<td align="char" char=".">20</td>
+<td align="char" char=".">20</td>
+<td align="char" char=".">20</td>
+</tr>
+<tr>
+<td align="left">Fish meal (%)</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">3</td>
+</tr>
+<tr>
+<td align="left">Rapeseed oil (%)</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left">Animal Rendered fat (%)</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">8</td>
+<td align="char" char=".">0</td>
+</tr>
+<tr>
+<td align="left">Soybean oil (%)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">2</td>
+<td align="char" char=".">2</td>
+</tr>
+<tr>
+<td align="left">Hydrogenated soybean oil (%)</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">8</td>
+</tr>
+<tr>
+<td align="left">Mineral mixture* (%)</td>
+<td align="char" char=".">0.15</td>
+<td align="char" char=".">0.15</td>
+<td align="char" char=".">0.15</td>
+<td align="char" char=".">0.15</td>
+</tr>
+<tr>
+<td align="left">Vitamin mixture* (%)</td>
+<td align="char" char=".">0.08**</td>
+<td align="char" char=".">0.08</td>
+<td align="char" char=".">0.08</td>
+<td align="char" char=".">0.08</td>
+</tr>
+<tr>
+<td align="left">MK4 (ng/g feed)</td>
+<td align="char" char=".">75.3</td>
+<td align="char" char=".">62.5</td>
+<td align="char" char=".">51.6</td>
+<td align="char" char=".">22.6</td>
+</tr>
+<tr>
+<td align="left">K1 (ng/g feed)</td>
+<td align="char" char=".">157.2</td>
+<td align="char" char=".">120.4</td>
+<td align="char" char=".">119.8</td>
+<td align="char" char=".">119.1</td>
+</tr>
+<tr>
+<td align="left">K3 (ng/g feed)</td>
+<td align="char" char=".">2250</td>
+<td align="left">-</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">CTR</td>
+<td align="left">MIX</td>
+<td align="left">RAF</td>
+<td align="left">HSO</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">n= number of chickens</td>
+</tr>
+<tr>
+<td align="left">Chicken weight day 11 (g)</td>
+<td align="char" char=".">15</td>
+</tr>
+<tr>
+<td align="char" char=".">268 (18)a,c,d</td>
+<td align="char" char=".">14</td>
+</tr>
+<tr>
+<td align="char" char=".">243 (13)b,d</td>
+<td align="char" char=".">14</td>
+</tr>
+<tr>
+<td align="char" char=".">274 (16)a,c</td>
+<td align="char" char=".">14</td>
+</tr>
+<tr>
+<td align="char" char=".">256 (13)a,b,d</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Chicken weight day 22 (g)</td>
+<td align="char" char=".">800 (84)a</td>
+<td align="char" char=".">827 (48)a</td>
+<td align="char" char=".">939 (68)b</td>
+<td align="char" char=".">936 (63)b</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Liver weight (g)</td>
+<td align="char" char=".">28 (3)a,b</td>
+<td align="char" char=".">27 (3)a</td>
+<td align="char" char=".">30 (3)b</td>
+<td align="char" char=".">30 (5)b</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Feed intake (g)</td>
+<td align="char" char=".">680 (72)a</td>
+<td align="char" char=".">701 (41)a,b</td>
+<td align="char" char=".">746 (51)b</td>
+<td align="char" char=".">766 (64)b</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">K1 intake (&#x00B5;g)</td>
+<td align="char" char=".">107 (11)a</td>
+<td align="char" char=".">84 (5)b</td>
+<td align="char" char=".">90 (6)b</td>
+<td align="char" char=".">92 (8)b</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">MK4-intake (&#x00B5;g)</td>
+<td align="char" char=".">51 (5)a</td>
+<td align="char" char=".">44 (3)b</td>
+<td align="char" char=".">38 (3)c</td>
+<td align="char" char=".">17 (1)d</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">K3 intake (&#x00B5;g)</td>
+<td align="char" char=".">1530</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><p>All feeds contained Monocalcium phosphate 2&#x0025;; Ground limestone 1,85&#x0025;; NaCl 0,25 &#x0025;; DL-Methionine 0,4 &#x0025;, L-lysine 0,3&#x0025;; L-Threonine 0,1&#x0025;; Choline chloride 0,13&#x0025; and MgO 6,57*10<sup>-3</sup> &#x0025;.</p></fn>
+<fn id="tfn0001b"><label>*</label> <p>Vitamin and mineral mixture provided the following per kg feed: retinyl acetate, 2.7 mg; cholecalsiferol, 0.07 mg; DL-alpha tocopheryl acetate, 38 mg; pyridoxine, 3.4 mg; riboflavin, 9 mg; Ca-pantothenate, 12.5 mg; biotin, 0.19 mg; thiamine, 1.9 mg; niacin, 37.5 mg; cobalamine, 0.02 mg; folic acid, 1.5 mg; choline chloride, 500 mg; manganese, 75 mg; zinc, 75 mg; iron, 95 mg; cupper, 10 mg; iodine, 0.6 mg; selenium, 0.43 mg.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0002-0005">
+<title>Vitamin K analysis</title>
+<p>Vitamin K in liver, pancreas and feeds were analyzed by HPLC using a C-18 reversed phase column and fluorometric detection after postcolumn electrochemical reduction according to Thijssen et al (<xref ref-type="bibr" rid="cit0016">16</xref>).</p>
+</sec>
+<sec id="s0002-0006">
+<title>Testing of bone strength</title>
+<p>The right femur was thawed gently and dissected free of muscle. Bending resistance was tested in a TA-XT2 texture analyzer from Stable Micro Systems, Godalming, Surrey, UK &#x2013; <ext-link ext-link-type="uri" xlink:href="http://www.stablemicrosystems.com">www.stablemicrosystems.com</ext-link>. Probe velocity was at 0.1 mm/s, and the distance between the supports was 32.5 mm. Load-versus-time curves were generated and analyzed by means of TextureExpert Exceed v2.64 software. Bending resistance was calculated from the initial linear segment of the graphs and expressed as N/mm.</p>
+</sec>
+<sec id="s0002-0007">
+<title>Statistical analyses</title>
+<p>Statistical calculations (linear regression) on the effect of the four dietary treatments were performed by SPSS 15.0 IBM SPSS, Statistical Analyses Software (<ext-link ext-link-type="uri" xlink:href="http://www.spss.com/">http://www.spss.com/</ext-link>), using comparative means by one-way ANOVA and Bonferroni test for assumption of equal variances.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p><bold>Chicken growth</bold></p>
+<p>Weight at day 11 and 22 showed that the chickens in the experimental groups ate slightly more and the RAF and HSO group grew significantly faster than the MIX and CTR groups indicating a satisfactory nutritional status (<xref ref-type="table" rid="t0002">Table 2</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Information on feed and weight of the chicken from day 11 to day 22. Values are means and (SD).</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">&#x00A0;</th>
+<th align="center">CTR</th>
+<th align="center">MIX</th>
+<th align="center">RAF</th>
+<th align="center">HSO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">n= number of chickens</td>
+<td align="char" char=".">15</td>
+<td align="char" char=".">14</td>
+<td align="char" char=".">14</td>
+<td align="char" char=".">14</td>
+</tr>
+<tr>
+<td align="left">Chicken weight day 11 (g)</td>
+<td align="char" char=".">268 (18)a,c,d</td>
+<td align="char" char=".">243 (13)b,d</td>
+<td align="char" char=".">274 (16)a,c</td>
+<td align="char" char=".">256 (13)a,b,d</td>
+</tr>
+<tr>
+<td align="left">Chicken weight day 22 (g)</td>
+<td align="char" char=".">800 (84)a</td>
+<td align="char" char=".">827 (48)a</td>
+<td align="char" char=".">939 (68)b</td>
+<td align="char" char=".">936 (63)b</td>
+</tr>
+<tr>
+<td align="left">Liver weight (g)</td>
+<td align="char" char=".">28 (3)a,b</td>
+<td align="char" char=".">27 (3)a</td>
+<td align="char" char=".">30 (3)b</td>
+<td align="char" char=".">30 (5)b</td>
+</tr>
+<tr>
+<td align="left">Feed intake (g)</td>
+<td align="char" char=".">680 (72)a</td>
+<td align="char" char=".">701 (41)a,b</td>
+<td align="char" char=".">746 (51)b</td>
+<td align="char" char=".">766 (64)b</td>
+</tr>
+<tr>
+<td align="left">K1 intake (&#x00B5;g)</td>
+<td align="char" char=".">107 (11)a</td>
+<td align="char" char=".">84 (5)b</td>
+<td align="char" char=".">90 (6)b</td>
+<td align="char" char=".">92 (8)b</td>
+</tr>
+<tr>
+<td align="left">MK4-intake (&#x00B5;g)</td>
+<td align="char" char=".">51 (5)a</td>
+<td align="char" char=".">44 (3)b</td>
+<td align="char" char=".">38 (3)c</td>
+<td align="char" char=".">17 (1)d</td>
+</tr>
+<tr>
+<td align="left">K3 intake (&#x00B5;g)</td>
+<td align="char" char=".">1530</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001c"><p><sup>a-d</sup>. Means with different letters within the same row are significantly different at the 5&#x0025; level.</p></fn>
+<fn id="tfn0001d"><p>Total amount of MK4 eaten by the chicken was significantly different, being highest in the CTR group and lowest in the HSO group, while for K1 no difference between experimental group but significantly higher in the control group (<xref ref-type="table" rid="t0002">Table 2</xref>).</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<sec id="s0002-0008">
+<title>Vitamin K in liver and pancreas</title>
+<p>Pancreas had higher vitamin K concentration than liver (<xref ref-type="table" rid="t0003">Table 3</xref>). In liver, MK4 was the most abundant vitamer, while in pancreas MK4O was the main vitamer. K1 was not detected in pancreas (<xref ref-type="table" rid="t0003">Table 3</xref>). The association between the amounts of MK4 consumed and MK4 in liver was statistically significant.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3.</label>
+<caption><title>Levels of vitamin K in liver and pancreas and femur bending resistance. Values are means and (SD).</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">&#x00A0;</th>
+<th align="center">CTR</th>
+<th align="center">MIX</th>
+<th align="center">RAF</th>
+<th align="center">HSO</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Liver:</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">K1 (ng/g)</td>
+<td align="char" char=".">47 (11) a</td>
+<td align="char" char=".">28 (11) b</td>
+<td align="char" char=".">35 (16) a</td>
+<td align="char" char=".">26 (12) b</td>
+</tr>
+<tr>
+<td align="left">MK4 (ng/g)</td>
+<td align="char" char=".">425 (66) a</td>
+<td align="char" char=".">238 (56) b</td>
+<td align="char" char=".">105 (22) c</td>
+<td align="char" char=".">59 (14) d</td>
+</tr>
+<tr>
+<td align="left">MK4O (ng/g)</td>
+<td align="char" char=".">104 (29) a</td>
+<td align="char" char=".">80 (25) b</td>
+<td align="char" char=".">38 (16) c</td>
+<td align="char" char=".">23 (16) d</td>
+</tr>
+<tr>
+<td align="left">MK4/(MK4+MK4O),%</td>
+<td align="char" char=".">75 (9)</td>
+<td align="char" char=".">66 (11)</td>
+<td align="char" char=".">64 (14)</td>
+<td align="char" char=".">63 (20)</td>
+</tr>
+<tr>
+<td align="left">Pancreas:</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">MK4O (ng/g)</td>
+<td align="char" char=".">1158 (617) a</td>
+<td align="char" char=".">522 (351) b</td>
+<td align="char" char=".">316 (186) c</td>
+<td align="char" char=".">118 (61) d</td>
+</tr>
+<tr>
+<td align="left">MK4 (ng/g)</td>
+<td align="char" char=".">59 (86)</td>
+<td align="char" char=".">32 (49)</td>
+<td align="char" char=".">7 (9)</td>
+<td align="char" char=".">11 (9)</td>
+</tr>
+<tr>
+<td align="left">MK4/(MK4+MK4O),%</td>
+<td align="char" char=".">5 (13)</td>
+<td align="char" char=".">6 (13)</td>
+<td align="char" char=".">2 (4)</td>
+<td align="char" char=".">9 (9)</td>
+</tr>
+<tr>
+<td align="left">Femur:</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Bending resistance (N/mm)</td>
+<td align="char" char=".">85 (10) a</td>
+<td align="char" char=".">96 (13) b</td>
+<td align="char" char=".">98 (11) b</td>
+<td align="char" char=".">102 (12) b</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001e"><p><sup>a-d</sup> Means with different letters within the same row are significantly different at the 5 &#x0025; level.</p></fn>
+<fn id="tfn0001f"><p>The concentration of total MK4 and MK4O in pancreas as well as in liver is associated with MK4 consumed.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0002-0009">
+<title>Bone strength</title>
+<p>The bending resistance of the femur was slightly higher in the experimental groups than in the control group, with no difference between the experimental groups (<xref ref-type="table" rid="t0003">Table 3</xref>).</p>
+</sec>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>It has long been known that MK4 is being synthesized in tissues of animals. Our experimental model seems to suggest that conversion of K1 to MK4 did not take place in the presence of adequate levels of MK4 in the feed, not even in the feed group with the lowest level of MK4 (HSO). In the test groups the hepatic levels of MK4 and MK4O reflected the dietary intake of MK4. Recently, a specific enzyme that converts K1 to MK4 has been discovered and described (<xref ref-type="bibr" rid="cit0010">10</xref>). The production capacity of this enzyme has not been compared with or distinguished from the menadione prenylation system (<xref ref-type="bibr" rid="cit0005">5</xref>), so published evidence is as yet insufficient for a full quantitative picture of the various sources and pathways of synthesis in normally fed animals. MK4O was in a different way dependent on the vitamin in the feed. The control group had the highest MK4O levels in pancreas. This could be related to the supplementary K3 given to that group only. Liver and pancreas appears to use MK4 in different ways; in liver 1/3 of MK4 is converted to MK4O while in pancreas almost all is as MK4O. The content of K1 in liver was higher in the control group. The feed for this group contained more K1 and K3 was added.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>The chickens were in good health with good bone resistance without supplements of K3 in the feed but at least a natural content of 23 ng MK4/g feed. Liver and pancreas appears to use MK4 in different ways.</p>
+</sec>
+</body>
+<back>
+<ack><title>Acknowledgements</title>
+<p>The authors wish to thank the University College in Sor-Trondelag for financial support.</p>
+<p>We are grateful to the personnel working at the Department of Animal and Aquacultural Sciences for conducting the broiler experiment, and the staff working at the laboratory at the Norwegian University of Life Sciences for helping with preparation and analysis of the samples.</p>
+</ack>
+<fn-group>
+<fn id="citl0001"><p><sup>1</sup>Department of Technology, S&#x00F8;r-Tr&#x00F8;ndelag University College, NO-7004 TRONDHEIM, Norway</p></fn>
+<fn id="citl0002"><p><sup>2</sup>Department of Animal and Aquacultural Sciences, Norwegian University of Life Sciences, Aas, Norway.</p></fn>
+<fn id="citl0003"><p><sup>3</sup>Clinical pharmacology, Oslo University Hospital, Ullev&#x00E5;l, NO-0407 Oslo, Norway.</p></fn>
+<fn id="citl0004"><p><sup>4</sup>S&#x00F8;r-Tr&#x00F8;ndelag University College</p></fn>
+</fn-group>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schurgers</surname> <given-names>LJ</given-names></string-name>; <string-name><surname>Vermeer</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Determination of phylloquinone and menaquinones in food. Effect of food matrix on circulating vitamin K concentrations</article-title>. <source>Haemostasis</source>. <year>2000</year>;<volume>30</volume>:<fpage>298</fpage>-<lpage>307</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schurgers</surname> <given-names>LJ</given-names></string-name>, <string-name><surname>Vermeer</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Differential lipoprotein transport pathways of K-vitamins in healthy subjects</article-title>. <source>Biochim Biophys Acta</source>. <year>2002</year>;<volume>1570</volume>:<fpage>27</fpage>-<lpage>32</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Niemeier</surname> <given-names>A</given-names></string-name>, <string-name><surname>Kassem</surname> <given-names>M</given-names></string-name>, <string-name><surname>Toedter</surname> <given-names>K</given-names></string-name>, <string-name><surname>Wendt</surname> <given-names>D</given-names></string-name>, <string-name><surname>Ruether</surname> <given-names>W</given-names></string-name>, <string-name><surname>Beisiegel</surname> <given-names>U</given-names></string-name>, <string-name><surname>Heeren</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Expression of LRP1 by human osteoblasts: A mechanism for the delivery of lipoproteins and vitamin K1 to bone</article-title>. <source>J Bone Miner Res</source>. <year>2005</year>;<volume>20</volume>:<fpage>283</fpage>-<lpage>93</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><given-names>Y.</given-names> <surname>Suhara</surname></string-name>, <string-name><given-names>A.</given-names> <surname>Murakami</surname></string-name>, <string-name><given-names>K.</given-names> <surname>Nakagawa</surname></string-name>, <string-name><given-names>Y.</given-names> <surname>Mizuguchi</surname></string-name> and <string-name><given-names>T.</given-names> <surname>Okano</surname></string-name></person-group>. <article-title>Comparative uptake, metabolism, and utilization of menaquinone-4 and phylloquinone in human cultured cell lines</article-title>. <source>Bioorganic &#x0026; Medicinal Chemistry</source> <volume>14</volume> (<year>2006</year>) <fpage>6601</fpage>&#x2013;<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dialameh</surname> <given-names>GH</given-names></string-name>, <string-name><surname>Yekundi</surname> <given-names>KG</given-names></string-name>, <string-name><surname>Olson</surname> <given-names>RE</given-names></string-name></person-group>. <article-title>Enzymatic alkylation of menaquinone-0 to menaquinones by microsomes from chick liver</article-title>. <source>Biochim. Biophys. Acta</source>, <year>1970</year>;<volume>223</volume>: <fpage>332</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Will</surname> <given-names>BH</given-names></string-name>, <string-name><surname>Usui</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Suttie</surname> <given-names>JW</given-names></string-name></person-group>. <article-title>Comparative metabolism and requirement of vitamin K in chicks and rats</article-title>. <source>J Nutr</source>. <year>1992</year>;<volume>122</volume>:<fpage>2354</fpage>-<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lee</surname> <given-names>FC</given-names></string-name>, <string-name><surname>Olson</surname> <given-names>RE</given-names></string-name></person-group>. <article-title>Localization of the menaquinone-0 alkylating enzyme in the smooth reticulum of chicken liver microsomes</article-title>. <source>Biochim Biophys Acta</source>. <year>1984</year>;<volume>799</volume>:<fpage>166</fpage>-<lpage>70</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Thijssen</surname> <given-names>HHW</given-names></string-name>, <string-name><surname>Vervoort</surname> <given-names>LMT</given-names></string-name>, <string-name><surname>Schurgers</surname> <given-names>LJ</given-names></string-name>, <string-name><surname>Shearer</surname> <given-names>MJ</given-names></string-name></person-group>. <article-title>Menadione is a metabolite of oral vitamin K</article-title>. <source>Br J Nutr</source>. <year>2006</year>;<volume>95</volume>:<fpage>260</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Okano</surname> <given-names>T</given-names></string-name>, <string-name><surname>Shimomura</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Yamane</surname> <given-names>M</given-names></string-name>, <string-name><surname>Suhara</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Kamao</surname> <given-names>M</given-names></string-name>, <string-name><surname>Sugiura</surname> <given-names>M</given-names></string-name>, <string-name><surname>Nakagawa</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Conversion of Phylloquinone (Vitamin K1) into Menaquinone-4 (Vitamin K2) in Mice: two possible routes for menaquinone-4 accumulation in cerebra of mice J Biol Chem</article-title> <year>2008</year>;<volume>283</volume>:<fpage>11270</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nakagawa</surname> <given-names>K</given-names></string-name>, <string-name><surname>Hirota</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Sawada</surname> <given-names>N</given-names></string-name>, <string-name><surname>Yuge</surname> <given-names>N</given-names></string-name>, <string-name><surname>Watanabe</surname> <given-names>M</given-names></string-name>, <string-name><surname>Uchino</surname> <given-names>Y</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Identification of UBIAD1 as a novel human menaquinone-4 biosynthetic enzyme</article-title>. <source>Nature</source> <year>2010</year>; <volume>468</volume>: <fpage>117</fpage>-<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Thijssen</surname> <given-names>HHW</given-names></string-name>, <string-name><surname>Drittij-Reijnders</surname> <given-names>MJ.</given-names></string-name> <string-name><surname>Vitamin</surname> <given-names>K</given-names></string-name></person-group> <article-title>status in human tissues : tissue-specific accumulation of phylloquinone and menaquinone-4</article-title>. <source>Br J Nutr</source>. <year>1996</year>;<volume>75</volume>:<fpage>121</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ronden</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Thijssen</surname> <given-names>HHW</given-names></string-name>, <string-name><surname>Vermeer</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Tissue distribution of K-vitamers under different nutritional regimens in the rat</article-title>. <source>Biochim Biophys Acta</source>. <year>1998</year>;<volume>1379</volume>:<fpage>16</fpage>&#x2013;<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Thomas</surname> <given-names>DDH</given-names></string-name>, <string-name><surname>Krzykowski</surname> <given-names>KJ</given-names></string-name>, <string-name><surname>Engelke</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Groblewski</surname> <given-names>GE</given-names></string-name></person-group>. <article-title>Exocrine pancreatic secretion of phospholipid, menaquinone-4, and caveolin-1 in vivo</article-title>. <source>Biochem Biophys Res Comm</source> <year>2004</year>; <volume>319</volume>: <fpage>974</fpage>&#x2013;<lpage>9</lpage></mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Gundberg</surname> <given-names>CM</given-names></string-name>, <string-name><surname>Nishimoto</surname> <given-names>SK.</given-names></string-name> <string-name><surname>Vitamin</surname> <given-names>K</given-names></string-name></person-group> <chapter-title>dependent proteins of bone and cartilage</chapter-title>. In: <person-group person-group-type="editor"><string-name><surname>Seibel</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Robins</surname> <given-names>SP</given-names></string-name>, <string-name><surname>Bilezikian</surname> <given-names>JP</given-names></string-name></person-group>,editors: <source>Dynamics of Bone and Cartilage Metabolism</source>. <publisher-loc>New York</publisher-loc>: <publisher-name>Academic Press</publisher-name>; <year>2006</year>, <fpage>p55</fpage>-<lpage>70</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><collab>Dyrevelferdsloven</collab>, <article-title>European Convention for the Protection of Vertebrate Animals used for Experimental and Other Scientific Purposes</article-title>, <source>CETS No.: 123</source> <year>1986</year>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Thijssen</surname> <given-names>HHW</given-names></string-name>, <string-name><surname>Drittij-Reijnders</surname></string-name>, <string-name><surname>Fischer</surname> <given-names>MAJG</given-names></string-name></person-group>. <article-title>Phylloquinone and menaquinone-4 distribution in rats: Synthesis rather than uptake determines menaquinone-4 organ concentrations</article-title>. <source>J. Nutr</source> <year>1996</year>;<volume>126</volume>:<fpage>537</fpage>-<lpage>543</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

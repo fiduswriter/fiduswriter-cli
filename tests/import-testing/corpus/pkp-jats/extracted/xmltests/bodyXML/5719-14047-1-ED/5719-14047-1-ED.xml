@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5719-14047-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>CLIMATE CHANGE AND OCCUPATIONAL HEAT STRESS-METHODS FOR ASSESSMENT- METHODS FOR ASSESSMENT</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Holm&#x00E9;r</surname>
+<given-names initials="I.">Ingvar</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Thermal Environment Laboratory, Faculty of Engineering Lund University, 22100 Lund, Sweden</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Ingvar Holmer, PhD E-mail: <email>ingvar.holmer@design.lth.se</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2016-02-29"><day>29</day><month>02</month><year>2016</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Presumed effects of global warming on occupational heat stress aggravates conditions in many parts of the world, in particular in developing countries. In order to assess and evaluate conditions, heat stress must be described correctly and measured according to internationally recognized methods. Two such methods are WBGT (Wet Bulb Globe Temperature; ISO 7243) and PHS (Predicted heat Strain; ISO 7933). Both methods measure relevant climatic factors and provide recommendations for limit values in terms of time when heat stress becomes imminent. WBGT as a heat stress index is empirical and widely recognized. It requires, however, special sensors for the climatic factors that can introduce significant measurement errors if prescriptions in ISO 7243 is not followed. PHS (ISO 7933) is based on climatic factors that can easily be measured with traditional instruments. It evaluates the conditions for heat balance and in a more rational way and it applies equally to all combinations of climates. Analyzing similar climatic conditions with WBGT and PHS indicates that WBGT provides a more conservative assessment philosophy that allows much shorter working time than predicted with PHS. Both methods should be used and validated world wide in order to give reliable and accurate information about the actual heat stress.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>global warming</kwd>
+<kwd>heat stress indices</kwd>
+<kwd>physiological strain</kwd>
+<kwd>productivity</kwd>
+</kwd-group>
+<counts>
+<fig-count count="3"/>
+<table-count count="3"/>
+<ref-count count="21"/>
+<page-count count="12"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Different scenarios have been reported forecasting the gradual warming of the planet. During the next century we might expect anything between 1.8 to 4.0 &#x00B0;C (average 3.0 &#x00B0;C) increase in global temperature (<xref ref-type="bibr" rid="cit0007">7</xref>). Although critic has been raised against some of the predictions by IPCC, a majority of researchers agrees on the warming effect. Accordingly, increasing attention has been paid to the environmental effects of global warming, but also health effects have got great attention (<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>). Less attention, however, has been paid to the effects on occupational health. Conditions for manual work in many types of industry and in agriculture get worse with anticipated effects of global warming, in particular in developing countries In particular, heat stress in work places will increase and affect strain and performance of workers and their productivity (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>, <xref ref-type="bibr" rid="cit0019">19</xref>). Already 50 years ago Wyndham noticed that productivity in the gold mining industry drop quickly when it became hot in the mines (<xref ref-type="bibr" rid="cit0020">20</xref>). His data was further analyzed by Axelsson, who applied his findings to hot work places in general (<xref ref-type="bibr" rid="cit0001">1</xref>). In order to cope with internationally recognized limit values (for example increase in core temperature to 38.0 &#x00B0;C as suggested in ISO 7243 and ISO 7933) measures must be taken to reduce heat exposure. Most such measures will immediately compromise work output and productivity, affecting the individual economy as well as the local and national economy.</p>
+</sec>
+<sec id="s0002">
+<title>Wet-Bulb Globe Temperature WBGT (ISO 7243)</title>
+<p>Many heat stress indices have been developed and most of them can be used to identify conditions when workers cannot cope with them and preventive measures are required (<xref ref-type="bibr" rid="cit0004">4</xref>, <xref ref-type="bibr" rid="cit0016">16</xref>, <xref ref-type="bibr" rid="cit0018">18</xref>). WBGT is probably the most well known and used world wide (<xref ref-type="bibr" rid="cit0018">18</xref>) and also adopted as an international standard (<xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0017">17</xref>). WBGT is based on relatively simple measurements of climatic factors and provides reference values for work rest regimes when it becomes too hot (<xref ref-type="fig" rid="f0001">figure 1</xref>). Extensive research since the 1950-ies has provided good evidence that the severity of physiological strain can be related to values for WBGT (ISO 7243 and <xref ref-type="fig" rid="f0001">figure 1</xref>). The formula for calculation of WBGT depends on whether solar radiation is present or not.</p>
+<p>WBGT = 0.7*T<sub>nwb</sub> + 0.3*T<sub>g</sub> no solar radiation</p>
+<p>WBGT = 0.7*T<sub>nwb</sub> + 0.2*T<sub>g</sub> + 0.1*T<sub>a</sub> solar radiation present</p>
+<p>T<sub>nwb</sub> is the natural wet bulb temperature, measured with a wetted sensor exposed to wind and radiation. T<sub>g</sub> is the globe temperature measured a sensor placed inside a hollow, black painted metal globe and T<sub>a</sub> is the air temperature shielded from radiation. Details of the sensor design and accuracy are provided in ISO 7243. It must be kept in mind that n either T<sub>nwb</sub> nor T<sub>g</sub> are fundamental meteorological parameters and must not be confused with psychometric wet bulb temperature and mean radiant temperature. Significant errors arise if so is the case. Extensive research since the 1950-ies has provided good evidence that the severity of physiological strain can be related to values for WBGT (ISO 7243 and <xref ref-type="fig" rid="f0001">figure 1</xref>).</p>
+<p>If compliance with ISO 7243 is requested (and it is so in many national regulations), it allows a calculation of work capacity (or productivity) per hour on the basis of the measured WBGT values (<xref ref-type="bibr" rid="cit0006">6</xref>). <xref ref-type="fig" rid="f0001">Figure 1</xref> shows the recommended work &#x2013;rest regimes time at different metabolic rates work times and WBGT values, with the aim of keeping the core body temperature of an average worker below 38.0 &#x00B0;C. It is readily seen that at a certain workplace temperature and work rate, work time must be reduced for the worker to maintain this body temperature. Hence work output and productivity decrease for an average worker, but there are of course substantial individual variations.</p>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title>Recommended work- rest regimes for combinations of metabolic rate (x-axis) and values for the WBGT-index (Y-axis). At a work rate of 210 W/m2<sup>2</sup> and a WBGT of 30 &#x00B0;C a one hour shift should be split in 30 min of work and 30 min of rest. Modified from ISO 7243.</title></caption>
+<graphic xlink:href="5719-14047-2-ED_F0001.jpg"/>
+</fig>
+<p>Except for air temperature none of the climatic factors in WBGT are basic thermal factors. The basic climatic factors that determine heat balance and heat stress on the exposed human are air temperature, humidity, air movement and heat radiation (<xref ref-type="table" rid="t0001">table 1</xref>). During the years modification of sensors and replacement of sensors have been proposed and introduced (<xref ref-type="bibr" rid="cit0003">3</xref>). However, the validity of measuring the true WBGT according to ISO 7243 has not always been tested. Several types of integrating instruments are on the market. Although sensors in some of these instruments do not meet the requirements in ISO 7243 it seems that measured factors are corrected in the software and the displayed WBGT is close to the value measured with an instrument with correct sensors (Salman et al. 2010, unpublished observations). However, if correction is not made the determination of WBGT on the basis of for example dew point temperature, relative humidity and globe temperature with small globe (e.g. 4-5 cm diameter) may produce an error of more than 5 &#x00B0;C. Such a deviation may put a person at danger if WBGT is underestimated and require unnecessary preventive measures if overestimated. Similar observations were reported by Budd (<xref ref-type="bibr" rid="cit0003">3</xref>).</p>
+</sec>
+<sec id="s0003">
+<title>WBGT and meteorological data</title>
+<p>WBGT and other similar indices are typically intended for use in local places where people actually are exposed to the climatic conditions &#x2013; for example workplaces or sport events. From a global warming perspective the use of meteorological data for prediction of regional or even local heat stress becomes of interest. Several studies have reported formulas for prediction of WBGT from meteorological data (<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0005">5</xref>). The problem, however, as mentioned before is that WBGT is based on climatic measurements with special, designed sensors and its relation to the basic weather data is complex (<xref ref-type="bibr" rid="cit0005">5</xref>). Nevertheless, it seems that reasonable accuracy can be achieved (Lemke and Kjellstrom, unpublished observations).</p>
+<p>In conclusion so far, it seems that WBGT can be a valid estimator of heat stress when it is measured with accurate instruments or predicted from meteorological data. A remaining problem with the last option is that data refers to weather stations (and larger geographical regions) rather than local places where people are exposed. This requires further corrections and further work to investigate. It should also be pointed out that the ISO 7243 criteria for rest-work periods has been based on interpretation from limited datasets, and further quantitative research on the relationship between WBGT exposure levels and core body temperature or health and productivity risks is needed.</p>
+</sec>
+<sec id="s0004">
+<title>Predicted Heat strain PHS (ISO 7933)</title>
+<p>In order to avoid the complex transfer of meteorological data into WBGT and the problem of using inaccurate instruments, a more modern and rational heat stress index can be used. Such an index is PHS (Predicted Heat Strain, ISO 7933 (<xref ref-type="bibr" rid="cit0009">9</xref>)). PHS is based on an analysis of body heat balance and the required sweat rate for the maintenance of a stable core temperature. If balance cannot be achieved the increase in core temperature and sweat loss is calculated. The time for these physiological variables to reach defined limit values is calculated and reported as recommended exposure time.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Determination of PHS requires values for the following factors.</title></caption>
+<table>
+<tr>
+<td align="right">Air temperature</td>
+<td align="right">Thermal insulation of clothing</td>
+</tr>
+<tr>
+<td align="right">Mean radiant temperature</td>
+<td align="right">Water vapour resistance of clothing</td>
+</tr>
+<tr>
+<td align="right">Water vapour pressure in air</td>
+<td align="right">&#x00A0;</td>
+</tr>
+<tr>
+<td align="right">Air velocity</td>
+<td align="right">Metabolic rate</td>
+</tr>
+</table>
+</table-wrap>
+<p>In practice, the climatic factors are measured or obtained from meteorological stations. Clothing properties and metabolic rates are estimated on the basis of tables (<xref ref-type="bibr" rid="cit0010">10</xref>, <xref ref-type="bibr" rid="cit0011">11</xref>). The strain criteria for PHS are an increase in rectal temperature to 38.0 &#x00B0;C and a water loss of 3 % of body weight (higher if rehydration takes place) (<xref ref-type="bibr" rid="cit0009">9</xref>). When either of these criteria is met the associated exposure time is calculated and suggested as recommended maximum work time.</p>
+</sec>
+<sec id="s0005">
+<title>Comparison of strain with WBGT and PHS</title>
+<p>At a WBGT of 29 &#x00B0;C continuous work at 150 W/m2 m<sup>2</sup> may be carried out for more than 1 hour (<xref ref-type="fig" rid="f0001">figure 1</xref>). Calculating PHS with basic climatic factors (<xref ref-type="table" rid="t0001">table 1</xref>) producing the same value for WBGT (29 &#x00B0;C) provides a recommended exposure time of more than 4 hours and a similar level of strain. <xref ref-type="fig" rid="f0002">Figure 2</xref> shows that rectal temperature, according to PHS, will not exceed the limit value of 38.0 &#x00B0;C even after 4 hours of exposure</p>
+<p>Increasing humidity from 33 to 60 % for the actual climate (air temperature 30 and globe temperature 44 &#x00B0;C) gives a WBGT value of 32 &#x00B0;C. According to the reference values in ISO 7243 (<xref ref-type="fig" rid="f0001">figure 1</xref>) work must now be interrupted by long rest pauses (45 minutes every hours) in order to comply with the strain criterion. The PHS calculation, however, shows that rectal temperature and water loss stay below the critical values also after 3-4 hours of work.</p>
+<fig id="f0002">
+<label>Figure 2.</label>
+<caption><title>Evolution of rectal temperature during moderate work (150 W/m2m<sup>2</sup>) in light clothing. A represents at an air temperature of 30 &#x00B0;C, a globe temperature of 44 &#x00B0;C, a relative humidity of 35 % and a WBGT of 29.0 &#x00B0;C. B represents an air temperature of 30 &#x00B0;C, a globe temperature of 44 &#x00B0;C, a relative humidity of 60 % and a WBGT of 32.0 &#x00B0;C. C represents an air temperature of 35 &#x00B0;C, a globe temperature of 44 &#x00B0;C, a relative humidity of 60 % and a WBGT of 34.3 &#x00B0;C.</title></caption>
+<graphic xlink:href="5719-14047-2-ED_F0002.jpg"/>
+</fig>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Calculated or recommended work time based on WBGT and PHS for the analyzed ambient conditions (see text and <xref ref-type="fig" rid="f0001">figure 1</xref>).</title></caption>
+<table>
+<tr>
+<th align="left">Ambient conditions (see also <xref ref-type="fig" rid="f0002">figure 2</xref>)</th>
+<th align="left">WBGT</th>
+<th align="left">PHS</th>
+</tr>
+<tr>
+<td align="left">Ta=30 &#x00B0;C, Tg=44 &#x00B0;C, r.h 33 % (A)</td>
+<td align="left">29.0 &#x00B0;C; no limit per hour</td>
+<td align="left">302 min*</td>
+</tr>
+<tr>
+<td align="left">Ta=30 &#x00B0;C, Tg=44 &#x00B0;C, r.h 60 % (B)</td>
+<td align="left">32.0 &#x00B0;C; &#x003C;15 min per hour</td>
+<td align="left">213 min**</td>
+</tr>
+<tr>
+<td align="left">Ta=35 &#x00B0;C, Tg=44 &#x00B0;C, r.h 60 % (C)</td>
+<td align="left">34.3 &#x00B0;C; no work at all</td>
+<td align="left">59 min**</td>
+</tr>
+</table>
+<table-wrap-foot>
+<fn><label>*</label><p>dehydration limiting</p></fn>
+<fn><label>**</label><p>rectal temperature limiting</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Increasing air temperature to 35 &#x00B0;C (60 % rel. hum.) with PHS gives an increase in rectal temperature beyond 38.0 &#x00B0;C after about 59 min (recommended work time). The corresponding WBGT is 34,3 &#x00B0;C and almost no work time per hour is recommended (<xref ref-type="fig" rid="f0001">figure 1</xref> and <xref ref-type="table" rid="t0002">table 2</xref>).</p>
+<p><xref ref-type="table" rid="t0002">Table 2</xref> provides more details about the recommended (WBGT, <xref ref-type="fig" rid="f0001">figure 1</xref>) and calculated (PHS) work times with the two indices. In A the climatic conditions corresponds to a WBGT of 29 &#x00B0;C and there is no limitation to work. PHS calculates a work time of 302 min and the limit criteria is dehydration. In B the WBGT is 32 &#x00B0;C and only 15 min of work per hour is recommended. PHS calculates a safe work time of 213 min and the limit criteria is a rectal temperature reaching 38.0 &#x00B0;C. In C the WBGT is 34.3 &#x00B0;C and no work is recommended. PHS calculates that rectal temperature will rise to 38.0 &#x00B0;C in 59 minutes, which becomes the recommended work time.</p>
+<p>The information in <xref ref-type="table" rid="t0002">Table 2</xref> is further detailed in <xref ref-type="fig" rid="f0003">Figure 3</xref> where WBGT work times have been interpolated from <xref ref-type="fig" rid="f0001">Figure 1</xref> for the three conditions. Total <bold>Total</bold> work time is calculated for a 5 hour work period <bold>5 hour work period</bold>. It is readily seen that work time with WBGT is only 75 minutes (15 minutes every hour). Much longer work time is calculated for PHS at higher WBGT values.</p>
+<fig id="f0003">
+<label>Figure 3.</label>
+<caption><title>Calculated total work time calculated with WBGT and PHS for three values of WBGT. See text for further explanation</title></caption>
+<graphic xlink:href="5719-14047-2-ED_F0003.jpg"/>
+</fig>
+<p>Over a fulllonger work shifts (48 hours or more) dehydration may become a critical factor for exposure. Analyzing the same climate as before ((air temperature 30 and globe temperature 44 &#x00B0;C, relative humidity 33 %, 150 W/m2m<sup>2</sup>) with PHS shows that the limit value for water loss is exceeded after a little bit more than 54 hours (302 min). Work time should be adjusted accordingly and a rehydration program applied during the shift.. WBGT is 29 &#x00B0;C and continuous work is allowed, however, no quantitative information is available on rehydration needs.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Comparison of WBGT and PHS in terms of complexity, versatility and validity.</title></caption>
+<table>
+<tr>
+<th align="left">WBGT +</th>
+<th align="left">WBGT &#x2013;</th>
+</tr>
+<tr>
+<td align="left">Internationally accepted heat stress index Worldwide recognized</td>
+<td align="left">Requires specific instruments (often expensive)</td>
+</tr>
+<tr>
+<td align="left">Good screening index</td>
+<td align="left">Exposure limits based on a specific instrument</td>
+</tr>
+<tr>
+<td align="left">Simple interpretation of work time</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Can be derived from weather data</td>
+<td align="left">Limits not linear related to all climate Many cheap instruments do not comply with the standard and produce too high or too low WBGT values</td>
+</tr>
+<tr>
+<td align="left">&#x00A0;</td>
+<td align="left">Complex algorithms needed to calculate WBGT from weather data</td>
+</tr>
+<tr>
+<th align="left">PHS +</th>
+<th align="left">PHS &#x2013;</th>
+</tr>
+<tr>
+<td align="left">Internationally accepted heat stress index Well recognized (in particular in Europe) Can be measured with simple climatic instruments</td>
+<td align="left">Direct reading instrument not yet available Computer program needed (freely available)</td>
+</tr>
+<tr>
+<td align="left">Easily calculated from meteorological data Applies to all climates, normal clothing and low to high activity</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Limit values are based on <italic>physiological strain</italic></td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Increase in core temperature and water loss Strain level can be changed depending on purpose</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Work time calculated based on reaching limit criteria</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Subsequent exposures can be analyzed for accumulated effects</td>
+<td align="left">&#x00A0;</td>
+</tr>
+<tr>
+<td align="left">Allows risk assessment</td>
+<td align="left">&#x00A0;</td>
+</tr>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0006">
+<title>Discussion</title>
+<p>Apparently, WBGT overestimates the heat strain on people. This is in line with reports from several developing countries (China, India, Thailand, Dubai a.o.) where work is performed under climatic conditions that would require considerable limitations if the WBGT recommendations were followed. A recent study by Zhao et al, predicts work times for light work of more than an hour at a WBGT of 34 &#x00B0;C. From a safety point of view the conservative approach of WBGT may be valuable. However, unnecessary breaks and stops in a work shift affect performance, productivity and the economic outcome for the worker. The adoption of a more precise and rational method for assessment of heat stress is recommended when health issues and economic aspects are evaluated. An attempt to summarize the pros and cons of WBGT and PHS is given in <xref ref-type="table" rid="t0002">table 2</xref>.</p>
+<p>In summary, the extensive and world-wide use of WBGT provides a basis for a first and rough estimation of the nature and significance of heat stress, provided measurements are made correctly with accurate instruments. When it comes to a quantitative evaluation of heat stress in terms of actual strain on workers and consequences for productivity and economy, PHS is recommended. PHS is also more convenient to calculate from weather data as it is based on the four basic climatic factors.</p>
+<p>However, validation of the calculated core body temperatures and water losses in different populations and climate settings would be of great value. The advancement of research in this field may soon provide us with even more detailed mathematical models and climate indices based on them, as for example the Universal Thermal Climate Index &#x2013; UTCI (<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>)</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Axelson</surname> <given-names>O</given-names></string-name></person-group>. <article-title>Influence of heat exposure on productivity</article-title>. <source><italic>Scand J Work Environ Health</italic></source> <volume>11</volume>: <fpage>94</fpage>-<lpage>99</lpage>, <year>1974</year>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bernard</surname> <given-names>T</given-names></string-name>, and <string-name><surname>Pourmoghani</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Prediction of Workplace Wet Bulb Global Temperature</article-title>. <source><italic>Applied Occupational and Environmental Hygiene</italic></source> <volume>14</volume>: <fpage>126</fpage>-<lpage>134</lpage>, <year>1999</year>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Budd</surname> <given-names>G</given-names></string-name></person-group>. <article-title>Wet-buld globe temperature (WBGT) - its history and its limitations</article-title>. <source><italic>Journal of Science and Medicine in Sports</italic></source> <volume>11</volume>: <fpage>20</fpage>-<lpage>32</lpage>, <year>2008</year>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Crowe</surname> <given-names>J</given-names></string-name>, <string-name><surname>van de Wendel de</surname> <given-names>Joede B</given-names></string-name>, and <string-name><surname>Wesseling</surname> <given-names>C</given-names></string-name></person-group>. <article-title>A pilot field evaluation on heat stress in sugarcane workers in Costa Rica: What to do next?</article-title> <source><italic>Global Health Action</italic></source> <volume>2</volume>: <year>2009</year>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gaspar</surname> <given-names>A</given-names></string-name>, and <string-name><surname>Quintela</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Physical modelling of globe and natural wet bulb temperatures to predict WBGT heat stress index in outdoor environments</article-title>. <source><italic>International Journal Biometeorology</italic></source> <volume>53</volume>: <fpage>221</fpage>-<lpage>230</lpage>, <year>2009</year>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Holm&#x00E9;r</surname> <given-names>I</given-names></string-name></person-group>. <source>Assessment of Heat Stress in Work</source>. <publisher-loc>Sweden</publisher-loc>: <publisher-name>National Institute for Working Life</publisher-name>, <year>1996</year>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="book"><collab>IPCC</collab>. <source>The physical science basis. 4th assessment report</source> <year>2007</year>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="book"><collab>ISO-7243</collab>. <source>Hot environments - Estimation of the heat stress on working man, based on the WBGT-index</source>. <publisher-loc>Geneva</publisher-loc>: <publisher-name>International Standards Organisation</publisher-name>, <year>1994</year>, p. <fpage>9</fpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="book"><collab>ISO-7933</collab>. <source>Hot environments - analytical determination and interpretation of thermal stress using calculation of predicted heat strain, PHS</source>. <publisher-loc>Geneva</publisher-loc>: <publisher-name>Internationl Standards Organisation</publisher-name>, <year>2002</year>, p. <fpage>39</fpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="book"><collab>ISO-8996</collab>. <source>Ergonomics - Determination of metabolic heat production</source>. <publisher-loc>Geneva</publisher-loc>: <publisher-name>International Standards Organisation</publisher-name>, <year>2004</year>, p. <fpage>17</fpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="book"><collab>ISO-9920</collab>. <source>Ergonomics of the thermal environment - Estimation of the thermal insulation and evaporative resistane of a clothing ensemble</source>. <publisher-loc>Geneva</publisher-loc>: <publisher-name>International Standards Organisation</publisher-name>, <year>2007</year>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Jendritzky</surname> <given-names>G</given-names></string-name>, <string-name><surname>Havenith</surname> <given-names>G</given-names></string-name>, <string-name><surname>Weihs</surname> <given-names>P</given-names></string-name>, <string-name><surname>Batschvarova</surname> <given-names>E</given-names></string-name>, and <string-name><surname>DeDear</surname> <given-names>R</given-names></string-name></person-group>. <article-title>The universal thermal climate index UTCI - goal and state of COST Action 730</article-title>. In: <source><italic>18th International Conference on Biometeorology</italic></source>. <publisher-loc>Tokyo</publisher-loc>: <year>2008</year>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Jendritzky</surname> <given-names>G</given-names></string-name>, and <string-name><surname>Hinz</surname> <given-names>B</given-names></string-name></person-group>. <article-title>The thermal environment of the human being on the global scale</article-title>. <source><italic>Global Health Action</italic></source> <volume>2</volume>: <year>2009</year>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kjellstr&#x00F6;m</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Climate change, direct heat exposure, health and well-being in low and middle income countries</article-title>. <source><italic>Global Health Action</italic></source> <volume>2</volume>: <comment>DOI: 10.3402/gha.v3402i3400.1958, 2009</comment>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kjellstr&#x00F6;m</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Climate change, heat exposure and labour productivity</article-title>. <source><italic>Epidemiology</italic></source> <volume>11</volume>: <fpage>S114</fpage>, <year>2000</year>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lee</surname> <given-names>DHK</given-names></string-name></person-group>. <article-title>Seventy-five years of search for a heat index</article-title>. <source><italic>Environmental Research</italic></source> <volume>22</volume>: <fpage>331</fpage>-<lpage>356</lpage>., <year>1980</year>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Parsons</surname> <given-names>KC</given-names></string-name></person-group>. <article-title>Heat stress standard ISO 7243 and its global applicattion</article-title>. <source><italic>Industrial Health</italic></source> <volume>44</volume>: <fpage>368</fpage>-<lpage>379</lpage>, <year>2006</year>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Parsons</surname> <given-names>KC</given-names></string-name></person-group>. <source><italic>Human thermal environments</italic></source>. <publisher-loc>Hampshire, UK</publisher-loc>: <publisher-name>Taylor &#x0026; Francis</publisher-name>, <year>2003</year>, p. <fpage>500</fpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ramalingam</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sambandan</surname> <given-names>S</given-names></string-name>, <string-name><surname>Paramasivan</surname> <given-names>R</given-names></string-name>, and <string-name><surname>Balakrishnan</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Work-related heat stress concerns in automotive industries: a case study from Chennai, India</article-title>. <source><italic>Global Health Action</italic></source> <volume>2</volume>: <year>2009</year>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wyndham</surname> <given-names>CH</given-names></string-name></person-group>. <article-title>A survay of the causal factors in heat strokeand of their prevention in the gold mining industry</article-title>. <source><italic>J S African Inst Mining Met</italic></source> <volume>66</volume>: <fpage>125</fpage>-<lpage>155</lpage>, <year>1965</year>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zhau</surname> <given-names>J</given-names></string-name>, <string-name><surname>Zhy</surname> <given-names>N</given-names></string-name>, <string-name><surname>Lu</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Productivity model in hot and humid environment based on heat totlerance time analysis</article-title>. <source>Building and Environment</source>, <volume>44</volume>:<fpage>2202</fpage>-<lpage>2207</lpage>, <year>2009</year>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

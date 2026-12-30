@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">021674-92881-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Leukocytosis&#x00A0;as a prognostic marker in the development of fetal inflammatory response syndrome</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<p><italic><bold>Objective:</bold></italic> To identify and evaluate correlation between leukocytes concentration in newborns&#x2019; mothers blood and the risk to develop fetal inflammatory response syndrome (FIRS).</p>
+<p><italic><bold>Patients and methods:</bold></italic> The study involved 158 infants born at 22-34 weeks of gestation and their mothers. Umbilical cord blood cytokines were evaluated in immunoassay tests and mothers`s blood were tested for the leukocyte formula.</p>
+<p><italic><bold>Results:</bold></italic> The period of gestation was significantly shorter in the FIRS group compared to the control group (29.5 &#x00B1; 3.1 <italic>vs</italic> 32.2 &#x00B1; 2.4 week, <italic>p</italic> &#x003C; 0.001). 53.8&#x0025; newborns in the FIRS group and 15.8&#x0025; newborns in the control group were &#x2264; 30 week of gestational age (<italic>p</italic> &#x003C; 0.001). The number of leukocytes in mother`s blood before and during labor was significant higher in the FIRS group compared to the control group (<italic>p</italic> &#x003D; 0.034 and <italic>p</italic> &#x003D; 0.004, respectively). The study determined correlation between the total leukocyte count in mother`s blood and IL-6 concentration during labor (<italic>p</italic> &#x003D; 0.05) and TNF-&#x03B1; concentration in umbilical cord blood before and during labor (<italic>p</italic> &#x003D; 0.02 and <italic>p</italic> &#x003D; 0.007, respectively).</p>
+<p><italic><bold>Conclusion:</bold></italic> The number of leukocytes in newborns` mother blood during the perinatal period may indicate the presence of intrauterine infection and the risk of FIRS development, but it is required more studies to indicate the critical value of leukocytosis.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>fetal inflammatory response syndrome</kwd>
+<kwd>intrauterine infection</kwd>
+<kwd>leukocytes</kwd>
+<kwd>preterm delivery</kwd>
+<kwd>IL-6</kwd>
+<kwd>TNF-&#x03B1;</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="21"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Preterm delivery is the major cause of perinatal mortality and morbidity in the Lithuania where the rate of preterm deliveries remains approximately 5&#x2013;6&#x0025; of all deliveries (<xref ref-type="bibr" rid="cit0001">1</xref>). The rate of mortality is 20 - 30 times higher in preterm infants group than those born at term and consists of 80&#x0025; of total neonatal deaths and 40&#x0025; of infant deaths (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>The most frequent reason for preterm delivery is intrauterine infection (about 40&#x0025; of all deliveries), which rate is inversely proportional to gestational age (<xref ref-type="bibr" rid="cit0013">13</xref>-<xref ref-type="bibr" rid="cit0005">5</xref>). Intrauterine infection may cause fetal infection and inflammation that could lead to the heaviest inflammatory response in fetus, defined by fetal inflammatory response syndrome (FIRS). FIRS is characterized by increase of IL-6 level in fetal blood plasma (&#x2265; 11 pg/ml) and the presence of umbilical cord inflammation (funisitis) (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>). FIRS may cause a heavy damage in fetus and newborns as well as respiratory distress syndrome, neonatal sepsis, pneumonia, bronchial - pulmonary dysplasia, necrotizing enterocolitis, intraventricular haemorrhage and periventricular leukomalacia (<xref ref-type="bibr" rid="cit0006">6</xref>). Moreover, fetal exposure to infection may cause fetal death and neonatal sepsis (<xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0008">8</xref>-<xref ref-type="bibr" rid="cit0011">11</xref>).</p>
+<p>Intrauterine infection often is chronic and non-symptomatic, so it is very important to find markers, which help to select high risk pregnant woman for intrauterine infection, prognosticate the opportunity of FIRS development and prevent the development of threatening complications. According to these facts, is trying to indicate critical values of inflammatory markers, which allow to identify intrauterine infection what lead to premature birth.</p>
+<p>The aim of study is to identify and evaluate correlation between leukocytes concentration in newborns&#x2019; mothers blood and the risk to develop FIRS.</p>
+</sec>
+<sec id="s0002">
+<title>Patients and Methods</title>
+<p>The case - control study was performed in Vilnius City Clinical Hospital in 2007-2009. In this third level hospital born about 3500 newborns every year (i.e. about 12&#x0025; of all newborns in Lithuania every year). 10 - 11&#x0025; of all deliveries are caused by prematurity.</p>
+<p>The study involved 158 infants, which born at 22 - 34 weeks of gestation, and their mothers. The eligibility criteria: 1) the age of a parturient woman &#x003E; 18 m; 2) 22 - 34 weeks and 6 days of gestation; 3) properly attached placenta; 4) no diabetes, chronic cardiovascular and respiratory system diseases, severe anemia (Hb &#x003C; 80 g/l) and autoimmune and oncological diseases in a parturient woman. The exclusion criterion were the following: 1) a stillbirth; 2) alcoholism and drug addiction of a parturient woman; 3) malformations in newborn; 4) hemolytic newborn disease; 5) umbilical cord artery blood pH &#x003C; 7.00; 6) birth trauma in the newborn; 7) mother&#x2019;s refusal to participate in the study.</p>
+<p>All newborns and their mothers were investigated according to the same scheme: 1) umbilical cord blood cytokines IL-6 and tumor necrosis factor (TNF-&#x03B1;) in each newborn were evaluated; 2) depending on the concentration of umbilical cord blood cytokines IL-6, the newborns were assigned to FIRS (IL-6 &#x2265; 11 pg/ml) or control (IL-6 &#x003C; 11 pg/ml) group;</p>
+<p>3) each mother was tested for the total leukocyte count and leukocyte formula of the blood before, during and after labor; 4) the correlation between the number of leukocytes in newborns&#x2018; mothers blood and concentration of various cytokines in the umbilical cord blood was evaluated; 5) the correlation between leukocytosis in newborns&#x2018; mothers blood before labor, during labor, after labor and the development of FIRS was evaluated.</p>
+<p>Immunological studies of cord blood cytokines were performed at the State Research Institute Center for Innovative Medicine. After the birth of the infant, the umbilical blood cord vein was punctuated. 5 ml of blood was taken to a vacuum tube. Within an hour the blood sample was centrifuged for 14 min at 1500 rpm/min. and plasma immediately frozen at -80&#x02DA;C until assayed. IL-6 and TNF-&#x03B1; levels in umbilical cord blood plasma were measured with a commercially available enzyme-immunosorbent assay (ELISA) kits (Bender MedSystems, Austria) according to the manufacturer&#x2018;s protocols. The amount of cytokines was calculated by a special programme for ELISA result evaluation Gen5 Microplate Data Collection &#x0026; Analysis Software (BioTek Instruments, USA).</p>
+<p>Statistics were performed using the SPSS statistics software version 15.0. Data were presented as mean &#x00B1; SD. Quantitative variables of two independent groups were compared applying the parametric Student&#x2019;s <italic>t</italic>-test and non-parametric Mann-Whitney test. For assessing correlation between results Spearman test was used. <italic>p</italic> values less than 0.05 were considered significant.</p>
+<p>The study was performed with the permission No. 14 approved by the Lithuanian Bioethics Committee as of 20 June 2007.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<sec id="s0003-0001">
+<title>The participants</title>
+<p>The average age of newborns&#x2018; mothers in the FIRS group was 27.3 &#x00B1; 6.5 years, while this in the control group was 28.3 &#x00B1; 5,2 years, but no significant difference between groups was detected (<italic>p</italic> &#x003E; 0.05). The sex of newborns was distributed almost equally between boys and girls; 49.4&#x0025; of newborns were boys and 50.6&#x0025; - girls (<italic>p</italic> &#x003D; 0.82). The average period of gestation was 31.3 &#x00B1; 2.9 week, and it was significantly (<italic>p</italic> &#x003C; 0.001) shorter in the FIRS group - 29.5 &#x00B1; 3.1 week if compared with the control group &#x2013; 32.2 &#x00B1; 2.4 week. 53.8&#x0025; newborns in the FIRS group and 15.8&#x0025; newborns in the control group were &#x2264; 30 week of gestational age (<italic>p</italic> &#x003C; 0.001). The birth weight of the FIRS group newborns was 1424.7 &#x00B1; 564.0 g, while this in the control group was 2006.3 &#x00B1; 554.1 g (<italic>p</italic> &#x003C; 0.001). The average umbilical cord artery blood pH in newborns was 7.3 &#x00B1; 0.1, no difference between groups was observed (<italic>p</italic> &#x003E; 0.05).</p>
+<p><italic>The total leukocyte count and leukocyte formula in newborns&#x2018; mothers blood</italic></p>
+<p>In this study we compare the number of leukocytes in newborns&#x2018; mothers blood sample before labor, during labor and after labor (<xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Comparison of the number of leukocytes in newborns&#x2018; mothers blood</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">The number of leukocytes</th>
+<th align="center">FIRS group</th>
+<th align="center">Control group</th>
+<th align="center">p value&#x2020;</th>
+</tr>
+<tr>
+<th align="center">&#x00A;</th>
+<th align="char" char=".">1n = 52</th>
+<th align="char" char=".">1n = 106</th>
+<th align="char" char=".">&#x00A;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">before labor (&#x00D7;109/l)</td>
+<td align="left">&#x00A;</td>
+<td align="left">&#x00A;</td>
+<td align="left">&#x00A;</td>
+</tr>
+<tr>
+<td align="left">Mean &#x00B1; SD</td>
+<td align="char" char=".">13.20 &#x00B1; 4.80</td>
+<td align="char" char=".">11.24 &#x00B1; 3.14</td>
+<td align="left">&#x00A;</td>
+</tr>
+<tr>
+<td align="left">Median</td>
+<td align="char" char=".">12.74</td>
+<td align="char" char=".">11.43</td>
+<td align="char" char=".">0.034</td>
+</tr>
+<tr>
+<td align="left">&#x005B;min &#x2013; max&#x005D;</td>
+<td align="char" char=".">&#x005B;6.53&#x2013;25.52&#x005D;</td>
+<td align="char" char=".">&#x005B;3.62&#x2013;25.46&#x005D;</td>
+<td align="left">&#x00A;</td>
+</tr>
+<tr>
+<td align="left">during labor (&#x00D7;109/l)</td>
+<td align="left">&#x00A;</td>
+<td align="left">&#x00A;</td>
+<td align="left">&#x00A;</td>
+</tr>
+<tr>
+<td align="left">Mean &#x00B1; SD</td>
+<td align="char" char=".">14.04 &#x00B1; 4.80</td>
+<td align="char" char=".">11.3 &#x00B1; 3.74</td>
+<td align="left">&#x00A;</td>
+</tr>
+<tr>
+<td align="left">Median</td>
+<td align="char" char=".">13.31</td>
+<td align="char" char=".">11.61</td>
+<td align="char" char=".">0.004</td>
+</tr>
+<tr>
+<td align="left">&#x005B;min &#x2013; max&#x005D;</td>
+<td align="char" char=".">&#x005B;6.53&#x2013;25.34&#x005D;</td>
+<td align="char" char=".">&#x005B;5.73&#x2013;26.30&#x005D;</td>
+<td align="left">&#x00A;</td>
+</tr>
+<tr>
+<td align="left">after labor (&#x00D7;109/l)</td>
+<td align="left">&#x00A;</td>
+<td align="left">&#x00A;</td>
+<td align="left">&#x00A;</td>
+</tr>
+<tr>
+<td align="left">Mean &#x00B1; SD</td>
+<td align="char" char=".">12.93 &#x00B1; 4.64</td>
+<td align="char" char=".">12.12 &#x00B1; 3.73</td>
+<td align="left">&#x00A;</td>
+</tr>
+<tr>
+<td align="left">Median</td>
+<td align="char" char=".">12.23</td>
+<td align="char" char=".">11.65</td>
+<td align="char" char=".">0.565</td>
+</tr>
+<tr>
+<td align="left">&#x005B;min &#x2013; max&#x005D;</td>
+<td align="char" char=".">&#x005B;6.73&#x2013;24.88&#x005D;</td>
+<td align="char" char=".">&#x005B;5.73&#x2013;25.46&#x005D;</td>
+<td align="left">&#x00A;</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><label>&#x2020;</label><p>Mann&#x2013;Whitney test; FIRS, fetal inflammatory response syndrome; SD, standard deviation.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>[<xref ref-type="table" rid="t0001">Table 1</xref>]</p>
+<p>While examining blood samples of newborns&#x2019; mothers during different periods, significant amounts of leukocytes before (13.20 &#x00B1; 4.80&#x00D7;10<sup>9</sup>/l) and during (14.04 &#x00B1; 4.80&#x00D7;10<sup>9</sup>/l) labor in FIRS group were detected (<xref ref-type="table" rid="t0001">Table 1</xref>). Total leukocyte count of these FIRS stages was significantly higher than in the control group (<italic>p</italic> &#x003D; 0.034 and <italic>p</italic> &#x003D; 0.004, respectively). No significant difference was detected between other blood cell fractions &#x2013; erythrocytes, platelets - in both groups (<italic>p</italic> &#x003E; 0.05).</p>
+<p><italic>The concentration of cytokines in umbilical cord blood.</italic></p>
+<p>Each newborn was tested for umbilical cord blood cytokines IL-6 and TNF-&#x03B1;. The study determined correlation between the total leukocyte count in newborns&#x2018; mothers blood and IL-6 concentration in umbilical cord blood during labor (<italic>p</italic> &#x003D; 0.05) (<xref ref-type="table" rid="t0002">Table 2</xref>).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table. 2</label>
+<caption><title>Correlation between the number of leukocytes in mother`s blood and concentrations of cytokines in umbilical cord blood</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">The number of</th>
+<th colspan="2" align="center">Spearman correlation</th>
+</tr>
+<tr>
+<th align="left">leukocytes</th>
+<th colspan="2" align="center">coefficient, r (p value)</th>
+</tr>
+<tr>
+<th align="left">IL-6</th>
+<th align="left">TNF-&#x03B1;</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">before labor</td>
+<td align="char" char=".">0.1 (0.1)</td>
+<td align="char" char=".">0.2 (0.02)</td>
+</tr>
+<tr>
+<td align="left">during labor</td>
+<td align="char" char=".">0.2 (0.05)</td>
+<td align="char" char=".">0.2 (0.007)</td>
+</tr>
+<tr>
+<td align="left">after labor</td>
+<td align="char" char=".">-0.04 (0.6)</td>
+<td align="char" char=".">0.1 (0.1)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>[<xref ref-type="table" rid="t0002">Table 2</xref>]</p>
+<p>Also, significant difference was detected between the number of leukocytes in newborns&#x2018; mothers blood and TNF-&#x03B1; concentration in umbilical cord blood before and during labor (<italic>p</italic> &#x003D; 0.02 and <italic>p</italic> &#x003D; 0.007, respectively) (<xref ref-type="table" rid="t0002">Table 2</xref>).</p>
+</sec>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Leukocytosis&#x00A0;is a condition characterized by an elevated number of white cells (&#x003E; 11,000/&#x03BC;L) in the blood. Leukocytosis may be physiological, characterized by fasting, pregnancy, strong emotions or high stress, and pathological, which develops due to bone marrow in response to inflammation or infection.</p>
+<p>Pregnancy causes a great variety of changes in pregnant woman organism and mostly is associated with suppression of humoral and cellular immunity functions in order to tolerate the &#x0022;foreign&#x0022; semiallogeneic fetal graft (<xref ref-type="bibr" rid="cit0012">12</xref>). One of the most important mechanism, which continues during all pregnancy, involves the suppression IL-2, IFN-&#x03B3;, TNF-&#x03B2;, polymorphonuclear leukocyte chemotaxis and adherence functions (<xref ref-type="bibr" rid="cit0012">12</xref>).</p>
+<p>On the other hand, not all aspects of immunological function are depressed. For example, there is up regulation of Th2 cells to increase secretion of IL-4, IL-6, and IL-13 (<xref ref-type="bibr" rid="cit0012">12</xref>). In cervical mucus, peak levels of immunoglobulins A and G are significantly higher during pregnancy compared with normally menstruating women (<xref ref-type="bibr" rid="cit0013">13</xref>). The amount of IL-1&#x03B2; found in cervical mucus during pregnancy is approximately 10-fold greater than in the non-pregnant state (<xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0014">14</xref>).</p>
+<p>Based on different studies, the leukocyte count during normal pregnancy varies from 5000 to 12,000/&#x03BC;L (<xref ref-type="bibr" rid="cit0012">12</xref>). Moreover, during labor and the early postnatal period it may become considerably elevated, up to 25,000/&#x03BC;L or even more (averages 14,000 to 16,000/&#x03BC;L) (<xref ref-type="bibr" rid="cit0012">12</xref>). It is noted, that the percentages of granulocytes and CD8 T lymphocytes are significantly increased during the third trimester. At the same time the percentages of CD4 T lymphocytes and monocytes are decreasing (<xref ref-type="bibr" rid="cit0012">12</xref>). According to these facts, it is often said that the leukocyte count in the newborns&#x2018; mothers blood during the perinatal period is not a reliable marker for diagnosing intrauterine infection as the cause of premature delivery (<xref ref-type="bibr" rid="cit0001">1</xref>).</p>
+<p>In this study, we found that the average of the leukocyte count in newborns&#x2018; mother blood was higher in both groups compare with normal (4,500-10,000/&#x03BC;L). In the FIRS group leukocytosis was significantly higher before labor and during labor if compared with the control group (<italic>p</italic> &#x003D; 0.034 and <italic>p</italic> &#x003D; 0.004, respectively). Also, we identified the correlation between the leukocytes count in the newborns&#x2018; mothers blood during labor and IL-6 (<italic>p</italic> &#x003D; 0.05) in umbilical cord blood. Moreover, we determined the association between leukocytosis in participants mothers blood before and during labor and TNF-&#x03B1; in umbilical cord blood (<italic>p</italic> &#x003D; 0.02 and <italic>p</italic> &#x003D; 0.007, respectively).</p>
+<p>Cytokine IL-6 and TNF-&#x03B1; are very important for premature delivery. IL-6 is an acute inflammatory response phase marker, which induces various acute phase proteins (e.g. C reactive protein) secretion, increases in newborns&#x2018; mothers blood and amniotic fluid, if premature delivery is caused by intrauterine infection (<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0015">15</xref>-<xref ref-type="bibr" rid="cit0016">16</xref>). Moreover, an elevation of IL-6 levels is a part of the definition of FIRS (<xref ref-type="bibr" rid="cit0006">6</xref>-<xref ref-type="bibr" rid="cit0007">7</xref>). Another important factor is TNF-&#x03B1;, which stimulates prostaglandin synthesis in the chorioamniotic membranes, decidual plate and uterus muscles. In the presence of TNF-&#x03B1; also metalloproteases and other bioactive substances are released. The prostaglandins stimulate uterine contractions while the metalloproteases have strong effect on the chorioamniotic membranes, what is leading to their rupture (<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0017">17</xref>, <xref ref-type="bibr" rid="cit0018">18</xref>-<xref ref-type="bibr" rid="cit0021">21</xref>).</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>We can assume that the number of leukocytes in newborns&#x2018; mother blood during the perinatal period may indicate the presence of intrauterine infection and the risk of FIRS development, but it is required more studies to indicate the critical value of leukocytosis, which can reliably distinguish uncomplicated pregnancy from complicated.</p>
+</sec>
+</body>
+<back>
+<ack><title>Acknowledgments</title>
+<p>Immunological studies of cord blood samples were funded by the Lithuanian State Science and Studies Foundation (2008-04-07 Nr. T-101/08).</p>
+</ack>
+<sec id="s0006">
+<title>Conflict of interest and funding</title>
+<p>The authors had no conflict of interest and funding.</p>
+</sec>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pilypiene</surname> <given-names>I</given-names></string-name>, <string-name><surname>Drazdiene</surname> <given-names>N</given-names></string-name>, <string-name><surname>Dumalakiene</surname> <given-names>I</given-names></string-name>, <string-name><surname>Vezbergiene</surname> <given-names>N</given-names></string-name>, <string-name><surname>Bartkeviciene</surname> <given-names>D</given-names></string-name>, <string-name><surname>Silkunas</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Preterm Delivery and Fetal Inflammatory Response Syndrome</article-title>. <source>Medicinos teorija ir praktika</source>. <year>2008</year>; <volume>14</volume>: <fpage>8</fpage>-<lpage>17</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="web"><collab>Medical data of Births 2009 m</collab>. <article-title>Vilnius</article-title>, <year>2010</year>. Available from: <comment><ext-link ext-link-type="uri" xlink:href="http://www.lsic.lt/">http://www.lsic.lt/</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Romero</surname> <given-names>R</given-names></string-name>, <string-name><surname>Chaiworapongsa</surname> <given-names>T</given-names></string-name>, <string-name><surname>Kuivaniemi</surname> <given-names>H</given-names></string-name>, <string-name><surname>Tromp</surname> <given-names>G.</given-names></string-name></person-group> <article-title>Bacterial vaginosis, the inflammatory response and the risk of preterm birth: A role for genetic epidemiology in the prevention of preterm birth</article-title>. <source>Am J Obstet Gynecol</source>. <year>2004</year>; <volume>190</volume>: <fpage>1509</fpage>-<lpage>19</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Guin</surname> <given-names>D</given-names></string-name>, <string-name><surname>Gibs</surname> <given-names>R.</given-names></string-name></person-group> <article-title>Infection related preterm birth: a review of the evidence</article-title>. <source>New Rev</source>. <year>2002</year>; <volume>3</volume>: <fpage>86</fpage>-<lpage>95</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Romero</surname> <given-names>R</given-names></string-name>, <string-name><surname>Chaiworapongsa</surname> <given-names>T</given-names></string-name>, <string-name><surname>Espinoza</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Micronutrients and intrauterine infection, preterm birth and the fetal inflammatory response syndrome</article-title>. <source>J Nutr</source>. <year>2003</year>; <volume>133</volume>: <fpage>1668</fpage>-<lpage>73</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gomez</surname> <given-names>R</given-names></string-name>, <string-name><surname>Romero</surname> <given-names>R</given-names></string-name>, <string-name><surname>Ghezzi</surname> <given-names>F.</given-names></string-name></person-group> <article-title>The fetal inflammatory response syndrome</article-title>. <source>Am J Obstet Gynecol</source>. <year>1998</year>; <volume>179</volume>: <fpage>194</fpage>-<lpage>202</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Pacora</surname> <given-names>P</given-names></string-name>, <string-name><surname>Chaiworapongsa</surname> <given-names>T</given-names></string-name>, <string-name><surname>Mayman</surname> <given-names>E</given-names></string-name>, <string-name><surname>Kim</surname> <given-names>YM</given-names></string-name>, <string-name><surname>Gomez</surname> <given-names>R</given-names></string-name>, <string-name><surname>Yoon</surname> <given-names>BH</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Funisitis and chorionic vasculitis: the histological counterpart of the fetal inflammatory response syndrome</article-title>. <source>J Matern Fetal Med</source>. <year>2002</year>; <volume>11</volume>: <fpage>18</fpage>-<lpage>25</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mittendorf</surname> <given-names>R</given-names></string-name>, <string-name><surname>Montag</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>MacMillan</surname> <given-names>W</given-names></string-name>, <string-name><surname>Janeczek</surname> <given-names>S</given-names></string-name>, <string-name><surname>Pryde</surname> <given-names>PG</given-names></string-name>, <string-name><surname>Besinger</surname> <given-names>RE</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Components of the systemic fetal inflammatory response syndrome as predictors of impaired neurologic outcomes in children</article-title>. <source>Am J Obstet Gynecol</source>. <year>2003</year>; <volume>188</volume>: <fpage>1438</fpage>-<lpage>46</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tasci</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Dibaz</surname> <given-names>B</given-names></string-name>, <string-name><surname>Uzmez Onal</surname> <given-names>B</given-names></string-name>, <string-name><surname>Caliskan</surname> <given-names>E</given-names></string-name>, <string-name><surname>Dilbaz</surname> <given-names>S</given-names></string-name>, <string-name><surname>Doganci</surname> <given-names>L</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>The value cord blood interleukin-6 levels for predicting chorionamnionitis, funisitis and neonatal infection in term premature rupture of membranes</article-title>. <source>Eur J Obstet Gynecol Reprod Biol</source>. <year>2006</year>; <volume>128</volume>(<issue>1-2</issue>): <fpage>34</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Naccasha</surname> <given-names>N</given-names></string-name>, <string-name><surname>Hinton</surname> <given-names>R</given-names></string-name>, <string-name><surname>Montag</surname> <given-names>A</given-names></string-name>, <string-name><surname>Ismail</surname> <given-names>M</given-names></string-name>, <string-name><surname>Bentz</surname> <given-names>L</given-names></string-name>, <string-name><surname>Mittendorf</surname> <given-names>R.</given-names></string-name></person-group> <article-title>Association between funisitis and elevated interleukin-6 in cord blood</article-title>. <source>Obstet Gynecol</source>. <year>2001</year>; <volume>97</volume>: <fpage>220</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Munsha</surname> <given-names>AP</given-names></string-name>, <string-name><surname>Greig</surname> <given-names>PC</given-names></string-name>, <string-name><surname>Jimmerson</surname> <given-names>CE</given-names></string-name>, <string-name><surname>Roitman-Jonson</surname> <given-names>B</given-names></string-name>, <string-name><surname>Allen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Herbert</surname> <given-names>WNP.</given-names></string-name></person-group> <article-title>Maternal serum interleukin-6 concentration in patients with preterm premature rupture of membranes and evidence of infection</article-title>. <source>Am J Obstet Gynecol</source>. <year>1996</year>; <volume>175</volume>: <fpage>966</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Cunningham</surname> <given-names>FG</given-names></string-name>, <string-name><surname>Hauth</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Leveno</surname> <given-names>KJ</given-names></string-name>, <string-name><surname>Gilstrap</surname> <given-names>LC</given-names> <suffix>3rd</suffix></string-name>, <string-name><surname>Bloom</surname> <given-names>SL</given-names></string-name>, <string-name><surname>Wenstrom</surname> <given-names>KD.</given-names></string-name></person-group> <chapter-title>Maternal physiology</chapter-title>. In: <person-group person-group-type="editor"><string-name><surname>Cox</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Werner</surname> <given-names>CL</given-names></string-name>, <string-name><surname>Hoffman</surname> <given-names>B</given-names></string-name>, <etal>et al</etal></person-group>, editors. <source>Williams obstetrics</source>. <edition>22nd edition</edition>. <publisher-loc>New York</publisher-loc>: <publisher-name>McGraw-Hill</publisher-name>; <year>2005</year>. p. <fpage>121</fpage>&#x2013;<lpage>50</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Amory</surname> <given-names>JH</given-names></string-name>, <string-name><surname>Hitti</surname> <given-names>J</given-names></string-name>, <string-name><surname>Lawler</surname> <given-names>R</given-names></string-name>, <string-name><surname>Eschenbach</surname> <given-names>DA.</given-names></string-name></person-group> <article-title>Increased tumor necrosis factor-alpha production after lipopolysaccharide stimulation of whole blood in patients with previous preterm delivery complicated by intra-amniotic infection or inflammation</article-title>. <source>Am J Obstet Gynecol</source>. <year>2001</year>; <volume>185</volume>: <fpage>1064</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bartkeviciene</surname> <given-names>D</given-names></string-name>, <string-name><surname>Dumalakiene</surname> <given-names>I</given-names></string-name>, <string-name><surname>Silkunas</surname> <given-names>M</given-names></string-name>, <string-name><surname>Drasutiene</surname> <given-names>G</given-names></string-name>, <string-name><surname>Arlauskiene</surname> <given-names>A</given-names></string-name>, <string-name><surname>Zakareviciene</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Bacterial vaginosis: risk factor and vaginal lavage cytokines IL-1&#x03B2;, IL-1ra</article-title>. <source>Sveikatos mokslai</source>. <year>2011</year>; <volume>21</volume>: <fpage>10</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Romero</surname> <given-names>R</given-names></string-name>, <string-name><surname>Avila</surname> <given-names>C</given-names></string-name>, <string-name><surname>Santhanaum</surname> <given-names>U</given-names></string-name>, <string-name><surname>Sehgal</surname> <given-names>PB.</given-names></string-name></person-group> <article-title>Amniotic fluid IL-6 in preterm labour: association with infection</article-title>. <source>J Clin Invest</source>. <year>1990</year>; <volume>85</volume>: <fpage>1392</fpage>-<lpage>400</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hatzidaki</surname> <given-names>E</given-names></string-name>, <string-name><surname>Gourgiotis</surname> <given-names>D</given-names></string-name>, <string-name><surname>Manoura</surname> <given-names>A</given-names></string-name>, <string-name><surname>Korakaki</surname> <given-names>E</given-names></string-name>, <string-name><surname>Bassios</surname> <given-names>A</given-names></string-name>, <string-name><surname>Galanakis</surname> <given-names>E</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Interleukin-6 in preterm premature rupture of membranes as an indicator of neonatal outcome</article-title>. <source>Acta Obstet Gynecol Scand</source>. <year>2005</year>; <volume>84</volume>: <fpage>632</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Goldenberg</surname> <given-names>R L</given-names></string-name>, <string-name><surname>Hauth</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Andrews</surname> <given-names>WW.</given-names></string-name></person-group> <article-title>Intrauterine infection and preterm delivery</article-title>. <source>The New England Journal of Medicine</source>. <year>2000</year>; <volume>20</volume>: <fpage>1500</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fortunato</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Menon</surname> <given-names>R</given-names></string-name>, <string-name><surname>Lombardi</surname> <given-names>SJ.</given-names></string-name></person-group> <article-title>Role of tumour necrosis factor-[alpha] in the premature rupture of membranes and preterm labor pathways</article-title>. <source>Am J Obstet Gynecol</source>. <year>2002</year>; <volume>187</volume>: <fpage>1159</fpage>-<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Watari</surname> <given-names>M</given-names></string-name>, <string-name><surname>Watari</surname> <given-names>H</given-names></string-name>, <string-name><surname>DiSanto</surname> <given-names>ME</given-names></string-name>, <string-name><surname>Chacko</surname> <given-names>S</given-names></string-name>, <string-name><surname>Shi</surname> <given-names>GP</given-names></string-name>, <string-name><surname>Strauss</surname> <given-names>JF.</given-names></string-name></person-group> <article-title>Pro-inflammatory cytokines induce expression of matrix-metabolizing enzymes in human cervical smooth muscle cells</article-title>. <source>Am J Pathol</source>. <year>1999</year>; <volume>154</volume>: <fpage>1755</fpage>-<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Romero</surname> <given-names>R</given-names></string-name>, <string-name><surname>Chaiworapongsa</surname> <given-names>T</given-names></string-name>, <string-name><surname>Espinoza</surname> <given-names>J</given-names></string-name>, <string-name><surname>Gomez</surname> <given-names>R</given-names></string-name>, <string-name><surname>Yoon</surname> <given-names>BH</given-names></string-name>, <string-name><surname>Edwin</surname> <given-names>S</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Fetal plasma MMP-9 concentrations are elevated in preterm premature rupture of the membranes</article-title>. <source>Am J Obstet Gynecol</source>. <year>2002</year>; <volume>187</volume>: <fpage>1125</fpage>-<lpage>30</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Osmers</surname> <given-names>RGW</given-names></string-name>, <string-name><surname>Adelmann-Grill</surname> <given-names>BC</given-names></string-name>, <string-name><surname>Rath</surname> <given-names>W</given-names></string-name>, <string-name><surname>Stuhlsatz</surname> <given-names>HW</given-names></string-name>, <string-name><surname>Tschesche</surname> <given-names>H</given-names></string-name>, <string-name><surname>Kuhn</surname> <given-names>W.</given-names></string-name></person-group> <article-title>Biochemical events in cervical ripening dilatation during pregnancy and parturition</article-title>. <source>J Obstet Gynecol</source>. <year>1995</year>; <volume>21</volume>: <fpage>185</fpage>-<lpage>94</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,728 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">28857-163791-3-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Quality of systematic reviews: an example of studies comparing artificial disc replacement with fusion in the cervical spine</article-title>
+</title-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-19">
+<day>19</day>
+<month>11</month>
+<year>2015</year>
+</pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Cervical artificial disc replacement (C-ADR) is now an alternative to anterior cervical discectomy and fusion (ACDF). Many studies have evaluated the efficacy of C-ADR compared to ACDF. This led to a series of systematic reviews and meta-analyses to evaluate the evidence of the superiority of one intervention against the other. The aim of the study presented here was to evaluate the quality of these reviews and meta-analyses. Medline via Ovid, Embase, Cochrane Library were searched using the keywords: (total disk replacement, prosthesis, implantation, discectomy, arthroplasty) AND (cervical vertebrae, cervical spine, spine) AND (systematic reviews, reviews, meta-analysis). Screening and data extraction was conducted by two reviewers independently. Two reviewers then assessed the quality of the selected reviews and meta-analysis using 11-item AMSTAR score which is a validated measurement tool to assess the methodological quality of systematic reviews. Screening of full reports of 46 relevant abstracts resulted in selection of 15 systematic reviews and/or meta-analyses as eligible for this study. The two reviewers inter-rater agreement level was high as indicated by Kappa of &#x003E;0.72. The AMSTAR score of the reviews ranged from 3 to 11. Only one study (a Cochrane review) scored 100% (AMSTAR 11). Five studies scored below (AMSTAR 5) indicated low quality reviews. The most significant drawbacks of reviews of a score below 5 were not using an extensive search strategy, failure to use the scientific quality of the included studies appropriately in formulating conclusion, not assessing publication bias and not reporting the excluded studies. With a significant exception of a Cochrane review the methodological quality of systematic reviews evaluating the evidence of C-ADR versus ACDF has to be improved.</p>
+</abstract>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="18"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background</title>
+<p>A systematic review is an attempt to collect &#x201C;<italic>all empirical evidence that fits pre-specified eligibility criteria in order to answer a specific research question</italic>&#x201D; (Cochrane Handbook for Systematic Reviews of interventions, handbook.cochrane.org, section 1.2.2). If the results of the individual studies are combined to produce an overall statistic, this is usually called a meta-analysis. Systematic reviews and meta-analysis inform medical and health practitioners and are highly regarded as informative and authoritative in informing decision makers who formulate the guidelines for practice. Unfortunately, not all systematic reviews and meta-analyses follow the robust methodology of systematic reviewing that are publicized by Cochrane Collaboration and other organizations, Universities and Research Centres. It is essential to implement scientific methods in evaluating the evidence available in the clinical trials and other studies that are reviewed and this should be complemented by transparent reporting of the methods used. There is a need to alert clinicians and systematic reviewers to the indispensable quality requirement of systematic reviews and specifically in evaluating interventions in which randomisation of patients is challenging in clinical trials. Such interventions that are very difficult to randomise are surgical procedures. In this study quality of systematic reviews of surgical intervention at the cervical spine will be assessed to provide an example of problems associated with systematic reviewing and meta-analysis of these interventions.</p>
+<p>Cervical artificial disc replacement (C-ADR) is now an alternative to anterior cervical discectomy and fusion (ACDF). Some biomechanical studies claim that is C-ADR is significantly superior than ACDF in terms of restoring sagittal profile particularly cervical lordosis as well as offering a better range of motion in the caudal segment compared to cranial segment. (1) Many other studies have evaluated the efficacy of C-ADR compared to ACDF in a range of clinical and patient outcomes including pain, quality of life, and fusion rate. This led to a series of systematic reviews and meta-analyses to evaluate the evidence of the superiority of one intervention against the other. Therefore, the aim of the study presented here was to evaluate the quality of these reviews and meta-analyses using an up-to-date assessment tool.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>Medline via Ovid, Embase, Cochrane Library were searched using the keywords: (total disk replacement, prosthesis, implantation, discectomy, arthroplasty) AND (cervical vertebrae, cervical spine, spine) AND (systematic reviews, reviews, meta-analysis). The initial search was conducted on 18 August 2013 and updated on 02 February 2015. Eligibility criteria, which were applied by two reviewers independently (OAT, KA), were: the article should be a systematic review and/or meta-analysis of randomised controlled trials (RCTs) or cohort studies that compared C-ADR with ACDF at the cervical region for one or two levels and for follow-up period of more than 6 months at least and should be published in a peer reviewed journal. No time or language limits were applied in the selection process. Two reviewers (OAT, HE) then assessed the quality of the selected reviews and meta-analyses using 11-item AMSTAR score which is a validated measurement tool to assess the methodological quality of systematic reviews.(2) The agreement between the two reviewers was tested using Fixed-margin kappa. The 11 items are summarised as follows:</p>
+<list id="l0001" list-type="order">
+<list-item><p>The research question and inclusion criteria should be established before the conduct of the review.</p></list-item>
+<list-item><p>There should be at least two independent data extractors and a consensus procedure for disagreements should be in place.</p></list-item>
+<list-item><p>-At least two electronic sources should be searched.</p></list-item>
+<list-item><p>The authors should state that they searched for reports regardless of their publication type.</p></list-item>
+<list-item><p>A list of included and excluded studies should be provided.</p></list-item>
+<list-item><p>The characteristics of the included studies should be provided.</p></list-item>
+<list-item><p>The scientific quality of the included studies should be assessed and documented.</p></list-item>
+<list-item><p>The scientific quality of the included studies should be used appropriately in formulating conclusions.</p></list-item>
+<list-item><p>The methods used to combine the findings of studies should be appropriate. (Need to assess homogeneity).</p></list-item>
+<list-item><p>The likelihood of publication bias should be assessed.</p></list-item>
+<list-item><p>The conflict of interest should be declared and included.</p></list-item>
+<list-item><p>two assessors had to decide whether the systematic review or the meta-analysis meets the criterion (score 1) or cannot decide on an item or that the review does not meet the criterion (score 0).</p></list-item>
+</list>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>The initial search produced 636 citations of which 49 were duplicates. Screening of full reports of 46 relevant abstracts resulted in selection of 15 eligible systematic reviews and/or meta-analyses. All selected articles were published in English. The two reviewers inter-rater agreement level, was high as indicated by Kappa of &#x003E;0.72.(3) <underline>In other words, The two assessors reached perfect agreement in 12 out of the 15 systematic reviews assessed.</underline>The AMSTAR score of the reviews ranged from 3 to 11 (see <xref ref-type="table" rid="t0001">table 1</xref>). Only one study (a Cochrane review) scored 100% (AMSTAR 11). Five studies scored below than 5 (AMSTAR) indicating that these reviews are either of low quality or failed to report their methodology in selecting and critically appraising the studies included. The most significant drawbacks of reviews of a score below 5 were: not using an extensive search strategy, failure to use the scientific quality of the included studies appropriately in formulating conclusion, not assessing publication bias and not reporting the excluded studies. The AMSTAR items that were consistently missing were: 5 (86.7% of the reviews did not report excluded studies), 8 (66.7% of the reviews failed to account for the quality of articles when formulating conclusions), 10 (80% of the reviews did not attempt to measure publication bias) and 11 (80% of authors failed to disclose or report conflict of interest).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Quality assessment of included systematic reviews.</title></caption>
+<table>
+<thead>
+<tr>
+<td align="left" rowspan="2">Ref</td>
+<td align="center" rowspan="2">Year</td>
+<td align="center" rowspan="2">Assessor</td>
+<td align="center" colspan="11">AMSTAR item (see text)</td>
+<td align="center" rowspan="2">Total score</td>
+<td align="center" rowspan="2">No. of agreements</td>
+<td align="center" rowspan="2">Mean score</td>
+</tr>
+<tr>
+<td align="center">1</td>
+<td align="center">2</td>
+<td align="center">3</td>
+<td align="center">4</td>
+<td align="center">5</td>
+<td align="center">6</td>
+<td align="center">7</td>
+<td align="center">8</td>
+<td align="center">9</td>
+<td align="center">10</td>
+<td align="center">11</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">9</td>
+<td align="char" char=".">2012</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">11</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">11</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">18</td>
+<td align="char" char=".">2012</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">10</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">10</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">10</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">11</td>
+<td align="char" char=".">2012</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">9</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">9</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">17</td>
+<td align="char" char=".">2010</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">9</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">9</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">7</td>
+<td align="char" char=".">2013</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">7</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">16</td>
+<td align="char" char=".">2013</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">7</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="left"/>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">14</td>
+<td align="char" char=".">2012</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">7</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">6</td>
+<td align="char" char=".">2011</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">7</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">13</td>
+<td align="char" char=".">2011</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">7</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">4</td>
+<td align="char" char=".">2010</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">6</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">6</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">6</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">15</td>
+<td align="char" char=".">2012</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">7</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">6</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">5</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">5</td>
+<td align="char" char=".">2012</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">5</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">5</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">8</td>
+<td align="char" char=".">2012</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">5</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">5</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">5</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">10</td>
+<td align="char" char=".">2012</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">11</td>
+<td align="char" char=".">4</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">4</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+<tr>
+<td align="left">12</td>
+<td align="char" char=".">2013</td>
+<td align="center">A</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">3</td>
+<td align="char" char=".">9</td>
+<td align="char" char=".">2</td>
+</tr>
+<tr>
+<td align="left"/>
+<td align="left"/>
+<td align="center">B</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">0</td>
+<td align="char" char=".">1</td>
+<td align="left"/>
+<td align="left"/>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><p>Percent of overall agreement of the two assessors was: 0.799999. Fixed-marginal kappa: 0.74)</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion and conclusion</title>
+<p>With the significant exception of Cochrane reviews the methodological quality of systematic reviews evaluating the evidence of C-ADR versus ACDF has to be improved specifically in transparent reporting. It is clear that conflict of interest disclosure might have been disclosed to journal editors but failure to report this in the review will lead to lower score in AMSTAR and the readers might question the bias of authors. More significantly reporting of excluded studies, with reasons of exclusion, in systematic reviews is essential part of the reviewing process and authors of systematic reviews and meta-analyses should be encouraged to report this as this assures readers and users of the systematic reviews results that the articles selection process is robust and unbiased. There are, of course, some challenges in the randomised controlled trials of surgical interventions because of the limitations of the freedom of surgeons to randomise surgeries and the unfeasibility of blinding patients to the surgery they are getting because of their right to know what they are going through to be able to sign an informed consent. Nevertheless, systematic reviews have to apply rigorous methodology to inform clinicians, patients and guidelines decision bodies.</p>
+</sec>
+<sec id="s0005">
+<title>Recommendations:</title>
+<p>It is essential to follow the guidelines of Cochrane Collaboration, or equivalent organization such as the Centre for Reviews and Dissemination at York, when conducting systematic reviews or meta-analyses. There are many resources available for training and consulting whenever a research team plan to do a systematic review. It must be acknowledged that the systematic review is similar to any other scientific articles and can be of varying quality. Systematic reviewing is a team work and a team of 3 or more is usually required with at least one statistician included in the team. The team have to have an expertise in the topic reviewed and have to carry the systematic review according to a pre-planned protocol. The work usually takes 9 to 12 months to complete depending on the number of articles retrieved. The Centre for Reviews and Dissemination at York summarise the steps to conduct a systematic reviews as follows:</p>
+<list id="l0002" list-type="bullet">
+<list-item><p>stated objectives.</p></list-item>
+<list-item><p>-defined eligibility criteria for studies.</p></list-item>
+<list-item><p>systematic search of literature with at lease two databases searched.</p></list-item>
+<list-item><p>of validity of findings (e.g. risk of bias).</p></list-item>
+<list-item><p>presentation and synthesis of evidence.</p></list-item>
+</list>
+<p>We also recommend the use of PRISMA chick list (<ext-link ext-link-type="uri" xlink:href="http://www.prisma-statement.org/2.1.2%20-%20PRISMA%202009%20Checklist.pdf">http://www.prisma-statement.org/2.1.2%20-%20PRISMA%202009%20Checklist.pdf</ext-link>) and AMSTAR assessment tool (<ext-link ext-link-type="uri" xlink:href="http://amstar.ca/Amstar_Checklist.php">http://amstar.ca/Amstar_Checklist.php</ext-link>) when conducting systematic reviews.</p>
+</sec>
+<sec id="s0005a">
+<title>Conflict of interest</title>
+<p>This research was financially supported by Trimedica Ltd and Alphatec Spine. The two sponsors had no role in the study, decision to publish or any copyright relevant to the study.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Anderson</surname> <given-names>PA</given-names></string-name>, <string-name><surname>Rouleau</surname> <given-names>JP</given-names></string-name></person-group>. <article-title>Intervertebral disc arthroplasty</article-title>. <source>Spine</source>. <year>2004</year>;<volume>29</volume>(<issue>23</issue>):<fpage>2779</fpage>&#x2013;<lpage>86</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shea</surname> <given-names>BJ</given-names></string-name>, <string-name><surname>Grimshaw</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Wells</surname> <given-names>GA</given-names></string-name>, <string-name><surname>Boers</surname> <given-names>M</given-names></string-name>, <string-name><surname>Andersson</surname> <given-names>N</given-names></string-name>, <string-name><surname>Hamel</surname> <given-names>C</given-names></string-name></person-group>, et al. <article-title>Development of AMSTAR: a measurement tool to assess the methodological quality of systematic reviews</article-title>. <source>BMC medical research methodology</source>. <year>2007</year>;<volume>7</volume>(<issue>1</issue>):<fpage>10</fpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McHugh</surname> <given-names>ML</given-names></string-name></person-group>. <article-title>Interrater reliability: the kappa statistic</article-title>. <source>Biochemia medica</source>. <year>2012</year>;<volume>22</volume>(<issue>3</issue>):<fpage>276</fpage>&#x2013;<lpage>82</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Zechmeister</surname> <given-names>I</given-names></string-name>, <string-name><surname>Winkler</surname> <given-names>R</given-names></string-name>, <string-name><surname>Mad</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Artificial total disc replacement versus fusion for the cervical spine: a systematic review</article-title>. <source>European spine journal</source>. <year>2011</year>;<volume>20</volume>(<issue>2</issue>):<fpage>177</fpage>&#x2013;<lpage>84</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mummaneni</surname> <given-names>PV</given-names></string-name>, <string-name><surname>Burkus</surname> <given-names>JK</given-names></string-name>, <string-name><surname>Haid</surname> <given-names>RW</given-names></string-name>, <string-name><surname>Traynelis</surname> <given-names>VC</given-names></string-name>, <string-name><surname>Zdeblick</surname> <given-names>TA</given-names></string-name></person-group>. <article-title>Clinical and radiographic analysis of cervical disc arthroplasty compared with allograft fusion: a randomized controlled clinical trial</article-title>. <source>Journal of Neurosurgery: Spine</source>. <year>2007</year>;<volume>6</volume>(<issue>3</issue>):<fpage>198</fpage>&#x2013;<lpage>209</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yu</surname> <given-names>L</given-names></string-name>, <string-name><surname>Song</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Yang</surname> <given-names>X</given-names></string-name>, <string-name><surname>Lv</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Systematic review and meta-analysis of randomized controlled trials: comparison of total disk replacement with anterior cervical decompression and fusion</article-title>. <source>Orthopedics</source>. <year>2011</year>;<volume>34</volume>(<issue>10</issue>):<fpage>772</fpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yin</surname> <given-names>S</given-names></string-name>, <string-name><surname>Yu</surname> <given-names>X</given-names></string-name>, <string-name><surname>Zhou</surname> <given-names>S</given-names></string-name>, <string-name><surname>Yin</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Qiu</surname> <given-names>Y</given-names></string-name></person-group>. <article-title>Is cervical disc arthroplasty superior to fusion for treatment of symptomatic cervical disc disease? A meta-analysis</article-title>. <source>Clinical orthopaedics and related research</source>. <year>2013</year>;<volume>471</volume>(<issue>6</issue>):<fpage>1904</fpage>&#x2013;<lpage>19</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Upadhyaya</surname> <given-names>CD</given-names></string-name>, <string-name><surname>Wu</surname> <given-names>J-C</given-names></string-name>, <string-name><surname>Trost</surname> <given-names>G</given-names></string-name>, <string-name><surname>Haid</surname> <given-names>RW</given-names></string-name>, <string-name><surname>Traynelis</surname> <given-names>VC</given-names></string-name>, <string-name><surname>Tay</surname> <given-names>B</given-names></string-name></person-group>, et al. <article-title>Analysis of the three United States Food and Drug Administration investigational device exemption cervical arthroplasty trials: Clinical article</article-title>. <source>Journal of Neurosurgery: Spine</source>. <year>2012</year>;<volume>16</volume>(<issue>3</issue>):<fpage>216</fpage>&#x2013;<lpage>28</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Boselie</surname> <given-names>TF</given-names></string-name>, <string-name><surname>Willems</surname> <given-names>PC</given-names></string-name>, <string-name><surname>van Mameren</surname> <given-names>H</given-names></string-name>, <string-name><surname>de Bie</surname> <given-names>R</given-names></string-name>, <string-name><surname>Benzel</surname> <given-names>EC</given-names></string-name>, <string-name><surname>van Santbrink</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Arthroplasty versus fusion in single&#x2010;level cervical degenerative disc disease</article-title>. <source>The Cochrane Library</source>. <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McAfee</surname> <given-names>PC</given-names></string-name>, <string-name><surname>Reah</surname> <given-names>C</given-names></string-name>, <string-name><surname>Gilder</surname> <given-names>K</given-names></string-name>, <string-name><surname>Eisermann</surname> <given-names>L</given-names></string-name>, <string-name><surname>Cunningham</surname> <given-names>B</given-names></string-name></person-group>. <article-title>A meta-analysis of comparative outcomes following cervical arthroplasty or anterior cervical fusion</article-title>: <source>results from 4 prospective multicenter randomized clinical trials and up to 1226 patients. Spine (Phila Pa 1976)</source>. <year>2012</year>;<volume>37</volume>(<issue>11</issue>):<fpage>943</fpage>&#x2013;<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yang</surname> <given-names>B</given-names></string-name>, <string-name><surname>Li</surname> <given-names>H</given-names></string-name>, <string-name><surname>Zhang</surname> <given-names>T</given-names></string-name>, <string-name><surname>He</surname> <given-names>X</given-names></string-name>, <string-name><surname>Xu</surname> <given-names>S</given-names></string-name></person-group>. <article-title>The incidence of adjacent segment degeneration after cervical disc arthroplasty (CDA)</article-title>: <source>a meta analysis of randomized controlled trials</source>. <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Verma</surname> <given-names>K</given-names></string-name>, <string-name><surname>Gandhi</surname> <given-names>SD</given-names></string-name>, <string-name><surname>Maltenfort</surname> <given-names>M</given-names></string-name>, <string-name><surname>Albert</surname> <given-names>TJ</given-names></string-name>, <string-name><surname>Hilibrand</surname> <given-names>AS</given-names></string-name>, <string-name><surname>Vaccaro</surname> <given-names>AR</given-names></string-name></person-group>, et al. <article-title>Rate of adjacent segment disease in cervical disc arthroplasty versus single-level fusion</article-title>: <source>meta-analysis of prospective studies. Spine</source>. <year>2013</year>;<volume>38</volume>(<issue>26</issue>):<fpage>2253</fpage>&#x2013;<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cepoiu-Martin</surname> <given-names>MMDM</given-names></string-name>, <string-name><surname>Faris</surname> <given-names>PP</given-names></string-name>, <string-name><surname>Lorenzetti</surname> <given-names>DM</given-names></string-name>, <string-name><surname>Prefontaine</surname> <given-names>EB</given-names></string-name>, <string-name><surname>Noseworthy</surname> <given-names>TMDM</given-names></string-name>, <string-name><surname>Sutherland</surname> <given-names>LMDM</given-names></string-name></person-group>. <article-title>Artificial Cervical Disc Arthroplasty</article-title>: <source>A Systematic Review. Spine</source>. <year>2011</year>;<volume>36</volume>(<issue>25</issue>):<fpage>E1623</fpage>&#x2013;<lpage>E33</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gebremariam</surname> <given-names>L</given-names></string-name>, <string-name><surname>Koes</surname> <given-names>BW</given-names></string-name>, <string-name><surname>Peul</surname> <given-names>WC</given-names></string-name>, <string-name><surname>Huisstede</surname> <given-names>BM</given-names></string-name></person-group>. <article-title>Evaluation of treatment effectiveness for the herniated cervical disc: a systematic review</article-title>. <source>Spine (Phila Pa 1976)</source>. <year>2012</year>;<volume>37</volume>(<issue>2</issue>):<fpage>E109</fpage>&#x2013;<lpage>18</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Anderson</surname> <given-names>PA</given-names></string-name>, <string-name><surname>Sasso</surname> <given-names>RC</given-names></string-name>, <string-name><surname>Hipp</surname> <given-names>J</given-names></string-name>, <string-name><surname>Norvell</surname> <given-names>DC</given-names></string-name>, <string-name><surname>Raich</surname> <given-names>A</given-names></string-name>, <string-name><surname>Hashimoto</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Kinematics of the cervical adjacent segments after disc arthroplasty compared with anterior discectomy and fusion: a systematic review and meta-analysis</article-title>. <source>Spine</source>. <year>2012</year>;<volume>37</volume>:<fpage>S85</fpage>&#x2013;<lpage>S95</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gao</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Liu</surname> <given-names>M</given-names></string-name>, <string-name><surname>Li</surname> <given-names>T</given-names></string-name>, <string-name><surname>Huang</surname> <given-names>F</given-names></string-name>, <string-name><surname>Tang</surname> <given-names>T</given-names></string-name>, <string-name><surname>Xiang</surname> <given-names>Z</given-names></string-name></person-group>. <article-title>A meta-analysis comparing the results of cervical disc arthroplasty with anterior cervical discectomy and fusion (ACDF) for the treatment of symptomatic cervical disc disease</article-title>. <source>The Journal of Bone &#x0026; Joint Surgery</source>. <year>2013</year>;<volume>95</volume>(<issue>6</issue>):<fpage>555</fpage>&#x2013;<lpage>61</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bartels</surname> <given-names>RHM</given-names></string-name>, <string-name><surname>Donk</surname> <given-names>R</given-names></string-name>, <string-name><surname>Verbeek</surname> <given-names>ALM</given-names></string-name></person-group>. <article-title>No Justification for Cervical Disk Prostheses in Clinical Practice: A Meta-Analysis of Randomized Controlled Trials</article-title>. <source>Neurosurgery</source>. <year>2010</year>;<volume>66</volume>(<issue>6</issue>):<fpage>1153</fpage>&#x2013;<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fallah</surname> <given-names>A</given-names></string-name>, <string-name><surname>Akl</surname> <given-names>EA</given-names></string-name>, <string-name><surname>Ebrahim</surname> <given-names>S</given-names></string-name>, <string-name><surname>Ibrahim</surname> <given-names>GM</given-names></string-name>, <string-name><surname>Mansouri</surname> <given-names>A</given-names></string-name>, <string-name><surname>Foote</surname> <given-names>CJ</given-names></string-name></person-group>, et al. <article-title>Anterior cervical discectomy with arthroplasty versus arthrodesis for single-level cervical spondylosis: a systematic review and meta-analysis</article-title>. <source>PloS one</source>. <year>2012</year>;<volume>7</volume>(<issue>8</issue>):<fpage>e43407</fpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

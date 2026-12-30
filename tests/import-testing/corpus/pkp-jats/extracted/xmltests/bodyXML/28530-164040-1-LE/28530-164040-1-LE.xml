@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">28530-164040-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Sleep Disturbances Predict Prospective Declines in Resident Physicians&#x2019; Psychological Wellbeing</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Min</surname>
+<given-names initials="A.A.">Alice A</given-names>
+</name>
+<degrees>M.D.</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Sbarra</surname>
+<given-names initials="D.A.">David A</given-names>
+</name>
+<degrees>Ph.D.</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Keim</surname>
+<given-names initials="S.M.">Samuel M</given-names>
+</name>
+<degrees>M.D.</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup> Department of Emergency Medicine, University of Arizona, Tucson, AZ 85721</aff>
+<aff id="aff0002"><sup>2</sup> Department of Psychology, University of Arizona, Tucson, AZ 85721</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding Author: Alice A Min, M.D. Department of Emergency Medicine, University of Arizona, 1842 E. Elm St. Tucson, AZ 85724; Phone (520)626-1280; fax (520)626-1233; email: <email>amin@aemrc.arizona.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2015-05-14">
+<day>14</day>
+<month>05</month>
+<year>2015</year>
+</date>
+<date date-type="accepted" iso-8601-date="2015-06-11">
+<day>11</day>
+<month>06</month>
+<year>2015</year>
+</date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract:</title>
+<p><bold>Objectives:</bold> Medical residency can be a time of increased psychological stress and sleep disturbance. We examine the prospective associations between self-reported sleep quality and resident wellness across a single training year.</p>
+<p><bold>Methods:</bold> Sixty-nine (<italic>N</italic> &#x003D; 69) resident physicians completed the Brief Resident Wellness Profile<sup>4</sup> (<italic>M</italic> &#x003D; 17.66, <italic>SD</italic> &#x003D; 3.45, Range: 0-17) and the Pittsburgh Sleep Quality Index<sup>5</sup> (<italic>M</italic> &#x003D; 6.22, <italic>SD</italic> &#x003D; 2.86, Range: 12-25) at multiple occasions in a single training year. We examined the 1-month lagged effect of sleep disturbances on residents&#x2019; self-reported wellness.</p>
+<p><bold>Results:</bold> Accounting for residents&#x2019; overall level of sleep disturbance across the entire study period, both the concurrent (within-person) within-occasion effect of sleep disturbance, <italic>B</italic> &#x003D; -.20, <italic>SE</italic> &#x003D; .06, <italic>p</italic> &#x003D; .003, 95&#x0025; CI: -.33, -.07, and the lagged within-person effect of resident sleep disturbance, <italic>B</italic> &#x003D; -.15, <italic>SE</italic> &#x003D; .07, <italic>p</italic> &#x003D; .037, 95&#x0025; CI: -.29, -.009, were significant predictors of decreased resident wellness. Increases in sleep disturbances are a <italic>leading indicator</italic> of resident wellness, predicting decreased wellbeing one month later.</p>
+<p><bold>Conclusions:</bold> Sleep quality exerts a significant effect on self-reported resident wellness. Periodic evaluation of sleep quality may alert program leadership and the residents themselves to impending decreases in psychological wellbeing.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>wellness</kwd>
+<kwd>sleep quality</kwd>
+<kwd>residency training</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="7"/>
+<page-count count="9"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction:</title>
+<p>For new physicians, residency training is a time to gain knowledge in their chosen specialty and hone clinical skills. Many resident physicians, however, also experience significant psychological stress and sleep deprivation, both of which have detrimental effects on learning and clinical performance. Among residents, feelings of burnout, fatigue, depression, sleepiness, and reduced quality of life are all independently associated with an increased risk of future self-perceived major medical errors.<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> Reforms in graduate medical education (e.g., duty hour restrictions) are aimed at reducing fatigue. However, the issue of resident psychological distress persists. A method to help residency program leadership measure and intervene on fatigue and decreasing wellness may identify impending issues before clinical performance and personal wellbeing are affected. In a study spanning nine months, we evaluated whether within-person variability in residents&#x2019; sleep quality predicted changes in their overall self-reported wellness over time.</p>
+</sec>
+<sec id="s0002">
+<title>Methods:</title>
+<p>At a large teaching hospital, sixty-nine (<italic>N</italic> &#x003D; 69) resident physicians at variable post-graduate years from a range of specialties completed the standardized, Brief Resident Wellness Profile<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup> (BRWP; <italic>M</italic> &#x003D; 17.66, <italic>SD</italic> &#x003D; 3.45, Range: 0-17) and the Pittsburgh Sleep Quality Index<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup> (PSQI; <italic>M</italic> &#x003D; 6.22, <italic>SD</italic> &#x003D; 2.86, Range: 12-25) at multiple occasions beginning in September of a single training year (range 1 &#x2013; 9 completed reports, 182 total observations). The BRWP asked participants to rate items about their general levels of psychological stress, satisfaction with their residency and life in general, and enthusiasm for their career goals; the PSQI is a subjective measure of sleep disturbance, which asks participants to rate the quality of their sleep in the prior 30 days, including how often they have has trouble falling asleep, how often they have used sleep medication, and how often they have had trouble staying awake while performing activities of daily living. Both measures provide reliable and valid information in their respective domains<sup>2,3</sup>, and the PSQI is a widely-used self-reported assessment of subjective sleep disturbance.<sup><xref ref-type="bibr" rid="cit0004">4</xref></sup> The study was approved by the local institutional review board.</p>
+<p>(<xref ref-type="fig" rid="t0001">Table 1</xref>)</p>
+<fig id="t0001">
+<graphic xlink:href="28530-164040-1-LE_F0001.jpg"/>
+</fig>
+<p>The trajectory of self-reported resident wellness over the entire study period was modeled using a linear mixed model<sup><xref ref-type="bibr" rid="cit0005">5</xref></sup> that treated PSQI scores at each occasion as a time-varying predictor. PSQI scores were person-centered against each physician&#x2019;s average sleep disturbance scores across the entire assessment period. We examined the 1-month lagged effect of within-person sleep disturbances on residents&#x2019; self-reported wellness accounting for concurrent sleep disturbance and, to control for between-person effects, residents&#x2019; average sleep disturbance across the entire assessment period (as a level-2 covariate in the mixed model).</p>
+</sec>
+<sec id="s0003">
+<title>Results:</title>
+<p>A basic multilevel growth model revealed no systematic declines (i.e., linear change) in resident wellness across the training year, <italic>B</italic> &#x003D; -.04, <italic>SE</italic> &#x003D; .07<italic>, p</italic> &#x003D; .51, 95&#x0025; CI: -.19, .09. Accounting for residents&#x2019; overall level of sleep disturbance across the entire study period, both the concurrent (within-person) within-occasion effect of sleep disturbance, <italic>B</italic> &#x003D; -.20, <italic>SE</italic> &#x003D; .06, <italic>p</italic> &#x003D; .003, 95&#x0025; CI: -.33, -.07, and the lagged within-person effect of resident sleep disturbance, <italic>B</italic> &#x003D; -.15, <italic>SE</italic> &#x003D; .07, <italic>p</italic> &#x003D; .037, 95&#x0025; CI: -.29, -.009, were significant predictors of decreased resident wellness. Increases in sleep disturbances are a <italic>leading indicator</italic> of resident wellness, predicting decreased subjective wellbeing one month later (accounting for concurrent sleep problems). In a reverse model, with sleep disturbances as the outcome, lagged wellness does not predict future sleep disturbances, and these effects remained stable after accounting for residents&#x2019; medical specialty.</p>
+<p>In calibrated terms, residents reporting two months of sleep disturbance that fell, for example, at one standard deviation above their own average sleep disturbance reported experiencing .22 of a standard deviation decrease in their overall wellness scores. For residents who reported sleeping well in general (at or below the mean on the PSQI across the entire study period), this change does not have a meaningful effect on their overall wellness (i.e., the change predicts variability entirely within the high range of resident wellness). For residents who reported high levels of sleep disturbance across the study period (at or above one standard deviation of the mean on PSQI scores across the entire study period), two months of sleep disturbances (relative to a person&#x2019;s own mean scores) has the effect of shifting wellness scores to the 30<sup>th</sup> percentile or below. Thus, from an intervention standpoint, residents at the highest risk for clinically meaningful decreases in their psychological wellbeing appear to be those who reported a worsening of already poor sleep.</p>
+</sec>
+<sec id="s0004">
+<title>Discussion:</title>
+<p>Fatigue and wellness clearly impact residents&#x2019; training and clinical performance. Papp et al<sup><xref ref-type="bibr" rid="cit0006">6</xref></sup> found that sleep loss and fatigue had major impact on all areas of residents&#x2019; lives. Learning and cognition were affected as fatigue cased a lack of motivation and difficulty with higher-order thinking. Job performance, including less professional communication with staff, lack of empathy for patient and families, resistance to performing tasks, and perceived medical errors, also was impacted by sleep deprivation. Residents&#x2019; personal lives, specifically physical and emotional health and interpersonal relationships, suffered from fatigue and sleep loss as well<sup><xref ref-type="bibr" rid="cit0006">6</xref></sup>.</p>
+<p>Our findings suggest that sleep quality exerts a significant <italic>and</italic> meaningful lagged effect on self-reported resident wellness. This finding was robust over a variety of specialties and all levels of training. Program directors may find this useful to predict and prevent declines in the wellness of their residents. It has been shown that people experiencing persistent sleep problems are 3.5 times more likely to experience a subsequent depressive episode than people without sleep problems<sup><xref ref-type="bibr" rid="cit0007">7</xref></sup>. Periodic evaluation of the residents&#x2019; sleep quality may alert program leadership and the residents themselves to impending decreases in psychological wellbeing and provide an opportunity for intervention before negative effects on their learning, job performance, and personal lives are significant.</p>
+<p>The findings from this study should be considered in light of its limitations. The overall sample size was relatively small, but the repeated assessments bolster the statistical power to detect significant effects in the prospective mixed model. In addition, the measurement of wellness and sleep disturbance were both subjective and it would be beneficial to have multiple methods of assessment. Future studies should measure the effect of wellness and sleep quality on clinical performance as evaluated by supervising faculty or In-Training Examination scores. Another limitation of this study is the effect confounding variables on wellness and sleep quality, including work hours and personal life stressors. We attempted to obtain wellness scores from domestic partners of residents; however, the responses were limited. A critical goal for future research on sleep and wellness will be to replicate the lagged effect and rule-out competing explanations due to confounding variables.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>Future research to further evaluate the validity and utility of tools to predict issues in decreased wellness is needed. Our findings suggest that poor sleep quality is an indicator of future (self-reported) decreases in resident wellness, which suggests that poor sleep may presage declines in psychological wellbeing.</p>
+</sec>
+<sec id="s0006">
+<title>Notes on Contributors</title>
+<p>Alice A. Min, MD is an Assistant Professor of Emergency Medicine at the University of Arizona. She is an Associate Program Director for the Emergency Medicine residency program.</p>
+<p>David A. Sbarra, PhD is an Associate Professor of Psychology and Director of the Doctoral Program in Clinical Psychology at the University of Arizona.</p>
+<p>Samuel M. Keim, MD is a Professor and Chair of the Department of Emergency Medicine at the University of Arizona.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>The authors wish to thank Richard Bootzin, Ph.D., for valuable input on the assessment of sleep quality.</p>
+<sec id="s0007">
+<title>Declarations of Interest</title>
+<p>The authors report no declarations of interest.</p>
+</sec>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>West</surname> <given-names>CP</given-names></string-name>, <string-name><surname>Tan</surname> <given-names>AD</given-names></string-name>, <string-name><surname>Habermann</surname> <given-names>TM</given-names></string-name>, <string-name><surname>Sloan</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Shanafelt</surname> <given-names>TD</given-names></string-name></person-group>. <article-title>Association of resident fatigue and distress with perceived medical errors</article-title>. <source><italic>JAMA</italic></source>. <year>2009</year>;<volume>302</volume>(<issue>12</issue>):<fpage>1294</fpage>-<lpage>1300</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Keim</surname> <given-names>SM</given-names></string-name>, <string-name><surname>Mays</surname> <given-names>MZ</given-names></string-name>, <string-name><surname>Williams</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Serido</surname> <given-names>J</given-names></string-name>, <string-name><surname>Harris</surname> <given-names>RB</given-names></string-name></person-group>. <article-title>Measuring wellness among resident physicians</article-title>. <source><italic>Medical Teacher</italic></source>. <year>2006</year>;<volume>28</volume>(<issue>4</issue>):<fpage>370</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Buyssee</surname> <given-names>DJ</given-names></string-name>, <string-name><surname>Reynolds</surname> <given-names>CF</given-names></string-name>, <string-name><surname>Monk</surname> <given-names>TH</given-names></string-name>, <string-name><surname>Berman</surname> <given-names>SR</given-names></string-name>, <string-name><surname>Kupfer</surname> <given-names>DJ</given-names></string-name></person-group>. <article-title>The Pittsburgh Sleep Quality Index: A new instrument for psychiatric practice and research</article-title>. <source><italic>Psychiatry Research</italic></source>. <year>1989</year>;<volume>28</volume>:<fpage>193</fpage>-<lpage>213</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hayashino</surname>, <given-names>Y.</given-names></string-name>, <string-name><surname>Yamazaki</surname>, <given-names>S.</given-names></string-name>, <string-name><surname>Takegami</surname>, <given-names>M.</given-names></string-name>, <string-name><surname>Nakayama</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Sokejima</surname>, <given-names>S.</given-names></string-name>, &#x0026; <string-name><surname>Fukuhara</surname>, <given-names>S</given-names></string-name></person-group>. (<year>2010</year>). <article-title>Association between number of comorbid conditions, depression, and sleep quality using the Pittsburgh Sleep Quality Index: Results from a population-based survey</article-title>. <source>S<italic>leep Medicine</italic></source>, <volume>11</volume>, <fpage>366</fpage>-<lpage>371</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Singer</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Willett</surname> <given-names>JB</given-names></string-name></person-group>. <source>Applied longitudinal data analysis: Modeling change and event occurrence</source>. <publisher-loc>London</publisher-loc>: <publisher-name>Oxford University Press</publisher-name>; <year>2003</year>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Papp</surname> <given-names>KK</given-names></string-name>, <string-name><surname>Stoller</surname> <given-names>EP</given-names></string-name>, <string-name><surname>Sage</surname> <given-names>P</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>The effects of sleep loss and fatigue on resident-physicians: a multi-institutional mixed-method study</article-title>. <source><italic>Acad Med</italic></source>. <year>2004</year>;<volume>79</volume>:<fpage>394</fpage>-<lpage>406</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Johnson</surname>, <given-names>E. O.</given-names></string-name>, <string-name><surname>Roth</surname>, <given-names>T.</given-names></string-name>, &#x0026; <string-name><surname>Breslau</surname>, <given-names>N</given-names></string-name></person-group>. (<year>2006</year>). <article-title>The association of insomnia with anxiety disorders and depression: Exploration of the direction of risk</article-title>. <source><italic>Journal of Psychiatric Research</italic></source>, <volume>40</volume>(<issue>8</issue>), <fpage>700</fpage>-<lpage>708</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

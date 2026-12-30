@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5760-14492-1-AT</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Linnaeus: alive and well</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="1"/>
+<table-count count="0"/>
+<ref-count count="9"/>
+<page-count count="5"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>Carl Linn&#x00E9;, more widely known as Carolus Linnaeus, died in 1778 but his spirit lives on in the many classification systems he developed, as well as in a more recent Swedish innovation, the Linnaeus Database [<xref ref-type="bibr" rid="cit0001">1</xref>], a major contributor to an understanding of ageing from a life course perspective. Linnaeus is widely regarded as the founder of modern taxonomy, responsible (in 1735) for introducing the concept of hierarchical ordering of botanical and zoological classification.</p>
+<fig id="uf0001">
+<caption><title>Alexander Roslin&#x2019;s portrait of Carl von Linn&#x00E9; from 1775</title></caption>
+<graphic xlink:href="10494-34636-4-RV_F0001.jpg"/>
+</fig>
+<p>Although new ways of measuring and categorising natural sciences were developed long ago, very little was then known about the health of populations. Sweden, in the tradition of Linnaeus, has categorised all deaths in its population, by cause, age and sex to observe trends in mortality; the first annual summary tables were presented almost one hundred years ago, in 1911 [<xref ref-type="bibr" rid="cit0002">2</xref>]. The allocation of a unique personal number to all Swedish citizens and in-migrants facilitated a national data base which is envied by many countries still grappling with the difficulty of accurately assessing basic aspects their population&#x2019;s health.</p>
+<p>National hospital registers can be a useful resource for epidemiological research [<xref ref-type="bibr" rid="cit0003">3</xref>], but few have a personalised registration number to allow linkages to national vital statistics. Sweden, prompted by the development of new multi-disciplinary approaches to research as part of the Ageing and Living Conditions (ALC) programme, established at Ume&#x00E5; University in 2006, is now favoured with a demographic data base for longitudinal analyses of health status, cognitive functioning, and socio-economic conditions in the ageing population.</p>
+<p>The Linnaeus Data base, established in 2009, encompasses socio-economic and demographic information taken from registers administered by Statistics Sweden (vital statistics) and the National Board of Health and Welfare (hospital in-patient data and discharge diagnoses). It includes annually updated information about family networks, mobility, employment, retirement and residence for the entire Swedish population for the period 1990 to 2006 (more than 12 million individuals); it is planned to extend this from 1986 to 2008. In addition, two important data bases have been added and linked. The first relates to a large population based health screening program spanning two decades, the V&#x00E4;sterbotten Intervention Programme (VIP), owned by V&#x00E4;sterbotten County Council [<xref ref-type="bibr" rid="cit0004">4</xref>]. This large population-based screening programme provides additional information on self-reported health, quality of life, social support and networking as well as a wide range of behaviours such as tobacco and alcohol use and physical activity patterns for over 89,000 people since 1985. The second data base, known as the Betula database, developed in 1988 by the Department of Psychology at the University of Ume&#x00E5; [<xref ref-type="bibr" rid="cit0005">5</xref>], further expands the range of information by including details on 4,500 individuals on daily living, critical life events, and cognitive functions related to aspects of the development of memory function and health in adult and late life. The data from these two registers were sent to Statistics Sweden for linkage using personal identification numbers into national data bases and subsequent anonymisation, resulting in strongly linked but non-identifiable individual data being available, under strict conditions, for use by researchers associated with the University-wide ALC programme. The Linnaeus Database also includes everyone covered in the national censuses for 1960, 1970, 1980 and 1990 with similar, but less detailed information [<xref ref-type="bibr" rid="cit0001">1</xref>]. The full data set contains 55 million records.</p>
+<p>Because of obvious security concerns, the Linnaeus Database contains no personal names, personal identity numbers, addresses, or other identifiers that can be linked to real people. The data are preserved in a secure data server at the Centre for Population Studies in the University of Ume&#x00E5;; the data server and researchers who use it are only connected through a closed network. This is both a strength and a limitation. As such it is not a public data base, but rather one restricted to use by bona fide researchers who follow strict protocols as to its use.</p>
+<p>There are other important databases in Europe, some of them accessible to the public, but many have as their prime interest benefit:risk ratios of pharmaceuticals, drug safety, adverse events and rare diseases; many are funded by the pharmaceutical industry. One such network, led by the European Medicines Agency is the European Network of CEntres for Pharmaco-epidemiology and Pharmaco-vigilance (ENCePP, <ext-link ext-link-type="uri" xlink:href="http://www.encepp.eu/">http://www.encepp.eu/</ext-link>) which provides a database of European Union research centres and networks with expertise in pharmaco-epidemiology and pharmaco-vigilance.</p>
+<p>Only one of the of accessible patient registers, the General Practice research database operating in the United Kingdom, offers longitudinal data linked to other health care data sources. Described as the world&#x2019;s largest computerised data base of anonymised longitudinal medical records, comprising 4 million patients from 500 practices, it is useful, especially for the pharmaceutical industry, for investigating drug utilisation and treatment patterns, but is unable to address interdisciplinary questions related to the changing impact of social and economic phenomenon on population groups or population processes, such as ageing. Most of the available data sources are based on voluntary reports such as adverse events, prescription monitoring, disease registries, administrative data bases, primary care electronic patient records, or pharmacy dispensing databases. Efforts to work collaboratively to expand the denominators of these disparate sources are hampered by different formats, definitions, variability in quality of data entry, let alone cost of access for research purposes.</p>
+<p>At a time when many countries, especially in Europe, are facing the challenges of population ageing, the Linnaeus Database provides a vital source of longitudinal data for multidisciplinary research on ageing cohorts for a wide range of disciplines (medicine, social sciences and the humanities), to investigate how aspects of living conditions such as economics, society, health and cognition, interact and shape the experience of successful ageing. Its ability to scrutinise the trends in care and support burdens in different geographical contexts makes this an invaluable investment for Sweden in general and Swedish researchers in the ALC programme and their collaborators in particular. The challenge will be to balance the necessary security and access restrictions with an environment conducive to researchers so that they might fully exploit the riches of the legacy of Linnaeus and observe the experience of ageing in a way that enlightens our societal responses.</p>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Malmberg</surname> <given-names>G</given-names>,</string-name> <string-name><surname>Nilsson</surname> <given-names>LG</given-names>,</string-name> <string-name><surname>Weinehall</surname> <given-names>L.</given-names></string-name></person-group> <article-title>Longitudinal data for interdisciplinary ageing research. Design of the Linnaeus Database</article-title>. <source><italic>Scand J Public Health</italic></source> <year>2010</year>: <volume>38</volume>:<fpage>761</fpage>-<lpage>767</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Byass</surname> <given-names>P.</given-names></string-name></person-group> <article-title>The imperfect world of global health estimates</article-title>. <source><italic>PLoS Medicine</italic></source> <year>2010</year>; <volume>7</volume>:<fpage>e1001006</fpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vestergaard</surname> <given-names>M</given-names>,</string-name> <string-name><surname>Obel</surname> <given-names>C</given-names>,</string-name> <string-name><surname>Henriksen</surname> <given-names>TB</given-names>,</string-name> <string-name><surname>Christensen</surname> <given-names>J</given-names>,</string-name> <string-name><surname>Madsen</surname> <given-names>KM</given-names>,</string-name></person-group> <article-title>Ostergaard JR et al. The Danish National Hospital Register is a valuable study base for epidemiologic research in febrile seizures</article-title>. <source><italic>J Clin Epidemiol</italic></source>. <year>2006</year> <volume>59</volume>:<fpage>61</fpage>-<lpage>66</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Norberg</surname> <given-names>M</given-names>,</string-name> <string-name><surname>Wall</surname> <given-names>S</given-names>,</string-name> <string-name><surname>Boman</surname> <given-names>K</given-names>,</string-name> <string-name><surname>Weinehall</surname> <given-names>L.</given-names></string-name></person-group> <article-title>The V&#x00E4;sterbotten Intervention Programme: Background, design and implications</article-title>. <source><italic>Glob Health Action</italic></source> <year>2010</year>, <volume>3</volume>:<fpage>4643</fpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nilsson</surname> <given-names>L-G</given-names>,</string-name> <string-name><surname>B&#x00E4;ckman</surname> <given-names>L</given-names>,</string-name> <string-name><surname>Nyberg</surname> <given-names>L</given-names>,</string-name> <string-name><surname>Erngrund</surname> <given-names>K</given-names>,</string-name> <string-name><surname>Adolfsson</surname> <given-names>R</given-names>,</string-name> <string-name><surname>Bucht</surname> <given-names>G</given-names></string-name> <etal>et al.</etal></person-group> <article-title>The Betula prospective cohort study: Memory, health, and aging</article-title>. <source><italic>Aging, Neuropsychology and Cognition</italic></source> <year>1997</year> <volume>4</volume>:<fpage>1</fpage>-<lpage>32</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">25991-142184-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Re-demonstration without Remediation &#x2013; A Missed Opportunity? A National Survey of Internal Medicine Clerkship Directors</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Hawthorne</surname>
+<given-names initials="M.R.">Mary R.</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Chretien</surname>
+<given-names initials="K.C.">Katherine C.</given-names>
+</name>
+<degrees>MD</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Torre</surname>
+<given-names initials="D.">Dario</given-names>
+</name>
+<degrees>MD, MPH, PHD</degrees>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Chheda</surname>
+<given-names initials="S.G.">Shobhina G.</given-names>
+</name>
+<degrees>MD, MPH</degrees>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Clinical Associate Professor of Medicine Director, Third Year Clerkship in Medicine University of Massachusetts Medical School</aff>
+<aff id="aff0002"><sup>2</sup>Associate Professor of Medicine George Washington University</aff>
+<aff id="aff0003"><sup>3</sup>Associate Professor of Medicine Vice Chair of Education Drexel University College of Medicine</aff>
+<aff id="aff0004"><sup>4</sup>Associate Professor of Medicine Director of Clinical Education University of Wisconsin School of Medicine and Public Health</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2014-09-11"><day>11</day><month>09</month><year>2014</year></date>
+<date date-type="accepted" iso-8601-date="2014-10-29"><day>29</day><month>10</month><year>2014</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Background: Many different components factor into the final grade assigned for the internal medicine clerkship. Failure of one or more of these requires consideration of remedial measures.</p>
+<p>Purpose: To determine which assessment components are used to assign students a passing grade for the clerkship, and what remediation measures are required when students do not pass a component.</p>
+<p>Methods: A national cross-sectional survey of Clerkship Directors in Internal Medicine (CDIM) institutional members was conducted in April 2011. The survey included sections on remediation, grading practices, and demographics. The authors analyzed responses using descriptive and comparative statistics.</p>
+<p>Results: Response rate was 73% (86/113). Medicine clerkships required students to pass the following components: clinical evaluations 83 (97%), NBME subject exam 76 (88%), written assignments 40 (46%), OSCE 35 (41%), in-house written exam 23 (27%), mini-CEX 19 (22%). When students failed a component of the clerkship for the first time, 55 schools (64%) simply allowed students to make up the component, while only 16 (18%) allowed a simple make-up for a second failure. Additional ward time was required by 24 schools (28%) for a first-time failure of one component of the clerkship and by 49 (57%) for a second failure. The presence or absence of true remedial measures in a school was not associated with clerkship director academic rank, grading scheme, or percent of students who failed the clerkship in the previous year.</p>
+<p>Conclusions: Most schools required passing clinical evaluations and NBME subject exam components to pass the medicine clerkship, but there was variability in other requirements. Most schools allowed students to simply re-take the component failed for a first-time failure. This study raises the question of whether true remediation is being undertaken before students are asked to re-demonstrate competence in a failed area of the clerkship to be ready for the subinternship level.</p>
+</abstract>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="17"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Background</title>
+<p>Medical schools are charged with the responsibility of making sure that graduates are clinically competent to enter residency.<xref ref-type="bibr" rid="cit0001">1</xref> To accomplish this goal, medical schools must first be able to identify learners who are struggling, implement programs that will address gaps and then allow students to re-demonstrate to establish competence.<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0003">3</xref>,<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0005">5</xref> Yates et al identified that 10 to 15% of medical students struggle with performance in medical school.6 Identification of struggling students has been the topic of many studies in the medical literature.<xref ref-type="bibr" rid="cit0007">7</xref>-<xref ref-type="bibr" rid="cit0011">11</xref> Students may struggle because of poor knowledge base, inadequate communication skills, shyness, poor test-taking ability, substance abuse, depression or medical illness (among other reasons).<xref ref-type="bibr" rid="cit0012">12</xref> When students underperform on one or more areas of the clerkship, clerkship directors are faced with the task of crafting remediation plans for those students.<xref ref-type="bibr" rid="cit0011">11</xref> Some schools have policies that specify the remedial measures required for particular failures, while others may tailor remediation plans based on individual student needs.<xref ref-type="bibr" rid="cit0012">12</xref>,<xref ref-type="bibr" rid="cit0013">13</xref>,<xref ref-type="bibr" rid="cit0014">14</xref> Durning et al and Artino et al described the use of a self-regulated learning perspective to help struggling students to identify their areas of weakness as well as the root causes of their struggles so that more effective remediation plans can be designed.<xref ref-type="bibr" rid="cit0011">11</xref>,<xref ref-type="bibr" rid="cit0013">13</xref> Cleland et al, in a systematic review of the literature in 2013, found that most remediation interventions are aimed at improving performance on standardized tests and that there is no agreement on which interventions actually work.<xref ref-type="bibr" rid="cit0004">4</xref> Hauer et al<xref ref-type="bibr" rid="cit0003">3</xref> identified a four-step process for remediation that includes (1) Use of multiple assessment tools to identify deficiencies; (2) Diagnosis of problems and development of an individualized learning plan; (3) Provision of instruction that includes deliberate practice, feedback and reflection; (4) Reassessment and certification of competence.</p>
+<p>Medicine clerkship students at medical schools across the country are evaluated by a number of different methods, including clinical performance evaluations, OSCE&#x2019;s, written examinations, mini-CEX exams, written assignments and assessments of professionalism. Failure of a component of the clerkship is one way in which a struggling learner may be identified.</p>
+<p>Clerkship directors are then faced with the task of deciding how these students should remediate and/or re-demonstrate competence in the failed component.<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0003">3</xref>,<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0005">5</xref> Little is known about what remediation strategies are used most in clinical clerkships. In this study, we sought to determine which strategies are used by clerkship directors at U.S. and Canadian medical schools regarding remediation and re-demonstration of failed components of the medicine clerkship.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>In April 2011, Clerkship Directors in Internal Medicine (CDIM) conducted its annual, confidential, on-line survey of its institutional members. An invitation to submit questions for the 2011 survey was extended to all CDIM members in October 2010.</p>
+<p>Questions were selected for inclusion based on topic priority, relevance to the mission of CDIM and question quality. Survey items were reviewed and edited for clarity by the CDIM Research Committee. Questions were then presented and approved by CDIM Council. The CDIM Research Committee pilot-tested the questions and additional revisions were made. The survey was sent out by email in April 2011 and up to 3 additional contacts were made to non-responders by email.</p>
+<p>The survey consisted of five sections. One section contained demographic information of the respondents including academic rank, age, gender and academic role. One section asked about grading practices in the clerkship, including grading schema used on the clerkship (for example, Honors, High Pass, Pass, Low Pass, Fail) and percentage of students who failed the clerkship each year.<xref ref-type="bibr" rid="cit0016">16</xref> The section on remediation/re- demonstration of components in the medicine clerkship consisted of five structured questions. Respondents were asked which clerkship components were required to be passed in order to pass the clerkship. Respondents were also asked what steps were required after students failed a component of the clerkship for the first time and after the second time.</p>
+<p>We used descriptive statistics to explain the data. We used the chi-square statistic to examine the association between remediation and faculty rank; responses were dichotomized into remediation versus only re-demonstration (i.e. re-taking the failed component). We also looked at the association between remediation and grading scheme (i.e. Honors, High Pass, Pass, Fail/ ABCD/ Honors, Pass, Fail) used in the clerkship using the chi-square statistic, as well as between remediation and average percent of students who failed the clerkship in the last academic year using t-tests. All analysis was conducted using SAS Enterprise Guide, version 4.3 (SAS Institute, Cary, NC).</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>The survey response rate was 73% (85/113). Of these, 51% were male (43/85), 43% female (37/85), and 6% (5/85) did not answer the question. Most were associate professors (48%; 41), 24% (20) were assistant professors and 21% (18) were full professors. The majority (88%; 75) were the core medicine clerkship director.</p>
+<p>In response to which components of the medicine clerkship were required to pass the clerkship, schools required students to pass the following components: clinical evaluations (97%; 83), NBME subject examination (88%; 76), written assignments (46%; 40), OSCE (41%; 35), in-house written examination (27%; 23) and mini-CEX (22%; 19). Under &#x201C;Other&#x201D;, respondents listed student presentations, observed history and physical examinations, reflective essays, participation in team-based learning sessions, portfolios, on-line learning modules (e.g. SIMPLE Cases), diagnosis logs, and other quizzes/examinations. Table 1 shows the number of components required to pass the clerkship.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>The number of components required to pass the internal medicine clerkship.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Number of components required to pass</th>
+<th align="left">Number of clerkships (%) n=84*</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="char" char=".">1</td>
+<td align="char" char=".">1 (1)</td>
+</tr>
+<tr>
+<td align="char" char=".">2</td>
+<td align="char" char=".">16 (19)</td>
+</tr>
+<tr>
+<td align="char" char=".">3</td>
+<td align="char" char=".">28 (33)</td>
+</tr>
+<tr>
+<td align="char" char=".">4</td>
+<td align="char" char=".">20 (24)</td>
+</tr>
+<tr>
+<td align="char" char=".">5</td>
+<td align="char" char=".">13 (15)</td>
+</tr>
+<tr>
+<td align="char" char=".">6</td>
+<td align="char" char=".">4 (5)</td>
+</tr>
+<tr>
+<td align="char" char=".">7</td>
+<td align="char" char=".">1 (1)</td>
+</tr>
+<tr>
+<td align="char" char=".">8</td>
+<td align="char" char=".">1 (1)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><label>*</label><p>1 participant had missing responses</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>With regard to what &#x201C;remedial&#x201D; measures were required when students failed a component of the clerkship for the first time, 55 schools (64%) simply allowed students to make up (i.e. re-demonstrate) the component while only 16 (18%) allowed a simple make-up if that component was failed a second time. Twenty-four schools (28%) required additional ward time for a first-time failure of one component, while 49 (57%) required additional ward time for a second failure Fourteen schools (16%) required additional independent study time for a first-time failure of a component, while 9 (10%) required this for a second failure. Faculty-supervised study was required by schools (7%) for a first failure and by 17 schools (20%) for a second failure. Additional assignments were required by 5 schools (6%) for a first time failure and by 17 schools (20%) for a second time failure (Table 2).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>After failing a clerkship component for the first and second time, what remediation is required before making up the component failed?</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">&#160;</th>
+<th align="left">First time N (%)</th>
+<th align="left">Second time N (%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">None; simply make up component failed</td>
+<td align="char" char=".">55 (64)</td>
+<td align="char" char=".">16 (18)</td>
+</tr>
+<tr>
+<td align="left">Additional ward time</td>
+<td align="char" char=".">24 (28)</td>
+<td align="char" char=".">49 (57)</td>
+</tr>
+<tr>
+<td align="left">Additional independent study time</td>
+<td align="char" char=".">14 (16)</td>
+<td align="char" char=".">9 (10)</td>
+</tr>
+<tr>
+<td align="left">Faculty supervised study</td>
+<td align="char" char=".">6 (7)</td>
+<td align="char" char=".">17 (20)</td>
+</tr>
+<tr>
+<td align="left">Additional assignments</td>
+<td align="char" char=".">5 (6)</td>
+<td align="char" char=".">9 (10)</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>When additional remedial time was required, the amounts of time required for remediation for a first time failure was 1-2 weeks for 4 schools (5%), 3-4 weeks for 20 schools (23%), 5-8 weeks for 5 schools (6%) and greater than 8 weeks for 6 schools (7%). For second-time failures, 3-4 weeks were required by 12 schools (14%), 5-6 weeks by 6 schools (7%) and 7-12 weeks by 26 schools (30%).</p>
+<p>There was no association found between presence of remediation and faculty rank of respondents, nor were there associations found between presence of remediation and grading scheme or percent of students who failed the clerkship in the previous academic year.</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Most people would agree that a major goal of medical school training is to graduate physicians who are competent. Epstein and Hundert <xref ref-type="bibr" rid="cit0017">17</xref> defined professional competence as &#x201C;the habitual and judicious use of communication, knowledge, technical skills, clinical reasoning, emotions, values and reflection in daily practice for the benefit of the individual and community being served.&#x201D; Assessing competence with this definition in mind requires a multi-faceted approach and is not a simple task. In a national sample of clerkship directors in internal medicine, we found that a majority of schools required passing clinical performance evaluations and the NBME subject examination in order to pass the medicine clerkship. There was considerable variability in what other components were required, and 80% of clerkships required 3 or more components to be passed. In addition, clerkship directors at many schools considered solely re-taking the failed component to be &#x201C;remediation&#x201D;.</p>
+<p>As very few students fail the medicine clerkship,<xref ref-type="bibr" rid="cit0016">16</xref> relying on clerkship failure as a way to identify students who are not competent is likely insufficient. However, our finding that most clerkships include multiple assessments give us additional opportunities to identify and help struggling learners. We can re-conceptualize failure of a component of the clerkship and not of the entire clerkship as a new way of identifying lack of competence. This identification of deficiencies is the first step of the four-step remediation process described by Hauer.<xref ref-type="bibr" rid="cit0003">3</xref> Currently, our study suggests when students fail a component of the clerkship for the first time, more than half of schools proceed with a re-take of the component as the next step. Therefore, many clerkships are missing the opportunity to appropriately remediate the learner as they are moving directly to re- demonstration, Step 4 of the Hauer model without consideration of specifically diagnosing the underlying problem and creating an individualized learning plan, Step 2, or facilitating opportunities for deliberate practice and feedback, Step 3.</p>
+<p>We recommend that once a student is identified as not meeting competence through failing a component of the clerkship, it would be beneficial for clerkship directors to reflect and diagnose the underlying problem. For example, a failure of the NBME subject examination could represent lack of medical knowledge, a student who struggles with standardized test taking, an anxiety disorder or other root causes. The clerkship director may need assistance from others in the medical school with the diagnostic process. After the root cause of the deficiency is identified, an individualized learning plan can be developed. The student then should be provided opportunities for deliberate practice and feedback. In the example of a NBME subject examination failure due to poor medical knowledge, this may involve structured reading with review of performance on sample questions; failure due to poor standardized test-taking may involve a review of test-taking strategies and completing timed tests. Only after successful completion of a remediation plan would students be asked to re-demonstrate via re-taking of the exam.</p>
+<p>This same 4-step model could be applied to &#x201C;failure&#x201D; of other components. If a student has failed clinical performance on the wards, the simple re-demonstration through completing another month on the wards may not be sufficient to truly remediate the student. Once again, this common practice suggests a missed opportunity for remediation. The learner often goes undiagnosed and the fundamental cause of component failure such as deficits in clinical reasoning, struggles with communication skills, or professionalism issues are unaddressed.</p>
+<p>In this survey, clerkship directors at many schools considered solely re-taking the failed component to be &#x201C;remediation&#x201D;. We would argue that while re-demonstration is necessary, it is not sufficient remediation. We found no correlation between the use of re- demonstration as sole remediation and the academic rank of the clerkship director, the grading scheme of the school or the percentage of failing students at the school. The lack of remediation prior to re-demonstration when a student first fails a component may contribute to the second-time failure of a student on a given component. Our data suggest that it is rare, even with a second component failure, for a remediation strategy to involve a faculty-directed plan. Though it can be argued that successful re-demonstration is the ultimate goal, studies have shown that when students require additional months or semesters to complete required courses, they are significantly more likely to have problems in residency.<xref ref-type="bibr" rid="cit0011">11</xref> Students who repeatedly fail parts of the clerkship are those who may struggle in subsequent residency training. Perhaps if remediation were required in addition to re-demonstration, we would be more likely to address the fundamental reasons learners continue to struggle.</p>
+<p>It is likely that some required components of the medicine clerkship beyond the NBME subject examination assess multiple competency domains. Therefore, a component failure may not clearly map to a particular competency domain. If clerkship directors adopt systems of evaluation that are more clearly matched with competency domains, as are currently being adopted in residency programs, assessment may more clearly assist with identification of specific deficiencies. This could benefit in diagnosis of the learner and development of an appropriate individualized learning plan. Current clerkship assessment systems may mask struggling learners because of compensatory grading schema that allow for strengths in one domain to compensate for deficiencies in other domains.</p>
+<p>There are several limitations to this study. Responders were asked what they required when a student did not pass a component and when they responded with only requirements for re-demonstration, we assumed remediation was not required. It is possible that defining re-demonstration and remediation for responders may have led to different responses. We were unable to link responses for remediation strategies with specific component failures if more than one component was required to pass the clerkship. Not all medicine clerkships in the U.S. and Canada have institutional membership in CDIM, although the majority (79%; 113/143) had institutional membership in 2011. This was a cross-sectional survey study subject to response bias.</p>
+<p>Medical educators have a societal responsibility to identify trainees who are not competent and only graduate them when they demonstrate competence and readiness to assume the additional responsibilities and functions of the next level of practice. We also have a responsibility to our trainees to best guide them toward achieving needed competence. Through seizing opportunities to identify students who have not reached competence and following the next steps of a remediation program including diagnosing the deficiency, developing an individualized learning plan and allowing opportunities for deliberate practice and feedback <italic>prior</italic> to re-demonstration, educators on the medicine clerkship can hopefully give students a better chance at success in their future endeavors.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dudek</surname>, <given-names>Nancy L</given-names></string-name>; <string-name><surname>Marks</surname>, <given-names>Meredith B</given-names></string-name>; <string-name><surname>Regehr</surname>, <given-names>Glenn</given-names></string-name></person-group>. <article-title>Failure to fail; the perspectives of clinical supervisors</article-title>. <source>Acad. Med</source>. <year>2005</year>; <volume>80</volume> (<issue>10</issue>); <fpage>584</fpage>-<lpage>587</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hemmer</surname>, <given-names>Paul A</given-names></string-name>.; <string-name><surname>Pangaro</surname>, <given-names>Louis N</given-names></string-name></person-group>. <article-title>Natural History of Knowledge Deficiencies following Clerkships</article-title>. <source>Acad. Med</source>. <year>2002</year>; <volume>77</volume>, <fpage>350</fpage>-<lpage>353</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hauer</surname>, <given-names>Karen E</given-names></string-name>.; <string-name><surname>Ciccone</surname>, <given-names>Andrea</given-names></string-name>; <string-name><surname>Henzel</surname>, <given-names>Thomas R</given-names></string-name>.; <string-name><surname>Katsufrakis</surname>, <given-names>Peter</given-names></string-name>; <string-name><surname>Miller</surname>, <given-names>Stephen H</given-names></string-name>.; <string-name><surname>Norcross</surname>, <given-names>William A</given-names></string-name>.; <string-name><surname>Papadakis</surname>, <given-names>Maxine A</given-names></string-name>.; <string-name><surname>Irby</surname>, <given-names>David M</given-names></string-name></person-group>. <article-title>Remediation of the deficiencies of physicians across the continuum from medical school to practice: a thematic review of the literature</article-title>. <source>Acad. Med</source>. <year>2009</year>, <volume>84</volume> (<issue>12</issue>), <fpage>1822</fpage>-<lpage>1832</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cleland</surname>, <given-names>Jennifer</given-names></string-name>; <string-name><surname>Leggett</surname>, <given-names>Heather</given-names></string-name>; <string-name><surname>Saunders</surname>, <given-names>John</given-names></string-name>; <string-name><surname>Costa</surname>, <given-names>Manuel</given-names></string-name>; <string-name><surname>Patel</surname>, <given-names>Rakesh</given-names></string-name>; <string-name><surname>Moffat</surname>, <given-names>Mandy</given-names></string-name></person-group>. <article-title>The remediation challenge: theoretical and methodological insights from a systematic review</article-title>. <source>Med. Ed</source>. <year>2013</year>; <volume>47</volume>, <fpage>242</fpage>-<lpage>251</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hauer</surname>, <given-names>Karen E</given-names></string-name>; <string-name><surname>Teherani</surname>, <given-names>Arianne</given-names></string-name>; <string-name><surname>Kerr</surname>, <given-names>Kathleen M</given-names></string-name>.; <string-name><surname>Irby</surname>, <given-names>David M</given-names></string-name>.: <string-name><surname>O&#x2019;Sullivan</surname>, <given-names>Patricia</given-names></string-name></person-group>. <article-title>Consequences within medical schools for students with poor performance on a medical school standardized patient comprehensive assessment</article-title>. <source>Acad. Med</source>. <year>2009</year>; <volume>84</volume>(<issue>5</issue>), <fpage>663</fpage>-<lpage>668</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yates</surname>, <given-names>J</given-names></string-name>.; <string-name><surname>James</surname>, <given-names>D</given-names></string-name></person-group>. <article-title>Predicting the strugglers: A case control study of students at Nottingham University Medical School</article-title>. <source>BMJ</source>. <year>2006</year>; <volume>332</volume>: <fpage>1000</fpage>-<lpage>1013</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cleland</surname>, <given-names>Jennifer</given-names></string-name> and <string-name><surname>Patel</surname>, <given-names>Rakesh</given-names></string-name></person-group>. <article-title>Focus on underperformance and how to address this</article-title>. <source>The Clinical Teacher</source>. <year>2012</year>; <volume>9</volume>:<fpage>65</fpage>-<lpage>66</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hicks</surname>, <given-names>Patricia</given-names></string-name>; <string-name><surname>Cox</surname>, <given-names>Susan M</given-names></string-name>.; <string-name><surname>Espey</surname>, <given-names>Eve L</given-names></string-name>.; <string-name><surname>Goepfert</surname>, <given-names>Alice</given-names></string-name>; <string-name><surname>Bienstock</surname>, <given-names>Jessica</given-names></string-name>; <string-name><surname>Erickson</surname>, <given-names>Sonya</given-names></string-name>; <string-name><surname>Hammoud</surname>, <given-names>Maya M</given-names></string-name>.; <string-name><surname>Katz</surname>, <given-names>Nadine T</given-names></string-name>.; <string-name><surname>Krueger</surname>, <given-names>Paul M</given-names></string-name>.; <string-name><surname>Neutens</surname>, <given-names>James J</given-names></string-name>.; <string-name><surname>Peskin</surname>, <given-names>Edward</given-names></string-name>; <string-name><surname>Pusheck</surname>, <given-names>Elizabeth E</given-names></string-name></person-group>. <article-title>To the point: Medical education reviews &#x2013; dealing with student difficulties in the clinical setting</article-title>. <source>Am J Obstet. Gynecol</source>. <year>2005</year>: <volume>193</volume>: <fpage>1915</fpage>-<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Lavin</surname>, <given-names>B</given-names></string-name>.; <string-name><surname>Pangaro</surname>, <given-names>L</given-names></string-name></person-group>. <article-title>Internship ratings as a validity outcome measure for an evaluation system to identify inadequate clerkship performance</article-title>. <source>Acad. Med</source>. <year>1998</year>. pdf.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Freilsen</surname>, <given-names>Sandra L</given-names></string-name>.; <string-name><surname>Baker</surname>, <given-names>Elizabeth A</given-names></string-name>.; <string-name><surname>Papp</surname>, <given-names>Klara K</given-names></string-name>.; <string-name><surname>Durning</surname>, <given-names>Steven J</given-names></string-name></person-group>.; <article-title>More about struggling students</article-title>. <source>Acad. Med</source>. <year>2009</year>, <volume>84</volume> (<issue>2</issue>): <fpage>152</fpage>-<lpage>153</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Durning</surname>, <given-names>Steven J</given-names></string-name>.; <string-name><surname>Cleary</surname>, <given-names>Timothy J</given-names></string-name>.; <string-name><surname>Saunders</surname>, <given-names>John</given-names></string-name>; <string-name><surname>Hemmer</surname>, <given-names>Paul</given-names></string-name>; <string-name><surname>Kokotailo</surname>, <given-names>Patricia</given-names></string-name>; <string-name><surname>Artino</surname>, <given-names>Anthony</given-names></string-name></person-group>. <article-title>Perspective: Viewing &#x201C;strugglers&#x201D; through a different lens: how a self-regulated perspective can help medical educators with assessment and remediation</article-title>. <source>Acad. Med</source>. <year>2011</year>, <volume>86</volume> (<issue>4</issue>): <fpage>488</fpage>-<lpage>495</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Reteguiz</surname>, <given-names>M.D</given-names></string-name></person-group>. <article-title>Relationship between anxiety and standardized patient test performance in the medicine clerkship</article-title>. <source>J Gen Intern Med</source>. <year>2006</year>, <volume>21</volume>: <fpage>415</fpage>-<lpage>418</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>White</surname>, <given-names>Casey B</given-names></string-name>.; <string-name><surname>Ross</surname>, <given-names>Paula T</given-names></string-name>.; <string-name><surname>Gruppen</surname>, <given-names>Larry D</given-names></string-name></person-group>. <article-title>Remediating students&#x2019; failed OSCE performances at one school: the effects of self-assessment, reflection and feedback</article-title>. <source>Acad. Med</source>. <year>2009</year>, <volume>84</volume> (<issue>5</issue>): <fpage>651</fpage>-<lpage>654</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Magarian</surname>, <given-names>G.J</given-names></string-name>.; <string-name><surname>Campbell</surname>, <given-names>S.M</given-names></string-name></person-group>. <article-title>A tutorial for students demonstrating adequate skills but inadequate knowledge after completing a medicine clerkship at the Oregon Health Sciences University</article-title>. <source>Acad. Med</source>. <year>1992</year>, pdf.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Artino</surname>, <given-names>Anthony</given-names></string-name>; <string-name><surname>Hemmer</surname>, <given-names>Paul</given-names></string-name>; <string-name><surname>Durning</surname>, <given-names>Steven</given-names></string-name></person-group>. <article-title>Using self-regulated learning theory to understand the beliefs, emotions and behaviors of struggling medical students</article-title>. <source>Acad. Med</source>. <year>20ll</year>, <volume>86</volume>(<issue>10</issue>): <fpage>835</fpage>-<lpage>838</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lang</surname>, <given-names>V.J</given-names></string-name>.; <string-name><surname>Chheda</surname>, <given-names>S.G</given-names></string-name>.; <string-name><surname>Kogan</surname>, <given-names>J.R</given-names></string-name>.; <string-name><surname>Muntz</surname>, <given-names>M.D</given-names></string-name>.; <string-name><surname>Lee</surname>, <given-names>W.W.</given-names></string-name>, <string-name><surname>Battistone</surname>, <given-names>M.J</given-names></string-name>.; <string-name><surname>Hayton</surname>, <given-names>A</given-names></string-name>.; <string-name><surname>Fazio</surname>, <given-names>S.B</given-names></string-name>.; <string-name><surname>Okuliar</surname> <given-names>C</given-names></string-name>.; <string-name><surname>LaRochelle</surname>, <given-names>J.S</given-names></string-name></person-group>. <article-title>Proceedings of the 2013 Annual Meeting of the Clerkship Directors of Internal Medicine</article-title>. <source>Teach Learn Med (in press)</source>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Epstein</surname>, <given-names>R.M</given-names></string-name>.; <string-name><surname>Hundert</surname>, <given-names>E.M</given-names></string-name></person-group>. <article-title>Defining and assessing professional competence</article-title>. <source>JAMA</source>. <year>2002</year>, <month>Jan</month> <day>9</day>, <volume>287</volume>(<issue>2</issue>): <fpage>226</fpage>-<lpage>35</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

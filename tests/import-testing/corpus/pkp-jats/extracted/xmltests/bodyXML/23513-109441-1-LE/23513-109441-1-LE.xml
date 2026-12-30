@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">23513-109441-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Are payers treating orphan drugs differently?</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Cohen</surname>
+<given-names initials="J.P.">Joshua P.</given-names>
+</name>
+<degrees>PhD</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Felix</surname>
+<given-names initials="A.">Abigail</given-names>
+</name>
+<degrees>BA</degrees>
+</contrib>
+<aff id="aff0001">Tufts Center for the Study of Drug Development 75 Kneeland Street, Suite 1100 Boston, Massachusetts 02111</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding author: Joshua P. Cohen Tufts Center for the Study of Drug Development 75 Kneeland Street, Suite 1100 Boston, Massachusetts 02111 United States Email: <email>Joshua.Cohen@tufts.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="accepted" iso-8601-date="2013-12-05">
+<day>05</day>
+<month>12</month>
+<year>2013</year>
+</date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Some orphan drugs can cost hundreds of thousands of dollars annually per patient. As a result, payer sensitivity to the cost of orphan drugs is rising, particularly in light of increased numbers of new launches in recent years. In this paper, we examine payer coverage in the U.S., England and Wales, and the Netherlands of outpatient orphan drugs approved between 1983 and 2012, as well as the 11 most expensive orphan drugs. We found that orphan drugs have more coverage restrictions than non-orphan drugs in all three jurisdictions. From an economic perspective, the fact that a drug is an orphan product or has a high per-unit price per s&#x00E9; should not imply a special kind of evaluation by payers, or necessarily the imposition of more coverage restrictions. Payers should consider the same set of decision criteria they do with respect to non-orphan drugs: Disease severity, availability of treatment alternatives, level of unmet medical need, and cost-effectiveness; criteria that justifiably may be taken into account and traded off against one another in prescribing and reimbursement decisions for orphan drugs.</p>
+</abstract>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="23"/>
+<page-count count="8"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Historically, high development costs associated with bringing a drug to market and limited potential for revenues discouraged companies from developing products for diseases impacting small numbers of patients. Rare disease populations were therefore &#x201C;orphaned&#x201D; or neglected and given relatively few treatment options. In order to address this public health need, in 1983 the U.S. government passed the Orphan Drug Act (ODA).[<xref ref-type="bibr" rid="cit0001">1</xref>] With the establishment of 7 years of market exclusivity, development tax credits, and a shorter Food and Drug Administration (FDA) approval period, the ODA lowers barriers to innovation and fosters development of treatments for diseases affecting fewer than 200,000 individuals. As such, the law has been an unequivocal success. To illustrate, in the decade prior to 1983 only 34 orphan products were marketed, whereas between 1983 and 2009 FDA approved 275 orphan drugs for 337 orphan indications.[<xref ref-type="bibr" rid="cit0002">2</xref>] In fact, during the 2000s, orphan products comprised 22&#x0025; of all new molecular entities and 26&#x0025; of all biologics receiving FDA approval.[<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0003">3</xref>] In 2000, the European Medicines Agency enacted similar orphan drug regulations, with a 10 year period of marketing exclusivity. In turn, this has led to a significant proliferation of orphan product approvals in Europe as well.[<xref ref-type="bibr" rid="cit0004">4</xref>]</p>
+<p>Some orphan drugs can cost payers hundreds of thousands of dollars annually per patient. Generally, with few alternative therapies available, payers have had reduced negotiating power vis-&#x00E0;-vis pricing.[<xref ref-type="bibr" rid="cit0005">5</xref>,<xref ref-type="bibr" rid="cit0006">6</xref>]Payer sensitivity to the cost of orphan drugs is rising, particularly in light of recent launches of high cost products.[<xref ref-type="bibr" rid="cit0007">7</xref>] As a result, orphan drugs are increasingly subject to formulary restrictions. For example, in recent years U.S. payers have shifted from fixed co-payments per prescription to &#x201C;co-insurance&#x201D; for most orphan drugs. That is, the patient&#x2019;s out-of-pocket expenses are calculated as a percentage of the drug&#x2019;s cost. This shift was designed to control prescription utilization and spending.[<xref ref-type="bibr" rid="cit0008">8</xref>] Co-insurance percentages have on average risen from 15&#x0025; to 28&#x0025; in the past decade.[<xref ref-type="bibr" rid="cit0009">9</xref>,<xref ref-type="bibr" rid="cit0010">10</xref>] Given the level of prices of many orphan drugs, this represents a significant shift of the cost burden onto the patient. Also, in therapeutic classes with multiple orphan options, such as colorectal cancer and chronic myeloid leukemia, U.S. payers are differentiating among orphan drugs by granting preferred formulary status to certain drugs, and non-preferred to others.[<xref ref-type="bibr" rid="cit0010">10</xref>] Furthermore, payers are adding prior authorization to many orphan drugs as a condition of reimbursement, or requiring clinical diagnostic tests prior to prescribing. In Europe, orphan drug prices are under substantial pressure from health authorities. To illustrate, in the Netherlands, the Ministry of Health is asking drug manufacturers to voluntarily reduce prices to &#x201C;acceptable&#x201D; price levels.[<xref ref-type="bibr" rid="cit0011">11</xref>,<xref ref-type="bibr" rid="cit0012">12</xref>] Moreover, in the U.K., the National Institute for Health and Clinical Excellence (NICE) is reviewing the &#x201C;very high price of drugs for people who suffer from rare conditions&#x201D; in an apparent attempt to force manufacturers to agree to price reductions when drugs do not perform as predicted.[<xref ref-type="bibr" rid="cit0012">12</xref>] Orphan drug reimbursement is facing similar challenges, leading to increased numbers of coverage denials by other European health authorities, as well as other restrictions on reimbursement.[<xref ref-type="bibr" rid="cit0013">13</xref>]</p>
+</sec>
+<sec id="s0002">
+<title>Orphan drug coverage in the U.S., England and Wales, and the Netherlands</title>
+<p>To examine the current status of orphan drug coverage, we analyzed regulatory approval and reimbursement data concerning two subsets of orphan drugs: 1. Outpatient orphan drugs approved between 1983 and 2012; 2. Orphan drugs costing payers over &#x0024;225,000 annually per patient.</p>
+<p>1. Coverage of outpatient orphan drugs approved between 1983 and 2012</p>
+<p>In the U.S., Faden and Huskamp analyzed Medicare Part D (self-administered drugs) coverage of 99 outpatient orphan drugs approved by the FDA between 1983 and 2008.[<xref ref-type="bibr" rid="cit0014">14</xref>] They found a coverage rate of 85&#x0025; of Medicare Part D payers. This implies that 15&#x0025; of the drugs were not covered by at least one plan. The coverage percentage is lower than the average percentage of non-orphan drugs covered.[<xref ref-type="bibr" rid="cit0015">15</xref>][<xref ref-type="bibr" rid="cit0016">16</xref>][<xref ref-type="bibr" rid="cit0017">17</xref>] Faden and Huskamp found that orphan drugs were usually placed in the highest cost sharing tier, and almost invariably subject to co-insurance in which patients pay a variable percentage of the cost of a medication instead of fixed co-payments per prescription. Most payers institute a maximum amount patients are responsible for in terms of out-of-pocket costs. This can, however, be as much as tens of thousands of dollars per year per patient. Prior authorization was the most widely used form of utilization management. This condition of reimbursement requires that a prescriber obtain approval from a payer to prescribe a specific drug. Prior authorization was used by at least one plan for 80&#x0025; of the covered orphan drugs.</p>
+<p>Using Medicare&#x2019;s Formulary Plan Finder,[<xref ref-type="bibr" rid="cit0018">18</xref>] we examined coverage by 10 leading Medicare Part D plans (the largest plans in terms of numbers of covered Medicare beneficiaries) of 17 outpatient orphan drugs approved from 2009 through 2012. We found very similar numbers. Three of 17 (18&#x0025;) were not covered by at least one plan. Prior authorization was used by at least one plan for 82&#x0025; of the 2009-2012 approvals.</p>
+<p>Analyzing the set of 116 FDA-approved outpatient orphan drugs between 1983 and 2012, we found that in England and Wales, 98 drugs were approved by the British Medicines and Healthcare Products Regulatory Agency (MHRA) or European Medicines Agency (EMA). Thirty-six orphan products were reviewed by NICE. Twenty-one were given positive recommendations, 15 negative recommendations (not reimbursed), and 12 conditionally reimbursed. The 42&#x0025; rejection rate &#x2013; 15 out of 36 - is higher than the coverage rate reported for non-orphan drugs in previous studies.[<xref ref-type="bibr" rid="cit0015">15</xref>][<xref ref-type="bibr" rid="cit0016">16</xref>] And the percentage of covered drugs that are conditionally reimbursed (33&#x0025;) is higher as well. Official policy states that drugs approved by MHRA and not reviewed by NICE are by default covered by the National Health Service. However, this is evidently a flawed presumption in some instances. Patients may be denied access to certain orphan drugs that have been granted marketing authorization because NICE has not reviewed them.[<xref ref-type="bibr" rid="cit0018">18</xref>] The majority of patients in England and Wales are exempt from any co-payment, while those who were not exempt pay a nominal fee of about &#x00A3;10 per prescription.</p>
+<p>Examining the set of FDA-approved outpatient orphan drugs between 1983 and 2012, we found that in the Netherlands, 98 of the 116 drugs were approved by the Dutch Medicines Evaluation Board (CBG) or EMA. Ninety-two of the 98 were reviewed by the Dutch Health Insurance Board (CVZ). Seventy-nine were covered, 13 (14&#x0025;) were denied reimbursement, and 22 (24&#x0025;) were conditionally reimbursed. The rejection rate of 14&#x0025; and the percentage of conditionally reimbursed products (24&#x0025;) are higher than the respective rates for non-orphan drugs.[<xref ref-type="bibr" rid="cit0015">15</xref>][<xref ref-type="bibr" rid="cit0016">16</xref>] Six drugs were approved and not reviewed. Formally, drugs approved by CEB and not reviewed by CVZ are by default covered in the Netherlands. Patients in the Netherlands were exempt from any co-payment for any of the covered drugs.</p>
+<p>Sources: National Institute for Health and Clinical Excellence - <ext-link ext-link-type="uri" xlink:href="http://nice.org.uk">http://nice.org.uk</ext-link>; Dutch Health Insurance Board - <ext-link ext-link-type="uri" xlink:href="http://medicijnkosten.nl">http://medicijnkosten.nl</ext-link>; Dutch Health Care Authority - <ext-link ext-link-type="uri" xlink:href="http://nza.nl">http://nza.nl</ext-link>; Dutch Health Insurance Board - <ext-link ext-link-type="uri" xlink:href="http://www.fk.cvz.nl">http://www.fk.cvz.nl</ext-link> ; British Medicines and Healthcare Products Regulatory Agency - <ext-link ext-link-type="uri" xlink:href="http://www.mhra.gov.uk/index.htm#page&#x003D;DynamicListMedicines">http://www.mhra.gov.uk/index.htm#page&#x003D;DynamicListMedicines</ext-link>; Dutch Medicines Evaluation Board - <ext-link ext-link-type="uri" xlink:href="http://www.cbg-meb.nl/cbg/en/default.htm">http://www.cbg-meb.nl/cbg/en/default.htm</ext-link>;</p>
+<p>2. The over &#x0024;225,000 club</p>
+<p><xref ref-type="table" rid="t0002">Table 2</xref> below shows 11 orphan drugs which cost payers over &#x0024;225,000 per U.S. patient annually. All 11 are FDA-approved. Nine are physician-administered injectables. Two are outpatient oral medications. Note, after being approved by the EMA rilonacept was withdrawn in Europe. We observe that in the U.S. Medicare Part B covers the nine physician-administered drugs, while all Part D plans covered the two outpatient drugs. For Medicare Part B drugs, Medicare beneficiaries pay 20&#x0025; co-insurance.<sup><xref ref-type="fn" rid="citl0001">1</xref></sup> On average, for the two Medicare Part D drugs, co-insurance was 28&#x0025; across the 10 leading Part D plans. The Dutch CVZ placed eculizumab, imiglucerase, galsulfase, alglucosidase, idursulfase, agalsidase beta, and ivacaftor on its &#x201C;special list&#x201D; of &#x201C;expensive&#x201D; medications, with an earmarked budget. This follows a trend in Europe. Under pressure from patient advocacy groups and health care providers, to counteract the possibility of non-coverage of certain orphan drugs a number of health authorities have allocated earmarked resources to the pharmaceutical treatment of certain rare diseases to ensure patient access.[<xref ref-type="bibr" rid="cit0019">19</xref>] The C1 esterase inhibitor and rilonacept were not on the &#x201C;special list;&#x201D; the latter drug because it has been or withdrawn from the market. Teduglutide is not reimbursed. And in late 2012 CVZ advised the Ministry of Health to exclude agalsidase beta from coverage for all indications and alglucosidase alfa from coverage for those suffering from the non-classic form of Pompe disease.<sup><xref ref-type="fn" rid="citl0002">2</xref></sup> In England and Wales, the C1 esterase inhibitor was approved by MHRA, but placed on the &#x201C;Black Triangle&#x201D; list for &#x201C;intense&#x201D; post-marketing surveillance. NICE did not review any of the 11 drugs listed in <xref ref-type="table" rid="t0002">Table 2</xref>. However, the British Minister of Health advised against coverage of eculizumab, despite no NICE assessment. As was said above, patients may be denied access to certain orphan drugs that have been granted marketing authorization in the absence of NICE reviews.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Orphan drug reimbursement in England and Wales and the Netherlands</title></caption>
+<table>
+<thead>
+<tr>
+<th valign="top"></th>
+<th valign="top"><bold>England and Wales</bold></th>
+<th valign="top"><bold>The Netherlands</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top"><bold>Health authority</bold></td>
+<td valign="top">National Institute for Health and Clinical Excellence</td>
+<td valign="top">Health Insurance Board</td>
+</tr>
+<tr>
+<td valign="top"><bold>Number of drugs approved by drug regulatory agency (MHRA/CBG)</bold></td>
+<td align="center">98</td>
+<td align="center">98</td>
+</tr>
+<tr>
+<td valign="top"><bold>Number of drugs reviewed by health authority</bold></td>
+<td align="center">36</td>
+<td align="center">92</td>
+</tr>
+<tr>
+<td valign="top"><bold>Number of drugs covered<xref ref-type="fn" rid="tfn0001">&#x002A;</xref></bold></td>
+<td align="center">21</td>
+<td align="center">79</td>
+</tr>
+<tr>
+<td valign="top"><bold>Number of drugs rejected by health authority or by at least one plan</bold></td>
+<td align="center">15</td>
+<td align="center">13</td>
+</tr>
+<tr>
+<td valign="top"><bold>Number of drugs conditionally covered</bold></td>
+<td align="center">12<xref ref-type="fn" rid="tfn0002">&#x002A;&#x002A;</xref></td>
+<td align="center">22</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001"><label>&#x002A;</label><p>Either covered by the Dutch Health Insurance Board or given a &#x201C;positive recommendation&#x201D; by NICE.</p></fn>
+<fn id="tfn0002"><label>&#x002A;&#x002A;</label><p>Six of the drugs were given indications restrictions; 6 were subject to so-called patient access schemes. Here, access is granted while clinical- and cost-effectiveness evidence is generated in a post-marketing study.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Eleven orphan drugs with annual costs per U.S. patient of more than &#x0024;225,000</title></caption>
+<table>
+<thead>
+<tr>
+<th valign="top"><bold>Orphan drug (trade name)</bold></th>
+<th valign="top"><bold>Indication</bold></th>
+<th valign="top"><bold>Annual cost per patient, U.S. &#x0024;</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">Agalsidase beta (Fabrazyme)</td>
+<td valign="top">Fabry disease</td>
+<td align="center">&#x0024;239,000</td>
+</tr>
+<tr>
+<td valign="top">Lomitapide (Juxtapid)</td>
+<td valign="top">Homozygous familial hypercholesterolemia</td>
+<td align="center">&#x0024;250,000</td>
+</tr>
+<tr>
+<td valign="top">Rilonacept (Arcalyst)</td>
+<td valign="top">Cryopyrin-associated periodic syndromes</td>
+<td align="center">&#x0024;250,000</td>
+</tr>
+<tr>
+<td valign="top">Teduglutide (Gattex)</td>
+<td valign="top">Short bowel syndrome</td>
+<td align="center">&#x0024;295,000</td>
+</tr>
+<tr>
+<td valign="top">Imiglucerase (Cerezyme)</td>
+<td valign="top">Type 1 Gaucher disease</td>
+<td align="center">&#x0024;300,000</td>
+</tr>
+<tr>
+<td valign="top">Ivacaftor (Kalydeco)</td>
+<td valign="top">Cystic Fibrosis</td>
+<td align="center">&#x0024;325,000</td>
+</tr>
+<tr>
+<td valign="top">Galsulfase (Naglazyme)</td>
+<td valign="top">Mucopolysaccharidosis VI</td>
+<td align="center">&#x0024;441,000</td>
+</tr>
+<tr>
+<td valign="top">Idursulfase (Elaprase)</td>
+<td valign="top">Mucopolysaccharidosis I and II</td>
+<td align="center">&#x0024;475,000</td>
+</tr>
+<tr>
+<td valign="top">Eculizumab (Soliris)</td>
+<td valign="top">Paroxysmal nocturnal hemoglobinuria</td>
+<td align="center">&#x0024;486,000</td>
+</tr>
+<tr>
+<td valign="top">C1 esterase inhibitor (Cinryze)</td>
+<td valign="top">Hereditary angioedema prophylaxis</td>
+<td align="center">&#x0024;487,000</td>
+</tr>
+<tr>
+<td valign="top">Alglucosidase alfa (Myozyme)</td>
+<td valign="top">Pompe disease</td>
+<td align="center">&#x0024;575,000</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Compiled from Herper M. [<xref ref-type="bibr" rid="cit0021">21</xref>], Hyde R et al. [<xref ref-type="bibr" rid="cit0007">7</xref>], and Tilles S et al. [<xref ref-type="bibr" rid="cit0022">22</xref>]</p>
+<p>This study&#x2019;s most important limitation is that we only included two European countries in our analysis. Therefore, we cannot necessarily generalize from findings in the U.K. and the Netherlands to other European countries.</p>
+</sec>
+<sec id="s0003">
+<title>Policy Implications</title>
+<p>From our analysis we see that currently orphan drugs have more coverage restrictions than non-orphan drugs in the U.S., U.K., and the Netherlands. Whether this can be considered a rational response to the rise in numbers of launches of costly orphan drugs remains to be seen. Health authorities may be responding to price independent of other factors, such as budget impact. Fears that growth in orphan drug expenditures will be unsustainable in the long run may not be justified, in part due to limited budget impact.[<xref ref-type="bibr" rid="cit0023">23</xref>] To illustrate, the products listed in <xref ref-type="table" rid="t0002">Table 2</xref> are very expensive in terms of per-unit price. Nevertheless, the total number of patients prescribed these drugs is quite low. In some cases only a few hundred people in the U.S. and Europe are affected by the disease in question; e.g., Mucopolysaccharidosis I, III, and VI. In others, such as Fabry disease, homozygous familial hypercholesterolemia, and Type 1 Gaucher disease only a few thousand individuals in the U.S. and Europe are impacted. Indeed, the share of the total pharmaceutical market represented by orphan drugs is presently quite low at 3.5&#x0025;.[<xref ref-type="bibr" rid="cit0023">23</xref>] It will likely reach 4.5&#x0025; by 2016.[<xref ref-type="bibr" rid="cit0023">23</xref>] This percentage is expected to subsequently level off owing to a diminished growth rate in orphan drug approvals as well as patent expirations of existing orphan drugs.</p>
+<p>From an economic perspective, therefore, it would not make sense to single out orphan drugs based on their per-unit price. Nor would it be sound policy to segment budgets in such a way that certain orphan drugs arbitrarily receive a special allotment. This kind of preferential treatment may benefit the loudest voices among patient advocates, which is not necessarily equitable. Surely, orphan drugs should be subject to similar types of clinical-, cost-effectiveness, and budget impact analyses as non-orphan drugs. Also, health authorities should provide justification of orphan drug reimbursement decisions using a myriad of criteria, some of which may be traded off against one another. In some instances, for example, budget impact may trump poor cost-effectiveness. In others, disease severity or lack of treatment alternatives may override poor cost-effectiveness. Hence, from a payer perspective high cost orphan drugs with treatment alternatives, such as the C1 esterase inhibitor, should be handled differently from, say, agalsidase beta that has no such alternative. The same reasoning should apply to non-orphan drugs. In sum, the fact that a drug is an orphan product or has a high per-unit price per s&#x00E9; should not imply a special kind of evaluation by payers. [<xref ref-type="bibr" rid="cit0012">12</xref>]</p>
+<p>Finally, there is a constructive model for improving patient access to orphan drugs using a forward-thinking, evidence-based approach: Use of coverage with evidence development in cases in which evidence at launch is lacking, inconclusive, or controversial. Here, payers temporarily provide access to a product while reviewing its effectiveness and safety. They may revisit their decision to reimburse in light of newly generated evidence.</p>
+</sec>
+</body>
+<back>
+<fn-group>
+<fn id="citl0001"><label>1</label><p>Note, between 85% and 90% of Medicare beneficiaries have supplemental insurance coverage which covers a portion of the co-insurance.</p></fn>
+<fn id="citl0002"><label>2</label><p>Both drugs are temporarily being covered, as in early 2013 the Minister of Health overruled CVZ&#x2019;s decision.</p></fn>
+</fn-group>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>[1]</label><mixed-citation publication-type="book"><source>Orphan Drug Regulations (57 FR 62076), December 29, 1992 and 21 CFR Part 316 et seq</source></mixed-citation></ref>
+<ref id="cit0002"><label>[2]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Blankart</surname> <given-names>CR</given-names></string-name>, <string-name><surname>Stargardt</surname> <given-names>T</given-names></string-name>, <string-name><surname>Schreyogg</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Availability of and access to orphan drugs: an international comparison of pharmaceutical treatments for pulmonary arterial hypertension, Fabry disease, hereditary angioedema and chronic myeloid leukemia</article-title>. <source><italic>Pharmacoeconomics</italic></source> <year>2011</year>; <volume>29</volume>:<fpage>63</fpage>-<lpage>82</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>[3]</label><mixed-citation publication-type="journal"><person-group person-group-type="editor"><string-name><surname>Kaitin</surname> <given-names>KI</given-names></string-name></person-group>, ed. <source>U.S. Orphan Product Designations More Than Doubled From 2000-02 to 2006-08: Tufts Center for the Study of Drug Development Impact Report</source>. <publisher-loc>Boston, Massachusetts</publisher-loc>: <publisher-name>Tufts Center for the Study of Drug Development</publisher-name>; <month>Jan/Feb</month> <year>2010</year>:<volume>12</volume>(<issue>1</issue>).</mixed-citation></ref>
+<ref id="cit0004"><label>[4]</label><mixed-citation publication-type="journal"><collab>European Parliament</collab>: <article-title>Regulation (EC) No 141/2000 of the European Parliament and of the Council of 16 December 1999 on Orphan Medicinal Products</article-title>. <source><italic>Official Journal of the European Communities</italic></source> <year>2000</year>;<volume>22</volume> <issue>1</issue>. <comment>2000, L 18/1</comment></mixed-citation></ref>
+<ref id="cit0005"><label>[5]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Seoane-Vazquez</surname> <given-names>E</given-names></string-name>, <string-name><surname>Rodriguez-Monguio</surname> <given-names>R</given-names></string-name>, <string-name><surname>Szeinbach</surname> <given-names>SL</given-names></string-name>, <string-name><surname>Visaria</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Incentives for orphan drug research and development in the United States</article-title>. <source><italic>Orphanet J Rare Dis</italic></source> <year>2008</year>;<volume>3</volume>:<fpage>33</fpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>[6]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rosenberg-Yunger</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Daar</surname> <given-names>A</given-names></string-name>, <string-name><surname>Thorsteinsdottir</surname> <given-names>H</given-names></string-name>, <string-name><surname>Martin</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Priority setting for orphan drugs: an international comparison</article-title>. <source><italic>Health Pol</italic></source> <year>2011</year>; <volume>10</volume>:<fpage>25</fpage>-<lpage>34</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>[7]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hyde</surname> <given-names>R</given-names></string-name>, <string-name><surname>Dobrovolny</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Oprhan Drug pricing and Payer Management in the United States: Are We Approaching the Tipping Point?</article-title> <source><italic>Am Health Drug Benefits</italic></source> <year>2010</year>;<volume>3</volume>(<issue>1</issue>):<fpage>15</fpage>-<lpage>23</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>[8]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Largent</surname> <given-names>E</given-names></string-name>, <string-name><surname>Pearson</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Which orphans will find a home: the rule of rescue in resource allocation for rare diseases</article-title>. <source><italic>Hastings Center Rep</italic></source> <year>2012</year>; <volume>42</volume>:<fpage>27</fpage>-<lpage>34</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>[9]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Klepser</surname> <given-names>D</given-names></string-name>, <string-name><surname>Huether</surname> <given-names>J</given-names></string-name>, <string-name><surname>Handke</surname> <given-names>L</given-names></string-name>, <string-name><surname>Williams</surname> <given-names>C</given-names></string-name></person-group>. <article-title>Effect on drug utilization and expenditures of a cost-share change from co-payment to co-insurance</article-title>. <source><italic>J Managed Care Pharmacy</italic></source> <year>2007</year>; <volume>13</volume>: <fpage>765</fpage>-<lpage>777</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>[10]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cohen</surname> <given-names>JP</given-names></string-name>, <string-name><surname>Malins</surname> <given-names>A</given-names></string-name>, <string-name><surname>Shahpurwala</surname> <given-names>Z</given-names></string-name></person-group>. <article-title>Compared to US practice, evidence-based reviews in Europe appear to lead to lower prices for some drugs</article-title>. <source><italic>Health Aff</italic></source> <year>2013</year>;<volume>32</volume>:<fpage>762</fpage>-<lpage>770</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>[11]</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Bennett</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Orphan drug prices under siege in austerity-minded Europe</article-title>. <source><italic>Bloomberg News</italic></source>. <month>Apr</month> <day>7</day>, <year>2013</year>. <comment><ext-link ext-link-type="uri" xlink:href="http://www.bloomberg.com/news/2013-04-07/orphan-drug-prices-under-siege-in-austerity-minded-europe.html">http://www.bloomberg.com/news/2013-04-07/orphan-drug-prices-under-siege-in-austerity-minded-europe.html</ext-link></comment></mixed-citation></ref>
+<ref id="cit0012"><label>[12]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hughes-Wilson</surname> <given-names>W</given-names></string-name>, <string-name><surname>Palma</surname> <given-names>A</given-names></string-name>, <string-name><surname>Schuurman</surname> <given-names>A</given-names></string-name>, <string-name><surname>Simoens</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Paying for the orphan drug system: break or bend? Is it time for a new evaluation system for payers in Europe to take account of new rare disease treatments?</article-title> <source><italic>Orphanet J Rare Diseases</italic></source> <year>2012</year>; <volume>7</volume>:<fpage>74</fpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>[13]</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Denis</surname> <given-names>A</given-names></string-name>, <string-name><surname>Simoens</surname> <given-names>S</given-names></string-name>, <string-name><surname>Fostier</surname> <given-names>C</given-names></string-name>, <string-name><surname>Mergaert</surname> <given-names>L</given-names></string-name>, <string-name><surname>Cleemput</surname> <given-names>I</given-names></string-name></person-group>. <article-title>KCE reports 112C; Policies for orphan diseases and orphan drugs</article-title>. <comment><ext-link ext-link-type="uri" xlink:href="http://ec.europa.eu/health/ph&#x005F;threats/non&#x005F;com/docs/policies&#x005F;orphan&#x005F;en.pdf">http://ec.europa.eu/health/ph&#x005F;threats/non&#x005F;com/docs/policies&#x005F;orphan&#x005F;en.pdf</ext-link></comment> <source>Belgian Health Care Knowledge Centre</source>: <year>2009</year>.</mixed-citation></ref>
+<ref id="cit0014"><label>[14]</label><mixed-citation publication-type="book"><person-group person-group-type="editor"><string-name><surname>Faden</surname> <given-names>L</given-names></string-name>, <string-name><surname>Huskamp</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Medicare Part D coverage and reimbursement of orphan drugs. Institute of Medicine Committee on Accelerating Rare Diseases Research and Orphan Product Development</article-title>. <person-group person-group-type="editor"><string-name><surname>Field</surname> <given-names>M</given-names></string-name>, <string-name><surname>Boat</surname> <given-names>T</given-names></string-name></person-group>, editors. <source>Rare Diseases and Orphan Products: Accelerating Research and Development</source>. <publisher-loc>Washington DC</publisher-loc>: <publisher-name>National Academies Press</publisher-name>, <year>2010</year>.</mixed-citation></ref>
+<ref id="cit0015"><label>[15]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cohen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Young</surname> <given-names>B</given-names></string-name>, <string-name><surname>Rochon</surname> <given-names>S</given-names></string-name>, <string-name><surname>Faden</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Are Medicare plans complying with CMS regulation?</article-title> <source><italic>Expert Review of Pharmacoeconomics &#x0026; Outcomes Research</italic></source>. <year>2008</year> <month>Apr</month>;<volume>8</volume>(<issue>2</issue>):<fpage>133</fpage>-<lpage>138</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>[16]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cohen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Faden</surname> <given-names>L</given-names></string-name>, <string-name><surname>Predaris</surname> <given-names>S</given-names></string-name>, <string-name><surname>Young</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Patient access to pharmaceuticals: an international comparison</article-title>. <source><italic>European Journal of Health Economics</italic></source>. <year>2007</year>; <month>Sep</month>;<volume>8</volume>(<issue>3</issue>):<fpage>253</fpage>-<lpage>266</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>[17]</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Hargrave</surname> <given-names>E</given-names></string-name>, <string-name><surname>Hoadley</surname> <given-names>J</given-names></string-name>, <string-name><surname>Thompson</surname> <given-names>J</given-names></string-name></person-group>. <chapter-title>Coverage and Pricing of Drugs That Can Be Covered Under Part B and Part D</chapter-title>. <source><italic>MedPAC</italic></source>; <publisher-loc>Washington D.C.</publisher-loc>: <month>Oct</month>, <year>2007</year>.</mixed-citation></ref>
+<ref id="cit0018"><label>[18]</label><mixed-citation publication-type="web"><collab>Medicare Plan Finder</collab>. <comment><ext-link ext-link-type="uri" xlink:href="https://www.medicare.gov/find-a-plan/questions/home.aspx?AspxAutoDetectCookieSupport&#x003D;1">https://www.medicare.gov/find-a-plan/questions/home.aspx?AspxAutoDetectCookieSupport&#x003D;1</ext-link></comment>, accessed October 23, <year>2013</year>.</mixed-citation></ref>
+<ref id="cit0019"><label>[19]</label><mixed-citation publication-type="web"><source>Forgotten conditions: Misdiagnosed and unsupported, how patients are being let down</source>. <comment><ext-link ext-link-type="uri" xlink:href="http://www.2020health.org/2020health/Publication-2012/Wellbeing-and-Public-Health/forgotten-conditions.html">http://www.2020health.org/2020health/Publication-2012/Wellbeing-and-Public-Health/forgotten-conditions.html</ext-link></comment>, accessed September 20, <year>2013</year>.</mixed-citation></ref>
+<ref id="cit0020"><label>[20]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Dupont</surname> <given-names>A</given-names></string-name>, <string-name><surname>van Wilder</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Access to orphan drugs despite poor quality of clinical evidence</article-title>. <source><italic>Br J Clin Pharmacology</italic></source> <year>2011</year>;<volume>71</volume>(<issue>4</issue>):<fpage>488</fpage>-<lpage>496</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>[21]</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Herper</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Inside the pricing of a &#x0024;300,000-a-year drug</article-title>. <source><italic>Forbes Magazine</italic></source>. <month>Jan</month> <day>1</day>, <year>2013</year>. <comment><ext-link ext-link-type="uri" xlink:href="http://www.forbes.com/sites/matthewherper/2013/01/03/inside-the-pricing-of-a-300000-a-year-drug/">http://www.forbes.com/sites/matthewherper/2013/01/03/inside-the-pricing-of-a-300000-a-year-drug/</ext-link></comment></mixed-citation></ref>
+<ref id="cit0022"><label>[22]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tilles</surname> <given-names>S</given-names></string-name>, <string-name><surname>Borish</surname> <given-names>L</given-names></string-name>, <string-name><surname>Cohen</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Management of hereditary angioedema in 2012: scientific and pharmacoeconomic perspectives</article-title>. <source><italic>Annals of Allergy, Asthma &#x0026; Immunology</italic></source> <year>2013</year>;<volume>110</volume>(<issue>2</issue>):<fpage>70</fpage>-<lpage>74</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>[23]</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schey</surname> <given-names>C</given-names></string-name>, <string-name><surname>Milanova</surname> <given-names>T</given-names></string-name>, <string-name><surname>Hutchings</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Estimating the budget impact of orphan medicines in Europe: 2010-2020</article-title>. <source><italic>Orphanet J Rare Diseases</italic></source> <year>2011</year>; <volume>6</volume>:<fpage>62</fpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

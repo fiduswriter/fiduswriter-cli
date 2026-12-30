@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">24553-120491-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Characterization of exo-s, exo-u and alg virulence factors and antimicrobial resistance in Pseudomonas aeruginosa isolated from migratory egyptian vultures from India.</article-title>
+<alt-title><italic>P. aeruginosa</italic> in egyptian vultures</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Sharma</surname>
+<given-names initials="P.">Pradeep</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Faridi</surname>
+<given-names initials="F.">Farah</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ahmad Mir</surname>
+<given-names initials="I.">Irfan</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Sharma</surname>
+<given-names initials="S.K.">Sandeep Kumar</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<aff id="aff0001">1, Department of Animal Husbandry, Government of Rajasthan</aff>
+<aff id="aff0002">2, Department of Bioscience and Biotechnology, Banasthali Vidyapith, Tonk, Rajasthan</aff>
+<aff id="aff0003">3, Department of Veterinary Microbiology and Biotechnology, Rajasthan University of Veterinary and Animal Science, Bikaner- 334001, Rajasthan, India</aff>
+<aff id="aff0004">4, Department of Veterinary Microbiology and Biotechnology, Rajasthan University of Veterinary and Animal Science, Bikaner- 334001, Rajasthan, India</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">CORRESPONDENCE: PRADEEP SHARMA, 30-B, New Civil Lines, Bharatpur- 321001, Rajasthan, India. E-mail: <email>pradeep@gmx.it</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Study of <italic>Pseudomonas aeruginosa</italic> in fecal droppings of migratory egyptian vultures and steppe eagles revealed 8 positive samples (n&#x003D;27) by 16S r-RNA gene PCR in two consecutive winter seasons. Disk-diffusion sensitivity testing revealed 3 multiple antimicrobial resistant (MAR) isolates. Genotypic characterization showed mutually exclusive e<italic>xo-s</italic> and <italic>exo-u</italic> virulence genes in five and three isolates respectively while <italic>alg</italic> gene was present in all of the isolates. Virulent and MAR isolates were observed in both the seasons. The egyptian vultures could probably be efficient vectors of potentially pathogenic and MAR <italic>P. aeruginosa</italic> rendering the regional control and preventive measures ineffective.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords</title>
+<kwd><italic>Pseudomonas aeruginosa</italic></kwd>
+<kwd>Virulence</kwd>
+<kwd>Vultures</kwd>
+<kwd>Antimicrobial Resistance</kwd>
+<kwd>Carcass Dump</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="15"/>
+<page-count count="8"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Emerging resistance to multiple antimicrobials and spread of nosocomial infections of <italic>Pseudomonas aeruginosa</italic>, which are able to thrive in variety of ecological niches (<xref ref-type="bibr" rid="cit0001">1</xref>), are areas of alarming concerns. Birds could be infected by bacteria originating from human and animal sources and could also be potential reservoirs and disseminator of zoonotic pathogens (<xref ref-type="bibr" rid="cit0002">2</xref>). Livestock carcasses are major food source of scavenging raptors, and could potentially spread infectious agents and antimicrobial resistant bacteria to these birds. Avian mobility and migration are considered as potentially crucial epidemiological factors (<xref ref-type="bibr" rid="cit0003">3</xref>). <italic>P. aeruginosa</italic> could inhabit and cause pathogenicity in raptors (<xref ref-type="bibr" rid="cit0004">4</xref>). Therefore, this study was planned to investigate occurrence, multiple antimicrobial resistance and characterization of three virulence markers of <italic>P. aeruginosa</italic> in fecal matter of two species of migratory scavenging raptors, which were egyptian vultures (<italic>Neophron p. percnopterus</italic>) and steppes eagles (<italic>Aquila nipalensis</italic>), wintering at a carcass dump.</p>
+</sec>
+<sec id="s0002">
+<title>Material and Methods</title>
+<p>Hundreds of endangered egyptian vultures (<xref ref-type="bibr" rid="cit0005">5</xref>) henceforth &#x2018;the vultures&#x2019; and steppe eagles overwinter and feed at a large livestock carcass dumping site known as <italic>Jorbeer</italic> in desert of Thar with coordinates: N 27&#x00B0;57.958&#x0027; E 73&#x00B0;22.598&#x0027; at 235 m mean sea level in North-West India. The vultures are known to breed in higher ranges of Pakistan, Afghanistan, few central Asian countries and parts of Europe, while Steppe eagles breed in central Asia and Europe (<xref ref-type="bibr" rid="cit0005">5</xref>). Approximately 20 carcasses of stray and dairy cattle, camels, dogs, equines and poultry offal were being dumped daily during the study period. Most carcasses originated from dairy farms, veterinary clinics and research centers and could possibly have residual veterinary antimicrobials. The dump also hosted many other avian species, migratory as well as resident vultures and eagles, and hundreds of resident stray dogs.</p>
+<p>Fresh fecal samples were collected from roosting sites of the raptors by noninvasive means. A total of 27 samples (including 25 egyptian vultures and two steppe eagles) were collected in two consecutive winter seasons i.e. February 2011 (n&#x003D;12) and March 2012 (n&#x003D;15). All the birds sampled were apparently healthy and did not show any clinical symptoms of disease. The birds always existed in excess of 500 in numbers with in the sampling period and thus probability of duplicate sampling was statistically insignificant (<italic>p</italic>&#x003D;0.05). <italic>P. aeruginosa</italic> was phenotypically confirmed and characterized by standard methods, in short: all the samples were enriched in nutrient broth at 37<sup>o</sup> C for 12 hours, streaked on cetrimide agar (Himedia, Mumbai) and incubated aerobically at 37<sup>o</sup> C for 12 hours. Further these colonies were streaked on nutrient agar plates and incubated at 37<sup>o</sup>C for 24 hours to obtain the pure culture. Gram negative rods, oxidase and catalase positive colonies were processed further for standard secondary biochemical tests. DNA isolation was performed with slight modification of a previous protocol (<xref ref-type="bibr" rid="cit0006">6</xref>). Species specific primers (F- 5&#x2019; GGGGGATCTTCGGACCTCA 3&#x2019; and R- 5&#x2019; TCCTTAGAGTGCCCACCCG 3&#x2019;, product 956 bp) were employed in 16S-rRNA gene based PCR identification (<xref ref-type="bibr" rid="cit0007">7</xref>). Genotypic characterization of three virulence markers i.e. <italic>exo-s</italic>, e<italic>xo-u</italic> and <italic>alg</italic> was carried out by earlier described methods (<xref ref-type="bibr" rid="cit0008">8</xref>-<xref ref-type="bibr" rid="cit0010">10</xref>) respectively with the following primer sequences: ex<italic>o-s</italic> (product 504 bp) &#x2013; (F) 5&#x2019; CTT GAA GGG ACT CGA CAA GG 3&#x2019;, (R) 5&#x2019; TAA GTG ATG CGC CTG GAC TT 3 ; <italic>exo-u</italic> (product 1500 bp) &#x2013; (F) 5&#x2019; GCA GCC TAT CGT GCA AG 3&#x2019;, (R) 5&#x2019; GCG TGC AGT GAT TGC GA 3&#x2019;; <italic>alg</italic> (product 313 bp) &#x2013; (F) 5&#x2019; CGT CTG CCG CGA GAT CGG CT 3&#x2019;, (R) 5&#x2019; GAC CTC GAC GGT CTT GCG GA 3&#x2019;.</p>
+<p>PCR amplification for 16S-rRNA gene based identification was carried out in a 50 &#x03BC;l reaction mixture using Promega gene amplification kit (USA) by mixing 10 &#x03BC;l 5X assay buffer, 1 &#x03BC;l F-primer (10 pM/&#x03BC;l), 1 &#x03BC;l R-primer (10 pM/&#x03BC;l), 1 &#x03BC;l dNTP (10 mM), 3 &#x03BC;l Mgcl2 (1.5 mM/&#x03BC;l), 0.25 &#x03BC;lTaq DNA polymerase (5 U/&#x03BC;l), 30.75 &#x03BC;l deionised water and 3 &#x03BC;l DNA (25 ng/&#x03BC;l). The PCR was performed in Eppendorf Mastercycler Gradient (Eppendorf AG, Hamburg, Germany). PCR for 16s r-RNA amplification involved initial denaturation at 96<sup>o</sup>C for 1 min. followed by 40 cycles of 94<sup>o</sup>C for 30 sec, 58<sup>o</sup>C for 30 sec, 72<sup>o</sup>C for 1 min and final extension of 72<sup>o</sup>C for 10 min. Cycling conditions were similar for <italic>exo-s</italic>, <italic>exo-u</italic> and <italic>alg</italic> with exception of the annealing temperature of 55<sup>o</sup>C kept for 1 min. PCR reaction products were analysed by electrophoretic separation on 1.2&#x0025; agarose gels stained with ethidium bromide. The gel was visualized by UV illumination and photographed.</p>
+<p>Subsequently these isolates were tested for <italic>in vitro</italic> antimicrobial sensitivity to 13 routinely used antimicrobials of different chemical classes by disc diffusion method (<xref ref-type="bibr" rid="cit0011">11</xref>) employing Clinical Laboratory Standard Institute (CLSI) protocol using <italic>P. aeruginosa</italic> atcc 27853 strain to validate the results.</p>
+</sec>
+<sec id="s0003">
+<title>Results and Discussion</title>
+<p>The frequency of isolation was 29.63&#x0025; (n&#x003D;27) as eight samples from egyptian vultures were positive for <italic>P. aeruginosa</italic> and none from steppe eagle. Mutually exclusive e<italic>xo-s</italic> and e<italic>xo-u</italic> virulence factors were confirmed in five and three samples respectively, while <italic>alg</italic> was present in all of the eight isolates.</p>
+<p>Three isolates, from both the seasons, showed MAR. All the isolates were resistant to ampicillin, susceptible to amikacin, ciprofloxacin, gentamicin and polymyxin-B. Variable susceptibility were observed against bacitracin, carbenicillin, cephalothin, colistin, kanamycin, cephotaxime, nalidixic acid and nitrofurantoin. Complete susceptibility to ciprofloxacin is notable as resistance to fluoroquinolones is encoded exclusively by chromosomal genes while resistance to beta-lactamase, extended spectrum beta-lactamase, and aminoglycosides could be plasmid mediated (<xref ref-type="bibr" rid="cit0012">12</xref>), which is indicative of role of conjugative plasmids in acquiring of the resistance genes. These findings are significant as the vultures were without any prior therapeutic exposure to the antimicrobials and also information on MAR <italic>P. aeruginosa</italic> from avian wildlife is very rare especially from the Asia. The presence of e<italic>xo-s</italic>, e<italic>xo-u</italic> and <italic>alg</italic> genes, which are important determinants of virulence of <italic>P. aeruginosa</italic> (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>-<xref ref-type="bibr" rid="cit0014">14</xref>) is probably a novel finding. All bacteria, isolated from vultures, internally or externally, can potentially cause horizontal disease transmission both in wildlife and humans (<xref ref-type="bibr" rid="cit0015">15</xref>). The observed persistence of the potentially virulent and MAR isolates in both the wintering seasons, the migratory movements and vast geographical spread of the vultures and their interaction with other species of migratory raptors at <italic>Jorbeer</italic>, were substantial reasons underlining the spatial and ecological efficiency of the vultures as a potential epidemiological vector of <italic>P. aeruginosa</italic> and associated resistance and virulence genes.</p>
+<p>These findings highlight a logical risk of nullification of regional measures to control emerging MAR and pathogenic strains of <italic>P. aeruginosa</italic>. Moreover citing pathogenicity of <italic>P. aeruginosa</italic> to raptorial species (<xref ref-type="bibr" rid="cit0004">4</xref>) and its remarkable host adaptabilities, further studies are advocated to investigate this association and associated detrimental effects (if any) to these endangered vultures along with dedicated molecular studies to determine mechanisms responsible for acquirement of the antimicrobial resistance by the <italic>P. aeruginosa</italic> and their relative contribution in context of this study.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknolwedgement</title>
+<p>No conflict of interest to declare</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="book"><person-group person-group-type="editor"><string-name><surname>Yahr</surname> <given-names>TL</given-names></string-name>, <string-name><surname>Parsek</surname> <given-names>MR</given-names></string-name></person-group>. <chapter-title><italic>Pseudomonas aeruginosa</italic></chapter-title>. In: <person-group person-group-type="editor"><string-name><surname>Dworkin</surname> <given-names>M</given-names></string-name>, <string-name><surname>Falkow</surname> <given-names>S</given-names></string-name>, <string-name><surname>Rosenberg</surname> <given-names>E</given-names></string-name>, <string-name><surname>Schleifer</surname> <given-names>KH</given-names></string-name>, <string-name><surname>Stackebrandt</surname> <given-names>E</given-names></string-name></person-group>, editors. <source>The Prokaryotes</source>. <edition>6th ed</edition>. <publisher-loc>New York</publisher-loc>: <publisher-name>Springer</publisher-name>; <year>2006</year>. p. <fpage>704</fpage>&#x2013;<lpage>13</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Reed</surname> <given-names>KD</given-names></string-name>, <string-name><surname>Meece</surname> <given-names>JK</given-names></string-name>, <string-name><surname>Henkel</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Shukla</surname> <given-names>SK</given-names></string-name></person-group>. <article-title>Birds, migration and emerging zoonoses: West nile virus, lyme disease, influenza A and enteropathogens</article-title>. <source>Clin Med Res</source> <year>2003</year>; <volume>1</volume>: <fpage>5</fpage>&#x2013;<lpage>12</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cooper</surname> <given-names>JE</given-names></string-name></person-group>. <article-title>Birds and zoonoses</article-title>. <source>Ibis</source> <year>1990</year>; <volume>132</volume>: <fpage>181</fpage>&#x2013;<lpage>91</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Samour</surname> <given-names>JH</given-names></string-name></person-group>. <article-title><italic>Pseudomonas aeruginosa</italic> stomatitis as a sequel to trichomoniasis in captive saker falcons (<italic>Falco cherrug</italic>)</article-title>. <source>J Avian Med Surg</source> <year>2000</year>; <volume>14</volume>: <fpage>113</fpage>&#x2013;<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="web"><collab>BirdLife International and NatureServe</collab>. <source>Bird species distribution maps of the world, <italic>Neophron percnopterus</italic>: IUCN red list of threatened species</source>, Version 2013.2 <comment><ext-link ext-link-type="uri" xlink:href="http://maps.iucnredlist.org/map.html?id&#x003D;22695180">http://maps.iucnredlist.org/map.html?id&#x003D;22695180</ext-link> (cited Feb 21, 2014)</comment>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chen</surname> <given-names>W</given-names></string-name>, <string-name><surname>Kuo</surname> <given-names>T</given-names></string-name></person-group>. <article-title>A simple and rapid method for the preparation of gram-negative bacterial genomic DNA</article-title>. <source>Nucleic Acids Res</source> <year>1993</year>; <volume>21</volume>: <fpage>2260</fpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Spilker</surname> <given-names>T</given-names></string-name>, <string-name><surname>Coenye</surname> <given-names>T</given-names></string-name>, <string-name><surname>Vandamme</surname> <given-names>P</given-names></string-name>, <string-name><surname>Lipuma</surname> <given-names>JJ</given-names></string-name></person-group>. <article-title>PCR-based assay for differentiation of <italic>Pseudomonas aeruginosa</italic> from other Pseudomonas species recovered from cystic fibrosis patients</article-title>. <source>J Clin Microbiol</source> <year>2004</year>; <volume>42</volume>: <fpage>2074</fpage>&#x2013;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lanotte</surname> <given-names>P</given-names></string-name>, <string-name><surname>Watt</surname> <given-names>S</given-names></string-name>, <string-name><surname>Mereghetti</surname> <given-names>L</given-names></string-name>, <string-name><surname>Dartiguelongue</surname> <given-names>N</given-names></string-name>, <string-name><surname>Rastegar-lari</surname> <given-names>A</given-names></string-name>, <string-name><surname>Goudeau</surname> <given-names>A</given-names></string-name>, <string-name><surname>Quentin</surname> <given-names>R.</given-names></string-name></person-group>. <article-title>Genetic features of <italic>Pseudomonas aeruginosa</italic> isolates from cystic fibrosis patients compared with those of isolates from other origins</article-title>. <source>J Med Microbiol</source> <year>2004</year>; <volume>53</volume>: <fpage>73</fpage>&#x2013;<lpage>81</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shaver</surname> <given-names>CM</given-names></string-name>, <string-name><surname>Hauser</surname> <given-names>AR</given-names></string-name></person-group>. <article-title>Relative contributions of <italic>Pseudomonas aeruginosa</italic> exoU, exoS, and exoT to virulence in the Lung</article-title>. <source>Infect Immun</source> <year>2004</year>; <volume>72</volume>: <fpage>6969</fpage>&#x2013;<lpage>77</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wolska</surname> <given-names>K</given-names></string-name>, <string-name><surname>Szweda</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Genetic features of clinical <italic>Pseudomonas aeruginosa</italic> strains</article-title>. <source>Pol J Microbiol</source> <year>2009</year>; <volume>58</volume>: <fpage>255</fpage>-<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bauer</surname> <given-names>AW</given-names></string-name>, <string-name><surname>Kirby</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Sherris</surname> <given-names>JC</given-names></string-name>, <string-name><surname>Truck</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Antibiotic susceptibility testing by a standardized single disk method</article-title>. <source>Am J Clin Pathol</source> <year>1996</year>; <volume>45</volume>: <fpage>493</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lister</surname> <given-names>PD</given-names></string-name>, <string-name><surname>Wolder</surname> <given-names>DJ</given-names></string-name>, <string-name><surname>Hanson</surname> <given-names>ND</given-names></string-name></person-group>. <article-title>Antibacterial-resistant <italic>Pseudomonas aeruginosa</italic>: clinical impact and complex regulation of chromosomally encoded resistance mechanisms</article-title>. <source>Clin Microbiol Rev</source> <year>2009</year>; <volume>22</volume>: <fpage>582</fpage>-<lpage>10</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Phillips</surname> <given-names>RM</given-names></string-name>, <string-name><surname>Six</surname> <given-names>DA</given-names></string-name>, <string-name><surname>Dennis</surname> <given-names>EA</given-names></string-name>, <string-name><surname>Ghosh</surname> <given-names>P</given-names></string-name></person-group>. <article-title>In vivo phospholipase activity of the <italic>Pseudomonas aeruginosa</italic> cytotoxin exo U and protection of mammalian cells with phospholipase A2 inhibitors</article-title>. <source>J Biol Chem</source> <year>2003</year>; <volume>278</volume>: <fpage>41326</fpage>&#x2013;<lpage>32</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Martin</surname> <given-names>DW</given-names></string-name>, <string-name><surname>Schurr</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Mudd</surname> <given-names>MH</given-names></string-name>, <string-name><surname>Govan</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Holloway</surname> <given-names>BW</given-names></string-name>, <string-name><surname>Deretic</surname> <given-names>V</given-names></string-name></person-group>. <article-title>Mechanism of conversion to mucoidy in <italic>Pseudomonas aeruginosa</italic> infecting cystic fibrosis patients</article-title>. <source>Proc Natl Acad Sci</source> <year>1993</year>; USA <volume>90</volume>: <fpage>8377</fpage>-<lpage>81</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hubalek</surname> <given-names>Z</given-names></string-name></person-group>. <article-title>An annotated checklist of pathogenic microorganisms</article-title>. <source>J Wildl Dis</source> <year>2004</year>; <volume>40</volume>: <fpage>639</fpage>-<lpage>59</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

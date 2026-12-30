@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21085-86774-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Associations of Deliberate Self-Harm with Loneliness, Self-rated Health and Life Satisfaction in Adolescence Northern Finland Birth Cohort 1986 Study</article-title>
+<alt-title>Associations of deliberate self-harm with loneliness</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>R&#x00F6;nk&#x00E4;</surname>
+<given-names initials="A.R.">Anna Reetta</given-names>
+</name>
+</contrib>
+<aff id="aff0001">Anna Reetta R&#x00F6;nk&#x00E4; (<email>anna.r.ronka@oulu.fi</email>)</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Background: Deliberate self-harm (DSH), is an act with a non-fatal outcome in which an individual initiates a behaviour such as self-cutting or burning with the intention to cause harm to her or himself. Interpersonal difficulties have been shown to be a risk factor for DSH, but the associations between subjective experience of loneliness and DSH have rarely been examined.</p>
+<p>Objective: To examine the frequency of DSH or its ideation and loneliness among 16-year-olds to determine if associations exist between DSH and loneliness, loneliness related factors, self-rated health and satisfaction with life.</p>
+<p>Design: The study population (n&#x003D;7,014) was taken from Northern Finland Birth Cohort 1986 (N&#x003D;9,432). Crosstabulations were used to describe the frequency of DSH by selected factors by gender. Logistic regression analysis was used to describe the association between DSH and loneliness and other selected factors.</p>
+<p>Results: 8.7&#x0025; (n&#x003D;608) of adolescents reported DSH often/sometimes during the preceding six months, girls (n&#x003D;488, 13.4&#x0025;) reporting DSH almost four times more than boys (n&#x003D;120, 3.6&#x0025;). 3.2&#x0025; of the adolescents (girls: n&#x003D;149, 4.1&#x0025; boys: n&#x003D; 72, 2.2&#x0025;) expressed that the statement <italic>I feel lonely</italic> was very/often true and 26.4&#x0025; (girls: n&#x003D;1,265, 34.8&#x0025;, boys: n&#x003D;585, 17.4&#x0025;), expressed that the statement was somewhat/sometimes true. Logistic regression showed that those who reported to be very/often lonely (girls OR 4.1, boys OR 3.2), somewhat/sometimes (OR 2.4, OR 2.4) were dissatisfied with life (OR 3.3, OR 3.3), felt unliked (OR 2.2, OR 6.0) and had moderate self-rated health (OR 2.0, OR 1.7), were also more likely to report DSH than someone without those feelings.</p>
+<p>Conclusion: Results show that loneliness is associated with DSH and should be considered as a risk for individual health and wellbeing.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>deliberate self-harm</kwd>
+<kwd>loneliness</kwd>
+<kwd>adolescents</kwd>
+<kwd>gender</kwd>
+<kwd>Northern Finland</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="1"/>
+<ref-count count="41"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Suicide is one of the leading causes of death among adolescents in Western world (<xref ref-type="bibr" rid="cit0001">1</xref>). In Finland children and adolescents suicide rates are among the highest in the world (<xref ref-type="bibr" rid="cit0002">2</xref>). Every year, over 100 Finnish children or adolescents aged 10&#x2013;24 commit suicide (<xref ref-type="bibr" rid="cit0003">3</xref>). The suicide rates are higher among boys, while adolescent girls report more deliberate self-harm (DSH), suicide ideation and attempts (<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0004">4</xref>). However, the suicide rate for adolescent girls in Finland has steadily increased over the last few years (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>In our study we examine deliberate self-harm (DSH) and its association with loneliness and related factors, self-rated health and life satisfaction among Finnish adolescents. DSH is an act with a non-fatal outcome in which an individual initiates a behaviour (self-cutting, -burning, ingesting excess medicines/drugs, ingesting a non-ingestible substance/object, jumping from height) with which they intended to harm themselves (<xref ref-type="bibr" rid="cit0005">5</xref>). DSH is common in adolescence; the reported mean lifetime prevalence of DSH is 13.2&#x0025; (<xref ref-type="bibr" rid="cit0006">6</xref>) and prevalence during preceding 12 months ranges from 6&#x0025; to 26&#x0025; (<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0006">6</xref>). Documented motives for DSH include getting relief from distress, wanting to escape from (difficult) situations and showing how desperate one is feeling; it is a cry for help (<xref ref-type="bibr" rid="cit0007">7</xref>). Unnoticed or untreated DSH may precede suicide (<xref ref-type="bibr" rid="cit0001">1</xref>).</p>
+<p>Risk factors for DSH, suicidal ideation and completed suicides are often similar and include depression (<xref ref-type="bibr" rid="cit0008">8</xref>,<xref ref-type="bibr" rid="cit0009">9</xref>) excessive alcohol and drug use (<xref ref-type="bibr" rid="cit0001">1</xref>), physical and sexual abuse (<xref ref-type="bibr" rid="cit0008">8</xref>) and interpersonal difficulties, such as having troubled or poor relationships with peers and family (<xref ref-type="bibr" rid="cit0001">1</xref>,<xref ref-type="bibr" rid="cit0005">5</xref>). Therefore, the social domain, including experiences of loneliness, seems to be closely related to DSH (<xref ref-type="bibr" rid="cit0010">10</xref>). However, very little research has been conducted about the associations between DSH and subjective experiences of loneliness.</p>
+<p>Loneliness is a subjective, cross-cultural experience and part of the human condition that negatively affects overall wellbeing. It also carries a health risk (<xref ref-type="bibr" rid="cit0011">11</xref>). In our study, loneliness is regarded as a negative, involuntary experience, which is in line with the large body of research on loneliness (<xref ref-type="bibr" rid="cit0011">11</xref>). Adolescent loneliness has been related to many negative mental and physical health and well-being factors such as depression, high social anxiety (<xref ref-type="bibr" rid="cit0011">11</xref>) low self-esteem (<xref ref-type="bibr" rid="cit0012">12</xref>), victimization of bullying (<xref ref-type="bibr" rid="cit0013">13</xref>) and poor self-rated health (<xref ref-type="bibr" rid="cit0014">14</xref>). Among young adults, chronic feelings of loneliness have been associated with disturbances in sleep and higher blood pressure and cardiovascular functioning (<xref ref-type="bibr" rid="cit0015">15</xref>). Loneliness is very common in adolescence (ages between 12&#x2013;22 years); 20-50&#x0025; of all adolescents experience some degree of loneliness (<xref ref-type="bibr" rid="cit0011">11</xref>,<xref ref-type="bibr" rid="cit0016">16</xref>).</p>
+<p>Few studies have examined the relationship of subjective experience of loneliness to DSH before (<xref ref-type="bibr" rid="cit0017">17</xref>). Further, very few population based cohort studies have examined DSH (<xref ref-type="bibr" rid="cit0009">9</xref>,<xref ref-type="bibr" rid="cit0018">18</xref>). Small samples are typical when examining suicidal behaviour in Northern communities and, overall, many previous studies of adolescent suicidal behaviour have been conducted with psychiatric samples or with hospital admissions. These can result in research designs with low statistical power(<xref ref-type="bibr" rid="cit0019">19</xref>) and this kind of data might distort or underestimate the prevalence of suicidal behavior including DSH. Therefore, findings from nonclinical populations will be more representative of adolescents (<xref ref-type="bibr" rid="cit0006">6</xref>). Further, cohort data has been used to examine experiences of the adult and elderly loneliness in Finland (<xref ref-type="bibr" rid="cit0020">20</xref>) and elsewhere (<xref ref-type="bibr" rid="cit0021">21</xref>) before but the experiences of adolescent loneliness have rarely been examined in large population based cohort studies. Two different population based cohorts, 20 years apart, have been collected from Northern Finland, entitled Northern Finland Birth Cohort (NFBC) 1966 and NFBC 1986. One purpose for these cohorts is to follow societal changes and to examine the changes in the psychosocial wellbeing of the cohort members in the same area. These cohorts are the only Finnish data, which has examined longitudinally and this rigorously the life path of individuals in Northern Finland, both physically and psychically. Our data offers unique opportunity to gain understanding about the associations between DSH and loneliness and this study is the first to examine the theme of loneliness in the NFBC 1986 data.</p>
+<p>The rates for suicidal behaviour are different for boys and girls (<xref ref-type="bibr" rid="cit0005">5</xref>) and different genders might experience loneliness differently (<xref ref-type="bibr" rid="cit0011">11</xref>). With our large and robust sample, we are able to compare the DSH behaviour in relation to loneliness for girls and boys separately. Also, few studies have examined the association of DSH with self-rated health before, even though DSH is seen as a serious health issue(<xref ref-type="bibr" rid="cit0006">6</xref>). This study hypothesized that (a) DSH is associated with loneliness and loneliness related factors, poor self-rated health and satisfaction with life and (b) girls and boys differ in these associations. The aims of the study are to examine the frequencies of deliberate self-harm and loneliness among adolescents in the Northern Finland Birth Cohort 1986 (NFBC 1986) and whether DSH is associated with selected loneliness and related factors and if there exist differences in those factors among girls and boys.</p>
+</sec>
+<sec id="s0002">
+<title>Material and Methods</title>
+<sec id="s0002-0001">
+<title>Population and procedure</title>
+<p>The sample is based on a general population-based study &#x2013;&#x2013;NFBC 1986, which was collected from two northernmost provinces in Finland (Oulu and Lapland) comprising 9,432 live born infants (4,567 girls and 4,865 boys) whose expected date of birth fell between 1 July 1985 and 30 June 1986. They have been prospectively followed since the prenatal period with follow-ups at birth and at ages 1, 7, 8 and 15&#x2013;16. The next data collection for the Cohort members is going to happen in 2013, when they are 27-28 years old.</p>
+<p>When cohort members were 15&#x2013;16 years old in 2001&#x2013;2002, 9,340 of them were alive (99&#x0025; of all) and the addresses of 9,215 were known. At that time adolescents received a postal questionnaire concerning family structure, friends, school, health, living habits, hobbies and behaviour (<xref ref-type="bibr" rid="cit0022">22</xref>). The population for this study consists of members of the NFBC 1986 who answered the question <italic>I feel lonely</italic> in the postal questionnaire in 2001-2002. Parents and adolescents who prohibited the use of their data (n &#x003D; 209) were excluded from the analysis. The study population included 7, 014 participants (3,641 girls and 3,373 boys, mean age 15.5). The ethical committee of Northern Ostrobothnia Hospital District reviewed the study. Written informed consent was obtained from the parents and the adolescents in the follow-up study in 2001&#x2013;2002.</p>
+</sec>
+<sec id="s0002-0002">
+<title>Variables used in the analysis</title>
+<sec id="s0002-0002-0001">
+<title>Dependent variable</title>
+<p>We derived the item 18 &#x2018;I harm or I would like to harm myself on purpose&#x2019;<sup><xref ref-type="fn" rid="citl0001">1</xref></sup> from the Youth Self-Report Scale (YSR) (<xref ref-type="bibr" rid="cit0023">23</xref>), which was part of the adolescents&#x2019; questionnaire. In the scale, the participants assessed whether each statement had been true for them during the preceding six months. The item was labelled as <italic>deliberate self-harm or ideation</italic> (DSH). The response alternatives for all YSR items were 1 Not true, 2 Somewhat/sometimes true and 3 Very true/often true. Those scoring 2 or 3 on item 18 were defined as having experienced DSH similarly to the previous study using the same scale (<xref ref-type="bibr" rid="cit0009">9</xref>).</p>
+</sec>
+<sec id="s0002-0002-0002">
+<title>Explanatory factors</title>
+<p>Subjective experience of loneliness was measured by the single-item variable <italic>I feel lonely</italic> from YSR. The second YSR item was <italic>I feel that no one likes me</italic> and was recoded as Not being liked; No (response alternative 1) and Yes (<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0003">3</xref>). We also chose the item <italic>Do you have a close friend with whom you can confidentially discuss your matters?</italic> The response alternatives being: 1 I have no close friends, 2 I have one, 3 I have two and 4 I have several. These were recoded to Number of close friends: One/more (response alternatives 2-4) and None (<xref ref-type="bibr" rid="cit0001">1</xref>).</p>
+<p>Satisfaction with life was asked as: <italic>What is your opinion about your current life situation?</italic> Response alternatives were: 1 I cannot say, 2 Very dissatisfied, 3 Fairly dissatisfied, 4 Fairly satisfied and 5 Very satisfied. These were recoded as Satisfied (response alternatives 4,5), Cannot say (<xref ref-type="bibr" rid="cit0001">1</xref>) and Dissatisfied (<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0003">3</xref>). <italic>Self-rated health</italic> was assessed as: <italic>How would you describe your health?</italic> The response alternatives were: 1 Very poor, 2 Poor, 3 Moderate, 4 Good and 5 Very good. These were recoded as Very good/good (response alternatives 4,5), Moderate (<xref ref-type="bibr" rid="cit0003">3</xref>) and Poor (<xref ref-type="bibr" rid="cit0001">1</xref>,<xref ref-type="bibr" rid="cit0002">2</xref>). Self-reported health status is a common variable for measuring the self-concept of health (<xref ref-type="bibr" rid="cit0014">14</xref>).</p>
+</sec>
+</sec>
+<sec id="s0002-0003">
+<title>Statistical analyses</title>
+<p>We used crosstabulations to describe the frequency of the DSH by dimensions of loneliness, loneliness related factors, self-rated health and satisfaction with life by gender. We employed logistic regression analyses to describe the associations of DSH with all five selected explanatory factors with DSH. Wald&#x00B4;s test was used to test the statistical significance of the odds ratios where P- values below 0.05 were considered as statistically significant. IBM SPSS Statistics 19 was used to perform all statistical analyses.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>A total of 608 adolescents (8.7&#x0025;) reported DSH or ideation. Clearly more girls (n&#x003D;488, 13.4&#x0025;) than boys (n&#x003D;120, 3.6&#x0025;) reported DSH during the six months preceding the survey. In total 221 adolescents (3.2&#x0025;) of the respondents expressed that the statement <italic>I feel lonely</italic> was very true/often true; thus, they were very lonely. Girls reported it more frequently in comparison to boys (girls: n&#x003D;149, 4.1&#x0025; boys: n&#x003D; 72, 2.2&#x0025;). 1850 respondents (26.4&#x0025;) answered that the statement was somewhat/sometimes true, thus they were experiencing some level of loneliness and again girls reported that more often than boys (girls: n&#x003D;1,265, 34.8&#x0025;, boys: n&#x003D;585, 17.4&#x0025;). Boys reported having fewer close friends than girls and there were more girls who felt that nobody liked them. There were no differences in self-reported health among boys and girls, most of them reported having very good or good health. Most adolescents were satisfied with their lives. (see <xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Distribution of subjects according to loneliness, loneliness related factors and self-rated health, prevalence of deliberate self-harm (DSH) during the past 6 months, and logistic regression of DSH.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center"></th>
+<th colspan="4" align="center"><bold>Girls</bold></th>
+<th colspan="4" align="center"><bold>Boys</bold></th>
+</tr>
+<tr>
+<th align="center"><bold>Explanatory factor</bold></th>
+<th align="center"><bold>No. of subjects</bold></th>
+<th colspan="2" align="center"><bold>Reported DSH</bold></th>
+<th colspan="2" align="center"><bold>Unadjusted</bold></th>
+<th colspan="2" align="center"><bold>Adjusted<sup><xref ref-type="fn" rid="tfn0001a">1</xref></sup></bold></th>
+<th align="center"><bold>No. of subjects</bold></th>
+<th colspan="2" align="center"><bold>Reported DSH</bold></th>
+<th colspan="2" align="center"><bold>Unadjusted</bold></th>
+<th colspan="2" align="center"><bold>Adjusted<sup><xref ref-type="fn" rid="tfn0001a">1</xref></sup></bold></th>
+</tr>
+<tr>
+<th align="center"></th>
+<th align="center"></th>
+<th align="center"><bold>N</bold></th>
+<th align="center"><bold>&#x0025;</bold></th>
+<th align="center"><bold>OR</bold></th>
+<th align="center"><bold>95&#x0025; CI</bold></th>
+<th align="center"><bold>OR</bold></th>
+<th align="center"><bold>95&#x0025; CI</bold></th>
+<th align="center"></th>
+<th align="center"><bold>N</bold></th>
+<th align="center"><bold>&#x0025;</bold></th>
+<th align="center"><bold>OR</bold></th>
+<th align="center"><bold>95&#x0025; CI</bold></th>
+<th align="center"><bold>OR</bold></th>
+<th align="center"><bold>95&#x0025; CI</bold></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="15" align="left"><bold>Feeling lonely</bold></td>
+</tr>
+<tr>
+<td align="left">Never (ref.)</td>
+<td align="char" char=".">2223</td>
+<td align="char" char=".">149</td>
+<td align="char" char=".">6.7</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char=".">2706</td>
+<td align="char" char=".">52</td>
+<td align="char" char=".">1.9</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">Somewhat/Sometimes</td>
+<td align="char" char=".">1265</td>
+<td align="char" char=".">278</td>
+<td align="char" char=".">22.0</td>
+<td align="char" char=".">3.9</td>
+<td align="char" char=".">(3.1- 4.8)</td>
+<td align="char" char=".">2.4</td>
+<td align="char" char=".">(1.9- 3.1)</td>
+<td align="char" char=".">585</td>
+<td align="char" char=".">55</td>
+<td align="char" char=".">9.4</td>
+<td align="char" char=".">5.2</td>
+<td align="char" char=".">(3.8- 7.8)</td>
+<td align="char" char=".">2.4</td>
+<td align="char" char=".">(1.5-3.9)</td>
+</tr>
+<tr>
+<td align="left">Very/Often</td>
+<td align="char" char=".">149</td>
+<td align="char" char=".">61</td>
+<td align="char" char=".">40.9</td>
+<td align="char" char=".">9.6</td>
+<td align="char" char=".">(6.6-13.9)</td>
+<td align="char" char=".">4.1</td>
+<td align="char" char=".">(2.7- 6.3)</td>
+<td align="char" char=".">72</td>
+<td align="char" char=".">13</td>
+<td align="char" char=".">18.1</td>
+<td align="char" char=".">11.2</td>
+<td align="char" char=".">(5.8-21.7)</td>
+<td align="char" char=".">3.2</td>
+<td align="char" char=".">(1.4-7.3)</td>
+</tr>
+<tr>
+<td colspan="15" align="left"><bold>Number of close friends</bold></td>
+</tr>
+<tr>
+<td align="left">One/more (ref.)</td>
+<td align="char" char=".">3503</td>
+<td align="char" char=".">465</td>
+<td align="char" char=".">13.3</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char=".">2938</td>
+<td align="char" char=".">98</td>
+<td align="char" char=".">3.3</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">None</td>
+<td align="char" char=".">122</td>
+<td align="char" char=".">22</td>
+<td align="char" char=".">18.0</td>
+<td align="char" char=".">1.4</td>
+<td align="char" char=".">(0.8-2.3)</td>
+<td align="char" char=".">0.5</td>
+<td align="char" char=".">(0.3-0.9)</td>
+<td align="char" char=".">360</td>
+<td align="char" char=".">19</td>
+<td align="char" char=".">5.3</td>
+<td align="char" char=".">1.6</td>
+<td align="char" char=".">(0.9-2.6)</td>
+<td align="char" char=".">0.6</td>
+<td align="char" char=".">(0.3-1.1)</td>
+</tr>
+<tr>
+<td colspan="15" align="left"><bold>Not being liked</bold></td>
+</tr>
+<tr>
+<td align="left">No (ref.)</td>
+<td align="char" char=".">2320</td>
+<td align="char" char=".">167</td>
+<td align="char" char=".">7.2</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char=".">2781</td>
+<td align="char" char=".">42</td>
+<td align="char" char=".">1.5</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">Yes</td>
+<td align="char" char=".">1286</td>
+<td align="char" char=".">317</td>
+<td align="char" char=".">24.7</td>
+<td align="char" char=".">4.2</td>
+<td align="char" char=".">(3.4-5.1)</td>
+<td align="char" char=".">2.2</td>
+<td align="char" char=".">(1.8-2.9)</td>
+<td align="char" char=".">553</td>
+<td align="char" char=".">76</td>
+<td align="char" char=".">13.7</td>
+<td align="char" char=".">10.3</td>
+<td align="char" char=".">(7.0-15.3)</td>
+<td align="char" char=".">6.0</td>
+<td align="char" char=".">(3.8-9.5)</td>
+</tr>
+<tr>
+<td colspan="15" align="left"><bold>Self-rated health</bold></td>
+</tr>
+<tr>
+<td align="left">Very good/good (ref.)</td>
+<td align="char" char=".">2994</td>
+<td align="char" char=".">312</td>
+<td align="char" char=".">10.4</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char=".">2862</td>
+<td align="char" char=".">79</td>
+<td align="char" char=".">2.8</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">Moderate</td>
+<td align="char" char=".">590</td>
+<td align="char" char=".">162</td>
+<td align="char" char=".">27.5</td>
+<td align="char" char=".">3.2</td>
+<td align="char" char=".">(2.6-4.0)</td>
+<td align="char" char=".">2.0</td>
+<td align="char" char=".">(1.6-2.6)</td>
+<td align="char" char=".">458</td>
+<td align="char" char=".">37</td>
+<td align="char" char=".">8.1</td>
+<td align="char" char=".">3.0</td>
+<td align="char" char=".">(2.0-4.6)</td>
+<td align="char" char=".">1.7</td>
+<td align="char" char=".">(1.1-2.7)</td>
+</tr>
+<tr>
+<td align="left">Poor/very poor</td>
+<td align="char" char=".">46</td>
+<td align="char" char=".">14</td>
+<td align="char" char=".">30.4</td>
+<td align="char" char=".">3.7</td>
+<td align="char" char=".">(1.9-7.1)</td>
+<td align="char" char=".">1.7</td>
+<td align="char" char=".">(0.8-3.5)</td>
+<td align="char" char=".">32</td>
+<td align="char" char=".">4</td>
+<td align="char" char=".">12.5</td>
+<td align="char" char=".">5.0</td>
+<td align="char" char=".">(1.7-14.6)</td>
+<td align="char" char=".">1.4</td>
+<td align="char" char=".">(0.4-5.0)</td>
+</tr>
+<tr>
+<td colspan="15" align="left"><bold>Satisfaction with life</bold></td>
+</tr>
+<tr>
+<td align="left">Satisfied (ref.)</td>
+<td align="char" char=".">3234</td>
+<td align="char" char=".">349</td>
+<td align="char" char=".">10.8</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char=".">2862</td>
+<td align="char" char=".">80</td>
+<td align="char" char=".">2.7</td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+<td align="char" char="."></td>
+</tr>
+<tr>
+<td align="left">Cannot say</td>
+<td align="char" char=".">167</td>
+<td align="char" char=".">52</td>
+<td align="char" char=".">31.1</td>
+<td align="char" char=".">3.7</td>
+<td align="char" char=".">(2.6-5.2)</td>
+<td align="char" char=".">2.6</td>
+<td align="char" char=".">(1.8-3.8)</td>
+<td align="char" char=".">133</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">9.0</td>
+<td align="char" char=".">3.6</td>
+<td align="char" char=".">(1.9-6.7)</td>
+<td align="char" char=".">1.8</td>
+<td align="char" char=".">(0.9-3.8)</td>
+</tr>
+<tr>
+<td align="left">Dissatisfied</td>
+<td align="char" char=".">210</td>
+<td align="char" char=".">85</td>
+<td align="char" char=".">40.5</td>
+<td align="char" char=".">5.6</td>
+<td align="char" char=".">(4.1-7.5)</td>
+<td align="char" char=".">3.3</td>
+<td align="char" char=".">(2.4-4.7)</td>
+<td align="char" char=".">182</td>
+<td align="char" char=".">28</td>
+<td align="char" char=".">15.4</td>
+<td align="char" char=".">6.6</td>
+<td align="char" char=".">(4.1-10.4)</td>
+<td align="char" char=".">3.3</td>
+<td align="char" char=".">(1.9-5.7)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><label>1</label><p>Adjusted for all factors in Table</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<p>Among adolescent who reported DSH, 40.9&#x0025; of girls and 18.1&#x0025; of boys were very/often lonely and 22.0&#x0025; of girls and 9.4&#x0025; of boys were somewhat/sometimes lonely. Those who reported DSH, 18.0&#x0025; of girls and 5.3&#x0025; of boys did not have any close friends, 24.7&#x0025; of girls and 13.7&#x0025; of boys felt that nobody liked them, 30.4&#x0025; of girls and 12.5&#x0025; of boys reported having poor health and 40.5&#x0025; of girls and 15.4&#x0025; of boys were dissatisfied with their lives.</p>
+<p>Logistic regression was performed separately for girls and boys to assess the association of DSH with selected explanatory factors (see <xref ref-type="table" rid="t0001">Table 1</xref>). When controlling for all the five variables in the model, the factors associated with having experienced DSH were feeling very/often lonely or somewhat/sometimes lonely (Girls: OR 4.1, OR 2.4, respectively, Boys: OR 3.2, OR 2.4), dissatisfaction with life (Girls: OR 3.3, Boys: OR 3.3), or could not tell whether they were satisfied or not with their life (only girls: OR 2.6) feelings of not being liked (Girls: OR 2.2, Boys: OR 6.0) and moderate self-rated health (Girls: OR 2.0, boys, OR: 1.7).</p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>We studied the deliberate self-harm or ideation, feelings of loneliness, loneliness related factors, self-rated health and satisfaction with life among of 16-year-old Finnish adolescents. The prevalence of DSH was 8.7&#x0025; during the preceding six months, which was higher than prevalence found in reports from Australia and England (<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0005">5</xref>). Very few previous studies have examined DSH in Northern circumpolar areas. Norwegian study, which used the same measurement as in this study, reported the prevalence of 12.5&#x0025; among 487 adolescents aged 13-16. (<xref ref-type="bibr" rid="cit0009">9</xref>). In a Swedish longitudinal study, a 9-item Deliberate Self-Harm Inventory was employed to examine DSH prevalence among adolescents and as many as 41.6&#x0025; of the participants reported on the first measuring point that they had harmed themselves at least once in their lifetime and repeated self-harm (at least five instances) was reported by 18.3&#x0025; of the adolescents (<xref ref-type="bibr" rid="cit0024">24</xref>). The large differences in the prevalence rates are likely to be due to the different methods, sample sizes and questionnaires used. The prevalence for DSH has been noted to be significantly higher for studies employing anonymous methods, like in the current study, in comparison to non-anonymous (<xref ref-type="bibr" rid="cit0006">6</xref>). More generally, suicidal behaviour is a severe public health problem in the Northern populations (<xref ref-type="bibr" rid="cit0025">25</xref>). Suicide rates are among the largest in the world, and suicides are one of the leading causes of death among youth (<xref ref-type="bibr" rid="cit0026">26</xref>), especially among indigenous young men (<xref ref-type="bibr" rid="cit0009">9</xref>). Girls reported DSH clearly more than boys (13.4&#x0025; vs. 3.6&#x0025;, respectively), similarly to previous reports (<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0009">9</xref>). The 6-month prevalence of DSH was found to be little less (2.2&#x0025;) among adolescent Finnish boys by using the same measurement (<xref ref-type="bibr" rid="cit0018">18</xref>).</p>
+<p>The prevalence of loneliness was 3.2&#x0025; and this result is in accordance with a previous survey based study conducted in Finland, which also used single-item variable to assess loneliness and found that, 3.3&#x0025; of the youngest age group (ages 18&#x2013;29) felt lonely (<xref ref-type="bibr" rid="cit0027">27</xref>). Girls reported loneliness more often than boys similarly to the findings of other Finnish studies, (<xref ref-type="bibr" rid="cit0016">16</xref>,<xref ref-type="bibr" rid="cit0028">28</xref>). but contrary to those published in some other countries such as Canada (<xref ref-type="bibr" rid="cit0030">30</xref>) or UK (<xref ref-type="bibr" rid="cit0029">29</xref>). However these studies are not directly comparable to ours because of the differences in the measurement of loneliness. There were significant association between DSH and loneliness among girls and boys. However, like other studies, an association between the number of close friends and DSH was not found (<xref ref-type="bibr" rid="cit0031">31</xref>). One explanation for the associations between DSH and loneliness and the higher prevalence of DSH among girls and the higher prevalence of suicide among boys can be found from the varied and changing social relations during childhood and adolescence. Even though gendered patterns in social relations are changing (<xref ref-type="bibr" rid="cit0032">32</xref>), there seems to be a tendency that from early on girls are still taught to be nice and friendly to other people, to avoid conflicts (<xref ref-type="bibr" rid="cit0033">33</xref>) and to be caring, more so than boys. This can be interpreted to maintain the behaviour of girls to think, worry and invest in social relations more than boys (<xref ref-type="bibr" rid="cit0032">32</xref>). Girls&#x2019; same-sex friendships are generally considered more emotionally expressive and intimate than boys; girls spend time in smaller groups, while boys&#x2019; friendships are considered more active oriented and consist of larger groups (<xref ref-type="bibr" rid="cit0032">32</xref>,<xref ref-type="bibr" rid="cit0034">34</xref>). Boys are often encouraged to be &#x201C;tough&#x201D;, self-expressive and more independent than girls. The spectrum of allowed emotions for boys might be stricter than for girls, therefore it might not be as socially acceptable for them, as it is to girls, to express different emotions (<xref ref-type="bibr" rid="cit0035">35</xref>). Therefore, boys might not report different emotions or feelings as often in surveys or in generally, as girls, and emotional and social difficulties might cause more emotional distress among boys. Loneliness can be very distressing for both girls and boys (<xref ref-type="bibr" rid="cit0011">11</xref>), but girls may have evolved better coping tools to deal with emotional distress than boys. According to Gilligan and Machoian (<xref ref-type="bibr" rid="cit0036">36</xref>) DSH can be seen as a form of communication. Some girls may learn that when they threaten or actually harm themselves, their distress is heard (<xref ref-type="bibr" rid="cit0003">3</xref>,<xref ref-type="bibr" rid="cit0036">36</xref>). The suicidal and DSH behaviour of girls includes components of hope related to their social relationships; therefore they turn to DSH behaviour rather than actually committing suicide (<xref ref-type="bibr" rid="cit0036">36</xref>). Boys might notice the difficult emotions at later stage, when the situation is already hopeless and in serious cases, instead of turning into self-harming behaviour, they turn to more violent methods (<xref ref-type="bibr" rid="cit0006">6</xref>); boys commit suicide much more often than girls.</p>
+<p>Furthermore, feelings of not being liked were significantly associated with DSH in both girls and boys. The OR was higher among boys than girls, suggesting that it is important to notice that adolescent girls and boys need safe and supportive people around them. Without this, they have a higher risk of DSH.</p>
+<p>After adjusting for other factors in the regression model, DSH was significantly associated with moderate self-rated health among girls and boys, but not with poor health, which may result from intermediating effect of life satisfaction between poor health and DSH. This could be explained however by the small number of subjects answering that their health was poor or very poor. DSH was clearly associated with dissatisfaction with life for girls and boys; obviously, those involved in deliberate self-harming were not necessarily satisfied with their lives, and the motives for DSH may be to show how desperate they are feeling (<xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>Lastly, the experiences of loneliness and DSH can be context related (<xref ref-type="bibr" rid="cit0037">37</xref>,<xref ref-type="bibr" rid="cit0038">38</xref>). The members of NFBC 1986 experienced a severe economic recession in Finland at the beginning of the 1990s that involved a reduction in state funding for health, social and educational services. The economy started growing again in mid-90s, but cuts in public sector services continued (<xref ref-type="bibr" rid="cit0039">39</xref>). Especially in northern Finland the issues of urbanization and &#x2018;death&#x2019; of small villages, long distances and other social and economic problems, such as the poor availability of educational facilities and job opportunities (<xref ref-type="bibr" rid="cit0040">40</xref>), are still current. As an ongoing problem, they might contribute to growing marginalization, loneliness, malaise and possibly to DSH and suicides among northern Finnish adolescents and other Northern communities might face similar challenges.</p>
+<p>The strength of the present study is the large general population birth cohort and a sample size that consists of over 7000 adolescents. The main limitations of the study are that the motives behind the DSH acts or what methods were used for harming oneself were not asked and the wording of the YSR item was changed. Therefore, the results are not exactly comparable to other studies that reported different methods behind the DSH behavior or used the YSR scale. Furthermore; cross-sectional study design prevents us from claiming the causality of the observed associations.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>An association between deliberate self-harm and experiences of loneliness was found. Loneliness and DSH should be viewed as serious social and health problems, since they have many negative consequences for an individual&#x2019;s wellbeing and in some cases may lead to suicide. Parents might be unaware of their children&#x00B4;s DSH behaviour (<xref ref-type="bibr" rid="cit0009">9</xref>). Identifying the lonely adolescent might be difficult due to the subjective nature of the experience. Health providers, parents and teachers should gain more knowledge about DSH and related factors such as loneliness, and be provided measures and tools for identifying the adolescent with these behaviours (<xref ref-type="bibr" rid="cit0041">41</xref>) in order to provide them help. Further, the adolescent themselves should be encouraged to seek help (<xref ref-type="bibr" rid="cit0001">1</xref>) and for student counseling more resources is needed. A whole-school approach, including the parents, for changing the ethos and culture of the school, aiming to enhance emotional and social wellbeing, could be helpful. Belonging, non-violence, awareness, openness and confidence in dealing with emotions and sensitive issues should be emphasizes (<xref ref-type="bibr" rid="cit0008">8</xref>) in school and at home. The children and adolescent should be thought emotional intelligence and empathy, which could help them to discuss their emotions and feelings more openly without the fear of social stigma in a safe environment.</p>
+<p>Finally, DSH is common among adolescent girls The suicide rate among girls is increasing, yet the malaise and suicidal behaviour of girls has been under examined. Future research should be done by using longitudinal and mixed methods research design to gauge the possible stability and causality of DSH experiences and their relations to loneliness and gender more thoroughly.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>We wish to acknowledge the blind peer reviewers for their valuable comments improving the manuscript. We wish to acknowledge Women and Gender Studies and the Institute of Health Sciences Research groups, University of Oulu, for their valuable comments. We also wish to acknowledge the Mannerheim League of Child Welfare, the Alma and K.A. Snellman Foundation, Otto A. Malm Foundation, Women&#x00B4;s and Gender Studies of University of Oulu in Faculty of Education, Thule Research Program and the Academy of Finland for funding the study.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hawton</surname> <given-names>K</given-names></string-name>, <string-name><surname>Saunders</surname> <given-names>KEA</given-names></string-name>, <string-name><surname>O&#x2019;Connor</surname> <given-names>RC.</given-names></string-name></person-group> <article-title>Self-harm and suicide in adolescents</article-title>. <source>Lancet</source>; <year>2012</year>;<volume>379</volume>(<issue>9834</issue>):<fpage>2373</fpage>&#x2013;<lpage>82</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lahti</surname> <given-names>A</given-names></string-name>, <string-name><surname>R&#x00E4;s&#x00E4;nen</surname> <given-names>P</given-names></string-name>, <string-name><surname>Riala</surname> <given-names>K</given-names></string-name>, <string-name><surname>Ker&#x00E4;nen</surname> <given-names>S</given-names></string-name>, <string-name><surname>Hakko</surname> <given-names>H.</given-names></string-name></person-group> <article-title>Youth suicide trends in Finland, 1969-2008</article-title>. <source>J Child Psychol Psychiatry</source>. <year>2011</year>;<volume>52</volume>(<issue>9</issue>):<fpage>984</fpage>&#x2013;<lpage>91</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="web"><person-group person-group-type="author"><string-name><surname>Uusitalo</surname> <given-names>T.</given-names></string-name></person-group> <article-title>Adolescent suicides in Finland (Nuorten itsemurhat Suomessa)</article-title>. <source>Reports of the Ombudsman for Children (Lapsiasiavaltuutetun toimiston selvityksi&#x00E4;)</source>. <year>2007</year> <ext-link ext-link-type="uri" xlink:href="http://www.lapsiasia.fi/c/document&#x005F;library/get&#x005F;file?folderId&#x003D;101063&#x0026;name&#x003D;DLFE-8152.pdf">http://www.lapsiasia.fi/c/document&#x005F;library/get&#x005F;file?folderId&#x003D;101063&#x0026;name&#x003D;DLFE-8152.pdf</ext-link>. (<comment>cited Nov 6, 2012</comment>).</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>De Leo</surname> <given-names>D</given-names></string-name>, <string-name><surname>Heller</surname> <given-names>TS.</given-names></string-name></person-group> <article-title>Who are the kids who self-harm? An Australian self-report school survey</article-title>. <source>Med J Aust</source>. <year>2004</year>;<volume>181</volume>(<issue>3</issue>):<fpage>140</fpage>&#x2013;<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hawton</surname> <given-names>K</given-names></string-name>, <string-name><surname>Rodham</surname> <given-names>K</given-names></string-name>, <string-name><surname>Evans</surname> <given-names>E</given-names></string-name>, <string-name><surname>Weatherall</surname> <given-names>R.</given-names></string-name></person-group> <article-title>Deliberate self harm in adolescents: self report survey in schools in England</article-title>. <source>BMJ (Clinical research ed.)</source>. <year>2002</year>;<volume>325</volume>(<issue>7374</issue>):<fpage>1207</fpage>&#x2013;<lpage>11</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Evans</surname> <given-names>E</given-names></string-name>, <string-name><surname>Hawton</surname> <given-names>K</given-names></string-name>, <string-name><surname>Rodman</surname> <given-names>K</given-names></string-name>, <string-name><surname>Deeks</surname> <given-names>J.</given-names></string-name></person-group> <article-title>The prevalence of suicidal phenomena in adolescents: a systematic review of population-based studies</article-title>. <source>Suicide Life Threat Behav</source>. <year>2005</year>;<volume>35</volume>:<fpage>239</fpage>&#x2013;<lpage>50</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Scoliers</surname> <given-names>G</given-names></string-name>, <string-name><surname>Portzky</surname> <given-names>G</given-names></string-name>, <string-name><surname>Madge</surname> <given-names>N</given-names></string-name>, <string-name><surname>Hewitt</surname> <given-names>A</given-names></string-name>, <string-name><surname>Hawton</surname> <given-names>K</given-names></string-name>, <string-name><surname>de Wilde</surname> <given-names>EJ</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Reasons for adolescent deliberate self-harm: a cry of pain and/or a cry for help? Findings from the child and adolescent self-harm in Europe (CASE) study</article-title>. <source>Soc Psychiatry Psychiatr Epidemiol</source>. <year>2009</year>;<volume>44</volume>(<issue>8</issue>):<fpage>601</fpage>&#x2013;<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Evans</surname> <given-names>E</given-names></string-name>, <string-name><surname>Hawton</surname> <given-names>K</given-names></string-name>, <string-name><surname>Rodham</surname> <given-names>K.</given-names></string-name></person-group> <article-title>Factors associated with suicidal phenomena in adolescents: a systematic review of population-based studies</article-title>. <source>Clin Psychol Rev</source>. <year>2004</year>;<volume>24</volume>(<issue>8</issue>):<fpage>957</fpage>&#x2013;<lpage>79</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kvernmo</surname> <given-names>S</given-names></string-name>, <string-name><surname>Rosenvinge</surname> <given-names>JH.</given-names></string-name></person-group> <article-title>Self-mutilation and suicidal behaviour in Sami and Norwegian adolescents: Prevalence and Correlates</article-title>. <source>Int J Circumpolar Health</source>. <year>2009</year>;<volume>63</volume>(<issue>8</issue>):<fpage>235</fpage>&#x2013;<lpage>48</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bearman</surname> <given-names>PS</given-names></string-name>, <string-name><surname>Moody</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Suicide and friendships among American adolescents</article-title>. <source>Am J Public Health</source>. <year>2004</year>;<volume>94</volume>(<issue>1</issue>):<fpage>89</fpage>&#x2013;<lpage>95</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Heinrich</surname>, <given-names>LM</given-names></string-name>, <string-name><surname>Gullone</surname> <given-names>E.</given-names></string-name></person-group> <article-title>The clinical significance of loneliness: a literature review</article-title>. <source>Clin Psychol Rev</source>. <year>2006</year>;<volume>26</volume>:<fpage>695</fpage>&#x2013;<lpage>718</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mcwhirter</surname> <given-names>BT</given-names></string-name>, <string-name><surname>Besett-alesch</surname> <given-names>TM</given-names></string-name>, <string-name><surname>Horibata</surname> <given-names>J</given-names></string-name>, <string-name><surname>Gat</surname> <given-names>I.</given-names></string-name></person-group> <article-title>Loneliness in High Risk Adolescents: The Role of Coping, Self-Esteem, and Empathy</article-title>. <source>J Youth Stud</source> <year>2002</year>;<volume>5</volume>(<issue>1</issue>):<fpage>69</fpage>&#x2013;<lpage>84</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Storch</surname> <given-names>EA</given-names></string-name>, <string-name><surname>Masia-Warner</surname> <given-names>C.</given-names></string-name></person-group> <article-title>The relationship of peer victimization to social anxiety and loneliness in adolescent females</article-title>. <source>J Adolesc</source>. <year>2004</year>;<volume>27</volume>(<issue>3</issue>):<fpage>351</fpage>&#x2013;<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Page</surname> <given-names>RM</given-names></string-name>, <string-name><surname>Suwanteerangkul</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Self-rated health, psychosocial functioning, and health-related behaviour among Thai adolescents</article-title>. <source>Pediatr Int</source>. <year>2009</year>;<volume>51</volume>:<fpage>120</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cacioppo</surname> <given-names>JT</given-names></string-name>, <string-name><surname>Hawkley</surname> <given-names>LC</given-names></string-name>, <string-name><surname>Crawford</surname> <given-names>LE</given-names></string-name>, <string-name><surname>Ernst</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Burleson</surname> <given-names>MH</given-names></string-name>, <string-name><surname>Kowalewski</surname> <given-names>RB</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Loneliness and health: potential mechanisms</article-title>. <source>Psychosom Med</source>. <year>2002</year>;<volume>64</volume>(<issue>3</issue>):<fpage>407</fpage>&#x2013;<lpage>17</lpage></mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Laine</surname> <given-names>K.</given-names></string-name></person-group> <chapter-title>Yksin&#x00E4;isyyden kokeminen peruskoulun yl&#x00E4;asteella ja lukiossa [Loneliness experiences in high school and upper secondary school]</chapter-title>. <publisher-loc>Turku</publisher-loc>: <publisher-name>University of Turku</publisher-name>; <year>1990</year>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lasgaard</surname> <given-names>M</given-names></string-name>, <string-name><surname>Goossens</surname> <given-names>L</given-names></string-name>, <string-name><surname>Bramsen</surname> <given-names>RH</given-names></string-name>, <string-name><surname>Trillingsgaard</surname> <given-names>T</given-names></string-name>, <string-name><surname>Elklit</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Different sources of loneliness are associated with different forms of psychopathology in adolescence</article-title>. <source>JJ Res Pers</source>. <year>2011</year>;<volume>45</volume>(<issue>2</issue>):<fpage>233</fpage>&#x2013;<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Haavisto</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sourander</surname> <given-names>A</given-names></string-name>, <string-name><surname>Multim&#x00E4;ki</surname> <given-names>P</given-names></string-name>, <string-name><surname>Parkkola</surname> <given-names>K</given-names></string-name>, <string-name><surname>Santalahti</surname> <given-names>P</given-names></string-name>, <string-name><surname>Helenius</surname> <given-names>H</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Factors associated with ideation and acts of deliberate self-harm among 18-year-old boys. A prospective 10-year follow-up study</article-title>. <source>Soc Psychiatry Psychiatr Epidemiol</source>. <year>2005</year>:<volume>40</volume>(<issue>11</issue>):<fpage>912</fpage>&#x2013;<lpage>21</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Allen</surname> <given-names>J</given-names></string-name>, <string-name><surname>Mohatt</surname> <given-names>G</given-names></string-name>, <string-name><surname>Fok</surname> <given-names>CCT</given-names></string-name>, <string-name><surname>Henry</surname> <given-names>D.</given-names></string-name></person-group> <article-title>Suicide prevention as a community development process: understanding circumpolar youth suicide prevention through community level outcomes</article-title>. <source>Int J Circumpolar Health</source>. <year>2009</year>:<volume>68</volume>(<issue>3</issue>):<fpage>274</fpage>&#x2013;<lpage>91</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Aartsen</surname> <given-names>M</given-names></string-name>, <string-name><surname>Jylh&#x00E4;</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Onset of loneliness in older adults: results of a 28 year prospective study</article-title>. <source>Eur J Ageing</source>. <year>2011</year>:<volume>8</volume>(<issue>1</issue>):<fpage>31</fpage>&#x2013;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hughes</surname> <given-names>ME</given-names></string-name>, <string-name><surname>Waite</surname> <given-names>LJ</given-names></string-name>, <string-name><surname>Hawkley</surname> <given-names>LC</given-names></string-name>, <string-name><surname>Cacioppo</surname> <given-names>JT.</given-names></string-name></person-group> <article-title>A Short Scale for Measuring Loneliness in Large Surveys: Results From Two Population-Based Studies</article-title>. <source>Research on aging</source>. <year>2004</year>:<volume>26</volume>(<issue>6</issue>):<fpage>655</fpage>&#x2013;<lpage>72</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hurtig</surname>, <given-names>T</given-names></string-name>, <string-name><surname>Taanila</surname> <given-names>A</given-names></string-name>, <string-name><surname>Moilanen</surname></string-name>, <string-name><surname>Nordstr&#x00F6;m</surname>, <given-names>Tanja</given-names></string-name>, <string-name><surname>Ebeling</surname> <given-names>H.</given-names></string-name></person-group> <article-title>Suicidal and self-harm behaviour associated with adolescent attention deficit hyperactivity disorder&#x2014;A study in the Northern Finland Birth Cohort 1986</article-title>. <source>Nordic Journal of Psychiatry</source>. <year>2012</year>;<volume>66</volume>(<issue>5</issue>):<fpage>320</fpage>&#x2013;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Achenbach</surname>, <given-names>T.M.</given-names></string-name>, and <string-name><surname>Rescorla</surname>, <given-names>L.A.</given-names></string-name></person-group> <chapter-title>Manual for the ASEBA school age forms &#x0026; profiles</chapter-title>. <publisher-loc>Burlington, VT</publisher-loc>: <publisher-name>Research Center for Children, Youth &#x0026; Families</publisher-name>.; <year>2001</year>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lundh</surname> <given-names>L-G</given-names></string-name>, <string-name><surname>W&#x00E5;ngby-Lundh</surname> <given-names>M</given-names></string-name>, <string-name><surname>Bj&#x00E4;rehed</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Deliberate self-harm and psychological problems in young adolescents: evidence of a bidirectional relationship in girls</article-title>. <source>Scand J Psychol</source>. <year>2011</year>; <volume>52</volume>(<issue>5</issue>):<fpage>476</fpage>&#x2013;<lpage>83</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Silviken</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Prevalence of suicidal behaviour among indigenous Sami in northern Norway</article-title>. <source>Int J Circumpolar Health</source>. <year>2009</year>;<volume>68</volume>(<issue>3</issue>):<fpage>204</fpage>&#x2013;<lpage>11</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26.</label><mixed-citation publication-type="web"><collab>WHO Suicide Prevention (SUPRE)</collab>. <article-title>World Health Organization</article-title>. <ext-link ext-link-type="uri" xlink:href="http://www.who.int/mental&#x005F;health/prevention/suicide/suicideprevent/en/">http://www.who.int/mental&#x005F;health/prevention/suicide/suicideprevent/en/</ext-link> (<comment>cited Feb 27, 2012</comment>).</mixed-citation></ref>
+<ref id="cit0027"><label>27.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Moisio</surname>, <given-names>P</given-names></string-name>, <string-name><surname>R&#x00E4;m&#x00F6;</surname>, <given-names>T.</given-names></string-name></person-group>, <year>2007</year>. <article-title>Koettu yksin&#x00E4;isyys demografisten ja sosioekonomisten taustatekij&#x00F6;iden mukaan Suomessa vuosina 1994 ja 2006 [Experienced loneliness according to demographic and socioeconomical background factors in Finland in 1994 and 2006]</article-title>. <source>Yhteiskuntapolitiikka</source>, <volume>72</volume>(<issue>4</issue>):<fpage>392</fpage>&#x2013;<lpage>401</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><label>28.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Saari</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Yksin&#x00E4;isten yhteiskunta</article-title>. <source>[The society of lonely people]</source>. <publisher-loc>Helsinki</publisher-loc>: <publisher-name>WSOYpro</publisher-name>; <year>2010</year>.</mixed-citation></ref>
+<ref id="cit0029"><label>29.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cheng</surname> <given-names>H</given-names></string-name>, <string-name><surname>Furnham</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Personality, peer relations, and self-confidence as predictors of happiness and loneliness</article-title>. <source>J Adolesc</source>. <year>2002</year>;<volume>25</volume>:<fpage>327</fpage>&#x2013;<lpage>39</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><label>30.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>DiTommaso</surname> <given-names>E</given-names></string-name>, <string-name><surname>Brannen</surname> <given-names>C</given-names></string-name>, <string-name><surname>Burgess</surname> <given-names>M.</given-names></string-name></person-group> <article-title>the Universality of Relationship Characteristics: a Cross-Cultural Comparison of Different Types of Attachment and Loneliness in Canadian and Visiting Chinese Students</article-title>. <source>Social Behavior and Personality</source>. <year>2005</year>;<volume>33</volume>(<issue>1</issue>):<fpage>57</fpage>&#x2013;<lpage>68</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><label>31.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brunner</surname> <given-names>R</given-names></string-name>, <string-name><surname>Parzer</surname> <given-names>P</given-names></string-name>, <string-name><surname>Haffner</surname> <given-names>J</given-names></string-name>, <string-name><surname>Steen</surname> <given-names>R</given-names></string-name>, <string-name><surname>Roos</surname> <given-names>J</given-names></string-name>, <string-name><surname>Klett</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Prevalence and psychological correlates of occasional and repetitive deliberate self-harm in adolescents</article-title>. <source>Arch Pediatr Adolesc Med</source>. <year>2007</year>;<volume>161</volume>(<issue>7</issue>):<fpage>641</fpage>&#x2013;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0032"><label>32.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McLeod</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Working out intimacy: young people and friendship in an age of reflexivity</article-title>. <source>Discourse</source>. <year>2002</year>;<volume>23</volume>(<issue>2</issue>):<fpage>211</fpage>&#x2013;<lpage>26</lpage>.</mixed-citation></ref>
+<ref id="cit0033"><label>33.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Brown</surname>, <given-names>L,M</given-names></string-name>, <string-name><surname>Gilligan</surname> <given-names>C.</given-names></string-name></person-group> <chapter-title>Meeting at the Crossroads</chapter-title>. <source>Women&#x00B4;s Psychology and Girl&#x00B4;s Development</source>. <publisher-loc>Cambridge, Harvard</publisher-loc>: <publisher-name>Harvard University Press</publisher-name>; <year>1992</year>.</mixed-citation></ref>
+<ref id="cit0034"><label>34.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hoza</surname> <given-names>B</given-names></string-name>, <string-name><surname>Bukowski</surname> <given-names>WM</given-names></string-name>, <string-name><surname>Beery</surname> <given-names>S.</given-names></string-name></person-group> <article-title>Assessing peer network and dyadic loneliness</article-title>. <source>J Clin Child Psychol</source>. <year>2000</year>;<volume>29</volume>(<issue>1</issue>):<fpage>119</fpage>&#x2013;<lpage>28</lpage>.</mixed-citation></ref>
+<ref id="cit0035"><label>35.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wisdom</surname>, <given-names>J.P.</given-names></string-name></person-group> <article-title>Adolescents&#x2019; Perceptions of the Gendered Context of Depression: &#x201C;Tough&#x201D; Boys and Objectified Girls</article-title>. <source>Journal of Mental Health Counseling</source>. <year>2007</year>;<volume>29</volume>(<issue>2</issue>):<fpage>144</fpage>&#x2013;<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0036"><label>36.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gilligan</surname> <given-names>C</given-names></string-name>, <string-name><surname>Machoian</surname> <given-names>L.</given-names></string-name></person-group> <article-title>Learning to speak the language. A Relational interpretation of an adolescent girl&#x00B4;s suicidality</article-title>. <source>Studies in Gender and Sexuality</source>. <year>2002</year>;<volume>3</volume>(<issue>3</issue>):<fpage>321</fpage>&#x2013;<lpage>41</lpage></mixed-citation></ref>
+<ref id="cit0037"><label>37.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Langhinrichsen-Rohling</surname> <given-names>J</given-names></string-name>, <string-name><surname>Friend</surname> <given-names>J</given-names></string-name>, <string-name><surname>Powell</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Adolescent suicide, gender, and culture: a rate and risk factor analysis</article-title>. <source>Aggress Violent Behav</source>. <year>2009</year>;<volume>14</volume>(<issue>5</issue>):<fpage>402</fpage>&#x2013;<lpage>14</lpage>.</mixed-citation></ref>
+<ref id="cit0038"><label>38.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rokach</surname> <given-names>A</given-names></string-name>, <string-name><surname>Neto</surname> <given-names>F.</given-names></string-name></person-group> <article-title>Age, culture, and the antecedents of loneliness</article-title>. <source>Soc Behav Pers</source> <year>2005</year>;<volume>33</volume>(<issue>5</issue>):<fpage>477</fpage>&#x2013;<lpage>94</lpage>.</mixed-citation></ref>
+<ref id="cit0039"><label>39.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sourander</surname> <given-names>A</given-names></string-name>, <string-name><surname>Santalahti</surname> <given-names>P</given-names></string-name>, <string-name><surname>Haavisto</surname> <given-names>A</given-names></string-name>, <string-name><surname>Piha</surname> <given-names>J</given-names></string-name>, <string-name><surname>Ikaheimo</surname> <given-names>K</given-names></string-name>, <string-name><surname>Helenius</surname> <given-names>H.</given-names></string-name></person-group> <article-title>Have there been changes in children&#x2019;s psychiatric symptoms and mental health service use? A 10-year comparison from Finland</article-title>. <source>J Am Acad Child Adolesc Psychiatry</source>. <year>2004</year>;<volume>43</volume>(<issue>9</issue>):<fpage>1134</fpage>&#x2013;<lpage>45</lpage>.</mixed-citation></ref>
+<ref id="cit0040"><label>40.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Muilu</surname> <given-names>T</given-names></string-name>, <string-name><surname>Rusanen</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Rural young people in regional development&#x2014;the case of Finland in 1970&#x2013;2000</article-title>. <source>J Rural Stud</source> <year>2003</year>;<volume>19</volume>(<issue>3</issue>):<fpage>295</fpage>&#x2013;<lpage>307</lpage>.</mixed-citation></ref>
+<ref id="cit0041"><label>41.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gr&#x00F8;holt</surname> <given-names>B</given-names></string-name>, <string-name><surname>Ekeberg</surname> <given-names>O</given-names></string-name>, <string-name><surname>Wichstr&#x00F8;m</surname> <given-names>L</given-names></string-name>, <string-name><surname>Haldorsen</surname> <given-names>T.</given-names></string-name></person-group> <article-title>Young suicide attempters: a comparison between a clinical and an epidemiological sample</article-title>. <source>J Am Acad Child Adolesc Psychiatry</source>. <year>2000</year>;<volume>39</volume>(<issue>7</issue>):<fpage>868</fpage>&#x2013;<lpage>75</lpage>.</mixed-citation></ref>
+</ref-list>
+<fn-group>
+<fn id="citl0001"><p><sup>1</sup> This is the wording of the item as stated in Finnish. The English translation in the questionnaire was: &#x2019;I deliberately try to hurt or kill myself&#x2019;. In the Finnish version, the question was changed by its wording, since it was thought that if the statement has the word suicide in it, it might give adolescents ideas of suicide.</p></fn>
+</fn-group>
+</back>
+</article>

@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21612-98013-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Instituting Systems Based Practice and Practice Based Learning and Improvement: A Curriculum of Inquiry</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<sec id="a0001">
+<title>Background</title>
+<p>The Accreditation Council for Graduate Medical Education (ACGME) requires that training programs integrate systems based practice (SBP) and practice based learning and improvement (PBLI) into Internal Medicine residency curricula.</p>
+</sec>
+<sec id="a0002">
+<title>Context and Setting</title>
+<p>We instituted a seminar series and year-long mentored curriculum designed to engage internal medicine residents in these competencies.</p>
+</sec>
+<sec id="a0003">
+<title>Methods</title>
+<p>Residents participate in a seminar series that includes assigned reading and structured discussion with faculty who assist in the development of quality improvement or research projects. Residents pursue projects over the remainder of the year. Monthly works in progress meetings, protected time for inquiry, and continued faculty mentorship guide the residents in their project development. Trainees present their work at hospital-wide grand rounds at the end of the academic year. We performed a survey of residents to assess their self-reported knowledge, attitudes and skills in SBP and PBLI. In addition, blinded faculty scored projects for appropriateness, impact, and feasibility.</p>
+</sec>
+<sec id="a0004">
+<title>Outcomes</title>
+<p>We measured resident self-reported knowledge, attitudes and skills at the end of the academic year. We found evidence that participants improved their understanding of the context in which they were practicing, and that their ability to engage in quality improvement projects increased. Blinded faculty reviewers favorably ranked the projects feasibility, impact and appropriateness. The &#x201C;Curriculum of Inquiry&#x201D; generated eleven quality improvement and research projects during the study period. Barriers to the ongoing work include a limited supply of mentors and delays due to Institutional Review Board approval. Hospital leadership recognizes the importance of the curriculum, and our accreditation manager now cites our ongoing work.</p>
+</sec>
+<sec id="a0005">
+<title>Conclusions</title>
+<p>A structured residency-based curriculum facilitates resident demonstration of systems based practice and practice-based learning and improvement. Residents gain knowledge and skills though this enterprise and hospitals gain access to trainees who help to solve ongoing problems and meet accreditation requirements.</p>
+</sec>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Keywords:</title>
+<kwd>Graduate medical education</kwd>
+<kwd>competencies</kwd>
+<kwd>longitudinal curriculum</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="11"/>
+<page-count count="17"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The Accreditation Council for Graduate Medical Education (ACGME) requires that training programs integrate systems based practice (SBP) and Practice Based Learning and Improvement (PBLI) into residency curricula. SBP requires a demonstrated awareness of and responsiveness to the larger context and system of healthcare, as well as the ability to call effectively on other resources in the system to provide optimal health care. Residents demonstrate PBLI by self-directed learning and continuously improving patient care.<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> Both have been described as conceptually difficult for residents.<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup>To enhance our Internal Medicine residency program&#x2019;s delivery of these competencies, we instituted a curriculum to demonstrate the need for and value of original investigation and quality improvement. Our aim was to fulfill the ACGME requirement of instituting SBP and PBLI.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<sec id="s0003">
+<title>Setting/Participants</title>
+<p>Eight second year residents and three interns in internal medicine participated in the curriculum during the 2010-2011 academic year at the Boise VA Medical Center. None had had formal training in quality improvement, and all had background in basic science research.</p>
+</sec>
+<sec id="s0004">
+<title>Intervention-The Curriculum of Inquiry</title>
+<p>We begin with a series of eight two-hour interactive seminars occurring in the first quarter of the academic year supported by required readings (<xref ref-type="table" rid="t0001">Table 1</xref>). We arrived at the reading list following a review of the Achieving Competency Today (ACT) curriculum bibliography, provided by Dr. Antionette Peters.<sup><xref ref-type="bibr" rid="cit0003">3</xref></sup> In addition, the course director performed a PubMed search, and obtained recommended articles from course faculty capturing the major themes of the seminars. During the introductory session, we review trainees&#x2019; prior research experience. In this session, we aim to develop interest in a question or challenge that can be formed into a defined research or quality improvement project. We focus on the patient-provider relationship and spheres of influence that impact that dyad. Using a series of concentric circles, we build a model for these relationships. We note how these domains correlate to the ACGME competencies, and how research and quality improvement are fundamental in the process of improving the quality of patient care and patient care systems at all levels.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Curriculum of Inquiry Seminar Series Outline</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Seminar Title</th>
+<th align="left">Content</th>
+<th align="left">Pre-reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><bold>Course Introduction</bold></td>
+<td align="left">Discuss problems with patient care that the residents have encountered in their training. Focus this discussion on elements of the health care system that failed. Introduce ecologic model concept and discuss with the different forces at play influencing how they can care for their patients. Distribute inquiry benchmarks and description of inquiry forms.</td>
+<td align="left">Berwick D. A Primer on leading the improvement of systems. BMJ: 1996;312;619-22<break/>Cutler D: Your Money or Your Life: Strong Medicine For America&#x2019;s Health Care System. Oxford University Press; 2004.<break/>Donabedian, A. The Quality of Care. How Can it Be Assessed. JAMA: 1988;260;1743-48</td>
+</tr>
+<tr>
+<td align="left"><bold>System Financial Incentives</bold></td>
+<td align="left">Discuss system-wide financial incentives. Include payors, providers, hospitals</td>
+<td align="left">Bodenheimer T. High and Rising Health Care Costs. Part 1. Ann Intern Med. 2005;142:847-854.<break/>Bodenheimer T. High and Rising Health Care Costs. Part 2: Technologic Innovation. Ann Intern Med. 2005;142:932-937.<break/>Bodenheimer T. High and Rising Health Care Costs. Part 3: The Role of Health Care Providers. Ann Intern Med. 2005;142:996-1002.<break/>Bodenheimer T. High and Rising Health Care Costs. Part 4: Can Costs Be Controlled While Preserving Quality. Ann Intern Med. 2005;143:26-31.<break/>Gawande A. The Cost Conundrum. What a Texas town can teach us about health care. June 1, 2009. New Yorker.</td>
+</tr>
+<tr>
+<td align="left"><bold>Project Development</bold></td>
+<td align="left">Review trainee&#x2019;s proposals. Begin outreach to parties most interested in or affected by any quality improvement proposals</td>
+<td align="left">Ogle B. Asking the Research Question. Fam Prac Res Jour. 1984:4:8-14.<break/>Greco: Changing Physicians&#x2019; Practices. New Eng J Med. 1993;329:1271-74<break/>Berwick, Disseminating Innovations in Health Care. JAMA. 2003:289:1969-75.</td>
+</tr>
+<tr>
+<td align="left"><bold>Library Search</bold></td>
+<td align="left">Session with a medical librarian who has searched key phrases submitted by residents related to project proposals.</td>
+<td align="left">Ebbert J. Searching the Medical Literature Using PubMed: A Tutorial. Mayo Clin Proc. 2003;78:87-91<break/>Sood A. Using Advanced Search Tools on PubMed for Citation Retrieval Mayo Clin Proc. 2004;79:1295-1300<break/>Dupras D. Clinicians&#x2019; Guide to New Tools and Features of PubMed. Mayo Clin Proc. 2007;82:480-484</td>
+</tr>
+<tr>
+<td align="left"><bold>Evidence-Based Medicine</bold></td>
+<td align="left">A practical review of the use of the statistics and the medical literature.</td>
+<td align="left">C. Scott Smith, MD White paper (unpublished)</td>
+</tr>
+<tr>
+<td align="left"><bold>Case Specific Methodology</bold></td>
+<td align="left">Project development</td>
+<td align="left">None</td>
+</tr>
+<tr>
+<td align="left"><bold>Guest Speaker</bold></td>
+<td align="left">Content expert invited to address seminar</td>
+<td align="left">&#160;</td>
+</tr>
+<tr>
+<td align="left"><bold>Project proposals</bold></td>
+<td align="left">Final submission of written proposals that will be pursued during the remainder of the academic year</td>
+<td align="left">&#160;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Next, we focus on system level financial incentives that influence patient care. During the following seminar, we hone the residents&#x2019; initial research or quality improvement question. During this discussion three faculty help shape project ideas into feasible projects. We consider those projects whose ultimate aim is peer-reviewed publication as research and label those aimed at improving clinical systems within our hospital to be quality improvement. We request that trainees perform a literature review to discover what is already known about their topic of interest. During the following seminar, a medical librarian demonstrates search techniques and results from trainees &#x2018;queries. We compare results from the two search approaches to improve search skills. We dedicate the subsequent seminar to demonstrating a practical approach to interpreting statistics and the medical literature. This session focuses on several clinical questions, demonstrated by recent published studies. The trainees&#x2019; current practice and the conclusions of the studies are compared to demonstrate this approach. Next, we focus on case-specific methodology. During this seminar, we distribute structured project development templates along with local Institutional Review Board (IRB) documentation for project submission. In addition, we ask that trainees complete a project proposal abstract. We invite project stakeholders (e.g. data manager and statistician) to attend to review feasibility of study design. Trainees select faculty mentors who guide and review project progress over the course of the year. During the penultimate seminar we invite a resident project specific content expert to address the group to enhance knowledgebase and project development. Finally, the residents present their project proposals for the remainder of the year.</p>
+<p>Following the seminars, trainees schedule a four-week scholarship block during which they continue work on their project. The course director reviews and approves the goals and objectives for the rotation. Program wide &#x2018;works in progress&#x2019; meetings that include all program residents and faculty mentors are held monthly for trainees to present their work. At the end of the academic year, trainees present the results to-date of their research or quality improvement project to the faculty and staff at the Boise VAMC as a grand rounds presentation. Trainees are encouraged to submit their work at regional and national meetings for presentation.</p>
+</sec>
+<sec id="s0005">
+<title>Analysis</title>
+<p>Following the year-long 2010-2011 curriculum, we asked that residents rate their skills and attitudes in a pre-post questionnaire format, using a 1-5 Likert ranking and paired t-tests for statistical significance. Trainees estimate skills and attitudes prior to the curriculum and at the time of the survey. We hypothesized that the curriculum would lead to improvements in these self-assessments. For this questionnaire, we adapted questions from a survey by Yedidia and Peters.<sup><xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0004">4</xref></sup>Finally, we asked three blinded faculty to review and score each project summary with regard to feasibility (not to very), impact on system change (little to high) and appropriateness of the intervention (not to very), on a 1-5 Likert scale. This project was approved by the Puget Sound VAMC IRB. We used SAS 9.1 (Carey, NC) for all statistical analyses. This material is the result of work supported by resources from the Boise VA Medical Center, Boise, ID.</p>
+</sec>
+</sec>
+<sec id="s0006">
+<title>Results</title>
+<p>We developed five research and six quality improvement projects (<xref ref-type="table" rid="t0002">Table 2</xref>). Exemplar work included a quality improvement titled &#x201C;Improving Transitions of Care from the Inpatient to Outpatient Setting at the Boise VA,&#x201D; in which a resident identified that only in one-third of cases is a patient&#x2019;s primary care provider (PCP) alerted to a patient&#x2019;s discharge summary following hospitalization. This project resulted in a lengthy review process at the national level, and a service request to modify the Veterans Administration electronic medical record nation-wide that would allow PCPs to be added as additional signers to all of their primary care panel&#x2019;s discharge summaries. In another case, IRB approval was granted to a project using the Community Tracking Survey to analyze the relationship between physician work hours and career satisfaction. An abstract from this project was selected for oral presentation at a regional scientific meeting, winning best scientific abstract.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Changes in Self Assessed Competency following the Curriculum of Inquiry Internal Medicine Resident Responses to the following scenario: Rate Your Current Competence to do the Following: 1-5 Likert Scale 1=Not Competent, 3=Somewhat Competent, 5=Highly Competent</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Question</th>
+<th align="center">Beginning of year, mean, Standard Deviation (SD) n=11</th>
+<th align="center">Now,mean, (SD) n=11</th>
+<th align="center">P Value, paired-t test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><bold>Locate and critically evaluate research evidence and apply conclusions of the care of an individual patient or group.</bold></td>
+<td align="center">3.0, (0.67)</td>
+<td align="center">4.0, (0.47)</td>
+<td align="center">p=.001</td>
+</tr>
+<tr>
+<td align="left"><bold>Update the knowledge and skills of colleagues.</bold></td>
+<td align="center">2.9, (.57)</td>
+<td align="center">4.0, (0.47)</td>
+<td align="center">p&#x003C;.0001</td>
+</tr>
+<tr>
+<td align="left"><bold>Identify clinical conditions appropriate for quality improvement projects and participate in implementation.</bold></td>
+<td align="center">2.8, (0.63)</td>
+<td align="center">4.4, (0.70)</td>
+<td align="center">p=.0002</td>
+</tr>
+<tr>
+<td align="left"><bold>Evaluate referrals to specialists for appropriateness and quality, and indicate strategies for improving their effectiveness.</bold></td>
+<td align="center">2.6, (0.52)</td>
+<td align="center">4.1, (0.57)</td>
+<td align="center">p&#x003C;.0001</td>
+</tr>
+<tr>
+<td align="left"><bold>Speak publicly about appropriate tradeoffs between costs and quality in the formulation of insurance plans.</bold></td>
+<td align="center">2.6, (0.52)</td>
+<td align="center">3.0, (1.1)</td>
+<td align="center">p=.015</td>
+</tr>
+<tr>
+<td align="left"><bold>Conduct time and work-flow analyses to enhance productivity.</bold></td>
+<td align="center">2.5, (0.71)</td>
+<td align="center">3.0, (1.05)</td>
+<td align="center">p=.01</td>
+</tr>
+<tr>
+<td align="left"><bold>Predict the impact of different payment arrangements on consumer and provider behaviors within a specific health care environment.</bold></td>
+<td align="center">2.7, (0.48)</td>
+<td align="center">3.0, (0.47)</td>
+<td align="center">p=.08</td>
+</tr>
+<tr>
+<td align="left"><bold>Articulate the strengths and weaknesses of the single-payer Canadian health care system and the American health care system.</bold></td>
+<td align="center">2.5, (0.85)</td>
+<td align="center">3.1, (1.1)</td>
+<td align="center">p=.02</td>
+</tr>
+<tr>
+<td align="left"><bold>Explain the reasons for a decision to allocate resources to serve the needs of populations at the potential expense of individual needs.</bold></td>
+<td align="center">2.6, (0.52)</td>
+<td align="center">3.4, (0.84)</td>
+<td align="center">p=.01</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Residents reported improvement in nearly all of the domains of knowledge and self-rated competency tested. The most dramatic improvements were reported to the following self-rated abilities: Ability to identify clinical conditions appropriate for quality improvement projects and participate in implementation: pre=2.8, (SD= 0.63) post=4.4, (SD=0.70), p&#x003C;0.001, and evaluate referrals to specialists for appropriateness and quality, and indicate strategies for improving their effectiveness, pre=2.6, (SD=0.52), post=4.1, (SD=0.57), p&#x003C;0.001. <xref ref-type="table" rid="t0003">Table 3</xref>. Blinded faculty reviewers favorably scored the projects with regard to feasibility, impact and appropriateness. <xref ref-type="table" rid="t0002">Table 2</xref>.</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Curriculum of Inquiry Project and Blinded Faculty Review Assessments</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Project Category and Title</th>
+<th align="center">Feasibility of Design, mean (SD), n=3</th>
+<th align="center">Impact on System Change, mean (SD), n=3</th>
+<th align="center">Appropriateness of the Evaluation, mean (SD), n=3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><bold>Quality Improvement</bold></td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left"><bold>Analysis of the Chronic Pain Pathway</bold></td>
+<td align="center">4.7 (0.6)</td>
+<td align="center">3 (1)</td>
+<td align="center">4.3 (0.6)</td>
+</tr>
+<tr>
+<td align="left"><bold>Reportable Illness Reporting at the Boise VA</bold></td>
+<td align="center">3 (1)</td>
+<td align="center">2.7 (0.6)</td>
+<td align="center">2 (1.4)</td>
+</tr>
+<tr>
+<td align="left"><bold>Relationship between Gabapentin Use and Suicidality</bold></td>
+<td align="center">4 (1)</td>
+<td align="center">3.7 (1.2)</td>
+<td align="center">3.7 (1.5)</td>
+</tr>
+<tr>
+<td align="left"><bold>Introduction of a Novel Tool for Cardiovascular Risk Stratification to an Ambulatory Care Clinic</bold></td>
+<td align="center">3 (2.8)</td>
+<td align="center">3 (0)</td>
+<td align="center">4 (1.4)</td>
+</tr>
+<tr>
+<td align="left"><bold>Improvement of Inpatient to Outpatient Transitions of Care at the Boise VA</bold></td>
+<td align="center">4.3 (0.6)</td>
+<td align="center">4.3 (1.5)</td>
+<td align="center">4.3 (1.5)</td>
+</tr>
+<tr>
+<td align="left"><bold>Predictors of Admission to Boise VA Internal Medicine Service for Patients Not Meeting Interqual Criteria</bold></td>
+<td align="center">5 (0)</td>
+<td align="center">3.5 (0.7)</td>
+<td align="center">4.5 (0.7)</td>
+</tr>
+<tr>
+<td align="left"><bold>Research</bold></td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left"><bold>Internal Medicine Student Rotation Grading: Does Duration of Time Spent with the Attending Matter?</bold></td>
+<td align="center">4.3 (1.5)</td>
+<td align="center">3.7 (1.7)</td>
+<td align="center">4 (1)</td>
+</tr>
+<tr>
+<td align="left"><bold>A Sensitivity Analysis of Multiple Syncope Clinical Decision Rules Using a Local Data Set</bold>&#x2020;</td>
+<td align="center">NA</td>
+<td align="center">NA</td>
+<td align="center">NA</td>
+</tr>
+<tr>
+<td align="left"><bold>Trends in US Physician Work Hours and Career Satisfaction</bold></td>
+<td align="center">3.7 (0.6)</td>
+<td align="center">2.5 (2.1)</td>
+<td align="center">4 (1)</td>
+</tr>
+<tr>
+<td align="left"><bold>Does Day of Admission Predict Length of Stay to Boise VAMC Inpatient Service?&#x201D;</bold></td>
+<td align="center">4.3 (0.6)</td>
+<td align="center">3 (2)</td>
+<td align="center">4 (1)</td>
+</tr>
+<tr>
+<td align="left"><bold>Correlation Between Body Mass Index, Chemotherapy Dose and Toxicity in Breast Cancer Patients</bold></td>
+<td align="center">5 (0)</td>
+<td align="center">4 (0)</td>
+<td align="center">4.3 (0.6)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><label>*</label> <p>Based on project review by three senior internal medicine faculty who are not participants in the curriculum. Rated on a 1 through 5 Likert scale.</p></fn>
+<fn><label>&#x2020;</label> <p>Reviews of this proposal not available.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0007">
+<title>Discussion</title>
+<p>The curriculum is a work in progress, and has demonstrated many lessons. First, we found that asking trainees to develop a project based on their experience and career interest, coupled with ongoing mentorship and protected time to pursue their work, are key elements to success. Substantial barriers remain, and include limited trainee time for regular meetings, faculty time for mentorship and delays in IRB approval. Our assessment shows that residents demonstrate SBP and PBLI as part of this curriculum.</p>
+<p>Other training programs have instituted curricula to demonstrate SBP and PBLI in the setting of residency training.<sup><xref ref-type="bibr" rid="cit0003">3</xref>,<xref ref-type="bibr" rid="cit0005">5</xref>,<xref ref-type="bibr" rid="cit0006">6</xref></sup> A PubMed search revealed no longitudinal curriculum involving seminars, trainee directed project development, faculty mentorship and works in progress meetings, dedicated trainee time for project development and integration into the quality improvement for our medical center. In addition, we employ data manager and biostatistician as project facilitators.</p>
+<sec id="s0008">
+<title>Subsequent Development</title>
+<p>The 2011-2012 academic year brought substantial change to our curriculum. As a result of a VA Center of Excellence grant in Primary Care Education, we integrated trainees from psychology, pharmacy and nurse practitioner students into this course. We generated 23 project proposals, which exceeded our supply of faculty mentors. Through sequential voting, trainees and faculty ranked favored projects; we selected seven for further development. Trainees then opted into teams to continue work. We hoped interprofessional teams would coalesce to complete the year-long projects. This approach was only partially successful. Of the seven projects selected for development, only two have interdisciplinary team members. This was due to the medical subject matter of the projects and also in part due to the distribution of trainees in the curriculum: two psychology interns, two pharmacy interns, two nurse practitioner students and 12 internal medicine residents. We maintain the structure of our seminar series and update the reading list annually based on course director and faculty feedback.</p>
+<p>Based on our ongoing experience with this interprofessional project, we aim to continue to make the interdisciplinary nature of teams an explicit requirement of project selection and team formation. Our goal is to instill team characteristics key to interprofessional collaboration including avoiding hierarchical structures, focus on problem solving rather than teamwork itself, shared goals, explicit complementary and interdependent roles, mutual respect and power sharing.<sup><xref ref-type="bibr" rid="cit0007">7</xref>,<xref ref-type="bibr" rid="cit0008">8</xref></sup> This will be accomplished through background reading, written self-reflection, and faculty modeling. In addition, we will attempt to overcome scheduling hurdles which are exacerbated by having different training schedules and increase collaboration via a web-based curriculum and a working document as part of an online &#x201C;wiki.&#x201D; This web-based tool will allow asynchronous communication between team members and mentors, serve as a forum for project discussion, and provide links to useful resources; such systems have been successfully used in large medicine residencies and nursing progrems.<sub>9,10</sub> To our knowledge, research has not been published regarding their use in interdisciplinary health professional projects. We further focused project topics to areas that better lend themselves to interdisciplinary teams. These tended toward outpatient foci including medication reconciliation for complex patient, high-need/utilizing patients with multiple chronic illnesses, and reviews of interprofessional competencies. By using a menu of preselected topics and a simple rule that each team consist of three members from at least two different disciplines, we hope to further solidify interdisciplinary work. Finally, by offering routes in research and quality improvement paradigms, we are better able to offer projects that appeal to trainees of different backgrounds. In our experience, most pharmacy and nurse practitioner trainees have some exposure to quality improvement projects, while medicine residents and psychology trainees have done IRB-approved research.</p>
+<p>As the Next Accreditation System will also include SBP and PBLI we anticipate that the course will continue to meet ACGME requirements for these competencies, and may allow us to better define our measures for successful implementation through ordered milestones.<sup><xref ref-type="bibr" rid="cit0011">11</xref></sup></p>
+</sec>
+<sec id="s0009">
+<title>Limitations</title>
+<p>Our survey included a self-assessment. We did not include a pre-test for health systems knowledge. Our faculty rating tool has not been validated. The unique context of our medical center and resources available to trainees may not be available elsewhere.</p>
+</sec>
+</sec>
+<sec id="s0010">
+<title>Conclusion</title>
+<p>A structured curriculum provides an ongoing opportunity for demonstrating systems based practice and practice based learning. Trainees gain knowledge and skills, and hospitals gain access to trainees who help to improve quality and meet accreditation requirements.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="web"><collab>Accreditation Council for Graduate Medical Education [Internet]</collab>. <publisher-loc>Chicago</publisher-loc>: <publisher-name>Program Requirements for Graduate Medical Education in Internal Medicine</publisher-name>. <comment>Available from: <ext-link ext-link-type="uri" xlink:href="http://www.acgme.org/acgmeweb/Portals/0/PFAssets/ProgramRequirements/140_internal_medicine_07012009.pdf">http://www.acgme.org/acgmeweb/Portals/0/PFAssets/ProgramRequirements/140_internal_medicine_07012009.pdf</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ziegelstein</surname> <given-names>R</given-names></string-name>, <string-name><surname>Fiebach</surname> <given-names>N</given-names></string-name></person-group>. <article-title>&#x201C;The Mirror&#x201D; and &#x201C;The Village&#x201D;: A New Method for Teaching Practice-Based Learning and Improvement and Systems-Based Practice</article-title>. <source>Acad Med</source> <year>2004</year>;<volume>79</volume>:<fpage>83</fpage>-<lpage>88</lpage></mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Peters</surname> <given-names>AS</given-names></string-name>, <string-name><surname>Kimura</surname> <given-names>J</given-names></string-name>, <string-name><surname>Ladden</surname> <given-names>MD</given-names></string-name></person-group>. <article-title>A Self-instructional Model to Teach Systems-based Practice and Practice-based Learning and Improvement</article-title>. <source>J Gen Intern Med</source> <year>2008</year>;<volume>23</volume>:<fpage>931</fpage>-<lpage>6</lpage></mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Yedidia</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Gillespie</surname> <given-names>CC</given-names></string-name>, <string-name><surname>Moore</surname> <given-names>GT</given-names></string-name></person-group>. <article-title>Specific clinical competencies for managing care: views of residency directors and managed care medical directors</article-title>. <source>JAMA</source> <year>2000</year>;<volume>284</volume>:<fpage>1093</fpage>-<lpage>8</lpage></mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tomolo</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Lawrence</surname> <given-names>RH</given-names></string-name>, <string-name><surname>Aron</surname> <given-names>DC</given-names></string-name></person-group>. <article-title>A case study translating ACGME practice-based learning and improvement requirements into reality: systems quality improvement projects as the key component to a comprehensive curriculum</article-title>. <source>Postgrad Med J</source> <year>2009</year>;<volume>85</volume>:<fpage>530</fpage>-<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Varkey</surname> <given-names>P</given-names></string-name>, <string-name><surname>Karlapudi</surname> <given-names>S</given-names></string-name>, <string-name><surname>Rose</surname> <given-names>S</given-names></string-name>, <string-name><surname>Nelson</surname> <given-names>R</given-names></string-name>, <string-name><surname>Warner</surname> <given-names>M</given-names></string-name></person-group>. <article-title>A Systems Approach for Implementing Practice-Based Learning and Improvement and Systems-Based Practice in Graduate Medical Education</article-title>. <source>Acad Med</source> <year>2008</year>;<volume>84</volume>:<fpage>335</fpage>-<lpage>9</lpage></mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ladden</surname>, <given-names>MD</given-names></string-name>, <string-name><surname>Bednash</surname> <given-names>G</given-names></string-name>, <string-name><surname>Stevens</surname> <given-names>DP</given-names></string-name>, <string-name><surname>Moore</surname> <given-names>GT</given-names></string-name></person-group>. <article-title>Educating interprofessional learners for quality, safety and systems improvement</article-title>. <source>J Interprof Care</source>. <year>2006</year> <month>Oct</month>;<volume>20</volume>(<issue>5</issue>):<fpage>497</fpage>-<lpage>505</lpage></mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rose</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Interprofessional collaboration in the ICU: how to define?*</article-title> <source>Nurs Crit Care</source>. <year>2011</year>;<volume>161</volume>:<fpage>5</fpage>-<lpage>10</lpage></mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Crotty</surname> <given-names>BH</given-names></string-name>, <string-name><surname>Mostaghimi</surname> <given-names>A</given-names></string-name>, <string-name><surname>Reynolds</surname> <given-names>EE</given-names></string-name></person-group>. <article-title>Adoption of a wiki within a large internal medicine residency program: a 3-year experience</article-title>. <source>JAMIA</source>. <year>2012</year>; <volume>19</volume>:<fpage>621</fpage>-<lpage>5</lpage></mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kardong-Edgren</surname> <given-names>SE</given-names></string-name>, <string-name><surname>Oermann</surname> <given-names>MH</given-names></string-name>, <string-name><surname>Ha</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Tennant</surname> <given-names>MN</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Using a wiki in nursing education and research</article-title>. <source>Int J Nurs Educ Scholarsh</source>. <year>2009</year>; <fpage>1</fpage>-<lpage>10</lpage></mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Nasca</surname> <given-names>TJ</given-names></string-name>, <string-name><surname>Philibert</surname> <given-names>I</given-names></string-name>, <string-name><surname>Brigham</surname> <given-names>T</given-names></string-name>, <string-name><surname>Flynn</surname> <given-names>T</given-names></string-name></person-group>. <article-title>The Next GM Accreditation System-Rationale and Benefits</article-title>. <source>New Eng J Med</source>. <year>2012</year>. <volume>366</volume>(<issue>11</issue>):<fpage>1051</fpage>-<lpage>6</lpage></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

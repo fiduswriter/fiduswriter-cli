@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21520-91213-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Renewable Energy and Sustainable Communities: Alaska&#x2019;s Wind Generator Experience</article-title>
+<alt-title><italic>Lessons Learned from the Initial Inventory and Economic Assessment (1984), including the Renewable Energy Atlas (<xref ref-type="bibr" rid="cit0004">2011</xref>)</italic></alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Konkel</surname>
+<given-names initials="R.S.">R. Steven</given-names>
+</name>
+<degrees>Ph.D. MCP AICP FRIPH</degrees>
+</contrib>
+<aff id="aff0001">Associate Professor of Health Sciences (Environmental Health Science) University of Alaska Anchorage <email>steve.konkel@gmail.com</email></aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background:</bold> In 1984, the Alaska Dept. of Commerce and Economic Development issued the State&#x2019;s first inventory/ economic assessment of wind generators, documenting installed wind generator capacity and the economics of replacing diesel-fuel generated electricity. Alaska&#x2019;s wind generation capacity has grown from hundreds of installed kilowatts to over 15.3 megawatts (MW) in Jan. 2012.</p>
+<p><bold>Method:</bold> This article reviews data and conclusions presented in &#x201C;Alaska&#x2019;s Wind Energy Systems; Inventory and Economic Assessment&#x201D; (AK Dept. of Commerce &#x0026; Economic Development, S. Konkel, <xref ref-type="bibr" rid="cit0001">1984</xref>). It provides a foundation and baseline for understanding the development of this renewable energy source.</p>
+<p><bold>Results:</bold> Today&#x2019;s technologies have evolved at an astonishing pace; a typical generator in an Alaska wind farm is likely rated at 1.5 MW capacity, compared to the single kilowatt (kW) machines present in 1984. Installed capacity has mushroomed, illustrated by Unalakleet&#x2019;s 600 kW wind farm dwarfing the original three 10kW machines included in the 1984 inventory. Kodiak Electric had three 1.5 MW turbines installed at Pillar Mountain in 2009, with three additional turbines of 4.5 MW capacity installed in 2012. Utilities now actively plan for wind generation and compete for state funding.</p>
+<p><bold>Discussion:</bold> State of Alaska energy policy provides the context for energy project decision-making. Substantial renewable energy fund (REF) awards&#x2014;&#x0024;202,000,000 to date for 227 Renewable Energy Fund projects in the first five cycles of funding&#x2014;along with numerous energy conservation programs&#x2014;are now in place.</p>
+<p>Increasing investment in wind is driven by multiple factors. Stakeholders have interests in both public policy and meeting private investment objectives. Wind generator investors should consider project economics and potential impacts of energy decisions on human health. Specifically this article considers:</p>
+<p>&#x2022; Changing environmental conditions in remote Alaska villages,</p>
+<p>&#x2022; Uncertain impacts associated with climate change on human health,</p>
+<p>&#x2022; Progress in better understanding wind energy potential through resource assessments and new tools for detailed feasibility and project planning,</p>
+<p>&#x2022; Need for comprehensive monitoring and data analysis, and</p>
+<p>&#x2022; State funding requirements and opportunity costs.</p>
+<p><bold>Conclusion:</bold> The energy policy choices ahead for Alaska will have important implications for Arctic population health, especially for those villages whose relatively small size and remote locations make energy a key component of subsistence lifestyles and community sustainability.</p>
+</abstract>
+<counts>
+<fig-count count="3"/>
+<table-count count="3"/>
+<ref-count count="33"/>
+<page-count count="9"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Alaska&#x2019;s installed wind generation capacity has increased enormously over the past three decades. Policies developed and supported during Hon. Gov. Jay Hammond&#x2019;s two-term Administration led to additional energy programs and investment in RD&#x0026;D&#x2014;research, development and demonstration&#x2014;of energy efficiency, energy conservation, and renewable energy technologies. Installed wind capacity as of Jan. 1, 2012 was 15.3 MW (Alaska Energy Authority). The overall capacity may more than triple as two new wind farm projects in the Railbelt (the Seward-Anchorage- Fairbanks corridor) add capacity on Fire Island in Cook Inlet and at Eva Creek near Healy. There are 11 turbines installed on Fire Island and Chugach Electric Association has a contract to buy the electricity, while Golden Valley Electric Association is constructing a 24.6 MW wind farm at Eva Creek, 14 miles from Healy, in the Interior.</p>
+<p>In 1984, the Alaska Dept. of Commerce and Economic Development (DCED) produced Alaska&#x2019;s first inventory and economic assessment of wind generators (DCED, S. Konkel, 1984; see <xref ref-type="fig" rid="f0001">Figures 1</xref> and <xref ref-type="fig" rid="f0002">2</xref> below for historical photographs). This report documented installed wind generator capacity, a method for project evaluation, and the economics of supplementing diesel-fuel generated electricity in Alaska&#x2019;s rural and remote villages (Bush Alaska). Information on the economic impacts of Alaska&#x2019;s energy programs on rural energy use was presented at the State&#x2019;s annual alternative energy conferences held in the mid-1980s.</p>
+<p>Photo by Steve Konkel, September 1983</p>
+<fig id="f0001">
+<label>Fig. 1.</label>
+<caption><title>A 10kW wind generator in Gamble on St. Lawrence Island.</title></caption>
+<graphic xlink:href="21520-91213-1-LE_F0001.jpg"/>
+</fig>
+<p>Photo by Bill Roth, <italic>Anchorage Daily News</italic>, March 10, 2013</p>
+<fig id="f0002">
+<label>Fig. 2.</label>
+<caption><title>Mitch Seavey was the first musher to leave the check- point at Unalakleet on Sunday in the Iditarod Trail Sled Dog Race. Note the six 100kW wind generators on the ridge.</title></caption>
+<graphic xlink:href="21520-91213-1-LE_F0002.jpg"/>
+</fig>
+<p>The Alaskan landscape has changed with new larger kilowatt (kW)/Megawatt (MW) machines, new agency responsibility for renewable energy, federal energy grants, and wind development conceptual guidelines (Alaska Energy Authority, AEA). There are substantial State matching grants for financing renewable energy projects. Alaska&#x2019;s Renewable Energy Fund, passed by the Legislature as H.B. 152, has spurred a level of investment where the equivalent of 6 million gallons of diesel fuel were expected to be displaced by renewables by 2013. DCED&#x2019;s Division of Energy and Power Development (DEPD) had responsibility for R&#x0026;D for wind projects in the 1980s.</p>
+<p>Over the past 30 years policies and conditions driving installation of wind generators have evolved to support technology investments. Diesel fuel prices have continued to increase in the Bush due to world oil prices and increased costs for transportation to villages, with air transport being almost prohibitive in price. This is a key cost-of-living factor in Alaska&#x2019;s rural and remote villages. Diesel fuel costs averaged more than &#x0024;6 per gallon in rural communities in 2012, compared to &#x0024;3-4 per gallon in urban Alaska, according to ANTHC&#x2019;s Alaska Rural Utility Collaborative (ARUC) program (Konkel, <xref ref-type="bibr" rid="cit0021">2007</xref>).</p>
+<p>In the Northwest Arctic Borough in particular, Alaskan villages have been experiencing changes associated with increases in average temperatures due to climate change, such as melting permafrost, freeze/thaw cycles, loss of shore fast ice, coastal erosion, and more frequent and severe storms. Traditional subsistence hunting patterns have also been affected. Changes in environmental conditions in Arctic Alaska suggest that robust and effective energy policy can help secure the State&#x2019;s future. Certain emissions from power generating facilities can have a much greater impact on health, with carbon-based fuels presenting air quality and greenhouse gas emission challenges. Renewables have a place. In the Hammond Administration, projects and programs were evaluated using a three part test: 1) Are the environmental impacts acceptable?; 2) Do Alaskans want the project?; and 3) Does the project pay for itself?</p>
+<p>The increasing evidence of shrinking sea ice in the Arctic and the potential impact of accelerated warming in areas above the Arctic Circle suggests that reducing atmospheric emissions from carbon-based fuels is necessary for adaptation to the increasingly evident impacts of climate change. Saving diesel fuel burned in diesel generators is a popular indicator used by utilities. Polar bears, ringed and bearded seals alike have been affected by changes in environmental conditions. In 2009 Secretary of the Interior Dick Kempthorne listed the polar bear as &#x201C;threatened.&#x201D; In 2012, the Economist published a special report on &#x201C;The Melting Arctic&#x201D; highlighting the loss of summer ice and the effect of warming on arctic populations. Norway, Denmark, Canada, the U.S. and Russia are engaged in talks to protect fish stocks in common arctic waters. Certainly open oceans will have impacts on fisheries and trade, and perhaps the development of energy resources, such as oil in the Chukchi and Beaufort Seas of the Arctic Ocean. With these developments come tradeoffs, and likely changes in the prospects for sustainability of Alaska Native villages.</p>
+<p>Today Susitna-lower Watana is backed as a centerpiece of Alaska&#x2019;s energy policy. One example illustrating the stakes is a cost of power reference case where the State of Alaska pays &#x201C;50&#x0025; of the &#x0024;5.0 billion (in 2008&#x0024;) construction cost of the Susitna-Watana hydroelectric project as a direct cash contribution&#x201D; (see Colt, S. <xref ref-type="bibr" rid="cit0013">2012</xref>, p.15). This is sometimes characterized as a grant by proponents of the project, or as a subsidy by critics. Regardless, consumers pay only a portion of the real costs. Subsidy programs, like Power Cost Equalization, distort prices that utilities and consumers pay; these affect the willingness to invest in projects and to realize the benefit of renewable energy project production.</p>
+<p>Alaska has an ambitious goal to meet 50&#x0025; of electricity demand through renewables by 2025, an attractive goal set in 2010 as the Alaska Legislature passed H.B. 306. However, the &#x2018;devil&#x2019; is in the details, since there are opportunity costs to funding projects. Projects costing billions of dollars, like a proposed &#x0024;45-65 billion natural gas pipeline from the North Slope, as well as the significantly less expensive &#x0024;5.2 billion Susitna-Lower Watana dam would have substantial price tags. Financing these &#x201C;mega-projects&#x201D; using State direct cash contributions has been the subject of many energy debates over the years. One alternative to spending money on projects is investing in the principal of the Permanent Fund, an account created during the Hammond Administration, where interest earned from Alaska&#x2019;s &#x201C;rainy day&#x201D; savings account could be distributed to Alaska residents in the form of annual dividends. Energy projects should incorporate the costs of mitigating adverse environmental impacts, which is referred to as &#x201C;internalizing externalities&#x201D;.</p>
+<p>By the end of 2012 a wind farm had been constructed on Fire Island in Cook Inlet; 33 turbine locations had been permitted and 17.6 MW of capacity installed as of February 2013. Phase one consisted of nine wind generators located in the middle of the island along with two on the southeast coast. Cook Inlet Region Inc., a Native corporation, and</p>
+<p>Chugach Electric Association (CEA) are developing the Fire Island wind project. On Kodiak Island there are six wind generators; each of these have a rated capacity of 1.5 MW. Eva Creek will likely be the largest of all of the wind farm projects. Golden Valley Electric Association has over 24.6 MW of installed capacity (with turbines rated at 2.05MW) and this power is integrated into and regulated with other energy sources. These projects illustrate the future of the technology and the context of its integration with other electrical energy sources, such as diesel generators. Hybrid-type wind in combination with other energy systems face technical and economic challenges which must be overcome before their widespread adoption and successful operation.</p>
+<p>In the Seward-Anchorage&#x2013;Fairbanks corridor, also known as the Railbelt, six cooperative utilities serve over half of the State&#x2019;s population. Natural gas dominates the fuels used statewide; with 57&#x0025; of the electricity generated; hydroelectric projects generate 22&#x0025; with diesel fuel at a substantial 15&#x0025; and coal at 6&#x0025;. Wind projects are designed to displace significant amounts of diesel fuel.</p>
+<p>As noted, the Renewable Energy Fund (REF) has provided grants and financing for 227 projects. The Alaska Legislature appropriated &#x0024;150,000,000 for the first two years under H.B. 152, then an additional &#x0024;25,000,000/year. Now the program is in Cycle 6, where 85 new project proposals are being evaluated by AEA for 2013 awards. Some of the current challenges for wind generation projects include storage of energy, upgrading diesel generation systems to address efficiency in meeting electrical loads while integrating power from wind generators, and investments required for sustainable utilities in rural Alaska. Alaska&#x2019;s wind generator installed capacity in 2010 was very small compared to other states. For example, Colorado-1299 MW, Washington-2104 MW, Oregon-2104 MW, and California-3177</p>
+<p>MW. Alaska had 9 MW (Renewable Energy Atlas, p. 23). For the purpose of comparison, the 2010 Alaska Railbelt Regional Integrated Resource Plan (RIRP) forecasts a summer peak of 668.0 MW and a winter peak of 869.3 MW. Alaska has a relatively modest demand compared to highly populated states like California. But Alaska&#x2019;s installed wind capacity is growing.</p>
+</sec>
+<sec id="s0002">
+<title>Methods</title>
+<p>The 1984 inventory and economic assessment provided a &#x201C;baseline&#x201D; of wind generators, installed kW capacity, and a forecast of capacity factors at that time. It also included a methodology for looking at the production of the machines, in terms of their potential to replace diesel fuel. Average fuel prices in 2007 in Alaskan communities were &#x0024;3.25 - &#x0024;5.25 per gallon as documented by ANTHC&#x2019;s Rural Utility Cooperative (RUC) program (Konkel, <xref ref-type="bibr" rid="cit0021">2007</xref>, pp.5-10).</p>
+<p>A number of high-visibility policy and planning documents, including ISER reports, have provided insights into rural energy investment, Railbelt electricity (e.g. Susitna-Low Watana Dam, possible Cook Inlet and North Slope natural gas field supply scenarios), and Alaska&#x2019;s current fiscal climate with declining oil revenues. These provide a context for energy policy and capital appropriations.</p>
+<p>In the discussion section below, recommendations are made for addressing key issues affecting wind generation in Alaska. There may be useful insights from comparing energy policies and technologies in the eight countries of the Circumpolar North. Alaska is somewhat unique in that due to its Constitution it is an owner state; the natural resources and minerals belong to the State&#x2019;s residents for the joint purposes of development and stewardship. Also, Alaska is unique in having &#x0024;126 billion in petroleum wealth&#x2014;with &#x0024;45 billion in savings accounts derived from oil revenues and the remainder still in the ground (Goldsmith, p.1). Alaska has a long history of subsidizing capital investments in energy projects and even consumption with power cost equalization&#x2014;part of the hydroelectric project investment political compromise to spread benefits statewide. Wind can make a modest MW contribution to meeting Alaska&#x2019;s renewable energy goal of 50&#x0025; from renewables by 2025, a goal legislated in 2010.</p>
+<p>There are laws that complement the REF. S.B. 220 mandated, among other things, that one-quarter of the State&#x2019;s buildings be retrofitted for energy conservation by 2020 and a &#x0024;250 million revolving loan fund be established to finance that work. H.B. 306 established the renewable energy goal of 50&#x0025; of the state&#x2019;s electricity be derived from renewable energy sources by 2025 and per capita energy use be decreased by 15&#x0025; by 2020. H.B. 152 established the Alaska Renewable Energy Grant Fund.</p>
+<p>This article also reflects on past Administrations&#x2019; energy planning&#x2014;the author was a Policy Analyst in the Office of the Governor, Hon. Gov. Jay Hammond&#x2019;s 2nd Administration, where responsibilities included oversight for conservation and renewable energy program and R&#x0026;D from 1980-82. The AEA now has taken over the energy planning and implementation responsibilities formerly led by the Division of Energy and Power Development and the Alaska Power Authority. The high cost of providing electricity and sustainable utilities has important policy implications for the future of Alaska villages.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>To see how far we have come with the siting of wind generators, also known as WECS&#x2014;Wind energy conversion systems&#x2014;we compare today&#x2019;s installed capacity with the comprehensive wind inventory and economic assessment conducted in 1984 by the Alaska Dept. of Commerce and Economic Development, (DCED, Konkel, 1984). <xref ref-type="table" rid="t0001">Table 1</xref> Number of Wind Generators by Region and the following Appendix B Alaska&#x2019;s Wind Energy Systems provide information on the number of wind generators in each region, and insights into their capacity, make, status &#x0026; capacity factors in 1984:</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Number of wind generators by region.</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">REGIon</th>
+<th align="center">no. oF WInD GEnERAtoRS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Northern (Arctic )</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="left">Northwest</td>
+<td align="center">27</td>
+</tr>
+<tr>
+<td align="left">Western</td>
+<td align="center">19</td>
+</tr>
+<tr>
+<td align="left">Southcentral</td>
+<td align="center">23</td>
+</tr>
+<tr>
+<td align="left">Southwestern</td>
+<td align="center">30</td>
+</tr>
+<tr>
+<td align="left">Southeastern</td>
+<td align="center">11</td>
+</tr>
+<tr>
+<td align="left">Interior</td>
+<td align="center">9</td>
+</tr>
+<tr>
+<td align="left">Aleutians</td>
+<td align="center">16</td>
+</tr>
+<tr>
+<td align="left"><bold>total</bold></td>
+<td align="center"><bold>140</bold></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<fig id="f0003">
+<label>Fig. 3.</label>
+<caption><title>Three 10kW wind generators were originally sited in Unalakleet in the early 1980s behind the fish drying rack in the foreground. This was the first utility scale wind generation system installed in Alaska.</title></caption>
+<graphic xlink:href="21520-91213-1-LE_F0003.jpg"/>
+</fig>
+<p>Much has changed, perhaps on a scale unimaginable in the 1980s. Unalakleet added a 600kW wind farm, consisting of six 100 kW wind generators, in 2009. This same year Kodiak installed three General Electric 1.5 MW turbines; by 2012, there were 3 more planned for the Pillar Mountain wind project. In 2009, the three wind generators had cut Kodiak Electric Association&#x2019;s diesel fuel use in half, saving 930,000 gallons during the first year of operation. KEA has estimated that the project replaced the equivalent of 3,568,395 gallons of diesel fuel from July 2009 through Jan. 2013, representing over &#x0024;10,000,000 in fuel costs in that period.</p>
+<p>As of January 1, 2010, Alaska&#x2019;s installed wind generator capacity totaled 9 MW. This represents only 0.5&#x0025; of the statewide electrical generation. As noted earlier, major sources of electrical generation in Alaska include natural gas at 57&#x0025;, coal at 6&#x0025;, diesel fuel at 15&#x0025;, and hydroelectric power the other major source, at 22&#x0025; (ISER. 2012. &#x201C;Energizing Alaska: Electricity Around the State, p.1). Outside the Railbelt, wind generation, in concert with diesel generators may have a niche in the Bush, where wind generator production can replace significant amounts of diesel fuel. This technology also reduces the substantial externality costs of relying on oil. Technology proponents and non-governmental organizations are concerned about the impacts of increased emissions of CO2, global warming (exacerbated at northern latitudes), and increased impacts on permafrost and environmental conditions generally unfavorable to achieving sustainable village utilities. Although wind is intermittent, using its output for space heating or to prevent freezing of drinking water and sanitation systems has potential benefit. In short, wind generators could make an important contribution, scalable from village to village depending on wind regimes, to lessen dependence on high-cost diesel fuel and improve the reliability of critical infrastructure. This type of energy policy has benefits to a state that is more vulnerable than most to changes in environmental conditions and lives with high energy prices.</p>
+<p>Looking back since the initial installation of wind projects, one observes low production of total kilowatt-hours (kWh) per year. Installed capacity of 1 or even 2kW to the three 10kW machines in Unalakleet or the 20kW machine in Nelson Lagoon pale in comparison with today&#x2019;s machine sizes. The Unalakleet investment was a small-scale utility project. Single household machines were most common. <xref ref-type="table" rid="t0002">Tables 2</xref> and <xref ref-type="table" rid="t0003">3</xref> contain a variety of statistics (current as of Jan. 1984) for wind generators in place in 1984. An applied research project to update kilowatt-hour production and capacity factors over time would provide essential insight into historical production. Kilowatt-hour production from both the KEA and GVEA wind generator projects is massive compared to the historical production from these earlier wind generators.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Alaska&#x2019;s Wind Energy Systems. Wind Generator Project Statistics (Konkel, 1984, taken from Appendix B)</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Project Site</th>
+<th align="center">ID</th>
+<th align="center">Size (KW)</th>
+<th align="center">Make</th>
+<th align="center">Status</th>
+<th align="center">KWH/Yr.</th>
+<th align="center">Months of KWH Data</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Nelson Lagoon</td>
+<td align="center">1</td>
+<td align="center">20</td>
+<td align="center">Grumman</td>
+<td align="center">OW</td>
+<td align="center">21560</td>
+<td align="center">14</td>
+</tr>
+<tr>
+<td align="left">Sand Point</td>
+<td align="center">2</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">OW</td>
+<td align="center">17020</td>
+<td align="center">12</td>
+</tr>
+<tr>
+<td align="left">Naknek</td>
+<td align="center">3</td>
+<td align="center">12.5</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">16900</td>
+<td align="center">24</td>
+</tr>
+<tr>
+<td align="left">Unalakleet No. 2</td>
+<td align="center">4</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">16520</td>
+<td align="center">8</td>
+</tr>
+<tr>
+<td align="left">Gambell</td>
+<td align="center">5</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">13800</td>
+<td align="center">16</td>
+</tr>
+<tr>
+<td align="left">Unalakleet No. 4</td>
+<td align="center">6</td>
+<td align="center">15</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">22780</td>
+<td align="center">6</td>
+</tr>
+<tr>
+<td align="left">Nome</td>
+<td align="center">7</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">11970</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left">Hooper Bay</td>
+<td align="center">8</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">10840</td>
+<td align="center">18</td>
+</tr>
+<tr>
+<td align="left">Skagway</td>
+<td align="center">9</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">10370</td>
+<td align="center">10</td>
+</tr>
+<tr>
+<td align="left">Gambell</td>
+<td align="center">10</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">9940</td>
+<td align="center">16</td>
+</tr>
+<tr>
+<td align="left">King Salmon</td>
+<td align="center">11</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">9290</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td align="left">Kodiak</td>
+<td align="center">12</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">7320</td>
+<td align="center">16</td>
+</tr>
+<tr>
+<td align="left">Pilot Station</td>
+<td align="center">13</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">7200</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left">Palmer</td>
+<td align="center">14</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">6800</td>
+<td align="center">9</td>
+</tr>
+<tr>
+<td align="left">Unalakleet No. 3</td>
+<td align="center">15</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">5460</td>
+<td align="center">8</td>
+</tr>
+<tr>
+<td align="left">Chevak</td>
+<td align="center">16</td>
+<td align="center">1.8</td>
+<td align="center">Enertech 1800</td>
+<td align="center">W</td>
+<td align="center">5400</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="left">Kivalina</td>
+<td align="center">17</td>
+<td align="center">4</td>
+<td align="center">Enertech 4000</td>
+<td align="center">OW</td>
+<td align="center">4800</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td align="left">Bethel</td>
+<td align="center">18</td>
+<td align="center">4</td>
+<td align="center">Enertech 4000</td>
+<td align="center">OW</td>
+<td align="center">4400</td>
+<td align="center">6</td>
+</tr>
+<tr>
+<td align="left">Gambell</td>
+<td align="center">19</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">NW</td>
+<td align="center">4120</td>
+<td align="center">16</td>
+</tr>
+<tr>
+<td align="left">Unalakleet No. 1</td>
+<td align="center">20</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">4000</td>
+<td align="center">8</td>
+</tr>
+<tr>
+<td align="left">Platinum</td>
+<td align="center">21</td>
+<td align="center">1</td>
+<td align="center">Bergey 1000-S</td>
+<td align="center">W</td>
+<td align="center">2875</td>
+<td align="center">10</td>
+</tr>
+<tr>
+<td align="left">Ketchikan</td>
+<td align="center">22</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">2600</td>
+<td align="center">7</td>
+</tr>
+<tr>
+<td align="left">Bethel</td>
+<td align="center">23</td>
+<td align="center">1.8</td>
+<td align="center">Enertech 1800</td>
+<td align="center">NW</td>
+<td align="center">1350</td>
+<td align="center">21</td>
+</tr>
+<tr>
+<td align="left">Ketchikan</td>
+<td align="center">24</td>
+<td align="center">10</td>
+<td align="center">Jacobs</td>
+<td align="center">W</td>
+<td align="center">1220</td>
+<td align="center">5</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"><bold>NW</bold> = Not working</td>
+<td colspan="2" align="left"><bold>OW</bold> = Occasionally working</td>
+<td colspan="2" align="left"><bold>W</bold> = Working at time of site visit</td>
+<td align="left"></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3:</label>
+<caption><title>Alaska&#x2019;s Wind Energy Systems. (Konkel, 1984, taken from Appendix B)</title>
+<p>note: E &#x003D; Estimated from data at other sites in the same geographic region. Source for the data is the <italic>Alaskan Wind Energy Handbook</italic>. Capacity factor is calculated by dividing the estimate for annual kilowatt-hour production (KWH/Yr.) by the rated capacity of the wind generator multiplied by 8760 hours per year.</p></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Project Site</th>
+<th align="center">Average Wind Speed</th>
+<th align="center">Capacity Factor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Nelson Lagoon</td>
+<td align="center">15E</td>
+<td align="center">0.123</td>
+</tr>
+<tr>
+<td align="left">Sand Point</td>
+<td align="center">19</td>
+<td align="center">0.194</td>
+</tr>
+<tr>
+<td align="left">Naknek</td>
+<td align="center">13</td>
+<td align="center">0.154</td>
+</tr>
+<tr>
+<td align="left">Unalakleet No. 2</td>
+<td align="center">11</td>
+<td align="center">0.189</td>
+</tr>
+<tr>
+<td align="left">Gambell</td>
+<td align="center">18</td>
+<td align="center">0.158</td>
+</tr>
+<tr>
+<td align="left">Unalakleet No. 4</td>
+<td align="center">11</td>
+<td align="center">0.173</td>
+</tr>
+<tr>
+<td align="left">Nome</td>
+<td align="center">10</td>
+<td align="center">0.137</td>
+</tr>
+<tr>
+<td align="left">Hooper Bay</td>
+<td align="center">14</td>
+<td align="center">0.124</td>
+</tr>
+<tr>
+<td align="left">Skagway</td>
+<td align="center">10E</td>
+<td align="center">0.118</td>
+</tr>
+<tr>
+<td align="left">Gambel</td>
+<td align="center">18</td>
+<td align="center">l0.113</td>
+</tr>
+<tr>
+<td align="left">King Salmon</td>
+<td align="center">11</td>
+<td align="center">0.106</td>
+</tr>
+<tr>
+<td align="left">Kodiak</td>
+<td align="center">10</td>
+<td align="center">0.084</td>
+</tr>
+<tr>
+<td align="left">Pilot Station</td>
+<td align="center">14</td>
+<td align="center">0.082</td>
+</tr>
+<tr>
+<td align="left">Palmer</td>
+<td align="center">6E</td>
+<td align="center">0.078</td>
+</tr>
+<tr>
+<td align="left">Unalakleet No. 3</td>
+<td align="center">11</td>
+<td align="center">0.062</td>
+</tr>
+<tr>
+<td align="left">Chevak</td>
+<td align="center">15</td>
+<td align="center">0.342</td>
+</tr>
+<tr>
+<td align="left">Kivalina</td>
+<td align="center">13E</td>
+<td align="center">0.137</td>
+</tr>
+<tr>
+<td align="left">Bethel</td>
+<td align="center">12E</td>
+<td align="center">0.126</td>
+</tr>
+<tr>
+<td align="left">Gambell</td>
+<td align="center">18</td>
+<td align="center">0.047</td>
+</tr>
+<tr>
+<td align="left">Unalakleet No. 1</td>
+<td align="center">11</td>
+<td align="center">0.046</td>
+</tr>
+<tr>
+<td align="left">Platinum</td>
+<td align="center">17</td>
+<td align="center">0.328</td>
+</tr>
+<tr>
+<td align="left">Ketchikan</td>
+<td align="center">8E</td>
+<td align="center">0.030</td>
+</tr>
+<tr>
+<td align="left">Bethel</td>
+<td align="center">12E</td>
+<td align="center">0.086</td>
+</tr>
+<tr>
+<td align="left">Ketchikan</td>
+<td align="center">8E</td>
+<td align="center">0.014</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion - Key Points</title>
+<list id="l0001" list-type="bullet">
+<list-item><p>Wind turbine generator technologies can have an economic impact on the costs of generating and integrating power utility systems in rural/remote Alaska.</p></list-item>
+<list-item><p>Monitoring and data analysis on production, costs &#x0026; efficiency would add valuable knowledge for planning projects and improving return on investment (ROI). Rigorous analysis is required for evaluations and planning.</p></list-item>
+<list-item><p>The 1984 Inventory and Economic Assessment inventoried and evaluated the evidence base.</p></list-item>
+<list-item><p>The Alaska Renewable Energy Grant Fund has driven investment in renewables. The Legislature appropriated <bold>&#x0024;202 Million for 227 projects in the 1st five cycles of funding</bold>. Another &#x0024;25MM is available from appropriations to cover projects selected in Cycle 6, in which the AEA evaluated 85 projects. Understanding and refining this selection and appropriation process is essential.</p></list-item>
+<list-item><p>Kodiak Electric Association&#x2019;s six 1.5MW wind generators and Fire Island wind project&#x2019;s 11 turbines in Southcentral Alaska dwarf earlier investments. Golden Valley Electric Association is planning the largest installation, over 24.6 MW for the Eva Creek project. Each utility project faces its own set of challenges, due to the intermittent nature of the wind resources, storage options/costs, and costs of integration/regulation to use the wind project output.</p></list-item>
+<list-item><p>New funding extends the grant cycles for ten years to 2023, with a stated goal of up to &#x0024;50 MM/ yr. Some analysts think that &#x0024;25 million a year is much more realistic given fiscal uncertainties and realities. The State of Alaska has an interesting array of options, many which require substantial subsidies that have large opportunity costs. The renewable energy goal is an important feature of Alaska&#x2019;s policy, with the controversy over how to address increases in greenhouse gases being of great importance to Alaska as a function of its geographic location; Alaska is at the coalface, the place where changes in environmental conditions are increasingly evident to residents and decision makers.</p></list-item>
+<list-item><p>Alaska Energy Authority (AEA) is lead agency, responsible for program development and issuing planning and conceptual design guidelines.</p></list-item>
+<list-item><p>Programmatic development and evaluation might best be furthered by:</p>
+<list id="l0001-01" list-type="alpha-lower">
+<list-item><p>Building on the <italic>Renewable Energy Atlas of Alaska</italic>;</p></list-item>
+<list-item><p>Following and updating methodologies used in earlier wind assessments such as <italic>Alaska&#x2019;s Wind Energy Systems</italic> (DCED, S. Konkel, 1984);</p></list-item>
+<list-item><p>Producing reports and case studies on best practices and on lessons learned;</p></list-item>
+<list-item><p>Monitoring wind generators evaluate performance, and addressing integration/regulation issues.</p></list-item>
+</list>
+</list-item>
+</list>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>The State of Alaska plays a key role in approving projects under a 15-year Renewable Energy Funding program. Wind turbine generators are now replacing significant amounts of diesel fuel in the rural and remote Alaska villages. Up to &#x0024;50,000,000/year of renewable energy projects can be authorized by the Alaska State Legislature in coming years. However, Alaska budgets are under increased scrutiny due to decreased revenues; federal expenditures under sequestration in 2013 and beyond are also uncertain.</p>
+<p>By monitoring the wind generators and collecting data on production, costs and efficiency, and careful planning to take advantage of favorable wind resources, this technology has promise to contribute to Alaska&#x2019;s future. Unlike technologies with carbon emissions, wind is relatively benign, with relatively minor land use and wildlife impacts compared to other energy technologies.</p>
+<p>Looking back over the many years since wind energy systems were first installed in Alaska, we see that the people who planned and installed these small kilowatt machines were true pioneers. Much has changed over the decades; wind generated power is now displacing expensive diesel fuel. Wind generation projects make negligible contributions to increased emissions of greenhouse gases, mostly contributing through the emissions associated with manufacturing and transportation of large mechanical components.</p>
+<p>Given the harsh and unforgiving conditions in the Arctic, other countries in the Circumpolar North also have much to gain by adopting energy policies that favor conservation first, renewable energy sources integrated into the mix, and favoring technologies and planning that slow the impacts of climate change. A lower total diesel fuel bill in rural</p>
+<p>Alaska is not going to totally reconfigure Alaska&#x2019;s overall energy picture. That said, renewables can lower costs of basic utilities like water, sanitation, and electricity by saving expenditures on expensive diesel fuel. Improving energy efficiency and preventing catastrophic failures due to freezing water systems could improve the resilience of systems in places such as the Northwest Arctic Borough (Kivalina or Selawik, for instance). These measures will move us toward more sustainable communities throughout rural Alaska.</p>
+<p>The State of Alaska should have a rural energy policy where renewables are prominent and the people of Alaska benefit most from the development of its natural resources. The challenge is to create a more energy-efficient future. We now have options driven by design and technology that were hard if not impossible to imagine in the 1980s. Technology alone cannot solve all problems. We have learned from the statewide experience with providing clean drinking water and sanitation utilities that whether capital costs are sufficiently subsidized or not, keys to success include sustainable operation and maintenance and the capacity of Alaska villages to manage their utilities.</p>
+<p>In conclusion, wind generators have a place in the State&#x2019;s current and future energy policy choices. A good strategy is to internalize the external costs of energy development and maximize community benefits. The choices ahead for Alaska will have important implications for Arctic population health, especially for those villages whose relatively small size and remote locations make energy a key component of subsistence lifestyles and community sustainability.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="book"><collab>Alaska Department of Commerce and Economic Development (DCED)</collab>, <person-group person-group-type="author"><string-name><given-names>S.</given-names> <surname>Konkel</surname>,</string-name></person-group> <chapter-title>&#x201C;Alaska&#x2019;s Wind Energy Systems: Inventory and Economic Assessment&#x201D;</chapter-title>. <publisher-loc>Juneau, AK</publisher-loc>; <publisher-name>Dept. of Commerce &#x0026; Economic Development</publisher-name>; <month>Jan</month>. <year>1984</year>.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="book"><collab>Alaska Energy Authority</collab>. <chapter-title>Solar and Wind Program</chapter-title>. <source>Alaska Wind Program Guidelines for Conceptual Design Reports</source>. <publisher-name>Personal communication</publisher-name>. <publisher-loc>Anchorage, AK</publisher-loc>; <month>July</month> <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="book"><collab>Alaska Energy Authority</collab>. &#x201C;<article-title>Energy 101</article-title>&#x201D;. <source>CDR</source>. <chapter-title>Prepared for the Rural Energy Conference</chapter-title>, <publisher-loc>Juneau, AK</publisher-loc>; <month>Sept</month>. <day>26</day>, <year>2011</year>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="book"><collab>Alaska Energy Authority</collab>. &#x201C;<source>Renewable Energy Atlas of Alaska</source>,&#x201D; <publisher-loc>Anchorage, AK</publisher-loc>; <month>August</month> <year>2011</year>.</mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="book"><collab>Alaska Energy Authority</collab>. <source>Alaska Railbelt Regional Integrated Resource Plan</source>. <publisher-loc>Anchorage, AK</publisher-loc>; <month>Feb</month>. <year>2010</year>.</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="book"><collab>Alaska Energy Authority</collab>. <article-title>Alaska&#x2019;s Energy Plan, 1986</article-title>. <source>Vol. 1 Executive Summary</source>. <publisher-loc>Anchorage, AK</publisher-loc>; <month>Feb.</month> <day>1</day>, <year>1986</year>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="book"><collab>Alaska Energy Authority</collab>. <article-title>Alaska&#x2019;s Energy Plan, 1985</article-title>. <source>Vol. 1 Executive Summary</source>. <publisher-loc>Anchorage, AK</publisher-loc>; <month>Feb.</month> <day>15</day>, <year>1985</year>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="book"><collab>Alaska Energy Policy Task Force</collab>. <person-group person-group-type="author"><string-name><surname>Neil Davis</surname>, <given-names>Chair</given-names></string-name></person-group>. <source>Final report</source>. <comment>Prepared for Governor Steve Cowper</comment>. <month>Feb</month>. <year>1988</year>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="book"><collab>Alaska Native Tribal Health Consortium (ANTHC)</collab>. <chapter-title>&#x201C;2012 ARUC Fact Sheet&#x201D;</chapter-title>, <publisher-name>Dept. of Tribal Utility Support</publisher-name>, <publisher-loc>Alaska</publisher-loc></mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="book"><collab>Rural Utility Collaborative (ARUC) program</collab>, <publisher-loc>Anchorage, AK</publisher-loc>; <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="book"><collab>American Public Health Association</collab>. <chapter-title>Climate change: mastering the public health role</chapter-title>. <source>A practical guidebook</source>. <publisher-loc>Washington, DC</publisher-loc>: <publisher-name>APHA</publisher-name>; <month>April</month> <year>2011</year>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brubaker</surname>, <given-names>M</given-names></string-name>, <string-name><surname>Berner</surname>, <given-names>J.</given-names></string-name> <string-name><surname>Chavan</surname>, <given-names>R</given-names>,</string-name> <string-name><surname>Warren</surname>, <given-names>J</given-names></string-name></person-group>. <article-title>Climate change and health effects in Northwest Alaska. Alaska Native Tribal Health Consortium (ANTHC), Center for Climate and Health, Anchorage, AK</article-title>. <source>Global Health Action</source> <year>2011</year>; <volume>4</volume>: <fpage>8445</fpage>.</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Colt</surname>, <given-names>S</given-names></string-name></person-group>. &#x201C;<source>Susitna-Watana cost of power analysis</source>. <publisher-loc>Anchorage, AK</publisher-loc>; <publisher-name>University of Alaska Anchorage, Institute of Social and Economic Research (ISER)</publisher-name>. <series>Discussion Paper</series>. <publisher-loc>Anchorage, AK</publisher-loc>; <month>July</month> <day>16</day>, <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="book"><collab>Commonwealth North</collab>, <person-group person-group-type="author"><string-name><given-names>Meera</given-names> <surname>Kohler</surname></string-name> and <string-name><given-names>E.</given-names> <surname>Schutt</surname>,</string-name></person-group> Co-chairs. <year>2012</year>. <source>Energy for a Sustainable Alaska: The Rural Conundrum</source>. <month>Feb</month>.</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Epstein</surname>, <given-names>P.</given-names>,</string-name> <string-name><surname>Mills</surname>, <given-names>E</given-names></string-name></person-group>. <chapter-title>Climate change futures: health, ecological and economic dimensions</chapter-title>. <publisher-loc>Boston, MA</publisher-loc>: <publisher-name>Harvard Medical School, Center for Health and the Global Environment</publisher-name>; <month>Nov</month>. <year>2005</year>.</mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Epstein</surname> <given-names>P.</given-names>,</string-name> <string-name><surname>Moomaw</surname>, <given-names>W.</given-names>,</string-name> <string-name><surname>Walker</surname>, <given-names>C</given-names></string-name></person-group>. <chapter-title>Healthy solutions for the low carbon economy: guidelines for investors, insurers and policy Makers</chapter-title>. <publisher-loc>Boston, MA</publisher-loc>: <publisher-name>Harvard Medical School, Center for Health and the Global Environment</publisher-name>; <year>2008</year>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Fay</surname>, <given-names>G.</given-names></string-name> and <string-name><given-names>T.</given-names> <surname>Schworer</surname></string-name></person-group>. <chapter-title>Alaska Isolated Wind-Diesel Systems: Performance and Economic Analysis</chapter-title>. <source>In conjunction with the AK Center for Energy and Power, UAF (Katherine Keith, Fairbanks)</source>. <publisher-loc>Anchorage, AK</publisher-loc>, <publisher-name>UAA, ISER</publisher-name>. <month>June</month> <year>2010</year>.</mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="book"><collab>Institute for Social and Economic Research (ISER), UAA</collab>, <person-group person-group-type="author"><string-name><surname>Goldsmith</surname>, <given-names>S</given-names></string-name></person-group>. <source>How Much Should Alaska Save?</source> <publisher-loc>Anchorage, AK</publisher-loc>; <publisher-name>University of Alaska Anchorage, Institute of Social and Economic Research</publisher-name>; <month>Feb</month>. <year>2011</year>.</mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Konkel</surname>, <given-names>R. Steven</given-names></string-name></person-group>. <article-title>Climate change, health, and design of living environments: Roles for environmental health practitioners in creating the future</article-title>. Plenary presented at <conf-name>the 2012 Annual Educational Conference of the Illinois Environmental Health Association</conf-name>. <conf-loc>Bloomington, IL</conf-loc>; <conf-date>Nov. 8, 2012</conf-date>.</mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Konkel</surname>, <given-names>R. Steven</given-names></string-name></person-group>. &#x201C;<article-title>Delivery of drinking water and sanitation utilities in Alaskan villages using collaborative principles: innovation leading to more sustainable communities</article-title>,&#x201D; presentation made at <conf-name>the American Public Health Association 140th Annual Meeting, Roundtable Session &#x2013; Discussions of Public Health in Indigenous Communities</conf-name>. <conf-loc>San Francisco</conf-loc>. <conf-date>Oct. 29, 2012</conf-date>. <comment>Avail. from the UAA Dept. of Health Sciences</comment>.</mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="confproc"><person-group person-group-type="author"><string-name><surname>Konkel</surname>, <given-names>R Steven</given-names></string-name></person-group>. <article-title>Climate Resiliency: How Changes in Broad Environmental Conditions are Driving Socioeconomic Impacts and Affecting Human Health in Alaskan Communities</article-title>. <conf-name>National Environmental Health Association&#x2019;s 76th Annual Educational Conference</conf-name>. <conf-loc>San Diego, CA</conf-loc>. <conf-date>June 29, 2010</conf-date>.</mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Konkel</surname>, <given-names>R Steven</given-names></string-name></person-group>. <chapter-title>Rural Utility Cooperative (RUC) Final Evaluation Report, Anchorage, AK</chapter-title>; <source>Alaska Native Tribal Health Consortium, Tribal Utility Support, Alaska Rural Utility Collaborative program</source>. <month>Oct</month>. <year>2007</year>.</mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Matz</surname>, <given-names>G</given-names></string-name></person-group>. <chapter-title>Review of the Low Watana Hydro Project: Alaska&#x2019;s biggest earmark?</chapter-title> <source>Personal communication</source>. <day>13</day> <month>Jan</month> <year>2011</year>.</mixed-citation></ref>
+<ref id="cit0024"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Reckard</surname>, <given-names>M.K.</given-names>,</string-name> <string-name><surname>Newell</surname>, <given-names>M</given-names></string-name></person-group>. <chapter-title>Alaskan Wind Energy Handbook</chapter-title>. <comment>Report No. AK-RD-82-3</comment>. <publisher-loc>Fairbanks, AK</publisher-loc>: <publisher-name>Alaska Dept. of Transportation and Public Facilities</publisher-name>; <year>1981</year>.</mixed-citation></ref>
+<ref id="cit0025"><mixed-citation publication-type="book"><collab>Renewable Energy Alaska Project (REAP)</collab>. <source>Alaska&#x2019;s Wind Farms</source>. <publisher-loc>Anchorage, AK</publisher-loc>; <publisher-name>REAP</publisher-name>. <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0034"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Rose</surname>, <given-names>D. J</given-names></string-name></person-group>. <source>Learning About Energy</source>. <publisher-loc>New York</publisher-loc>: <publisher-name>Plenum Press</publisher-name>. <year>1986</year></mixed-citation></ref>
+<ref id="cit0026"><mixed-citation publication-type="book"><collab>Rural Energy Action Council</collab>. <source>Findings and action recommendations for Gov. Frank Murkowski</source>. <publisher-loc>Anchorage, AK</publisher-loc>; <publisher-name>Alaska Industrial Development Authority/Alaska Energy Authority</publisher-name>; <year>2005</year>.</mixed-citation></ref>
+<ref id="cit0027"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Saylor</surname>, <given-names>B.</given-names></string-name> and <string-name><given-names>S.</given-names> <surname>Haley</surname>.</string-name></person-group> <chapter-title>Effects of Rising Utility Costs on Household Budgets, 2000-2006</chapter-title>. <month>Mar</month>. <year>2007</year></mixed-citation></ref>
+<ref id="cit0028"><mixed-citation publication-type="journal"><article-title>The melting north</article-title>. <source>The Economist (US)</source> <year>2012</year>; <volume>403</volume> (<issue>8789</issue>): <fpage>4</fpage>. <month>June</month> <day>16</day>.</mixed-citation></ref>
+<ref id="cit0029"><mixed-citation publication-type="journal"><article-title>Now You Don&#x2019;t; Arctic Ice</article-title>. <source>The Economist (US)</source> <year>2012</year>; <volume>404</volume> (<issue>8803</issue>):<fpage>89</fpage>-<lpage>90</lpage>. <month>Sept.</month> <day>22</day>.</mixed-citation></ref>
+<ref id="cit0030"><mixed-citation publication-type="book"><collab>University of Alaska. 2012</collab>. <source>Making wind work for Alaska: supporting the development of sustainable, resilient, cost- effective wind-diesel systems for isolated communities</source>.&#x201D; <comment>DOE grant DE-PS02-09ER09-12</comment>. <publisher-loc>Fairbanks, AK</publisher-loc>: <publisher-name>EPSCoR</publisher-name>; <month>June</month>, <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0031"><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Villalobos</surname>, <given-names>A.</given-names>,</string-name> <string-name><surname>Fay</surname>, <given-names>G</given-names></string-name></person-group>. <article-title>Energizing Alaska: electricity around the state. Anchorage, AK; University of Alaska Anchorage, Institute of Social and Economic Research</article-title>. <source>Research Summary</source> <volume>73</volume>. <month>July</month> <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0032"><mixed-citation publication-type="book"><collab>World Health Organization, in conjunction with the World Meteorological Organization</collab>. <source>Atlas of Health and Climate</source>. <publisher-loc>Geneva</publisher-loc>: <publisher-name>WHO</publisher-name>; <year>2012</year>.</mixed-citation></ref>
+<ref id="cit0033"><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Zambrano</surname>, <given-names>T.</given-names>,</string-name> <string-name><surname>Arcemont</surname>, <given-names>G</given-names></string-name></person-group>. <chapter-title>Monitoring and Appraisal Evaluation of Wind Energy Potential for Electric Power Generation in the Bristol Bay Area</chapter-title>. <publisher-loc>Juneau, AK</publisher-loc>; <publisher-name>Alaska Power Administration</publisher-name>. <year>1983</year>.</mixed-citation></ref>
+</ref-list>
+<ack>
+<title>Acknowledgments</title>
+<p>I would like to thank all of my colleagues in the Division of Policy Development and Planning (DPDP) in the Office of the Governor, for the guidance and assistance in conducting the research that led to the publication of <italic>Alaska&#x2019;s Wind Energy Systems: Inventory and Economic Assessment (1984)</italic>. George Matz shared several publications with me on Alaska&#x2019;s statewide energy planning process, particularly key documents from 1985, 1986, 1988 and 2005. David Teal has inspired me over the years with his many years of service in the House Research Agency and AK Legislative Finance. Chris Rose of the Renewable Energy Alaska Project (REAP) provided many useful insights into the development of wind generators, along with recommendations on energy policy. Mike Black, Michael Brubaker, and John Warren of ANTHC provided insightful comments and suggestions on earlier drafts. Thanks to Sally Bremner of UAA Consortium Library for editorial suggestions and graphics and layout assistance from Darla Carlson, all very much appreciated.</p>
+<p>Much has changed over the years. It is prudent to remember lessons learned from earlier efforts to build projects and dorays into crafting an energy policy that fits the Alaskan culture. ISER reports provide me with a context for understanding the role that wind generators can play in electricity generation. As Ben Franklin observed: &#x201C;A penny saved is a penny earned.&#x201D; Development of energy sources goes hand in hand with energy conservation investment.</p>
+<p>While acknowledging my colleagues, all errors and omissions remain the author&#x2019;s.</p>
+</ack>
+</back>
+</article>

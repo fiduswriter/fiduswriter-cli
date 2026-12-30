@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">5060-11770-1-ED</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>3D Modeling of a Primary Health Care Clinic in Ho, Ghana: Its Contribution to Student Engagement, Fundraising, and Program Planning</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Polepeddi</surname>
+<given-names initials="L.">Lalith</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Barden</surname>
+<given-names initials="E.">Elizabeth</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Departments of Biology, Electrical Engineering and Computer Science</aff>
+<aff id="aff0002"><sup>2</sup>Global Health Studies Program, Northwestern University, Evanston, IL USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Elizabeth Barden, PhD, Global Health Studies Program, Northwestern University, 1810 Hinman Avenue, Evanston, IL, 60208, USA.</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Improvements in computer-based technologies can be leveraged to enhance engagement of remote stakeholders with the health needs of a geographically distant community. Three-dimensional (3D) modeling offers a platform to create detailed spatial representations through which stakeholders can experience improvements in shared understanding as well as increased involvement in community health projects occurring anywhere in the world. This case study describes the development of a 3D model of a community health clinic in rural Ghana used to encourage fundraising and sustain global engagement among students at Northwestern University. The resulting &#x201C;virtual clinic&#x201D; was achieved quickly and at little cost, suggesting a broader utility of 3D modeling for global health practitioners for increasing donor engagement and resource mapping.</p>
+</abstract>
+<counts>
+<fig-count count="2"/>
+<table-count count="0"/>
+<ref-count count="14"/>
+<page-count count="9"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>This paper describes the development of a 3D representation of the Health Outreach and Peer Education (H.O.P.E.) Centre, a community health clinic in Ho, Ghana, and its current uses at Northwestern University (NU). This &#x201C;virtual clinic&#x201D; was created to develop the potential for NU students to participate in international service learning as remote visitors by virtually negotiating the Centre as it appears in actuality. Current applications of computing resources in the health arena primarily have focused on direct patient care, such as electronic medical record systems (<xref ref-type="bibr" rid="cit0001">1</xref>), decision support, and disease surveillance systems (<xref ref-type="bibr" rid="cit0002">2</xref>-<xref ref-type="bibr" rid="cit0003">3</xref>). However, leveraging this technology to enhance global engagement in promoting health at the community level has not been fully explored, despite significant potential benefits.</p>
+<p>Computer technology can effectively collapse physical distance by enabling asynchronous communication and decentralized participation (<xref ref-type="bibr" rid="cit0004">4</xref>). Virtual environments can facilitate better perception and shared understanding among local decision makers and remote stakeholders of the spatial relationships, salient environmental features including geographic barriers, and facilities layout of the focal health center. Although commercially available modeling products and support can be purchased, the availability of free, sophisticated three-dimensional (3D) modeling software (<xref ref-type="bibr" rid="cit0005">5</xref>-<xref ref-type="bibr" rid="cit0006">6</xref>) allows for the rapid creation of virtual environments at no direct cost, which tremendously increases its appeal to global health practitioners working in resource poor settings.</p>
+<p>Virtual environments are currently utilized for diverse purposes, notably to enhance productivity during the design and construction of buildings. Spatial visualization prevents errors and loss of information throughout workflow and across multiple collaborators (<xref ref-type="bibr" rid="cit0007">7</xref>). A prominent application of 3D modeling is for urban planning and emergency response. Virtual reconstruction of entire cities are useful to engage the community in public planning, attract businesses by enabling employers to visualize strategic advantages of a site, and digitally preserve historic areas (<xref ref-type="bibr" rid="cit0008">8</xref>-<xref ref-type="bibr" rid="cit0009">9</xref>). This technology also is useful for effective and timely decision support for communities in the face of emergencies, such as wars, epidemics, and natural disasters (<xref ref-type="bibr" rid="cit0010">10</xref>-<xref ref-type="bibr" rid="cit0012">12</xref>).</p>
+<p>Furthermore, 3D modeling of internal spaces can be achieved. Being able to visualize not only the building&#x2019;s exterior but also the intricacies of the building&#x2019;s interior, including such basic factors as the availability of seating and storage, the presence or absence of refrigeration, and the placement of ramps, restrooms, and waiting areas, prevents erroneous assumptions about facility capacity for remote users, such as external donors or program planners.</p>
+<p>It is our view that 3D modeling has applications in international health that have not fully been realized, and that current applications of modeling can be easily expanded to realize this potential. We believe spatial visualization can enable partners across the globe to initiate and maintain involvement with community health projects and enhance the likelihood of their participation in future program development.</p>
+</sec>
+<sec id="s0002">
+<title>Case Study: Development of an Interactive 3D Model of a Community Health Centre</title>
+<p>The virtual clinic developed in this project was intended to be a symbol of achievement and an impetus for fundraising and sustaining global engagement among GlobeMed students at NU. GlobeMed is a national organization of student-led chapters working together to advance a movement for global health equity and social justice (<xref ref-type="bibr" rid="cit0014">14</xref>). GlobeMed provides a co-curricular experience for students to work in partnership with grassroots health organizations to improve the health of the impoverished around the world; each university&#x2019;s chapter develops a relationship and agenda with a unique community. The modeling project described was undertaken by the sitting president of the NU chapter (LP).</p>
+<p>Since 2006, GlobeMed-affiliated students at NU have helped to fund the construction and expansion of services and facilities at the H.O.P.E. Centre. In collaboration with the Ghana Health Service GlobeMed at NU students have maintained involvement with the Centre in fulfilling its mission to deliver essential health services to eight rural communities in the Volta region. The Centre places emphasis on preventive medicine by holding child welfare clinics and sexual health seminars. These types of community health programs have increased the Centre&#x2019;s visibility, and the number of clients served since the Centre&#x2019;s opening has increased four-fold, from 85 clients in 2007 to 403 in 2009. To expand the Centre&#x2019;s resources, in 2008 GlobeMed at NU supported the development of a diagnostic laboratory.</p>
+<p>While the fundraising efforts of GlobeMed at NU students have directly expanded facilities and services at the H.O.P.E. Centre, the inherently limited accessibility of this international collaboration has led to a visual disconnect among students. In the past three years, of nearly 100 GlobeMed students at NU, only nine have had the opportunity to physically travel to Ghana. For the remainder, project updates received via e-mail have been useful to document the rationale for fundraising campaigns, but they do not offer context or convey immediacy since most students cannot physically observe where and how projects are implemented.</p>
+<p>In constructing a virtual representation of the H.O.P.E. Centre, the lead author (LP) intended to extend accessibility by supplementing project reports with 3D visualizations. The virtual clinic allows any number of students at any time to &#x201C;visit&#x201D; the clinic and negotiate its space for program planning purposes or for site familiarization without incurring economic and temporal costs of travel, imposing a burden on clinic staff, or intruding on patient privacy.</p>
+<p>Polepeddi worked at the H.O.P.E. Centre from August 12, 2009 to September 10, 2009. In ten days, he generated a 3D model of the Centre according to the following process (depicted as a pipeline in <xref ref-type="fig" rid="f0001">Figure 1</xref>). First, dimensions of the exterior elevations and interior rooms of the H.O.P.E. Centre were recorded to the nearest inch using a ruler and a digital tape measure. Measurements and locations of furniture and appliances also were recorded. Video recordings and photographs of the space during routine use were captured using a digital camcorder (Flip Video, Cisco Systems). Next, physical dimensions were translated into Google SketchUp, a 3D modeling software freely available online from Google, Inc. (<xref ref-type="bibr" rid="cit0005">5</xref>). Google SketchUp allows simple two-dimensional shapes to be extruded into 3D buildings. Alternately, users can download completed 3D models from a searchable online repository (<xref ref-type="bibr" rid="cit0013">13</xref>). In this case, a 3D representation of the H.O.P.E. Centre was created from actual measurements. <xref ref-type="fig" rid="f0002">Figure 2</xref> depicts an exterior view of the virtual clinic created using Google SketchUp in comparison to a photograph of the actual brick-and-mortar clinic.</p>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title><bold>3D modeling pipeline.</bold> Physical measurements of the H.O.P.E. Centre were used to digitally construct a 3D representation. The completed 3D model was virtually placed in the H.O.P.E. Centre&#x2019;s actual environment.</title></caption>
+<graphic xlink:href="5060-11770-1-ED_F0001.jpg"/>
+</fig>
+<fig id="f0002">
+<label>Figure 2.</label>
+<caption><title><bold>Screenshot of the virtual clinic.</bold> A photograph of the H.O.P.E. Centre (left) next to the 3D representation of the Centre.</title></caption>
+<graphic xlink:href="5060-11770-1-ED_F0002.jpg"/>
+</fig>
+<p>Third, the completed 3D model was uploaded to Google Earth, a freely available geographic navigation application from Google, Inc. (<xref ref-type="bibr" rid="cit0006">6</xref>), that enables users to view satellite imagery of Earth. The 3D model was placed on the H.O.P.E. Centre&#x2019;s actual geographic coordinates, integrating the model into its virtual environment. Therefore, surrounding natural features, such as fields and topography, as well as man-made infrastructure, such as roads and surrounding houses, are clearly visible in the virtual representation.</p>
+<p>Finally, an interactive web page of the virtual clinic was developed (see <ext-link ext-link-type="uri" xlink:href="http://virtualclinicsite.org">http://virtualclinicsite.org</ext-link>). The website allows visitors to view and explore the H.O.P.E. Centre through animations, videos, and an interactive 3D graphics application. Visitors take a virtual flight to directly to the H.O.P.E. Centre, through the Google Earth interface. Narrated video tours integrate video footage from the actual Centre with animations of the virtual clinic so visitors may understand how the space is organized and utilized by staff and their clientele on a routine basis (<ext-link ext-link-type="uri" xlink:href="http://virtualclinicsite.org/guidedTours.html">http://virtualclinicsite.org/guidedTours.html</ext-link>). Visitors also may explore the virtual clinic independently through the Google Sketchup interface (<ext-link ext-link-type="uri" xlink:href="http://virtualclinicsite.org/freePlay.html">http://virtualclinicsite.org/freePlay.html</ext-link>).</p>
+<p>The investment of time to measure physical dimensions is the primary cost in producing the model, as the software is available at no direct cost from Google, Inc. Using the on-line repository for shapes can save time creating interior objects, albeit with some loss of validity. Maintenance cost and upkeep of the website once created is negligible beyond the initial cost of obtaining the domain name.</p>
+</sec>
+<sec id="s0003">
+<title>Conclusion</title>
+<p>Since completion of the project, the virtual clinic has been widely utilized by GlobeMed at NU students to enhance project planning and fundraising. The virtual clinic has enhanced strategic planning for future facility development. GlobeMed students can virtually incorporate the space needs and likely behavior of the Centre&#x2019;s community into facility designs, such as larger rooms with additional seating to accommodate family members of clients, or space for food preparation and storage, where contextually relevant. In this way, all future infrastructure design optimizations can be made remotely and prior to construction.</p>
+<p>An additional utility of the virtual clinic has been to facilitate transparency and emphasize the tangible impact of fundraising efforts. Using the virtual clinic, GlobeMed at NU students are able to virtually situate themselves at the H.O.P.E. Centre and observe how their fundraising efforts have directly expanded its infrastructure and services, most recently in the form of a diagnostic laboratory. This form of virtual accountability is useful for students to see how funds were utilized and encourage future participation.</p>
+<p>3D visualization of community health resources offers significant financial, temporal, and conceptual incentives for public health practitioners. The benefits of 3D modeling for global health are far-reaching, especially for project planning and fundraising purposes. Furthermore, these benefits can be achieved quickly and at minimal cost, with nothing more than a ruler, graph paper, and a laptop computer.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>We gratefully acknowledge the contributions and assistance in Ghana of Margaret Asante and the staff of the H.O.P.E. Centre, and Joseph Achana. In the U.S., we appreciate support and feedback from the staff of the Northwestern University Office of International Program Development, Jon Shaffer of GlobeMed, and Victor Roy.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fraser</surname> <given-names>HSF</given-names></string-name>, <string-name><surname>Jazayeri</surname> <given-names>D</given-names></string-name>, <string-name><surname>Nevil</surname> <given-names>P</given-names></string-name>, <string-name><surname>Karacaoglu</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Farmer</surname> <given-names>PE</given-names></string-name>, <string-name><surname>Lyon</surname> <given-names>E</given-names></string-name>, <string-name><surname>Fawzi</surname> <given-names>MKCS</given-names></string-name>, <string-name><surname>Leandre</surname> <given-names>F</given-names></string-name>, <string-name><surname>Choi</surname> <given-names>SS</given-names></string-name>, <string-name><surname>Mukherjee</surname> <given-names>JS.</given-names></string-name></person-group> <article-title>An information system and medical record to support HIV treatment in rural Haiti</article-title>. <source>BMJ</source> <year>2004</year>;<volume>329</volume>(<issue>7475</issue>):<fpage>1142</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="web"><collab>Centers for Disease Control and Prevention: National Electronic Disease Surveillance System</collab>. <comment>[cited 2009 December 18]; Available from: <ext-link ext-link-type="uri" xlink:href="http://www.cdc.gov/nedss/">http://www.cdc.gov/nedss/</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="web"><collab>Google Flu Trends</collab>. <comment>[cited 2009 December 19]; Available from: <ext-link ext-link-type="uri" xlink:href="http://www.google.org/flutrends/">http://www.google.org/flutrends/</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Maru</surname> <given-names>DS</given-names></string-name>, <string-name><surname>Sharma</surname> <given-names>A</given-names></string-name>, <string-name><surname>Andrews</surname> <given-names>J</given-names></string-name>, <string-name><surname>Basu</surname> <given-names>S</given-names></string-name>, <string-name><surname>Thapa</surname> <given-names>J</given-names></string-name>, <string-name><surname>Oza</surname> <given-names>S</given-names></string-name>, <string-name><surname>Bashyal</surname> <given-names>C</given-names></string-name>, <string-name><surname>Acharya</surname> <given-names>B</given-names></string-name>, <string-name><surname>Schwarz</surname> <given-names>R.</given-names></string-name></person-group> <article-title>Global health delivery 2.0: using open-access technologies for transparency and operations research</article-title>. <source>PLoS Med</source> <year>2009</year>;<volume>6</volume>(<issue>12</issue>):<fpage>e1000158</fpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="web"><collab>Google SketchUp</collab>. <comment>[cited 2009 December 19]; Available from: <ext-link ext-link-type="uri" xlink:href="http://sketchup.google.com/">http://sketchup.google.com/</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="web"><collab>Google Earth</collab>. <comment>[cited 2009 December 19]; Available from: <ext-link ext-link-type="uri" xlink:href="http://earth.google.com">http://earth.google.com</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bouchlaghem</surname> <given-names>D</given-names></string-name>, <string-name><surname>Shang</surname> <given-names>H</given-names></string-name>, <string-name><surname>Whyte</surname> <given-names>J</given-names></string-name>, <string-name><surname>Ganah</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Visualisation in architecture, engineering and construction (AEC)</article-title>. <source>Automation in Construction</source>. <year>2005</year>;<volume>14</volume>(<issue>3</issue>):<fpage>287</fpage>-<lpage>95</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shiode</surname> <given-names>N.</given-names></string-name></person-group> <article-title>3D urban models: Recent developments in the digital modelling of urban environments in three-dimensions</article-title>. <source>GeoJournal</source>. <year>2000</year>;<volume>52</volume>(<issue>3</issue>):<fpage>263</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="web"><collab>Google Cities in 3D Program</collab>. <comment>[cited 2009 Dec 19]; Available from: <ext-link ext-link-type="uri" xlink:href="http://sketchup.google.com/3dwh/citiesin3d/">http://sketchup.google.com/3dwh/citiesin3d/</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Dutta-Bergman</surname> <given-names>M</given-names></string-name>, <string-name><surname>Madhavan</surname> <given-names>K</given-names></string-name>, <string-name><surname>Arns</surname> <given-names>L.</given-names></string-name></person-group> <article-title>Responding to Bio-Terror: A Strategic Framework for Crisis Response Pedagogy Using 3D Visualization</article-title>. <publisher-name>International Communication Association</publisher-name>; <publisher-loc>New York City, NY</publisher-loc>, <year>2009</year>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="book"><person-group person-group-type="editor"><string-name><surname>Zlatanova</surname> <given-names>S</given-names></string-name>, <string-name><surname>Holweg</surname> <given-names>D</given-names></string-name></person-group>, editors. <article-title>3D Geo-information in emergency response: a framework</article-title>. <source>Proceedings of the Fourth International Symposium on Mobile Mapping Technology;</source> <publisher-name>Kunming</publisher-name>, <publisher-loc>China</publisher-loc>, <year>2004</year>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Kemec</surname> <given-names>S</given-names></string-name>, <string-name><surname>Ertugay</surname> <given-names>K</given-names></string-name>, <string-name><surname>Duzgun</surname> <given-names>HS.</given-names></string-name></person-group> <article-title>Emergency State Health Service Accessibility Visualization in a 3D City Environment. ISPRS Joint Workshop</article-title> <source>&#x201C;Visualization and Exploration of Geospatial Data&#x201D;;</source> <publisher-name>University of Applied Sciences</publisher-name>, <publisher-loc>Stuttgart, Germany</publisher-loc>, <year>2007</year>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="web"><collab>Google 3D Warehouse</collab>. <comment>[cited 2009 December 19]; Available from: <ext-link ext-link-type="uri" xlink:href="http://sketchup.google.com/3dwarehouse/">http://sketchup.google.com/3dwarehouse/</ext-link></comment>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="web"><collab>GlobeMed</collab>. <comment>[cited 2009 December 19]; Available from: <ext-link ext-link-type="uri" xlink:href="http://globemed.org">http://globemed.org</ext-link></comment>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

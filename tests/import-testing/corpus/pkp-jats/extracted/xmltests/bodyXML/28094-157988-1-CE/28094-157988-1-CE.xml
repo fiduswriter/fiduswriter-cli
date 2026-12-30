@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">28094-157988-1-CE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>UK-Russia Researcher Links Workshop: Extracellular vesicles - mechanisms of biogenesis and roles in disease pathogenesis, M.V. Lomonosov Moscow State University, Moscow, Russia, 1-5 March 2015</article-title>
+</title-group>
+<contrib-group><contrib contrib-type="author">
+<name><surname>Kapustin</surname>
+<given-names initials="A.N.">A.N.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Kalinina</surname>
+<given-names initials="N.">N.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Lopatina</surname>
+<given-names initials="T.">T.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Davidson</surname>
+<given-names initials="S.M.">S.M.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Iraci</surname>
+<given-names initials="N.">N.</given-names>
+</name><xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Tamkovich</surname>
+<given-names initials="S.">S.</given-names>
+</name><xref ref-type="aff" rid="aff0005"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Smyth</surname>
+<given-names initials="L.">L.</given-names>
+</name><xref ref-type="aff" rid="aff0006"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ter-Ovanesyan</surname>
+<given-names initials="D.">D.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0007"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Evtushenko</surname>
+<given-names initials="E.G.">E.G.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0008"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Savelieva</surname>
+<given-names initials="O.">O.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0009"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bertazzo</surname>
+<given-names initials="S.">S.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0010"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Aushev</surname>
+<given-names initials="V">V.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0011"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dragovic</surname>
+<given-names initials="R.">R.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0012"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Gracia</surname>
+<given-names initials="T.">T.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0013"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Heck</surname>
+<given-names initials="M.">M.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0014"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Parfyonova</surname>
+<given-names initials="Y.">Y.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0015"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Shanahan</surname>
+<given-names initials="C. M.">C. M.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Tkachuk</surname>
+<given-names initials="V.">V.</given-names>
+</name><xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><label>1</label>Cardiovascular Division, King&apos;s College London, UK</aff>
+<aff id="aff0002"><label>2</label>Faculty of Medicine, Lomonosov Moscow State University, Russia</aff>
+<aff id="aff0003"><label>3</label>The Hatter Cardiovascular Institute, University College London, UK</aff>
+<aff id="aff0004"><label>4</label>Department of Clinical Neurosciences, University of Cambridge, UK</aff>
+<aff id="aff0005"><label>5</label>Institute of chemical biology and fundamental medicine, Russia </aff>
+<aff id="aff0006"><label>6</label>MRC Centre for Transplantation, King&#x0027;s College London, UK</aff>
+<aff id="aff0007"><label>7</label>Department of Molecular and Cellular Biology, Harvard University, USA</aff>
+<aff id="aff0008"><label>8</label>Faculty of Chemistry, Lomonosov Moscow State University, Russia</aff>
+<aff id="aff0009"><label>9</label>Lomonosov Moscow State University, Russia</aff>
+<aff id="aff0010"><label>10</label>Department of Materials, Imperial College London, UK</aff>
+<aff id="aff0011"><label>11</label>N.N. Blokhin Russian Cancer Research Center, Russia</aff>
+<aff id="aff0012"><label>12</label>Department of Obstetrics &#x0026; Gynaecology University of Oxford, UK</aff>
+<aff id="aff0013"><label>13</label>Department of Medical Genetics, University of Cambridge, UK</aff>
+<aff id="aff0014"><label>14</label>Queen&apos;s Medical Research Institute, University of Edinburgh</aff>
+<aff id="aff0015"><label>15</label>Russian Cardiology Research and Production Complex, Russia</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding author Alexander Kapustin, PhD, Cardiovascular Division, King&apos;s College London, The James Black Centre, 125, Coldharbour Lane, London, SE5 9NU, e-mail: <email>Alexander.kapustin@kcl.ac.uk</email>; Phone: +442078485238</corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-20"><day>20</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="2"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title></title>
+<p>The UK-Russia extracellular vesicles (EVs) workshop was held at the Medical Center of the M.V. Lomonosov Moscow State University, Russia with 56 attendees from UK and Russian Universities and research institutes. The program consisted of 6 research sessions and was focused on studies of EVs isolated from <italic>in vitro</italic> model systems or biological fluids including blood and urine. The multidisciplinary program included presentations on mechanisms of EV biogenesis, the role of EVs in disease pathogenesis, the diagnostic value of EVs, including their quantitation and cargo load, as well as the clinical use of EVs in regenerative medicine. Methodological challenges imposed by the nano-size of EVs as well as targeted delivery approaches for therapeutics were considered in a separate session on technologies. The main aim of the workshop was to overview challenges confronting EV researchers as well as knowledge exchange between researchers with different backgrounds and skills. Given the lack of definitive EV nomenclature, specific terms (exosomes or microvesicles) were only applied in the meeting report for studies that carried out full EV characterization including differential ultracentrifugation isolation approaches, comprehensive protein marker characterization and single vesicle analysis (electron microscopy and nanoparticle analysis) to ascertain EV size and morphology following the ISEV standardisation recommendations (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>). In studies where characterization was not conclusive the term EV is used.</p>
+<p>Session 1 &#x201C;<bold>Extracellular vesicles in cardiovascular pathologies</bold>&#x201D; gave us a taste of how these different vesicles might be implicated in the cardiovascular system, as either markers of pathology, mediators of cellular processes, or vehicles for delivery of proteins.</p>
+<p>In the first talk, C.Shanahan (King&#x0027;s College London, UK) showed that previously described matrix vesicles, released by vascular smooth muscle cells in the vessel wall that initiate pathological calcification, are exosomes as defined by their size and morphology, electron microscopy, proteomic composition and presence of exosome-enriched proteins. Notably, their release was regulated by sphingomyelin phosphodiesterase 3, suggesting that inhibition of this pathway may protect against calcification. From the same laboratory, A. Kapustin showed that actin depolymerization and Rho kinase activity were also required for exosome release by vascular smooth muscle cells.</p>
+<p>Sean Davidson (University College London, UK) presented exciting data showing that exosomes, isolated from the plasma by differential ultracentrifugation and thoroughly characterized for the presence of exosome-enriched markers as well as their size distribution and morphology, are able to protect the heart against ischaemia and reperfusion injury, such as occurs during a heart attack. Protection involved HSP27 phosphorylation by exosomal HSP70, in response to activation of TLR4 - part of the innate immune system. In another study examining the innate immune response, X Li (Cambridge University, UK) showed that lactadherin was able to inhibit activation of the inflammasome and thereby limit post-ischaemic cerebral injury however, as yet, the role of EVs in this process has not been explored.</p>
+<p>Standing up for the positive role of large-sized EVs, L. Ayers (Oxford University Hospitals NHS Trust, UK) presented a clinical study in 119 cardiac patients subject to a dobutamine stress, showing that EV release, as measured by flow cytometry, only occurs in healthy patients and not in disease, suggesting this is a protective normal physiological response. Supporting this potential protective role I. Bogachev (Belgorod National Research University, Russia) showed that in an experimental model of endothelial dysfunction the total number of EVs was increased after acute dysfunction, but decreased after chronic dysfunction.</p>
+<p>Turning to specific proteins, M. Heck (University of Edinburgh, UK) described a fascinating odyssey of exploration of invadolysin, a serum protease with diverse roles in chromosomes and lipid droplets while E. Ferrer (Cambridge University, UK) showed that Translationally Controlled Tumour Protein is transported via EVs and contributes to the pathology of pulmonary arterial hypertension. M.Balatskaya (Lomonosov Moscow State University, Russia) showed that T-cadherin is released on the surface of human platelet-derived EVs, attached via a glycosyl phosphatidylinositol anchor.</p>
+<p>The second session, &#x201C;<bold>Extracellular vesicles in oncology</bold>&#x201D; was focused on the potential role of EVs as cancer biomarkers. V Aushev (N.N. Blokhin Russian Cancer Research Center, Russia) reported high levels of several miRNAs (miR-205, -30b and others) in tumor-associated blood-circulating EVs of lung cancer patients, with some of these miRNAs also selectively secreted by corresponding cells <italic>in vitro</italic>. EVs bound to the surface of blood cells were investigated in a comparative study of healthy female and breast cancer patients by S Tamkovich (Institute of Chemical Biology and Fundamental Medicine, Russia). Healthy patients had smaller EVs (30-50 nm versus 50-70 nm), and an overrepresentation of cancer-specific miRNAs (miR-103, miR-191, miR-195) found in erythrocyte-bound EVs compared to leukocyte-bound or plasma circulating EVs. N.Yunusova (Tomsk Cancer Research Institute, Russia) reported a role of circulating proteasomes, representing a multisubunit complex with several proteolytically active sites, and EVs providing intracellular and interstitial transfer of biologically important molecules, in the pathogenesis of ovarian cancer.</p>
+<p>Prospective therapeutic effects of EVs as well as novel delivery approaches were discussed in the 3<sup>rd</sup> session, &#x201C;<bold>Extracellular vesicles in tissue regeneration</bold>&#x201D;. Topics ranged from cell-to-cell communication mediated by neural stem cell-derived EVs in the context of inflammation by N. Iraci (University of Cambridge, UK), whose work identified a novel mechanism of intercellular signalling via recycling of IFN-&#x03B3; through Ifngr1 to activate Stat1-dependent signalling in target cells, to unidirectional exchange of mitochondria from differentiated cells, such as cortical neurons, to human multipotent mesenchymal stem cells (D. Zorov, Lomonosov Moscow State University, Russia) where signals either stimulate differentiation or reprogramme metabolism. S. Skaalure (Imperial College London, UK) reported a variety of techniques for regenerative medicine, including biodegradable scaffolds to deliver cells to damaged tissues, as well as the use of EVs to deliver miRNA and therapeutic drugs to cell populations to direct cellular behaviour while the final speaker N Kalinina focused on the paracrine role of EVs secreted by human mesenchymal stromal cells from adipose tissue in controlling angiogenesis as a therapy to promote tissue regeneration.</p>
+<p>Many cells within the immune system release EVs, including exosomes, which can have either immune activating or inhibiting properties and recently pathogens have also been shown to release EVs capable of inhibiting immune responses. In Session 4, &#x201C;<bold>Extracellular vesicles in immunology and pathogens&#x201D;</bold> L.Smyth (King&#x0027;s College London, UK) presented her findings on how exosomes isolated by differential ultracentrifugation from regulatory T cells (Treg) and defined by their size, morphology and protein enrichment, can inhibit T cell responses as well as dendritic cell function. She highlighted an inhibitory role for the ectoenzyme CD73, as well as miRNAs, present in Treg exosomes. The theme of miRNA and EVs was further discussed by R. Crossland (Newcastle University, UK), who highlighted a role for EVs in graft-versus-host disease and the use of EV miRNAs to monitor the onset of this disease. Lastly stunning EM images, showing the release of streams of EVs from bacteria, were presented in two talks by D. Ross and I. Kudryakova (G. K. Skryabin Institute of biochemistry and physiology of microorganisms, Russia), followed by a discussion of why bacteria release EVs and the effect they may play in immune modulation.</p>
+<p>The first speaker in the session &#x201C;<bold>Extracellular vesicles in systemic disorders and nephrology&#x201D;</bold> was R. Dragovic (University of Oxford, UK) who presented an overview of the role of EVs in normal pregnancy and pre-eclampsia. The syncytiotrophoblast (STB) layer of the placenta releases both microvesicles and exosomes, defined based on their sedimentation properties, size and protein marker enrichment, into the maternal circulation and these carry pro-inflammatory, anti-angiogenic and pro-coagulant factors that may contribute to the maternal systemic inflammatory response observed in pre-eclampsia. Notably, STB microvesicles and exosomes may differ functionally and show immunosuppressive and pro-inflammatory effects respectively. Hyperphosphatemia is a well known cardiovascular risk factor and N. Abbasian (University of Leicester, UK) reported that elevated phosphate can induce the formation of procoagulant endothelial EVs through an elevation of intracellular P<sub>i</sub> concentration, which directly inhibits phosphoprotein phosphatases, triggering a global increase in phosphorylation and cytoskeletal changes. W. Oosthuyzen and E. Morrison (University of Edinburgh, UK) presented a new mechanism of intercellular signalling within the kidney and showed that EVs can be internalised by collecting duct cells with this uptake regulated by a vasopressin/V2 receptor mediated process of clathrin-dependent endocytosis. Interestingly, the site of vasopressin action was shown to be basolateral, but EVs uptake was from both apical and basolateral compartments. Normal human urinary exosomes were the subject of T. Gracia talk (University of Cambridge, UK). She showed enrichment for innate immune proteins in exosomes isolated from urine by differential ultracentrifugation, including antimicrobial proteins and bacterial and viral receptors and that urinary exosomes potently inhibit growth of uropathogenic and commensal <italic>E. coli</italic> and induce bacterial lysis. A repertoire of microRNAs has also been identified in urinary exosomes, raising speculation around their potential as biomarkers and targets for treatment. Finally, G Sharonov (Lomonosov Moscow State University, Russia) elegantly discussed the effects of receptor clustering within microdomains of the plasma membrane and showed that small clusters facilitate signal transduction whereas intermediate clusters anchor actomyosin fibers to the membrane and promote EV budding.</p>
+<p>Session 6 &#x201C;<bold>Modern technologies to study extracellular vesicles</bold>&#x201D; featured novel technologies used to study nano-size objects. S. Bertazzo (Imperial College London, UK) highlighted how various electron and light microscopy techniques could be superimposed to provide new insights into EV biogenesis. E. Khomyakova (Research Institute of Physical Chemical Medicine, Russia) discussed theoretical considerations as well as experimental results comparing differential ultracentrifugation to rate-zonal centrifugation using a sucrose gradient for the purpose of optimizing EV isolation. D. Ter-Ovanesyan (Harvard University, USA) presented his work on high-throughput RNA sequencing (RNA-Seq) of exosomes isolated by differential ultracentrifugation from cell media and recent applications to the profiling of RNAs. V. Burdakov (Petersburg Nuclear Physics Institute, Russia) presented work on the use of EV as a drug delivery vehicle for short interfering RNAs (siRNAs), while E. Evtushenko (Moscow State University, Russia) discussed his work on optimizing the Nanosight Nanoparticle Tracking Analysis instrument to give quantitative and reproducible measurements of EV size and abundance. I. Pintre (University of Manchester, UK) presented her work on the synthesis of new bio-inspired nanoparticles for drug delivery. Finally, J. Welsh (University of Southampton, UK) discussed advances in using flow cytometry to analyze single EV and highlighted important considerations in optimizing flow cytometers for this purpose (all highlighted on his webpage).</p>
+<p>In conclusion, the meeting highlighted that EVs are implicated in a variety of normal and pathological processes from protecting prokaryotic cells to the delivery of a wide range of cargos which improve or deteriorate systemic or local pathological conditions. Circulating EVs are attractive non-invasive diagnostic markers potentially predictive of cardiovascular disease, cancer, renal disease, systemic conditions or immune responses with specific subsets of EVs, or their cargos, elevated in pathological conditions. Combinations of EVs capable of stimulating biological effects and local controlled delivery approaches put a focus on EVs as prospective tools in regenerative medicine. Yet, despite these promising clinical applications, questions addressing why and how cells release EVs remain poorly investigated and require further multidisciplinary and innovative studies.</p></sec>
+</body>
+<back>
+<ack><title>ACKNOWLEDGEMENTS</title>
+<p>This workshop was supported jointly by a Researcher Links Grant from the British Council and a Grant from the Russian Foundation of Basic Research (project # 14-54-77003) to ANK and VT.</p></ack>
+<ref-list id="references"><title>REFERENCES</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Gould</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Raposo</surname> <given-names>G.</given-names></string-name></person-group> <article-title>As we wait: coping with an imperfect nomenclature for extracellular vesicles</article-title>. <source>J Extracell Vesicles</source>. <year>2013</year>;<volume>2</volume>: <fpage>20389</fpage>,</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>L&#x00F6;tvall</surname>, <given-names>Jan</given-names></string-name>, <string-name><surname>Hill</surname>, <given-names>Andrew</given-names></string-name>, <string-name><surname>Hochberg</surname>, <given-names>Fred</given-names></string-name>, <string-name><surname>Buz&#x00C1;s</surname>, <given-names>Edit</given-names></string-name>, <string-name><surname>Di</surname> <given-names>Vizio</given-names></string-name>, <string-name><surname>Dolores</surname>, <given-names>Gardiner</given-names></string-name>, <string-name><surname>Christopher</surname>, <given-names>Gho</given-names></string-name>, <string-name><surname>Yong</surname> <given-names>Song</given-names></string-name>, <string-name><surname>Kurochkin</surname>, <given-names>Igor</given-names></string-name>, <string-name><surname>Mathivanan</surname>, <given-names>Suresh</given-names></string-name>, <string-name><surname>Quesenberry</surname>, <given-names>Peter</given-names></string-name>, <string-name><surname>Sahoo</surname>, <given-names>Susmita</given-names></string-name>, <string-name><surname>Tahara</surname>, <given-names>Hidetoshi</given-names></string-name>, <string-name><surname>Wauben</surname>, <given-names>Marca</given-names></string-name>, <string-name><surname>Witwer</surname>, <given-names>Kenneth</given-names></string-name> and <string-name><surname>Th&#x00E9;ry</surname>, <given-names>Clotilde</given-names></string-name></person-group>. <article-title>Minimal experimental requirements for definition of extracellular vesicles and their functions: a position statement from the International Society for Extracellular Vesicles</article-title>. <source>J Extracell Vesicles</source>. <year>2014</year>;<volume>3</volume>: <fpage>26913</fpage>,</mixed-citation></ref>
+</ref-list>
+</back></article>

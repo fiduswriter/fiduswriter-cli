@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">7800-25270-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Research/Review Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Effectiveness of technology to support work based learning: the stakeholders&#8217; perspective</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Rebecca</surname>
+<given-names initials="S.">Strachan</given-names>
+</name>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Lalith</surname>
+<given-names initials="L.">Liyanage</given-names>
+</name>
+<xref ref-type="corresp" rid="an0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Biddy</surname>
+<given-names initials="C.">Casselden</given-names>
+</name>
+<xref ref-type="corresp" rid="an0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Roger</surname>
+<given-names initials="P.">Penlington</given-names>
+</name>
+<xref ref-type="corresp" rid="an0004"/>
+</contrib>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Associate Dean &#8211; Learning and Teaching School of Computing, Engineering and Information Sciences Pandon Building Camden Street Newcastle upon Tyne NE1 8ST <email>rebecca.strachan@northumbria.ac.uk</email></corresp>
+<corresp id="an0002">PhD Student School of Computing, Engineering and Information Sciences Ellison Building Northumberland Road Newcastle upon Tyne NE1 8ST <email>lalith.liyanage@northumbria.ac.uk</email></corresp>
+<corresp id="an0003">Senior Lecturer School of Computing, Engineering and Information Sciences Pandon Building Northumberland Road Newcastle upon Tyne NE1 8ST <email>b.casselden@northumbria.ac.uk</email></corresp>
+<corresp id="an0004">Teaching Fellow School of Computing, Engineering and Information Sciences Ellison Building Northumberland Road Newcastle upon Tyne NE1 8ST <email>r.penlington@northumbria.ac.uk</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><italic>Higher education provision typically requires learners to physically attend sessions on campus. The economic climate has changed significantly over the past few years in the UK and globally. Inevitably changes to student funding and the increased competitive nature of the job market have impacted on University teaching. The use of work based learning (WBL) is an alternative flexible form of learning that attempts to tackle these issues. It enables students to learn whilst they work, addressing the funding issues, and enhancing their employability through the acquisition of higher professional qualifications. Often such WBL programmes are designed, delivered and supported from the view of the student and academic staff with little consideration of other stakeholders such as employers, workplace mentors and professional bodies and the input they can bring to enrich the learning and teaching provision. This paper presents the findings from a survey conducted among stakeholders from all four pillars of WBL, namely the learner, the academic environment, the workplace and the external context. Online questionnaires and interviews were carried out with students, tutors, program leaders, employers and professional bodies from four postgraduate programmes at the university. The results show that while there is a reluctance to embrace technology among some academic staff, students are generally positive about using the technology. The survey also demonstrates that there is a lack of creativity and imagination in the use of technology, where often platforms such as virtual learning environments are used simply as repositories for presentation slides, handouts, etc. The results of the study conclude or rather remind all involving parties to pay more emphasis on quality of online program delivery by embracing technology and use it in novel and imaginative ways to provide a learning and teaching provision fit for the twenty first century</italic>.</p>
+</abstract>
+<counts>
+<fig-count count="1"/>
+<table-count count="1"/>
+<ref-count count="23"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Work-based learning (WBL) is the term used to describe a class of university programme that bring together universities and work organisations to create new learning opportunities in workplaces (Boud and Solomon <xref ref-type="bibr" rid="cit0002">2001</xref>). Such programmes meet the continuing professional development (CPD) needs of learners, contribute to the longer-term development of the organisation and are formally accredited as university courses.</p>
+<p>In this context, online WBL has been viewed as a way to increase access to higher and continuing education that attempts to engage seriously with the economic, social and educational demands of our time. Interestingly, it provides a fundamental challenge to existing practices.</p>
+<p>This study looks at the technology aspects of WBL from a number of perspectives including the external professional and workplace environments, the academic environment and the student experience. The paper provides an overview of WBL concepts, the context in the UK and in particular that at Northumbria University. The case study research methodology is explained, results are presented as an evaluation of technology and the main findings and conclusions are given in terms of the various stakeholders.</p>
+</sec>
+<sec id="s0002">
+<title>Background</title>
+<p>WBL has increasingly become an area of interest for the higher education (HE) sector and can support the personal and professional development of students who are already in work. The focus of learning and development tends to be on the student&#8217;s workplace activities rather than a set curriculum (Brennan and Little <xref ref-type="bibr" rid="cit0003">2006</xref>, Durrant, Rhodes and Young <xref ref-type="bibr" rid="cit0006">2009</xref>).</p>
+<p>Deploying technology is one solution used to overcome the issue of increasing access to &#8216;opportunity lost&#8217; or &#8216;demand driven&#8217; students. How to effectively conduct distance education (DE) has been a key topic for researchers for many years. The primary difference between face-to-face and distance education systems is that the former is mainly &#8220;teacher-centred&#8221; while the latter is &#8220;learner-centred&#8221; (Liyanage <xref ref-type="bibr" rid="cit0011">2010</xref>), though this distinction is becoming blurred. (Taylor <xref ref-type="bibr" rid="cit0021">2001</xref>) describes the evolution of technological innovation in DE (see <xref ref-type="table" rid="t0001">Table 1</xref>).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Generations of Distance Education (Adapted from Taylor (<xref ref-type="bibr" rid="cit0021">2001</xref>))</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">Models of distance education and associated delivery technologies</td>
+<td align="left" colspan="6">Characteristics of delivery technologies</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left" colspan="3">Flexibility</td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left">Time</td>
+<td align="left">Place</td>
+<td align="left">Pace</td>
+<td align="left">Highly refined materials</td>
+<td align="left">Advanced interactive delivery</td>
+<td align="left">Institutional variable costs approaching zero</td>
+</tr>
+<tr>
+<td align="left">1st Generation: <italic>Correspondence</italic> Print</td>
+<td align="left">Yes</td>
+<td align="left">Yes</td>
+<td align="left">Yes</td>
+<td align="left">Yes</td>
+<td align="left">No</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">2nd Generation: <italic>Multimedia</italic> print, audio tape and videotape computer-based learning (e.g. CML/CAL/IMM), and Interactive video (disk and tape)</td>
+<td align="left">Yes Yes</td>
+<td align="left">Yes Yes</td>
+<td align="left">Yes Yes</td>
+<td align="left">Yes Yes</td>
+<td align="left">No Yes</td>
+<td align="left">No No</td>
+</tr>
+<tr>
+<td align="left">3rd Generation: <italic>Telelearning</italic> Audio-teleconferencing, and video-conferencing Audiographic communication, Broadcast TV/Radio and audio-teleconferencing</td>
+<td align="left">No No</td>
+<td align="left">No No</td>
+<td align="left">No No</td>
+<td align="left">No Yes</td>
+<td align="left">Yes Yes</td>
+<td align="left">No No</td>
+</tr>
+<tr>
+<td align="left">4th Generation: <italic>Flexible learning</italic> Interactive multimedia (IMM), online Internet-based access to www resources, computer-mediated communication</td>
+<td align="left">Yes Yes</td>
+<td align="left">Yes Yes</td>
+<td align="left">Yes Yes</td>
+<td align="left">Yes Yes</td>
+<td align="left">Yes Yes</td>
+<td align="left">Yes No</td>
+</tr>
+<tr>
+<td align="left">5th Generation: <italic>Intelligent Flexible learning</italic> As 4th Generation plus computer-mediated communication using automated response systems, Campus portal access to institutional processes and resources</td>
+<td align="left">Yes</td>
+<td align="left">Yes</td>
+<td align="left">Yes</td>
+<td align="left">Yes</td>
+<td align="left">Yes</td>
+<td align="left">Yes</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Models of distance education and associated delivery technologiesCharacteristics of delivery technologiesFlexibilityHighly refined materialsAdvanced interactive deliveryInstitutional variable costs approaching zeroTimePlacePace1<sup>st</sup> Generation: <italic>Correspondence</italic></p>
+<sec id="s0003">
+<title>Context of Work-based learning in UK</title>
+<p>Evans (<xref ref-type="bibr" rid="cit0007">2001</xref>) explains that WBL for academic credit was developed in the UK in the 1980s to respond to the rapid change in the social and economic and hence educational life of the country and the perceived inadequate skills and knowledge levels of the workforce in general. It challenged the myth that learning at higher education level cannot happen in the workplace.</p>
+<p>Greater effort was put into expanding higher education while urging companies and higher education to be more active through collaborations to widen access and challenge previous boundaries. WBL introduced many mutual benefits for both institutions and employers with the main focus on &#8216;learning from experience&#8217; and a shift away from the traditional curriculum and institutional structures. Flexible access into WBL was provided through the introduction of Accreditation of Prior Learning (APL) and Accreditation of Prior and Experiential Learning (APEL) (Boud and Solomon <xref ref-type="bibr" rid="cit0002">2001</xref>).</p>
+</sec>
+<sec id="s0004">
+<title>Work-based learning at Northumbria University</title>
+<p>Northumbria University, a pioneering and leading institution for WBL, recognises it as a vital mode of learning for increasing participation and supporting professional development among employers and their staff. Several important endeavours have taken place in the University to support WBL. The Work Related Learning Services (WRLS), established in 1999, developed a portfolio of innovative and relevant work-related learning products across the institution. The service explores current thinking to identify and advise on strategy, direction and new opportunities and develops and tests curricula, learning products and infrastructure responding to the demands of employers, students, the university and other agencies (Bennett, <xref ref-type="bibr" rid="cit0001">2010</xref>). Its role in WBL has been acknowledged by the Higher Education Academy (Nixon <italic>et al.</italic> <xref ref-type="bibr" rid="cit0016">2006</xref>).</p>
+<p>In 2005, Northumbria University developed a Work Based Learning Framework (WBLF) allowing organisations to offer their workforce highly relevant professional development programmes designed to fit their specific needs. The WBLF offers awards that can be customised to the learners&#8217; requirements and is designed to be flexible and accessible (University 2010). In addition a central university team of learning technologists (LTech) provides a service to academic staff and students on how &#8220;<italic>to enable the best use of new and existing technologies to enhance the student learning experience&#8221;</italic> (LTech <xref ref-type="bibr" rid="cit0014">2011</xref>).</p>
+<p>These initiatives have enabled Northumbria University to offer alternative modes of study effectively (Liyanage <italic>et al.</italic> <xref ref-type="bibr" rid="cit0011">2010</xref>) and about a third of Northumbria&#8217;s 30,000&#43; students study in part-time rather than full-time mode (HESA <xref ref-type="bibr" rid="cit0009">2011</xref>).</p>
+</sec>
+<sec id="s0005">
+<title>Aim and background of the study</title>
+<p>WBL endeavours have helped employees and their organisations access higher education in a more flexible way. However, one area that needs further attention is the support provided during the learning experience itself, and evaluating to what extent it caters for the needs of all those involved in the WBL programme. Liyanage, Pasqual and Wright (<xref ref-type="bibr" rid="cit0012">2010</xref>) illustrate that the expectations of various stakeholders in an online learning environment are very different from each other yet are rarely addressed. For example Chong, Martinsons and Wong ( <xref ref-type="bibr" rid="cit0005">2004</xref>) in their study of the factors that influence the learners&#8217; perception and adoption of work-based e-training only pay attention to the learner.</p>
+<p>The current study builds upon a model of WBL with four pillars: the learner, the academic environment, the workplace and the external context. The key aim is to investigate the perceptions of the various stakeholders on the effectiveness of WBL programmes and their use of technology.</p>
+<p>It draws on four contrasting programmes within the University of Northumbria, three being closely linked to their professional body. These programmes are the MA/MSc in Information and Library Management, the MSc in Records Management, both two years distance learning delivery with supporting study schools, and the MSc Professional Engineering, a three year WBL programme. The fourth programme, MSc Computing and Information Technology (IT) is three years by distance learning and is not linked to a professional body. It was initially set up for adult working &#8216;women returners&#8217;, although it now caters for anyone looking for a postgraduate IT qualification via distance learning.</p>
+</sec>
+</sec>
+<sec id="s0006">
+<title>Method</title>
+<p>This research adopts the case study method, appropriate when the purpose of the research requires holistic, in-depth investigation of a phenomenon or a situation from the perspective of all stakeholders involved. Case studies are not intended to produce generalisations, they allow for transferability of findings based on contextual applicability (Pickard <xref ref-type="bibr" rid="cit0017">2007</xref> p93). Yin (<xref ref-type="bibr" rid="cit0023">2002</xref>) defines case study research as &#8220;empirical enquiry that investigates a contemporary phenomenon within its real-life context; when the boundaries between phenomenon and context are not clearly evident&#8221;. A case study can be qualitative in nature, quantitative or a mix (Stake <xref ref-type="bibr" rid="cit0020">2003</xref>). This study takes the latter approach with quantitative and qualitative data obtained via student questionnaires to maximise the numbers of students and qualitative data acquired from the rest of the stakeholders using interviews and documentation.</p>
+<p>Triangulation is achieved within the case study by using multiple data collection techniques &#8216;to pick triangulation sources that have different biases, different strengths, so they can &#8220;compliment&#8221; each other&#8217; (Miles and Huberman <xref ref-type="bibr" rid="cit0015">1994</xref>). The design of the case study research is an iterative process which gives flexibility for discovery and exploration in the field as it goes.</p>
+<p>Sample size in the case is representative of the human population that are involved in work-based learning (WBL) at postgraduate Masters Level in the School of Computing, Engineering and Information Sciences of Northumbria University. All current students were asked to complete the online questionnaire while interviews were conducted with the four programme leaders, a representative sample of the module tutors and workplace mentors and relevant officials of the professional bodies.</p>
+</sec>
+<sec id="s0007">
+<title>Contribution</title>
+<p>The significant difference between this study and others is the addition of both the workplace and the external context, to give a model with four pillars (see <xref ref-type="fig" rid="f0001">Figure 1</xref>). This four-way dialogue does not suit standard online learning platforms as the mentor and professional body do not have the same contract with the university that exists between the academic staff and the learner. The results from the survey support this. When members of the professional body were questioned about the type of communications that happen with the universities/employers&#8217; associations with regard to WBL, one answered &#8220;<italic>As Head of the Accreditation Team, I will visit the programmes every five years, for the accreditation visit. All programme directors are free to contact the Team at any point between accreditation visits, although no formal meetings are arranged</italic>.&#8221; Yet it is also clear they want better communication as demonstrated by the following comment: <italic>&#8220;Partnership, rotation, and proximity (or at least lack of barriers generally) between &#8220;academia&#8221; and &#8220;work&#8221; is much to be desired&#8221;.</italic></p>
+<p>Employers saw remoteness, lack of feedback, and lack of student contact as a major disadvantage of WBL for their employees while students and academic staff both indicated they would like to be able to communicate with each other and employers in an effective and easily accessible manner.</p>
+<fig id="f0001">
+<label>Figure 1</label>
+<caption><title>Work Based Learning and the Stakeholder Contexts</title></caption>
+<graphic xlink:href="7800-25270-1-LE_F0001.jpg"/>
+</fig>
+<p>The significant contribution from this study stems from the efforts taken to understand and evaluate the link between the profession and workplace and the traditional learner-tutor academic environment. In the short term this should aid understanding of these relationships, the support they require and determine to what extent technology can be an enabling factor. In the longer term this study should help improve the quality and effectiveness of WBL by catering for all the stakeholders involved and drawing on technology in more creative and valuable ways, leading ultimately to a more appropriately educated and developed workforce.</p>
+</sec>
+<sec id="s0008">
+<title>Results and Evaluation</title>
+<p>The collected data were analysed using <italic>narrative</italic> and <italic>statistical analysis</italic> using NVivo (QSR <xref ref-type="bibr" rid="cit0018">2011</xref>) and SPSS (IBM <xref ref-type="bibr" rid="cit0010">2011</xref>) software tools respectively. 155 students were asked to take part in the online questionnaire and 60 responses were received giving an overall response rate of 38.7&#37;. Fourteen interviews were conducted with programme leaders, tutors, and professional bodies. The following presents the main findings in terms of five main areas of technology:-</p>
+<list id="l0001" list-type="order">
+<list-item><p>eLearning portal</p></list-item>
+<list-item><p>Communication</p></list-item>
+<list-item><p>Assessment</p></list-item>
+<list-item><p>Content</p></list-item>
+<list-item><p>Technological support to students</p></list-item>
+</list>
+<sec id="s0009">
+<title>eLearning Portal</title>
+<p>The eLearning Portal (eLP) is the main mechanism for supporting the delivery of learning and teaching and is used to replace the physical classroom environment for these learners. This has been customised from the &#8216;Blackboard&#8217; virtual learning environment (VLE). Students and tutors had contradicting views on the user friendliness of the eLP. Among students 61.7&#37; of students were happy about the user-friendliness of the eLP while a further 26.7&#37; were neutral. Only 11.7&#37; of students disagreed and found the eLP not user friendly. This contrasts with the results of the interviews held with academic staff (both module tutors and programme leaders) that generally held quite negative views on using the eLP. Typical academic staff comments included: &#8220;<italic>I wouldn&#8217;t say it&#8217;s perfect it&#8217;s clunky and too many functionalities, which is frustrating which takes a lot of time. You have no other option you&#8217;ve got to live with it&#8221;</italic> and <italic>&#8220;It&#8217;s tedious to upload content especially attachments because you cannot upload more than one at a time .... Formatting is a big problem in the ELP having to re-do documents/copy-paste content. Formatting is very poor and tedious.&#8221;</italic></p>
+<p>One reason for this is that students primarily access the eLP as users to contribute to online activities and study content. Academic staff accesses the eLP to set up module and populate and manipulate them to provide online content and activities for the students. Therefore their views reflect the difficulties in using the eLP from a control and management viewpoint rather than as a learner. Other than the eLP, some academics and students prefer to use the PebblePad e-Portfolio for their teaching and learning activities.</p>
+</sec>
+<sec id="s0010">
+<title>Communication</title>
+<p>The main communication channel among learners, tutors and program leaders is email while telephone, eLP discussion areas and occasionally skype/video are also used. The main issue raised with regard to using skype was timing and issues with access at the university as noted in the following comments: &#8220;<italic>I want to do VC from my PC but the problem is due to the fact that as my students are working in other roles &#8211; they would not be able to sit at their desks and Skype about something not to do with work.&#8221;</italic></p>
+<p>With regard to emails, tutors raised concerns about the response time and the overall time taken for each and every student&#8217;s email queries: <italic>&#8220;My standard response time for student queries is 48 hours although I normally respond within 2 hours. But I do not access office mail after 5pm on weekdays and entire weekends because do not want to become a slave to emails. I do appreciate that WBL/DL students&#8217; work style is different (after work hours and weekends) but I work full time during the week!&#8221;</italic></p>
+<p>Tutors also recognise that asynchronous chats and discussion boards are useful although they are not always used. &#8220;<italic>I have only discussions and asynchronous chats because we cannot synchronise with everybody&#8217;s time schedules&#8221;</italic> and <italic>&#8220;My students don&#8217;t make use of the Discussion Board even though it is available on most modules. They prefer to engage on an individual email discussion with the relevant tutor&#8221;.</italic></p>
+<p>Only 23&#37; of students indicate that they would prefer a physical community environment for learning. However 48&#37; of students indicate they would prefer blended learning where distance online learning is supported by some physical classroom sessions compared to &#8216;pure&#8217; distance learning with a further 27&#37; being neutral on this issue. As one student comments &#8220;<italic>Although discussion boards (DB) are helpful they cannot replace the classroom atmosphere with its spontaneous interaction.&#8221;</italic></p>
+<p>Communication between the university, professional bodies and employers mainly happens via phone or email or in the occasional face to face meeting. This communication focuses on strategy and high level elements such as accreditation rather than operational issues or direct support for students. For example, one professional body (PB) comments &#8220;<italic>We held a meeting of employers ... to inform them how WBL might be incorporated in professional development&#8221;</italic> and another commented <italic>&#8220;Universities have a good relationship with the PB through the work of the Accreditation team and we are in regular contact&#8221;.</italic></p>
+<p>The latest trend for communication is the use of social networking media like Twitter, Facebook, and Blogs and also for collaboration tools like YouTube, bookmarking and wikis. The university has a system that links the student information system to a texting system which enables the university to text students on their mobile phones. Currently used primarily to inform students of late changes to their timetables, etc. the system has been welcomed by staff and students alike although care has to be taken not to &#8216;overload&#8217; students with too many texts, so use is restricted to a small subset of staff to control the overall number being sent.</p>
+</sec>
+<sec id="s0011">
+<title>Assessment</title>
+<p>Tutors can choose the form of assignment submission from a physical hard copy to electronic submission via the eLP, email or a mix of these. Even within the eLP there are different methods of submission available. This causes confusion among the students. With last minute stress as the assignment deadline looms, students submit assignments using the method they find most easy or can remember and this sometimes leads to assignments being misplaced/not received by tutors for marking. Some tutors still prefer hard copy submission for two reasons: it avoids any technical issues (both with tutor set-up and student submission) and tutors prefer marking physical copies rather than online versions.</p>
+<p>Providing marks and feedback is another area where technology could help but tutors have different views on this:</p>
+<p><italic>&#8220;I don&#8217;t use the assessment facility &#8211; I do post up percentage grades &#8211; but not all module tutors do this, and my style of marking means I do not use the other facilities offered in Grade Center &#8211; it doesn&#8217;t suit my marking approach &#8211; and would take me longer. I need to mark as efficiently as I can in a way that suits me.&#8221;</italic></p>
+<p>&#8220;<italic>For assessments, I do not use any online facilities because I mark on the go in the train, at home, in the evenings etc so I mark on the paper by pen&#8221;</italic></p>
+<p><italic>&#8220;Digital plagiarism is a problem for educators all over the world&#8221;</italic>(Butakov and Vladislav <xref ref-type="bibr" rid="cit0004">2009</xref>) and (Rowe <xref ref-type="bibr" rid="cit0019">2004</xref>). Online assessment submission raises serious security issues as methods of cheating are facilitated, some quite new, and it is inevitable that plagiarism will increasingly be automated and distributed as software packages. While there are countermeasures, online assessment in distance-learning programs should be done with caution, make use of the software tools available to uncover digital plagiarism and be continually reviewed. Tutors were aware of the dangers and commented &#8220;<italic>I have found one incident where collusion was established between home and distant students. I use video conferencing in assessments of projects where students have to demonstrate the project kind of a viva&#8221;</italic> and &#8220;<italic>We put suspicious papers through Turnitin software. Rather than creating them opportunities to cheat, if we can design assessments tactfully it would be better&#8221;.</italic></p>
+<p>The main criticism against online learning is that students are more inclined to plagiarise than in face-to-face situation due to the fact that distance makes it hard for tutors to distinguish between genuine and plagiarised work but the following tutor quote also held by other tutors, provides an alternative view: &#8220;<italic>DL students seem less inclined to plagiarise than face-to-face students&#8221;.</italic></p>
+</sec>
+<sec id="s0012">
+<title>Content</title>
+<p>Unlike face to face, where tutor-student contact happens through lectures and seminars, online WBL students mainly rely on online content.</p>
+<p>Questioned about their four most recent modules, the survey showed that for their most recent module, 78&#37; (plus 18&#37; neutral) of students agreed that the online learning material was of a high quality (and for their second module there was a 75&#37; (plus 10&#37; neutral) agreement rate. When questioned about the format of the content 67&#37; of students prefer multimedia elements to aid learning/understanding, with a further 13&#37; being neutral on this issue. One student comments &#8220;<italic>The learning materials could have been more varied (e.g. video casts or lectures, live chats)&#8221;.</italic> Surprisingly, 18&#37; of students either do not like the inclusion of them or can see no difference in having them.</p>
+<p>Quality is subjective and for students, this could be their first online learning experience and thus they may have little to compare their experience against. The professional bodies are also satisfied with the quality of the online learning materials stating &#8220;<italic>...the Accreditation Teams are happy with the materials in terms of relevance, interactivity and currency&#8221;.</italic></p>
+<p>The tutors&#8217; view on the quality and interactivity of the learning materials is valuable: <italic>&#8220;A lot of DL students like to have materials with interactions embedded into it through self-assessment activities and DBs but not necessarily have to be online to do them. Especially, they don&#8217;t like to have online activities with deadlines which could become hectic with their other commitments&#8221;</italic> and importantly &#8220;<italic>I believe in &#8220;technology should not drive pedagogy but pedagogy should drive technology.&#8221;&#8221;</italic> Interestingly the tutors recognise the university support provided in this area via the central learning technology support team, LTech but as two tutors comment: &#8220;<italic>University provides loads of training but I don&#8217;t have time. Would like to use Podcasts and video clips in my materials but the time is the constraint again&#8221;</italic> And the content is &#8220;...<italic>essentially word documents &#8211; and not that innovative electronically &#8211; but at least they can be printed out in full, and contain exercises for checking understanding etc. They are updated &#8211; but the task is a mammoth one &#8211; and there never seems enough time to fully update materials&#8221;.</italic></p>
+<p>Some of the tools being used for online content development are Flash, Wimbacreate, Podcasts, TurningPoint, and SmartBoard.</p>
+</sec>
+<sec id="s0013">
+<title>Technological Support to students</title>
+<p>Universities must recognise the importance of this mode of education and provide due recognition and technical support wherever possible. There are two main ways that students can access university resources: firstly is via the university website and eLP and secondly via a virtual tunnel and a thin client application called &#8216;Desktop Anywhere&#8217;. This acts as a remote access facility to allow students to access specialised software and the shared drive similar to logging onto one of the campus PCs. Students find &#8216;Desktop Anywhere&#8217; cumbersome to use due to technical incompatibilities. In the online survey, almost 50&#37; of the students failed to access the questionnaire which was hosted on one of the servers through &#8216;Desktop Anywhere&#8217;. Subsequently, a Microsoft Office version of the questionnaire had to be sent to students. Students&#8217; comments on this included:</p>
+<p><italic>&#8220;&#8217;Desktop Anywhere&#8217; should be clearly explained as it allows non UK users to access the library in a timely manner&#8221;</italic> and &#8220;<italic>My computer doesn&#39;t like &#8216;Desktop Anywhere&#8217; at all - have had real problems trying to use it- so it wasn&#39;t just your questionnaire.&#8221;</italic></p>
+<p>Online learning mainly depends on technical support provided by the delivery institution therefore the IT services and online library fall into the category of &#8216;vital&#8217; in this sense.</p>
+<p>Students have assessed them as follows:-</p>
+<list id="l0002" list-type="bullet">
+<list-item><p>IT &#8211; 70&#37; satisfied</p></list-item>
+<list-item><p>Library &#8211; 75&#37; satisfied</p></list-item>
+</list>
+<p>But academics were less favourable in their comments &#8220;<italic>I would prefer to have direct contact with eLP rather than going through IT helpline first. This would save time and effort&#8221;</italic></p>
+<p>The other concern regarding online learning is the challenges faced by students and tutors when coping with technology. When asked about the ease of adapting to online learning, 33&#37; of students agree it was easy with 53&#37; disagreeing. This response reflects the distribution of students across the disciplines and their individual backgrounds in terms of IT literacy and previous online learning experience. Academic tutors commented: <italic>&#8220;Students require appropriate equipment to access courses (PC&#43;Internet) whereas F2F students can access or learn from university facilities&#8221;</italic> and it is <italic>&#8220;...costlier for students in some countries where communication infrastructure is less developed (3rd world countries)&#8221;.</italic> They also commented on the challenges of keeping up with the technologies and the incompatibilities between different equipment and systems that students may have access to. Interestingly &#8216;keeping up with technological developments&#8217; is seen by both employees and employers as one of the core benefits of WBL (Glass, Higgins and McGregor <xref ref-type="bibr" rid="cit0008">2002</xref>). Currently there is no access to university IT systems for employers or professional bodies. Any information they need is communicated via email or in hard copy.</p>
+<p>Limitations of using technology observed in the survey are</p>
+<list id="l0003" list-type="bullet">
+<list-item><p>eLP does not work on some mobiles due to embedded Flash content in learning materials or special software is needed.</p></list-item>
+<list-item><p>Students&#8217; and staff digital literacy plays a major role when implementing new media tools.</p></list-item>
+<list-item><p>Use of synchronous video conferencing is often not practical with distance learning students due to work commitments and time differences across different geographical locations.</p></list-item>
+<list-item><p>Sustainability over time is another problem with the rapid development of technology.</p></list-item>
+<list-item><p>Compatibility among different software/hardware systems and networks. As one tutor commented &#8220;<italic>Cannot update content with the rapid development of technology and evolution of Web 2.0 technologies which young 18&#43; under graduate students like to explore. Technical incompatibilities with different systems like Mac/Windows/Apple etc with different specifications.&#8221;</italic></p></list-item>
+</list>
+<p>The management of the university has taken several steps to address the issues identified in the research as follows:</p>
+<list id="l0004" list-type="alpha-lower">
+<list-item><p>Appreciate and allocate WBL/DL time in the staff time table</p></list-item>
+<list-item><p>Enhance LTech support by allocating individual representatives/coordinators to each school</p></list-item>
+<list-item><p>Improve ease and speed of online access through DTA</p></list-item>
+<list-item><p>Provide better awareness about university facilities for WBL/DL students</p></list-item>
+<list-item><p>Create more friendly and efficient IT, library, finance and student services for DL/WBL students</p></list-item>
+</list>
+</sec>
+</sec>
+<sec id="s0014">
+<title>Conclusion</title>
+<p>There is previous research on technology-enabled WBL but so far there has been limited consideration of all the various stakeholders. This study looks at four pillars of WBL: the learner, the academic environment, the workplace and the external context through a questionnaire survey of students and interviews with other stakeholders. The results show that a number of factors facilitate and/or obstruct the effective implementation of technology to support WBL and there are still a number of barriers to using technology in novel and imaginative ways to provide learning and teaching provision fit for the twenty first century.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><mixed-citation publication-type="journal"><string-name><surname>Bennett</surname>, <given-names>S.</given-names></string-name> (<year>2010</year>) <source><italic>Interview on WRLS</italic></source>. 16/06/2010.</mixed-citation></ref>
+<ref id="cit0002"><mixed-citation publication-type="book"><string-name><surname>Boud</surname>, <given-names>D.</given-names></string-name> and <string-name><surname>Solomon</surname>, <given-names>N.</given-names></string-name> (<year>2001</year>) <chapter-title><italic>Work-based Learning: A New Higher Education?</italic></chapter-title> 1 edn. <publisher-loc>Buckingham</publisher-loc>: <publisher-name>Open University Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0003"><mixed-citation publication-type="journal"><string-name><surname>Brennan</surname>, <given-names>J.</given-names></string-name> and <string-name><surname>Little</surname>, <given-names>B.</given-names></string-name> (<year>2006</year>) <source><italic>Towards a Strategy for Workplace Learning: Report of a study to assist HEFCE in the development of a strategy for workplace learning</italic></source> (Accessed: 08/06/2010) <publisher-loc>London</publisher-loc>: <publisher-name>Centre for Higher Education Research &#38; Information</publisher-name>.</mixed-citation></ref>
+<ref id="cit0004"><mixed-citation publication-type="web"><string-name><surname>Butakov</surname>, <given-names>S.</given-names></string-name> and <string-name><surname>Vladislav</surname>, <given-names>S.</given-names></string-name> (<year>2009</year>) <article-title>&#39;The toolbox for local and global plagiarism detection&#39;</article-title>, <source><italic>Computers and Education</italic></source>, <volume>52</volume> (<issue>4</issue>), pp.<fpage>781</fpage>&#8211;<lpage>788</lpage> [Online]. Available at: <ext-link ext-link-type="uri" xlink:href="http://www.sicencedirect.com">http://www.sicencedirect.com</ext-link></mixed-citation></ref>
+<ref id="cit0005"><mixed-citation publication-type="journal"><string-name><surname>Chong</surname>, <given-names>B.</given-names></string-name>, <string-name><surname>Martinsons</surname>, <given-names>M.G.</given-names></string-name> and <string-name><surname>Wong</surname>, <given-names>M.</given-names></string-name> (<year>2004</year>) <article-title>&#39;Adoption of e-Learning for work-based training: an exploratory study of the Hong Kong apparel industry&#39;</article-title>, <source><italic>International Journal Innovation and Learning</italic></source>, <volume>1</volume> (<issue>3</issue>), pp.<fpage>312</fpage>&#8211;<lpage>326</lpage> [Online].</mixed-citation></ref>
+<ref id="cit0006"><mixed-citation publication-type="book"><string-name><surname>Durrant</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Rhodes</surname>, <given-names>G.</given-names></string-name> and <string-name><surname>Young</surname>, <given-names>D.</given-names></string-name> (<year>2009</year>) <chapter-title><italic>University-Level Work Based Learning</italic></chapter-title>. <publisher-name>Middlesex University Press</publisher-name>.</mixed-citation></ref>
+<ref id="cit0007"><mixed-citation publication-type="journal"><string-name><surname>Evans</surname>, <given-names>N.</given-names></string-name> (<year>2001</year>) <article-title>&#39;From once upon a time to happily ever after: The work-based Learning in the UK higher education sector&#39;</article-title>, in <string-name><surname>Boud</surname>, <given-names>D.</given-names></string-name> and <string-name><surname>Solomon</surname>, <given-names>N.</given-names></string-name> <comment><italic>Work-based Learning: A new Higher Education</italic></comment>: <publisher-name>Open University Press</publisher-name>, pp.<fpage>61</fpage>&#8211;<lpage>73</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><mixed-citation publication-type="web"><string-name><surname>Glass</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Higgins</surname>, <given-names>K.</given-names></string-name> and <string-name><surname>McGregor</surname>, <given-names>A.</given-names></string-name> (<year>2002</year>) <chapter-title><italic>Delivering Work Based Learning.</italic></chapter-title> Available at: <ext-link ext-link-type="uri" xlink:href="http://www.scotland.gov.uk/Publications/2002/06/14558/3244">http://www.scotland.gov.uk/Publications/2002/06/14558/3244</ext-link>.</mixed-citation></ref>
+<ref id="cit0009"><mixed-citation publication-type="web"><collab>HESA</collab> (<year>2011</year>) <chapter-title><italic>Students and Qualifiers data tables, Statistics Online, Higher Education Statistics Agency.</italic></chapter-title> Available at: <ext-link ext-link-type="uri" xlink:href="http://www.hesa.ac.uk/index.php/content/view/1973/239/">http://www.hesa.ac.uk/index.php/content/view/1973/239/</ext-link>.</mixed-citation></ref>
+<ref id="cit0010"><mixed-citation publication-type="web"><collab>IBM</collab> (<year>2011</year>) <chapter-title><italic>SPSS Statistical Analysis Software Package, IBM.</italic></chapter-title> Available at: <ext-link ext-link-type="uri" xlink:href="http://www-01.ibm.com/software/analytics/spss">http://www-01.ibm.com/software/analytics/spss</ext-link>.</mixed-citation></ref>
+<ref id="cit0011"><mixed-citation publication-type="book"><string-name><surname>Liyanage</surname>, <given-names>L.</given-names></string-name> (<year>2010</year>) <chapter-title><italic>From traditional to technology enabled tertiary education in Sri Lanka</italic></chapter-title>. <publisher-name>Lambert</publisher-name>.</mixed-citation></ref>
+<ref id="cit0012"><mixed-citation publication-type="web"><string-name><surname>Liyanage</surname>, <given-names>L.</given-names></string-name>, <string-name><surname>Pasqual</surname>, <given-names>A.</given-names></string-name> and <string-name><surname>Wright</surname>, <given-names>C.</given-names></string-name> (<year>2010</year>) <article-title>&#39;&#8220;Lessons Learned in Managing ICT Systems for Online-Learning&#8221;&#39;</article-title>, <comment><italic>5th Conference of Learning International Networks Consortium (LINC) University Leadership: Bringing Technology-Enabled Education to Learners of All Ages</italic> From May 23rd - 26th, 2010. The campus of the Massachusetts Institute of Technology in Cambridge, Massachusetts, USA</comment>. Available at: <ext-link ext-link-type="uri" xlink:href="http://linc.mit.edu/linc2010/proceedings/session9Liyanage.pdf">http://linc.mit.edu/linc2010/proceedings/session9Liyanage.pdf</ext-link> (Accessed: 30/04/2011).</mixed-citation></ref>
+<ref id="cit0013"><mixed-citation publication-type="journal"><string-name><surname>Liyanage</surname>, <given-names>L.</given-names></string-name>, <string-name><surname>Strachan</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Keogh</surname>, <given-names>S.</given-names></string-name> and <string-name><surname>Hanlon</surname>, <given-names>S.</given-names></string-name> (<year>2010</year>) <article-title>&#39;Evaluation of Using Distance Learning to support Work-based learning programmes: A case study from Northumbria University, UK&#39;</article-title>, <source><italic>E-Learn 2010</italic></source>. 19 October <year>2010</year>. <publisher-loc>Orlando, Florida</publisher-loc>.</mixed-citation></ref>
+<ref id="cit0014"><mixed-citation publication-type="web"><collab>LTech</collab> (<year>2011</year>) <chapter-title><italic>Learning Technologies of Northumbria University.</italic></chapter-title> Available at: <ext-link ext-link-type="uri" xlink:href="http://www.northumbria.ac.uk/sd/central/ar/academy/ltechhomepage/?view&#61;Standard">http://www.northumbria.ac.uk/sd/central/ar/academy/ltechhomepage/?view&#61;Standard</ext-link>.</mixed-citation></ref>
+<ref id="cit0015"><mixed-citation publication-type="book"><string-name><surname>Miles</surname>, <given-names>M.B.</given-names></string-name> and <string-name><surname>Huberman</surname>, <given-names>A.M.</given-names></string-name> (<year>1994</year>) <chapter-title><italic>Qualitative Data Analysis: a sourcebook of new methods</italic></chapter-title>. 2 edn. <publisher-loc>London</publisher-loc>: <publisher-name>Sage</publisher-name>.</mixed-citation></ref>
+<ref id="cit0016"><mixed-citation publication-type="web"><string-name><surname>Nixon</surname>, <given-names>L.</given-names></string-name>, <string-name><surname>Smith</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Stafford</surname>, <given-names>R.</given-names></string-name> and <string-name><surname>Camm</surname>, <given-names>S.</given-names></string-name> (<year>2006</year>) <chapter-title><italic>Work-based learning: Illuminating the higher education landscape</italic></chapter-title> [Online]. Available at: <ext-link ext-link-type="uri" xlink:href="http://www.asetonline.org/documents/wbl&#95;illuminating.pdf">http://www.asetonline.org/documents/wbl&#95;illuminating.pdf</ext-link> (Accessed: 30/05/2010) <publisher-loc>York</publisher-loc>: <publisher-name>The Higher Education Academy</publisher-name>.</mixed-citation></ref>
+<ref id="cit0017"><mixed-citation publication-type="book"><string-name><surname>Pickard</surname>, <given-names>A.J.</given-names></string-name> (<year>2007</year>) <chapter-title><italic>Research Methods in Information</italic></chapter-title>. <publisher-loc>London</publisher-loc>: <publisher-name>Facet Publishing</publisher-name>.</mixed-citation></ref>
+<ref id="cit0018"><mixed-citation publication-type="web"><collab>QSR</collab> (<year>2011</year>) <chapter-title><italic>NVivo Software, QSR International</italic></chapter-title> Available at: <ext-link ext-link-type="uri" xlink:href="http://www.qsrinternational.com/products&#95;nvivo.aspx">http://www.qsrinternational.com/products&#95;nvivo.aspx</ext-link>.</mixed-citation></ref>
+<ref id="cit0019"><mixed-citation publication-type="web"><string-name><surname>Rowe</surname>, <given-names>N.C.</given-names></string-name> (<year>2004</year>) <article-title>&#39;Cheating in Online Student Assessment: Beyond Plagiarism&#39;</article-title>, <source><italic>Online Journal of Distance Learning Administration</italic></source>, <volume>VII</volume>, [Online]. Available at: <ext-link ext-link-type="uri" xlink:href="http://www.westga.edu/~distance/ojdla/summer72/rowe72.html">http://www.westga.edu/~distance/ojdla/summer72/rowe72.html</ext-link> (Accessed: 18/02/2011).</mixed-citation></ref>
+<ref id="cit0020"><mixed-citation publication-type="book"><string-name><surname>Stake</surname>, <given-names>R.E.</given-names></string-name> (<year>2003</year>) <chapter-title>&#39;Case Studies</chapter-title>. In <string-name><surname>Denzin</surname>. <given-names>N. K.</given-names></string-name> and <string-name><surname>Lincoln</surname>, <given-names>Y. S.</given-names></string-name> (eds)&#39;, in <source><italic>Startegies of Qualitative Inquiry</italic></source>, <publisher-loc>London</publisher-loc>: <publisher-name>Sage</publisher-name>.</mixed-citation></ref>
+<ref id="cit0021"><mixed-citation publication-type="web"><string-name><surname>Taylor</surname>, <given-names>J.</given-names></string-name> (<year>2001</year>) <article-title>&#39;Fifth generation distance education&#39;</article-title>, <source><italic>e-Journal of Instructional Science &#38; Technology</italic></source>, <volume>4</volume> (<issue>1</issue>), pp.<fpage>1</fpage>&#8211;<lpage>14</lpage> [Online]. Available at: <ext-link ext-link-type="uri" xlink:href="http://eprints.usq.edu.au/136/">http://eprints.usq.edu.au/136/</ext-link>.</mixed-citation></ref>
+<ref id="cit0022"><mixed-citation publication-type="web"><collab>University of Northumbria</collab> (<year>2010</year>) <chapter-title><italic>Work-based Learning Framework.</italic></chapter-title> Available at: <ext-link ext-link-type="uri" xlink:href="http://www.northumbria.ac.uk/sd/central/ar/lll/lla/">http://www.northumbria.ac.uk/sd/central/ar/lll/lla/</ext-link>.</mixed-citation></ref>
+<ref id="cit0023"><mixed-citation publication-type="book"><string-name><surname>Yin</surname>, <given-names>R.K.</given-names></string-name> (<year>2002</year>) <chapter-title><italic>Case Study Research: design and methods</italic></chapter-title>. <edition>3 edn</edition>. <publisher-loc>Newbury Park, London</publisher-loc>: <publisher-name>Sage</publisher-name>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">4654-8110-2-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Empirical Studies</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Title</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="2"/>
+<table-count count="3"/>
+<ref-count count="23"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The perceived oral health is a subjective measure of an individual&#8217;s perception of his or her oral health.<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> It has been said that an individual&#8217;s self-perception of oral health will be determined by the clinical oral conditions and the impact of oral health on daily life.<sup><xref ref-type="bibr" rid="cit0002">2</xref></sup> One measure commonly used is the single-item perceived oral health rating termed &#8216;How would you rate your overall oral health?&#8217;.<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> Studies have been conducted in China and other parts of the world using this measure. <sup><xref ref-type="bibr" rid="cit0003">3</xref></sup>,-<sup><xref ref-type="bibr" rid="cit0005">5</xref></sup> Self-assessment approaches have been reported to be effective in improving the long-term periodontal health status.<sup><xref ref-type="bibr" rid="cit0006">6</xref></sup></p>
+<p>Patients&#8217; perceived oral health is considered a useful measure of outcome in dentistry because of its relation to the predisposing socio-demographic factors and patients&#8217; utilization of dental services.<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> An individual&#8217;s perception of oral health measures the value attached to oral health and the likelihood of seeking oral care to achieve optimal oral health status.</p>
+<p>Oral health problems can impact quality of life in several ways. Poor oral health may prevent children from expressing positive emotions, which can impact their social interactions and the way they feel about themselves<sup><xref ref-type="bibr" rid="cit0007">7</xref></sup>. The periodontal health of adults affects their smiling patterns and their smile-related quality of life. Poor periodontal health may also prevent adults from expressing positive emotions which, in turn, can impact their self-concept as well as their social interactions<sup><xref ref-type="bibr" rid="cit0008">8</xref></sup>. A study on the incidence of impacts of poor oral health on daily performances<sup><xref ref-type="bibr" rid="cit0010">10</xref></sup> showed eating, emotional stability, physical activities, major role and sleeping were affected.<sup><xref ref-type="bibr" rid="cit0010">10</xref></sup> Pain and discomfort, due to toothache, were mainly perceived as the causes of impact.<sup><xref ref-type="bibr" rid="cit0010">10</xref></sup></p>
+<p>The most common measure of utilization of dental services is the annual number of dental visits per person<sup><xref ref-type="bibr" rid="cit0011">11</xref></sup>. Studies involving the assessment of the utilization of service serve as an important tool for oral health policy decision-making<sup><xref ref-type="bibr" rid="cit0012">12</xref></sup>. The perception of need for dental care will determine whether people in general will seek dental care or not. This perception may be wrong in some cases. It has been found that the perceived oral health in poor populations is incorrect and this may serve as a barrier to their achieving optimal oral health.<sup><xref ref-type="bibr" rid="cit0001">1</xref></sup> A survey on perceived oral health of adult population in a deprived district of Karachi showed that just about half of the participants perceived that they had dental problems which included aesthetic issue, pain, cavities and difficulty in chewing.<sup><xref ref-type="bibr" rid="cit0013">13</xref></sup> The reality of the situation revealed by the study was that majority of the participants had lost many of their teeth, leaving them with only 20 teeth or less. <sup><xref ref-type="bibr" rid="cit0013">13</xref></sup> This implies that there is a gap between their perceived need and the actual need.</p>
+<p>Preventive dental visit is part of optimal oral health behaviour recommended by dental professional. Evidence from several studies shows the majority of individuals visit dentist for only symptomatic and curative reason. The most common reason for dental visit in the literature is pain. Researchers have called for evidence-based and community-based dental health education and a philosophical change from disease-oriented and pain management care to primary preventive care. <sup><xref ref-type="bibr" rid="cit0014">14</xref></sup></p>
+<p>A previous Nigerian study has shown poor utilization of the available oral health services <sup><xref ref-type="bibr" rid="cit0015">15</xref></sup> and most people, especially males, only access such services when in pain. Some studies have showed that men tend to visit the dentist more when they are in pain.<sup><xref ref-type="bibr" rid="cit0014">14</xref>, <xref ref-type="bibr" rid="cit0016">16</xref>,-<xref ref-type="bibr" rid="cit0019">19</xref></sup> The reasons for non-utilization range from not knowing that there is a need for such services to unsatisfactory previous dental visit to the fear of the dentist.<sup><xref ref-type="bibr" rid="cit0020">20</xref></sup></p>
+<p>The poor utilization is not limited to patients alone. It has been found that oral health care givers may actually perceive the need for dental care but will give a relatively low priority to receiving the needed dental care.<sup><xref ref-type="bibr" rid="cit0021">21</xref></sup></p>
+<p>Since the establishment and maintenance of good general and oral health is a priority and a key factor in enabling adults to achieve overall well-being and improved quality of life, it is important to assess how individual rate their oral health status, their perceived dental need and actual utilization of available dental services. The students of Federal School of Dental Therapy and Technology Enugu, Nigeria were recruited for this study. This study group is important because they are the future oral health care givers and it is very desirable that they have the right knowledge and proper oral health practices.</p>
+<p>The objective of this study was to determine the perceived oral health status, dental treatment needs and the utilization of dental services by students training to be dental therapists and dental technology students in Nigeria</p>
+</sec>
+<sec id="s0002">
+<title>Materials and Methods</title>
+<p>A descriptive cross-sectional study of students of Federal School of Dental Therapy and Technology Enugu, Nigeria was conducted. Self-administered questionnaire was used to obtain information on demography, self-reported oral health status, knowledge of impact of oral health on daily life activity, dental attendance and perceived dental need.</p>
+<p>The ethical approval of this survey was obtained from University of Benin Teaching Hospital Ethics Committee. Informed consent was obtained from participants before the commencement of the survey. Statistical Package for Social Science (SPSS version 15.0) was used for data analysis and Chi Square was used for test of significance. The result was presented as tables, pie charts and bar charts.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table I</label>
+<caption><title>Demographic Variable of the Respondents</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"><bold>Characteristics</bold></td>
+<td align="left"><bold>Frequency</bold></td>
+<td align="left"><bold>Percent</bold></td>
+</tr>
+<tr>
+<td align="left"><bold>Age (years)</bold></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left">&#60;20</td>
+<td align="center">21</td>
+<td align="center">8.7</td>
+</tr>
+<tr>
+<td align="left">20-25</td>
+<td align="center">182</td>
+<td align="center">75.2</td>
+</tr>
+<tr>
+<td align="left">26-30</td>
+<td align="center">33</td>
+<td align="center">13.6</td>
+</tr>
+<tr>
+<td align="left">&#62;30</td>
+<td align="center">6</td>
+<td align="center">2.5</td>
+</tr>
+<tr>
+<td align="left"><bold>Gender</bold></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left">Male</td>
+<td align="center">94</td>
+<td align="center">38.8</td>
+</tr>
+<tr>
+<td align="left">Female</td>
+<td align="center">148</td>
+<td align="center">61.2</td>
+</tr>
+<tr>
+<td align="left"><bold>Marital status</bold></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left">Single</td>
+<td align="center">231</td>
+<td align="center">95.5</td>
+</tr>
+<tr>
+<td align="left">Married</td>
+<td align="center">11</td>
+<td align="center">4.5</td>
+</tr>
+<tr>
+<td align="left"><bold>Status</bold></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left">Therapist student</td>
+<td align="center">115</td>
+<td align="center">47.5</td>
+</tr>
+<tr>
+<td align="left">Technology student</td>
+<td align="center">127</td>
+<td align="center">52.5</td>
+</tr>
+<tr>
+<td align="left"><bold>Class</bold></td>
+<td align="center"></td>
+<td align="center"></td>
+</tr>
+<tr>
+<td align="left">1st year</td>
+<td align="center">109</td>
+<td align="center">45.0</td>
+</tr>
+<tr>
+<td align="left">2nd year</td>
+<td align="center">60</td>
+<td align="center">24.8</td>
+</tr>
+<tr>
+<td align="left">3rd year</td>
+<td align="center">43</td>
+<td align="center">17.8</td>
+</tr>
+<tr>
+<td align="left">4th year</td>
+<td align="center">30</td>
+<td align="center">12.4</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Most of the respondents (75.2%) were within the 20-25 age group. There were more females (61.2%) and almost all were single (95.5%). <bold><xref ref-type="table" rid="t0001">Table I</xref></bold></p>
+<fig id="f0001">
+<label>FIG I</label>
+<caption><title>SELF-REPORTED ORAL HEALTH STATUS</title></caption>
+<graphic xlink:href="4859-8892-1-AT_F0001.jpg"/>
+</fig>
+<p>The percentage of respondents that rated their oral health as good and excellent was 50.4&#37; and 27.3&#37; respectively. <bold><xref ref-type="fig" rid="f0001">Fig I</xref></bold></p>
+<fig id="f0002">
+<label>FIG II</label>
+<caption><title>KNOWLEDGE OF IMPACT OF ORAL HEALTH ON DAILY LIFE ACTIVITY</title></caption>
+<graphic xlink:href="4859-8892-1-AT_F0002.jpg"/>
+<graphic xlink:href="4859-8892-1-AT_F0003.jpg"/>
+</fig>
+<p>Majority (95.5%) agreed that oral health is part of general health and 94.6% agreed that oral health has a role in daily life. <bold><xref ref-type="fig" rid="f0002">Fig IIa and Fig IIb</xref></bold></p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table III</label>
+<caption><title>DISTRIBUTION OF PREVIOUS TREATMENT RECEIVED BY RESPONDENTS</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left"><bold>Treatment</bold></td>
+<td align="center"><bold>Frequency</bold></td>
+<td align="center"><bold>Percentage</bold></td>
+</tr>
+<tr>
+<td align="left">Scaling &#38; Polishing</td>
+<td align="center">160</td>
+<td align="center">66.1</td>
+</tr>
+<tr>
+<td align="left">Tooth fillings</td>
+<td align="center">2</td>
+<td align="center">0.8</td>
+</tr>
+<tr>
+<td align="left">Extraction</td>
+<td align="center">6</td>
+<td align="center">2.5</td>
+</tr>
+<tr>
+<td align="left">Dentures</td>
+<td align="center">1</td>
+<td align="center">0.4</td>
+</tr>
+<tr>
+<td align="left">Root canal treatment</td>
+<td align="center">2</td>
+<td align="center">0.8</td>
+</tr>
+<tr>
+<td align="left">Crowns and bridges</td>
+<td align="center">1</td>
+<td align="center">0.4</td>
+</tr>
+<tr>
+<td align="left">Filling &#43; Extraction</td>
+<td align="center">5</td>
+<td align="center">2.1</td>
+</tr>
+<tr>
+<td align="left">Scaling &#38; Polishing &#43;Extraction</td>
+<td align="center">10</td>
+<td align="center">4.1</td>
+</tr>
+<tr>
+<td align="left">Scaling &#38; Polishing &#43;Filling</td>
+<td align="center">6</td>
+<td align="center">2.5</td>
+</tr>
+<tr>
+<td align="left">Multiple treatments</td>
+<td align="center">1</td>
+<td align="center">0.4</td>
+</tr>
+<tr>
+<td align="left">Not applicable</td>
+<td align="center">37</td>
+<td align="center">15.3</td>
+</tr>
+<tr>
+<td align="left">No treatment indicated</td>
+<td align="center">11</td>
+<td align="center">4.5</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>About 81.4&#37; of respondents had utilized dental service in the past for various reasons. Scaling and polishing of teeth was the treatment done in 66.1&#37; of cases. <bold><xref ref-type="table" rid="t0003">Table III</xref></bold></p>
+<table-wrap id="t0004" orientation="portrait">
+<label>Table IV</label>
+<caption><title>RESPONDENTS&#8217; PERCEIVED TREATMENTS NEEDS</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left">Treatment Need</td>
+<td align="center">Frequency</td>
+<td align="center">Percent</td>
+</tr>
+<tr>
+<td align="left">Scaling &#38; Polishing</td>
+<td align="center">82</td>
+<td align="center">33.9</td>
+</tr>
+<tr>
+<td align="left">Fillings</td>
+<td align="center">25</td>
+<td align="center">10.3</td>
+</tr>
+<tr>
+<td align="left">Extraction</td>
+<td align="center">3</td>
+<td align="center">1.2</td>
+</tr>
+<tr>
+<td align="left">Dentures</td>
+<td align="center">1</td>
+<td align="center">0.4</td>
+</tr>
+<tr>
+<td align="left">Crown preparation</td>
+<td align="center">1</td>
+<td align="center">0.4</td>
+</tr>
+<tr>
+<td align="left">Root canal treatment</td>
+<td align="center">2</td>
+<td align="center">0.8</td>
+</tr>
+<tr>
+<td align="left">Orthodontic treatment</td>
+<td align="center">1</td>
+<td align="center">0.4</td>
+</tr>
+<tr>
+<td align="left">Not applicable</td>
+<td align="center">115</td>
+<td align="center">47.5</td>
+</tr>
+<tr>
+<td align="left">No response</td>
+<td align="center">12</td>
+<td align="center">5.0</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>Presently 48.8% of respondents think they still need other dental treatments. The perceived treatment needs are scaling and polishing (33.9%), fillings (10.3%), extraction (1.2%) and advanced restorations/prostheses (2%). <bold><xref ref-type="table" rid="t0004">Table IV</xref></bold></p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Oral health is now an important component of general health and there is increasing awareness of oral health worldwide. A lot has been done by the World Health Organization Global Oral Health Programme in the last five years to increase this awareness.<sup><xref ref-type="bibr" rid="cit0022">22</xref></sup> Oral disease have obvious impact on daily activities like eating, speech, swallowing and has been measured in several studies using oral health quality of life index and oral health impact index. In this study, the awareness is high as majority (95.5&#37;) agreed that oral health is part of general health and 94.6&#37; agreed that oral health has a role in daily life.</p>
+<p>Personal rating of one&#8217;s own health status is subjective but self efficacy ascertained from it is instrumental to the benefit attached to the health parameter being measured. In this study, those who rated their oral health as good and excellent were 50.4&#37; and 27.3&#37;, respectively. This shows that few people are still not sure of their oral health status and are sincere enough to own up. This result may just be a reflection of what is truly obtainable in the studied group.</p>
+<p>Out of 81.4&#37; that had dental treatment, scaling and polishing accounted for 66.1&#37;. Presently only 48.8&#37; perceived a need for scaling and polishing at a future date. The results suggest a relatively low priority for receiving needed dental care similar to that reported among dental students.<sup><xref ref-type="bibr" rid="cit0021">21</xref></sup> It has been said that regular dental examinations and treatment are the cornerstones of good oral health.<sup><xref ref-type="bibr" rid="cit0023">23</xref></sup> This study suggests that the respondents are not utilizing the dental services optimally as none of the will visit the Dentist just for regular dental examination.</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>This survey revealed that most of the students are aware that oral health is a component of general health and that it has an impact on an individual&#39;s daily life. More than half of the students perceived their oral health as good but only a few knew that there is a need for a preventive approach to oral health as evident by the percentage that perceived scaling and polishing as a treatment need. To improve the utilization of the existing dental services, it is recommended that periodic oral health education should be carried out among this group of students. They are expected to be knowledgeable about oral health issues by virtue of their training but it should not be assumed that they will do the expected.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><string-name><surname>Atchison</surname> <given-names>KA</given-names></string-name>, <string-name><surname>Gift</surname> <given-names>HC</given-names></string-name>. <article-title>Perceived oral health in a diverse sample</article-title>. <source>Adv Dent Res</source>. <year>1997</year>; <volume>11</volume>(<issue>2</issue>):<fpage>272</fpage>&#8211;<lpage>80</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><string-name><surname>Jones</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Kressin</surname> <given-names>NR</given-names></string-name>, <string-name><surname>Spiro</surname> <given-names>A</given-names> <suffix>3rd</suffix></string-name>, <string-name><surname>Randall</surname> <given-names>CW</given-names></string-name>, <string-name><surname>Miller</surname> <given-names>DR</given-names></string-name>, <string-name><surname>Hayes</surname> <given-names>C</given-names></string-name>, <string-name><surname>Kazis</surname> <given-names>L</given-names></string-name>, <string-name><surname>Garcia</surname> <given-names>RI</given-names></string-name>. <article-title>Self-reported and clinical oral health in users of VA health care</article-title>. <source>J Gerontol A Biol Sci Med Sci</source>. <year>2001</year>; <volume>56</volume>(<issue>1</issue>):M<fpage>55</fpage>&#8211;<lpage>62</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><string-name><surname>Jones</surname> <given-names>JA</given-names></string-name>, <string-name><surname>Kressin</surname> <given-names>NR</given-names></string-name>, <string-name><surname>Miller</surname> <given-names>DR</given-names></string-name>, <string-name><surname>Orner</surname> <given-names>MB</given-names></string-name>, <string-name><surname>Garcia</surname> <given-names>RI</given-names></string-name>, <string-name><surname>Spiro</surname> <given-names>A</given-names> <suffix>3rd</suffix></string-name>. <article-title>Comparison of patient-based oral health outcome measures</article-title>. <source>Qual Life Res</source>. <year>2004</year>; <volume>13</volume>(<issue>5</issue>):<fpage>975</fpage>&#8211;<lpage>85</lpage></mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><string-name><surname>Ostberg</surname> <given-names>AL</given-names></string-name>, <string-name><surname>Lindblad</surname> <given-names>U</given-names></string-name>, <string-name><surname>Halling</surname> <given-names>A</given-names></string-name>. <article-title>Self-perceived oral health in adolescents associated with family characteristics and parental employment status</article-title>. <source>Community Dent Health</source>. <year>2003</year>; <volume>20</volume>(<issue>3</issue>):<fpage>159</fpage>&#8211;<lpage>64</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><string-name><surname>Jiang</surname> <given-names>H</given-names></string-name>, <string-name><surname>Petersen</surname> <given-names>PE</given-names></string-name>, <string-name><surname>Peng</surname> <given-names>B</given-names></string-name>, <string-name><surname>Tai</surname> <given-names>B</given-names></string-name>, <string-name><surname>Bian</surname> <given-names>Z</given-names></string-name>. <article-title>Self-assessed dental health, oral health practices, and general health behaviors in Chinese urban adolescents</article-title>. <source>Acta Odontol Scand</source>. <year>2005</year>; <volume>63</volume>(<issue>6</issue>):<fpage>343</fpage>&#8211;<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><string-name><surname>Nowjack-Raymer</surname> <given-names>R</given-names></string-name>, <string-name><surname>Ainamo</surname> <given-names>J</given-names></string-name>, <string-name><surname>Suomi</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Kingman</surname> <given-names>A</given-names></string-name>, <string-name><surname>Driscoll</surname> <given-names>WS</given-names></string-name>, <string-name><surname>Brown</surname> <given-names>LJ</given-names></string-name>. <article-title>Improved periodontal status through self-assessment. A 2-year longitudinal study in teenagers</article-title>. <source>J Clin Periodontol</source>. <year>1995</year>; <volume>22</volume>(<issue>8</issue>):<fpage>603</fpage>&#8211;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><string-name><surname>Patel</surname> <given-names>RR</given-names></string-name>, <string-name><surname>Tootla</surname> <given-names>R</given-names></string-name>, <string-name><surname>Inglehart</surname> <given-names>MR</given-names></string-name>. <article-title>Does oral health affect self perceptions, parental ratings and video-based assessments of children&#39;s smiles?</article-title> <source>Community Dent Oral Epidemiol</source>. <year>2007</year>; <volume>35</volume>(<issue>1</issue>):<fpage>44</fpage>&#8211;<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><string-name><surname>Patel</surname> <given-names>RR</given-names></string-name>, <string-name><surname>Richards</surname> <given-names>PS</given-names></string-name>, <string-name><surname>Inglehart</surname> <given-names>MR</given-names></string-name>. <article-title>Periodontal health, quality of life, and smiling patterns--an exploration</article-title>. <source>J Periodontol</source>. <year>2008</year>; <volume>79</volume>(<issue>2</issue>):<fpage>224</fpage>&#8211;<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><string-name><surname>Adulyanon</surname> <given-names>S</given-names></string-name>, <string-name><surname>Vourapukjaru</surname> <given-names>J</given-names></string-name>, <string-name><surname>Sheiham</surname> <given-names>A</given-names></string-name>. <article-title>Oral impacts affecting daily performance in a low dental disease Thai population</article-title>. <source>Community Dent Oral Epidemiol</source>. <year>1996</year>; <volume>24</volume>(<issue>6</issue>):<fpage>385</fpage>&#8211;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><string-name><surname>King</surname> <given-names>T</given-names></string-name>. <article-title>Tooth brushing and utilization of dental services in Fiji (1998)</article-title>. <source>Pac Health Dialog</source>. <year>2003</year>; <volume>10</volume>(<issue>1</issue>):<fpage>23</fpage>&#8211;<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><string-name><surname>Manski</surname> <given-names>RJ</given-names></string-name>, <string-name><surname>Moeller</surname> <given-names>JF</given-names></string-name>, <string-name><surname>Maas</surname> <given-names>WR</given-names></string-name>. <article-title>Dental services. An analysis of utilization over 20 years</article-title>. <source>J Am Dent Assoc</source>. <year>2001</year>; <volume>132</volume>(<issue>5</issue>):<fpage>655</fpage>&#8211;<lpage>64</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><string-name><surname>Tanwir</surname> <given-names>F</given-names></string-name>, <string-name><surname>Altamash</surname> <given-names>M</given-names></string-name>, <string-name><surname>Gustafsson</surname> <given-names>A</given-names></string-name>. <article-title>Perception of oral health among adults in Karachi</article-title>. <source>Oral Health Prev Dent</source>. <year>2006</year>; <volume>4</volume>(<issue>2</issue>):<fpage>83</fpage>&#8211;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><string-name><surname>Goodman</surname> <given-names>HS</given-names></string-name>, <string-name><surname>Macek</surname> <given-names>MD</given-names></string-name>, <string-name><surname>Wagner</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Manz</surname> <given-names>MC</given-names></string-name>, <string-name><surname>Marrazzo</surname> <given-names>ID</given-names></string-name>. <article-title>Self-reported awareness of unrestored dental caries. Survey of the Oral Health Status of Maryland Schoolchildren, 2000--2001</article-title>. <source>Pediatr Dent</source>. <year>2004</year>; <volume>26</volume>(<issue>4</issue>):<fpage>369</fpage>&#8211;<lpage>75</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><string-name><surname>Tubaishat</surname> <given-names>RS</given-names></string-name>, <string-name><surname>Darby</surname> <given-names>ML</given-names></string-name>, <string-name><surname>Bauman</surname> <given-names>DB</given-names></string-name>, <string-name><surname>Box</surname> <given-names>CE</given-names></string-name>. <article-title>Use of miswak versus toothbrushes: oral health beliefs and behaviours among a sample of Jordanian adults</article-title>. <source>Int J Dent Hyg</source>. <year>2005</year>; <volume>3</volume>(<issue>3</issue>):<fpage>126</fpage>&#8211;<lpage>36</lpage></mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><string-name><surname>Agbelusi</surname> <given-names>GA</given-names></string-name>, <string-name><surname>Jeboda</surname> <given-names>SO</given-names></string-name>. <article-title>Oral health status of 12-year-old Nigerian children</article-title>. <source>West Afr J Med</source>. <year>2006</year>; <volume>25</volume>(<issue>3</issue>):<fpage>195</fpage>&#8211;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><string-name><surname>Reisine</surname> <given-names>S</given-names></string-name>. <article-title>A path analysis of the utilization of dental services</article-title>. <source>Community Dent Oral Epidemiol</source>. <year>1987</year>; <volume>15</volume>(<issue>3</issue>):<fpage>119</fpage>&#8211;<lpage>24</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><string-name><surname>Tubert-Jeannin</surname> <given-names>S</given-names></string-name>, <string-name><surname>Riordan</surname> <given-names>PJ</given-names></string-name>, <string-name><surname>Morel-Papernot</surname> <given-names>A</given-names></string-name>, <string-name><surname>Roland</surname> <given-names>M</given-names></string-name>. <article-title>Dental status and oral health quality of life in economically disadvantaged French adults</article-title>. <source>Spec Care Dentist</source>. <year>2004</year>; <volume>24</volume>(<issue>5</issue>):<fpage>264</fpage>&#8211;<lpage>9</lpage></mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><string-name><surname>K&#305;rt&#305;lo&#287;lu</surname> <given-names>T</given-names></string-name>, <string-name><surname>Yavuz</surname> <given-names>US</given-names></string-name>. <article-title>An assessment of oral self-care in the student population of a Turkish university</article-title>. <comment>Received 22 March 2005; received in revised form 16 March 2006; accepted 12 May 2006</comment></mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><string-name><surname>Al-Omari</surname> <given-names>QD</given-names></string-name>, <string-name><surname>Hamasha</surname> <given-names>AA</given-names></string-name>. <article-title>Gender-specific oral health attitudes and behavior among dental students in Jordan</article-title>. <source>J Contemp Dent Pract</source>. <year>2005</year>; <volume>6</volume>(<issue>1</issue>):<fpage>107</fpage>&#8211;<lpage>14</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><string-name><surname>Akaji</surname> <given-names>EA</given-names></string-name>, <string-name><surname>Oredugba</surname> <given-names>FA</given-names></string-name>, <string-name><surname>Jeboda</surname> <given-names>SO</given-names></string-name>. <article-title>Utilization of dental services among secondary school students in Lagos</article-title>, <source>Nigeria Nigerian Dental Journal 2007</source>; <volume>15</volume> (<issue>2</issue>): <fpage>87</fpage>&#8211;<lpage>91</lpage></mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><string-name><surname>Coleman</surname> <given-names>GC</given-names></string-name>, <string-name><surname>Barnes</surname> <given-names>GP</given-names></string-name>, <string-name><surname>Tollefsbol</surname> <given-names>RG</given-names></string-name>, <string-name><surname>Nelson</surname> <given-names>JF</given-names></string-name>. <article-title>Dental care utilization among dental students</article-title>. <source>Ann Dent</source>. <year>1991</year>; <volume>50</volume>(<issue>2</issue>):<fpage>12</fpage>&#8211;<lpage>7</lpage></mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><string-name><surname>Petersen</surname> <given-names>PE</given-names></string-name>. <article-title>Global policy for improvement of oral health in the 21st century--implications to oral health research of World Health Assembly 2007, World Health Organization</article-title>. <source>Community Dent Oral Epidemiol</source>. <year>2009</year>; <volume>37</volume>(<issue>1</issue>):<fpage>1</fpage>&#8211;<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><string-name><surname>Turtola</surname> <given-names>L</given-names></string-name>. <article-title>Systematic dental health care among Finnish university students</article-title>. <source>Proc Finn Dent Soc</source>. <year>1991</year>; <volume>87</volume>(<issue>4</issue>):<fpage>637</fpage>&#8211;<lpage>42</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

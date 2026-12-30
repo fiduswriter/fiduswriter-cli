@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">19882-73332-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Commentary on the paper &#x201C;Modelling determinants, impact and space-time risk of age-specific mortality in rural South Africa: integrating methods to enhance policy relevance&#x201D;</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Root</surname>
+<given-names initials="E.D.">Elisabeth Dowling</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001">Department of Geography and Institute of Behavioral Science, University of Colorado at Boulder, Colorado, USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Email: <email>roote@colorado.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-12-08"><day>08</day><month>12</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<counts>
+<fig-count count="0"/>
+<table-count count="0"/>
+<ref-count count="7"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec>
+<title></title>
+<p>Although the study of small-area variations in health has a long history, only recently have spatial statistical methods been utilized to examine spatial patterns of morbidity and mortality. As far back as the 1600&#x2019;s public health researchers recognized that people living in different areas had differing health outcomes (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>). But the availability of desktop mapping and increasingly powerful statistical software has led to a growing interest in statistical methods for the analysis of spatially referenced public health data. Spatial statistical methods offer a means for us to use locational information, such as latitude/longitude, municipality or postal code, to detect and quantify patterns in public health data and to investigate the degree of association between potential risk factors and disease. The identification and quantification of patterns of disease occurrence provide the first steps toward increased understanding and possible control of disease (<xref ref-type="bibr" rid="cit0003">3</xref>).</p>
+<p>But diseases also have a context, and it is important to determine not only that patterns exists, but also the underlying risk factors that contribute to those patterns. Observable differences in health outcomes between places may be due to differences in the kinds of people who live in these places (composition) or differences in the physical or social environment (contextual) (<xref ref-type="bibr" rid="cit0004">4</xref>-<xref ref-type="bibr" rid="cit0006">6</xref>). Spatial patterns can arise because people with similar individual-level risk factors tend to live near each other, resulting in larger spatially observable patterns of disease. However, if a disease is impacted by aspects of the environment, such as social and material deprivation, access to health services, or environmental contamination, spatial patterns may be due to the context within which people live. Spatial statistical methods, such as those employed by Dr Benn Sartorius in this paper, are one way by which public health researchers can tease out the differential effects of compositional and contextual factors on mortality.</p>
+<p>Spatial analysis necessitates the availability of geographically referenced data. The collection of geographic data is understandably not a priority for public health surveillance system in most developing countries. Most large-scale geographic analysis of disease in developing countries is done at a relatively course geographic resolution, using provinces, municipalities or districts as the level of analysis. Small-scale or local-level analysis is typically only conducted if geographic data is collected (e.g., via GPS units) as part of directed research project. Most Health and Demographic Surveillance Systems (HDSS), including Agincourt, now collect the location of all households within the study site and store this information in a geographic information system (GIS). This study takes full advantage of the Agincourt GIS to conduct a sophisticated spatial analysis of age-specific mortality. Not only does the study examine the spatial patterns of age-specific mortality, but Dr Sartorius also links individual-, household- and village-level risk factors to these mortality rates. Such information is invaluable for public health planning and program implementation.</p>
+<p>Kriging is geostatistical method for creating a smoothed surface out of point data and is often employed in public health to create &#x201C;risk surfaces&#x201D; or disease maps. Kriging typically requires very large datasets in order to create accurate estimates, which would be problematic for a small area such as Agincourt. This paper employs a more advanced statistical technique, Bayesian kriging which provides more accurate estimates for small datasets. The maps of all-cause mortality included in the paper point to clear geographic differences in relative risk across the study site. The Agincourt study site is not large (approximately 400 km) and health services are available so it is remarkable that even in a study area of this size obvious clusters of mortality can be seen. In addition, the spatial patterns are different for infants, children and adults. The highest areas of risk for infants occur in the northeast, a pattern not seen with adults.</p>
+<p>The series of all-cause mortality maps presented in the paper (Figure 4) have implications for public health intervention and program implementation. In countries with finite public health resources, highlighting areas of particularly high disease or mortality risk can reveal areas where resources can be utilized most effectively. Maps of specific health outcomes (such as the HIV maps Dr Sartorius mentions but is unable to publish due to possible stigmatizing effects) are invaluable for planning and implementing specific health interventions, such as HIV education or ART programs. In addition, examining maps over time can reveal the impact of interventions. For example, the disappearance of HIV/TB clusters in the years subsequent to the rollout of HIV/TB and antiretroviral programs may suggest that the program is having a positive effect.</p>
+<p>While observing the patterns of mortality is extremely important, this study takes the spatial exploration of mortality one step further by conducting a statistical analysis of the risk factors that contribute to age-specific mortality. In this, Dr Sartorius adds context to his study and attempts to tease apart the compositional and contextual factors that may be responsible for the spatial patterns of mortality that he observes. Most notably, he finds that poor household socioeconomic status and increased distance to the nearest health facility lead to higher mortality risk among adults.</p>
+<p>While the results may not look terribly different from any other multivariate regression analysis, the underlying models used to derive the estimates are quite unique. They are true spatial models, in that they not only incorporate geographic variables such as distance to health facility but also adjust for the statistical biases caused when data are spatially correlated. Every researcher learns in their introductory multivariate regression course that all observations must be independent and identically distributed (<italic>iid</italic>) in order for estimates to be accurate. Spatially referenced health data almost always violate this assumption because people in nearby locations are often exposed to the same risk factors and exhibit similar disease outcomes. This is often termed &#x201C;spatial autocorrelation&#x201D; and can cause bias in the standard error estimates of general linear models (<xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>In this paper, Dr Sartorius employs a class of geostatistical models which utilize a spatial random effect and a covariance structure that incorporates the distance between villages in Agincourt (again, derived from the GIS). In this way, we can have more confidence in the estimates he provides in his results because he has controlled for the spatial correlation between mortality events in the dataset. Often, an estimate of the spatial random effect is also included in the results, which is not done in this paper, so that we can begin to understand how much variation in mortality exists between different villages and if these differences are statistically significant. The only drawback of the spatial methods this paper uses is that they are complex, and sometimes difficult to understand, so a strong grasp of Bayesian statistics is needed to execute and interpret model results. In addition, geographic data must be available, so that the distance between individuals or villages can be incorporated into the model.</p>
+<p>This paper finds that all-cause mortality has a clear spatial pattern in Agincourt, which differs by age group. In addition it confirms that a complex set of interactions between village-, household-, and individual-level risk factors drive these spatial patterns. It is not only one of the most comprehensive statistical analyses of mortality in Agincourt over time but, perhaps more importantly, it demonstrates the usefulness of spatial statistical analysis in the field of public health. Results should be used to spatially target age-specific intervention programs and provide health services.</p>
+</sec>
+</body><back>
+<ref-list id="references"><title>Reference</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Macintyre</surname> <given-names>S</given-names></string-name>, <string-name><surname>Ellaway</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Neighborhoods and Health: An Overview. Neighborhoods and Health</article-title>. <publisher-loc>New York, NY</publisher-loc>: <publisher-name>Oxford Press</publisher-name>, <year>2003</year><chapter-title>:</chapter-title><fpage>20</fpage>&#x2013;<lpage>44</lpage><publisher-name>.</publisher-name></mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Wear</surname> <given-names>A.</given-names></string-name></person-group> <article-title>Making sense of health and the environment in early modern England</article-title>. <publisher-loc>Cambridge; New York</publisher-loc>: <publisher-name>Cambridge University Press</publisher-name>; <year>1992</year>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Waller</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Gotway</surname> <given-names>CA</given-names></string-name></person-group>. <article-title>Applied spatial statistics for public health data</article-title>. <publisher-loc>Hoboken, N.J</publisher-loc>.: <publisher-name>John Wiley &#x0026;  Sons</publisher-name>; <year>2004</year>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Diez Roux</surname> <given-names>AV</given-names></string-name></person-group>. <article-title>Investigating neighborhood and area effects on health</article-title>. <source>American Journal of Public Health</source> <year>2001</year>;<volume>91</volume>(<issue>11</issue>):<fpage>1783</fpage>&#x2013;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Diez Roux</surname> <given-names>AV</given-names></string-name></person-group>. <article-title>Estimating neighborhood health effects: the challenges of causal inference in a complex world</article-title>. <source>Social Science &#x0026;  Medicine</source> <year>2004</year>;<volume>58</volume>(<issue>10</issue>):<fpage>1953</fpage>&#x2013;<lpage>60</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Oakes</surname> <given-names>JM</given-names></string-name></person-group>. <article-title>The (mis)estimation of neighborhood effects: causal inference for a practicable social epidemiology</article-title>. <source>Social Science &#x0026;  Medicine</source> <year>2004</year>;<volume>58</volume>(<issue>10</issue>):<fpage>1929</fpage>&#x2013;<lpage>52</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Anselin</surname> <given-names>L</given-names></string-name>, <string-name><surname>Florax</surname> <given-names>RJGM</given-names></string-name>, <string-name><surname>Rey</surname> <given-names>SJ</given-names></string-name></person-group>. <article-title>Advances in spatial econometrics: methodology, tools and applications</article-title>. <publisher-loc>Berlin</publisher-loc>: <publisher-name>Springer-Verlag</publisher-name>; <year>2004</year>.</mixed-citation></ref></ref-list>
+</back></article>

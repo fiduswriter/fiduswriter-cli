@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">10494-34636-4-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Lack of Efficacy of Ergocalciferol Repletion</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Kebede</surname>
+<given-names initials="A.">Amal</given-names>
+</name>
+<degrees>DO</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ephrussi</surname>
+<given-names initials="C.">Corey</given-names>
+</name>
+<degrees>DO</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Lamanna</surname>
+<given-names initials="M.">Meredith</given-names>
+</name>
+<degrees>BS</degrees>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Scheirer</surname>
+<given-names initials="J.">Jorge</given-names>
+</name>
+<degrees>MD, FACP</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Alweis</surname>
+<given-names initials="R.">Richard</given-names>
+</name>
+<degrees>MD, FACP</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0003"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Wasser</surname>
+<given-names initials="T.">Thomas</given-names>
+</name>
+<degrees>PhD, MEd</degrees>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<aff id="aff0001"><label>1</label>The Reading Hospital and Medical Center, Department of Medicine</aff>
+<aff id="aff0002"><label>2</label>Philadelphia College of Osteopathic Medicine</aff>
+<aff id="aff0003"><label>3</label>Jefferson Medical College</aff>
+<aff id="aff0004"><label>4</label>Consult-Stat: Complete Statistical Services</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Richard Alweis, MD, FACP 6<sup>th</sup> &#x0026; Spruce Streets West Reading, PA 19611 <email>AlweisR@readinghospital.org</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Introduction:</bold> Vitamin D has become an area of intensive scrutiny, both in medical and lay literature. However, there are limited data to suggest proper repletion regimens for those patients who have hypovitaminosis D. Consequently, various methods are used in clinical practice. The aim of this study was to assess the efficacy of various treatment strategies for hypovitaminosis D in an ambulatory internal medicine practice. <bold>Methods:</bold> A retrospective chart review between October 2005 and June 2010 of a suburban internal medicine practice was performed via query of the electronic medical record (Centricity, General Electric Healthcare, United Kingdom). Patients with a 25-hydroxyvitamin D concentration less than 32mg/dl were identified and treated. Treatment success was defined as 25-hydroxyvitamin D concentrations greater than 32 mg/dl. Statistical analysis to assess changes in vitamin D level controlling for season, comorbidities, and demographics were used. <bold>Results:</bold> A total of 607 treatment episodes were identified, with 395 excluded due lack of follow up vitamin D level within 16 weeks, no treatment documented, topical treatment, doxercalciferol treatment, or noncompliance. Of the remaining patients, there were 212 treatment instances on 178 patients. Ergocalciferol 50,000 International Units (IU) was used most frequently (71.4% of the time.) A higher initial vitamin D level was positively associated with treatment success (Adjusted OR=1.11, p=0.002). Increased doses of ergocalciferol increased the likelihood of treatment success (p=0.0011). Seasonal variation was related to post treatment 25-hydroxyvitamin D concentration as was body mass index (BMI) (p= 0.003 and p=0.044). <bold>Conclusion:</bold> Pre-treatment levels of 25-hydroxyvitamin D, BMI, season, and vitamin D dose are predictors of successful hypovitaminosis D treatment. Our data suggest that patients with initial 25-hydroxyvitamin D concentrations of &#x003C;20 should be treated with a higher total dose of ergocalciferol than 50,000 IU for eight weeks. Further studies, including prospective, randomized trials, are needed to determine an optimal treatment protocol to account for the numerous variables.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title><kwd>hypovitaminosis D</kwd><kwd>vitamin D</kwd><kwd>deficiency</kwd><kwd>ergocalciferol</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="3"/>
+<ref-count count="9"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>The lifetime incidence of hypovitaminosis D in the United States is estimated to be 60% (1). Vitamin D deficiency has been shown to be detrimental in bone health, calcium regulation, and may lead to proximal muscle weakness increasing the risk of falls in the elderly (2). Recent literature has also shown a wide variety of autocrine and paracrine effects of Vitamin D, as well as links to increased prevalence of autoimmune diseases and potentially to cancer risk (<xref ref-type="bibr" rid="cit0003">3</xref>-<xref ref-type="bibr" rid="cit0005">5</xref>). Subsequent to literature reviews by Holick, many practitioners use ergocalciferol 50,000 international units (IU) weekly for eight weeks to treat hypovitaminosis D. If 25-hydroxyvitamin D concentration was still less than 30 mg/dL, another round of eight weeks of treatment was recommended (1). Recently, the Institute of Medicine (IOM) determined that the average North American requires 600 IU of vitamin D for most adults and 800 IU for patients age 70 and older (<xref ref-type="bibr" rid="cit0006">6</xref>). In addition, a recent guideline published by the Endocrine Society has provided guidance for evaluation and treatment of vitamin D deficiency (<xref ref-type="bibr" rid="cit0007">7</xref>). This has not received universal acceptance, and there continues to be confusion about the proper treatment regimen, as these most recent guidelines continue to suffer from a lack of support from randomized clinical trials. The aim of this study was to assess the efficacy of various treatment strategies for hypovitaminosis D in an ambulatory internal medicine practice.</p>
+</sec>
+<sec id="s0002">
+<title>Materials and Methods</title>
+<p>The setting for this retrospective chart review was a suburban internal medicine ambulatory faculty practice in West Reading, PA (latitude 40&#x00B0; 20&#x2019; 8&#x201D; N). Through query of the practice&#x2019;s Centricity electronic medical record database (General Electric Healthcare, United Kingdom), all patients with 25-hydroxyvitamin D concentrations of &#x003C; 32 ng/mL between October 2005 and June 2010 were identified. We defined success of vitamin D treatment as a post 25-hydroxyvitamin D concentration of &#x2265;32 ng/mL, which is designated as the lower limit of normal by our laboratory. Compliance with therapeutic delivery was not possible to assess in this retrospective study.</p>
+<p>Patients were tested to determine a baseline 25-hydroxyvitamin D concentration with a plan to measure a follow-up 25-hydroxyvitamin D concentration within sixteen weeks of start of a repletion protocol. Sixteen weeks was selected because most studies that used retrospective reviews used eight to twelve week follow ups and we felt that sixteen weeks was a reasonable time to allow patients to get post-treatment blood work to maximize sample size but without allowing time for 25-hydroxyvitamin D concentration to deplete again.</p>
+<sec id="s0002a">
+<title>Statistical analysis</title>
+<p>Demographic variables were reported to describe the sample. Continuous variables of age, body mass index (BMI), creatinine clearance, and initial Vitamin D level are reported as mean &#00177; standard deviation; all other variables were discrete and are reported as count and percent of total.</p>
+<p>A gamma statistic, used for ordinal data, compared initial Vitamin D level as measured &#x2264;15, 16-20, 21-25, 26-31 against a final determination of therapeutic level after therapy for both individual first treatment patients, as well as all treatment episodes.</p>
+<p>A linear mixed model, using both pre- and post-treatment levels of vitamin D was used to assess the change in vitamin D levels, controlling for season and conditions known to impact vitamin D (e.g., obesity, chronic corticosteroid usage, chronic anticonvulsant therapy, malabsorption syndromes, etc.). The results were reported in terms of the model overall significance, as well as univariate results. A logistic regression model was used to assess the impact of potential association of co-morbidities and demographics with success of vitamin D treatment, and to calculate adjusted odds ratios for treatment and associated variables. Standard outcome from a logistic regression includes the Wald statistic for each variable in the model, and the p-value related to each Wald value for all variables in the model, both for the patients first treatment (n=178) and the total treatment episodes (n=212).</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>A total of 607 treatment episodes were identified with hypovitaminosis D, of which 73% were female. Of these episodes, 395 were excluded secondary to: lack of follow-up vitamin D level within 16 weeks, no treatment documented, topical treatment, doxercalciferol treatment, or documented non-compliance (<xref ref-type="fig" rid="f0001">Figure 1</xref>). The study population (<xref ref-type="table" rid="t0001">Table 1</xref>) included 178 patients with a mean age of 61.6 years (&#00177;14.1), and 137 (77%) female, who received 212 episodes of vitamin D repletion Mean initial 25-hydroxyvitamin D concentration was 20.50 ng/mL (&#00177; 6.24ng/mL) and mean follow-up level was 35.19 ng/mL (&#00177; 11.92ng/mL). Initial vitamin D level was positively associated with treatment success (Adjusted OR=1.11, p=0.002). In treatment courses using the 8-week ergocalciferol regimen, initial 25-hydroxyvitamin D concentrations of &#x2264;15, 16-20, 21-25, 26-31 ng/mL were associated with significantly different treatment success rates of 60.1%, 53.5%, 63.0%, and 82.9%, respectively (gamma=0.237 p=0.032). Data for the individual first therapy (n=178) and the total treatment episodes breakdown by these groupings can be found in <xref ref-type="table" rid="t0003">Table 3</xref>. The 8-week regimen of 50,000 IU weekly had an overall success rate of 59.3%. Treatment options that provided &#x003E; 600,000 IU of ergocalciferol were successful in repleting vitamin D deficiency in 76.5% of cases (p=0.0011). This shows that higher total doses of supplementation were associated with higher likelihood of achieving normal levels. Seasonal variations were significantly related to post-treatment 25-hydroxyvitamin D concentrations (p=0.003). Logistic regression found that BMI was inversely related to Vitamin D repletion success for the patients first episode of therapy, based on 178 treatment episodes (p=0.042) but for analysis on all treatment episodes (n=212), there were no significant predictors of Vitamin D repletion success and BMI failed to achieve significance (p=0.164). Wald statistics are presented with p-values in <xref ref-type="table" rid="t0002">Table 2</xref>. The mean BMI of the individual patient population was 31.2 (&#00177;8.3) kilogram/meter<sup>2</sup>.</p>
+<fig id="f0001"><label>Figure 1</label><caption><title>Patient Population</title></caption>
+<graphic xlink:href="10494-34636-4-RV_F0001.jpg"/>
+</fig>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label><caption><title>Demographic characteristics of the sample (n=178) single treatment patients.</title></caption>
+<table>
+<thead><tr><th align="center">Continuous Variables</th>
+<th align="center">Mean</th>
+<th align="center">SD</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left">Age</td>
+<td align="char" char=".">61.6</td>
+<td align="char" char=".">14.1</td>
+</tr>
+<tr><td align="left">BMI</td>
+<td align="char" char=".">31.2</td>
+<td align="char" char=".">8.3</td>
+</tr>
+<tr><td align="left">Baseline Vitamin D level</td>
+<td align="char" char=".">19.9</td>
+<td align="char" char=".">5.9</td>
+</tr>
+<tr><td align="left">Creatinine Clearance</td>
+<td align="char" char=".">85.9</td>
+<td align="char" char=".">21.2</td>
+</tr>
+<tr><td align="left">Gender</td>
+<td align="char" char=".">F: 137 (77%)</td>
+<td align="char" char=".">M: 41 (23%)</td>
+</tr>
+<tr><td align="left"><bold>Discrete Variables</bold></td>
+<td align="char" char="."><bold>Yes (%)</bold></td>
+<td align="char" char="."><bold>No (%)</bold></td>
+</tr>
+<tr><td align="left">African American</td>
+<td align="char" char=".">2 (1.1)</td>
+<td align="char" char=".">176 (98.9)</td>
+</tr>
+<tr><td align="left">Nephrotic Syndrome</td>
+<td align="char" char=".">0 (0)</td>
+<td align="char" char=".">178 (100)</td>
+</tr>
+<tr><td align="left">Chronic Liver Disease</td>
+<td align="char" char=".">2 (1.1)</td>
+<td align="char" char=".">176 (98.9)</td>
+</tr>
+<tr><td align="left">Hyperparathyroidism</td>
+<td align="char" char=".">5 (2.8)</td>
+<td align="char" char=".">173 (97.2)</td>
+</tr>
+<tr><td align="left">Bariatric Surgery</td>
+<td align="char" char=".">2 (1.1)</td>
+<td align="char" char=".">176 (98.9)</td>
+</tr>
+<tr><td align="left">Malabsorption Syndromes</td>
+<td align="char" char=".">12 (6.7)</td>
+<td align="char" char=".">166 (93.3)</td>
+</tr>
+<tr><td align="left">Chronic Anticonvulsants</td>
+<td align="char" char=".">12 (6.7)</td>
+<td align="char" char=".">166 (93.3)</td>
+</tr>
+<tr><td align="left">Chronic Corticosteroids</td>
+<td align="char" char=".">18 (10.1)</td>
+<td align="char" char=".">160 (89.9)</td>
+</tr>
+<tr><td align="left">HAART</td>
+<td align="char" char=".">0 (0)</td>
+<td align="char" char=".">178 (100)</td>
+</tr>
+<tr><td align="left">Anti-rejection Medications</td>
+<td align="char" char=".">19 (10.7)</td>
+<td align="char" char=".">159 (89.3)</td>
+</tr>
+<tr><td align="left">Medications that reduce cholesterol absorption</td>
+<td align="char" char=".">3 (1.7)</td>
+<td align="char" char=".">175 (98.3)</td>
+</tr>
+<tr><td align="left">MVI with D and D</td>
+<td align="char" char=".">36 (20.2)</td>
+<td align="char" char=".">142 (79.8)</td>
+</tr></tbody></table>
+</table-wrap>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Results of the Logistic Regression for both first time treatment per patient (n=178) and total treatment episodes (n=212) against Vitamin D repletion success.</title></caption>
+<table>
+<thead><tr><th align="left"></th>
+<th colspan="2" align="center">First time treatment (n=178)</th>
+<th colspan="2" align="center">Total treatment episodes (n=212)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="left">Variable</td>
+<td align="center">Wald</td>
+<td align="center">p-value</td>
+<td align="center">Wald</td>
+<td align="center">p-value</td>
+</tr>
+<tr><td align="left">Age</td>
+<td align="char" char=".">0.115</td>
+<td align="char" char=".">0.734</td>
+<td align="char" char=".">0.641</td>
+<td align="char" char=".">0.423</td>
+</tr>
+<tr><td align="left">Gender</td>
+<td align="char" char=".">0.359</td>
+<td align="char" char=".">0.549</td>
+<td align="char" char=".">0.168</td>
+<td align="char" char=".">0.682</td>
+</tr>
+<tr><td align="left">BMI</td>
+<td align="char" char=".">4.126</td>
+<td align="char" char=".">0.042</td>
+<td align="char" char=".">1.938</td>
+<td align="char" char=".">0.164</td>
+</tr>
+<tr><td align="left">Creatinine Clearance</td>
+<td align="char" char=".">1.063</td>
+<td align="char" char=".">0.302</td>
+<td align="char" char=".">2.445</td>
+<td align="char" char=".">0.118</td>
+</tr>
+<tr><td align="left">Chronic Liver Disease</td>
+<td align="char" char=".">0.000</td>
+<td align="char" char=".">0.999</td>
+<td align="char" char=".">0.001</td>
+<td align="char" char=".">0.980</td>
+</tr>
+<tr><td align="left">Hyperparathyroidism</td>
+<td align="char" char=".">0.375</td>
+<td align="char" char=".">0.540</td>
+<td align="char" char=".">0.036</td>
+<td align="char" char=".">0.850</td>
+</tr>
+<tr><td align="left">Bariatric Surgery</td>
+<td align="char" char=".">0.617</td>
+<td align="char" char=".">0.432</td>
+<td align="char" char=".">0.645</td>
+<td align="char" char=".">0.422</td>
+</tr>
+<tr><td align="left">Malabsorption Syndromes</td>
+<td align="char" char=".">0.012</td>
+<td align="char" char=".">0.914</td>
+<td align="char" char=".">0.019</td>
+<td align="char" char=".">0.891</td>
+</tr>
+<tr><td align="left">Chronic Anticonvulsants</td>
+<td align="char" char=".">0.038</td>
+<td align="char" char=".">0.845</td>
+<td align="char" char=".">0.045</td>
+<td align="char" char=".">0.832</td>
+</tr>
+<tr><td align="left">Chronic Corticosteroids</td>
+<td align="char" char=".">0.081</td>
+<td align="char" char=".">0.775</td>
+<td align="char" char=".">0.067</td>
+<td align="char" char=".">0.796</td>
+</tr>
+<tr><td align="left">Anti-rejection Medications</td>
+<td align="char" char=".">0.676</td>
+<td align="char" char=".">0.411</td>
+<td align="char" char=".">0.319</td>
+<td align="char" char=".">0.572</td>
+</tr>
+<tr><td align="left">Medications that reduce cholesterol absorption</td>
+<td align="char" char=".">0.001</td>
+<td align="char" char=".">0.975</td>
+<td align="char" char=".">0.000</td>
+<td align="char" char=".">0.989</td>
+</tr>
+<tr><td align="left">MVI with D and D</td>
+<td align="char" char=".">1.227</td>
+<td align="char" char=".">0.268</td>
+<td align="char" char=".">1.998</td>
+<td align="char" char=".">0.158</td>
+</tr></tbody></table>
+</table-wrap>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label><caption><title>Treatment success in patients treated with ergocalciferol 50,000 IU weekly for eight weeks based on initial 25-hydroxyvitamin D concentration.</title></caption>
+<table>
+<thead><tr><th align="center"></th>
+<th colspan="2" align="center">Initial Therapy (n=178)</th>
+<th colspan="2" align="center">Treatment Episode (n=212)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center">Initial 25-hydroxyvitamin D concentration</td>
+<td align="center">Number (%) of patients that had successful repletion</td>
+<td align="center">Number of patients in category</td>
+<td align="center">Number (%) of patients that had successful repletion</td>
+<td align="center">Number of patients in category</td>
+</tr>
+<tr><td align="left">&#x2264; 15</td>
+<td align="char" char=".">28 (60.1)</td>
+<td align="char" char=".">46</td>
+<td align="char" char=".">31 (58.5)</td>
+<td align="char" char=".">53</td>
+</tr>
+<tr><td align="left">16-20</td>
+<td align="char" char=".">23 (53.5)</td>
+<td align="char" char=".">43</td>
+<td align="char" char=".">28 (53.8)</td>
+<td align="char" char=".">52</td>
+</tr>
+<tr><td align="left">21-25</td>
+<td align="char" char=".">34 (63.0)</td>
+<td align="char" char=".">54</td>
+<td align="char" char=".">40 (64.5)</td>
+<td align="char" char=".">62</td>
+</tr>
+<tr><td align="left">26-31</td>
+<td align="char" char=".">29 (82.9)</td>
+<td align="char" char=".">35</td>
+<td align="char" char=".">35 (77.7)</td>
+<td align="char" char=".">45</td>
+</tr>
+<tr><td align="left">Total</td>
+<td align="char" char=".">114 (64.0)</td>
+<td align="char" char=".">178</td>
+<td align="char" char=".">134 (63.2)</td>
+<td align="char" char=".">212</td>
+</tr>
+<tr><td align="left">Significance</td>
+<td colspan="2">Gamma=0.237, p=0.032</td>
+<td colspan="2">Gamma=0.229, p=0.024</td>
+</tr></tbody></table>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Treatment duration and dose for hypovitaminosis D is still not standardized. Our study shows that on average, patients treated with ergocalciferol 50,000 IU for eight weeks achieved treatment success in less than 60% of patients. Success rates varied depending on initial 25-hydroxyvitamin D concentration. Patients with lower initial levels were far less likely to achieve treatment success. Similarly, patients treated with higher total dose of ergocalciferol and lower BMI were more likely to achieve treatment success. This echoes the findings of a recent large VA study that once again showed that baseline body mass index, ethnicity, and total dosage were significant factors in predicting vitamin D insufficiency and effectiveness of repletion with standard dosing regimens recommended by the Institute of Medicine (<xref ref-type="bibr" rid="cit0008">8</xref>). The authors concluded on the basis of their study that the IOM report underrepresented the true prevalence of vitamin D insufficiency in the United States, as well as failed to take into account the role of ethnicity, BMI, and other individual factors that make a &#x201C;one size fits all&#x201D; approach, as previously posited by Holick, and codified by the IOM, as inappropriate (<xref ref-type="bibr" rid="cit0008">8</xref>). The study, however, did not assess baseline 25-hydroxyvitamin D concentrations as a predictor for treatment success. Interestingly, our study did confirm that there was a season affected post-treatment 25-hydroxyvitamin D concentration. Winter was associated with higher post-treatment levels as opposed to autumn, perhaps due to unmonitored factors such as higher proportion of patients that might vacation or live in more seasonal areas in the winter time that are also included in the study population than anticipated. Overall, the general practitioner is left with a number of risk factors that imply that a customized approach is appropriate, and one might imagine a protocol based on initial level and BMI, similar to starting insulin on a diabetic or levothyroxine in a patient with hypothyroidism, but no prospective studies that indicate how this should effectively be done. At the cost in our local healthcare system of &#x0024;250 per serum 25-hydroxyvitamin D concentration, there is a significant cost to using a treatment which is has low likelihood of success, generating another round of treatment and a follow-up test.</p>
+<p>Recently the Endocrine Society published a clinical practice guideline regarding evaluation, treatment and prevention of vitamin D deficiency (<xref ref-type="bibr" rid="cit0007">7</xref>). At the time our study was conducted, there was no such guideline and thus the study was designed to evaluate the efficacy of the proposed standard treatment regimen by clinical experts. Given the fact that our study is retrospective, there are some inherent biases. Those practitioners who are checking vitamin D levels are more likely to be aggressive in treating vitamin D insufficiency or deficiency. Most of the patients were treated with ergocalciferol 50,000 IU for eight weeks. This made further subgroup analysis difficult because of insufficient number of patients in the other treatment groups to be statistically significant. Also, a large portion of the initial patient population was excluded for various reasons as listed in the methods section. This is in part related to the timeline of the study. At the onset of the Centricity EMR in the practice in 2005, there was not as much emphasis on obtaining vitamin D status as there is in today&#x2019;s practice environment. Also, we excluded patients if they did not have a repeat 25-hydroxyvitamin D concentration within 16 weeks; however there is no guideline regarding the interval required to recheck 25-hydroxyvitamin D concentrations post repletion. Additionally, there is a regional bias based on the fact that this was a single center study. Given the timeline of the study, markers of bone turnover, for example, N-telopeptide testing, that are commercially available at this time, and could have shown a short-term change in bone health factors related to vitamin D repletion, were not, in fact, available to the authors at their institution, and so were not evaluated. Finally, it was not the practitioner&#x2019;s standard practice to check calcium levels or screen for hypercalciuria when repleting with 8-12 weeks of ergocalciferol. The practitioners felt that the risk of toxicity was extremely low for this time period of replacement therapy, as supported by a recent systematic review which concluded that the risk of hypercalcemia, hypercalciuria, or frank nephrolithiasis from repletion with doses up to 10,000 IU per day was not significantly greater than placebo groups.(<xref ref-type="bibr" rid="cit0009">9</xref>)</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>Pre-treatment levels of 25-hydroxyvitamin D, BMI, season, and vitamin D dose are predictors of successful hypovitaminosis D treatment but are often ignored in deciding on a repletion regimen due to the &#x201C;one size fits all&#x201D; approach previously recommend. Our data challenges this mantra and suggests that patients with initial 25-hydroxyvitamin D concentrations of &#x003C;20 ng/mL, obesity, or evaluation during the winter should be treated with a higher total dose of ergocalciferol than currently recommended. A prospective, randomized trial is needed to determine the optimal treatment protocol accounting for these variables.</p>
+</sec>
+</body><back>
+<ack><title>Acknowledgements</title>
+<p>David George, MD MBA FACP</p></ack>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Holick</surname> <given-names>MF.</given-names></string-name></person-group> <article-title>Vitamin D deficiency</article-title>. <source><italic>N. Engl. J. Med.</italic></source> <year>2007</year>;<volume>357</volume>(<issue>3</issue>):<fpage>266</fpage>&#x2013;<lpage>281</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bischoff-Ferrari</surname> <given-names>HA</given-names></string-name>, <string-name><surname>Dawson-Hughes</surname> <given-names>B</given-names></string-name>, <string-name><surname>Staehelin</surname> <given-names>HB</given-names></string-name></person-group>, <etal>et al.</etal> <article-title>Fall prevention with supplemental and active forms of vitamin D: a meta-analysis of randomised controlled trials</article-title>. <source><italic>BMJ</italic>.</source> <year>2009</year>;<volume>339</volume>:<fpage>b3692</fpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Atkins</surname> <given-names>GJ</given-names></string-name>, <string-name><surname>Anderson</surname> <given-names>PH</given-names></string-name>, <string-name><surname>Findlay</surname> <given-names>DM</given-names></string-name></person-group>, <etal>et al.</etal> <article-title>Metabolism of vitamin D3 in human osteoblasts: evidence for autocrine and paracrine activities of 1 alpha, 25-dihydroxyvitamin D3</article-title>. <source><italic>Bone</italic></source> <year>2007</year>; <volume>40</volume>:<fpage>1517</fpage>&#x2013;<lpage>28</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mark</surname> <given-names>BL</given-names></string-name>, <string-name><surname>Carson</surname> <given-names>JA.</given-names></string-name></person-group> <article-title>Vitamin D and autoimmune disease--implications for practice from the multiple sclerosis literature</article-title>. <source><italic>J Am Diet Assoc</italic></source> <year>2006</year>; <volume>106</volume>:<fpage>418</fpage>&#x2013;<lpage>24</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lappe</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Travers-Gustafson</surname> <given-names>D</given-names></string-name>, <string-name><surname>Davies</surname> <given-names>KM</given-names></string-name></person-group>, <etal>et al</etal>. <article-title>Vitamin D and calcium supplementation reduces cancer risk: results of a randomized trial</article-title>. <source><italic>Am J Clin Nutr</italic></source> <year>2007</year>; <volume>85</volume>:<fpage>1586</fpage>&#x2013;<lpage>91</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ross</surname> <given-names>AC</given-names></string-name>, <string-name><surname>Manson</surname> <given-names>JE</given-names></string-name>, <string-name><surname>Abrams</surname> <given-names>SA</given-names></string-name></person-group>, <etal>et al.</etal> <year>2011</year> <article-title>The report on dietary reference intakes for calcium and vitamin D from the Institute of Medicine: what clinicians need to know</article-title>. <source><italic>J. Clin. Endocrinol. Metab</italic>.</source> <year>2011</year>;<volume>96</volume>(<issue>1</issue>):<fpage>53</fpage>&#x2013;<lpage>58</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Holick</surname> <given-names>MF</given-names></string-name>, <string-name><surname>Binkley</surname> <given-names>NC</given-names></string-name>, <string-name><surname>Bischoff-Ferrari</surname> <given-names>HA</given-names></string-name></person-group>, <etal>et al.</etal> <article-title>Evaluation, treatment, and prevention of vitamin D deficiency: an Endocrine Society clinical practice guideline</article-title>. <source>J. <italic>Clin. Endocrinol. Metab</italic>.</source> <year>2011</year>;<volume>96</volume>(<issue>7</issue>):<fpage>1911</fpage>&#x2013;<lpage>1930</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Peiris</surname> <given-names>AN</given-names></string-name>, <string-name><surname>Bailey</surname> <given-names>BA</given-names></string-name>, <string-name><surname>Guha</surname> <given-names>BN</given-names></string-name></person-group>, <etal>et al</etal>. <article-title>Can a model predictive of vitamin D status be developed from common laboratory tests and demographic parameters?</article-title> <source><italic>Southern Medical Journal</italic></source> <year>2011</year>: <volume>104</volume>(<issue>9</issue>):<fpage>636</fpage>&#x2013;<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Cranney</surname> <given-names>A</given-names></string-name>, <string-name><surname>Weiler</surname> <given-names>HA</given-names></string-name>, <string-name><surname>O&apos;Donnell</surname> <given-names>S</given-names></string-name>, and <string-name><surname>Puil</surname> <given-names>L.</given-names></string-name></person-group> <article-title>Summary of evidence-based review on vitamin D efficacy in relation to bone health</article-title>. <source><italic>Am J Clin Nutr</italic></source> <year>2008</year>;<volume>88</volume>(<issue>suppl</issue>): <fpage>513S</fpage>&#x2013;<lpage>9S</lpage>.</mixed-citation></ref>
+</ref-list>
+</back></article>

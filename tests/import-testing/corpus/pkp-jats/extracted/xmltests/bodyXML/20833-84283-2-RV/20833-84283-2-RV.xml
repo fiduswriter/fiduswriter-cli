@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">20833-84283-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Do Ames Dwarf and Calorie-Restricted Mice Share Common Effects on Age-Related Pathology?</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Ikeno</surname>
+<given-names initials="Y.">Yuji</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Hubbard</surname>
+<given-names initials="G.B.">Gene B.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Lee</surname>
+<given-names initials="S.">Shuko</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Dube</surname>
+<given-names initials="S.">Sara</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Flores</surname>
+<given-names initials="L.C.">Lisa C.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Roman</surname>
+<given-names initials="M.">Madeline</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Bartke</surname>
+<given-names initials="A.">Andrzej</given-names>
+</name>
+<xref ref-type="aff" rid="aff0004"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>The Barshop Institute for Longevity and Aging Studies,</aff>
+<aff id="aff0002"><sup>2</sup>Department of Pathology, The University of Texas Health Science Center at San Antonio, San Antonio, TX 78245, USA</aff>
+<aff id="aff0003"><sup>3</sup>Research Service, Audie L. Murphy VA Hospital (STVHCS), San Antonio, TX 78229, USA</aff>
+<aff id="aff0004"><sup>4</sup>Department of Internal Medicine, Southern Illinois University School of Medicine, Springfield, IL 62974, USA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Corresponding Author: Yuji Ikeno, M.D., Ph.D. The Barshop Institute for Longevity and Aging Studies The University of Texas Health Science Center at San Antonio 15355 Lambda Drive San Antonio, TX 78245-3207 USA Phone: (210) 562-6137 Fax: (210) 562-6110 Email: <email>Ikeno@uthscsa.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Since 1996, aging studies using several strains of long-lived mutant mice have been conducted. Among these studies, Ames dwarf mice have been extensively examined to seek clues regarding the role of the growth hormone/insulin-like growth factor-1 axis in the aging process. Interestingly, these projects demonstrate that Ames dwarf mice have physiological characteristics that are similar to those seen with calorie restriction, which has been the most effective experimental manipulation capable of extending lifespan in various species. However, this introduces the question of whether Ames dwarf and calorie-restricted (CR) mice have an extended lifespan through common or independent pathways? To answer this question, we compared the disease profiles of Ames dwarf mice to their normal siblings fed either <italic>ad libitum</italic> (AL) or a CR diet. Our findings show that the changes in age-related diseases between AL-fed Ames dwarf mice and CR wild-type siblings were similar but not identical. Moreover, the effects of CR on age-related pathology showed similarities and differences between Ames dwarf mice and their normal siblings, indicating that calorie restriction and Ames dwarf mice exhibit their anti-aging effects through both independent and common mechanisms.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd>Age-related pathology</kwd>
+<kwd>Ames Dwarf Mice</kwd>
+<kwd>Calorie Restriction</kwd>
+<kwd>Neoplastic Disease</kwd>
+<kwd>Aging</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="2"/>
+<ref-count count="10"/>
+<page-count count="9"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<p>Ames dwarf (<italic>Prop1 df</italic>) mice have drawn much attention in aging research because of their marked life extension (<xref ref-type="bibr" rid="cit0001">1</xref>, <xref ref-type="bibr" rid="cit0002">2</xref>). Although studies demonstrate that some of the physiological characteristics of Ames dwarf mice are similar to those of calorie-restricted (CR) mice (<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0003">3</xref>), it is still unclear whether these mice share common underlying mechanisms for their anti-aging traits. We previously reported that Ames dwarf mice have a delayed occurrence of fatal neoplastic disease compared to their wild-type siblings (<xref ref-type="bibr" rid="cit0004">4</xref>). To further investigate whether Ames dwarf and CR mice have extended lifespans by similar or independent mechanisms we compared the disease profiles of Ames dwarf mice and their normal siblings fed either <italic>ad libitum</italic> (AL) or a CR diet. Here we report our findings that the changes in age-related diseases between AL-fed Ames dwarf mice and CR normal siblings were similar but not identical. Moreover, the effects of CR on age-related pathology showed similarities and differences in Ames dwarf mice and their normal siblings, indicating that both independent and common mechanisms were involved in their anti-aging effects.</p>
+<p>The Ames dwarf mice used in this study were derived from mating male dwarfs (<italic>df</italic>/<italic>df</italic>) with carrier females (<italic>df/&#x002B;</italic>). To examine the age-related disease profiles, two-month-old Ames dwarf (<italic>df/df</italic>) mice and their normal siblings were divided into two groups, AL and CR. The basic operations of the animal colony were those previously described (<xref ref-type="bibr" rid="cit0005">5</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>). The mice in the CR group were fed daily, with food intake reduced in successive weeks to 90&#x0025;, 80&#x0025;, and finally 70&#x0025; of the daily consumption of genotype- and sex-matched AL animals. Because the food consumption of AL mice declines naturally with age, the amount of food given to CR mice was kept constant after 24 months of age. The pathology of 126 mice was examined: 60 Ames dwarf mice (41 AL and 19 CR) and 66 normal siblings (43 AL and 23 CR). After complete gross pathological examination, the tissues were excised, and the fixed tissues were processed conventionally and embedded in paraffin, sectioned at 5&#x00B5;m, and stained with hematoxylin-eosin for histopathological analyses.</p>
+<p>The survival curve of Ames dwarf mice was previously shown (<xref ref-type="bibr" rid="cit0006">6</xref>). The average, median, and maximum (10&#x0025;) lifespans of the mice in this study are shown in <xref ref-type="table" rid="t0001">Table 1</xref>. The AL Ames dwarf and the CR wild-type mice showed significantly longer lifespans (average, median, and maximum lifespans) compared to the AL wild-type mice (<italic>p</italic>&#x2264;0.01). There was no significant difference in the average, median, and maximum lifespans of AL Ames dwarf mice compared to CR wild-type mice. Moreover, the CR Ames dwarf mice showed a further extension of the average, median, and maximum lifespans compared to AL Ames dwarf mice and CR wild-type mice (<italic>p</italic>&#x2264;0.01).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1 :</label>
+<caption><title>Summary of Longevity</title></caption>
+<table>
+<tbody>
+<tr>
+<td></td>
+<td align="left" colspan="2">dwarf</td>
+<td align="left" colspan="2">WT</td>
+</tr>
+<tr>
+<td align="left">Lifespan (days)</td>
+<td align="left">AL (n=41)</td>
+<td align="left">CR (n=19)</td>
+<td align="left">AL (n=43)</td>
+<td align="left">CR (n=23)</td>
+</tr>
+<tr>
+<td align="left">Average</td>
+<td align="center">999&#x002A;</td>
+<td align="center">1,134.6&#x002A;&#x002A;</td>
+<td align="center">714.2</td>
+<td align="center">869.4&#x002A;</td>
+</tr>
+<tr>
+<td align="left">Median (50%)</td>
+<td align="center">995&#x002A;</td>
+<td align="center">1230&#x002A;&#x002A;</td>
+<td align="center">732.5</td>
+<td align="center">917&#x002A;</td>
+</tr>
+<tr>
+<td align="left">Maximum</td>
+<td align="center">1,299&#x002A;</td>
+<td align="center">1,458&#x002A;&#x002A;</td>
+<td align="center">889</td>
+<td align="center">1,184&#x002A;</td>
+</tr>
+<tr>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"></td>
+<td align="left"><italic>&#x002A;p&#x003C;0.01 and &#x002A;&#x002A;p&#x003C;0.01</italic></td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The probable causes of death in the dwarf and wild-type groups are shown in <xref ref-type="table" rid="t0002">Table 2</xref>. Approximately 90&#x0025; of AL wild-type mice died from neoplastic diseases, the majority of which (approximately 42&#x0025;) were pulmonary adenocarcinomas (<xref ref-type="fig" rid="f0001">Figure 1A</xref>). The other major fatal neoplastic diseases that we observed were hepatocellular carcinoma (HCC), hemangioma in the liver and spleen, and lymphoma (<xref ref-type="fig" rid="f0001">Figures 1B, 1C</xref> and <xref ref-type="fig" rid="f0001">1D</xref>, respectively). These fatal neoplastic diseases were usually associated with metastasis to other organs or other pathological lesions, e.g., pleural effusion, ascites, hemorrhage, or severe congestion and edema in the lung. The AL dwarf mice showed a slightly lower incidence of fatal neoplasms, while the incidence of fatal pulmonary adenocarcinoma was significantly lower in these mice compared to AL wild-type mice (<italic>p</italic>&#x2264;0.012). Although the incidence of fatal HCC was slightly higher in the AL dwarf mice, it was not significantly different from AL wild-type mice and occurred at an older age after a majority of the AL wild-type mice had died. The CR wild-type mice showed significantly lower incidences of fatal neoplasms compared to AL wild-type mice (<italic>p</italic>&#x2264;0.04), but the incidence of fatal pulmonary adenocarcinoma was not reduced in CR normal siblings, which is different than the data from AL dwarf mice. Approximately 20&#x0025; of AL dwarf mice and 25&#x0025; of CR wild-type mice died without obvious evidence of lethal pathological changes (unknown cause of death), which could indicate that tissue integrity was maintained in these mice during aging. The incidence of unknown cause of death was significantly higher in the CR wild-type than the AL wild-type group (<italic>p</italic>&#x2264;0.03). However, the incidence of unknown cause of death in the AL Ames dwarf mice was not statistically significant compared to the AL wild-type group (<italic>p</italic>&#x2264;0.06). The CR Ames dwarf mice showed a significantly lower incidence of fatal neoplasms compared to AL wild-type siblings (<italic>p</italic>&#x2264;0.02); however, we found that the incidence of fatal neoplastic lesions was not reduced compared to AL Ames dwarf mice or CR wild-type mice. Interestingly, CR Ames dwarf mice did not show significant differences in the incidence of fatal pulmonary adenocarcinoma compared to the AL wild-type mice, which differs from the AL Ames dwarf mice. Furthermore, the incidence of fatal HCC was slightly lower in CR Ames dwarf mice compared to AL Ames dwarf mice, and CR Ames dwarf mice had a higher incidence of deaths that were without obvious evidence of lethal pathological changes compared to AL wild-type mice (<italic>p</italic>&#x2264;0.0002), indicating that CR has additive anti-aging effects in Ames dwarf mice.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2:</label>
+<caption><title>Cause of Death (<italic>df</italic>/<italic>df</italic> Mice)</title></caption>
+<table>
+<tbody>
+<tr>
+<td align="left" colspan="2"></td>
+<td align="left" colspan="2">dwarf</td>
+<td align="left" colspan="2">WT</td>
+</tr>
+<tr>
+<td align="left" colspan="2"></td>
+<td align="left">AL (n=41)</td>
+<td align="left">CR (n=19)</td>
+<td align="left">AL (n=43)</td>
+<td align="left">CR (n=23)</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Neoplasm</td>
+<td align="center">31 (75.6%)</td>
+<td align="center">10 (52.6%)<xref ref-type="table-fn" rid="T2fn1">d</xref></td>
+<td align="center">39 (90.7%)</td>
+<td align="center">14 (60.9%)<xref ref-type="table-fn" rid="T2fn1">b</xref></td>
+</tr>
+<tr>
+<td>&#x00A0;</td>
+<td align="left">Adenocarcinoma</td>
+<td align="center">5 (12.2%)<xref ref-type="table-fn" rid="T2fn1">a</xref></td>
+<td align="center">5 (26.3%)</td>
+<td align="center">18 (41.9%)</td>
+<td align="center">7 (30.4%)</td>
+</tr>
+<tr>
+<td>&#x00A0;</td>
+<td align="left">HCC</td>
+<td align="center">13</td>
+<td align="center">2</td>
+<td align="center">5</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td>&#x00A0;</td>
+<td align="left">Hemangioma</td>
+<td align="center">6</td>
+<td align="center">3</td>
+<td align="center">6</td>
+<td align="center">4</td>
+</tr>
+<tr>
+<td>&#x00A0;</td>
+<td align="left">Lymphoma</td>
+<td align="center">4</td>
+<td align="center">0</td>
+<td align="center">8</td>
+<td align="center">3</td>
+</tr>
+<tr>
+<td>&#x00A0;</td>
+<td align="left">Other</td>
+<td align="center">3</td>
+<td align="center">0</td>
+<td align="center">2</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td align="left" colspan="2">Non-neoplasm</td>
+<td align="center">10 (24.4%)</td>
+<td align="center">9 (47.4%)</td>
+<td align="center">4 (9.3%)</td>
+<td align="center">9 (39.1%)</td>
+</tr>
+<tr>
+<td>&#x00A0;</td>
+<td align="left">Thrombus</td>
+<td align="center">1</td>
+<td align="center">0</td>
+<td align="center">0</td>
+<td align="center">0</td>
+</tr>
+<tr>
+<td>&#x00A0;</td>
+<td align="left">Glomerulonephritis</td>
+<td align="center">0</td>
+<td align="center">0</td>
+<td align="center">3</td>
+<td align="center">1</td>
+</tr>
+<tr>
+<td>&#x00A0;</td>
+<td align="left">Other</td>
+<td align="center">1</td>
+<td align="center">0</td>
+<td align="center">0</td>
+<td align="center">2</td>
+</tr>
+<tr>
+<td>&#x00A0;</td>
+<td align="left">Unknown</td>
+<td align="center">8</td>
+<td align="center">9<xref ref-type="table-fn" rid="T2fn1">e</xref></td>
+<td align="center">1</td>
+<td align="center">6<xref ref-type="table-fn" rid="T2fn1">c</xref></td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="T2fn1">
+<label>a-e</label>
+<p>p&#x003C;0.05</p>
+</fn>
+</table-wrap-foot>
+</table-wrap>
+<fig id="f0001">
+<label>Figure 1.</label>
+<caption><title><bold>Histology of major pathology in Ames dwarf and wild-type mice</bold>. Major and potentially fatal pathological changes observed in Ames dwarf and wild-type mice are shown: A) pulmonary adenocarcinoma, H.E. x100; B) hepatocellular carcinoma, H.E. x100); C) lymphoma, H.E. x400; and D) hemangioma, H.E. x40.</title></caption>
+<graphic xlink:href="19123-65806-3-RV_F0001.jpg"/>
+</fig>
+<p>When we compared differences in fatal neoplastic diseases between groups using Kaplan-Meier survival curves, we found that the patterns of the AL Ames dwarf and CR normal siblings showed a shift toward older ages compared to those of the AL normal siblings. Furthermore, the survival patterns of the CR Ames dwarf mice showed a shift toward an older age than patterns for mice in AL Ames dwarf and CR normal siblings. These data suggest that fatal neoplastic disease occurred at an older age for AL Ames dwarf mice and CR normal siblings than the AL normal siblings and that CR dwarf mice a had further delay in the occurrence of fatal neoplastic lesions.</p>
+<p>The pathology data from this study indicate that long-lived Ames dwarf mice are not merely mimics of CR mice but that Ames dwarf and CR mice have both independent and shared underlying mechanisms for extended longevity. A study that compared gene expression patterns also showed a partial overlap between CR and Snell dwarf mice, suggesting that there are common and independent mechanisms in their anti-aging action as well (<xref ref-type="bibr" rid="cit0007">7</xref>). A possible common underlying mechanism shared by Ames dwarf and CR mice is a change in the growth hormone (GH)/insulin-like growth factor 1 (IGF-1) axis (<xref ref-type="bibr" rid="cit0002">2</xref>, <xref ref-type="bibr" rid="cit0003">3</xref>, <xref ref-type="bibr" rid="cit0006">6</xref>). The reduced levels of GH and the resulting suppression of peripheral IGF-1 levels are associated with significant life extension in Ames dwarf and CR mice and are also seen in animals that have a targeted disruption of the GH receptor (GHR) that results in GH resistance and severely suppressed IGF-1 levels (<xref ref-type="bibr" rid="cit0007">7</xref>). Endocrine changes in Ames dwarf and CR mice have also been found to lead to reductions in plasma insulin and glucose levels and in somatic growth and adult body size (<xref ref-type="bibr" rid="cit0008">8</xref>). The reduction of plasma IGF-1 and the reduced mitogenic actions of IGF-1 may be related to the delayed occurrence of fatal neoplastic disease observed in both AL Ames dwarf and CR wild-type mice due to the substantial evidence suggesting that GH and IGF-1 levels play important roles in tumor development through their potent mitogenic and anti-apoptotic effects (<xref ref-type="bibr" rid="cit0009">9</xref>). The pathological profiles of AL Ames dwarf and CR wild-type mice also showed some differences. CR wild-type mice had a reduced incidence of fatal neoplastic disease; however, AL Ames dwarf mice did not show a reduction in incidence of fatal neoplastic lesions, except adenocarcinoma in the lung. CR Ames dwarf mice showed a similar pathological profile to CR wild-type mice and had other additive effects on age-related pathology. These data agree with previous results that show that CR Ames dwarf mice have additive effects on the expression of a subset of genes (<xref ref-type="bibr" rid="cit0010">10</xref>) as well as a further extension of longevity. Further study is required to identify the underlying mechanisms that are independently involved in the anti-aging action of CR and Ames dwarf mice.</p>
+<p>We therefore suggest that a common underlying mechanism in Ames dwarf and CR mice is the change in the endocrine system, especially in GH and IGF-1 levels, and that the subsequent pathophysiological changes play important roles in the delay of various age-related pathologies and in life extension. However, the possible independent mechanisms that extend lifespan and change age-related pathology in these mice remain unidentified.</p>
+</body>
+<back>
+<ack>
+<title>Acknowledgements</title>
+<p>This research was supported by NIH Grants P01AG031736 and AG013319; VA Merit Review Grant I01BX001023; the American Federation for Aging Research (AFAR); and the Glenn Foundation.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brown-Borg</surname>, <given-names>H.</given-names></string-name>, <string-name><surname>Borg</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Meliska</surname>, <given-names>C.</given-names></string-name>, and <string-name><surname>Bartke</surname>, <given-names>A</given-names></string-name></person-group>. (<year>1996</year>) <article-title>Dwarf mice and the ageing process</article-title>. <source><italic>Nature</italic></source> <volume>384</volume>:<fpage>33</fpage></mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Bartke</surname>, <given-names>A</given-names></string-name></person-group>. (<year>2000</year>) <article-title>Delayed aging in Ames dwarf mice. Relationships to endocrine function and body size</article-title>. In: <person-group person-group-type="editor"><string-name><surname>Hekimi</surname>, <given-names>S</given-names></string-name></person-group>. (ed) <source><italic>The Molecular Genetics of Aging</italic></source> <volume>29</volume>:<fpage>181</fpage>-<lpage>202</lpage>. <publisher-name>Springer-Verlab</publisher-name>, <publisher-loc>Berlin</publisher-loc></mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bartke</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Coschigano</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Kopchick</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Chandrashekar</surname>, <given-names>V.</given-names></string-name>, <string-name><surname>Mattison</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Kinney</surname>, <given-names>B.</given-names></string-name>, and <string-name><surname>Hauck</surname>, <given-names>S</given-names></string-name></person-group>. (<year>2001</year>) <article-title>Genes that prolong life: relationships of growth hormone and growth to aging and lifespan</article-title>. <source><italic>J. Gerontol. Biol. Sci</italic></source>. <volume>56A</volume>:<fpage>B340</fpage>-<lpage>B349</lpage></mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ikeno</surname>, <given-names>Y.</given-names></string-name>, <string-name><surname>Bronson</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Hubbard</surname>, <given-names>G.</given-names></string-name>, <string-name><surname>Lee</surname>, <given-names>S.</given-names></string-name>, and <string-name><surname>Bartke</surname>, <given-names>A</given-names></string-name></person-group>. (<year>2003</year>) <article-title>The Delayed Occurrence of Fatal Neoplastic Diseases in Ames Dwarf Mice: Correlation to the Extended Longevity</article-title>. <source><italic>J. Gerontol. Biol. Sci</italic></source>. <volume>58</volume>:<fpage>291</fpage>-<lpage>296</lpage></mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mattison</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Wright</surname>, <given-names>C.</given-names></string-name>, <string-name><surname>Bronson</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Roth</surname>, <given-names>G.</given-names></string-name>, <string-name><surname>Ingram</surname>, <given-names>D.</given-names></string-name>, and <string-name><surname>Bartke</surname>, <given-names>A</given-names></string-name></person-group>. (<year>2000</year>) <article-title>Studies of aging in Ames dwarf mice: Effects of caloric restriction</article-title>. <source><italic>J. Amer. Aging Assoc</italic></source>. <volume>23</volume>:<fpage>9</fpage>-<lpage>16</lpage></mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bartke</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Wright</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Mattison</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Ingram</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Miller</surname>, <given-names>R.</given-names></string-name>, and <string-name><surname>Roth</surname>, <given-names>G</given-names></string-name></person-group>. (<year>2001</year>) <article-title>Extending the lifespan of long-lived mice</article-title>. <source><italic>Nature</italic></source> <volume>414</volume>: <fpage>412</fpage></mixed-citation></ref>
+<ref id="cit0007"><label>7</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Miller</surname>, <given-names>R.</given-names></string-name>, <string-name><surname>Chang</surname>, <given-names>Y.</given-names></string-name>, <string-name><surname>Galecki</surname>, <given-names>A.</given-names></string-name>, <string-name><surname>Al-Regaiey</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Kopchick</surname>, <given-names>J.</given-names></string-name>, and <string-name><surname>Bartke</surname>, <given-names>A</given-names></string-name></person-group>. (<year>2002</year>) <article-title>Gene expression patterns in calorically restricted mice: partial overlap with long-lived mutant mice</article-title>. <source><italic>Mol. Endocrinology</italic></source> <volume>16</volume>: <fpage>2657</fpage>-<lpage>2666</lpage></mixed-citation></ref>
+<ref id="cit0008"><label>8</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Coschigano</surname>, <given-names>K.</given-names></string-name>, <string-name><surname>Clemmons</surname>, <given-names>D.</given-names></string-name>, <string-name><surname>Bellush</surname>, <given-names>L.</given-names></string-name>, and <string-name><surname>Kopchick</surname>, <given-names>J</given-names></string-name></person-group>. (<year>2000</year>) <article-title>Assessment of growth parameters and life span of GHR/BP gene-disrupted mice</article-title>. <source><italic>Endocrinology</italic></source> <volume>14</volume>:<fpage>2608</fpage>-<lpage>2613</lpage></mixed-citation></ref>
+<ref id="cit0009"><label>9</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bustin</surname>, <given-names>S.</given-names></string-name> and <string-name><surname>Jenkins</surname>, <given-names>P</given-names></string-name></person-group>. (<year>2001</year>) <article-title>The growth hormone-insulin-like growth factor-I axis and colorectal cancer</article-title>. <source><italic>Trends Mol. Med</italic></source>. <volume>7</volume>:<fpage>447</fpage>-<lpage>454</lpage></mixed-citation></ref>
+<ref id="cit0010"><label>10</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tsuchiya</surname>, <given-names>T.</given-names></string-name>, <string-name><surname>Dhahbi</surname>, <given-names>J.</given-names></string-name>, <string-name><surname>Cui</surname>, <given-names>X.</given-names></string-name>, <string-name><surname>Mote</surname>, <given-names>P.</given-names></string-name>, <string-name><surname>Bartke</surname>, <given-names>A.</given-names></string-name>, and <string-name><surname>Spindler</surname>, <given-names>S</given-names></string-name></person-group>. (<year>2004</year>) <article-title>Additive regulation of hepatic gene expression by dwarfism and caloric restriction</article-title>. <source><italic>Physiol. Genomics</italic></source> <volume>17</volume>:<fpage>307</fpage>-<lpage>315</lpage></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

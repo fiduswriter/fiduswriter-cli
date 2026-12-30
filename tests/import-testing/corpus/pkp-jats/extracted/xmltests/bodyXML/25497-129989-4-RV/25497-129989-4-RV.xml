@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">25497-129989-4-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Genospecies and Virulence Factors of <italic>Aeromonas</italic> Species in Different Sources in a North African Country</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Ghenghesh</surname>
+<given-names initials="K.S">Khalifa Sifaw</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Fouad</surname>
+<given-names initials="S.A.">Salwa A.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Cappuccinelli</surname>
+<given-names initials="P.">Piero</given-names>
+</name>
+<xref ref-type="aff" rid="aff0003"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Klena</surname>
+<given-names initials="J.D.">John D.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>El-Nakheel Compound, Building 12, El-Sherouk City, Cairo, Egypt</aff>
+<aff id="aff0002"><sup>2</sup>United States Naval Medical Research Unit-3, Cairo, Egypt;</aff>
+<aff id="aff0003"><sup>3</sup>Department of Biomedical Sciences, Sassari University, Sassari, Italy</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">*Corresponding author: El-Nakheel Compound, Building 12, El-Sherouk City, Suez Road Cairo, Egypt e-mail: <email>ghenghesh&#x005F;micro@yahoo.com</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume>0</volume>
+<issue>0</issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>Introduction: Aeromonads of medical importance have been reported from numerous clinical, food and water sources, but identification of genospecies and virulence factors of <italic>Aeromonas</italic> species from countries in North Africa and the Middle East are few.</p>
+<p>Methods: A total of 99 <italic>Aeromonas</italic> species isolates from different sources (diarrheal children [<italic>n</italic>&#x003D;23], non-diarrheal children [<italic>n</italic>&#x003D;16], untreated drinking water from wells [<italic>n</italic>&#x003D;32] and chicken carcases [<italic>n</italic>&#x003D;28]) in Tripoli, Libya were included in the present investigation. Genus identification was confirmed by biochemical analysis and genospecies were determined using a combination of 16S rDNA variable region and <italic>gyrB</italic> sequence analysis. PCR was used to detect genes encoding toxins from 52 of the isolates.</p>
+<p>Results: We identified 44 isolates (44&#x0025;) as <italic>A. hydrophila</italic> (3 [3.0&#x0025;] subspecies <italic>anaerogenes</italic>, 23 [23&#x0025;] subspecies <italic>dhakensis</italic> and 18 [18&#x0025;] subspecies <italic>ranae</italic>), 27 isolates (27&#x0025;) as <italic>A. veronii</italic>, 23 isolates (23&#x0025;) as <italic>A. caviae</italic> and 5 isolates (5.0&#x0025;) as other genospecies. The genes encoding aerolysin (<italic>aer</italic>), cytolytic enterotoxin (<italic>act</italic>) and <italic>A. hydrophila</italic> isolate SSU enterotoxin (<italic>ast</italic>) were detected in 45 (87&#x0025;), 4 (7.7&#x0025;) and 9 (17&#x0025;) of the 52 isolates tested, respectively. The gene encoding an extracellular lipase (<italic>alt</italic>) was not detected.</p>
+<p>Conclusion: The majority of aeromonads from Libya fall within three genospecies (i.e., <italic>A. hydrophila, A. veronii and A. caviae</italic>) and genes coding for toxin production are common among them.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words:</title>
+<kwd><italic>Aeromonas</italic></kwd>
+<kwd>Genospecies</kwd>
+<kwd>Virulence factors</kwd>
+<kwd>Libya</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="36"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p><italic>Aeromonas</italic> species are Gram-negative, oxidase-positive, facultative anaerobic, rod-shaped bacteria of the family <italic>Aeromonadaceae</italic>. Almost all strains grow on MacConkey agar and some are lactose-positive. Natural waters are the main habitat of these organisms. Aeromonads have been associated with skin and soft-tissue infections, particularly in individuals exposed to untreated environmental water sources such as during flooding events (<xref ref-type="bibr" rid="cit0001">1</xref>). The role of different <italic>Aeromonas</italic> species in gastroenteritis is controversial (<xref ref-type="bibr" rid="cit0002">2</xref>), but epidemiological evidence suggests infection with some types can cause diarrhea. Recently, Kotloff et al. (<xref ref-type="bibr" rid="cit0003">3</xref>) carried out a 3-year prospective matched case-control study of moderate-to-severe diarrhea in children less than 5 years of age living in seven sites in sub-Saharan Africa and Asia. They reported that <italic>Aeromonas</italic> was a leading pathogen among children 2-&#x003C;5 years only in Pakistan and Bangladesh in Asia. In addition, these organisms have been recognized as a cause of foodborne and waterborne outbreaks of disease (<xref ref-type="bibr" rid="cit0004">4</xref>).</p>
+<p>Although the genus <italic>Aeromonas</italic> taxonomy is continuously changing, 17 hybridization groups (HG) or genospecies and 14 phenospecies have been described (<xref ref-type="bibr" rid="cit0005">5</xref>). However, only <italic>A. hydrophila</italic>, <italic>A. veronii</italic> biovar sobria and <italic>A. caviae</italic> are commonly isolated from clinical, food and water sources worldwide (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>).</p>
+<p>Several virulence factors have been associated with pathogenicity of aeromonads. These include production of toxins (enterotoxins, cytotoxins and hemolysins), ability to adhere and invade cells and production of various enzymes that are regarded as mechanisms of pathogenicity. Chopra et al. identified distinct genes encoding enterotoxins from an <italic>A. hydrophila</italic> isolate associated with diarrhea (<xref ref-type="bibr" rid="cit0008">8</xref>-<xref ref-type="bibr" rid="cit0010">10</xref>). One gene encodes a cytotoxic enterotoxin (<italic>Act</italic>), and two genes encode cytotonic enterotoxins, one of which is heat labile at 56&#x00B0;C (<italic>Alt</italic>) and the other of which is heat stable at this temperature (<italic>Ast</italic>). <italic>Alt</italic> exhibits intriguing homology with lipases and phospholipase C.</p>
+<p>Reports characterizing <italic>Aeromonas</italic> species from countries in North Africa and the Middle East are few. The aim of the present study was to determine the genospecies and virulence genes of <italic>Aeromonas</italic> isolated from diarrheal and non-diarrheal children, chicken carcases and untreated well water used for drinking.</p>
+</sec>
+<sec id="s0002">
+<title>Methods:</title>
+<sec id="s0002-0001">
+<title>Strains:</title>
+<p>A total of 99 isolates identified biochemically as members of the genus <italic>Aeromonas</italic> randomly selected from a large collection of nearly 400 aeromonads isolated from different sources during the past two decades in Tripoli, Libya were included in the present investigation. The strains were obtained from diarrheal children (<italic>n</italic>&#x003D;23), non-diarrheal children (<italic>n</italic>&#x003D;16), untreated drinking water from wells (<italic>n</italic>&#x003D;32) and chicken carcases (<italic>n</italic>&#x003D;28). The organisms were isolated from stool, chicken and water samples using standard bacteriological procedures as reported previously (<xref ref-type="bibr" rid="cit0011">11</xref>). All organisms were identified by biochemical tests and API 20E. Strains were then inoculated into semi-solid nutrient agar in duplicates and maintained at ambient temperature until further characterized.</p>
+</sec>
+<sec id="s0002-0002">
+<title>Determination of <italic>Aeromonas</italic> genospecies by DNA sequence analysis</title>
+<p>Genospecies was determined using a combination of 16S rDNA (<xref ref-type="bibr" rid="cit0012">12</xref>), and <italic>gyrB</italic> (<xref ref-type="bibr" rid="cit0013">13</xref>) sequencing analysis described previously (<xref ref-type="bibr" rid="cit0014">14</xref>).</p>
+<p><italic>Whole cell lysate preparation</italic>: A loopful of a fresh overnight growth from each <italic>Aeromonas</italic> isolate cultured on MacConkey-lactose agar (Oxoid, Hampshire, United Kingdom) was suspended in 400 &#x00B5;l sterile deionized water, boiled for 10 min and transferred to ice for 5 min. Cell debris was pelleted by centrifugation at 12,000 x <italic>g</italic> for 3 min (<xref ref-type="bibr" rid="cit0015">15</xref>), the supernatant was transferred to a new tube and refrigerated until use.</p>
+<p><italic>DNA analysis</italic>: PCR amplicons were purified using the PCR purification kit (Qiagen, Valencia, CA, USA) according to the manufacturer&#x0027;s specifications. Nucleotide sequence was determined using dye terminator chemistry and cycle sequencing products were purified prior to loading on an ABI Prism 3100 genetic analyzer (Applied Biosystems, Foster City, CA, USA) using a DyeEx purification kit (Qiagen). Sequence files were assembled using BioEdit version 7.0.1 (<xref ref-type="bibr" rid="cit0016">16</xref>) and aligned with Clustal X (<xref ref-type="bibr" rid="cit0017">17</xref>). Phylogenetic and molecular evolutionary analyses were conducted with MEGA version 4.0 (<xref ref-type="bibr" rid="cit0018">18</xref>). Phylogenetic trees were constructed using the neighbor-joining method with genetic distance calculated using the Kimura 2-step algorithm. Bootstrap analysis (<xref ref-type="bibr" rid="cit0019">19</xref>) was performed with 2,000 samplings and values below 70&#x0025; were excluded as non-significant.</p>
+</sec>
+<sec id="s0002-0003">
+<title>Determination of virulence factors</title>
+<p>A total of 52 aeromonads (12 from diarrheal children, 12 from non-diarrheal children, 17 from chicken carcases and 11 from untreated drinking water from wells) were examined for the genes <italic>aer</italic>, <italic>act</italic>, <italic>ast</italic> and <italic>alt</italic> using PCR techniques and sequencing as reported previously (<xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0020">20</xref>-<xref ref-type="bibr" rid="cit0022">22</xref>). In addition, isolates were tested for their cytotoxic activity in Vero cell tissue culture using a previously described procedure (<xref ref-type="bibr" rid="cit0023">23</xref>).</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>Of the 99 isolates, we identified 44 isolates (44&#x0025;) as <italic>A. hydrophila</italic> (3 [3.0&#x0025;] subspecies <italic>anaerogenes</italic>, 23 [23&#x0025;] subspecies <italic>dhakensis</italic> and 18 [18&#x0025;] subspecies <italic>ranae</italic>), 27 isolates (27&#x0025;) as <italic>A. veronii</italic>, 23 isolates (23&#x0025;) as <italic>A. caviae</italic> and 5 isolates (5.1&#x0025;) as other genospecies (<xref ref-type="table" rid="t0001">Table 1</xref>). <italic>A. hydrophila</italic> was common in water samples (84.4&#x0025;) compared with diarrheal and non-diarrheal stool (33.3&#x0025;) and chicken (14.3&#x0025;) samples, <italic>A. veronii</italic> in chicken samples (60.7&#x0025;) compared with diarrheal and non-diarrheal stool (23.1&#x0025;) and water (3.1&#x0025;) samples, and <italic>A. caviae</italic> in stool samples from diarrheal and non-diarrheal children (41.0&#x0025;) compared with water (6.3&#x0025;) and chicken (17.9&#x0025;) samples. The genes <italic>aer</italic>, <italic>act</italic> and <italic>ast</italic> were detected in 45 (87&#x0025;), 4 (7.7&#x0025;) and 9 (17&#x0025;), respectively (<xref ref-type="table" rid="t0002">Table 2</xref>). The <italic>alt</italic> gene was not detected. Cytotoxicity to Vero cells was observed in 7 of 12 (58&#x0025;) aeromonads from diarrheal, 4 of 12 (33&#x0025;) from non-diarrheal children, 8 of 11 (73&#x0025;) from water and 10 of 17 (59&#x0025;) from chicken carcases.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1.</label>
+<caption><title>Genospecies of aeromonads isolated from different sources in Tripoli, Libya</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"></th>
+<th align="center">No. (&#x0025;) positive</th>
+</tr>
+<tr>
+<th rowspan="2" align="left"><italic>Aeromonas</italic> genospecies</th>
+<th align="left">Diarrheic children</th>
+<th align="left">Non-diarrheic Children</th>
+<th align="left">Water</th>
+<th align="left">Chicken carcases</th>
+<th align="left">Total</th>
+</tr>
+<tr>
+<th align="left">(<italic>n</italic>&#x003D;23)</th>
+<th align="left">(<italic>n</italic>&#x003D;16)</th>
+<th align="left">(<italic>n</italic>&#x003D;32)</th>
+<th align="left">(<italic>n</italic>&#x003D;28)</th>
+<th align="left">(<italic>n</italic>&#x003D;99)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><italic>hydrophila</italic></td>
+<td align="char" char=".">8 (34.8)</td>
+<td align="char" char=".">5 (31.3)</td>
+<td align="char" char=".">27 (84.4)<sup><xref ref-type="fn" rid="tfn0001a">1</xref></sup></td>
+<td align="char" char=".">4 (14.3)</td>
+<td align="char" char=".">44 (44.4)</td>
+</tr>
+<tr>
+<td align="left">subspecies <italic>anaerogenes</italic></td>
+<td align="char" char=".">1 (4.3)</td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">1 (3.1)</td>
+<td align="char" char=".">1 (3.6)</td>
+<td align="char" char=".">3 (3)</td>
+</tr>
+<tr>
+<td align="left">subspecies <italic>dhakensis</italic></td>
+<td align="char" char=".">2 (8.7)</td>
+<td align="char" char=".">3 (18.8)</td>
+<td align="char" char=".">15 (46.9)</td>
+<td align="char" char=".">3 (10.7)</td>
+<td align="char" char=".">23 (23.2)</td>
+</tr>
+<tr>
+<td align="left">subspecies <italic>ranae</italic></td>
+<td align="char" char=".">5 (21.7)</td>
+<td align="char" char=".">2(12.5)</td>
+<td align="char" char=".">11 (34.4)</td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">18 (18.2)</td>
+</tr>
+<tr>
+<td align="left"><italic>veronii</italic></td>
+<td align="char" char="."></td>
+<td align="char" char=".">7 (30.4)<sup><xref ref-type="fn" rid="tfn0001b">2</xref></sup></td>
+<td align="char" char=".">2 (12.5)</td>
+<td align="char" char=".">1 (3.1)</td>
+<td align="char" char=".">17 (60.7)<sup><xref ref-type="fn" rid="tfn0001c">3</xref></sup></td>
+<td align="char" char=".">27 (27.3)</td>
+</tr>
+<tr>
+<td align="left"><italic>culicicola</italic></td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">1 (6.3)</td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">1 (3.6)</td>
+<td align="char" char=".">2 (2)</td>
+</tr>
+<tr>
+<td align="left"><italic>caviae</italic></td>
+<td align="char" char=".">8 (34.8)<sup><xref ref-type="fn" rid="tfn0001d">4</xref></sup></td>
+<td align="char" char=".">8 (50)<sup><xref ref-type="fn" rid="tfn0001d">4</xref></sup>,<sup><xref ref-type="fn" rid="tfn0001e">5</xref></sup></td>
+<td align="char" char=".">2 (6.3)</td>
+<td align="char" char=".">5 (17.9)</td>
+<td align="char" char=".">23 (23.2)</td>
+</tr>
+<tr>
+<td align="left"><italic>allosaccharophila</italic></td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">1 (3.6)</td>
+<td align="char" char=".">1 (1)</td>
+</tr>
+<tr>
+<td align="left"><italic>enteropelogenes</italic> CLX204</td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">2 (6.3)</td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">2 (2)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0001a"><p><sup>1</sup> Significantly higher than prevalence among diarrheal stool isolates, non-diarrheal stool isolates and chicken isolates (<italic>P</italic> &#x003C; 0.0002, OR&#x003D;10.13; <italic>P</italic> &#x003C; 0.0003, OR&#x003D;11.88 and <italic>P</italic> &#x003C; 0.0000002, OR&#x003D;32.40, respectively).</p></fn>
+<fn id="tfn0001b"><p><sup>2</sup> Significantly higher than prevalence among water isolates (<italic>P</italic> &#x003C; 0.005, OR&#x003D;13.56).</p></fn>
+<fn id="tfn0001c"><p><sup>3</sup> Significantly higher than prevalence among diarrheal children stool isolates and water isolates (<italic>P</italic> &#x003C; 0.04, OR&#x003D;3.53 and <italic>P</italic> &#x003C;000002, OR&#x003D;47.91, respectively).</p></fn>
+<fn id="tfn0001d"><p><sup>4</sup> Significantly higher among diarrheal stool isolates (<italic>P</italic> &#x003C; 0.007, OR&#x003D;8.00 and non-diarrheal stool isolates (<italic>P</italic> &#x003C; 0.0005, OR&#x003D;15.00) than among water isolates.</p></fn>
+<fn id="tfn0001e"><p><sup>5</sup> Significantly higher than prevalence among chicken isolates (<italic>P</italic> &#x003C; 0.03, OR&#x003D;4.60).</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2.</label>
+<caption><title>Virulence genes in <italic>Aeromonas</italic> from Libya</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left"></th>
+<th align="left">No.</th>
+<th align="left">No. (&#x0025;) positive for<xref ref-type="fn" rid="tfn0002a">*</xref></th>
+</tr>
+<tr>
+<th align="left"><italic>Aeromonas</italic> from</th>
+<th align="left">tested</th>
+<th align="left"><italic>aer</italic></th>
+<th align="left"><italic>act</italic></th>
+<th align="left"><italic>ast</italic></th>
+<th align="left"><italic>alt</italic></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="6" align="left">Children:</td>
+</tr>
+<tr>
+<td align="left">- with diarrhea</td>
+<td align="char" char=".">12</td>
+<td align="char" char=".">10 (83.3)</td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">0 (0.0)</td>
+<td align="char" char=".">0 (0.0)</td>
+</tr>
+<tr>
+<td align="left">- without diarrhea</td>
+<td align="left">12</td>
+<td align="left">10 (83.3)</td>
+<td align="left">0 (0.0)</td>
+<td align="left">0 (0.0)</td>
+<td align="left">0 (0.0)</td>
+</tr>
+<tr>
+<td align="left">Water</td>
+<td align="left">11</td>
+<td align="left">9 (81.8)</td>
+<td align="left">4 (36.4)<sup><xref ref-type="fn" rid="tfn0002b">1</xref></sup></td>
+<td align="left">6 (54.5)<sup><xref ref-type="fn" rid="tfn0002c">2</xref></sup></td>
+<td align="left">0 (0.0)</td>
+</tr>
+<tr>
+<td align="left">Chicken carcases</td>
+<td align="left">17</td>
+<td align="left">16 (94.1)</td>
+<td align="left">0 (0.0)</td>
+<td align="left">3 (17.6)</td>
+<td align="left">0 (0.0)</td>
+</tr>
+<tr>
+<td align="left">Total</td>
+<td align="left">52</td>
+<td align="left">45 (86.5)</td>
+<td align="left">4 (7.7)</td>
+<td align="left">9 (17.3)</td>
+<td align="left">0 (0.0)</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn id="tfn0002a"><p>*<italic>aer</italic>&#x003D;aerolysin, <italic>act</italic>&#x003D;<italic>Aeromonas hydrophila</italic> cytolytic enterotoxin, <italic>ast</italic>&#x003D;<italic>Aeromonas hydrophila</italic> isolate SSU enterotoxin, <italic>alt</italic>&#x003D;<italic>Aeromonas</italic> extracellular lipase. Two <italic>Aeromonas</italic> strains from water were positive for <italic>act</italic> but negative for <italic>aer</italic>. Both strains caused complete destruction of Vero cells.</p></fn>
+<fn id="tfn0002b"><label>1</label><p>Significantly higher than in diarrheal children, non-diarrheal children and chicken samples (<italic>P</italic>&#x003C; 0.03, odds ratio [OR]&#x003D;unidentified; <italic>P</italic>&#x003C; 0.03, OR&#x003D;unidentified and <italic>P</italic>&#x003C; 0.08, OR-undefined, respectively).</p></fn>
+<fn id="tfn0002c"><label>2</label><p>Significantly higher than diarrheal children, non-diarrheal children and chicken samples (<italic>P</italic>&#x003C; 0.003, OR&#x003D;unidentified; <italic>P</italic>&#x003C; 0.003, OR&#x003D;unidentified and <italic>P</italic>&#x003C; 0.05, OR&#x003D;5.60, respectively).</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Previous studies conducted in Libya found <italic>Aeromonas</italic> species in 4.2 to 15&#x0025; of diarrheal and non-diarrheal children (<xref ref-type="bibr" rid="cit0024">24</xref>-<xref ref-type="bibr" rid="cit0026">26</xref>). In one of these studies (<xref ref-type="bibr" rid="cit0025">25</xref>) phenotypic speciation using Aerokey II (<xref ref-type="bibr" rid="cit0027">27</xref>) showed predominance of <italic>A. caviae</italic>, followed by <italic>A. veronii</italic> and <italic>A. hydrophila</italic>. Abdullah <italic>et al</italic>. (<xref ref-type="bibr" rid="cit0028">28</xref>) genotyped eight aeromonads from diarrheal Libyan children by PCR&#x2013;RFLP analysis of 16S rRNA genes: four (50&#x0025;) were <italic>A. caviae</italic>, three (37.5&#x0025;) <italic>A. veroni</italic> and one (12.5&#x0025;) was <italic>A</italic>. <italic>hydrophila</italic>.</p>
+<p>In the present investigation, the genospecies <italic>A. caviae</italic> predominated, followed by <italic>A. hydrophila</italic> (mainly subspecies <italic>dhakensis</italic> and subspecies <italic>ranae</italic>) and <italic>A. veronii</italic>, among aeromonads from diarrheal and non-diarrheal children. Predominance of these three genospecies was also observed among aeromonads from chicken and water samples, accounting for 95&#x0025; (94/99) of total isolates tested. These genospecies account for the majority of aeromonads reported from different sources in developed and developing countries (<xref ref-type="bibr" rid="cit0006">6</xref>, <xref ref-type="bibr" rid="cit0007">7</xref>). The remaining 5&#x0025; (5/99) of aeromonads investigated belonged to genospecies <italic>A.</italic> <italic>enteropelogenes</italic> CLX204, <italic>A.</italic> <italic>culicicola</italic> and <italic>A.</italic> <italic>allosaccharophila</italic>. These aeromonads are recognized <italic>Aeromonas</italic> species with uncertain taxonomic status, with the latter two not being isolated from clinical material (<xref ref-type="bibr" rid="cit0029">29</xref>), indicating they may have no role in human disease. In agreement with our findings, a previous study reported the predominance of <italic>A. caviae</italic> genospecies among aeromonads from diarrheal and non-diarrheal children attending Clinical Research and Service Centre of the ICDDR-B in Dhaka, Bangladesh (<xref ref-type="bibr" rid="cit0030">30</xref>).</p>
+<p>Recently, Carvalho et al. (<xref ref-type="bibr" rid="cit0031">31</xref>) identified 80 distinct <italic>Aeromonas</italic> strains by <italic>gyrB</italic>-based phylogenetic analysis among a collection of 206 isolates from untreated waters used for human consumption in Portugal that were discriminated by RAPD-PCR. The most common genospecies detected was <italic>A. hydrophila</italic> (26&#x0025;) followed by <italic>A. media</italic> (23&#x0025;). In agreement with their finding, we identified the majority of aeromonads in untreated well water as <italic>A. hydrophila</italic>, but at a much higher rate (84&#x0025;).</p>
+<p>Chicken carcases may also become contaminated with aeromonads during the washing and cleaning of such carcases with <italic>Aeromonas</italic>-contaminated water. Elkot et al. (<xref ref-type="bibr" rid="cit0032">32</xref>) found <italic>Aeromonas</italic> species in more than 75&#x0025; (218/290) of frozen chicken carcases sold at retail outlets in Tripoli, Libya. There is lack of data on genospeciation of aeromonads from chicken by <italic>gyrB</italic>-based phylogenetic analysis. However, Abdullah et al. (<xref ref-type="bibr" rid="cit0028">28</xref>) using PCR&#x2013;RFLP analysis of 16S rRNA genes, identified 30 of 32 (94&#x0025;) isolates from chicken carcases in Libya as <italic>A. veronii</italic>. In the present study, more than 60&#x0025; of isolates from chicken samples were <italic>A. veronii</italic>.</p>
+<p><italic>Aeromonas</italic> species are commonly isolated from non-diarrheal children in developing countries. Therefore, it is important to detect virulence factors in aeromonads isolated from children in a matched case-control study of diarrhea in such countries. Hemagglutination (HA) of erythrocytes is associated with the ability of enteric bacteria to adhere to human epithelial cells. Burke et al. (<xref ref-type="bibr" rid="cit0033">33</xref>) reported that enterotoxigenic <italic>A. hydrophila</italic> isolates showed HA resistant to mannose (MRHA) and to fucose, while non-enterotoxigenic <italic>A. caviae</italic> commonly isolated from the environment or non-diarrheal individuals showed mannose-sensitive HA.</p>
+<p>Examination of <italic>Aeromonas</italic> isolated in Libya for genes coding for virulence factors indicated that the <italic>aer</italic> gene was commonly present across all sample sources (86&#x0025;). However, we did not find statistical significance between the presence of <italic>aer</italic> and sample source or genospecies (data not shown). Aerolysin is a pore forming toxin and is regarded as the most important virulence factor in <italic>Aeromonas</italic> food poisoning and one of the major virulence factors in gastroenteritis (<xref ref-type="bibr" rid="cit0008">8</xref>, <xref ref-type="bibr" rid="cit0034">34</xref>, <xref ref-type="bibr" rid="cit0035">35</xref>).</p>
+<p>A previous study from Libya (<xref ref-type="bibr" rid="cit0028">28</xref>) reported aerolysin-like hemolysin gene sequences in 100&#x0025; of 52 <italic>Aeromonas</italic> isolates from children with diarrhea, chicken carcasses, and a hospital environment. Ottaviani et al (<xref ref-type="bibr" rid="cit0036">36</xref>) observed <italic>aer</italic>, <italic>act</italic>, <italic>alt</italic> and <italic>ast</italic> in 50&#x0025;, 31&#x0025;, 31&#x0025; and 34&#x0025;, respectively, in 32 aeromonads from diarrheal patients. Among the <italic>act</italic>, <italic>alt</italic>, <italic>ast</italic> and <italic>aer</italic> genes, only <italic>aer</italic> (83&#x0025;) was detected in stools of diarrheal and non-diarrheal children in the present study.</p>
+<p>Albert et al. (<xref ref-type="bibr" rid="cit0030">30</xref>) examined <italic>alt</italic>, <italic>ast</italic> and <italic>act</italic> genes in <italic>Aeromonas</italic> isolates from children with diarrhea, children without diarrhea and environmental sources (including surface water) in Bangladesh. They found that aeromonads positive just for the <italic>alt</italic> gene had similar distributions in the three sources; aeromonads positive just for the <italic>ast</italic> gene were significantly more prevalent among environmental specimens than among diarrheal children specimens; and aeromonads positive just for the <italic>act</italic> gene were not found in any of the three sources. In agreement with their results we detected the <italic>ast</italic> gene significantly more frequently among aeromonads from water samples than among aeromonads from three other sources (i.e. diarrheal children, non-diarrheal children and chicken). However, contrary to their findings we did not detect the <italic>alt</italic> gene in aeromonads from the four sources examined and detected the <italic>act</italic> gene in more than 36&#x0025; of <italic>Aeromonas</italic> isolates from water. Differences in the reported rates of virulence genes among <italic>Aeromonas</italic> species from different regions may be related to differences in geographical location.</p>
+<p>In conclusion, the majority of aeromonads from Libya fall within three genospecies (i.e. <italic>A. hydrophila, A. veronii and A. caviae</italic>). Furthermore, genes coding for toxin production and cytotoxicity to Vero cells are common features among <italic>Aeromonas</italic> species isolated from food and water sources in Libya, which may pose a health risk to users of such sources, particularly to immunocompromised individuals.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgment</title>
+<p>Dr. Ghenghesh would like to acknowledge the assistance provided by the late Mr. Salah S. Abeid in the collection of some of the organisms used in the present work. The late Mr. Abeid was a research assistant in the Department of Microbiology and Immunology, Faculty of Medicine, Tripoli, Libya, who worked with Dr. Ghenghesh for nearly 20 years and sadly passed away in 2008 due to cancer.</p>
+</ack>
+<ref-list id="References">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hiransuthikul</surname> <given-names>N</given-names></string-name>, <string-name><surname>Tantisiriwat</surname> <given-names>W</given-names></string-name>, <string-name><surname>Lertutsahakul</surname> <given-names>K</given-names></string-name>, <string-name><surname>Vibhagool</surname> <given-names>A</given-names></string-name>, <string-name><surname>Boonma</surname> <given-names>P.</given-names></string-name></person-group> <article-title>Skin and soft-tissue infections among tsunami survivors in southern Thailand</article-title>. <source>Clin Infect Dis</source>. <year>2005</year>; <volume>41</volume>: e<fpage>93</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Figueras</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Horneman</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Martinez-Murcia</surname> <given-names>A</given-names></string-name>, <string-name><surname>Guarro</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Controversial data on the association of <italic>Aeromonas</italic> with diarrhea in a recent Hong Kong study</article-title>. <source>J Med Microbiol</source>. <year>2006</year>; <volume>56</volume>: <fpage>996</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kotloff</surname> <given-names>KL</given-names></string-name>, <string-name><surname>Nataro</surname> <given-names>JP</given-names></string-name>, <string-name><surname>Blackwelder</surname> <given-names>WC</given-names></string-name>, <string-name><surname>Nasrin</surname> <given-names>D</given-names></string-name>, <string-name><surname>Farag</surname> <given-names>TH</given-names></string-name>,, <string-name><surname>Panchalingam</surname> <given-names>S</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Burden and aetiology of diarrhoeal disease in infants and young children in developing countries (the Global Enteric Multicenter Study, GEMS): a prospective, case-control study</article-title>. <source>Lancet</source>. <year>2013</year>; <volume>382</volume>: <fpage>209</fpage>-<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Moyer</surname> <given-names>NP.</given-names></string-name></person-group> <italic>Aeromonas</italic>. In: <chapter-title>Anonymous. Waterborne pathogens (M48)</chapter-title>, 2<sup>nd</sup> ed. <collab>American Water Works Association, Denver, CO</collab>. <year>2006</year>. pp. <fpage>81</fpage>-<lpage>5</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Martin-Carnahan</surname> <given-names>A</given-names></string-name>, <string-name><surname>Joseph</surname> <given-names>SW.</given-names></string-name></person-group> <chapter-title>Genus I <italic>Aeromonas</italic> Stanier 1943</chapter-title>. In: <person-group person-group-type="editor"><string-name><surname>Brenner</surname> <given-names>DJ</given-names></string-name>, <string-name><surname>Krieg</surname> <given-names>NR</given-names></string-name>, <string-name><surname>Staley</surname> <given-names>JT</given-names></string-name></person-group> (eds): <source>Bergey&#x2019;s Manual of systematic bacteriology</source> (<edition>2nd edn</edition>). <publisher-loc>Springer, Berlin</publisher-loc>. <year>2005</year>; <volume>2</volume>: <fpage>557</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ghenghesh</surname> <given-names>KS</given-names></string-name>, <string-name><surname>Ahmed</surname> <given-names>SF</given-names></string-name>, <string-name><surname>Abdel El-Khalek</surname> <given-names>R</given-names></string-name>, <string-name><surname>Al-Gendy</surname> <given-names>A</given-names></string-name>, <string-name><surname>Klena</surname> <given-names>J.</given-names></string-name></person-group> <article-title>2008. <italic>Aeromonas</italic>-associated infections in developing countries</article-title>. <source>J Infect Developing Countries</source>. <year>2008</year>; <volume>2</volume>: <fpage>81</fpage>-<lpage>98</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Janda</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Abbott</surname> <given-names>SL.</given-names></string-name></person-group> <article-title>Evolving concepts regarding the genus <italic>Aeromonas</italic>: an expanding panorama of species, disease presentations, and unanswered questions</article-title>. <source>Clin Infect Dis</source>. <year>1998</year>; <volume>27</volume>: <fpage>332</fpage>-<lpage>44</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chopra</surname> <given-names>AK</given-names></string-name>, <string-name><surname>Houston</surname> <given-names>CW</given-names></string-name>, <string-name><surname>Peterson</surname> <given-names>JW</given-names></string-name>, <string-name><surname>Jin</surname> <given-names>G-F.</given-names></string-name></person-group> <article-title>Cloning, expression, and sequence analysis of a cytolytic enterotoxin gene from <italic>Aeromonas hydrophila</italic></article-title>. <source>Can J Microbiol</source>. <year>1993</year>; <volume>39</volume>: <fpage>513</fpage>-<lpage>23</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chopra</surname> <given-names>AK</given-names></string-name>, <string-name><surname>Pham</surname> <given-names>R</given-names></string-name>, <string-name><surname>Houston</surname> <given-names>CW.</given-names></string-name></person-group> <article-title>Cloning and expression of putative cytotonic enterotoxin-encoding genes from <italic>Aeromonas hydrophila</italic></article-title>. <source>Gene</source>. <year>1994</year>; <volume>139</volume>: <fpage>87</fpage>-<lpage>91</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Chopra</surname> <given-names>AK</given-names></string-name>, <string-name><surname>Peterson</surname> <given-names>JW</given-names></string-name>, <string-name><surname>Xu</surname> <given-names>X-J</given-names></string-name>, <string-name><surname>Coppenhaver</surname> <given-names>DH</given-names></string-name>, <string-name><surname>Houston</surname> <given-names>CW.</given-names></string-name></person-group> <article-title>Molecular and biochemical characterization of a heat-labile cytotonic enterotoxin from <italic>Aeromonas hydrophila</italic></article-title>. <source>Microb Pathog</source>. <year>1996</year>; <volume>21</volume>: <fpage>357</fpage>-<lpage>77</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Collee</surname> <given-names>JG</given-names></string-name>, <string-name><surname>Duguid</surname> <given-names>JP</given-names></string-name>, <string-name><surname>Fraser</surname> <given-names>AG</given-names></string-name>, <string-name><surname>Marmion</surname> <given-names>BP.</given-names></string-name></person-group> <chapter-title>Practical Medical Microbiology</chapter-title>. <edition>Third edition</edition>. <publisher-loc>Edinburgh</publisher-loc>: <publisher-name>Churchill, Livingstone</publisher-name>. <year>1989</year>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mart&#x00ED;nez-Murcia</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Esteve</surname> <given-names>C</given-names></string-name>, <string-name><surname>Garay</surname> <given-names>E</given-names></string-name>, <string-name><surname>Collins</surname> <given-names>MD.</given-names></string-name></person-group> <article-title>Phylogenetic interrelationships of members of the genera <italic>Aeromonas</italic> and <italic>Plesiomonas</italic> as determined by 16S ribosomal DNA sequencing: lack of congruence with results of DNA-DNA hybridizations</article-title>. <source>Int J Syst Bacteriol</source>. <year>1992</year>; <volume>42</volume>: <fpage>412</fpage>-<lpage>21</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Y&#x00E1;&#x00F1;ez</surname> <given-names>MA</given-names></string-name>, <string-name><surname>Catal&#x00E1;n</surname> <given-names>V</given-names></string-name>, <string-name><surname>Apr&#x00E1;iz</surname> <given-names>D</given-names></string-name>, <string-name><surname>Figueras</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Mart&#x00ED;nez-Murcia</surname> <given-names>AJ.</given-names></string-name></person-group> <article-title>Phylogenetic analysis of members of the genus <italic>Aeromonas</italic> based on <italic>gyrB</italic> gene sequences</article-title>. <source>Int J Sys Evol Microbiol</source>. <year>2003</year>; <volume>53</volume>: <fpage>875</fpage>-<lpage>83</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Saavedra</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Figueras</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Mart&#x00ED;nez-Murcia</surname> <given-names>AJ.</given-names></string-name></person-group> <article-title>Updated phylogeny of the genus <italic>Aeromonas</italic></article-title>. <source>Int J Syst Evol Microbiol</source>. <year>2006</year>; <volume>56</volume>: <fpage>2481</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Liu</surname> <given-names>PY</given-names></string-name>, <string-name><surname>Lau</surname> <given-names>YJ</given-names></string-name>, <string-name><surname>Hu</surname> <given-names>BS</given-names></string-name>, <string-name><surname>Shyr</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Shi</surname> <given-names>ZY</given-names></string-name>, <string-name><surname>Tsai</surname> <given-names>WS</given-names></string-name></person-group>, <italic>et al</italic>. <article-title>Analysis of clonal relationships among isolates of <italic>Shigella sonnei</italic> by different molecular typing methods</article-title>. <source>J Clin Microbiol</source>. <year>1995</year>; <volume>33</volume>: <fpage>1779</fpage>-<lpage>83</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hall</surname> <given-names>TA.</given-names></string-name></person-group> <article-title>BioEdit: a user-friendly biological sequence alignment editor and analysis program for Windows 95/98/NT</article-title>. <source>Nuc Acids Res</source>. <year>1999</year>; <volume>41</volume>: <fpage>95</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Thompson</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Gibson</surname> <given-names>TJ</given-names></string-name>, <string-name><surname>Plewniak</surname> <given-names>F</given-names></string-name>, <string-name><surname>Jeanmougin</surname> <given-names>F</given-names></string-name>, <string-name><surname>Higgins</surname> <given-names>DG.</given-names></string-name></person-group> <article-title>The Clustal X windows interface: flexible strategies for multiple sequence alignment aided by quality analysis tools</article-title>. <source>Nucleic Acids Res</source>. <year>1997</year>; <volume>25</volume>:<fpage>4876</fpage>-<lpage>82</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Tamura</surname> <given-names>K</given-names></string-name>, <string-name><surname>Dudley</surname> <given-names>J</given-names></string-name>, <string-name><surname>Nei</surname> <given-names>M</given-names></string-name>, <string-name><surname>Kumar</surname> <given-names>S.</given-names></string-name></person-group> <article-title>MEGA4: Molecular Evolutionary Genetics Analysis (MEGA) software version 4.0</article-title>. <source>Mol Biol Evol</source>. <year>2007</year>; <volume>24</volume>: <fpage>1596</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Felsenstein</surname> <given-names>J.</given-names></string-name></person-group> <article-title>Confidence limits on phylogenies: an approach using the bootstrap</article-title>. <source>Evol</source>. <year>1985</year>; <volume>39</volume>: <fpage>783</fpage>-<lpage>91</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Song</surname> <given-names>T</given-names></string-name>, <string-name><surname>Toma</surname> <given-names>C</given-names></string-name>, <string-name><surname>Nakasone</surname> <given-names>N</given-names></string-name>, <string-name><surname>Iwanaga</surname> <given-names>M.</given-names></string-name></person-group> <article-title>Aerolysin is activated by metalloprotease in <italic>Aeromonas veronii</italic> biovar sobria</article-title>. <source>J Med Microbiol</source>. <year>2004</year>; <volume>53</volume>: <fpage>477</fpage>-<lpage>82</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Sha</surname> <given-names>J</given-names></string-name>, <string-name><surname>Kozlova</surname> <given-names>EV</given-names></string-name>, <string-name><surname>Chopra</surname> <given-names>AK.</given-names></string-name></person-group> <article-title>Role of various enterotoxins in <italic>Aeromonas hydrophila</italic>-induced gastroenteritis: generation of enterotoxin gene-deficient mutants and evaluation of their enterotoxic activity</article-title>. <source>Infect Immun</source>. <year>2002</year>; <volume>70</volume>: <fpage>1924</fpage>-<lpage>35</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Anguita</surname> <given-names>J</given-names></string-name>, <string-name><surname>Rodriguez Aparicio</surname> <given-names>LB</given-names></string-name>, <string-name><surname>Naharro</surname> <given-names>G.</given-names></string-name></person-group> <article-title>Purification, gene cloning, amino acid sequence analysis, and expression of an extracellular lipase from an <italic>Aeromonas hydrophila</italic> human isolate</article-title>. <source>Appl Environ Microbiol</source>. <year>1993</year>; <volume>59</volume>: <fpage>2411</fpage>-<lpage>17</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Fiorentini</surname> <given-names>C</given-names></string-name>, <string-name><surname>Barbieri</surname> <given-names>E</given-names></string-name>, <string-name><surname>Falzano</surname> <given-names>L</given-names></string-name>, <string-name><surname>Matarrese</surname> <given-names>P</given-names></string-name>, <string-name><surname>Baffone</surname> <given-names>W</given-names></string-name>, <string-name><surname>Pianetti</surname> <given-names>A</given-names></string-name></person-group>, <italic>et al</italic>. <article-title>Occurrence, diversity and pathogenicity of mesophylic <italic>Aeromonas</italic> in estuarine waters of the Italian coast of Adriatic Sea</article-title>. <source>J Appl Microbiol</source>. <year>1998</year>; <volume>85</volume>: <fpage>501</fpage>-<lpage>11</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ghenghesh</surname> <given-names>KS</given-names></string-name>, <string-name><surname>Bara</surname> <given-names>F</given-names></string-name>, <string-name><surname>Bukris</surname> <given-names>B</given-names></string-name>, <string-name><surname>El-Surmani</surname> <given-names>A</given-names></string-name>, <string-name><surname>Abeid</surname> <given-names>SS.</given-names></string-name></person-group> <article-title>Characterization of virulence factors of <italic>Aeromonas</italic> isolated from children with and without diarrhoea in Tripoli, Libya</article-title>. <source>J Diarrhoeal Dis Res</source>. <year>1999</year>; <volume>17</volume>: <fpage>75</fpage>-<lpage>80</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ben Ali</surname> <given-names>M</given-names></string-name>, <string-name><surname>Ghenghesh</surname> <given-names>KS</given-names></string-name>, <string-name><surname>Ben Aissa</surname> <given-names>R</given-names></string-name>, <string-name><surname>Abuhelfaia</surname> <given-names>A</given-names></string-name>, <string-name><surname>Dufani</surname> <given-names>MA.</given-names></string-name></person-group> <article-title>Etiology of childhood diarrhea in Zliten-Libya</article-title>. <source>Saudi Med J</source>. <year>2005</year>; <volume>26</volume>: <fpage>1759</fpage>-<lpage>65</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rahouma</surname> <given-names>A</given-names></string-name>, <string-name><surname>Klena</surname> <given-names>JD</given-names></string-name>, <string-name><surname>Krema</surname> <given-names>Z</given-names></string-name>, <string-name><surname>Abobker</surname> <given-names>AA</given-names></string-name>, <string-name><surname>Treesh</surname> <given-names>K</given-names></string-name>, <string-name><surname>Franka</surname> <given-names>E</given-names></string-name></person-group>, <italic>et al</italic>. <article-title>Enteric pathogens associated with childhood diarrhea in Tripoli-Libya</article-title>. <source>Am J Trop Med Hyg</source>. <year>2011</year>; <volume>84</volume>: <fpage>886</fpage>-<lpage>91</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><label>27.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Carnahan</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Behram</surname> <given-names>S</given-names></string-name>, <string-name><surname>Joseph</surname> <given-names>SW.</given-names></string-name></person-group> <article-title>Aerokey II: a flexible key for identifying clinical <italic>Aeromonas</italic> species</article-title>. <source>J Clin Microbiol</source>. <year>1991</year>; <volume>29</volume>: <fpage>2843</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><label>28.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Abdullah</surname> <given-names>AI</given-names></string-name>, <string-name><surname>Hart</surname> <given-names>CA</given-names></string-name>, <string-name><surname>Winstanley</surname> <given-names>C.</given-names></string-name></person-group> <article-title>Molecular characterization and distribution of virulence associated genes amongst <italic>Aeromonas</italic> isolates from Libya</article-title>. <source>J Appl Microbiol</source>. <year>2003</year>; <volume>95</volume>: <fpage>1001</fpage>-<lpage>7</lpage>.</mixed-citation></ref>
+<ref id="cit0029"><label>29.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Janda</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Abbott</surname> <given-names>SH.</given-names></string-name></person-group> <article-title>The genus <italic>Aeromonas</italic>: taxonomy, pathogenicity, and infection</article-title>. <source>Clin Microbiol Rev</source>. <year>2010</year>; <volume>23</volume>: <fpage>35</fpage>-<lpage>73</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><label>30.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Albert</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Ansaruzzaman</surname> <given-names>M</given-names></string-name>, <string-name><surname>Talukder</surname> <given-names>KA</given-names></string-name>, <string-name><surname>Chopra</surname> <given-names>AK</given-names></string-name>, <string-name><surname>Kuhn</surname> <given-names>I</given-names></string-name>, <string-name><surname>Rahman</surname> <given-names>M</given-names></string-name></person-group> <italic>et al</italic>. <article-title>Prevalence of enterotoxin genes in <italic>Aeromonas</italic> spp. isolated from children with diarrhea, healthy controls, and the environment</article-title>. <source>J Clin Microbiol</source>. <year>2000</year>; <volume>38</volume>: <fpage>3785</fpage>-<lpage>90</lpage>.</mixed-citation></ref>
+<ref id="cit0031"><label>31.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Carvalho</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Mart&#x00ED;nez-Murcia</surname> <given-names>A</given-names></string-name>, <string-name><surname>Esteves</surname> <given-names>AC</given-names></string-name>, <string-name><surname>Correia</surname> <given-names>A</given-names></string-name>, <string-name><surname>Saavedra</surname> <given-names>MJ.</given-names></string-name></person-group> <article-title>Phylogenetic diversity, antibiotic resistance and virulence traits of <italic>Aeromonas</italic> spp. from untreated waters for human consumption</article-title>. <source>Intern J Food Microbiol</source>. <year>2012</year>; <volume>159</volume>: <fpage>230</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0032"><label>32.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Elkot</surname> <given-names>R</given-names></string-name>, <string-name><surname>Tawil</surname> <given-names>A</given-names></string-name>, <string-name><surname>Said</surname> <given-names>MT</given-names></string-name>, <string-name><surname>Ghenghesh</surname> <given-names>KS.</given-names></string-name></person-group> <article-title>Isolation of <italic>Aeromonas</italic> species from chicken carcases sold for human consumption</article-title>. <source>4<sup>th</sup> Jamahiriya Congress of Medical Sciences, Benghazi, Libya</source>. <year>1998</year>. <comment>November</comment> <fpage>1</fpage>-<lpage>4</lpage>.</mixed-citation></ref>
+<ref id="cit0033"><label>33.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Burke</surname> <given-names>V</given-names></string-name>, <string-name><surname>Cooper</surname> <given-names>M</given-names></string-name>, <string-name><surname>Robison</surname> <given-names>J</given-names></string-name>, <string-name><surname>Gracey</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lesmana</surname> <given-names>M</given-names></string-name>, <string-name><surname>Echeverria</surname> <given-names>P</given-names></string-name></person-group>, <italic>et al.</italic> Hemagglutination patterns of <italic>Aeromonas</italic> spp. <article-title>in relation to biotype and source</article-title>. <source>J Clin Microbiol</source>. <year>1984</year>; <volume>19</volume>: <fpage>39</fpage>-<lpage>43</lpage>.</mixed-citation></ref>
+<ref id="cit0034"><label>34.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>&#x00D8;rmena</surname> <given-names>&#x00D8;</given-names></string-name>, <string-name><surname>Reguea</surname> <given-names>MQ</given-names></string-name>, <string-name><surname>Tom&#x00E9;s</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Granumc</surname> <given-names>PE.</given-names></string-name></person-group> <article-title>Studies of aerolysin promoters from different <italic>Aeromonas</italic> spp. Microbial Pathogenesis</article-title>. <year>2003</year>; <volume>35</volume>: <fpage>189</fpage>-<lpage>96</lpage>.</mixed-citation></ref>
+<ref id="cit0035"><label>35.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Xu</surname> <given-names>XJ</given-names></string-name>, <string-name><surname>Ferguson</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Popov</surname> <given-names>VL</given-names></string-name>, <string-name><surname>Houston</surname> <given-names>CW</given-names></string-name>, <string-name><surname>Peterson</surname> <given-names>JW</given-names></string-name>, <string-name><surname>Chopra</surname> <given-names>AK.</given-names></string-name></person-group> <article-title>Role of a cytolytic enterotoxin in Aeromonas-mediated infections: development of transposon and isogenic mutants</article-title>. <source>Infect Immun</source>. <year>1998</year>; <volume>66</volume>: <fpage>3501</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0036"><label>36.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ottaviani</surname> <given-names>D</given-names></string-name>, <string-name><surname>Parlani</surname> <given-names>C</given-names></string-name>, <string-name><surname>Citterio</surname> <given-names>B</given-names></string-name>, <string-name><surname>Masini</surname> <given-names>L</given-names></string-name>, <string-name><surname>Leoni</surname> <given-names>F</given-names></string-name>, <string-name><surname>Canonico</surname> <given-names>C</given-names></string-name></person-group>, <italic>et al</italic>. <article-title>Putative virulence properties of Aeromonas strains isolated from food, environmental and clinical sources in Italy: A comparative study</article-title>. <source>Intern J Food Microbiol</source>. <year>2011</year>; <volume>144</volume>: <fpage>538</fpage>-<lpage>45</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

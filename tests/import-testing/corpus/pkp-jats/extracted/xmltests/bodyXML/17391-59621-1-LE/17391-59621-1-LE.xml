@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">17391-59621-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Breast tumors in PyMT transgenic mice expressing mitochondrial catalase have decreased labeling for macrophages and endothelial cells.</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Fatemie</surname>
+<given-names initials="S.">Sy</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib> 
+<contrib contrib-type="author">
+<name>
+<surname>Goh</surname>
+<given-names initials="J.">Jorming</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Pettan-Brewer</surname>
+<given-names initials="C.">Christina</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Ladiges</surname>
+<given-names initials="W.">Warren</given-names>
+</name>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<aff id="aff0001">Department of Comparative Medicine, University of Washington, Seattle, WA</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001"><label>#</label>Corresponding author, <email>wladiges@u.washington.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-12-08"><day>08</day><month>12</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<history>
+<date date-type="received" iso-8601-date="2012-02-12"><day>12</day><month>02</month><year>2012</year></date>
+<date date-type="rev-recd" iso-8601-date="2012-04-16"><day>16</day><month>04</month><year>2012</year></date>
+<date date-type="accepted" iso-8601-date="2012-04-16"><day>16</day><month>04</month><year>2012</year></date>
+</history>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p>We show by immunohistochemical labeling that prominent cell types in the tumor microenvironment of PyMT transgenic mice are tumor-associated macrophages (TAMs) and endothelial cells, and that both populations are decreased in the presence of mitochondrial targeted catalase (mCAT). This observation suggests that mitochondrial ROS can drive tumor invasiveness in conjunction with the presence of TAMs and increased angiogenesis. Since primary PyMT tumor cells expressing mCAT undergo increased apoptosis, mitochondrial antioxidants might be attractive anti-tumor agents.</p>
+</abstract>
+<counts>
+<fig-count count="4"/>
+<table-count count="0"/>
+<ref-count count="6"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front><body>
+<sec>
+<title></title>
+<p>The oxidative stress theory of aging predicts that attenuation of reactive oxygen species (ROS) would delay aging and age-related diseases. We have shown that mice with the human catalase gene targeted to their mitochondria (mCAT) have decreased cellular levels of mitochondrial ROS in association with increased lifespan (<xref ref-type="bibr" rid="cit0001">1</xref>) and decreased incidence and severity of age-related pathology (<xref ref-type="bibr" rid="cit0002">2</xref>). In particular, old mice expressing mCAT had reduced non-hematopoeitic tumor burden suggesting that age-associated malignant lesions were suppressed in the absence of excess levels of mitochondrial ROS. We showed the potential involvement of the tumor microenvironment in a follow up publication indicting that the tumor suppression by mCAT occurred mainly in the invasive phase of tumor progression and metastasis, and that cells in the tumor microenvironment were likely key players (<xref ref-type="bibr" rid="cit0003">3</xref>). We report in this short note that prominent cell types in the tumor microenvironment of PyMT mice were tumor-associated macrophages (TAMs) and endothelial cells, and that both populations were decreased in the presence of mCAT.</p>
+<p>We used F4/80 and CD34 to label TAMs and endothelial cells, respectively. Formalin-fixed mammary gland sections from samples previously described were immunostained according to our established procedure (<xref ref-type="bibr" rid="cit0003">3</xref>). The number of F4/80 or CD34 labeled cells was determined by counting positive cells in a grid of eight squares encompassing the entire plane of view at 20X magnification per slide. The labeling index was calculated as the average per cent positive cells. As can be seen in <xref ref-type="fig" rid="f0001">Figure 1</xref>, F4/80 is reduced in primary tumors from PyMT mCAT positive mice compared to primary tumors from PyMT wild type mice, with respective labeling indices of 58&#x00B1;3 per cent and 10&#x00B1;2, p&#x2264;0.02 (<xref ref-type="fig" rid="f0002">Figure 2</xref>) suggesting a reduction in TAMs. A reduction in malignancy in association with a decreased TAM population is consistent with observations by Lin et al., (<xref ref-type="bibr" rid="cit0004">4</xref>) suggesting that TAMs play a key role in regulating tumor growth in this model. The authors went on to describe a reduction in angiogenesis associated with the decrease in TAMs and reduced tumor malignancy. We show similar findings in our tumors from mCAT positive PyMT mice, with decreased labeling for CD34 positive endothelial cells compared to tumors from wild type PyMT mice (<xref ref-type="fig" rid="f0003">Figure 3</xref>). The difference in labeling index between 13&#x00B1;1 and 4&#x00B1;0.4, respectively, was significant at p&#x2264;.0.05 (<xref ref-type="fig" rid="f0002">Figure 2</xref>). The data suggest that mitochondrial ROS can drive tumor invasiveness via TAMs and increased angiogenesis.</p>
+<fig id="f0001"><label>Figure 1</label><caption><title>F4/80 labeling for macrophages (brown stain) is decreased in primary breast tumors from PyMT transgenic mice expressing mCAT compared to primary tumors from non-expressing PyMT mice.</title></caption>
+<graphic xlink:href="17391-59621-1-LE_F0001.jpg"/>
+</fig>
+<fig id="f0002"><label>Figure 2</label><caption><title>The presence of mCAT in PyMT tumor cells is associated with a decreased labeling index (per cent) for F4/80 (macrophages) and CD34 (vascular endothelial cells) and an increased labeling index for caspase 3 (apoptosis). N = 3-4 per cohort, *p&#x2264;0.05.</title></caption>
+<graphic xlink:href="17391-59621-1-LE_F0002.jpg"/>
+</fig>
+<fig id="f0003"><label>Figure 3</label><caption><title>CD34 labeling (brown stain) is decreased in primary breast tumors from PyMT transgenic mice expressing mCAT suggesting a decrease in angiogenesis compared to primary tumors from non-expressing PyMT mice.</title></caption>
+<graphic xlink:href="17391-59621-1-LE_F0003.jpg"/>
+</fig>
+<p>We previously showed that mCAT positive PyMT tumor cells had a decreased proliferative capacity by ki-67 labeling (<xref ref-type="bibr" rid="cit0003">3</xref>). In order to determine if apoptosis was a contributing factor, we labeled primary tumor cells with caspase 3 as described (<xref ref-type="bibr" rid="cit0005">5</xref>). <xref ref-type="fig" rid="f0004">Figure 4</xref> shows that tumors from mCAT positive PyMT mice had increased labeling, 11.8&#x00B1;0.8 percent, compared to tumors from wild type PyMT mice, 3.6&#x00B1;0.4 per cent, p&#x2264;0.05, respectively, (<xref ref-type="fig" rid="f0002">Figure 2</xref>) suggesting that tumor cells expressing mCAT were adversely affected by an increase in apoptosis. We speculate that mitochondrial ROS signaling drives stromal cell pro-tumor activity and when this is attenuated by mCAT, stromal cells undergo apoptosis resulting in decreased tumor growth. The increased apoptosis would be consistent with the decrease in angiogenesis. Therefore, catalase mimetics that attenuate mitochondrial ROS (<xref ref-type="bibr" rid="cit0006">6</xref>) might be attractive anti-tumor agents.</p>
+<fig id="f0004"><label>Figure 4</label><caption><title>Caspase 3 labeling (brown cytoplasmic stain) is decreased in primary breast tumors from PyMT transgenic mice expressing mCAT suggesting increased apoptosis, compared to primary tumors from non-expressing PyMT mice</title></caption>
+<graphic xlink:href="17391-59621-1-LE_F0004.jpg"/>
+</fig>
+</sec>
+</body>
+<back>
+<ack><title>Acknowledgements.</title>
+<p>Presented in part at the 2011 Nathan Shock Center Annual Conference on Aging, Inflammation in Aging and Age-related Disease, Mayan Ranch, Bandera, Texas, USA. This research was supported by NIH/NCI grant R21 CA140916 (WCL) and NIA grant P30 AG13280, Project 3 (WCL).</p></ack>
+<ref-list id="references"><title>References</title>
+<ref id="cit0001"><label>1</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Schriner</surname> <given-names>SE</given-names></string-name>, <string-name><surname>Linford</surname> <given-names>NJ</given-names></string-name>, <string-name><surname>Martin</surname> <given-names>GM</given-names></string-name>, <string-name><surname>Treuting</surname> <given-names>P</given-names></string-name>, <string-name><surname>Ogburn</surname> <given-names>GE</given-names></string-name>, <string-name><surname>Emond</surname> <given-names>M</given-names></string-name>, <string-name><surname>Coskun</surname> <given-names>PE</given-names></string-name>, <string-name><surname>Ladiges</surname> <given-names>WC</given-names></string-name>, <string-name><surname>Wolf</surname>, <given-names>N</given-names></string-name>, <string-name><surname>Van Remmen</surname> <given-names>H</given-names></string-name>, <string-name><surname>Wallace</surname> <given-names>DC</given-names></string-name>, <string-name><surname>Rabinovitch</surname> <given-names>PS.</given-names></string-name></person-group> <article-title>Extension of murine life span by overexpression of catalase targeted to mitochondria.</article-title> <source><italic>Science.</italic></source> <year>2005</year> <comment>Jun 24</comment>;<volume>308</volume>(<issue>5730</issue>):<fpage>1909</fpage>&#x2013;<lpage>11</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Treuting</surname> <given-names>PM</given-names></string-name>, <string-name><surname>Linford</surname> <given-names>NJ</given-names></string-name>, <string-name><surname>Knoblaugh</surname> <given-names>SE</given-names></string-name>, <string-name><surname>Emond</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Morton</surname> <given-names>JF</given-names></string-name>, <string-name><surname>Martin</surname> <given-names>GM</given-names></string-name>, <string-name><surname>Rabinovitch</surname> <given-names>PS</given-names></string-name>, <string-name><surname>Ladiges</surname> <given-names>WC.</given-names></string-name></person-group> <article-title>Reduction of age-associated pathology in old mice by overexpression of catalase in mitochondria.</article-title> <source>J Gerontol A Biol Sci Med Sci</source> <year>2008</year>, <volume>63</volume>:<fpage>813</fpage>&#x2013;<lpage>822</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Goh</surname> <given-names>J</given-names></string-name>, <string-name><surname>Enns</surname> <given-names>L</given-names></string-name>, <string-name><surname>Fatemie</surname> <given-names>S</given-names></string-name>, <string-name><surname>Hopkins</surname> <given-names>H</given-names></string-name>, <string-name><surname>Morton</surname> <given-names>J</given-names></string-name>, <string-name><surname>Pettan-Brewer</surname> <given-names>C</given-names></string-name>, <string-name><surname>Ladiges</surname> <given-names>W.</given-names></string-name></person-group> <article-title>Mitochondrial targeted catalase suppresses invasive breast cancer in mice</article-title>. <source>BMC Cancer</source>, <year>2011</year> <month>May 23</month>;<volume>11</volume>:<fpage>191</fpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Lin</surname> <given-names>EY</given-names></string-name>, <string-name><surname>Jones</surname> <given-names>JG</given-names></string-name>, <string-name><surname>Li</surname> <given-names>P</given-names></string-name>, <string-name><surname>Zhu</surname> <given-names>L</given-names></string-name>, <string-name><surname>Whitney</surname> <given-names>KD</given-names></string-name>, <string-name><surname>Muller</surname> <given-names>WJ</given-names></string-name>, <string-name><surname>Pollard</surname> <given-names>JW.</given-names></string-name></person-group> <article-title>Progression to malignancy in the Polyoma Middle T Oncoprotein mouse breast cancer model provides a reliable model for human diseases</article-title>. <source>Am J Pathol</source> <year>2003</year>, <volume>163</volume>:<fpage>2113</fpage>&#x2013;<lpage>2126</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ladiges</surname> <given-names>WC</given-names></string-name>, <string-name><surname>Knoblaugh</surname> <given-names>SE</given-names></string-name>, <string-name><surname>Morton</surname> <given-names>JF</given-names></string-name>, <string-name><surname>Korth</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Sopher</surname> <given-names>BL</given-names></string-name>, <string-name><surname>Baskin</surname> <given-names>CR</given-names></string-name>, <string-name><surname>MacAuley</surname> <given-names>A</given-names></string-name>, <string-name><surname>Goodman</surname> <given-names>AG</given-names></string-name>, <string-name><surname>LeBoeuf</surname> <given-names>RC</given-names></string-name>, <string-name><surname>Katze</surname> <given-names>MG.</given-names></string-name></person-group> <article-title>Pancreatic &#x00DF;cell failure and diabetes in mice with a deletion mutation of the endoplasmic reticulum stress response gene P58IPK</article-title>. <source>Diabetes</source>. <year>2005</year> <month>Apr;</month> <volume>54</volume>(<issue>4</issue>):<fpage>1074</fpage>&#x2013;<lpage>81</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ladiges</surname> <given-names>WC</given-names></string-name>, <string-name><surname>Wanagat</surname> <given-names>J</given-names></string-name>, <string-name><surname>Preston</surname> <given-names>B</given-names></string-name>, <string-name><surname>Loeb</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Rabinovitch</surname> <given-names>PS</given-names></string-name></person-group>, <article-title>A mitochondrial view of aging, reactive oxygen species and metastatic cancer</article-title>. <source>Aging Cell</source>, <year>2010</year> <month>Aug;</month><volume>9</volume>(<issue>4</issue>):<fpage>462</fpage>&#x2013;<lpage>5</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

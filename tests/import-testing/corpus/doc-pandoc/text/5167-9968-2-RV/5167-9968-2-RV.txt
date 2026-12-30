@@ -1,0 +1,137 @@
+﻿Evaluation of the magnetic field requirements for nanomagnetic gene transfection
+
+A Fouriki1, N Farrow1,2, MA Clements1,2, J Dobson1,2,3
+
+    1. Institute for Science & Technology in Medicine, Thornburrow Drive, Hartshill, Stoke-on-Trent ST4 7QB United Kingdom
+
+    2. nanoTherics Limited, Guy Hilton Research Centre, Thornburrow Drive,Hartshill, Stoke-on-Trent ST4 7QB United Kingdom
+
+    3. Department of Materials Science & Engineering, University of Florida, Gainesville, Florida, USA  32611
+
+
+
+
+
+Abstract
+
+In order to examine the effects of magnet distance (and by proxy, field strength) on nanomagnetic transfection efficiency, non-viral magnetic nanoparticle-based transfection was evaluated using both static and oscillating magnet arrays. Fluorescence intensity (firefly luciferase) of transfected H292 cells showed no increase using a 96-well NdFeB magnet array when the magnets were 5 mm from the cell culture plate or nearer. At 6 mm and higher, fluorescence intensity decreased systematically. In all cases, fluorescence intensity was higher when using and oscillating array compared to a static array. For distances closer than 5 mm, the oscillating system also outperformed Lipofectamine 2000TM.
+
+
+
+Over the last decade, new magnetic technologies have been developed to improve the uptake and expression of DNA and siRNA in cells growing in culture (Dobson, 2006; Plank et al., 2003). The use of magnetic nanoparticles for DNA delivery  was first exemplified by Mah et al. in 2000 (Mah et al., 2000; Mah et al., 2002). In those studies, adeno-associated viral vectors coding for the green fluorescent protein (GFP) were coupled to micron-sized magnetic nanoparticles and introduced into HeLa cell cultures. High field / high gradient NdFeB magnets were placed beneath the cell culture plate to concentrate the vectors at a specific location within the cell culture and it was shown to improve both targeting and speed of transfection. 
+
+Following on from that work, Scherer, Plank and others developed a non-viral alternative of this technology, known as magnetofection, in which DNA was coupled directly to magnetic nanoparticles via charge interactions (Scherer et al., 2002; Plank et al., 2003). In this technique, particle/DNA complexes are taken up via endocytosis mechanisms and, once inside the cell, proton pumps are activated which rupture the endosome and release the DNA (Huth et al., 2004; Sauer et al., 2009).
+
+More recently, the use of a combination of translational magnetic forces acting on the particles along the z-axis and oscillation of the field or magnet arrays in the x-y plane has been shown to improve transfection efficiency when compared to both cationic lipid complexes and static magnetofection (Dobson & Batich, 2005; Kamau et al., 2006; McBain et al., 2008; Pickard & Chari, 2010) (Figure 1). This has recently been extended to the transport of magnetic-DNA carriers through viscous gels (MacDonald et al., 2010).
+
+Figure 1: Proposed mechanism of oscillating nanomagnetic transfection (after Schillinger et al., 2005). Plasmid DNA or siRNA is attached to magnet nanoparticles and incubated with cells in culture (left). An oscillating magnet array below the surface of the cell culture plate pulls the particle into contact with the cell membrane (i) and drags the particles from side-to-side across the cells (ii), mechanically stimulating endocytosis (iii). Once the particle/DNA complex is endocytosed, proton sponge effects rupture the endosome (iv) releasing the DNA (v) which then transcribes the target protein (vi).
+
+
+In all of these cases, the force exerted on the particle is proportional to both the field strength and field gradient (Pankhurst et al., 2003). As such, it is important to understand the effects of these parameters on transfection efficiency in order to improve both in vitro nanomagnetic transfection and, more importantly, to develop the technology for in vivo targeting and transfection. In order to understand the relationship between field strength/gradient and transfection efficiency, we have evaluated luciferase activity, a proxy of protein production, as a function of magnet distance in both static and oscillating systems and compared them to one of the leading cationic lipid transfection agents, Lipofectamine 2000TM.
+
+
+
+
+Results and Discussion
+
+In order to determine the optimal working distance between the magnet and cell culture for the improvement of transfection efficiency in NCI-H292 cells magnet arrays were rearranged in the following format: In column 1 magnet discs were positioned 3mm beneath the cell surface of the 96-well plate. Following, in columns 3, 5, 7, 9 and 11 the magnet discs were rearranged so the distance between the magnet and the cell surface (bottom of the culture plate) was at 3mm, 4mm, 5mm, 6mm, 7mm and 8mm correspondingly (Figure 2). 
+
+
+
+
+	
+
+
+
+
+
+
+
+
+Figure 2: Redcliffe MagScan image of a nanoTherics Limited magnet array obtained at 3 mm distance between the scanning probe and the magnet surface. This magnet array has been rearranged for the purposes of the experiment as described earlier, to gradually increase the distance between the magnet array and the cell culture between 3mm to 8mm. At the centre of the wells in column 1 (at 3 mm distance) the highest magnetic field was obtained reaching 101 mT.      
+
+
+The same magnet array mapped in Figure 2 was used in the next experiment   to investigate the magnetofection levels of NCI-H292 cells when transfected with Chemicell Polymag nanoparticles at different magnet distances during 2hr exposure. 
+
+
+ 
+       
+
+
+
+
+
+Figure 3: Luciferase activity in NCI-H292 human lung mucoepidermoid carcinoma cells transfected with pCIKLux luciferase reporter construct using Chemicell Polymag particles (“No magnet”, “Static field” and “Oscillating field“ ), Lipofectamine (LF2000) and DNA (control). Transfections were performed in 96-well tissue culture plates using 0.1 μg of 0.2mg/ml pCIKLux DNA/well for 2 hours. The 96-well plates were placed above the magnets in a distance ranging between 3mm and 8mm. The data obtained were expressed as mean ± standard error of mean (SEM) relative light units (RLU)/mg protein (N = 12) for 200µm/2Hz oscillation amplitude.
+
+Results from the 2 hr transfection of NCI-H292 cells presented in Figure 3 show that, regardless of magnet distance, luciferase activity using the oscillating field was significantly higher than static magnetofection (P<0.001). It was also observed that the highest level of activity was obtained at 3mm distance between the magnet and the cell surface, though there was no statistically significant improvement when compared to 4mm, 5mm, 6mm and 7mm distance. At distances below 6 mm, the oscillating system outperformed Lipofectamine 2000TM at both 2 hr and 6 hr transfection durations (P<0.01).
+ 
+The significant drop-off in luciferase activity between 7 mm and 8 mm was seen in both the oscillating and static systems. In Figure 4, luciferase activity obtained by the transfection of NCI-H292 cells shown in Figure 3 was compared with the corresponding magnetic field strength. This shows that protein production increases with increasing field strength up to a point. At fields higher than 40 mT, there does not appear to be a corresponding increase in luciferase activity. These observations give an indication of the field parameters required to translate the technology from multi-well plates to in vivo systems. At all field strengths (magnet distances) tested, luciferase expression was higher in the oscillating system compared to the static magnet array (Figure 4).
+
+  
+
+
+
+  
+
+
+
+
+
+
+
+Figure 4: Luciferase activity in NCI-H292 cells transfected with pCIKLux luciferase reporter construct using Chemicell Polymag particles (“Static field” and “Oscillating field“ ). Transfections were performed in 96 well tissue culture plates using 0.1 μg of 0.2mg/ml pCIKLux DNA/well with 2 hours transfection time at 200 µm/2Hz oscillation amplitude. 
+
+As part of the optimization of magnetic nanoparticle-based transfection technique, it is necessary to understand the effects of magnetic field strength and distance on transfection efficiency and protein production. The effect of the gradually increased distance between the magnet array and the cell culture revealed that the highest luciferase expression levels of NCI-H292 cells were achieved at the closest spacing between the magnet and the cells (3 mm). However, the difference in luciferase expression was not statistically significant when compared to 4 mm and 5 mm distance, providing scope for potentially transfecting cultured tissue explants with this technique. These results demonstrate that there is a plateau effect beyond which transfection efficiency is not improved. 
+
+As the forces generated on the particle/plasmid complex are in the picoNewton range, effects on cell membrane integrity will be negligible. The primary mechanism for uptake is likely to be via increased endocytosis due to mechanical stimulation as has been seen in previous studies of magnetic ion channel activation (Cartmell et al., 2002; Dobson et al., 2006; Dobson, 2008). Though this mechanical stimulation can potentially affect downstream protein production in mechanoresponsive cells, reporter constructs such as luciferase and Green Fluorescent Protein (GFP) will be dependent upon cell entry and transcription rather than anomalous protein expression (Cartmell et al., 2002;).
+
+It should be noted here that luciferase activity is not directly related to the number/percentage of cells transfected but rather is a proxy for protein/enzyme production. The technique was used here to provide a rapid and quantitative direct comparison between sample groups under the same experimental conditions at different magnet distances in order to determine the effects of field strength and gradient and, by proxy, magnetic force on protein/enzyme production. It was observed that the magnefect-nanoTM oscillating field system showed improved luciferase expression when compared to both static field and Lipofectamine 2000TM (2 hrs & 6 hrs). Such increases in luciferase activity as well as increases in transfection efficiency using green fluorescent protein (GFP) have been reported in earlier studies of oscillating magnetic systems (Kamau et al., 2006; McBain et al., 2008; Pickark & Chari, 2010). This is important as cationic lipid-mediated gene delivery or lipofection, is the most widely used non-viral in vitro transfection method. These results provide evidence of threshold effects in nanomagnetic transfection which could be further investigated and exploited in the determination of field parameters for the translation of this technology from in vitro to in vivo studies.
+
+Methods
+
+Materials and Reagents
+
+The eukaryotic expression plasmid pCIKLux carrying a luciferase reporter gene was complexed with different Polymag® particles (diameter 100nm) which were purchased from Christian Plank (OZB composition-CP.X111.77), OzBiosciences (Marseille, France), and Chemicell (Berlin, Germany). The pCI/pCIKLux plasmid DNA was kindly donated by the UK Cystic Fibrosis Gene Therapy Consortium. NdFeB magnets were purchased from magnet Sales (Swindon, UK). Luciferase assay reagents were purchased from Promega (Southampton, UK). All cell culture reagents were supplied by Sigma-Aldrich (Dorset, UK), and Biosera (Sussex, UK).
+
+Magnet Arrays
+
+Static and oscillating arrays of NdFeB magnets configured for 96-well plate transfections were supplied by nanoTherics, Ltd. Magnetic fields were mapped using a Redcliffe Magtronics MagScan500. For static field experiments, the cell culture plates were placed directly above the magnet array and both were transferred into an incubator for the duration of transfection. For oscillating field experiments, the cell culture plates were placed directly above the magnet array holder, mounted onto a computer-controlled slide assemply (magnefect-nano, nanoTherics, Ltd). The cell culture plate and magnefect-nano oscillating system were transferred into an incubator for the duration of transfection and were interfaced to control electronics outside the incubator. Oscillating array experiments were performed at 2 Hz oscillation frequency and 200 μm amplitude. 
+
+Mammalian Cell Treatment before Transfection
+
+Human lung mucoepidermoid carcinoma cells (NCI-H292) were maintained in RPMI 1640 culture medium supplemented with 10% foetal calf serum, 100U/ml penicillin, 0.1 mg/ml streptomycin, 0.25 μg/ml amphortericin B and 2mM L-glutamine. Before transfection, cells were seeded into 96-well tissue culture plates (from Iwaki) at a density of 2 x 104 cells per well and incubated at 37ºC and 5.0% CO2 for a period of 24 hours to allow cells to adhere to the bottom of the wells.
+
+Transfection Conditions: Magnet transfection
+
+All transfections were performed in 100 μl of serum free (SF) RPMI medium using 0.1 μg of 0.2mg/ml pCIKLux DNA and 0.1 μl of Polymag per well.  Following the addition of reagents, the cell culture plates were transferred to an incubator at 37ºC, 5% CO2, and placed above the static and oscillating magnetic fields for 2hr. At 2hr post transfection, the medium was replaced with 100μl of RPMI 1640 supplemented with 10% foetal calf serum, 100U/ml penicillin, 0.1 mg/ml streptomycin, 0.25 μg/ml amphortericin B and 2mM L-glutamine and cell culture plates were transferred back into the incubator for 48hr before analysis. DNA/particle concentrations were determined from DNA binding curves. The amount of bound and unbound DNA was measured using an Eppendorf Biophotometer
+
+Transfection Conditions: Lipofectamine 2000TM
+
+NCI-H292 cells were maintained as described above and seeded into 96-well tissue culture plates. Lipofectamine 2000TM transfections were performed in SF RPMI medium using 0.1 μg of 0.2mg/ml pCIKLux DNA and 0.3 μg of Lipofectamine 2000TM per well following the manufacturer’s recommended protocol. Cells transfected with 0.1 μg of 0.2mg/ml pCIKLux DNA (DNA only) and cells exposed to SF medium (medium only) were used as control samples. At 2hr post transfection, the medium of all samples was replaced with 100 μl of RPMI 1640 medium supplemented with 10% foetal calf serum, 100U/ml penicillin, 0.1 mg/ml streptomycin, 0.25 μg/ml amphortericin B and 2mM L-glutamine and the cell culture plates were transferred back into the incubator for 48hr before analysis.
+
+
+Luciferase Assay
+
+At 48hr post transfection, the medium was removed from all samples and cells were lysed by the addition of 30 μl per well of cell reporter lysis buffer (Promega). Samples were assayed for Luciferase activity by mixing 10 μl of cell lysate with 30 μl of Luciferase assay substrate (Promega) and by measuring the emitted light in relative light units (RLU) using a Lumat LB 9507 luminometer (Berthold Technologies).  
+
+The samples’ total protein concentration was assayed for the determination of RLU/mg protein. The protein content of each sample was measured by using a BCA assay (Pierce) following manufacturers recommended protocol. Absorbance was recorded at 630nm using a Dynatech MR5000 plate reader and a standard curve was produced using serial dilutions of bovine serum albumin protein (BSA) (0-2 mg/ml) to determine the protein content of each sample.    
+
+References
+Cartmell, SH, J Dobson, S Verschueren, A El Haj  (2002) Development of magnetic particle techniques for long-term culture of bone cells with intermittent mechanical activation. IEEE Transactions on NanoBioscience 1: 92-97.
+Dobson, J, SH Cartmell, A Keramane, AJ El Haj (2006) A magnetic force mechanical conditioning bioreactor for tissue engineering, stem cell conditioning and dynamic in vitro screening. IEEE Trans. NanoBiosci. 5: 173-177.
+Dobson, J (2006) Magnetic nanoparticle-based gene delivery. Gene Ther. 13: 283-287.
+Dobson J and CD Batich. Gene Delivery. Patent Pending (Application No. WO2006111770 – Filed: 2005).
+Dobson, J (2008) Remote control of cellular behavior with magnetic nanoparticles. Nature Nanotechnology 3: 139-143.
+Huth, S, Lausier J, Gersting SW, Rudolph C, Plank C, Welsch U, Rosenecker J (2004) Insights into the mechanism of magnetofection using PEI-based magnetofection for gene transfer. J. Gene Med. 2004; 6: 923-936.
+Kamau SW, Hassa PO, Steitz B, Petri-Fink A, Hofmann H, Hoffmann-Amtenbrink M, von Rechenberg B, Hottinger MO (2006) Enhancement of the efficiency of non-viral gene delivery by application of pulsed magnetic field. Neucl. Acid Res. 34: e40.
+MacDonald, C, G Friedman, J Alamia, K Barbee, B Polyak (2010) Time-varied magnetic field enhances transport of magnetic nanoparticles in viscous gel. Nanomedicine 5: 65-76.
+Mah, C, I Zolotukhin, TJ Fraites, J Dobson, C Batich, BJ Byrne (2000) Microsphere-mediated delivery of recombinant AAV vectors in vitro and in vivo. Molec. Ther. 1(5): S239.
+Mah C, TJ Fraites, I Zolotukhin, SH Song, TR Flotte, J Dobson, C Batich, BJ Byrne (2002) Improved method of recombinant AAV2 delivery for systemic targeted gene therapy. Molec. Ther. 6: 106-112.
+McBain, S, U Griesenbach, S Xenariou, A Keramane, CD Batich, EWFW Alton, J Dobson (2008) Magnetic nanoparticles as gene delivery agents: enhanced transfection in the presence of oscillating magnet arrays. Nanotechnology 19: 405102 (5pp).
+Plank, C, Schillinger U, Scherer F, Bergemann C, Remy JS, Krotz F, Anton M, Lausier J, Rosenecker, J (2003) The magnetofection method: using magnetic force to enhance gene therapy. Biol. Chem. 384: 737-747.
+Sauer AM, De Bruin KG, Ruthardt N, Mykhaylyk O, Plank C, Brauchle C (2009) Dynamics of magnetic lipoplexes studied by single particle tracking in living cells. J. Control Release 137: 136-145.
+Scherer, F, M Anton, U Schillinger, J Henke, C Bergemann, A Kruger, B Gansbacher, C Plank (2002) Magnetofection: enhancing and targeting gene delivery by magnetic force in vitro and vivo. Gene Ther 2: 102-109.
+Schillinger, U, T Brill, C Rudolph, S Huth, S Gersting, F Krötz, J Hirschberger, C Bergemann, C Plank (2005) Advances in magnetofection – magnetically guided nucleic acid delivery. J. Magn. Magn. Mater. 293: 501-508.
+Pankhurst, QA, J Connoly, SK Jones, J Dobson (2003) Applications of magnetic nanoparticles in biomedicine. J. Phys. D. 36: R167-R181.
+Pickard, M and D Chari (2010) Enhancement of magnetic nanoparticle-mediated gene transfer to astrocytes by ‘magnetofection’: effects of static and oscillating fields. Nanomedicine 5: 217-232.
+

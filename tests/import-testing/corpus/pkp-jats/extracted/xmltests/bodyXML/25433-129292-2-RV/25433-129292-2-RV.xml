@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">25433-129292-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>An evaluation of the socio-demographic determinants of dental anxiety in patients scheduled for intra-alveolar extraction</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>EGBOR</surname>
+<given-names initials="P.E.">PETER ESEZOBOR</given-names>
+</name>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>AKPATA</surname>
+<given-names initials="O.">OSAGIE</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<p><bold>Background:</bold> Studies on anxiety in patients having intra-alveolar extraction as well as the effect of patient&#x2019;s socio-demographic characteristics influencing level of associated anxiety are few in our clime. The aim of this study was to statistically analyze the socio-demographic determinants of dental anxiety in patients scheduled for intra-alveolar extraction.</p>
+<p><bold>Methods:</bold> A cross-sectional study was conducted among ninety three consecutive patients attending the outpatient clinic of the Department of Maxillofacial Surgery, University of Benin Teaching Hospital for intra-alveolar extraction in the months of November and December 2013. An interview based questionnaire- Corah Dental Anxiety Scale Revised (DAS-R) was administered to evaluate levels of dental anxiety. Socio- demographic characteristics of the subjects were recorded. Descriptive statistics and regression models were done with the independent variables (socio-demographic factors) and the dependent variable being the DAS-R. A P- value of &#x003C;0.05 was considered significant.</p>
+<p><bold>Results:</bold> The internal consistency of the scale used as determined by Cronbach alpha was 0.76. Mean DAS score was 8.12 &#x00B1; 2.58. Dental anxiety and age of subjects showed significant inverse relationship. Females had a higher mean DAS score (8.76) than the males (7.37) (P= 0.006). Residence (urban/rural) was not statistically significant. Singles reported the highest DAS score (9.41) (P= 0.006). The educational level attained was significantly related to dental anxiety (P= 0.005). Those with secondary school education had the highest DAS score (9.26). Class V social status had the highest mean anxiety score (P = 0.012). Stepwise linear regression showed that the best predictors for dental anxiety were gender (P = 0.008) and marital status (P= 0.026).</p>
+<p><bold>Conclusion:</bold> This present study demonstrates that gender and marital status are the predictive factors for dental anxiety in the overall management of patients indicated for intra-alveolar extraction.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>Socio-demographic</kwd>
+<kwd>determinants</kwd>
+<kwd>dental anxiety</kwd>
+<kwd>intra-alveolar extraction</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="3"/>
+<ref-count count="30"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Dental anxiety is historically deeply rooted in people (<xref ref-type="bibr" rid="cit0001">1</xref>) and has been found to be closely related to dental fear. Fear is an unpleasant emotion or effect consisting of psychophysiological changes in response to realistic threat or danger to one&#x2019;s own experience (<xref ref-type="bibr" rid="cit0003">2</xref>). It is an emotional response to objective danger. Anxiety and its associated symptoms however, are anticipatory in nature; that is, they are often felt when a stimulus is not present or readily identifiable (<xref ref-type="bibr" rid="cit0002">2</xref>,<xref ref-type="bibr" rid="cit0003">3</xref>).</p>
+<p>The anxious dental patient requires extra management skills from the dentist to allow for proper and effective treatment and follow up. It has been reported that patients were more anxious when their treatment involved invasive procedure such as Oral Surgeries (<xref ref-type="bibr" rid="cit0004">4</xref>). The prevalence of dental anxiety is as varied as the studies carried out with prevalence rate ranging from as low as 4.2% to as high as 42% (<xref ref-type="bibr" rid="cit0004">4</xref>-<xref ref-type="bibr" rid="cit0006">6</xref>). Various factors have been attributed to dental patients having anxiety and these include socio-demographic, nature of dental treatment, behavioral and psychological variables (<xref ref-type="bibr" rid="cit0007">7</xref>-<xref ref-type="bibr" rid="cit0009">9</xref>).</p>
+<p>Dental anxiety has been previously assessed using the Corah Dental Anxiety Scale, Revised (DAS-R) and the scale is considered a simple, easy to score, short, valid and reliable test for dental visit associated anxiety (<xref ref-type="bibr" rid="cit0010">10</xref>,<xref ref-type="bibr" rid="cit0011">11</xref>) .</p>
+<p>Generally, studies (<xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0012">12</xref>, <xref ref-type="bibr" rid="cit0013">13</xref>) on anxious dental patients have been approached from relationship of anxiety to the various treatment options available in the specialties of dentistry. However, there appears to be paucity of literature on the effect of the patients&#x2019; socio-demographic variables on their degree of anxiety in Nigeria. The aim of this study was therefore to determine the effect of socio-demographic variables on dental anxiety among patients attending the oral and maxillofacial outpatient clinic for extraction at the University of Benin Teaching Hospital, Benin City, Nigeria.</p>
+</sec>
+<sec id="s0002">
+<title>Materials and Methods</title>
+<p>Personal interview questionnaire-based cross-sectional study was conducted between November and December 2013 among consecutive patients attending the out-patient clinic of the Department of Oral and Maxillofacial surgery for intra-alveolar extraction. Patients eighteen years and above were recruited. Ethical approval was obtained from the research ethics committee of the hospital and informed consent was obtained from each study participant.</p>
+<p>The socio-demographic characteristics of the patients such as age, gender, marital status, level of education, area of residence and number of previous dental visit. The socio-economic status of study subjects was based on a social classification described by Opeodu and Arowojolu (<xref ref-type="bibr" rid="cit0014">14</xref>).</p>
+<p>Class I = Executive managers, Company Directors, Professionals (Doctors, Lawyers, Engineers), University Professors, Traditional Chiefs.</p>
+<p>Class II= Civil servants, nurses, professional teachers, secretaries, Clergymen, Businessmen and pensioners.</p>
+<p>Class III= (Semi-Skilled)-Tailors, Bricklayers, Carpenters, Typists, Sewing Mistresses, Clerk, House wife.</p>
+<p>Class IV= (Unskilled) - Messengers, Roadside traders, Cleaners, Night-guards, Farmers.</p>
+<p>Class V= Students</p>
+<p>Dental anxiety were measured using the Corah Dental Anxiety Scale, Revised (DAS-R). Patient&#x2019;s subjective reaction to the four dental situations was assessed: 1) anticipating a visit to a dental clinic, 2) waiting in the dentist&#x2019;s office for treatment, 3) drilling of teeth, and 4) scaling of teeth. Five possible answers in an ascending order from (a) to (e) are provided, each question thus carrying a possible maximum score of 5, with a total possible maximum score of 20 for the entire scale. Anxiety ratings were classified as: A total score of 4 to 8 = no anxiety, 9 to 12 = moderate anxiety, 13 to 14 = high anxiety and 15 to 20 = severe anxiety. A pretest involving twenty five patients was conducted to determine the internal consistency of the questionnaire (Cronbach alpha = 0.76). Subjects who had DAS scores higher than fifteen were administered the Dental concern assessment form designed by Clarke and Rustvold.<sup>10</sup></p>
+<p>The data was analyzed using SPSS version 17 software for Windows. Descriptive statistics, independent t&#x2013;test and ANOVA were performed. Stepwise linear Regression was done with the independent variables being age, gender, occupation, marital status, educational level, social class and the dependent variable being the Corah&#x2019;s Dental Anxiety score, Revised. The level of significance was set at &#x003C;0.05.</p>
+</sec>
+<sec id="s0003">
+<title>Results</title>
+<p>The analysis included 93 subjects indicated for intra-alveolar extraction. The mean age of subjects was 29.6 &#x00B1; 8.2 years (range 18-54 years). There were 50 females (53.8%) and 43 (46.2%) males. Most of the participants were married (61.3%), with tertiary level of education (51.6%) and reside in urban centers (69.9%). The mean DAS score of study subjects was 8.12 &#x00B1; 2.58.</p>
+<p><xref ref-type="table" rid="t0001">Table 1</xref> shows the demographic characteristics and associated anxiety score of the study population. The mean anxiety score was statistically significant among the age groups (P = 0.000). The highest DAS score of 12.1 was recorded in those below twenty years of age. Subjects above forty years had the least mean anxiety score of 7.74. There was a statistically significant difference (P = 0.006) in the anxiety level between both genders. Females reported a higher DAS score (8.76) compared to the males (7.37).</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Socio- demographic variables of subjects and associated mean DAS scores</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Variable</th>
+<th align="center">n (%)</th>
+<th align="center">DAS Mean &#x00B1; SD</th>
+<th align="center">P &#x2013; value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><bold>AGE RANGE (years)</bold></td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">&#x003C;20</td>
+<td align="char" char=".">16 (17.2)</td>
+<td align="char" char=".">12.1 &#x00B1; 2.55</td>
+<td align="char" char=".">0.000</td>
+</tr>
+<tr>
+<td align="char" char=".">21 -30</td>
+<td align="char" char=".">43 (46.2)</td>
+<td align="char" char=".">9.30 &#x00B1; 0.55</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="char" char=".">31 -40</td>
+<td align="char" char=".">28 (30.1)</td>
+<td align="char" char=".">7.86 &#x00B1; 1.98</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="char" char=".">41 -50</td>
+<td align="char" char=".">6 (6.5)</td>
+<td align="char" char=".">7.74 &#x00B1; 2.53</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left"><bold>GENDER</bold></td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Male</td>
+<td align="char" char=".">43 (46.2)</td>
+<td align="char" char=".">7.37 &#x00B1; 1.88</td>
+<td align="char" char=".">0.006</td>
+</tr>
+<tr>
+<td align="center">Female</td>
+<td align="char" char=".">50 (53.8)</td>
+<td align="char" char=".">8.76 &#x00B1; 2.84</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left"><bold>RESIDENCE</bold></td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Urban</td>
+<td align="char" char=".">65 (69.9)</td>
+<td align="char" char=".">8.08 &#x00B1; 2.37</td>
+<td align="char" char=".">0.827</td>
+</tr>
+<tr>
+<td align="center">Rural</td>
+<td align="char" char=".">28 (30.1)</td>
+<td align="char" char=".">8.21 &#x00B1; 2.91</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left"><bold>MARITAL STATUS</bold></td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Single</td>
+<td align="char" char=".">32 (34.4)</td>
+<td align="char" char=".">9.41 &#x00B1; 2.24</td>
+<td align="char" char=".">0.003</td>
+</tr>
+<tr>
+<td align="center">Married</td>
+<td align="char" char=".">57 (61.3)</td>
+<td align="char" char=".">7.47 &#x00B1; 2.50</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Divorced</td>
+<td align="char" char=".">1 (1.1)</td>
+<td align="char" char=".">6.00 &#x00B1; 0.00</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Widowed</td>
+<td align="char" char=".">3 (3.2)</td>
+<td align="char" char=".">7.33 &#x00B1; 0.58</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left"><bold>LEVEL OF EDUCATION</bold></td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Informal</td>
+<td align="char" char=".">8 (8.6)</td>
+<td align="char" char=".">8.25 &#x00B1; 2.49</td>
+<td align="char" char=".">0.005</td>
+</tr>
+<tr>
+<td align="center">Primary</td>
+<td align="char" char=".">10 (10.8)</td>
+<td align="char" char=".">6.10 &#x00B1; 2.73</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Secondary</td>
+<td align="char" char=".">27 (29.0)</td>
+<td align="char" char=".">9.26 &#x00B1; 2.54</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Tertiary</td>
+<td align="char" char=".">48 (51.6)</td>
+<td align="char" char=".">7.87 &#x00B1; 2.22</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left"><bold>SOCIAL CLASS</bold></td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Class l</td>
+<td align="char" char=".">6 (6.5)</td>
+<td align="char" char=".">8.00 &#x00B1; 2.76</td>
+<td align="char" char=".">0.012</td>
+</tr>
+<tr>
+<td align="center">Class ll</td>
+<td align="char" char=".">32 (34.4)</td>
+<td align="char" char=".">7.75 &#x00B1; 2.19</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Class lll</td>
+<td align="char" char=".">15 (16.1)</td>
+<td align="char" char=".">8.47 &#x00B1; 1.60</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Class IV</td>
+<td align="char" char=".">12 (12.9)</td>
+<td align="char" char=".">6.25 &#x00B1; 2.42</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">Class V</td>
+<td align="char" char=".">28 (30.1)</td>
+<td align="char" char=".">9.18 &#x00B1; 2.87</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left"><bold>PREVIOUS DENTAL VISIT</bold></td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">None</td>
+<td align="char" char=".">46 (49.9)</td>
+<td align="char" char=".">7.80 &#x00B1; 2.67</td>
+<td align="char" char=".">0.209</td>
+</tr>
+<tr>
+<td align="center">&#x003C; 5</td>
+<td align="char" char=".">39 (41.9)</td>
+<td align="char" char=".">8.21 &#x00B1; 2.22</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">>5</td>
+<td align="char" char=".">8 (8.6)</td>
+<td align="char" char=".">9.50 &#x00B1; 2.93</td>
+<td align="center">&#160;</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p>The area of residence did not significantly influence the level anxiety though the mean DAS score of rural dwellers (8.21) was slightly higher than those of urban dwellers. Marital status showed a significant relationship with reported level of dental anxiety (P= 0.003). Those of single marital status had the highest mean DAS score (9.41) of the study population. The level of education attained by the cohort showed a significant difference (P = 0.005) in the reported DAS score. Patients with secondary school education had the highest mean DAS score of 9.26 and the lowest DAS score was seen in those with primary school education (6.10).</p>
+<p>There was a significant difference in anxiety levels recorded among the various social class of subjects studied. Social class IV reported the lowest mean anxiety score (6.25) while social class V had the highest mean anxiety score of 9.18. Subjects who had visited the dental clinic more than five times were found to report higher anxiety levels (9.50) though it was not significant difference.</p>
+<p><xref ref-type="table" rid="t0002">Table 2</xref> shows the step wise linear regression analysis with dental anxiety as dependent variable and age range, gender, marital status, educational level and social class as significant independent variables. The best predictors for dental anxiety were gender and marital status (P= 0.008 and P= 0.026 respectively).</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Tukey &#x2013; Kramer Multiple comparison test for DAS score between the age groups</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">Comparison</th>
+<th align="center">Difference</th>
+<th align="center">q</th>
+<th align="center">P- value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Group A vs Group B</td>
+<td align="char" char=".">2.800</td>
+<td align="char" char=".">8.099</td>
+<td align="center">&#x003C; 0.001</td>
+</tr>
+<tr>
+<td align="center">Group A vs Group C</td>
+<td align="char" char=".">4.240</td>
+<td align="char" char=".">11.460</td>
+<td align="center">&#x003C; 0.001</td>
+</tr>
+<tr>
+<td align="center">Group A vs Group D</td>
+<td align="char" char=".">4.360</td>
+<td align="char" char=".">7.715</td>
+<td align="center">&#x003C; 0.001</td>
+</tr>
+<tr>
+<td align="center">Group B vs Group C</td>
+<td align="char" char=".">1.440</td>
+<td align="char" char=".">5.023</td>
+<td align="center">&#x003C; 0.01</td>
+</tr>
+<tr>
+<td align="center">Group B vs Group D</td>
+<td align="char" char=".">1.560</td>
+<td align="char" char=".">3.032</td>
+<td align="center">> 0.05</td>
+</tr>
+<tr>
+<td align="center">Group C vs Group D</td>
+<td align="char" char=".">0.120</td>
+<td align="char" char=".">0.226</td>
+<td align="center">> 0.05</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p>Group A - &#x003C; 20 years; Group B- 21-30 years; Group C &#x2013; 31-40 years; Group D &#x2013; 41-50 years.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Stepwise linear regression of predictors of dental anxiety</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">&#160;</th>
+<th align="center">R</th>
+<th align="center">R<sup>2</sup></th>
+<th align="center">df</th>
+<th align="center">Beta</th>
+<th align="center">t</th>
+<th align="center">P- value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Gender</td>
+<td align="char" char=".">0.276</td>
+<td align="char" char=".">0.076</td>
+<td align="char" char=".">1</td>
+<td align="char" char=".">0.276</td>
+<td align="char" char=".">2.729</td>
+<td align="char" char=".">0.008</td>
+</tr>
+<tr>
+<td align="left">Educational level</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="char" char=".">0.087</td>
+<td align="char" char=".">0.856</td>
+<td align="char" char=".">0.855</td>
+</tr>
+<tr>
+<td align="left">Marital status</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="char" char=".">0.226</td>
+<td align="char" char=".">2.266</td>
+<td align="char" char=".">0.026</td>
+</tr>
+<tr>
+<td align="left">Social class</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="char" char=".">0.122</td>
+<td align="char" char=".">1.199</td>
+<td align="char" char=".">0.234</td>
+</tr>
+<tr>
+<td align="left">Age range</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="char" char=".">0.138</td>
+<td align="char" char=".">1.355</td>
+<td align="char" char=".">0.179</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>Dental anxiety is of great concern to the practice of contemporary dentistry as it affects the provision of quality care resulting from irregular attendance of clinics and delay in seeking treatment. The mean DAS score of 8.12 &#x00B1; 2.58 for our study population was comparable to that reported by Udoye et al (<xref ref-type="bibr" rid="cit0007">7</xref>) when the mean DAS score of their study population undergoing extraction was considered (8.38). It was similarly comparable to a study in Germany (8.60) and much lower than those in Israel (9.40) and Russia (10.0) (<xref ref-type="bibr" rid="cit0015">15</xref>-<xref ref-type="bibr" rid="cit0017">17</xref>).</p>
+<p>Studies (<xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0018">18</xref>) have shown that dental anxiety decreases with increase in age. It has been adduced that this inverse relationship could be due to the ability of older people to rationalize the situation and to the overall decline in general anxiety with increasing age (<xref ref-type="bibr" rid="cit0019">19</xref>). Our findings agrees with these earlier studies that the elderly have the least anxiety. We found anxiety to be highest within the second decade. This could be attributed to difficulty in adapting to the environment as well as accepting the treatment.</p>
+<p>Although Locker et al.(<xref ref-type="bibr" rid="cit0018">18</xref>) and Kanegane et al.(<xref ref-type="bibr" rid="cit0012">12</xref>) reported no relationship between gender and dental anxiety, other studies have reported females to have higher mean DAS scores compared to males (<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0020">20</xref>). This goes in line with our study which found a statistically significant difference in anxiety levels expressed by females compared to males. This might relate to the difference in gender roles where females are more disposed to show and report their anxieties than males. Psychological studies indicate that women have a lower pain threshold than men, and low tolerance for painful stimuli predisposing to dental anxiety (<xref ref-type="bibr" rid="cit0013">13</xref>).</p>
+<p>Studies (<xref ref-type="bibr" rid="cit0021">21</xref>, <xref ref-type="bibr" rid="cit0022">22</xref>) have reported higher anxiety levels among rural dwellers compared to their urban counterparts. Our study supports this position though the difference was not statistically significant. This could be attributed to poor or the lack of amenities dental services associated with rural settings. Indeed, it has also been reported that in the non-deprived areas more people attended dentist asymptomatically, whereas those in deprived areas tended to seek dentist when a dental problem occurred (<xref ref-type="bibr" rid="cit0022">22</xref>).</p>
+<p>Bulem et al (<xref ref-type="bibr" rid="cit0023">23</xref>) posited that marriage and having children appeared to increase dental fear and anxiety. Our study did not support this assertion as the singles had the highest mean DAS score (9.41) compared to their married counterparts (7.47). This could be due to the supportive role of family that helps patients cope with their health conditions.</p>
+<p>Patients with higher educational levels may have better oral health or visit the dentist more frequently (<xref ref-type="bibr" rid="cit0013">13</xref>). Studies have demonstrated that increased educational levels result in decreased dental anxiety (<xref ref-type="bibr" rid="cit0013">13</xref>, <xref ref-type="bibr" rid="cit0024">24</xref>). Our findings also support these earlier studies as majority of the subjects with tertiary level of education had no anxiety (DAS &#x003C; 9). It is presumed they would be more knowledgeable about dental issues by way of adequate use of resource materials to gather adequate information and consequently be able to comprehend the nature and extent of the dental procedures.</p>
+<p>Kulkarni et al (<xref ref-type="bibr" rid="cit0025">25</xref>) reported socioeconomic status as an important indicator for regular dental visits. Their study showed that 37.93% of subjects in India below poverty line were regularly visitors to the dentist and 45.45% above poverty line were regular dental visitor. It has been found that subjects, who visit the dentist for chiefly curative function and not a preventive one, are generally irregulars and has a low socio economic status and these peoples place a higher priority on reassurance from the dentist than on his professional skills (<xref ref-type="bibr" rid="cit0026">26</xref>).</p>
+<p>Regularity of dental attendance is reported to be associated with the level of education and expressed anxiety. The higher educated and less anxious respondents are more likely to be regular (<xref ref-type="bibr" rid="cit0025">25</xref>). However, a study (<xref ref-type="bibr" rid="cit0027">27</xref>) carried out among Lithuanians contrast with this assertions. Those of low socioeconomic status were found to be more regular visitors to the dental clinic. Our findings did not support did not support the inverse relationship between socioeconomic status and dental anxiety as observed in the study by Kulkarni et al (<xref ref-type="bibr" rid="cit0025">25</xref>). . Our study showed that students, who made up the class V social status, had the highest reported cases of anxiety. This could be adduced to the fact that students fall within the age range commonly associated with anxiety as reported by previous studies (<xref ref-type="bibr" rid="cit0007">7</xref>, <xref ref-type="bibr" rid="cit0028">28</xref>).</p>
+<p>Previous unpleasant dental experience results in heightened anxiety amongst dental patients. It has been suggested that the more the dental visits, the less the level of anxiety (<xref ref-type="bibr" rid="cit0029">29</xref>). Our study does not support the latter as those with the most previous dental visits recorded the highest mean DAS score. Interestingly, the least mean DAS score was recorded in those who had never visited the dental clinic. This finding is in accordance with the studies by Bergius et al.(<xref ref-type="bibr" rid="cit0019">19</xref>) and Brukiene et al.(<xref ref-type="bibr" rid="cit0027">27</xref>) that those who had no previous dental treatment were less anxious than others who had invasive dental treatment. Furthermore, the number of subjects with more than five previous visits is too low to be able to reach conclusions.</p>
+<p>Hawamdeh et al (<xref ref-type="bibr" rid="cit0030">30</xref>) reported that dental anxiety was not associated with gender and frequency of dental visits rather feeling of lack of control and pain anticipation were strong predictors of anxiety. Our finding was not in accordance with theirs as we found gender to be a significant predictor of dental anxiety. This was in consonance with the study by Bulem et al (<xref ref-type="bibr" rid="cit0023">23</xref>).</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>Socio-demographic variables such as age, marital status, educational level and social class of subjects were found to impact significantly on patient&#x2019;s level of dental anxiety. Furthermore, gender and marital status were seen as the predictive factors for dental anxiety in patients. We advocate that gender and marital status should be of utmost consideration by the surgeon in the overall anticipation and management of anxiety in the dental patient.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hakeberg</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Dental anxiety and health. A prevalence study and assessment of treatment outcomes [Thesis]</article-title>. <source>University of Goteborg Faculty of Odontology</source>; <volume>1992</volume>. p. <fpage>1</fpage>-<lpage>54</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Shrestha</surname> <given-names>A</given-names></string-name>, <string-name><surname>Rimal</surname> <given-names>J</given-names></string-name>, <string-name><surname>Rao</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sequeira</surname> <given-names>PS</given-names></string-name>, <string-name><surname>Doshi</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Dental anxiety among patients visiting a teaching dental hospital in Mangalore, India</article-title>. <source>J Nepal Dent Assoc</source>. <year>2000</year>; <volume>10</volume>(<issue>1</issue>): <fpage>12</fpage>-<lpage>15</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Taani</surname> <given-names>DQ</given-names></string-name></person-group>: <article-title>Dental attendance and anxiety among public and private school children in Jordan</article-title>. <source>Int Dent J</source>. <year>2002</year>; <volume>52</volume>:<fpage>25</fpage>-<lpage>29</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Vassend</surname> <given-names>O</given-names></string-name></person-group>. <article-title>Anxiety, pain and discomfort associated with dental treatment</article-title>. <source>Behav Res Ther</source>. <year>1993</year>; <volume>31</volume>:<fpage>659</fpage>-<lpage>666</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ter Horst</surname> <given-names>G</given-names></string-name>, <string-name><surname>DE Wit</surname> <given-names>CA</given-names></string-name></person-group>. <article-title>Review of behavioral research in dentistry 1987-1992: Dental anxiety, dentist-patient relationship, compliance and attendance</article-title>. <source>Int Dent J</source>. <year>1993</year>; <volume>43</volume>:<fpage>265</fpage>-<lpage>278</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Morse</surname> <given-names>Z</given-names></string-name></person-group>. <article-title>Dental anxiety is very high in the Republic of Kiribati</article-title>. <source>South Pacific Studies</source>. <year>2007</year>; <volume>28</volume>:(<issue>1</issue>) <fpage>23</fpage>-<lpage>30</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Udoye</surname> <given-names>CI</given-names></string-name>, <string-name><surname>Oginni</surname> <given-names>AO</given-names></string-name>, <string-name><surname>Oginni</surname> <given-names>FO</given-names></string-name></person-group>. <article-title>Dental anxiety among patients undergoing various treatments in a Nigerian Teaching Hospital</article-title>. <source>J Contemp Dent Pract</source>. <year>2005</year>; <volume>6</volume>(<issue>2</issue>):<fpage>91</fpage>-<lpage>8</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wong</surname> <given-names>M</given-names></string-name>, <string-name><surname>Lytle</surname> <given-names>WR</given-names></string-name></person-group>. <article-title>A comparison of anxiety levels associated with root canal therapy and oral surgery treatment</article-title>. <source>J Endod</source>. <year>1991</year>; <volume>17</volume>:<fpage>461</fpage>&#x2013;<lpage>465</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Berggren</surname> <given-names>U</given-names></string-name>, <string-name><surname>Pierce</surname> <given-names>CJ</given-names></string-name>, <string-name><surname>Eli</surname> <given-names>I</given-names></string-name></person-group>. <article-title>Characteristics of adult dentally fearful individuals. A cross-cultural study</article-title>. <source>Eur J Oral Sci</source>. <year>2000</year>; <volume>108</volume>:<fpage>268</fpage>-<lpage>74</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Roy-Byrne</surname> <given-names>P</given-names></string-name>, <string-name><surname>Milgrom</surname> <given-names>P</given-names></string-name>, <string-name><surname>Khoon-Mei</surname> <given-names>T</given-names></string-name>, <string-name><surname>Weinstein</surname> <given-names>P</given-names></string-name>, <string-name><surname>Katon</surname> <given-names>W</given-names></string-name></person-group>. <article-title>Psychopathology and psychiatric diagnosis in subjects with dental phobia</article-title>. <source>J Anx Dis</source>. <year>1994</year>;<volume>8</volume>(<issue>1</issue>):<fpage>19</fpage>-<lpage>31</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Corah</surname> <given-names>NL</given-names></string-name></person-group>. <article-title>Development of a dental anxiety scale</article-title>. <source>J Dent Res</source>. <year>1969</year>; <volume>48</volume>(<issue>4</issue>):<fpage>596</fpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kanegane</surname> <given-names>K</given-names></string-name>, <string-name><surname>Penha</surname> <given-names>SS</given-names></string-name>, <string-name><surname>Munhoz</surname> <given-names>CD</given-names></string-name>, <string-name><surname>Rocha</surname> <given-names>RG</given-names></string-name></person-group>. <article-title>Dental anxiety and salivary cortisol levels before urgent dental care</article-title>. <source>J Oral Sci</source>. <year>2009</year>; <volume>51</volume>(<issue>4</issue>):<fpage>515</fpage>&#x2013;<lpage>20</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ekanayake</surname> <given-names>L</given-names></string-name>, <string-name><surname>Dharmawardena</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Dental anxiety in patients seeking care at the University Dental Hospital in Sri Lanka</article-title>. <source>Comm Dent Health</source> <year>2003</year>; <volume>10</volume>(<issue>2</issue>):<fpage>112</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Opeodu</surname>, <given-names>OI</given-names></string-name>, <string-name><surname>Arowojolu</surname> <given-names>MO</given-names></string-name></person-group>. <article-title>Effect of Social Class on the Prevalence and Severity of Periodontal Disease</article-title>. <source>Ann Ib Pg Med</source>. <year>2007</year>; <volume>5</volume>(<issue>1</issue>): <fpage>9</fpage>-<lpage>11</lpage>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kunzelmann</surname> <given-names>KH</given-names></string-name>, <string-name><surname>Dunninger</surname> <given-names>P</given-names></string-name></person-group>. <article-title>Dental fear and pain: Effect on patient&#x2019;s perception of the Dentist</article-title>. <source>Com Dent Oral Epidermiol</source>. <year>1990</year>; <volume>18</volume>: <fpage>264</fpage>-<lpage>266</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Peretz</surname> <given-names>B</given-names></string-name>, <string-name><surname>Moshonov</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Dental anxiety among patients undergoing endodontic treatmaent</article-title>. <source>J Endod</source>. <year>1998</year>; <volume>24</volume>: <fpage>435</fpage>-<lpage>437</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bergius</surname> <given-names>M</given-names></string-name>, <string-name><surname>Berggren</surname> <given-names>U</given-names></string-name>, <string-name><surname>Bogdanov</surname> <given-names>O</given-names></string-name>, <string-name><surname>Hakeberg</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Dental anxiety among adolescents in St. Petersburg, Russia</article-title>. <source>Eur J Oral Sci</source>. <year>1997</year>; <volume>105</volume>: <fpage>117</fpage>-<lpage>22</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Locker</surname> <given-names>D</given-names></string-name>, <string-name><surname>Liddell</surname> <given-names>AM</given-names></string-name></person-group>. <article-title>Correlates of dental anxiety among older adults</article-title>. <source>J Dent Res</source>. <year>1991</year>; <volume>70</volume>(<issue>3</issue>):<fpage>198</fpage>-<lpage>203</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Liddell</surname> <given-names>A</given-names></string-name>, <string-name><surname>Locker</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Gender and Age Differences in attitudes to dental pain and dental control</article-title>. <source>Comm Dent Oral Epidermiol</source>. <year>1997</year>; <volume>25</volume>: <fpage>314</fpage>-<lpage>315</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Firat</surname> <given-names>D</given-names></string-name>, <string-name><surname>Tunc</surname> <given-names>EP</given-names></string-name>, <string-name><surname>Sar</surname> <given-names>V</given-names></string-name></person-group>. <article-title>Dental anxiety among adults in Turkey</article-title>. <source>J Contemp Dent Pract</source>. <year>2006</year>; <volume>7</volume>(<issue>3</issue>):<fpage>75</fpage>-<lpage>82</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Townend</surname> <given-names>E</given-names></string-name>, <string-name><surname>Dimigen</surname> <given-names>G</given-names></string-name>, <string-name><surname>Fung</surname> <given-names>D</given-names></string-name></person-group>. <article-title>A clinical study of child dental anxiety</article-title>. <source>Behav Res Ther</source>. <year>2000</year>; <volume>38</volume>: <fpage>31</fpage>-<lpage>46</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Skaret</surname> <given-names>E</given-names></string-name>, <string-name><surname>Weinstein</surname> <given-names>P</given-names></string-name>, <string-name><surname>Milgrom</surname> <given-names>P</given-names></string-name>, <string-name><surname>Kaakko</surname> <given-names>T</given-names></string-name>, <string-name><surname>Getz</surname> <given-names>T</given-names></string-name></person-group>. <article-title>Factors related to severe untreated tooth decay in rural adolescents: a case-control study for public health planning</article-title>. <source>Int J Paediatr Dent</source> <year>2004</year>; <volume>14</volume>: <fpage>17</fpage>-<lpage>26</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bulem</surname> <given-names>Y</given-names></string-name>, <string-name><surname>Ayse</surname> <given-names>G</given-names></string-name>, <string-name><surname>Celik</surname> <given-names>C</given-names></string-name>, <string-name><surname>Sule</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Dental Anxiety and Fear: Relationship with Oral Health in a Turkish Population</article-title>. <source>Int J Prosthodont</source> <year>2014</year>; <volume>27</volume>:<fpage>50</fpage>-<lpage>53</lpage>. <comment>doi</comment>: <pub-id pub-id-type="doi">10.11607/ijp.3708</pub-id>.</mixed-citation></ref>
+<ref id="cit0024"><label>24.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Eckersley</surname> <given-names>AJ</given-names></string-name>, <string-name><surname>Blinkhorn</surname> <given-names>FA</given-names></string-name></person-group>. <article-title>Dental attendance and dental health behaviour in children from deprived and non-deprived areas of Salford, North&#x2013;West England</article-title>. <source>Int J Paediatr Dent</source>. <year>2001</year>; <volume>11</volume>: <fpage>103</fpage>-<lpage>9</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kulkarni</surname> <given-names>S</given-names></string-name>, <string-name><surname>Jain</surname> <given-names>M</given-names></string-name>, <string-name><surname>Mathur</surname> <given-names>A</given-names></string-name>, <string-name><surname>Metha</surname> <given-names>P</given-names></string-name>, <string-name><surname>Gupta</surname> <given-names>R</given-names></string-name>, <string-name><surname>Goutham</surname> <given-names>B</given-names></string-name>, <string-name><surname>Prabu</surname> <given-names>D</given-names></string-name></person-group>. <article-title>A relation between dental anxiety, the parental family and regularity of dental attendance in India</article-title>. <source>J Oral Health Comm Dent</source> <year>2009</year>; <volume>3</volume>(<issue>2</issue>): <fpage>29</fpage> &#x2013; <lpage>33</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Van Groenestijn</surname> <given-names>MAJ</given-names></string-name>, <string-name><surname>Maas</surname> <given-names>DE</given-names></string-name>, <string-name><surname>Waal</surname> <given-names>CJ</given-names></string-name>, <string-name><surname>Mileman</surname> <given-names>PA</given-names></string-name>, <string-name><surname>Swallow</surname> <given-names>JN</given-names></string-name></person-group>. <article-title>The image of the dentist</article-title>. <source>Soc Sci Med</source> <year>1980</year>; <volume>14a</volume>:<fpage>541</fpage>-<lpage>6</lpage>.</mixed-citation></ref>
+<ref id="cit0027"><label>27.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Brukiene</surname> <given-names>V</given-names></string-name>, <string-name><surname>Aleksejuniene</surname> <given-names>J</given-names></string-name>, <string-name><surname>Balciuniene</surname> <given-names>I</given-names></string-name></person-group>. <article-title>Is dental treatment experience related to dental anxiety? A cross-sectional study in Lithuanian adolescents</article-title>. <source>Stomatologija, Baltic Dental and Maxillofacial Journal</source> <year>2006</year>; <volume>8</volume>:<fpage>108</fpage>-<lpage>115</lpage>.</mixed-citation></ref>
+<ref id="cit0028"><label>28.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Peretz</surname> <given-names>B</given-names></string-name>, <string-name><surname>Kaplan</surname> <given-names>R</given-names></string-name>, <string-name><surname>Stabholtz</surname> <given-names>A</given-names></string-name></person-group>. <article-title>The influence of a patient-management course to dental hygiene students on the dental anxiety of their patients</article-title>. <source>J Dent Educ</source>. <year>1997</year>; <volume>61</volume>(<year>4</year>):<fpage>368</fpage>&#x2013;<lpage>73</lpage>.</mixed-citation></ref>
+<ref id="cit0029"><label>29.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Stabholz</surname> <given-names>A</given-names></string-name>, <string-name><surname>Peretz</surname> <given-names>B</given-names></string-name></person-group>. <article-title>Dental anxiety among patients prior to different dental treatments</article-title>. <source>Int Dent J</source>. <year>1999</year>; <volume>49</volume>: <fpage>90</fpage>-<lpage>94</lpage>.</mixed-citation></ref>
+<ref id="cit0030"><label>30.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hawamdeh</surname> <given-names>S</given-names></string-name>, <string-name><surname>Awad</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Dental anxiety: Prevalence and associated factors</article-title>. <source>Eur J Gen Dent</source>. <year>2013</year>;<volume>2</volume>:<fpage>270</fpage>-<lpage>3</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

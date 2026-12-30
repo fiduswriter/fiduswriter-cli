@@ -1,0 +1,812 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">11589-38160-2-RV</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Extended-Spectrum Beta-Lactamase-Producing bacteria in a Tertiary Care Hospital in Madrid, Spain: epidemiology, risk factors and antimicrobial susceptibility patterns.</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>xxx</surname>
+<given-names initials="X.">Xxx</given-names>
+</name>
+</contrib>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<p>Introduction: Extended-Spectrum Beta-Lactamase (ESBL) producing bacteria have been increasingly reported as causal agents of nosocomial infection worldwide. Resistance patterns vary internationally, and even locally, from one institution to the other. We investigated the clinical isolates positive for ESBL-producing bacteria in our institution, a tertiary care hospital in Madrid (Spain), during a 2-year period (2007-2008). Methods: Clinical and microbiological data were retrospectively reviewed. Two hundred and nineteen patients were included in the study. Results: Advanced age, diabetes, use of catheters, previous hospitalization and previous antibiotic treatment were some of the risk factors found among patients. <italic>E. coli</italic> was the most frequent isolate, and urinary tract the most common site of isolation. . Internal Medicine, Intensive Care Unit (ICU) and General Surgery presented the highest number of isolates. There were no outbreaks during the study period. Antibiotic patterns showed high resistance rates to quinolones in all isolates. There was100% sensitivity to carbapenems. Conclusion: Understanding the risk factors for ESBL-producing bacteria can be useful for the choice of empirical antibiotic therapy. Carbapenems continue to be the treatment of choice for ESBL- producing bacteria. Infection control measures are of great importance to avoid the spread of these nosocomial infections.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>KEY WORDS</title>
+<kwd>Extended spectrum betalactamases</kwd>
+<kwd>ESBL</kwd>
+<kwd>Enterobacteriaceae</kwd>
+<kwd>institutional epidemiology</kwd>
+<kwd>nosocomial infection</kwd>
+<kwd>natimicrobial resistance</kwd>
+</kwd-group>
+<counts>
+<fig-count count="1"/>
+<table-count count="3"/>
+<ref-count count="26"/>
+<page-count count="11"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>The emerging problem of Extended Spectrum Beta-Lactamase (ESBL) producing bacteria has become of great importance during the last decades. Since the first report of an ESBL-producing organism in the eighties, there has been a growing interest due to their wide spread and constant evolution, becoming increasingly resistant to most of the commonly used antibiotics (<xref ref-type="bibr" rid="cit0001">1</xref>). <italic>Enterobacteriaceae</italic> are naturally present in the intestinal tract of humans and animals, but they can occupy various other ecological niches. In the hospital environment, they can contaminate medical apparatus and devices such as catheters. They can also colonise patients with a prolonged hospitalization, who can become symptomatic or asymptomatic carriers (<xref ref-type="bibr" rid="cit0002">2</xref>).</p>
+<p>Risk factors that have been related to infection by these microorganisms include advanced age and patients&#x2019; previous comorbidities (such as neoplasia, renal failure, immunosuppression, etc.), long hospital stay, use of invasive devices (urinary catheters, venous catheters, endotracheal tubes) and previous therapy with wide-spectrum antibiotics (<xref ref-type="bibr" rid="cit0003">3</xref>).</p>
+<p>The pattern of acquired resistance in these microorganisms is in constant shift, and the evolution of resistance enzymes points to a worldwide distribution of the most successful clones, but with a very different national and international epidemiology (<xref ref-type="bibr" rid="cit0004">4</xref>,<xref ref-type="bibr" rid="cit0005">5</xref>). This includes infections by ESBL-producing bacteria now occurring in the community as well as in the hospital environment (<xref ref-type="bibr" rid="cit0006">6</xref>,<xref ref-type="bibr" rid="cit0007">7</xref>). Therefore, it is important to know the national and even local/institutional incidence in order to adjust antimicrobial therapies and try to avoid a further increase of resistance rates.</p>
+<p>While it is unlikely that hospital-acquired infection by antimicrobial resistant microorganisms can be completely eradicated, there is evidence suggesting it can be prevented by the application of strict control measures. Various institutions and National Health systems have developed evidence-based protocols and guidelines to reduce the infection rates in the hospital environment (<xref ref-type="bibr" rid="cit0008">8</xref>,<xref ref-type="bibr" rid="cit0009">9</xref>).</p><p>In Spain, several multicenter studies have been performed on the subject, and different institutions have participated in global surveillance programs such as the SMART (Study for Monitoring Antimicrobial Resistance Trends) (10-13). According to this study, the estimated national prevalence of ESBL-producing bacteria in the hospital environment is between 5-10 %.</p>
+<p>Hospital de La Princesa is a 500-bed, university-affiliated, adult tertiary care teaching hospital located in central Madrid, Spain. Major teaching programs in both surgical and medical specialities are developed, as well as trauma and intensive care. There are no obstetrics-gynaecology and paediatric departments, which are located in different buildings and run separately. The aim of this study was to elucidate the epidemiologic trends of ESBL-producing bacteria from clinical isolates throughout the hospital, and determine if isolation measures had been applied in these cases to avoid transmission.</p>
+</sec>
+<sec id="s0002">
+<title>METHODS</title>
+<p>We conducted a retrospective, 2-year study (1<sup>st</sup> January 2007to 31<sup>st</sup> December 2008) in order to determine the characteristics of patients with infection by ESBL-producing bacteria in our institution, the local resistance patterns and bacterial susceptibility to the most commonly used antibiotics.</p>
+<sec id="s0003">
+<title>Data collection and variables</title>
+<p>Data were retrospectively collected using the Microbiology Department&#x2019;s database. The main inclusion criterion was a positive culture for ESBL-producing bacteria in any clinical isolate from hospitalized patients. Successive cultures from the same patient were excluded to avoid duplicating data. If multiple sites of isolation occurred in the same patient, all were registered. The date used for classification of a positive culture was that of the first isolation.</p>
+<p>For each patient, medical histories were reviewed to record clinical data, including demographics (age, sex, department of hospitalization, etc.), comorbidities, previous (&#x003C;6 months) hospitalization or ICU admission, use of invasive devices during present hospitalization and previous antimicrobial therapy. The site of isolation, species of bacteria and antimicrobial resistance pattern were also recorded, as well as if other microorganisms (bacteria/fungi) were isolated in the same patient and if correct contact isolation measures had been undertaken to avoid transmission.</p>
+</sec>
+<sec id="s0004">
+<title>Samples and Microbiologic Methods</title>
+<p>Isolates were obtained from clinical samples and classified as: urine, blood, surgical wounds, pus, sputum and other respiratory samples, faeces, pressure ulcers, drains, catheter, and other sterile body fluids. The specimens were collected and processed following conventional microbiological procedures for correct management of clinical samples.</p>
+<p>Identification and susceptibility tests were determined using the MicroScan Neg MIC panel type 32 (SIEMENS&#x00A9;). ESBL confirmatory tests were performed by Broth microdilution following CLSI recommendations (<xref ref-type="bibr" rid="cit0014">14</xref>) using the MicroScan ESBL plus panel (SIEMENS&#x00A9;) that includes cefpodoxime (0.5 to 64 &#x03BC;g/ml), cefotaxime (0.5 to 128 &#x03BC;g/ml), cefotaxime plus clavulanate (0.12/4 to 16/4 &#x03BC;g/ml), ceftazidime (0.5 to 128 &#x03BC;g/ml) and ceftazidime plus clavulanate (0.12/4 to 16/4 &#x03BC;g/ml). A &#x003E;3 fold concentration decrease in a MIC for either antimicrobial agent tested in combination with clavulanic acid Vs its MIC when tested alone, was considered as ESBL positive. Double-disk method (<xref ref-type="bibr" rid="cit0015">15</xref>) and E-Test (<xref ref-type="bibr" rid="cit0016">16</xref>) were also used in those cases in which results were not conclusive.</p>
+</sec>
+<sec id="s0005">
+<title>Statistical Analysis</title>
+<p>All data were introduced in a database, and processed using SPSS 15.0 software package for Windows. As there were no groups to compare, only descriptive statistics were performed.</p>
+</sec>
+</sec>
+<sec id="s0006">
+<title>RESULTS</title>
+<p>During the study period, a total of 219 hospitalized patients (107 in 2007 and 112 in 2008) presented non-duplicate clinical isolates positive for ESBL-producing bacteria. Of these, 124 (56.6%) were patients admitted to medical wards, 61 (28%) to surgical wards and 34 (15.5%) to ICU.</p>
+<p>The distribution of isolates by hospital department is detailed in <xref ref-type="fig" rid="f0001">Fig. 1</xref>.</p>
+<fig id="f0001">
+<label>Fig 1</label>
+<caption><title>Distribution of isolates (patients with infection by ESBL-producing bacteria) by hospital department.</title></caption>
+<graphic xlink:href="11589-38160-2-RV_F0001.jpg"/>
+<attrib>Departments: Int.Med: Internal Medicine; ICU: Intensive Care Unit; GS: General Surgery; GE: Gastroenterology; HEM: Hematology; NEP: Nephrology; URO: Urology; ID: Infectious Diseases; TO: Thoracic Surgery; NS: Neurosurgery; ONC: Oncology; VAS: Vascular Surgery; PNEU: Pneumology; NEU: Neurology; CAR: Cardiology; CAS: Cardiac Surgery; RHTO: Rheumatology; END: Endocrinology; DERM: Dermatology; TS: Thoracic Surgery</attrib>
+</fig>
+<p>Distribution of patients by sex was 88 (40%) male and 131 (60%) female. The mean age was 71 years (range 15-98 years). The average duration of hospitalization from the date of admission to the date of a positive culture for ESBL-producing bacteria was 25 days. The mean hospital stay was 47 days.</p>
+<p>The risk factors and clinical characteristics of patients are shown in <xref ref-type="table" rid="t0001">table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Risk factors and clinical characteristics of patients with a positive culture for ESBL-producing bacteria.</title></caption>
+<table>
+<tr>
+<th align="left">Clinical data</th>
+<th align="left">n (%)</th>
+</tr>
+<tr>
+<td align="left">Urinary/Blood catheter</td>
+<td align="center">211</td>
+<td align="center">(96.3%)</td>
+</tr>
+<tr>
+<td align="left">Previous antibiotic</td>
+<td align="center">160</td>
+<td align="center">(73.1%)</td>
+</tr>
+<tr>
+<td align="left">Previous hospitalization (&#x003C;6 months)</td>
+<td align="center">127</td>
+<td align="center">(58%)</td>
+</tr>
+<tr>
+<td align="left">Two or more antibiotics</td>
+<td align="center">87</td>
+<td align="center">(39.7%)</td>
+</tr>
+<tr>
+<td align="left">Diabetes Mellitus</td>
+<td align="center">72</td>
+<td align="center">(32.9%)</td>
+</tr>
+<tr>
+<td align="left">Endotracheal tube</td>
+<td align="center">72</td>
+<td align="center">(32.9%)</td>
+</tr>
+<tr>
+<td align="left">Neoplasia</td>
+<td align="center">68</td>
+<td align="center">(31.1%)</td>
+</tr>
+<tr>
+<td align="left">Renal failure</td>
+<td align="center">57</td>
+<td align="center">(26%)</td>
+</tr>
+<tr>
+<td align="left">Immune deficiency</td>
+<td align="center">38</td>
+<td align="center">(17.4%)</td>
+</tr>
+<tr>
+<td align="left">Previous ICU admission</td>
+<td align="center">22</td>
+<td align="center">(10%)</td>
+</tr>
+</table>
+</table-wrap>
+<p>One hundred and fifty eight isolates (72%) out of 219 were <italic>E. coli</italic>, 40 (18%) were <italic>Klebsiella pneumoniae</italic>, 9 (4%) were <italic>Enterobacter cloacae</italic>, 7 (3%) <italic>Enterobacter aerogenes</italic>, 3 (2%) <italic>Klebsiella oxytoca</italic> and 1 (0.5%) <italic>Proteus vulgaris</italic>. The sites of isolation are shown in <xref ref-type="table" rid="t0002">table 2</xref>.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Location of isolates obtained from clinical samples.</title></caption>
+<table>
+<tr>
+<th align="left"><italic>Isolates</italic></th>
+<th align="left">N(%)</th>
+<th align="left">Urine</th>
+<th align="left">Blood</th>
+<th align="left">Wound</th>
+<th align="left">Pus</th>
+<th align="left">Respiratory</th>
+<th align="left">Sterile samples*</th>
+<th align="left">Contaminated samples**</th>
+</tr>
+<tr>
+<td align="left"><italic>Escherichia coli</italic></td>
+<td align="center">188 (69)</td>
+<td align="center">93 (49)</td>
+<td align="center">33 (18)</td>
+<td align="center">23 (12)</td>
+<td align="center">10 (5)</td>
+<td align="center">10 (5)</td>
+<td align="center">9 (5)</td>
+<td align="center">10 (5)</td>
+</tr>
+<tr>
+<td align="left"><italic>Klebsiella pneumoniae</italic></td>
+<td align="center">58 (21)</td>
+<td align="center">18 (31)</td>
+<td align="center">6 (10)</td>
+<td align="center">6 (10)</td>
+<td align="center">4 (7)</td>
+<td align="center">11 (19)</td>
+<td align="center">7 (12)</td>
+<td align="center">6 (10)</td>
+</tr>
+<tr>
+<td align="left"><italic>Enterobacter aerogenes</italic></td>
+<td align="center">11 (4)</td>
+<td align="center">2 (18)</td>
+<td align="center">2 (18)</td>
+<td align="center">3 (27)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="left"><italic>Enterobacter cloacae</italic></td>
+<td align="center">10 (4)</td>
+<td align="center">2 (20)</td>
+<td align="center">1 (10)</td>
+<td align="center">3 (30)</td>
+<td align="center">-</td>
+<td align="center">2 (20)</td>
+<td align="center">-</td>
+<td align="center">2 (20)</td>
+</tr>
+<tr>
+<td align="left"><italic>Klebsiella oxytoca</italic></td>
+<td align="center">4 (1)</td>
+<td align="center">3 (75)</td>
+<td align="center">-</td>
+<td align="center">1 (25)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="left"><italic>Proteus vulgaris</italic></td>
+<td align="center">1 (0,4)</td>
+<td align="center">1 (100)</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+<td align="center">-</td>
+</tr>
+<tr>
+<td align="left"><italic>Total</italic></td>
+<td align="center">272</td>
+<td align="center">119 (44)</td>
+<td align="center">42 (15)</td>
+<td align="center">36 (13)</td>
+<td align="center">14 (7)</td>
+<td align="center">27 (14)</td>
+<td align="center">16 (9)</td>
+<td align="center">18 (10)</td>
+</tr>
+</table>
+<attrib>* Sterile samples include cerebrospinal, peritoneal, gastric fluids and catheter.</attrib>
+<attrib>** Contaminated samples include feces, drains and pressure ulcers</attrib>
+</table-wrap>
+<p>Bacterial and fungal polimicrobial infection was observed in 106 (48%) and 39 (18%) of the patients, respectively. The antimicrobial susceptibility test results by species are detailed in <xref ref-type="table" rid="t0003">table 3</xref>. Application of correct isolation measures by preventive medicine (registered in medical records) was 57.1% (125 patients).</p>
+<table-wrap id="t0003" orientation="portrait">
+<label>Table 3</label>
+<caption><title>Antibiotic susceptibility patterns of the ESBL-producing isolates. Abbreviations: Amoxi/Clav: Amoxicillin-Clavulanic acid; Trim/Sulph: Trimethoprim-Sulphamethoxazole; Pip/Taz: Piperacillin-Tazobactam
+</title></caption>
+<table>
+<tr>
+<th align="left">Strain/Antimicrobial</th>
+<th align="left">Isolates</th>
+<th align="left">Susceptiblen(%)</th>
+<th align="left">Intermediaten(%)</th>
+<th align="left">Resistantn(%)</th>
+</tr>
+<tr>
+<td align="left"><italic>Escherichia coli</italic></td>
+<td align="left">158</td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+</tr>
+<tr>
+<td align="left">Amikacin</td>
+<td align="left">100</td>
+<td align="left">79 (79)</td>
+<td align="left">13 (13)</td>
+<td align="left">8 (8)</td>
+</tr>
+<tr>
+<td align="left">Amoxi/Clav</td>
+<td align="left">106</td>
+<td align="left">33 (31)</td>
+<td align="left">34 (32)</td>
+<td align="left">39 (37)</td>
+</tr>
+<tr>
+<td align="left">Ciprofloxacin</td>
+<td align="left">147</td>
+<td align="left">24 (16)</td>
+<td align="left">1 (1)</td>
+<td align="left">122 (83)</td>
+</tr>
+<tr>
+<td align="left">Nitrofurantoin</td>
+<td align="left">85</td>
+<td align="left">78 (92)</td>
+<td align="left">3 (4)</td>
+<td align="left">4 (5)</td>
+</tr>
+<tr>
+<td align="left">Gentamicin</td>
+<td align="left">156</td>
+<td align="left">123 (79)</td>
+<td align="left">4 (3)</td>
+<td align="left">29 (19)</td>
+</tr>
+<tr>
+<td align="left">Trim/Sulph</td>
+<td align="left">125</td>
+<td align="left">58 (46)</td>
+<td align="left">-</td>
+<td align="left">67 (54)</td>
+</tr>
+<tr>
+<td align="left">Pip/Taz</td>
+<td align="left">18</td>
+<td align="left">9 (50)</td>
+<td align="left">1 (6)</td>
+<td align="left">8 (44)</td>
+</tr>
+<tr>
+<td align="left">Meropenem</td>
+<td align="left">74</td>
+<td align="left">74 (100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Imipenem</td>
+<td align="left">147</td>
+<td align="left">147 (100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Ertapenem</td>
+<td align="left">36</td>
+<td align="left">36(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Fosfomycin</td>
+<td align="left">85</td>
+<td align="left">76 (89)</td>
+<td align="left">-</td>
+<td align="left">9 (11)</td>
+</tr>
+<tr>
+<td align="left">Tobramycin</td>
+<td align="left">101</td>
+<td align="left">45 (45)</td>
+<td align="left">1 (1)</td>
+<td align="left">55 (54)</td>
+</tr>
+<tr>
+<td align="left">Colistin</td>
+<td align="left">4</td>
+<td align="left">4(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Nalidixic Acid</td>
+<td align="left">15</td>
+<td align="left">5 (33)</td>
+<td align="left">-</td>
+<td align="left">10 (67)</td>
+</tr>
+<tr>
+<td align="left"><italic>Klebsiella pneumoniae</italic></td>
+<td align="left"><italic>40</italic></td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+</tr>
+<tr>
+<td align="left">Amikacin</td>
+<td align="left">36</td>
+<td align="left">35 (97)</td>
+<td align="left">-</td>
+<td align="left">1 (3)</td>
+</tr>
+<tr>
+<td align="left">Amoxi/Clav</td>
+<td align="left">20</td>
+<td align="left">2 (10)</td>
+<td align="left">5 (25)</td>
+<td align="left">13 (65)</td>
+</tr>
+<tr>
+<td align="left">Ciprofloxacin</td>
+<td align="left">38</td>
+<td align="left">7 (18)</td>
+<td align="left">1 (3)</td>
+<td align="left">30 (79)</td>
+</tr>
+<tr>
+<td align="left">Nitrofurantoin</td>
+<td align="left">14</td>
+<td align="left">-</td>
+<td align="left">1 (7)</td>
+<td align="left">13 (93)</td>
+</tr>
+<tr>
+<td align="left">Gentamicin</td>
+<td align="left">38</td>
+<td align="left">18(47)</td>
+<td align="left">5 (13)</td>
+<td align="left">15 (39)</td>
+</tr>
+<tr>
+<td align="left">Trim/Sulph</td>
+<td align="left">30</td>
+<td align="left">12 (40)</td>
+<td align="left">-</td>
+<td align="left">18 (60)</td>
+</tr>
+<tr>
+<td align="left">Pip/Taz</td>
+<td align="left">9</td>
+<td align="left">4 (44)</td>
+<td align="left">-</td>
+<td align="left">5 (56)</td>
+</tr>
+<tr>
+<td align="left">Meropenem</td>
+<td align="left">23</td>
+<td align="left">23 (100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Imipenem</td>
+<td align="left">36</td>
+<td align="left">36(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Ertapenem</td>
+<td align="left">12</td>
+<td align="left">12(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Fosfomycin</td>
+<td align="left">12</td>
+<td align="left">9 (75)</td>
+<td align="left">-</td>
+<td align="left">3 (25)</td>
+</tr>
+<tr>
+<td align="left">Tobramycin</td>
+<td align="left">35</td>
+<td align="left">15(43)</td>
+<td align="left">-</td>
+<td align="left">20 (57)</td>
+</tr>
+<tr>
+<td align="left"><italic>Enterobacter cloacae</italic></td>
+<td align="left">9</td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+</tr>
+<tr>
+<td align="left">Amikacin</td>
+<td align="left">8</td>
+<td align="left">7 (88)</td>
+<td align="left">-</td>
+<td align="left">1 (13)</td>
+</tr>
+<tr>
+<td align="left">Amoxi/Clav</td>
+<td align="left">7</td>
+<td align="left">-</td>
+<td align="left">-</td>
+<td align="left">7 (100)</td>
+</tr>
+<tr>
+<td align="left">Ciprofloxacin</td>
+<td align="left">7</td>
+<td align="left">1 (14)</td>
+<td align="left">-</td>
+<td align="left">6 (86)</td>
+</tr>
+<tr>
+<td align="left">Nitrofurantoin</td>
+<td align="left">1</td>
+<td align="left">-</td>
+<td align="left">-</td>
+<td align="left">1 (100)</td>
+</tr>
+<tr>
+<td align="left">Gentamicin</td>
+<td align="left">8</td>
+<td align="left">1 (13)</td>
+<td align="left">1 (13)</td>
+<td align="left">6 (75)</td>
+</tr>
+<tr>
+<td align="left">Trim/Sulph</td>
+<td align="left">5</td>
+<td align="left">1 (20)</td>
+<td align="left">-</td>
+<td align="left">4 (80)</td>
+</tr>
+<tr>
+<td align="left">Pipe/Taz</td>
+<td align="left">3</td>
+<td align="left">-</td>
+<td align="left">-</td>
+<td align="left">3 (100)</td>
+</tr>
+<tr>
+<td align="left">Meropenem</td>
+<td align="left">6</td>
+<td align="left">6(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Imipenem</td>
+<td align="left">8</td>
+<td align="left">8(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Ertapenem</td>
+<td align="left">2</td>
+<td align="left">2(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Fosfomycin</td>
+<td align="left">1</td>
+<td align="left">-</td>
+<td align="left">-</td>
+<td align="left">1 (100)</td>
+</tr>
+<tr>
+<td align="left">Tobramycin</td>
+<td align="left">7</td>
+<td align="left">1 (14)</td>
+<td align="left">2 (29)</td>
+<td align="left">4 (57)</td>
+</tr>
+<tr>
+<td align="left">Colistin</td>
+<td align="left">3</td>
+<td align="left">2 (67)</td>
+<td align="left">-</td>
+<td align="left">1 (33)</td>
+</tr>
+<tr>
+<td align="left"><italic>Enterobacter aerogenes</italic></td>
+<td align="left"><italic>7</italic></td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+</tr>
+<tr>
+<td align="left">Amikacin</td>
+<td align="left">5</td>
+<td align="left">5(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Amoxi/Clav</td>
+<td align="left">6</td>
+<td align="left">-</td>
+<td align="left">-</td>
+<td align="left">6 (100)</td>
+</tr>
+<tr>
+<td align="left">Ciprofloxacin</td>
+<td align="left">7</td>
+<td align="left">1 (14)</td>
+<td align="left">-</td>
+<td align="left">6 (86)</td>
+</tr>
+<tr>
+<td align="left">Nitrofurantoin</td>
+<td align="left">2</td>
+<td align="left">-</td>
+<td align="left">1 (50)</td>
+<td align="left">1 (50)</td>
+</tr>
+<tr>
+<td align="left">Gentamicin</td>
+<td align="left">7</td>
+<td align="left">6 (86)</td>
+<td align="left">-</td>
+<td align="left">1 (14)</td>
+</tr>
+<tr>
+<td align="left">Trim/Sulph</td>
+<td align="left">7</td>
+<td align="left">3 (43)</td>
+<td align="left">-</td>
+<td align="left">4 (57)</td>
+</tr>
+<tr>
+<td align="left">Pip/Taz</td>
+<td align="left">4</td>
+<td align="left">1 (25)</td>
+<td align="left">-</td>
+<td align="left">3 (75)</td>
+</tr>
+<tr>
+<td align="left">Meropenem</td>
+<td align="left">4</td>
+<td align="left">4(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Imipenem</td>
+<td align="left">7</td>
+<td align="left">7(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Ertapenem</td>
+<td align="left">1</td>
+<td align="left">1 (100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Fosfomycin</td>
+<td align="left">2</td>
+<td align="left">1 (50)</td>
+<td align="left">-</td>
+<td align="left">1 (50)</td>
+</tr>
+<tr>
+<td align="left">Tobramycin</td>
+<td align="left">6</td>
+<td align="left">2 (33)</td>
+<td align="left">1 (17)</td>
+<td align="left">3 (50)</td>
+</tr>
+<tr>
+<td align="left">Colistin</td>
+<td align="left">1</td>
+<td align="left">1 (100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Nalidixic Acid</td>
+<td align="left">1</td>
+<td align="left">1 (100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left"><italic>Klebsiella oxytoca</italic></td>
+<td align="left">4</td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+<td align="left">&#160;</td>
+</tr>
+<tr>
+<td align="left">Amikacin</td>
+<td align="left">4</td>
+<td align="left">4(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Amoxi/Clav</td>
+<td align="left">3</td>
+<td align="left">-</td>
+<td align="left">1 (33)</td>
+<td align="left">2 (67)</td>
+</tr>
+<tr>
+<td align="left">Ciprofloxacin</td>
+<td align="left">4</td>
+<td align="left">2 (50)</td>
+<td align="left">-</td>
+<td align="left">2 (50)</td>
+</tr>
+<tr>
+<td align="left">Nitrofurantoin</td>
+<td align="left">2</td>
+<td align="left">1 (50)</td>
+<td align="left">-</td>
+<td align="left">1 (50)</td>
+</tr>
+<tr>
+<td align="left">Gentamicin</td>
+<td align="left">4</td>
+<td align="left">2 (50)</td>
+<td align="left">1 (25)</td>
+<td align="left">1 (25)</td>
+</tr>
+<tr>
+<td align="left">Trim/Sulph</td>
+<td align="left">3</td>
+<td align="left">2 (67)</td>
+<td align="left">-</td>
+<td align="left">1 (33)</td>
+</tr>
+<tr>
+<td align="left">Pip/Taz</td>
+<td align="left">2</td>
+<td align="left">-</td>
+<td align="left">-</td>
+<td align="left">2 (100)</td>
+</tr>
+<tr>
+<td align="left">Meropenem</td>
+<td align="left">1</td>
+<td align="left">1 (100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Imipenem</td>
+<td align="left">4</td>
+<td align="left">4(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Ertapenem</td>
+<td align="left">1</td>
+<td align="left">1 (100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Fosfomicin</td>
+<td align="left">2</td>
+<td align="left">2(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+<tr>
+<td align="left">Tobramycin</td>
+<td align="left">2</td>
+<td align="left">2(100)</td>
+<td align="left">-</td>
+<td align="left">-</td>
+</tr>
+</table>
+</table-wrap>
+</sec>
+<sec id="s0007">
+<title>DISCUSSION</title>
+<p>This study delineates the microbiological spectrum of ESBL-producing <italic>Enterobacteriaceae</italic>, their antimicrobial resistance patterns and the clinical characteristics of patients associated with these infections in our institution, during a 2-year period. The departments with the highest number of positive ESBL-producing isolates were internal medicine (61; 49%) among the medical, and general surgery (29; 13%) among the surgical, which were also the departments with a higher number of in-patients during the study period. The ICU was the second in total number of registered cases (34; 15.5%). ICU patients are among the most susceptible to infection by multi-resistant microorganisms, with multiple risk factors (<xref ref-type="bibr" rid="cit0017">17</xref>,<xref ref-type="bibr" rid="cit0018">18</xref>).</p>
+<p>Advanced age has demonstrated to be an independent risk factor for infection in many studies (<xref ref-type="bibr" rid="cit0019">19</xref>). In our institution, most of the patients with infection were of advanced age (mean of 71 years). Diabetes mellitus was the most frequent comorbidity, present in 33% of our hospitalized patients. The altered metabolism and associated immune deficiency may have led to the higher risk of infection, particularly those related to wound, catheter and bacteremia. Another factor related to infection in our patients was the existence of a previous/actual neoplasia (31%). In most cases this was the main condition for hospitalization. The risk of infection can be increased due to the neoplastic process itself or the chemotherapy received (<xref ref-type="bibr" rid="cit0020">20</xref>). An altered immune condition was registered in 17.4% of patients. The use of catheters, considered as an independent risk factor for infection, was also relevant in our study. Two hundred and eleven patients (96.3 %) had vascular/urinary catheterization at some point during hospitalization. Up to 33% had also an endotracheal tube (mainly surgical or ICU patients) (<xref ref-type="bibr" rid="cit0021">21</xref>). Other risk factors which can condition a specific, higher risk of infection by ESBL-producing bacteria, were previous hospitalization (58% in our study) and previous antibiotic therapy (73%). In 39.7% of patients, the antibiotic treatment received included two or more different antibiotics. Previous therapy with antibiotic drugs, especially if lengthy or inappropriate, allows bacterial mutations to become the dominant strains and consolidate resistance (<xref ref-type="bibr" rid="cit0022">22</xref>). <italic>Enterobacteriaceae</italic> are the main bacteria found to develop ESBLs, and transfer plasmid-mediated resistance even inter-species. In Spain, a subanalysis from the SMART study, with data from the 13 participating Spanish hospitals found a prevalence of 6%. <italic>E.coli</italic> was the most frequently isolated species (61%) followed by <italic>Klebsiella spp</italic> (20%) and <italic>Enterobacter spp</italic> (8%) (<xref ref-type="bibr" rid="cit0013">13</xref>). In our study, <italic>E. coli</italic> was the most common pathogen (72%), 10% over the national percentage given by SMART, followed by <italic>Klebsiella</italic>(20%) and <italic>Enterobacter</italic> (7,3%) with percentages of isolation very similar to the national study.</p>
+<p>The most common site of isolation was urine, followed by blood (bacteremia). Urinary Tract Infections (UTI) are the most frequent infections worldwide among hospitalized patients, and <italic>Enterobacteriaceae</italic> (mainly <italic>E. coli</italic>) are generally the causal agents. The microbiological spectrum of nosocomial UTI is growing, and ESBL bacteria appear as a problem because of their resistance to all of the most commonly used antibiotics, including quinolones. While in medical wards urine continued to be the first site of isolation, in the surgical wards pus/wound specimens were the most frequent sites of infection (<xref ref-type="bibr" rid="cit0023">23</xref>,<xref ref-type="bibr" rid="cit0024">24</xref>).</p>
+<p>The patterns of resistance vary widely from one institution to the other and change over time, therefore epidemiologic surveillance is essential to guarantee correct control of infections by ESBL-producing bacteria. In Hospital de La Princesa, this is fulfilled by an inter-department coordination using the hospital&#x2019;s network system, which allows early detection and isolation of patients. A microbiological report with institutional resistance patterns is published annually and distributed to physicians.</p>
+<p>In our study, correct application of isolation measures to avoid transmission was 57.1%. Therefore, there is still a margin for improvement. Isolation measures included correct use of sterile gloves and aprons, systematic hand decontamination before and after visiting the patients, single room and restricted visitors (<xref ref-type="bibr" rid="cit0009">9</xref>).</p>
+<p>The study of antimicrobial sensitivity globally demonstrated high resistance rates to quinolones (up to 83% ciprofloxacin resistance in <italic>E.coli</italic>). The results for amoxicillin-clavulanic presented some sensitive/intermediate strains, when by definition ESBL-producing bacteria are resistant. Interpretation of these results must be cautious. While &#x2018;in vitro&#x2019; results show sensitivity, amoxicillin-clavulanic is usually ineffective &#x2018;in vivo&#x2019; due to the &#x2018;inoculum effect&#x2019; associated to ESBL-producing bacteria (<xref ref-type="bibr" rid="cit0025">25</xref>). When used as empirical therapy this can lead to a lack of response and treatment failure. Amikacin presented a good rate of sensitivity in all species, maybe because aminoglucosides have been reduced institutionally over the last years to avoid renal toxicity. <italic>Enterobacter spp</italic>. presented the highest rate of global resistance to the antibiotics tested. Fortunately, no carbapenem-resistant strains were identified. Isolates were 100% sensitive to the three antibiotics tested (ertapenem, meropenem and imipenem). Carbapenems have been the most successful antibiotics against ESBL-producing bacteria because of their betalactamase stability, and continue to be the treatment of choice. Nevertheless, the emergence of new resistance mechanisms such as carbapenemases, and the abuse or under-dosing of these antibiotics represent a constant threat to their efficacy (<xref ref-type="bibr" rid="cit0026">26</xref>).</p>
+<p>In conclusion, the knowledge of institutional resistance patterns can help physicians select adequate empirical antibiotic regimens, so that antibiotics with high resistance rates can be avoided. Treatment can be tailored in each patient, considering individual risk factors and ESBL-targeting if necessary. This can help reduce morbidity and mortality, and achieve a better control over hospital infections.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>ACKNOWLEDGEMENTS</title>
+<p>The authors would like to thank Marta Ruiz, Antonio Valdivia and Angels Figuerola, (Department of preventive medicine, Hospital Universitario de La Princesa, Madrid) for providing data on institutional application of isolation measures, and for their constant collaboration with our departments in the prevention of nosocomial infections.</p>
+</ack>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>G&#243;mez</surname> <given-names>J</given-names></string-name>, <string-name><surname>Garc&#237;a V&#225;zquez</surname> <given-names>E</given-names></string-name>, <string-name><surname>Ruiz G&#243;mez</surname> <given-names>J</given-names></string-name></person-group>. <article-title>Clinical relevance of bacterial resistance: a historical approach (1982-2007)</article-title>. <source>Rev Esp Quimioter</source>. <year>2008</year>; <volume>21</volume>: <fpage>115</fpage>-<lpage>122</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rodr&#237;guez-Ba&#241;o</surname> <given-names>J</given-names></string-name>, <string-name><surname>L&#243;pez-Cerero</surname> <given-names>L</given-names></string-name>, <string-name><surname>Navarro</surname> <given-names>MD</given-names></string-name>, <string-name><surname>D&#237;az de Alba</surname> <given-names>P</given-names></string-name>, <string-name><surname>Pascual</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Faecal carriage of extended-spectrum beta-lactamase-producing <italic>Escherichia coli</italic>: prevalence, risk factors and molecular epidemiology</article-title>. <source>J Antimicrob Chemother</source>. <year>2008</year>; <volume>62</volume>: <fpage>1142</fpage>-<lpage>1149</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Graffunder</surname> <given-names>EM</given-names></string-name>, <string-name><surname>Preston</surname> <given-names>KE</given-names></string-name>, <string-name><surname>Evans</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Venezia</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Risk factors associated with extended-spectrum &#946;-lactamase-producing organisms at a tertiary care hospital</article-title>. <source>J Antimicrob Chemother</source>. <year>2005</year>; <volume>56</volume>: <fpage>139</fpage>-<lpage>145</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Livermore</surname> <given-names>DM</given-names></string-name>, <string-name><surname>Canton</surname> <given-names>R</given-names></string-name>, <string-name><surname>Gniadkowski</surname> <given-names>M</given-names></string-name>, <string-name><surname>Nordmann</surname> <given-names>P</given-names></string-name>, <string-name><surname>Rossolini</surname> <given-names>GM</given-names></string-name>, <string-name><surname>Arlet</surname> <given-names>G</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>CTX-M: changing the face of ESBLs in Europe</article-title>. <source>J Antimicrob Chemother</source>. <year>2007</year>; <volume>59</volume>: <fpage>165</fpage>-<lpage>170</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Coque</surname> <given-names>TM</given-names></string-name>, <string-name><surname>Baquero</surname> <given-names>F</given-names></string-name>, <string-name><surname>Canton</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Increasing prevalence of ESBL-producing Enterobacteriaceae in Europe</article-title>. <source>Euro Surveill</source> <year>2008</year>; <volume>13</volume>. p<fpage>ii</fpage>: <fpage>19044</fpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rodr&#237;guez-Ba&#241;o</surname> <given-names>J</given-names></string-name>, <string-name><surname>Alcal&#225;</surname> <given-names>J</given-names></string-name>, <string-name><surname>Cisneros</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Grill</surname> <given-names>F</given-names></string-name>, <string-name><surname>Oliver</surname> <given-names>A</given-names></string-name>, <string-name><surname>Horcajada</surname> <given-names>JP</given-names></string-name>, <etal>et al</etal></person-group>. <article-title><italic>Escherichia coli</italic> producing SHV-type extended-spectrum beta-lactamase is a significant cause of community-acquired infection</article-title>. <source>J Antimicrob Chemother</source>. <year>2009</year>; <volume>63</volume>: <fpage>781</fpage>-<lpage>784</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Denholm</surname> <given-names>JT</given-names></string-name>, <string-name><surname>Huysmans</surname> <given-names>M</given-names></string-name>, <string-name><surname>Spelman</surname> <given-names>D</given-names></string-name></person-group>. <article-title>Community acquisition of ESBL-producing <italic>Escherichia coli</italic>: a growing concern</article-title>. <source>Med J Aust</source>. <year>2009</year>; <volume>190</volume>: <fpage>45</fpage>-<lpage>46</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Owens</surname> <given-names>RC</given-names></string-name>, <string-name><surname>Rice</surname> <given-names>L</given-names></string-name></person-group>. <article-title>Hospital-based strategies for combating resistance Clin Infect Dis</article-title>. <year>2006</year>; <volume>42</volume> (suppl): <fpage>173</fpage>-<lpage>181</lpage>.</mixed-citation></ref>
+<ref id="cit0009"><label>9-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Howard</surname> <given-names>DP</given-names></string-name>, <string-name><surname>Williams</surname> <given-names>C</given-names></string-name>, <string-name><surname>Sen</surname> <given-names>S</given-names></string-name>, <string-name><surname>Shah</surname> <given-names>A</given-names></string-name>, <string-name><surname>Daurka</surname> <given-names>J</given-names></string-name>, <string-name><surname>Bird</surname> <given-names>R</given-names></string-name> <etal>et al</etal></person-group>. <article-title>A simple effective clean practice protocol significantly improves hand decontamination and infection control measures in the acute surgical setting</article-title>. <source>Infection</source>. <year>2009</year>; <volume>37</volume>: <fpage>34</fpage>-<lpage>38</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hern&#225;ndez</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Mart&#237;nez-Mart&#237;nez</surname> <given-names>L</given-names></string-name>, <string-name><surname>Cant&#243;n</surname> <given-names>R</given-names></string-name>, <string-name><surname>Coque</surname> <given-names>TM</given-names></string-name>, <string-name><surname>Pascual</surname> <given-names>A</given-names></string-name></person-group>; <article-title>Spanish Group for Nosocomial Infections (GEIH). Nationwide study of <italic>Escherichia coli</italic> and <italic>Klebsiella pneumoniae</italic> producing extended-spectrum beta-lactamases in Spain</article-title>. <source>Antimicrob Agents Chemother</source>. <year>2005</year>; <volume>49</volume>: <fpage>2122</fpage>-<lpage>2125</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Guembe</surname> <given-names>M</given-names></string-name>, <string-name><surname>Cercenado</surname> <given-names>E</given-names></string-name>, <string-name><surname>Alcal&#225;</surname> <given-names>L</given-names></string-name>, <string-name><surname>Mar&#237;n</surname> <given-names>M</given-names></string-name>, <string-name><surname>Insa</surname> <given-names>R</given-names></string-name>, <string-name><surname>Bouza</surname> <given-names>E</given-names></string-name></person-group>. <article-title>Evolution of antimicrobial susceptibility patterns of aerobic and facultative gram-negative bacilli causing intra-abdominal infections: results from the SMART studies 2003-2007</article-title>. <source>Rev Esp Quimioter</source>. <year>2008</year>; <volume>21</volume>: <fpage>166</fpage>-<lpage>173</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Rossi</surname> <given-names>F</given-names></string-name>, <string-name><surname>Baquero</surname> <given-names>F</given-names></string-name>, <string-name><surname>Hsueh</surname> <given-names>PR</given-names></string-name>, <string-name><surname>Paterson</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Bochicchio</surname> <given-names>GV</given-names></string-name>, <string-name><surname>Snyder</surname> <given-names>TA</given-names></string-name>, <etal>et al</etal></person-group>. <article-title><italic>In vitro</italic> susceptibilities of aerobic and facultatively anaerobic gram-negative bacilli isolated from patients with intra-abdominal infections worldwide: 2004 results from SMART (Study for Monitoring Antimicrobial Resistance Trends)</article-title>. <source>J Antimicrob Chemother</source>. <year>2006</year>; <volume>58</volume>: <fpage>205</fpage>-<lpage>210</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Baquero</surname> <given-names>F</given-names></string-name>, <string-name><surname>Cercenado</surname> <given-names>E</given-names></string-name>, <string-name><surname>Cisterna</surname> <given-names>R</given-names></string-name>, <string-name><surname>De la Rosa</surname> <given-names>M</given-names></string-name>, <string-name><surname>Garc&#237;a-Rodr&#237;guez</surname> <given-names>J.A</given-names></string-name>, <string-name><surname>Gobernado</surname> <given-names>M</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Patrones de sensibilidad a antimicrobianos de <italic>Enterobacteriaceae</italic> causantes de infecciones intraabdominales en Espa&#241;a: resultados del estudio SMART 2003</article-title>. <source>Rev Esp Quimioterap</source>. <year>2006</year>; <volume>19</volume>: <fpage>51</fpage>-<lpage>59</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14-</label><mixed-citation publication-type="book"><source>Clinical and Laboratory Standards Institute: Performance standards for antimicrobial susceptibility testing</source>. <comment>20th informational supplement. M100-S20 CLSI</comment>. <publisher-name>Clinical and Laboratory Standards Institute</publisher-name>, <publisher-loc>Wayne, PA</publisher-loc>; <year>2010</year>.</mixed-citation></ref>
+<ref id="cit0015"><label>15-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>MacKenzie</surname> <given-names>FM</given-names></string-name>, <string-name><surname>Miller</surname> <given-names>CA</given-names></string-name>, <string-name><surname>Gould</surname> <given-names>IM</given-names></string-name></person-group>. <article-title>Comparison of screening methods for TEM and SHV-derived extended-spectrum beta-lactamase detection</article-title>. <source>Clin Microbiol Infect</source>. <year>2002</year>; <volume>8</volume>: <fpage>715</fpage>-<lpage>724</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Drieux</surname> <given-names>L</given-names></string-name>, <string-name><surname>Brossier</surname> <given-names>F</given-names></string-name>, <string-name><surname>Sougakoff</surname> <given-names>W</given-names></string-name>, <string-name><surname>Jarlier</surname> <given-names>V</given-names></string-name></person-group>. <article-title>Phenotypic detection of extended-spectrum betalactamase production in <italic>Enterobacteriaceae</italic>: review and bench guide</article-title>. <source>Clin Microbiol Infect</source>. <year>2008</year>; <volume>14</volume> (<supplement>Suppl 1</supplement>): <fpage>90</fpage>-<lpage>103</lpage>.</mixed-citation></ref>
+<ref id="cit0017"><label>17-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wroblewska</surname> <given-names>MM</given-names></string-name>, <string-name><surname>Rudnicka</surname> <given-names>J</given-names></string-name>, <string-name><surname>Marchel</surname> <given-names>H</given-names></string-name>, <string-name><surname>Luczak</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Multidrug-resistant bacteria isolated from patients hospitalised in Intensive care Units</article-title>. <source>Int J Antimicrob Agents</source>. <year>2006</year>; <volume>27</volume>: <fpage>285</fpage>-<lpage>289</lpage>.</mixed-citation></ref>
+<ref id="cit0018"><label>18-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Mulvey</surname> <given-names>MR</given-names></string-name>, <string-name><surname>Bryce</surname> <given-names>E</given-names></string-name>, <string-name><surname>Boyd</surname> <given-names>D</given-names></string-name>, <string-name><surname>Ofner-Agostini</surname> <given-names>M</given-names></string-name>, <string-name><surname>Christianson</surname> <given-names>S</given-names></string-name>, <string-name><surname>Simor</surname> <given-names>AE</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Ambler class A extended-spectrum B-lactamase producing <italic>Escherichia coli</italic> and <italic>Klebsiella</italic> spp. in Canadian hospitals</article-title>. <source>Antimicrob Agents Chemother</source>. <year>2003</year>; <volume>48</volume>: <fpage>1204</fpage>-<lpage>1214</lpage>.</mixed-citation></ref>
+<ref id="cit0019"><label>19-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kaye</surname> <given-names>KS</given-names></string-name>, <string-name><surname>Schmader</surname> <given-names>KE</given-names></string-name>, <string-name><surname>Sawyer</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Surgical site infection in the elderly population</article-title>. <source>Clin Infect Dis</source>. <year>2004</year>; <volume>39</volume>: <fpage>1835</fpage>-<lpage>1841</lpage>.</mixed-citation></ref>
+<ref id="cit0020"><label>20-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Kamboj</surname> <given-names>M</given-names></string-name>, <string-name><surname>Sepkowitz</surname> <given-names>KA</given-names></string-name></person-group>. <article-title>Nosocomial infections in patients with cancer</article-title>. <source>Lancet Oncol</source>. <year>2009</year>; <volume>10</volume>: <fpage>589</fpage>-<lpage>597</lpage>.</mixed-citation></ref>
+<ref id="cit0021"><label>21-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Saint</surname> <given-names>S</given-names></string-name>, <string-name><surname>Savel</surname> <given-names>RH</given-names></string-name>, <string-name><surname>Matthay</surname> <given-names>MA</given-names></string-name></person-group>. <article-title>Enhancing the safety of critically ill patients by reducing urinary and central venous catheter-related infections</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2002</year>; <volume>165</volume>: <fpage>1475</fpage>-<lpage>1479</lpage>.</mixed-citation></ref>
+<ref id="cit0022"><label>22-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Paterson</surname> <given-names>DL</given-names></string-name>, <string-name><surname>Ku</surname> <given-names>WC</given-names></string-name>, <string-name><surname>von Guttberg</surname> <given-names>A</given-names></string-name>, <string-name><surname>Mohapatra</surname> <given-names>S</given-names></string-name>, <string-name><surname>Casellas</surname> <given-names>JM</given-names></string-name>, <string-name><surname>Goossens</surname> <given-names>H</given-names></string-name>, <etal>et al</etal></person-group>. <article-title>Antibiotic therapy for Klebsiella pneumoniae bacteremia: implications of production of extended-spectrum &#946;-lactamases</article-title>. <source>Clin Infect Dis</source>. <year>2003</year>; <volume>39</volume>: <fpage>31</fpage>-<lpage>37</lpage>.</mixed-citation></ref>
+<ref id="cit0023"><label>23-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bowler</surname> <given-names>PG</given-names></string-name>, <string-name><surname>Duerden</surname> <given-names>BI</given-names></string-name>, <string-name><surname>Armstrong</surname> <given-names>DG</given-names></string-name></person-group>. <article-title>Wound microbiology and associated approaches to wound management</article-title>. <source>Clin Microbiol</source>. <year>2001</year>; <volume>14</volume>: <fpage>244</fpage>-<lpage>269</lpage>.</mixed-citation></ref>
+<ref id="cit0024"><label>24-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Owens</surname> <given-names>CD</given-names></string-name>, <string-name><surname>Stoessel</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Surgical site infections: epidemiology, microbiology and prevention</article-title>. <source>J Hosp Infect 2008</source>; <volume>70</volume> (<supplement>suppl 2</supplement>): <fpage>3</fpage>-<lpage>10</lpage>.</mixed-citation></ref>
+<ref id="cit0025"><label>25-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Queenan</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Foleno</surname> <given-names>B</given-names></string-name>, <string-name><surname>Gownley</surname> <given-names>C</given-names></string-name>, <string-name><surname>Wira</surname> <given-names>E</given-names></string-name>, <string-name><surname>Bush</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Effects of inoculum and beta-lactamase activity in AmpC- and extended-spectrum beta-lactamase (ESBL)-producing <italic>Escherichia coli</italic> and <italic>Klebsiella pneumoniae</italic> clinical isolates tested by using NCCLS ESBL methodology</article-title>. <source>J Clin Microbiol</source> <year>2004</year>; <volume>42</volume>: <fpage>269</fpage>-<lpage>275</lpage>.</mixed-citation></ref>
+<ref id="cit0026"><label>26-</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Trevi&#241;o</surname> <given-names>M</given-names></string-name>, <string-name><surname>Moldes</surname> <given-names>L</given-names></string-name>, <string-name><surname>Mart&#237;nez-Lamas</surname> <given-names>L</given-names></string-name>, <string-name><surname>Var&#243;n</surname> <given-names>C</given-names></string-name>, <string-name><surname>Regueiro</surname> <given-names>BJ</given-names></string-name></person-group>. <article-title>Carbapenem-resistant Enterobacter cloacae and the emergence of metallo-beta-lactamase-producing strains in a third-level hospital (Santiago de Compostela, NW Spain)</article-title>. <source>Eur J Clin Microbiol Infect Dis</source>. <year>2009</year>; <volume>28</volume>: <fpage>1253</fpage>-<lpage>1258</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

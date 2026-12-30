@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21240-88048-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Original Research Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Benefits of probabilistic sensitivity analysis &#8211; a review of NICE decisions</article-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Adalsteinsson</surname>
+<given-names initials="E.">Erpur</given-names>
+</name>
+<role>senior HTA analyst</role>
+<xref ref-type="aff" rid="aff0001">1</xref>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Toumi</surname>
+<given-names initials="M.">Mondher</given-names>
+</name>
+<role>professor</role>
+<xref ref-type="aff" rid="aff0002">2</xref>
+</contrib>
+<aff id="aff0001"><sup>1</sup> Novo Nordisk, Vandt&#229;rnsvej 114, 2860 S&#248;borg, Denmark, <email>erpura@hotmail.com</email></aff>
+<aff id="aff0002"><sup>2</sup> University Claude Bernard Lyon I UFR d&#39;Odontologie 11, rue Guillaume Paradin, 69372 LYON CEDEX 08, France</aff>
+</contrib-group>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>Abstract</title>
+<sec>
+<title>Objective</title>
+<p>Since 2004, the National Institute of Health and Clinical Excellence (NICE) has required manufacturers to conduct a probabilistic sensitivity analysis in their technology appraisals. The objective of this review is to assess the cost effectiveness of different technology appraisals and compare them with the actual decision made by the NICE based on probabilistic sensitivity analysis</p>
+</sec>
+<sec>
+<title>Methods</title>
+<p>The search term &#8220;probabilistic sensitivity analysis&#8221; was used on the NICE homepage (2012-01-25). The appraisals identified in the search were assessed and subjected to further review if a probability of being cost effective was provided, regardless of the threshold indicated. If several probabilities were provided, the number provided by the evidence review group was used. If several scenarios were presented, the base case scenario was chosen. Finally, the probabilities of being cost effective were compared with the actual decision made, which could result in two outcomes: recommended or not recommended.</p>
+</sec>
+<sec>
+<title>Results</title>
+<p>A total of 31 assessments were included for final review. The results were plotted on a graph to illustrate whether there was a relationship between the PSA outcomes and the final recommendation. The assessments were ranked according to their probability of being cost effective.</p>
+</sec>
+<sec>
+<title>Conclusions</title>
+<p>A higher probability of a technology being cost effective was correlated with more positive decision making. There appeared to be a clear threshold at which technologies with a 40&#37; certainty of being cost effective tended to be recommended, whereas those below the threshold were not recommended. The reports suggested that the ICER estimate was not a robust driver of decision making. A NICE applicant should pay increased attention to the PSA in addition to the ICER estimate.</p>
+</sec>
+</abstract>
+<counts>
+<fig-count count="4"/>
+<table-count count="1"/>
+<ref-count count="8"/>
+<page-count count="14"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>Introduction</title>
+<p>Health technology assessment and economic evaluation are increasingly being used to inform decision making and allocate limited funding in healthcare. These methods are becoming more frequently implemented as health care costs are rapidly increasing in an ageing population. Most, if not all, decision makers are facing uncertainty when evaluating new health care technologies. This uncertainty is due to several factors, including a lack of long-term data on efficacy and safety and a lack of credible data on costs and utilities. Economic modelling is inevitable to bridge the gap between clinical trial settings, often with surrogate endpoints, and the decision makers&#8217; need to make decisions on how the technology is likely to work in real-life settings[<xref ref-type="bibr" rid="cit0001">1</xref>].</p>
+<p>Economic modelling often results in incremental cost effectiveness ratios (ICERs) compared to other interventions. However, this value is linked to uncertainties due to several factors, such as variability in the underlying data, choice of economic model and whether the results are valid for the intended population. A sensitivity analysis is a tool that aims to address this uncertainty. There are numerous types of sensitivity analyses, such as the simple one, which includes varying one (univariate) or more (multivariate) variables simultaneously and plotting the results depending on various scenarios. This analysis is often referred to as a deterministic sensitivity analysis.</p>
+<p>This type of sensitivity analysis, however, is limited because it does not reveal the likelihood of each scenario occurring. To demonstrate the possibility of a technology being cost effective at a certain threshold, a probabilistic sensitivity analysis (PSA) is required in which distributions of the variables being modelled can be set although PSA also is also useful in testing the robustness of the models. This analysis aims to demonstrate the robustness of the ICER with regard to input. The result can be expressed as the likelihood of being cost effective at a certain threshold. However, a PSA does not have the ability to reduce uncertainty regarding the analytical method being used[<xref ref-type="bibr" rid="cit0002">2</xref>].</p>
+<p>Since 2004, the National Institute of Health and Clinical Excellence have required manufacturers to conduct a PSA in their technology appraisals. The NICE is among other things responsible for issuing clinical guidelines and single technology appraisals in UK and is one the most prominent HTA agencies in the worlds. The results of an PSA are typically expressed as a cost effectiveness acceptability curve[<xref ref-type="bibr" rid="cit0003">3</xref>]. Manufacturers should clearly justify why certain variables in the analysis was included or excluded.</p>
+</sec>
+<sec id="s0002">
+<title>How is PSA used by the NICE?</title>
+<p>As discussed, PSA has the advantage of showing the probability of a technology being cost effective at various thresholds. A high probability of being cost effective should lead to a more positive outcome in a technology appraisal, whereas the opposite should apply for a low probability. As decision makers are likely to be risk averse, the actual distribution of the results should also play an important role. <xref ref-type="fig" rid="f0001">Figure 1</xref> shows the results of a PSA, which are typically presented in a cost-effectiveness plane with a willingness to pay (WTP) curve that passes through the origin. This curve is often also referred to as the acceptability curve. The higher the willingness to pay, the steeper the curve is. The results are usually concentrated in the upper right corner when a new technology is better but also more costly than an older technology. There are also methodological challenges with results outside of the upper right corner. Interventions in the lower left quadrant are less effective but have lower costs, which mean that a high ICER is preferred over a low ICER. If a new technology is introduced that is less effective than previous technology, it should come with as large an increase in savings as possible. ICERs in the other two quadrants can hardly be graded because they are either good (i.e., favourable effect and negative cost) or bad (i.e., favourable cost and negative effect). Therefore, results concentrated around one point estimate in the upper right corner should provide the least uncertainty concerning the ICER estimate[<xref ref-type="bibr" rid="cit0004">4</xref>].</p>
+<fig id="f0001">
+<label>Figure 1</label>
+<graphic xlink:href="21240-88048-1-LE_F0001.jpg"/>
+</fig>
+<p>The objective of this review is to assess the outcomes of different probabilities of being cost effective and to compare them with the actual decision made by the NICE regardless of what cost effectiveness thresholds is applied. The institute typically accept technologies with a ICER ranging between &#163;20 000 and &#163;30 000 per QALY, although higher values may apply for end-of-life treatments[<xref ref-type="bibr" rid="cit0005">5</xref>]. It is currently poorly understood how the results of PSA are used in practice by NICE.</p>
+<p><bold>The slope of the willingness to pay line determines the threshold.</bold></p>
+</sec>
+<sec id="s0003">
+<title>Method</title>
+<p>The search term &#8220;probabilistic sensitivity analysis&#8221; was used on the NICE homepage (2012-01-25) and resulted in 90 items. In total, the NICE has published more than 250 technology appraisals. No additional search was deemed to be needed as all technology appraisals are published on NICE homepage. The results found in the search were assessed and included for further review if a probability of being cost effective was provided, regardless of the threshold indicated. If several probabilities were provided, the number provided by the evidence review group was used rather than the number provided by the manufacturer because this number is more likely to be used in decision making. If several scenarios were presented, the base case scenario was chosen. All of the mentioned thresholds were presented, as NICE appeared to have used several thresholds, often in the same reports. Finally, the probabilities of being cost effective were compared with the actual decision made, which could result in two outcomes: recommended or not recommended.</p>
+<p><bold>Results</bold></p>
+<p><xref ref-type="fig" rid="f0002">Figure 2</xref> illustrates the search, which led to 31 results being included for final review. Most of the initial search had to be excluded due to lack of information about probability of cost effectiveness.</p>
+<fig id="f0002">
+<label>Figure 2</label>
+<graphic xlink:href="21240-88048-1-LE_F0002.jpg"/>
+</fig>
+<p><bold>Approximately 2/3 of the assessments contained no details about the likelihood of cost effectiveness</bold></p>
+<p>These 31 assessments came from a total of 30 reports, as one report (TA 118) contained probabilities from more than one technology. The reports were from various technologies, with cancer treatments dominating, constituting 16 of the 31 decisions, followed by five decisions in inflammatory diseases. Table 1 illustrates the results.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<table>
+<tbody>
+<tr>
+<td align="left"><bold>Technology</bold></td>
+<td align="left"><bold>Disease</bold></td>
+<td align="left"><bold>Year</bold></td>
+<td align="left"><bold>TA Nr</bold></td>
+<td align="left"><bold>Threshold in &#163; (probability of being cost effective)</bold></td>
+<td align="left"><bold>Recommended</bold></td>
+</tr>
+<tr>
+<td align="left">Bevacizumab</td>
+<td align="left">Colorectal cancer</td>
+<td align="left">2007</td>
+<td align="left">118</td>
+<td align="left">30 000 (0&#37;)</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Omalizumab</td>
+<td align="left">Severe asthma</td>
+<td align="left">2010</td>
+<td align="left">201</td>
+<td align="left">20 000 (0&#37;), 30 000 (0&#37;)</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Fulvestrant</td>
+<td align="left">Breast cancer</td>
+<td align="left">2011</td>
+<td align="left">239</td>
+<td align="left">20 000 (2&#37;),</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Cetuximab</td>
+<td align="left">Colorectal cancer</td>
+<td align="left">2007</td>
+<td align="left">118</td>
+<td align="left">30 000 (10&#37;)</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Adalimumab</td>
+<td align="left">Psoriasis</td>
+<td align="left">2008</td>
+<td align="left">146</td>
+<td align="left">30 000 (16&#37;)</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Pegaptanib</td>
+<td align="left">Macular Degeneration</td>
+<td align="left">2008</td>
+<td align="left">155</td>
+<td align="left">20 000 (17&#37;), 30 000 (58&#37;)</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Somatropin</td>
+<td align="left">Growth failure</td>
+<td align="left">2010</td>
+<td align="left">188</td>
+<td align="left">20 000 (22&#37;), 30 000 (95&#37;), 5000 (100&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Trabectedin</td>
+<td align="left">Ovarian cancer</td>
+<td align="left">2011</td>
+<td align="left">222</td>
+<td align="left">30 000 (23&#37;), 70 000 (50&#37;)</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Ofatumumab</td>
+<td align="left">Leukaemia</td>
+<td align="left">2010</td>
+<td align="left">202</td>
+<td align="left">30 000 (28&#37;)</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Infliximab</td>
+<td align="left">Psoriasis</td>
+<td align="left">2008</td>
+<td align="left">134</td>
+<td align="left">30 000 (38&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Imatinib</td>
+<td align="left">Gastric cancer</td>
+<td align="left">2010</td>
+<td align="left">196</td>
+<td align="left">20 000 (41&#37;), 30 000 (74&#37;)</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Sunitinib</td>
+<td align="left">Gastric cancer</td>
+<td align="left">2009</td>
+<td align="left">179</td>
+<td align="left">30 000 (42&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Entecavir</td>
+<td align="left">Hepatitis B</td>
+<td align="left">2008</td>
+<td align="left">153</td>
+<td align="left">20 000 (45&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Certolizumab</td>
+<td align="left">Rheumatoid arthritis</td>
+<td align="left">2010</td>
+<td align="left">186</td>
+<td align="left">20 000 (48.7&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Ranibizumab</td>
+<td align="left">Macular oedema</td>
+<td align="left">2011</td>
+<td align="left">237</td>
+<td align="left">20 000 (49.3&#37;), 30 000 (76.8&#37;)</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Topotecan</td>
+<td align="left">Cervical cancer</td>
+<td align="left">2009</td>
+<td align="left">183</td>
+<td align="left">20 000 (50&#37;), 30 000 (88&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Sunitinib</td>
+<td align="left">Renal cancer</td>
+<td align="left">2009</td>
+<td align="left">169</td>
+<td align="left">30 000 (51&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Everolimus</td>
+<td align="left">Renal cancer</td>
+<td align="left">2011</td>
+<td align="left">219</td>
+<td align="left">50 000 (52.7&#37;)</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Prucalopride</td>
+<td align="left">Chronic constipation</td>
+<td align="left">2010</td>
+<td align="left">211</td>
+<td align="left">20 000 (55&#37;), 30 000 (60&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Pemetrexed</td>
+<td align="left">Lung cancer</td>
+<td align="left">2010</td>
+<td align="left">190</td>
+<td align="left">50 000 (57.7&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Tenofovir</td>
+<td align="left">Hepatitis B</td>
+<td align="left">2009</td>
+<td align="left">173</td>
+<td align="left">20 000 (58&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Erlotinib</td>
+<td align="left">Lung cancer</td>
+<td align="left">2008</td>
+<td align="left">162</td>
+<td align="left">30 000 (68&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">CRT-P</td>
+<td align="left">Heart failure</td>
+<td align="left">2007</td>
+<td align="left">120</td>
+<td align="left">20 000 (72&#37;), 30 000 (95&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Ranibizumab</td>
+<td align="left">Macular degeneration</td>
+<td align="left">2008</td>
+<td align="left">155</td>
+<td align="left">20 000 (72&#37;), 30 000 (97&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Rituximab</td>
+<td align="left">Leukaemia</td>
+<td align="left">2010</td>
+<td align="left">193</td>
+<td align="left">20 000 (75&#37;), 30 000 (94&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Dasatinib</td>
+<td align="left">Leukaemia</td>
+<td align="left">2012</td>
+<td align="left">241</td>
+<td align="left">30 000 (81&#37;)</td>
+<td align="left">No</td>
+</tr>
+<tr>
+<td align="left">Rituximab</td>
+<td align="left">Lymphoma</td>
+<td align="left">2011</td>
+<td align="left">226</td>
+<td align="left">20 000 (84&#37;), 30 000 (99.7&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Etanercept</td>
+<td align="left">Ankylosing spondylitis</td>
+<td align="left">2008</td>
+<td align="left">143</td>
+<td align="left">15 000 (88&#37;),</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Peginterferon</td>
+<td align="left">Hepatitis C</td>
+<td align="left">2010</td>
+<td align="left">200</td>
+<td align="left">20 000 (90&#37;), 30 000 (90&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Rituximab</td>
+<td align="left">Lymphoma</td>
+<td align="left">2003</td>
+<td align="left">65</td>
+<td align="left">23 400 (95&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+<tr>
+<td align="left">Aripiprazole</td>
+<td align="left">Schizophrenia</td>
+<td align="left">2011</td>
+<td align="left">213</td>
+<td align="left">20 000 (96&#37;)</td>
+<td align="left">Yes</td>
+</tr>
+</tbody>
+</table>
+</table-wrap>
+<p><bold>TA Nr is the technology appraisal number. The probabilities of being cost effective are ranked in order starting from the lowest probability. In some cases, several thresholds and probabilities were presented.</bold></p>
+<p>As shown, a variety of thresholds were indicated in the reports, ranging from &#163;15 000 to &#163;70 000, and in some reports, several thresholds were mentioned. The most common thresholds were &#163;20 000 and/or &#163;30 000. The results were plotted to illustrate whether there was a relationship between the PSA outcomes and the final recommendation. The assessments were ranked according to their probability of being cost effective. If several thresholds were mentioned, the lowest threshold was chosen to rank them, but both the lowest and highest thresholds are illustrated in <xref ref-type="fig" rid="f0003">figure 3</xref>.</p>
+<fig id="f0003">
+<label>Figure 3</label>
+<graphic xlink:href="21240-88048-1-LE_F0003.jpg"/>
+</fig>
+<p><bold>Dot &#61; recommended, square &#61; not recommended. The vertical line between the dots indicates that several thresholds and probabilities were presented</bold></p>
+<p>As shown, there only seemed to be a few exceptions from the pattern that a high probability of cost effectiveness at the mentioned thresholds led to a positive outcome, whereas a low probability led to a negative recommendation. There appeared to be a threshold at which the decision maker wanted a probability of 40&#37; or more to feel safe about the likelihood of cost effectiveness. The one exception in which a low probability was recommended was growth hormone, for which several thresholds were mentioned, and for the highest threshold &#163;50 000, the probability of being cost effective was found to be 100&#37;. Infliximab was also recommended with a 38&#37; probability of being cost effective. Four technologies did not obtain a positive outcome, even though a high probability was presented. For imatinib, the health economic evidence was found to be uncertain; for ranibizumab, the committee found uncertainties in the economic model; and for both dasatinib and everolimus, it was stated that there were uncertainties in the ICER calculation. <xref ref-type="fig" rid="f0004">Figure 4</xref> illustrates the relationship between the likelihood of cost effectiveness and the proportion of recommendations.</p>
+<fig id="f0004">
+<label>Figure 4</label>
+<graphic xlink:href="21240-88048-1-LE_F0004.jpg"/>
+</fig>
+<p><bold>None of the treatments were recommended below a probability of 20&#37;</bold></p>
+</sec>
+<sec id="s0004">
+<title>Discussion</title>
+<p>A PSA is a more informative statistical analysis than simpler versions of statistical analysis, such as the deterministic method. The method not only addresses the confidence interval of the point estimate of an ICER, but combined with an acceptability curve; it also provides the decision maker with further confidence that the results are robust. The main argument is that a PSA is the only sensitivity analysis that can potentially address uncertainties in all inputs, not only a subset[<xref ref-type="bibr" rid="cit0006">6</xref>].</p>
+<p>For advanced economic models, e.g., Markov models with numerous transitions; it can be time consuming to perform the required PSA. It can also require extensive computer resources, and in some cases, the submitting company does not own the model being used, making it more complicated to perform.</p>
+<p>It should therefore be fair to assume that the requirement to perform a PSA gives the decision maker increased confidence compared with a simple point estimate of an ICER. In this review, no comment was found in the reports about the distribution of the PSA. If a deterministic analysis gives an ICER below a certain threshold, there is, on average, at least a 50&#37; probability that the technology will be cost effective. These results show that a 40&#37; probability of being cost effective is enough in most cases, with a few exceptions. The three results that were accepted between 40&#37; and 50&#37; probability are also worth noting. The technologies accepted were against gastric cancer, rheumatoid arthritis, and hepatitis B, which are considered severe conditions, so it shows that the NICE was willing to accept a point estimate slightly above the normal range for severe conditions with few effective treatment options. In the reports it was surprisingly not argued for why different values were used as basis for probability calculations.. The only disease area where there generally is a higher willingness to pay is for end of life treatments[<xref ref-type="bibr" rid="cit0007">7</xref>].</p>
+<p>A limitation of this analysis is that only a fraction of the published technology reports could be included due lack of information about probability of cost effectiveness. The conclusion has also not been tested in a statistical model e.g. regression analysis of potential confounders. One could also argue that the deterministic cost per QALY is likely to be highly correlated with the probability of being cost effective at a given threshold and therefore also important for decision making. The included assessments were considered too few to perform an analysis of subgroups such as which committee made the decision, which group produced the report etc.</p>
+<p>In this review, the reports from the evidence review groups were not assessed; the arguments from the committee were the main focus used to assess the committee evaluation of the PSA. NICE decision making for recommending a drug is multifactorial, and some criteria could be implicit, while here, we only focused on the PSA. However, it is clear that the PSA is a critical factor for decision makers. Similar research has revealed similar results, in which the distribution of the ICER is hardly commented on in the assessments[<xref ref-type="bibr" rid="cit0008">8</xref>].</p>
+</sec>
+<sec id="s0005">
+<title>Conclusion</title>
+<p>A PSA has been mandatory in technology appraisals since 2004 for the NICE. A higher probability of a technology being cost effective seems to logically correlate with more positive decision making, and there appears to be a threshold at which technologies with a 40&#37; certainty of being cost effective tend to be recommended, whereas those below this threshold are not recommended. Although the distribution of the PSA was rarely commented on, it is a critical issue for decision makers. A NICE applicant should pay increased attention to the PSA in addition to the ICER estimate.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>Reference List</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Buxton</surname> <given-names>MJ</given-names></string-name>, <string-name><surname>Drummond</surname> <given-names>MF</given-names></string-name>, <string-name><surname>Van Hout</surname> <given-names>BA</given-names></string-name>, <string-name><surname>Prince</surname> <given-names>RL</given-names></string-name>, <string-name><surname>Sheldon</surname> <given-names>TA</given-names></string-name>, <string-name><surname>Szucs</surname> <given-names>T</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Modelling in economic evaluation: an unavoidable fact of life</article-title>. <source>Health Econ</source> <year>1997</year>; <volume>6</volume>(<issue>3</issue>):<fpage>217</fpage>-<lpage>227</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Briggs</surname> <given-names>A</given-names></string-name>, <string-name><surname>Sculpher</surname> <given-names>M</given-names></string-name>, <string-name><surname>Buxton</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Uncertainty in the economic evaluation of health care technologies: the role of sensitivity analysis</article-title>. <source>Health Econ</source> <year>1994</year>; <volume>3</volume>(<issue>2</issue>):<fpage>95</fpage>-<lpage>104</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Claxton</surname> <given-names>K</given-names></string-name>, <string-name><surname>Sculpher</surname> <given-names>M</given-names></string-name>, <string-name><surname>McCabe</surname> <given-names>C</given-names></string-name>, <string-name><surname>Briggs</surname> <given-names>A</given-names></string-name>, <string-name><surname>Akehurst</surname> <given-names>R</given-names></string-name>, <string-name><surname>Buxton</surname> <given-names>M</given-names></string-name> <etal>et al</etal></person-group>. <article-title>Probabilistic sensitivity analysis for NICE technology assessment: not an optional extra</article-title>. <source>Health Econ</source> <year>2005</year>; <volume>14</volume>(<issue>4</issue>):<fpage>339</fpage>-<lpage>347</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Groot</surname> <given-names>KB</given-names></string-name>, <string-name><surname>Hunink</surname> <given-names>MG</given-names></string-name>, <string-name><surname>Stijnen</surname> <given-names>T</given-names></string-name>, <string-name><surname>Hammitt</surname> <given-names>JK</given-names></string-name>, <string-name><surname>Kuntz</surname> <given-names>KM</given-names></string-name>, <string-name><surname>Weinstein</surname> <given-names>MC</given-names></string-name></person-group>. <article-title>Limitations of acceptability curves for presenting uncertainty in cost-effectiveness analysis</article-title>. <source>Med Decis Making</source> <year>2007</year>; <volume>27</volume>(<issue>2</issue>):<fpage>101</fpage>-<lpage>111</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McCabe</surname> <given-names>C</given-names></string-name>, <string-name><surname>Claxton</surname> <given-names>K</given-names></string-name>, <string-name><surname>Culyer</surname> <given-names>AJ</given-names></string-name></person-group>. <article-title>The NICE cost-effectiveness threshold: what it is and what that means</article-title>. <source>Pharmacoeconomics</source> <year>2008</year>; <volume>26</volume>(<issue>9</issue>):<fpage>733</fpage>-<lpage>744</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Ades</surname> <given-names>AE</given-names></string-name>, <string-name><surname>Claxton</surname> <given-names>K</given-names></string-name>, <string-name><surname>Sculpher</surname> <given-names>M</given-names></string-name></person-group>. <article-title>Evidence synthesis, parameter correlation and probabilistic sensitivity analysis</article-title>. <source>Health Econ</source> <year>2006</year>; <volume>15</volume>(<issue>4</issue>):<fpage>373</fpage>-<lpage>381</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Towse</surname> <given-names>A</given-names></string-name></person-group>. <article-title>Should NICE&#8217;s threshold range for cost per QALY be raised? Yes</article-title>. <source>BMJ</source> <year>2009</year>; <volume>338</volume>:<fpage>b181</fpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Andronis</surname> <given-names>L</given-names></string-name>, <string-name><surname>Barton</surname> <given-names>P</given-names></string-name>, <string-name><surname>Bryan</surname> <given-names>S</given-names></string-name></person-group>. <article-title>Sensitivity analysis in economic evaluation: an audit of NICE current practice and a review of its use and value in decision-making</article-title>. <source>Health Technol Assess</source> <year>2009</year>; <volume>13</volume>(<issue>29</issue>):<fpage>iii</fpage>, <lpage>ix-61</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

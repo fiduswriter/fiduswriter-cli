@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" dtd-version="1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xml:lang="en" article-type="research-article">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">publisher-id</journal-id>
+<journal-title-group>
+<journal-title>journal-title</journal-title>
+<abbrev-journal-title>abbrev-journal-title</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">0000-0000</issn>
+<issn pub-type="ppub">0000-0000</issn>
+<publisher>
+<publisher-name>publisher-name</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.0000/0000.0.000</article-id>
+<article-id pub-id-type="publisher-id">21143-87319-1-LE</article-id>
+<article-categories>
+<subj-group xml:lang="en"><subject>Article</subject></subj-group>
+</article-categories>
+<title-group>
+<article-title>Attitudes Toward Harm Reduction and Abstinence-Only Approaches to Alcohol Misuse Among Alaskan College Students</article-title>
+<alt-title>ALCOHOL TREATMENT ATTITUDES</alt-title>
+</title-group>
+<contrib-group>
+<contrib contrib-type="author">
+<name>
+<surname>Skewes</surname>
+<given-names initials="M.C.">Monica C.</given-names>
+</name>
+<degrees>Ph.D</degrees>
+<xref ref-type="aff" rid="aff0001"/>
+<xref ref-type="corresp" rid="an0001"/>
+</contrib>
+<contrib contrib-type="author">
+<name>
+<surname>Gonzalez</surname>
+<given-names initials="V.M.">Vivian M.</given-names>
+</name>
+<xref ref-type="aff" rid="aff0002"/>
+</contrib>
+<aff id="aff0001"><sup>1</sup>Center for Alaska Native Health Research and Department of Psychology, University of Alaska Fairbanks</aff>
+<aff id="aff0002"><sup>2</sup>Department of Psychology, University of Alaska Anchorage</aff>
+</contrib-group>
+<author-notes>
+<corresp id="an0001">Monica C. Skewes, Ph.D., Email: <email>mcskewes@alaska.edu</email></corresp>
+</author-notes>
+<pub-date pub-type="epub" date-type="control" iso-8601-date="2015-11-18"><day>18</day><month>11</month><year>2015</year></pub-date>
+<volume></volume>
+<issue></issue>
+<fpage></fpage>
+<lpage></lpage>
+<permissions>
+<copyright-statement>&#x00A9; 2015 copyright-statement</copyright-statement>
+<copyright-year>2015</copyright-year>
+</permissions>
+<abstract>
+<title>ABSTRACT</title>
+<p>BACKGROUND: Harm reduction is a public health approach that aims to guide hazardous drinkers to change unsafe drinking and minimize alcohol-related consequences without requiring abstinence. In contrast, abstinence-based interventions are designed for people with more severe alcohol problems and aim to eliminate consequences via complete abstinence from alcohol. Current best practices for treating college student alcohol misuse involve harm reduction strategies, but no research has been conducted examining students&#x2019; perceptions of these strategies.</p>
+<p>OBJECTIVE: Understanding attitudes is critical prior to the implementation of an intervention in a new setting, particularly when they may serve as barriers to treatment enrollment and retention. For this reason, we sought to examine attitudes toward contrasting alcohol misuse interventions among college students in two large public universities in the circumpolar north.</p>
+<p>DESIGN: A web-based survey was conducted with 461 students from two public universities in Alaska. Participants completed questionnaires assessing attitudes toward alcohol treatment, current drinking behavior, and demographic information.</p>
+<p>RESULTS: Findings indicated that emerging adult (18-25 years old) students who would be targets of future interventions (hazardous drinkers) evidenced more positive attitudes toward harm reduction than abstinence-only approaches.</p>
+<p>CONCLUSION: This research provides support for the implementation of harm reduction intervention strategies for Alaskan college students who misuse alcohol. It is likely that harm reduction will be acceptable in this population.</p>
+</abstract>
+<kwd-group kwd-group-type="author">
+<title>Key words</title>
+<kwd>hazardous drinking</kwd>
+<kwd>treatment strategies</kwd>
+<kwd>emerging adults</kwd>
+</kwd-group>
+<counts>
+<fig-count count="0"/>
+<table-count count="2"/>
+<ref-count count="16"/>
+<page-count count="0"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="s0001">
+<title>INTRODUCTION</title>
+<p>Nearly half of U.S. college students report engaging in binge drinking (5+ drinks on one occasion for men or 4+ for women) within the past two weeks (<xref ref-type="bibr" rid="cit0001">1</xref>,<xref ref-type="bibr" rid="cit0002">2</xref>). It has been estimated that 31% of college students have symptoms consistent with a diagnosis of alcohol abuse and 6% with alcohol dependence (<xref ref-type="bibr" rid="cit0003">3</xref>). Heavy drinking in this population is associated with a number of serious consequences, including academic, health, legal, and social problems (<xref ref-type="bibr" rid="cit0004">4</xref>). Despite these consequences, alcohol misuse remains a common occurrence among college students and is a national public health concern (<xref ref-type="bibr" rid="cit0005">5</xref>).</p>
+<p>Harm reduction (HR) is a public health approach that aims to guide problem drinkers to change unsafe drinking and minimize alcohol-related consequences without requiring abstinence (<xref ref-type="bibr" rid="cit0006">6</xref>,<xref ref-type="bibr" rid="cit0007">7</xref>). It aims to intervene before alcohol misuse develops into a more severe alcohol use disorder, and hence is a form of secondary prevention. HR may include activities such as moderating alcohol consumption, engaging in protective behavioral strategies such as using a designated driver, changing one&#x2019;s thinking about alcohol use, learning and practicing drink refusal skills, and challenging alcohol-related social norms and expectancies. Abstinence-based interventions also are used to address problem drinking behavior, but instead advocate complete avoidance of alcohol and alcohol-related cues to eliminate problems associated with excessive drinking. Abstinence is not incompatible with HR, but the decision regarding the goal of HR interventions (abstinence or controlled drinking) is left to the individual, and techniques meant to facilitate abstinence, such as the avoidance of drinking cues, are not emphasized. AO and HR approaches both have been useful for improving health outcomes among people engaging in hazardous drinking; however, current best practices for treating college student alcohol misuse involve HR strategies (<xref ref-type="bibr" rid="cit0008">8</xref>).</p>
+<p>Although few studies have examined attitudes toward HR among substance use disorder patients, findings suggest that clients&#x2019; beliefs about the need for abstinence affect preference for a moderation goal (<xref ref-type="bibr" rid="cit0009">9</xref>). Those who are younger (<xref ref-type="bibr" rid="cit0010">10</xref>), have less severe alcohol dependence (<xref ref-type="bibr" rid="cit0011">11</xref>), and greater social support for drinking (<xref ref-type="bibr" rid="cit0009">9</xref>) are more likely to select moderation than abstinence as a treatment goal. These characteristics describe college student drinkers; however, no published study to date has explored attitudes toward HR and abstinence-only (AO) interventions. The current study fills this gap in the literature by reporting on attitudes toward HR and AO treatment modalities in a sample of college students in the circumpolar north. Understanding attitudes toward different treatment approaches is important for improving the social validity and acceptability of interventions. For example, knowing how acceptable and appealing HR and AO strategies are to potential intervention participants can guide and inform future intervention efforts, and understanding factors that affect attitudes toward these treatment strategies can provide an evidence base for matching intervention approaches to client characteristics. This formative research constitutes a first step toward determining the type, components, and aspects of interventions that might be needed for Alaskan college students.</p>
+</sec>
+<sec id="s0002">
+<title>METHOD</title>
+<sec id="s0002a">
+<title>Participants</title>
+<p>Participants were 461 college student females (73.5%, <italic>n</italic> = 339) and males (26.5%, <italic>n</italic> = 122) attending large, open enrollment universities in Alaska. Students were surveyed from two universities, each providing approximately half the participants in the final sample (51.4% and 48.6%).</p>
+</sec>
+<sec id="s0002b">
+<title>Measures</title>
+<p><bold>Treatment Attitudes Scale (TAS).</bold> At the time of this study there was no published assessment instrument to examine attitudes toward HR and AO alcohol intervention techniques. Therefore, for the purposes of this study, the authors generated 46 items to assess participants&#x2019; attitudes towards the effectiveness of techniques that primarily are associated with either HR (e.g., &#x201C;when you drink, try and space your drinks out&#x201D;) or AO (e.g., &#x201C;completely avoid places you used to drink&#x201D;) interventions. Items representing the intervention strategies were rated for perceived effectiveness on a 5 point scale from 1 (<italic>not at all likely to be effective</italic>) to 5 (<italic>very likely to be effective</italic>). Participants were provided the following directions: <italic>There are many ways to manage problematic alcohol use. Imagine that you have an alcohol problem. Below are different types of things that you could do to try to change your problem. Rate how effective you think each strategy would be if you had an alcohol problem.</italic></p>
+<p>Participants also completed a companion measure of self-efficacy for HR and AO intervention techniques. This companion self-efficacy measure consisted of the same 46 items that were rated for effectiveness, but the instructions and response options were different. Instead of asking how effective each strategy would be, the companion measure asked how confident participants were that they could successfully perform each strategy, rated on a 5 point scale from 1 (<italic>not at all confident</italic>) to 5 (<italic>extremely confident</italic>).</p>
+<p>Before using the TAS in this study, analyses were conducted to examine the psychometric properties of the instrument. An exploratory factor analysis using principal components analysis with equamax rotation resulted in a two factor solution representing HR and AO techniques. Items with cross loadings (> 0.30) or loadings below 0.50 were eliminated, resulting in 13 items per subscale. Loadings ranged from 0.56 to 0.78 on HR and 0.51 to 0.81 on AO. These subscales had high internal consistency with alpha coefficients of 0.93 for HR and 0.92 for AO. The self-efficacy companion measure also was subjected to a principal components analysis with equamax rotation, resulting in a two factor solution representing HR and AO. The same items as those in the effectiveness subscales were retained, with few cross loadings evident. A total of 5 items with cross loading and one item with a loading below the previously used cut-off of 0.50 (0.47) were retained to allow direct comparison between the HR and AO scales. Loadings ranged from 0.61 to 0.74 on HR and 0.47 to 0.85 on AO. Self-efficacy subscale coefficient alphas were 0.93 for HR and 0.92 for AO.</p>
+<p><bold>Hazardous drinking.</bold> The Alcohol Use Disorder Identification Test&#x2013;Consumption (AUDIT-C; 12) was used to categorize people as hazardous drinkers or non-hazardous drinkers. The AUDIT-C is comprised of three self-report items measuring: (<xref ref-type="bibr" rid="cit0001">1</xref>) frequency of drinking, rated from 0 (<italic>never</italic>) to 4 (<italic>four or more times per week</italic>); (<xref ref-type="bibr" rid="cit0002">2</xref>) drinks per drinking day, rated from 0 (<italic>1 or 2</italic>) to 4 (<italic>10 or more</italic>); and (<xref ref-type="bibr" rid="cit0003">3</xref>) frequency of having 6+ standard drinks on one occasion, rated from 0 (<italic>never</italic>) to 4 (<italic>four or more times per week</italic>). Items are summed to yield a total score, with higher scores indicating a greater likelihood of having an alcohol use disorder. Male participants who scored &#x2265; 4 and female participants who scored &#x2265; 3 were classified as hazardous drinkers (<xref ref-type="bibr" rid="cit0013">13</xref>).</p>
+<p><bold>Demographics.</bold> Participants were instructed to indicate their age, gender, and ethnicity. Regarding age, participants were classified as either emerging adults (18-25 years old) or adults over age 25. Research suggests that emerging adulthood is an especially risky time for developing alcohol problems (<xref ref-type="bibr" rid="cit0014">14</xref>) and traditionally college students are in this age range. Both universities sampled for this study have a higher proportion of non-traditional college students who are over the age of 25 than is typical; therefore we explored potential age differences in attitudes.</p>
+</sec>
+<sec id="s0002c">
+<title>Procedure</title>
+<p>The study protocol was approved by the Institutional Review Boards of both universities where the study was conducted. Participants were recruited via a university web-based research portal and via in-class announcements, and received extra course credit for their time and effort. Participants were given the link to the online survey and instructed to visit the webpage to give electronic informed consent and complete the survey.</p>
+</sec>
+<sec id="s0002d">
+<title>Analyses</title>
+<p>Separate 2 &#x00D7; 3 mixed between-within-subjects analyses of covariance were conducted on (<xref ref-type="bibr" rid="cit0001">1</xref>) perceived effectiveness and (<xref ref-type="bibr" rid="cit0002">2</xref>) self-efficacy for the intervention strategies. The within-subjects independent variable was intervention type (HR, AO) and the between subjects independent variables were hazardous drinking (non-hazardous drinker/non-drinker, hazardous drinker) and stage of adulthood (emerging adult, adult over 25). Gender was entered as a covariate in all analyses. A main effect for intervention was examined first. Then we examined interactions between Intervention and Gender, Intervention and Stage of Adulthood, and Intervention and Hazardous Drinking. Finally, we examined a three way interaction between Intervention, Stage of Adulthood, and Hazardous Drinking. SPSS version 19 was used to analyze the data, and alpha was set at .05.</p>
+</sec>
+</sec>
+<sec id="s0003">
+<title>RESULTS</title>
+<p>Six hundred thirty participants initiated the online survey. Participants with missing data ( <italic>n =</italic>92), those with invariant responding ( <italic>n</italic>= 7), those who took less than 30 minutes to complete the survey (<italic>n</italic> = 39), and those who took more than 4 hours (<italic>n</italic> = 31) were eliminated. Analyses were conducted with the remaining 461 participants.</p>
+<p>Participants&#x2019; mean age was 23.7 years old (<italic>SD</italic> = 6.7), with a range from 18- to 54-years-old. The sample was 70.1% White/European American, 8.5% Alaska Native or American Indian, 7.2% Asian, 5.2% Hispanic/Latino, 4.8% African American, 2.6% mixed race/ethnicity, and 1.8% were other ethnic minorities or refused to answer. The majority of participants were full-time students (85.3%). The sample was 24.3% freshman, 23.4 % sophomore, 22.3% junior, 27.8% senior, and 2.2% graduate students.</p>
+<p>In this sample, 20.2% ( <italic>n</italic>= 93) reported not drinking and 79.1% ( <italic>n</italic>= 368) reported drinking at least once a month. A little over half of participants reported drinking 6 or more drinks on one occasion at least once a month (54.7%, <italic>n</italic> = 252) and 42.1% (<italic>n</italic> = 194) were hazardous drinkers based on AUDIT-C cut-off scores. Non-drinkers were classified as non-hazardous drinkers in the analyses. Means, standard deviations, and correlations among the study variables are presented in <xref ref-type="table" rid="t0001">Table 1</xref>.</p>
+<table-wrap id="t0001" orientation="portrait">
+<label>Table 1</label>
+<caption><title>Means, Standard Deviations, and Intercorrelations of Study Variables</title></caption>
+<table>
+<thead>
+<tr>
+<th align="left">Variables</th>
+<th align="center">M</th>
+<th align="center">SD</th>
+<th align="char" char=".">1</th>
+<th align="char" char=".">2</th>
+<th align="char" char=".">3</th>
+<th align="char" char=".">4</th>
+<th align="char" char=".">5</th>
+<th align="char" char=".">6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Effectiveness &#x2013;AO techniques</td>
+<td align="char" char=".">3.51</td>
+<td align="char" char=".">.87</td>
+<td align="center">&#x2015;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left">Effectiveness &#x2013;HR techniques</td>
+<td align="char" char=".">3.52</td>
+<td align="char" char=".">.82</td>
+<td align="char" char=".">.39<sup>***</sup></td>
+<td align="center">&#x2015;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left">Self-efficacy &#x2013;AO techniques</td>
+<td align="char" char=".">3.12</td>
+<td align="char" char=".">.90</td>
+<td align="char" char=".">.38<sup>***</sup></td>
+<td align="char" char=".">.14<sup>**</sup></td>
+<td align="center">&#x2015;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left">Self-efficacy &#x2013;HR techniques</td>
+<td align="char" char=".">3.67</td>
+<td align="char" char=".">.81</td>
+<td align="char" char=".">.17<sup>***</sup></td>
+<td align="char" char=".">.60<sup>***</sup></td>
+<td align="char" char=".">.46<sup>***</sup></td>
+<td align="center">&#x2015;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left">Stage of adulthood</td>
+<td align="center">&#x2015;</td>
+<td align="center">&#x2015;</td>
+<td align="char" char=".">.02</td>
+<td align="char" char=".">-.20<sup>***</sup></td>
+<td align="char" char=".">.05</td>
+<td align="char" char=".">-.10<sup>*</sup></td>
+<td align="center">&#x2015;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="left">Hazardous drinking</td>
+<td align="center">&#x2015;</td>
+<td align="center">&#x2015;</td>
+<td align="char" char=".">-.15<sup>**</sup></td>
+<td align="char" char=".">.00</td>
+<td align="char" char=".">-.32<sup>***</sup></td>
+<td align="char" char=".">-.02</td>
+<td align="char" char=".">-.03</td>
+<td align="center">&#x2015;</td>
+</tr>
+<tr>
+<td align="left">Gender</td>
+<td align="center">&#x2015;</td>
+<td align="center">&#x2015;</td>
+<td align="char" char=".">-.13<sup>**</sup></td>
+<td align="char" char=".">-.11<sup>*</sup></td>
+<td align="char" char=".">.01</td>
+<td align="char" char=".">.07</td>
+<td align="char" char=".">-.01</td>
+<td align="char" char=".">-.06</td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p><italic>Note.</italic> <italic>N</italic> = 461. AO = abstinence-only, HR = harm reduction. Stage of adulthood was coded: emerging adult/18-25 years = 0, 26+ years = 1. Gender was coded: men = 1, women = 0.</p></fn>
+<fn><label>*</label><p><italic>p</italic> &#x003c; .05.</p></fn>
+<fn><label>**</label><p><italic>p</italic> &#x003c; .01.</p></fn>
+<fn><label>***</label><p><italic>p</italic> &#x003c; .001.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0003a">
+<title>Effectiveness</title>
+<p>For the analysis of covariance (ANCOVA) examining perceived effectiveness, no significant main effect was found for intervention type, <italic>F</italic>(1, 456) = 1.68, <italic>p</italic> = 0.195, &#x03B7;<sup>2</sup> = .003. However, significant interactions were found between intervention type and both stage of adulthood, <italic>F</italic>(1, 456) = 13.28, <italic>p</italic> &#x003c; 0.001, &#x03B7;<sup>2</sup> = .027, and hazardous drinking group, <italic>F</italic>(1, 456) = 17.12, <italic>p</italic> &#x003c; 0.001, &#x03B7;<sup>2</sup> = .034 . There also was a significant three way interaction between intervention, hazardous drinking, and stage of adulthood, <italic>F</italic>(1, 456) = 8.47, <italic>p</italic> = 0.004, &#x03B7;<sup>2</sup> = 0.017. Gender did not significantly interact with intervention type, <italic>F</italic>(1, 456) = 0.32, <italic>p</italic> = 0.57, &#x03B7;<sup>2</sup> = 0.001.</p>
+<p>To further examine these interaction effects, separate ANCOVAs examining the perceived effectiveness of intervention were conducted for hazardous drinking groups by stage of adulthood (see <xref ref-type="table" rid="t0002">Table 2</xref>). These analyses revealed that for non-hazardous drinking adults over 25 years of age, abstinence-only was perceived as much more effective than HR, <italic>F</italic>(1, 64) = 18.77, <italic>p</italic> &#x003c; 0.001, &#x03B7;<sup>2</sup> = 0.226. In contrast, for emerging adult hazardous drinkers, HR was perceived as moderately more effective than AO, <italic>F</italic>(1, 149) = 6.14, <italic>p</italic> = 0.014, &#x03B7;<sup>2</sup> = .040. There were no significant differences in the perceived effectiveness of HR and AO for emerging adult non-hazardous drinkers, <italic>F</italic>(1, 199) = 0.54, <italic>p</italic> = 0.462, &#x03B7;<sup>2</sup> = 0.003, or for hazardous drinkers over the age of 25, <italic>F</italic>(1, 456) = 0.033, <italic>p</italic> = 0.857, &#x03B7;<sup>2</sup> = 0.001.</p>
+<table-wrap id="t0002" orientation="portrait">
+<label>Table 2</label>
+<caption><title>Effectiveness and self-efficacy for intervention techniques according to stage of adulthood and hazardous drinking</title></caption>
+<table>
+<thead>
+<tr>
+<th align="center">&#160;</th>
+<th align="center" colspan="2">Emerging adult (18-25)</th>
+<th align="center">&#160;</th>
+<th align="center" colspan="2">Adult (26+)</th>
+</tr>
+<tr>
+<th align="center">&#160;</th>
+<th align="center">Non-hazardous( <italic>n</italic> = 201)</th>
+<th align="center">Hazardous drinker( <italic>n</italic> = 151)</th>
+<th align="center">&#160;</th>
+<th align="center">Non-hazardous( <italic>n</italic> = 66)</th>
+<th align="center">Hazardous drinker( <italic>n</italic> = 43)</th>
+</tr>
+<tr>
+<th align="left" rowspan="2">Variables</th>
+<th align="center">Mean (SD)</th>
+<th align="center">Mean (SD)</th>
+<th align="center">&#160;</th>
+<th align="center">Mean (SD)</th>
+<th align="center">Mean (SD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Effectiveness</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">AO techniques</td>
+<td align="char" char=".">3.59 (0.89)<sub>a</sub></td>
+<td align="char" char=".">3.38 (0.80)<sub>a</sub></td>
+<td align="center">&#160;</td>
+<td align="char" char=".">3.71 (0.91)<sub>a</sub></td>
+<td align="char" char=".">3.28 (0.87)<sub>a</sub></td>
+</tr>
+<tr>
+<td align="center">HR techniques</td>
+<td align="char" char=".">3.65 (0.83)<sub>a</sub></td>
+<td align="char" char=".">3.56 (0.71)<sub>b</sub></td>
+<td align="center">&#160;</td>
+<td align="char" char=".">3.11 (1.01)<sub>b</sub></td>
+<td align="char" char=".">3.39 (0.62)<sub>a</sub></td>
+</tr>
+<tr>
+<td align="left">Self-efficacy</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+<td align="center">&#160;</td>
+</tr>
+<tr>
+<td align="center">AO techniques</td>
+<td align="char" char=".">3.31 (0.84)<sub>a</sub></td>
+<td align="char" char=".">2.81 (0.78)<sub>a</sub></td>
+<td align="center">&#160;</td>
+<td align="char" char=".">3.54 (0.99)<sub>a</sub></td>
+<td align="char" char=".">2.65 (0.90)<sub>a</sub></td>
+</tr>
+<tr>
+<td align="center">HR techniques</td>
+<td align="char" char=".">3.74 (0.85)<sub>b</sub></td>
+<td align="char" char=".">3.66 (0.64)<sub>b</sub></td>
+<td align="center">&#160;</td>
+<td align="char" char=".">3.48 (1.05)<sub>a</sub></td>
+<td align="char" char=".">3.60 (0.69)<sub>b</sub></td>
+</tr>
+</tbody>
+</table>
+<table-wrap-foot>
+<fn><p><italic>Note.</italic> AO = abstinence-only, HR = harm reduction. For effectiveness and self-efficacy variables (separately), means in the same column with different subscripts are significantly different.</p></fn>
+</table-wrap-foot>
+</table-wrap>
+</sec>
+<sec id="s0003b">
+<title>Self-efficacy</title>
+<p>For the ANCOVA examining self-efficacy, a large significant main effect was found for intervention type, <italic>F</italic>(1, 456) = 121.55, <italic>p</italic> &#x003c; 0.001, &#x03B7;<sup>2</sup> = 0.187. Significant interactions were found between intervention type and both stage of adulthood, <italic>F</italic>(1, 456) = 4.69, <italic>p</italic> = 0.031, &#x03B7;<sup>2</sup> = .007, and hazardous drinking group, <italic>F</italic>(1, 456) = 56.78, <italic>p</italic> &#x003c; 0.001, &#x03B7;<sup>2</sup> = 0.087. There also was a significant three way interaction between intervention, hazardous drinking, and stage of adulthood, <italic>F</italic>(1, 456) = 9.96, <italic>p</italic> = 0.002, &#x03B7;<sup>2</sup> = 0.015. Gender did not significantly interact with intervention type, <italic>F</italic>(1, 456) = 1.88, <italic>p</italic> = 0.171, &#x03B7;<sup>2</sup> = 0.003.</p>
+<p>To further examine these interaction effects, separate ANCOVAs examining self-efficacy for using the intervention techniques were conducted for hazardous drinking groups by stage of adulthood (see <xref ref-type="table" rid="t0002">Table 2</xref>). For non-hazardous drinkers over the age of 25, there was no significant difference in self-efficacy between HR and AO, <italic>F</italic>(1, 64) = 0.025, <italic>p</italic> = 0.876, &#x03B7;<sup>2</sup> = .000. However, for hazardous drinkers over 25, self-efficacy for HR techniques was significantly higher than for AO techniques with a large effect size, <italic>F</italic>(1, 41) = 31.04, <italic>p</italic> &#x003c; 0.001, &#x03B7;<sup>2</sup> = .427. Self-efficacy for using HR techniques also was much greater than for AO techniques for emerging adults who were non-hazardous drinkers, <italic>F</italic>(1, 199) = 43.63, <italic>p</italic> &#x003c; 0.001, &#x03B7;<sup>2</sup> = 0.179, as well as for those who were hazardous drinkers, <italic>F</italic>(1, 149) = 145.81, <italic>p</italic> &#x003c; 0.001, &#x03B7;<sup>2</sup> = 0.492.</p>
+</sec>
+<sec id="s0004">
+<title>DISCUSSION</title>
+<p>Significant differences in attitudes toward HR and AO were found based on drinking status and age group. Students in the older age group (26+) who were non-hazardous drinkers perceived AO to be more effective than HR; however, hazardous drinkers in this age group perceived both treatments as equally effective, but reported significantly greater self-efficacy in their ability to perform HR strategies. Among emerging adults, non-hazardous drinkers also perceived the approaches to be equally effective and reported significantly greater self-efficacy for HR. However, emerging adult hazardous drinkers reported both greater perceived effectiveness and greater self-efficacy for HR than for AO intervention techniques.</p>
+<p>These findings provide strong support for the acceptability of HR interventions for alcohol misuse among college students who are hazardous drinkers. Hazardous drinkers in both age groups had greater self-efficacy for using HR compared with AO techniques, and emerging adults also viewed HR as more effective. Alcohol interventions on college campuses target hazardous drinkers, and most college students are emerging adults (<xref ref-type="bibr" rid="cit0016">16</xref>). Therefore, the findings that emerging adult hazardous drinkers both perceive HR as more effective and report greater self-efficacy for HR indicate that this type of intervention is more likely to be accepted by this at-risk group. It is interesting to note that, with the exception of older students who are not hazardous drinkers, students generally had greater self-efficacy for HR than AO, even when they did not perceive HR as more effective than AO. It makes sense that students in the alcohol-promoting college environment would feel greater confidence in their ability to moderate their drinking than to avoid alcohol and alcohol-related cues altogether. As research shows that self-efficacy predicts success in alcohol treatment (<xref ref-type="bibr" rid="cit0015">15</xref>), it is noteworthy that self-efficacy was greater for HR for most students and for all hazardous drinkers. Because interventions will be designed for and targeted to hazardous drinkers, the greater self-efficacy for HR supports the use of HR approaches to treatment.</p>
+</sec>
+<sec id="s0004a">
+<title>Limitations and Future Directions</title>
+<p>This research constituted a first step toward developing an alcohol misuse intervention that will be accepted by and effective for college students in Alaska. Instead of transporting existing manualized interventions from other parts of the world, the authors decided to engage in careful a priori research to determine which programs or aspects of programs might be needed in Alaska. To do this, we first needed to understand the attitudes of students who may be targets of future interventions. We gained valuable information about strategies that students think would be effective for reducing alcohol misuse and problems and that they also feel confident they could perform. This research suggests that HR would be a better approach than AO approaches for addressing alcohol misuse among Alaskan college students.</p>
+<p>A limitation of the current research is the overrepresentation of female college students and underrepresentation of Alaska Native college students compared to the overall population of Alaskan college students. Ongoing research is being conducted to explore attitudes solely among Alaska Native students who drink.</p>
+<p>It also is important to note that attitudes do not necessarily predict outcome. Having positive attitudes toward HR does not ensure that an HR intervention will be effective. However, having negative attitudes toward HR would be a significant barrier to the successful enrollment and retention of participants in a HR intervention. Therefore, positive attitudes are necessary, but not sufficient, for intervention to be successful. Future research will be conducted to qualitatively explore students&#x2019; attitudes toward alcohol misuse interventions, with special attention paid to the perceptions of Alaska Native students who may have culturally distinct experiences with and perceptions of alcohol. Ultimately, a HR intervention that is acceptable and appropriate for college students in Alaska will be implemented and evaluated.</p>
+</sec>
+</body>
+<back>
+<ref-list id="references">
+<title>References</title>
+<ref id="cit0001"><label>1.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Wechsler</surname> <given-names>H</given-names></string-name>, <string-name><surname>Nelson</surname> <given-names>TF</given-names></string-name></person-group>. <article-title>Binge drinking and the American college students: What&#x2019;s five drinks?</article-title> <source><italic>Psychol Addict Behav</italic></source>. <year>2001</year>;<volume>15</volume>(<issue>4</issue>):<fpage>287</fpage>-<lpage>291</lpage>.</mixed-citation></ref>
+<ref id="cit0002"><label>2.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>McNally</surname> <given-names>AM</given-names></string-name>, <string-name><surname>Palfai</surname> <given-names>TP</given-names></string-name></person-group>. <article-title>Negative emotional expectancies and readiness to change among college student binge drinkers</article-title>. <source><italic>Addict Behav</italic></source>. <year>2001</year>;<volume>26</volume>(<issue>5</issue>):<fpage>721</fpage>-<lpage>734</lpage>.</mixed-citation></ref>
+<ref id="cit0003"><label>3.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Knight</surname> <given-names>JR</given-names></string-name>, <string-name><surname>Wechsler</surname> <given-names>H</given-names></string-name>, <string-name><surname>Kuo</surname> <given-names>M</given-names></string-name>, <string-name><surname>Seibring</surname> <given-names>M</given-names></string-name>, <string-name><surname>Weitzman</surname> <given-names>ER</given-names></string-name>, <string-name><surname>Schuckit</surname> <given-names>MA</given-names></string-name></person-group>. <article-title>Alcohol abuse and dependence among U.S. college students</article-title>. <source><italic>J Stud Alcohol</italic></source>. <year>2002</year>;<volume>63</volume>(<issue>3</issue>):<fpage>263</fpage>-<lpage>270</lpage>.</mixed-citation></ref>
+<ref id="cit0004"><label>4.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hingson</surname> <given-names>R</given-names></string-name>, <string-name><surname>Heeren</surname> <given-names>T</given-names></string-name>, <string-name><surname>Winter</surname> <given-names>M</given-names></string-name>, <string-name><surname>Wechsler</surname> <given-names>H</given-names></string-name></person-group>. <article-title>Magnitude of alcohol-related mortality and morbidity among U.S. college students ages 18-24: Changes from 1998 to 2001</article-title>. <source><italic>Annu Rev Public Health</italic></source>. <year>2005</year>;<volume>26</volume>:<fpage>259</fpage>-<lpage>279</lpage>.</mixed-citation></ref>
+<ref id="cit0005"><label>5.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Alexander</surname> <given-names>EN</given-names></string-name>, <string-name><surname>Bowen</surname> <given-names>AM</given-names></string-name></person-group>. <article-title>Excessive drinking in college: Behavioral outcome, not binge, as a basis for prevention</article-title>. <source><italic>Addict Behav</italic></source>. <year>2004</year>;<volume>29</volume>(<issue>6</issue>):<fpage>1199</fpage>-<lpage>1205</lpage>.</mixed-citation></ref>
+<ref id="cit0006"><label>6.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Larimer</surname> <given-names>ME</given-names></string-name>, <string-name><surname>Marlatt</surname> <given-names>GA</given-names></string-name>, <string-name><surname>Baer</surname> <given-names>JS</given-names></string-name>, <string-name><surname>Quigley</surname> <given-names>LA</given-names></string-name>, <string-name><surname>Blume</surname> <given-names>AW</given-names></string-name>, <string-name><surname>Hawkins</surname> <given-names>EH</given-names></string-name></person-group>. <article-title>Harm reduction for alcohol problems: Expanding access to and acceptability of prevention and treatment services</article-title>. In: <person-group person-group-type="editor"><string-name><surname>Marlatt</surname> <given-names>GA</given-names></string-name>, <string-name><surname>Marlatt</surname> <given-names>GA</given-names></string-name></person-group>, eds. <source><italic>Harm reduction: Pragmatic strategies for managing high-risk behaviors</italic></source>. <publisher-loc>New York, NY US</publisher-loc>: <publisher-name>Guilford Press</publisher-name>; <year>1998</year>:<fpage>69</fpage>-<lpage>121</lpage>.</mixed-citation></ref>
+<ref id="cit0007"><label>7.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Marlatt</surname> <given-names>GA</given-names></string-name>, <string-name><surname>Witkiewitz</surname> <given-names>K</given-names></string-name></person-group>. <article-title>Harm reduction approaches to alcohol use: Health promotion, prevention, and treatment</article-title>. <source><italic>Addict Behav</italic></source>. <year>2002</year>;<volume>27</volume>(<issue>6</issue>):<fpage>867</fpage>-<lpage>886</lpage>.</mixed-citation></ref>
+<ref id="cit0008"><label>8.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Walters</surname> <given-names>ST</given-names></string-name>, <string-name><surname>Baer</surname> <given-names>JS</given-names></string-name></person-group>. <source><italic>Talking with college students about alcohol: Motivational strategies for reducing abuse</italic></source>. <publisher-loc>New York, NY US</publisher-loc>: <publisher-name>Guilford Press</publisher-name>; <year>2006</year>.</mixed-citation></ref>
+<ref id="cit0009"><label>9.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Heather</surname> <given-names>N</given-names></string-name>, <string-name><surname>Adamson</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Raistrick</surname> <given-names>D</given-names></string-name>, <string-name><surname>Slegg</surname> <given-names>GP</given-names></string-name></person-group>. <article-title>Initial preference for drinking goal in the treatment of alcohol problems: I. Baseline differences between abstinence and non-abstinence groups</article-title>. <source><italic>Alcohol Alcohol</italic></source>. <year>2010</year>;<volume>45</volume>(<issue>2</issue>):<fpage>128</fpage>-<lpage>135</lpage>.</mixed-citation></ref>
+<ref id="cit0010"><label>10.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Hodgins</surname> <given-names>DC</given-names></string-name>, <string-name><surname>Leigh</surname> <given-names>G</given-names></string-name>, <string-name><surname>Milne</surname> <given-names>R</given-names></string-name>, <string-name><surname>Gerrish</surname> <given-names>R</given-names></string-name></person-group>. <article-title>Drinking goal selection in behavioral self-management treatment of chronic alcoholics</article-title>. <source><italic>Addict Behav</italic></source>. <year>1997</year>;<volume>22</volume>(<issue>2</issue>):<fpage>247</fpage>-<lpage>255</lpage>.</mixed-citation></ref>
+<ref id="cit0011"><label>11.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Adamson</surname> <given-names>SJ</given-names></string-name>, <string-name><surname>Sellman</surname> <given-names>JD</given-names></string-name></person-group>. <article-title>Drinking goal selection and treatment outcome in out-patients with mild-moderate alcohol dependence</article-title>. <source><italic>Drug Alcohol Rev</italic></source>. <year>2001</year>;<volume>20</volume>(<issue>4</issue>):<fpage>351</fpage>-<lpage>359</lpage>.</mixed-citation></ref>
+<ref id="cit0012"><label>12.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Bush</surname> <given-names>K</given-names></string-name>, <string-name><surname>Kivlahan</surname> <given-names>DR</given-names></string-name>, <string-name><surname>McDonell</surname> <given-names>MB</given-names></string-name>, <string-name><surname>Fihn</surname> <given-names>SD</given-names></string-name>, <string-name><surname>Bradley</surname> <given-names>KA</given-names></string-name></person-group>. <article-title>The AUDIT Alcohol Consumption Questions (AUDIT-C)</article-title>. <source><italic>Arch Intern Med</italic></source>. <year>1998</year>;<volume>158</volume>:<fpage>1789</fpage>-<lpage>1795</lpage>.</mixed-citation></ref>
+<ref id="cit0013"><label>13.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>Reinert</surname> <given-names>DF</given-names></string-name>, <string-name><surname>Allen</surname> <given-names>JP</given-names></string-name></person-group>. <article-title>The Alcohol Use Disorders Identification Test (AUDIT): A review of recent research</article-title>. <source><italic>Alcohol Clin Exp Res</italic></source>. <year>2002</year>;<volume>26</volume>(<issue>2</issue>):<fpage>272</fpage>-<lpage>279</lpage>.</mixed-citation></ref>
+<ref id="cit0014"><label>14.</label><mixed-citation publication-type="book"><person-group person-group-type="author"><string-name><surname>Arnett</surname> <given-names>JJ</given-names></string-name></person-group>. <source>Emerging adulthood: <italic>The winding road from the late teens through the twenties</italic></source>. <publisher-loc>New York, NY US</publisher-loc>: <publisher-name>Oxford University Press</publisher-name>; <year>2004</year>.</mixed-citation></ref>
+<ref id="cit0015"><label>15.</label><mixed-citation publication-type="journal"><person-group person-group-type="author"><string-name><surname>DiClemente</surname> <given-names>CC</given-names></string-name></person-group>. <article-title>Self-efficacy and the addictive behaviors</article-title>. <source><italic>J Soc Clin Psychol</italic></source>. <year>1986</year>;<volume>4</volume>:<fpage>302</fpage>-<lpage>315</lpage>.</mixed-citation></ref>
+<ref id="cit0016"><label>16.</label><mixed-citation publication-type="web"><collab>U.S. Census Bureau</collab>. (<year>2011</year>). <source><italic>School enrollment in the United States: 2008</italic></source>. <comment>Retrieved from</comment> <ext-link ext-link-type="uri" xlink:href="http://www.census.gov/prod/2011pubs/p20-564.pdf">http://www.census.gov/prod/2011pubs/p20-564.pdf</ext-link></mixed-citation></ref>
+</ref-list>
+</back>
+</article>

@@ -1,0 +1,156 @@
+﻿Topography, Ice Thickness and Ice Volume of the Glacier Pedersenbreen in Svalbard,  using GPR and GPS 
+Songtao AI Ai 1,2, Zemin WANGang 21, Dongchen E 21,  Kim Holmén 3,Zhi TANan 21,Chunxia ZHOUhou 21,Weijun SUN Sun 4,Guocai ZHU 4
+1 Chinese Antarctic Center of Surveying and Mapping, Wuhan University, Wuhan 430079, P.R.China
+1 2 School of Geodesy and Geomatics, Wuhan University, Wuhan 430079, P.R.China
+2 Chinese Antarctic Center of Surveying and Mapping, Wuhan University, Wuhan 430079, P.R.China
+3 Norwegian Polar Institute, NO-9296 Tromso, Norway
+4 Cold and Arid Regions Environmental and Engineering Research Institute, Chinese Academy of Sciences, Lanzhou 730000, P.R.China
+
+
+Abstract. Pedersenbreen is a small valley glacierglacier (ca. 6km2 in 2009), ending on land, located in the northwesternnorthwestern Spitsbergen, Svalbard, Arctic. Ground-based radio-echo sounding on April 2009, using a 100 MHz commercial radar ,radar and a self-made low-frequency radar, revealed a polythermal structure. The radar was coupled with a GPS to position the traces at the same time. From which the ice surface points with 3D coordinates were acquired after data processing. Each radar profile has been manually edited to pick the reflection arrival time from the interface between ice and bedrock. Travel times were converted to ice thickness using a velocity of 0.16m/ns, which was acquired from Common Mid-Point (CMP) measurement. Then the surface topography, bedrock topography, ice thickness contour and ice volume are derived using interpolation method. In some deepest area of Pedersenbreen, it’s hard to distinguish the reflection wave from the background with the 100 MHz radar. So we use a 5 MHz radar of our own design to fill in. As a whole, the maximum thickness in glacier Pedersenbreen reaches 178183±9 m, and the ice volume is 0.383393±0.039 036 km3 .in 2009. Compared with the surface topographical data in 1936, this glacier almost lost 12% of its mass in the past 73 years.
+Keywords- GPR; GPS;  glacier topography; ice volume;  Pedersenbreen
+ Introduction
+Svalbard (74-81°N, 10-35°E), over 60% area covered by glaciers and ice caps (Hagen & Liestøl 1990), is dominated by small sub-polar or polythermal glaciers, which respond to climate change rapidly, and play an important role in sea-level change on decadal to centennial scales (MarkMeier, 1984; Oerlemans and & Fortuin,  1992; Hagen et al. 2003). Monitoring and studying glaciers in Svalbard is therefore important. 
+                    
+    Fig. 1 (a) Sketch view of Pedersenbreen; (ab) Map of the main islands of Svalbard indicating the location of  and the location in Svalbard(b) of Pedersenbreen.
+The glacier Pedersenbreen is a small valley glacier with an area of approximately 6 km2 located on the Brøgger peninsula, northwesternnorthwestern SpitzbergenSpitsbergen, Svalbard (figure Fig. 1). Its neighboringneighbouring glaciers, Kronebreen & Kongsvegen, have been extensively studied (eg. Hagen et al.,. 2005,; KaabKääb et al., . 2005; Rolstad and &  Norland,  2009; Chapuis et al., . 2010; Moholdt et al., . 2010; Köhler et al. 2012).  Pedersenbreen is in contrast poorly studied and there is a lack of basic parameters for the glacier. This paper presents a base study on the Pedersenbreen, using GPS and Ground Penetrating Radar (GPR).
+GPR is an efficient tool for detecting ice thickness of glaciers, internal ice calvingcrevasses, water channel locations and the glacier thermal regime (eg. Macheret & Zhuravlev 1982; Hagen and & Sætrang, 1991; Hambrey et al., . 2005; Rolstad and & Norland,  2009; Chapuis et al., . 2010). We collected more than 45 km of simultaneous GPR and GPS profiles on Pedersenbreen, from which we retrieved the ice thickness and surface elevation and constructed maps of surface and bedrock topography, and estimated the ice volume of Pedersenbreen.
+Hard climatic conditions and rough surfaces frequently limit the acquisition of profiles across glaciers (Fischer, 2009). Luck with weather and state of the glacier allowed us to collect multiple GPR profiles comprising more than 45 km including 16400 traces on Pedersenbreen during April 2009. All traces were continuously positioned by GPS. This paper presents the results of this high density GPS and GPR survey. We are thus able to estimate the ice thickness distribution, the glacier surface and substratum topography and the ice volume of the Pedersenbreen.
+Data Collection
+A. GPS data
+Since July 2004, a GPS tracking station has been set up beside the Chinese Arctic Yellow River Station. And five observation stakes have been placed along the center line of Pedersenbreen since July 2005. High precision monitoring of movement has been conducted by annual measurements using dual-frequency GPS instruments (AI Ai et al., . 2006; XU Xu et al., 2010).
+During April 2009, high density GPS points were collected on the surface of glacier Pedersenbreen within a two week period. The GPS used was a NOVATEL SMART-V1, an integrated GPS capable to work in harsh field conditions with an accuracy of 0.2-1.8 m (NOVATEL website http://www.novatel.com). Coupled with GPR, the GPS not only presented the point’s coordinates but also positioned the GPR trace. Here we should point out that the accuracy claimed by the GPS manufacturer is in horizon and usually hard to reach. That’s the reason why we should process the accquired GPS data before using it.
+The five observation stakes (figure Fig. 2(b)2b) have also been measured using dual-frequency Leica GX1230 GPS during April 2009. The high precise coordinates from the stakes were utilized to verify the position altitude data acquired from the SMART-V1 GPS. 
+       
+    Fig. 2 (a) Field work instruments pulseEKKO PRO, composed of GPR & GPS on glacier. (b) The data points of survey profiles on the glacier Pedersenbreen, from which three areas markerd A, B & C are displayed. The coordinate system is WGS84. The gray area A (0.480 km2) in 1936 and 0.150 km2  in 2009, repectively) is the retreated tongue part during 1936-2009, so it’s no ice covered now. The green area B (0.625 km2) is an northwestern branch stream of Pedersenbreen, which is absent of survey data because we can’t climb up it  due to its steep fall into the main stream. The yellow area C (1.113 104 km2) is the uphill parts located in high elevation border area,  covered with thin snow or firn. The border lines are from old maps (Norsk Polarinstitutt,1990,2008). (c) Self-made low-frequency radar, mainly including oscillometeroscilloscope (i), transmitter (ii), transmitting antenna (iii) and receiving antenna (iv).
+B. GPR profiles
+The main GPR used was of the type pulseEKKO PRO, produced by Sensors & Software Inc. in Canada. 100 MHz antennas were chosen to survey on the glacier Pedersenbreen. The Ttwo antennas were horizontally placed on two pure wood sledges separated by four meters, and dragged slowly behind a snowmobile. Where the two antennas are parallel to each other and perpendicular to the profiling direction. The integrated GPS was bound to the first sledge connecting with the GPR receiver as in figure 2(a)Fig. 2a. The GPR traces with synchronous GPS coordinates were collected at a one second frequency. Each GPR trace had a time window of 2.8 μs , which was stacked 4 times and composed of 3500 samples. Totally 16400 traces were collected which summed to 45.7 km of distance as presented in figure 2(b)Fig. 2b. It is of high density such that the average distance between two neighbouring traces was about 3 m.
+Over polythermal GPR measurement on glaciers in Svalbard, the absorption and scattering of radio-signals by meltwater, soaked firn and ice lenses increase with radio frequency(frequency (Smith and & Evans, 1972). For most of the 16400 traces, the transmitted and reflected signals are clearly presented. A minority of the traces display weak reflected signals, and these traces were all acquired over the deepest central cirque area. So a low-frequency(frequency (5 MHz) radar(radar (figure 2(c)Fig. 2c) of our own design was used to collect a few traces along the central flowline of the glacier. These traces are used to verify the depth from high density traces and fill in for missed bed-echoes by 100 MHz radar.
+C. Radio wave velocity estimation validation
+Usually the radio wave velocity (RWV) in ice is 0.168 m/ns (Paterson, 1981). But different glaciers have different temperatures and structures, which results in variable velocities. Two Common Mid-Point (CMP) profiles were measured in the frontat the tongue area of glacier Pedersenbreen as in Fig. 2b. Then the velocity distribution can be acquired using the CMP analysis function of software EKKOView Deluxe as in figure Fig. 3. From which wWe can find that the velocity RWV in the upper layer is higher than in the lower layer from Fig 3. This is probably due to the increasing density and the increasing water factor with increasing depth. Based on these results an approximate velocity, 0.165 m/ns is chosen in this study to process GPR data for the Pedersenbreen glacier. 
+
+  
+    Fig. 3 CMP profile measurement. (a)field CMP surveying. (b) the section view of the CMP measurement result. Black arrow indicates the place of ice-bedrock interface, about 1230 ns here. (c) the CMP analysis of radio velocity. White arrow indicates the mean radio velocity from glacier surface to ice-bedrock interface, about 0.16 m/ns here.
+MethodsSurface Topography
+Using the GPS points, a digital elevation model (DEM) of the glacier surface is derived after data processing with an interpolation  method. From the DEM we can acquire the topographical map of the glacier.
+A. Data AnalyzeAnalysis
+Because the SMART-V1 GPS works at a single frequency, the coordinates acquired directly from the GPS are not of sufficiently high precision. From the crossing points between different tracks we are able to evaluate the precision of the GPS survey.
+There are two kinds of crossing points. One is the crossing points between different profiles. The other is the crossing points inside one same profiles. The statistical data for the height differences is presented in table 1. 
+    Table 1 Height difference between crossing points.
+    Table 2 
+Type	Count	Maximum
+error	Root mean 
+square error 
+Inside one same profiles	266	2.78 m	0.23 m
+Between different profiles	101	-8.2 m	2.69 m
+
+The data in table 1 indicate that within one profile the height differences are relatively small (root mean square error(error (RMSE) is only 0.23 m), but the height differences between different profiles are much larger. This is mainly due to variable ionospheric and lower atmospheric conditions as well as satellite distributions between the different profile measurements. To acquire the best possible DEM the height data need to be improved by reducing the data error between the different profiles as much as possible; a procedure for doing this is presented in section B below.
+The height data from GPS measurements is geodetic ellipsoidal height, which needs to be converted into elevation above sea level before further data processing. Fortunately an elevation benchmark near the glacier (<10 km) is found in Ny-Ålesund whose elevation is determined to 13.40 m from one map (Norwegian Polar Institute, Norsk Polarinstitutt 1990).  Its GPS height is 48.558 m from GPS measurement on April 2009. Then the geoidal height at this point is thus determined to be -35.158 m, which we was subsequently used to convert the measured GPS heights to altitude above sea level.
+B. Data Adjustment
+In order to improve the altitude data quality, a least square method is used to process the GPS data. Assume that each profile needs an altitude corrective variable (j=1,2,…,n. Here n is the number of profiles).  As to each crossing GPS point between different profiles, the residual altitude data error  (i=1,2,…,m. Here m is the number of crossing points) is as (1).
+			
+Here  and  are the actual altitude data of the crossing points in the dependent profile k and profile l. and  are the altitude corrective variables of the dependent profile k and profile l.
+Then the least squares method finds its optimum when the sum, S in (2), of squared residuals is a minimum.
+			
+At the same time we need a rule (3) to keep the altitude benchmark. 
+			
+After the adjustment according to (2) and (3), residual altitude errors still exist. Then we smooth the altitude data around the crossing points using inverse distance weighted method(method (Bartier and & Keller,  1996). After the calculation, the statistic data is listed in table 2.
+    Table 3 Altitude Difference difference From from Crossing crossing Profiles profiles in Different different Status status. 
+Type	Maximum
+Error (m)	Root mean 
+square error (m) 
+Actual data	-8.2	2.69
+After adjustment	-4.01	1.35
+After smoothing	-0.71	0.29
+
+Attentively the data in table 2 just show the inner precisioninternal consistency from GPS survey on April 2009. Compared with the altitude data of the observation stakes from the dual-frequency GPS measurement at the same time, the absolute data veracity is calculated to within 0.8 meter after smoothing. This data precision, which is less than the altitude change in seasonal wave and the year-around melting, is veracious enough for our purposes.
+Surface Topography
+From the measured points on the glacier, the DEM of the glacier surface can be derived via data Kriging interpolation from actual point data and processed adjusted and smoothed point data as in figure Fig. 4(a,b). As the data showed out in table 2, the altitude differences between crossing GPS points bring rough surface as in figure 4(a), and the processed data show a much more smooth surface as in figure 4(b). The differences of the two surface DEMs are presented as in figure 4(c).
+ 
+    Fig. 4 Surface DEM from actual GPS data (a) and from processed adjusted and smoothed data (b), from which we can see that data process improved surface DEM of the glacier, and the surface elevation differences (cut/fill) between two DEMs are displayed (c).
+With the DEM, the contour map as in figure Fig. 65(b)b can be derived using ArcMap software. And the 2D planar area is calculated to be 4.458 462 km2 within surveying extent, which excluding two three areas without survey, unsurveyed tongue area (0.15 km2), northwestern branch stream (0.625 km2) and the high elevation uphill areas (1.113 104 km2). So the 2D planar area should be 6.19634±0.174 07 km2 in total, given maximum uncertainty of 10%3 m  in confirming the areas without surveyglacier border.
+Bedrock Topography & Ice Volume Estimation
+In the same way as surface DEM, a bedrock DEM is derived using the ice thickness data from GPR combined with the GPS locations. But the depth difference between crossing profiles is much larger than the difference in GPS height. The difference distribution histograms are showed out in figure 5. Most depth difference values lie in a Gaussian distribution with RMSE about 4.6 m, with a few values over 15 m. These discrepancies are probably due to misinterpretation during the ice-bedrock interface picking procedure. On the contrary, most GPS height difference values lie in a Gaussian distribution with standard deviation less than 1.5 m after adjustment. 
+Here we should point out that the 100 MHz radar can’t continuously get clear reflection signal in the deepest area of the glacier, where probably temperate ice is located (Hagen and & Sætrang, 1991). So we used the 5 MHz radar of our own design to get some sparse point data, which filled up the data gap. After the data processing for all the traces from GPR survey, a depth distribution map is obtained as in figure Fig. 65(a)a. Consequently the bedrock contour map as in figure Fig. 65(b)b can be obtained from by subtracting the thickness data from the surface DEM subtracted with ice thickness data.
+  
+    Fig. 5 Crossing difference distribution histogram of surface altitude from GPS (a) and depth / ice thickness from GPR (b) .
+    Fig. 6    
+    Fig. 7 (a) Depth / Ice thickness distribution on Pedersenbreen. Here the deepest area presented is under the bottom of the cirque. (b) Surface and subglacial bedrock topography  for Pedersenbreen, in 50 m interval of contour lines.
+Results and Analysis Discussion 
+There is no detailed GPR or GPS work performed before on the glacier Pedersenbreen. This paper remedies this deficiency by presenting basic elements of the glacier based on a high density field surveying data from GPR & GPS. A surface DEM and a bedrock DEM of Pedersenbreen are presented, which bring us reliable information including surface topography, subglacial bedrock topography, ice thickness and ice volume. These basic parameters are useful for the future research on glacier mass balance and numerical model simulation. The detailed conclusions are listed as below:
+1) Ice thickness and ice volume
+Calculated from the surface and bedrock DEM, the ice volume in Pedersenbreen is estimated to 0.350 360 km3 in the surveyed area, i.e. the surface DEM covered area as in figure Fig. 4. According to an empirical formula (Hagen et al., 1993),the mean depth of northwesten branch stream is given by 25 m, so its ice volume is estimated to be 0.016 km3. And the ice volume of the high elevation uphill area is estimated to 0.017 011 km3 assuming that the mean depth is 15 10 m here. And the ice volume of unsurveyed tongue area is estimated to 0.006 km3 with portable GPS point data. Over the unsurveyed area, there is a uncertainty of  ±0.017 015 km3 given 10m 30% error in unsurveyed tongue volume estitmation and 50% error in unsurveyed branch stream and uphill areasdepth bias. Simultaneously there’s a uncertainty of ±0.022 021 km3  for the surveyed area, considering both  depth RMSE of 4.6 m and elevation RMSE of 0.29 m. So the total ice volume of Pedersenbreen was 0.383393±0.039 036 km3 in April 2009.
+The maximum depth in Pedersenbreen is estimated to  17883±9 m at its central area ( 400 m altitude a.s.l.). Limited in to the surveying surveyed area (4.458 462 km2), the mean ice thickness is 78.580.8 m. Over the whole glacier, the mean ice thickness is estimated to be 62.1.80 m, including the uncertain border areas and the unsurveyed northwestern branch.
+2) bedrock Bedrock valley feature
+We have chosen five different profiles across the surface and bedrock and one along the length of the glacier in figure Fig. 7 6 to present the shape of the glacier. These profiles reveal the bedrock valley shape and different correlations between surface and bedrock.
+
+
+    Fig. 8 Profiles and their positions in glacier Pedersenbreen on April 2009. (a) The positions of profile P1,P2,P3,P4,P5 (solid line) and the central flowline profile (dash line). (b) Profile P1 with surface and bedrock data curve, which shows out the bedrock valley is close to U shape. (c) Profile P2 indicates that the bottom of bedrock here inclines to East, so the east part is much more steep than the West part, which also reflects on the surface upheaving. (d) Profile P3 shows one branch stream flowing from West. (e) Profile P4 shows a very symmetrical shape in surface and bedrock. (f) Profile P5 shows one branch stream flowing from west, and the bedrock of the branch has been eroded distinctly. (g) Profile along the central flowline of glacier Pedersenbreen, from which we see that the surface is relativly smooth but the bedrock is irregular.
+According to the widely used power law model (Svensson, 1959), the cross-section data is presented by
+y=axb      (4)
+Where x and y are the horizontal and vertical distances from the lowest point of the cross-section, and a and b are constants. b is commonly used as an index of the steepness of the valley side. 
+This model has been used widely in the analysis of glacial valley morphology and its evolution. Some studies suggested that the valley morphology progressively approaches a true parabolic form with increasing glacial erosion, which can be gauged by the proximity of b to 2.0 (Svensson, 1959; Graf, 1970). In solving the equation (4), its logarithmic form (ln(y)=ln(a)+bln(x)) is used. Usually assign A=ln(a), X=ln(x), Y=ln(y), transforming it to a linear function.
+The glacier valley form ratio (FR=Depth/Width) is an important parameter in the glacier morphology analysis (Liu et al., . 2001). The calculated FR are is presented in table 3.
+    Table 1 Cross-section data  of Pedersenbreen 
+Profile	West side	East side	FR
+	A	b	R2	A	b	R2	
+P1	-5.4867	1.6134	0.9014	-6.7081	1.8943	0.9154	0.1547
+P2	0.1539	0.6614	0.8409	-4.9793	1.8035	0.9929	0.2217
+P3	0.4249	0.8332	0.9906	-0.0615	0.7132	0.9263	0.2623
+P4	-1.3172	1.0443	0.9845	-0.4096	0.8542	0.9764	0.2071
+P5	-0.2664	0.9006	0.9710	-1.608	0.9518	0.8642	0.2052
+With the surface and bedrock DEM, we can get the cross-section feature parameters as in table 3.   From which tThe b values areis  between 0.71 to 1.89,  so the glacier valley of Pedersenbreen is likely V shaped rather than U shaped (b >=2) according to Svensson’s model. This is also consistent with a visual inspection of panels c-f in figure Fig. 76. It is obvious that the b in the glacier tongue is larger than in the origin on high altitude. We found that  inthat in profile P2 the b in the West side is much less than on the East side. We can conclude that the bedrock boundary conditions on the West side are more rigid than the East side. This is also confirmed by the sub-icebedrock topography (Fig. 6b5b): the ice flow in section P2 is being forced   forced eastward.
+3) Radar signal and bottom  ice status
+4) 
+5)  In figure 8(a), a radio wave trace clearly shows the transmitted and reflected signal, which was typical for most of the 16400 sampling traces. A minority of the traces display weak reflected signals as in figure 8(b), but these traces were all acquired over the deepest area, usually when deeper than 140m. According to previous research (Deng and Sun, 2004), the kind of GPR equipment used here can be used down to depths greater than 500 m in Antarctica. Obviously, the internal structures of Pedersenbreen create a different signal reflection and thus a poorer range than previously acquired in Antarctica. In the places where we acquired unclear echo signals, we use the 5 MHz radar to retrieve the ice thickness as in figure 9.
+6)       
+7) Trace conformation from 100 MHz radar. (a) One trace with transferring and reflected radio wave. (b) One trace hard to distinguish the radio reflection from noise.
+8)  
+9) (a) An echogram of 100 MHz radar. Black arrow indicates the unclear echo signal positions. (b) One trace from 5 MHz radar in the same position.Black arrow indicates the  relatively clear echo signal, where the  recorded two-way travel time is 1.990 μs,i.e. ~160 m in depth here.
+10) 
+11) The borehole ice temperature measurement in spring and autumn on 2009
+12) From the glacier Midre Lóvenbreen nearby (<3 km), it has been shown (Hagen,1992) that the temperature of active layer is about -2℃,  and assuming the model of a polythermal glacier, the inner temperature is decreasing with increasing depth. Our low drilling borehole (<30 m) also shows that the active layer in central glacier is above -15 m, and the temperature here is circa -3.2℃, see figure 10. Assuming simularities with temperature distributions in other glaciers nearby, including Kongsvegen, Austre Brøggerbreen and Midre Lóvenbreen (Kotlyakov et al.,2004), we can get the tendency of temperature change with depth. Under the active layer, it increases by ~3℃/100 m, so the temperature is close to 0℃ below -100 m. Which means the environmental temperature is not cold enough to keep the ice frozen, so we conclude that the bottom ice in the deepest areas of Pedersenbreen are reaching the critical pressure melting point under high pressure, which would explain the origin of the ambiguous reflection of radio waves seen in these traces. 
+13) Surface and volume change
+From a historic topographic map from Norwegian Polar Institute, which shows the surface of Pedersenbreen in 1936, we can compare the surface data between 1936 and 2009. Assuming that the bedrock change is negligible in the past 73 years, the ice volume in the surveying area included in this study is estimated at 0.380 382 km3 in 1936 using the surface data according to the old map. And the ice volume in the retreated tongue area is estimated to be 0.020 0316 km3, using the currently exposed field as bed in 1936. Again we neglect the change of area and volume in the northwestern branch and the uphill area. Then the length along the central line, the area, the ice volume and the mean ice thickness of Pedersenbreen in 1936 and 2009, together with their changes in period 1936-2009, are shown in table 4. Here we should point out that the primary mean ice thickness calculation in table 4 is limited to the current (April 2009) surveyed area and the retreated area.  Just in the retreated tongue area, which only occupied 75% of the whole area in 1936, the lost mass is contributing ~ca. 4033% of the whole mass loss in the past 73 years.
+    Table 4 Comparison in geometric change of Pedersenbreen between  2009 &and 1936  of Pedersenbreen.
+Type	1936	2009	Change
+Length  (km)	4.78	4.15	-0.63 (13.2%)
+Planar Area (km2)	6.47848±0.32	6.33634±0.07	-0.142 (72.2%)
+Ice volume (km3)	0.437447±0.058	0.383393±0.036	-0.054 (12.2%)
+Primary mean ice thickness (m)	85.6	78.5	-2.5 (3%)
+Mean ice thickness (m)	6769.51	6062.40	-7.1 (10.52%)
+
+The only available ice volume data of Pedersenbreen is 0.46 km3 in 1977 (Hagen et.al.,et al. 1993), which is larger than the volume both in 1936 and in 2009. Our study suggests that the 1977 volume data probably is an overestimate since we expect that the volume has decreased monotonously frombetween 1936 to and 2009.
+Conclusion
+The following main conclusions can be drawn from our analysis:
+    1. The GPR works in 2009 confirmed that Pedersenbreen is a polythermal structure, with temperate ice inside the central bottom cirque.
+    2. The glacier valley of Pedersenbreen is likely V shaped rather than U shaped, according to Svensson’s model.
+    3. Pedersenbreen has experienced a considerable retreat since 1936, with estimated loss in ice volume of 0.054 km3 during the period 1936-2009, which represents a 12.2% drop during this period.
+    4. Remarkable mass loss of Pedersenbreen mainly focused in the tongue area of lower altitude, where contributing ca. 33% of the whole mass loss in the past 73 years.
+Acknowledgment
+We are very grateful to the anonymous reviewers who provided useful comments, which significantly improved the clarity and presentation of the results. This research is funded by National Nature Science Foundation of China (NSFC) (No. 41076126, 41106163, 41174029, 41176172) and Chinese Polar Scientific Strategy Project (No. 20080203, 20100103). The authors thank to Chinese Arctic and Antarctic Administration (CAA), State Oceanic Administration (SOA) for sponsoring the field surveying and research works around Chinese Arctic Yellow River Station. And especially thanks to Roger W. Olaussen Hagerup and Jack Kohler from Norwegian Polar Institute for their help to find the historical maps in this area. 
+References
+       Ai S., E D., Yan M. & Ren J. 2006. Arctic Glacier Movement Monitoring with GPS Method on 2005. Chinese Journal of polar science 17, 61–68.
+       Bartier P.M. & Keller C.P. 1996. Multivariate interpolation to incorporate thematic surface data using inverse distance weighting (IDW). Computers & Geosciences 22, 795–799.
+       Chapuis A., Rolstad C & Norland R. 2010. Interpretation of amplitude data from a ground-based radar in combination with terrestrial photogrammetry and visual observations for calving monitoring of Kronebreen, Svalbard. Annals of Glaciology 51, 34–40.
+       Graf W.L. 1970. The geomorphology of the glacial valley crosssection.Arctic and Alpine Research 2, 303–312.
+       Hambrey M. J, Murray T., Glasser N.F., Hubbard A., Hubbard B., Stuart G., Hansen S. & Kohler J. 2005. Structure and changing dynamics of a polythermal valley glacier on a centennial timescale: Midre Lovenbreen, Svalbard. Journal of Geophysical Research 110, F01006. 
+       Hagen J.O. & Liestøl O. 1990. Long-term glacier mass-balance investigations in Svalbard,1950-88. Annals of Glaciology 14, 102–106.
+       Hagen J.O. & Sætrang A. 1991. Radio-echo soundings of sub-polar glaciers with low frequency radar. Polar research 9, 99–107.
+       Hagen J.O., O. Liestøl, E. Roland & T. Jørgensen. 1993. Glacier Atlas of Svalbard and Jan Mayen. Norsk Polarinstitutt, Oslo,Meddelelser.
+       Hagen J.O., J. Kohler, K. Melvold & Jan-Gunnar Winther. 2003. Glaciers in Svalbard: mass balance, runoff and freshwater flux. Polar Research 22, 145–159.
+       Hagen J.O., T. Eiken, J. Kohler, K. Melvold. 2005. Geometry changes on Svalbard glaciers: mass-balance or dynamic response? Annals of Glaciology 42, 255–261.
+       Kääb A., Lefauconnier B & Melvold K. 2005. Flow field of Kronebreen, Svalbard, using repeated Landsat 7 and ASTER data. Annals of Glaciology 42, 7–13.
+       Köhler A., Chapuis A., Nuth C., Kohler J. & Weidle C. 2012. Autonomous detection of calving-related seismicity at Kronebreen, Svalbard. The Cryosphere 6, 393–406.
+       Li Y.,Liu G,Cui Z. 2001. Glacial valley cross-profile morphology, Tian Shan Mountains,China. Geomorphology 38, 153-166.
+       Macheret Y.Y. & Zhuravlev A.B. 1982. Radio echo-sounding of Svalbard glaciers. Journal of Glaciology 28, 295-314.
+       Meier M F..1984.Contribution of Small Glaciers to Global Sea Level.Science 226, 1419-1422.
+       Moholdt G., Nuth C., Hagen J. O., Kohler J. 2010. Recent elevation changes of Svalbard glaciers derived from ICESat laser altimetry. Remote Sensing of Environment 114, 2756-2767.
+       Norsk Polarinstitutt. 1990. Kongsfjorden, Svalbard, scale 1:100000,sheet A7, Tromsø, Norway.
+       Norsk Polarinstitutt. 2008. Kongsfjorden, Svalbard, scale 1:100000,sheet A7, Tromsø, Norway.
+       Oerlemans J. & Fortuin J.P.F. 1992. Sensitivity of glaciers and small ice caps to greenhouse warming. Science 258, 115–117.
+       Paterson W.S.B. 1981. The Physics of Glaciers, Pergamon Press.
+       Rolstad C. & Norland R . 2009. Ground-based interferometric radar for velocity and calving-rate measurements of the tidewater glacier at Kronebreen, Svalbard. Annals of Glaciology 50, 47–54. 
+       Smith B.M. & Evans S. 1972. Radio echo sounding: absorption and scattering by water inclusion and ice lenses. Journal of Glaciology, 11, 133–146
+       Svensson H. 1959. Is the cross-section of a glacial valley a parabola? Journal of Glaciology 3, 362–363.
+       Xu M., Yan M., Ren J., Ai S., Kang J. & E D. 2010. surface mass balance and ice flow of the glaciers Austre Lovénbreen and Pedersenbreen, Svalbard, Arctic. Chinese Journal of polar science 21, 147–159.  
