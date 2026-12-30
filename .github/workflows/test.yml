@@ -15,17 +15,21 @@ jobs:
         steps:
             - uses: actions/checkout@v7
 
-            - name: Install Pandoc
+            - name: Install Pandoc and fetch smoke-test LFS fixtures
               run: |
                   # Forgejo runners execute jobs in containers without sudo,
                   # so install directly when running as root.
                   if [ "$(id -u)" = "0" ]; then
                       apt-get update
-                      apt-get install -y pandoc
+                      apt-get install -y pandoc git-lfs
                   else
                       sudo apt-get update
-                      sudo apt-get install -y pandoc
+                      sudo apt-get install -y pandoc git-lfs
                   fi
+                  git lfs install
+                  # Fetch only the corpus files needed by the smoke suite; the
+                  # full corpus is several GB and not needed for `pnpm test`.
+                  git lfs pull --include="tests/import-testing/corpus/iypt/2010_1_Electromagnetic_cannon_Iran_SZ_HG_v1.docx,tests/import-testing/corpus/odt-derived/10358-39795-1-LE.odt,tests/import-testing/corpus/pkp-jats/extracted/xmltests/bodyDocx/10358-39795-1-LE.docx"
 
             - uses: dtolnay/rust-toolchain@stable
 
