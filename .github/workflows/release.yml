@@ -1,0 +1,328 @@
+name: Release
+
+on:
+    push:
+        tags:
+            - '*'
+    workflow_dispatch:
+
+# Opt into Node.js 24 early for JavaScript-based actions.
+env:
+    FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+    check-version:
+        name: Check release version
+        # Release publishing targets GitHub Releases; skip on Forgejo if
+        # Forgejo Actions is enabled there.
+        if: github.server_url == 'https://github.com'
+        runs-on: ubuntu-latest
+        outputs:
+            version: ${{ steps.version.outputs.version }}
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v7
+              with:
+                  lfs: false
+
+            - name: Validate version and prebuilt bundle
+              id: version
+              shell: bash
+              run: |
+                  VERSION=$(grep -m1 '^version =' Cargo.toml | sed 's/.*"\(.*\)"/\1/')
+                  if [ "$GITHUB_REF_TYPE" = "tag" ]; then
+                      TAG_VERSION="${GITHUB_REF_NAME#v}"
+                      if [ "$TAG_VERSION" != "$VERSION" ]; then
+                          echo "::error::Tag $GITHUB_REF_NAME does not match Cargo.toml version $VERSION"
+                          exit 1
+                      fi
+                  fi
+                  # Release builds use the committed prebuilt JS bundle so they
+                  # don't need Node.js or sibling TypeScript checkouts.
+                  test -s prebuilt/bundle/bridge.js
+                  echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+    build-binaries:
+        name: Build binary archive (${{ matrix.name }})
+        needs: check-version
+        if: github.server_url == 'https://github.com'
+        strategy:
+            fail-fast: false
+            matrix:
+                include:
+                    - name: linux-x86_64
+                      runs-on: ubuntu-22.04
+                      kind: tar.gz
+                    - name: linux-aarch64
+                      runs-on: ubuntu-24.04-arm
+                      kind: tar.gz
+                    - name: macos-aarch64
+                      runs-on: macos-15
+                      kind: tar.gz
+                    - name: macos-x86_64
+                      runs-on: macos-15-intel
+                      kind: tar.gz
+                    - name: windows-x86_64
+                      runs-on: windows-latest
+                      kind: zip
+        runs-on: ${{ matrix.runs-on }}
+        env:
+            MACOS_CERTIFICATE: ${{ secrets.MACOS_CERTIFICATE }}
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v7
+              with:
+                  lfs: false
+
+            - name: Set up Rust
+              uses: dtolnay/rust-toolchain@stable
+
+            - name: Cache Rust build
+              uses: Swatinem/rust-cache@v2
+              with:
+                  key: release-${{ matrix.name }}
+
+            - name: Build release binary
+              run: cargo build --release
+
+            - name: Import signing certificate
+              if: ${{ startsWith(matrix.name, 'macos-') && env.MACOS_CERTIFICATE != '' }}
+              env:
+                  MACOS_CERTIFICATE: ${{ secrets.MACOS_CERTIFICATE }}
+                  KEYCHAIN_PASSWORD: ${{ secrets.KEYCHAIN_PASSWORD }}
+              shell: bash
+              run: |
+                  echo "$MACOS_CERTIFICATE" | base64 --decode > /tmp/cert.p12
+                  security create-keychain -p "$KEYCHAIN_PASSWORD" build.keychain
+                  security default-keychain -s build.keychain
+                  security unlock-keychain -p "$KEYCHAIN_PASSWORD"
+                  security import /tmp/cert.p12 \
+                      -k build.keychain \
+                      -P "$KEYCHAIN_PASSWORD" \
+                      -T /usr/bin/codesign -T /usr/bin/security
+                  security set-key-partition-list \
+                      -S apple-tool:,apple:,codesign: \
+                      -s -k "$KEYCHAIN_PASSWORD" build.keychain
+                  rm -f /tmp/cert.p12
+
+            - name: Sign macOS binary
+              if: ${{ startsWith(matrix.name, 'macos-') && env.MACOS_CERTIFICATE != '' }}
+              env:
+                  SIGNING_IDENTITY: ${{ secrets.SIGNING_IDENTITY }}
+              shell: bash
+              run: |
+                  codesign --force --options runtime --timestamp \
+                      --sign "$SIGNING_IDENTITY" target/release/fidusconvert
+
+            - name: Smoke-test release binary
+              shell: bash
+              run: |
+                  BIN="./target/release/fidusconvert"
+                  if [ "$RUNNER_OS" = "Windows" ]; then
+                      BIN="${BIN}.exe"
+                  fi
+                  "$BIN" --version
+                  "$BIN" tests/fixtures/test-document.fidus smoke-test.docx
+                  test -s smoke-test.docx
+
+            - name: Create archive
+              shell: bash
+              env:
+                  VERSION: ${{ needs.check-version.outputs.version }}
+              run: |
+                  mkdir -p release-out
+                  STAGE_NAME="fidusconvert-${VERSION}-${{ matrix.name }}"
+                  mkdir -p "stage/$STAGE_NAME"
+                  if [ "$RUNNER_OS" = "Windows" ]; then
+                      cp target/release/fidusconvert.exe "stage/$STAGE_NAME/"
+                  else
+                      cp target/release/fidusconvert "stage/$STAGE_NAME/"
+                  fi
+                  cp README.md LICENSE INSTALL.md "stage/$STAGE_NAME/"
+                  if [ "${{ matrix.kind }}" = "zip" ]; then
+                      powershell.exe -NoProfile -Command \
+                          "Compress-Archive -Path 'stage/$STAGE_NAME' -DestinationPath 'release-out/fidusconvert_${VERSION}_${{ matrix.name }}.zip' -Force"
+                  else
+                      tar -C stage -czf "release-out/fidusconvert_${VERSION}_${{ matrix.name }}.tar.gz" "$STAGE_NAME"
+                  fi
+                  ls -lh release-out
+
+            - name: Upload archive artifact
+              uses: actions/upload-artifact@v7
+              with:
+                  name: cli-${{ matrix.name }}
+                  path: release-out/
+                  if-no-files-found: error
+
+    build-deb:
+        name: Build Debian package (${{ matrix.arch }})
+        needs: check-version
+        if: github.server_url == 'https://github.com'
+        strategy:
+            fail-fast: false
+            matrix:
+                include:
+                    - arch: amd64
+                      runs-on: ubuntu-22.04
+                    - arch: arm64
+                      runs-on: ubuntu-24.04-arm
+        runs-on: ${{ matrix.runs-on }}
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v7
+              with:
+                  lfs: false
+
+            - name: Set up Rust
+              uses: dtolnay/rust-toolchain@stable
+
+            - name: Cache Rust build
+              uses: Swatinem/rust-cache@v2
+              with:
+                  key: release-deb-${{ matrix.arch }}
+
+            - name: Build Debian package
+              run: packaging/debian/build.sh
+
+            - name: Smoke-test packaged binary
+              run: |
+                  ./target/release/fidusconvert --version
+                  ./target/release/fidusconvert tests/fixtures/test-document.fidus smoke-deb.docx
+                  test -s smoke-deb.docx
+
+            - name: Upload Debian artifact
+              uses: actions/upload-artifact@v7
+              with:
+                  name: debian-package-${{ matrix.arch }}
+                  path: target/debian/*.deb
+                  if-no-files-found: error
+
+    build-rpm:
+        name: Build RPM package (${{ matrix.arch }})
+        needs: check-version
+        if: github.server_url == 'https://github.com'
+        strategy:
+            fail-fast: false
+            matrix:
+                include:
+                    - arch: x86_64
+                      runs-on: ubuntu-22.04
+                    - arch: aarch64
+                      runs-on: ubuntu-24.04-arm
+        runs-on: ${{ matrix.runs-on }}
+        steps:
+            - name: Checkout
+              uses: actions/checkout@v7
+              with:
+                  lfs: false
+
+            - name: Set up Rust
+              uses: dtolnay/rust-toolchain@stable
+
+            - name: Cache Rust build
+              uses: Swatinem/rust-cache@v2
+              with:
+                  key: release-rpm-${{ matrix.arch }}
+
+            - name: Install rpmbuild
+              run: |
+                  if [ "$(id -u)" = "0" ]; then
+                      apt-get update
+                      apt-get install -y rpm
+                  else
+                      sudo apt-get update
+                      sudo apt-get install -y rpm
+                  fi
+
+            - name: Build RPM package
+              run: packaging/rpm/build.sh
+
+            - name: Smoke-test packaged binary
+              run: |
+                  ./target/release/fidusconvert --version
+                  ./target/release/fidusconvert tests/fixtures/test-document.fidus smoke-rpm.docx
+                  test -s smoke-rpm.docx
+
+            - name: Upload RPM artifact
+              uses: actions/upload-artifact@v7
+              with:
+                  name: rpm-package-${{ matrix.arch }}
+                  path: target/rpm/topdir/RPMS/**/*.rpm
+                  if-no-files-found: error
+
+    release:
+        name: Create Release
+        needs:
+            - build-binaries
+            - build-deb
+            - build-rpm
+        # Tag pushes create/update the GitHub Release; manual workflow_dispatch
+        # runs from branches only produce downloadable workflow artifacts.
+        if: github.ref_type == 'tag' && github.server_url == 'https://github.com'
+        runs-on: ubuntu-latest
+        permissions:
+            contents: write
+        steps:
+            - name: Download standalone binary archives
+              uses: actions/download-artifact@v8
+              with:
+                  pattern: cli-*
+                  path: release-assets
+                  merge-multiple: true
+
+            - name: Download Debian packages
+              uses: actions/download-artifact@v8
+              with:
+                  pattern: debian-package-*
+                  path: release-assets
+                  merge-multiple: true
+
+            - name: Download RPM packages
+              uses: actions/download-artifact@v8
+              with:
+                  pattern: rpm-package-*
+                  path: release-assets
+                  merge-multiple: true
+
+            - name: Collect and checksum release assets
+              shell: bash
+              run: |
+                  ls -lh release-assets
+                  (cd release-assets && sha256sum * > SHA256SUMS)
+                  cat release-assets/SHA256SUMS
+
+            - name: Upload release assets
+              uses: softprops/action-gh-release@v3
+              with:
+                  files: release-assets/*
+                  # Explicitly publish: if a draft release for the tag already
+                  # exists, an update alone would leave it as a draft.
+                  draft: false
+                  prerelease: ${{ contains(github.ref_name, 'alpha') || contains(github.ref_name, 'beta') || contains(github.ref_name, 'rc') || contains(github.ref_name, 'RC') || contains(github.ref_name, 'dev') }}
+                  body: |
+                      ## fidusconvert ${{ github.ref_name }}
+
+                      Standalone command-line converter for Fidus Writer — no Node.js runtime required.
+
+                      ### Install options
+
+                      - **crates.io** (builds from source):
+                        ```bash
+                        cargo install fiduswriter-cli-rs
+                        ```
+                      - **Debian / Ubuntu**: download the `.deb` for your CPU architecture and install it:
+                        ```bash
+                        sudo apt install ./fidusconvert_*_amd64.deb   # or *_arm64.deb
+                        ```
+                      - **RPM** (Fedora / RHEL / Rocky Linux / AlmaLinux / openSUSE): download the `.rpm` and install it:
+                        ```bash
+                        sudo dnf install ./fidusconvert-*.x86_64.rpm   # or *.aarch64.rpm
+                        ```
+                      - **Standalone binaries**:
+                        - Linux: `fidusconvert_<version>_linux-x86_64.tar.gz` or `linux-aarch64.tar.gz`
+                        - macOS: `fidusconvert_<version>_macos-aarch64.tar.gz` (Apple Silicon) or `macos-x86_64.tar.gz` (Intel)
+                        - Windows: `fidusconvert_<version>_windows-x86_64.zip`
+
+                      Verify downloads against `SHA256SUMS` from this release.
+
+                      > **Note:** Linux binaries are built on Ubuntu 22.04 (x86_64) and Ubuntu 24.04 (arm64). macOS binaries are signed when signing credentials are configured on the repository, otherwise unsigned.

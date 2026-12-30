@@ -48,7 +48,10 @@ From crates.io:
 cargo install fiduswriter-cli-rs
 ```
 
-Or download a prebuilt binary / package from the repository releases.
+Prebuilt binaries and packages for Linux (`.tar.gz`, `.deb`, `.rpm`), macOS
+(`.tar.gz`) and Windows (`.zip`), plus `SHA256SUMS`, are attached to
+[GitHub releases](https://github.com/fiduswriter/fiduswriter-cli/releases)
+(published automatically by CI on version tags such as `v0.1.32`).
 
 ## Build from source
 

@@ -19,6 +19,19 @@ libraries, so the installed binary does **not** require Node.js at runtime.
 cargo install fiduswriter-cli-rs
 ```
 
+## Download prebuilt binaries
+
+Prebuilt binaries and packages for Linux (`.tar.gz`, `.deb`, `.rpm`), macOS
+(`.tar.gz`) and Windows (`.zip`), plus `SHA256SUMS` checksums, are published on
+GitHub Releases:
+
+https://github.com/fiduswriter/fiduswriter-cli/releases
+
+Pushing a `v*` tag (matching the version in `Cargo.toml`) runs the Release
+workflow on GitHub, builds all artifacts, and uploads them to the GitHub
+Release page. A manual `workflow_dispatch` run from a branch builds and uploads
+workflow artifacts without creating a GitHub Release.
+
 ## Build and install from source
 
 ```bash

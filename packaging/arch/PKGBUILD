@@ -1,13 +1,13 @@
 # Maintainer: Johannes Wilm <johannes@wilm.one>
 pkgname=fidusconvert
-pkgver=0.1.31
+pkgver=0.1.32
 pkgrel=1
 pkgdesc="Standalone command-line tool for Fidus Writer document conversion (no Node.js runtime required)"
 arch=('x86_64' 'aarch64')
 url="https://fiduswriter.org"
 license=('AGPL-3.0-or-later')
 depends=('glibc' 'gcc-libs')
-makedepends=('rust' 'nodejs' 'pnpm' 'clang')
+makedepends=('rust' 'nodejs' 'pnpm')
 
 build() {
     cd "$startdir/../.."

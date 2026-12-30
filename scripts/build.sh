@@ -5,7 +5,11 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-if [ ! -d node_modules/esbuild ]; then
+# Only install Node bundler dependencies when building the JS bundle from
+# sibling TypeScript sources; prebuilt bundles need only Cargo.
+if [ -z "${FIDUS_PREBUILT_BUNDLE:-}" ] \
+    && [ ! -d node_modules/esbuild ] \
+    && [ -n "${FIDUSWRITER_DOCUMENT_TS_DIR:-}" -o -d ../fiduswriter-document-ts/src ]; then
     if command -v pnpm >/dev/null 2>&1; then
         pnpm install
     else

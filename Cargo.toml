@@ -1,6 +1,6 @@
 [package]
 name = "fiduswriter-cli-rs"
-version = "0.1.31"
+version = "0.1.32"
 edition = "2021"
 description = "Standalone Fidus Writer command-line converter (Rust + embedded QuickJS, no Node.js required at runtime)"
 license = "AGPL-3.0-or-later"

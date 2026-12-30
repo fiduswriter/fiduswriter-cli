@@ -1,6 +1,6 @@
 {
   "name": "@fiduswriter/cli-rs",
-  "version": "0.1.31",
+  "version": "0.1.32",
   "description": "Build-time JavaScript bundling for the standalone Rust fidusconvert CLI",
   "private": true,
   "type": "module",
