@@ -166,6 +166,8 @@ LaTeX (`.latex.zip`), HTML (`.html.zip`), EPUB, and BITS/JATS (`.jats.zip`).
 
 The real-world corpus binaries in `tests/import-testing/corpus/` are tracked
 with **Git LFS**. Install Git LFS and run `git lfs pull` to fetch them locally.
+`.lfsconfig` points Git LFS at the canonical Forgejo LFS storage, so this also
+works from the GitHub mirror (GitHub only mirrors Git refs, not LFS objects).
 
 ```bash
 pnpm test                    # cargo tests + Node CLI tests + corpus smoke tests
