@@ -23,7 +23,7 @@ cargo install fiduswriter-cli-rs
 
 ```bash
 git clone ssh://git@git.fiduswriter.org/fiduswriter/fiduswriter-cli.git
-cd fiduswriter-cli-ts
+cd fiduswriter-cli
 pnpm install
 cargo build --release
 sudo install -Dm755 target/release/fidusconvert /usr/local/bin/fidusconvert
