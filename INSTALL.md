@@ -22,7 +22,7 @@ cargo install fiduswriter-cli-rs
 ## Build and install from source
 
 ```bash
-git clone ssh://git@git.fiduswriter.org/fiduswriter/fiduswriter-cli-ts.git
+git clone ssh://git@git.fiduswriter.org/fiduswriter/fiduswriter-cli.git
 cd fiduswriter-cli-ts
 pnpm install
 cargo build --release

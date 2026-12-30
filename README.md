@@ -168,7 +168,7 @@ The real-world corpus binaries in `tests/import-testing/corpus/` are tracked
 with **Git LFS**. Install Git LFS and run `git lfs pull` to fetch them locally.
 LFS objects are hosted on the canonical Forgejo server; from the GitHub mirror
 (which only mirrors Git refs), fetch them with
-`git -c lfs.url=https://git.fiduswriter.org/fiduswriter/fiduswriter-cli-ts.git/info/lfs lfs pull origin`.
+`git -c lfs.url=https://git.fiduswriter.org/fiduswriter/fiduswriter-cli.git/info/lfs lfs pull origin`.
 
 ```bash
 pnpm test                    # cargo tests + Node CLI tests + corpus smoke tests

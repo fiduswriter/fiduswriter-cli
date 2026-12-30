@@ -31,7 +31,7 @@ jobs:
                   # full corpus is several GB and not needed for `pnpm test`.
                   # The GitHub mirror only mirrors Git refs, not LFS objects,
                   # so fetch these smoke files from the canonical Forgejo LFS store.
-                  git -c lfs.url=https://git.fiduswriter.org/fiduswriter/fiduswriter-cli-ts.git/info/lfs lfs pull origin --include="tests/import-testing/corpus/iypt/2010_1_Electromagnetic_cannon_Iran_SZ_HG_v1.docx,tests/import-testing/corpus/odt-derived/10358-39795-1-LE.odt,tests/import-testing/corpus/pkp-jats/extracted/xmltests/bodyDocx/10358-39795-1-LE.docx"
+                  git -c lfs.url=https://git.fiduswriter.org/fiduswriter/fiduswriter-cli.git/info/lfs lfs pull origin --include="tests/import-testing/corpus/iypt/2010_1_Electromagnetic_cannon_Iran_SZ_HG_v1.docx,tests/import-testing/corpus/odt-derived/10358-39795-1-LE.odt,tests/import-testing/corpus/pkp-jats/extracted/xmltests/bodyDocx/10358-39795-1-LE.docx"
 
             - uses: dtolnay/rust-toolchain@stable
 
