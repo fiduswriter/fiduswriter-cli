@@ -5,6 +5,12 @@ on:
         tags:
             - '*'
     workflow_dispatch:
+        inputs:
+            tag:
+                description: 'Existing tag to publish a GitHub Release for (leave empty to build artifacts only)'
+                required: false
+                default: ''
+                type: string
 
 # Opt into Node.js 24 early for JavaScript-based actions.
 env:
@@ -30,10 +36,11 @@ jobs:
               shell: bash
               run: |
                   VERSION=$(grep -m1 '^version =' Cargo.toml | sed 's/.*"\(.*\)"/\1/')
-                  if [ "$GITHUB_REF_TYPE" = "tag" ]; then
-                      TAG_VERSION="${GITHUB_REF_NAME#v}"
+                  TARGET_TAG="${{ inputs.tag || github.ref_name }}"
+                  if [ -n "$TARGET_TAG" ]; then
+                      TAG_VERSION="${TARGET_TAG#v}"
                       if [ "$TAG_VERSION" != "$VERSION" ]; then
-                          echo "::error::Tag $GITHUB_REF_NAME does not match Cargo.toml version $VERSION"
+                          echo "::error::Tag $TARGET_TAG does not match Cargo.toml version $VERSION"
                           exit 1
                       fi
                   fi
@@ -243,11 +250,16 @@ jobs:
                   ./target/release/fidusconvert tests/fixtures/test-document.fidus smoke-rpm.docx
                   test -s smoke-rpm.docx
 
+            - name: Stage RPM files
+              run: |
+                  mkdir -p release-out
+                  find target/rpm/topdir/RPMS -type f -name '*.rpm' -exec cp {} release-out/ \;
+
             - name: Upload RPM artifact
               uses: actions/upload-artifact@v7
               with:
                   name: rpm-package-${{ matrix.arch }}
-                  path: target/rpm/topdir/RPMS/**/*.rpm
+                  path: release-out/
                   if-no-files-found: error
 
     release:
@@ -256,9 +268,10 @@ jobs:
             - build-binaries
             - build-deb
             - build-rpm
-        # Tag pushes create/update the GitHub Release; manual workflow_dispatch
-        # runs from branches only produce downloadable workflow artifacts.
-        if: github.ref_type == 'tag' && github.server_url == 'https://github.com'
+        # Tag pushes create/update the GitHub Release. A workflow_dispatch run
+        # with an explicit `tag` input also publishes to that existing tag;
+        # branch dispatches without `tag` only upload workflow artifacts.
+        if: (github.ref_type == 'tag' || inputs.tag != '') && github.server_url == 'https://github.com'
         runs-on: ubuntu-latest
         permissions:
             contents: write
@@ -287,20 +300,25 @@ jobs:
             - name: Collect and checksum release assets
               shell: bash
               run: |
+                  # Flatten any nested paths preserved by download-artifact.
+                  find release-assets -mindepth 2 -type f -exec mv {} release-assets/ \;
+                  find release-assets -mindepth 1 -type d -empty -delete
                   ls -lh release-assets
-                  (cd release-assets && sha256sum * > SHA256SUMS)
+                  (cd release-assets && find . -maxdepth 1 -type f ! -name SHA256SUMS -printf '%P\0' | sort -z | xargs -0 sha256sum > SHA256SUMS)
+                  test "$(find release-assets -maxdepth 1 -type f | wc -l)" -eq 10
                   cat release-assets/SHA256SUMS
 
             - name: Upload release assets
               uses: softprops/action-gh-release@v3
               with:
                   files: release-assets/*
+                  tag_name: ${{ inputs.tag || github.ref_name }}
                   # Explicitly publish: if a draft release for the tag already
                   # exists, an update alone would leave it as a draft.
                   draft: false
                   prerelease: ${{ contains(github.ref_name, 'alpha') || contains(github.ref_name, 'beta') || contains(github.ref_name, 'rc') || contains(github.ref_name, 'RC') || contains(github.ref_name, 'dev') }}
                   body: |
-                      ## fidusconvert ${{ github.ref_name }}
+                      ## fidusconvert ${{ inputs.tag || github.ref_name }}
 
                       Standalone command-line converter for Fidus Writer — no Node.js runtime required.
 
